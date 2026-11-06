@@ -44,6 +44,10 @@ Use the unit's **Latest activity** field to track candidates: when an in-develop
 
 **Format:** Latest Activity is a date field in the GEM database. The export renders it as `Year: 2024, Month: 6, Day: 17` (month and day optional), and every one of the ~2,100 filled values in the 2026-10-02 export has that form. Stage the date of the newest dated report; what happened goes in the researcher note and, if it changes the status story, in Status Detail, added above the text already in that box (Status Detail is a running log, newest entry first; it is never rewritten). Never move the date backward. `state_gate.py` fails any free-text Latest Activity value (gate `dates`).
 
+## Capacity auction awards
+
+An award in a capacity auction or tender is dated evidence of activity and goes in Status Detail with the results document. Whether it also sets the status depends on the country: the rules, and which are agreed, are in `capacity_auctions.md` (data in `capacity_auctions.json`). Germany (GOGPT team practice, recorded 2026-11-06): a StromVKG award makes a plant or unit at least `pre-construction`, dated by the award; a conversion award is a new gas unit at the coal plant. Auction MW are derated and are never staged as capacity.
+
 ## Tracking window: mothballed / retired / cancelled from 2020 forward
 
 `mothballed`, `retired`, and `cancelled` are tracked **only from 2020 forward** — GOGPT

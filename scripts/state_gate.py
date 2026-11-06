@@ -160,7 +160,17 @@ Hard gates (any failure exits 1)
               plant name, or an `ids_followup` entry in coverage.json with
               decision add, below_threshold, out_of_scope or already_in_gem
               and evidence text. Update mode, US states only.
-  dedup       every new plant has a current entry in <batch>/dedup.json,
+  external_followup
+              every lead from a comparison with another database
+              (external_compare.py; copied into briefs/_index.json as
+              external_followup by build_state_brief.py --external) needs an
+              answer: a staged record naming its record ID or plant name (for
+              units missing at a GEM plant, a newunits record on that plant), or
+              an `external_followup` entry in coverage.json keyed by the lead ID
+              with decision add, already_in_gem (with gem_plant_id),
+              below_threshold, out_of_scope or not_found and evidence text.
+              Skipped when the briefs were built without --external.
+  dedup      every new plant has a current entry in <batch>/dedup.json,
               written by dedup_check.py (Discovery SOP §5): the unfiltered
               export searched by name and by county or distance, gem.wiki
               searched by name, the batch's other records compared. An entry
@@ -1395,6 +1405,11 @@ def gate_source_coverage(batch, index, coverage_dir=None):
         wanted = json.loads(lp.read_text(encoding="utf-8"))
     except (ValueError, OSError) as e:
         return [(lp.name, f"the source list does not parse: {e}")], []
+    # the country's capacity auction results (capacity_auctions.py, copied into the index by
+    # build_state_brief.py) are a source to search too, unless the scope list already names it
+    auction = (index.get("capacity_auctions") or {}).get("source")
+    if auction and auction.get("id") not in {w.get("id") for w in wanted}:
+        wanted = list(wanted) + [auction]
     entries, _, err = load_coverage_file(batch)
     if entries is None:
         return [("coverage.json", err)], [f"sources to search: {len(wanted)}"]
@@ -1691,6 +1706,54 @@ def gate_ids_followup(index, lanes, batch, ids_file=None, applied=None):
     return out, info
 
 
+EXTERNAL_DECISIONS = DECISIONS + ("not_found",)
+
+
+def gate_external_followup(index, lanes, batch, applied=None):
+    """Every lead from a comparison with another database (external_compare.py, copied into the
+    index as external_followup by build_state_brief.py --external) needs an answer: a staged
+    record naming its record ID or plant name (for units missing at a GEM plant, a newunits record
+    on that plant), or an `external_followup` entry in coverage.json keyed by the lead ID."""
+    out, info = [], []
+    leads = index.get("external_followup")
+    if leads is None:
+        return out, ["skipped: the briefs were not built with --external"]
+    if narrow_focus(index):
+        return out, [f"skipped: narrow batch ({narrow_focus(index)}); the full batch answers the comparison leads"]
+    lanes = dict(lanes or {})
+    if applied:
+        lanes["applied"] = list(applied)
+    texts = [json.dumps(rec, ensure_ascii=False).lower() for _, _, rec in iter_records(lanes)]
+    unit_plants = {ws(rec.get("gem_plant_id") or rec.get("gem_location_id"))
+                   for lane, _, rec in iter_records(lanes) if lane == "newunits"}
+    p = Path(batch) / "coverage.json"
+    try:
+        cov = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    except (ValueError, OSError):
+        cov = {}
+    answers = cov.get("external_followup") if isinstance(cov, dict) else None
+    answers = answers if isinstance(answers, dict) else {}
+    for d in leads:
+        lid, name = ws(d.get("lead_id")), ws(d.get("name")).lower()
+        recs = [ws(r).lower() for r in d.get("records") or [] if ws(r)]
+        if d.get("kind") == "missing_unit" and ws(d.get("gem_plant_id")) in unit_plants:
+            continue
+        if any(any(r in t for r in recs) or (name and f'"{name}"' in t) for t in texts):
+            continue
+        a = answers.get(lid) or {}
+        dec = ws(a.get("decision")).lower()
+        label = f"{lid} {d.get('name')} ({d.get('capacity_mw')} MW, {d.get('status') or 'status not given'})"
+        if dec not in EXTERNAL_DECISIONS:
+            out.append((lid, f"{label} has no staged record and no answer: stage it, or record a decision "
+                             f"in coverage.json external_followup ({', '.join(EXTERNAL_DECISIONS)}) with evidence"))
+        elif not ws(a.get("evidence")):
+            out.append((lid, f"{label}: decision {dec} has no evidence text"))
+        elif dec == "already_in_gem" and not ws(a.get("gem_plant_id")):
+            out.append((lid, f"{label}: already_in_gem needs the gem_plant_id it sits under"))
+    info.append(f"comparison leads: {len(leads)}")
+    return out, info
+
+
 def gate_dedup(lanes, batch):
     out = []
     recs = [(rid_of(r, "newplants", i), r) for i, r in enumerate(lanes.get("newplants") or [])]
@@ -1897,6 +1960,8 @@ def run(args):
     add("validation", True, val, info=val_info)
     idf, idf_info = gate_ids_followup(index, lanes, batch, applied=applied)
     add("ids_followup", True, idf, info=idf_info)
+    exf, exf_info = gate_external_followup(index, lanes, batch, applied=applied)
+    add("external_followup", True, exf, info=exf_info)
     dc, dc_info = gate_data_centers(index, lanes, batch, applied=applied)
     add("data-centers", True, dc, info=dc_info)
     add("lead-only", False, gate_lead_only(lanes))
