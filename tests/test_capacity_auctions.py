@@ -80,7 +80,13 @@ def test_award_file_becomes_plant_tasks_and_leads(tmp_path):
                        {"record_type": "award", "other_value": "awarded", "other_record_id": "B-3",
                         "lead_name": "Gamma GuD", "lead_capacity_mw": "600"},
                        {"record_type": "award", "gem_location_id": "L100000000099", "other_value": "awarded",
-                        "other_record_id": "B-4", "lead_name": "Coal site conversion"})]
+                        "other_record_id": "B-4", "lead_name": "Coal site conversion",
+                        "gem_plant_name": "Coal power station"},
+                       {"record_type": "award", "other_value": "not awarded", "other_record_id": "B-5",
+                        "lead_name": "Small engines", "lead_capacity_mw": "10"},
+                       {"record_type": "award", "gem_location_id": "L100000000002", "gem_unit_id": "G100000000002",
+                        "other_value": "not awarded", "other_record_id": "B-6",
+                        "other_record_url": "https://press.example.com/story"})]
     scope = ec.make_scope(country="Germany")
     header, units, plants = ec.load_export(exp, scope)
     data = ec.build(rows, scope, header, units, plants, "de-r1", "Test tenders round 1", "2026-11-03",
@@ -91,11 +97,14 @@ def test_award_file_becomes_plant_tasks_and_leads(tmp_path):
     assert "https://example.org/r1" in alpha["task"] and "never stage them as capacity" in alpha["task"]
     assert alpha["fields"] == ["Status", "Status Detail"] and alpha["section"] == "Capacity auction"
     beta = next(t for t in data["tasks"] if t["plant_id"] == "L100000000002")
-    assert "did not win" in beta["task"]
+    assert "did not win" in beta["task"] and "official source" in beta["task"]
+    press = [ln for ln in beta["task"].split("\n") if "B-6" in ln]
+    assert press and "press report" in press[0] and "official source" not in press[0]
+    assert [d["record"] for d in data["below_threshold"]] == ["B-5"]
     kinds = {d["record"]: d["kind"] for d in data["leads"]}
     assert kinds == {"B-3": "auction_award", "B-4": "auction_award"}
     conv = next(d for d in data["leads"] if d["record"] == "B-4")
-    assert "not a GOGPT plant" in conv["note"]
+    assert "not a GOGPT plant" in conv["note"] and conv["gem_plant_name"] == "Coal power station"
 
 
 def ec_columns():

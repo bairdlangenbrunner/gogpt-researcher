@@ -219,6 +219,17 @@ def plant_value(field, r, pids, plants, units) -> str:
     return ws(r.get("gem_value"))
 
 
+def is_official(url, auction) -> bool:
+    """True when the link is on the auction's own results site (its pages or a round's results)."""
+    if not auction:
+        return True
+    from urllib.parse import urlparse
+    host = urlparse(url).netloc.lower().removeprefix("www.")
+    links = [p.get("url") for p in auction.get("pages") or []] + \
+            [r.get("results_url") for r in auction.get("rounds") or []]
+    return any(host and urlparse(u).netloc.lower().removeprefix("www.") == host for u in links if u)
+
+
 def award_text(d, label, auction) -> str:
     """One capacity auction result on a GEM plant, for the brief."""
     who = f"{describe_unit(d['_row'], d['gem_unit_id'])}: " if d["gem_unit_id"] else "Whole plant: "
@@ -234,8 +245,13 @@ def award_text(d, label, auction) -> str:
     else:
         s = (f"{who}bid in {label} and did not win (record {rec}). A bid is still activity: report it in "
              "Status Detail, and check whether the owner still pursues the project.")
-    s += (f" The results document is an official source you can cite: {d['url']}" if d.get("url")
-          else " Cite the results document.")
+    if d.get("url") and is_official(d["url"], auction):
+        s += f" The results document is an official source you can cite: {d['url']}"
+    elif d.get("url"):
+        s += (f" This result comes from a press report, not the official results: {d['url']}. Cite it only "
+              "once it is verified, and look for the owner's own statement.")
+    else:
+        s += " Cite the results document."
     if d.get("capacity"):
         s += f" Capacity in the results: {d['capacity']} (auction MW are derated; never stage them as capacity)."
     if d["notes"]:
@@ -345,7 +361,7 @@ def build(rows, scope, header, units, plants, source, source_name, data_date, to
             if pid:
                 note = (f"The results row was matched to GEM plant {pid}, which is not a GOGPT plant in "
                         "this scope (perhaps a coal plant: a conversion is a new gas unit there). " + note).strip()
-            leads.append({"lead_id": f"{source}:{rid}", "source": source, "record": rid,
+            lead = {"lead_id": f"{source}:{rid}", "source": source, "record": rid,
                           "kind": "auction_award" if won else "auction_bid",
                           "name": r.get("lead_name"), "unit_name": r.get("lead_unit_name"),
                           "capacity_mw": num(r.get("lead_capacity_mw")), "fuel": r.get("lead_fuel"),
@@ -353,9 +369,12 @@ def build(rows, scope, header, units, plants, source, source_name, data_date, to
                           "start_year": r.get("lead_start_year"), "owner": r.get("lead_owner"),
                           "county": r.get("lead_county"), "city": r.get("lead_city"),
                           "latitude": num(r.get("lead_latitude")), "longitude": num(r.get("lead_longitude")),
-                          "gem_plant_id": pid or None, "gem_plant_name": None, "url": r.get("other_record_url"),
+                          "gem_plant_id": pid or None, "gem_plant_name": r.get("gem_plant_name") or None,
+                          "url": r.get("other_record_url"),
                           "match_method": r.get("match_method"), "match_confidence": r.get("match_confidence"),
-                          "note": note})
+                          "note": note}
+            cap = lead["capacity_mw"]
+            (below if cap is not None and cap < thr and not pid else leads).append(lead)
             continue
         if r.get("record_type") != "disagreement":
             problems.append({"line": i, "problem": f"record_type {r.get('record_type')!r} is not disagreement, lead or award"})
@@ -517,7 +536,7 @@ def write(data, out_json: Path):
         L += ["None.", ""]
     L += ["## Leads", ""]
     L += [f"- {d['kind'].replace('_', ' ')}: {d['name']}{' ' + d['unit_name'] if d.get('unit_name') else ''} "
-          f"({d['record']}; {d['capacity_mw'] if d['capacity_mw'] is not None else 'capacity not given'} MW; "
+          f"({d['record']}; {str(d['capacity_mw']) + ' MW' if d['capacity_mw'] is not None else 'capacity not given'}; "
           f"{d['status'] or 'status not given'})"
           + (f", GEM plant {d['gem_plant_name']} ({d['gem_plant_id']})" if d.get("gem_plant_id") else "")
           for d in data["leads"]] or ["None."]
