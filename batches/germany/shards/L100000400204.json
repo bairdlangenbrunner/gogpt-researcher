@@ -1,0 +1,367 @@
+{
+ "meta": {
+  "plant_id": "L100000400204",
+  "plant_name": "Leuna power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-07T15:15:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412866",
+   "unit_name": "CC",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Status Detail"
+   ],
+   "notes": "Nothing was assigned for this unit. I could not match a regulator register row to a 37.0 MW steam turbine named CC; the nearest rows are the Leuna GT2 gas turbine of 37.0 MW and steam turbines DT1, DT3 and EKT."
+  },
+  {
+   "gem_unit_id": "G100000400204",
+   "unit_name": "GT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register row: InfraLeuna GmbH, GT1, InBetrieb, commissioned 1994, 37.6 MW gross, 37.0 MW net"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list, data date 26 June 2026, shows this unit as in operation (InBetrieb). This matches GEM's current status.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1994,
+       "period": "",
+       "period_note": "The register gives the year only.",
+       "sources": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+       ],
+       "note": "commissioning year 1994 per the power plant list"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "37.6",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register row: InfraLeuna GmbH, GT1, InBetrieb, 1994, 37.6 MW gross (Bruttoleistung), 37.0 MW net"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list, data date 26 June 2026, shows unit GT1 at 37.6 MW gross and 37.0 MW net. GEM has 35.0 MW, which no document supports. The gross figure is the closer match to nameplate, and the net figure equals the Beyond Fossil Fuels value of 37."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Status Detail"
+   ],
+   "notes": "Register capacity is higher than GEM's 35.0 MW."
+  },
+  {
+   "gem_unit_id": "G100000400205",
+   "unit_name": "GT3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register row: InfraLeuna GmbH, GT3, InBetrieb, commissioned 1994, 37.6 MW gross, 37.0 MW net"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list, data date 26 June 2026, shows this unit as in operation (InBetrieb). This matches GEM's current status.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1994,
+       "period": "",
+       "period_note": "The register gives the year only.",
+       "sources": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+       ],
+       "note": "commissioning year 1994 per the power plant list"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "37.0",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register row: InfraLeuna GmbH, GT3, InBetrieb, 1994, 37.6 MW gross, 37.0 MW net"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list, data date 26 June 2026, shows unit GT3 at 37.0 MW net and 37.6 MW gross. GEM's 37.0 MW matches the net figure, so it is left as is and the register is added as a source."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Status Detail"
+   ],
+   "notes": ""
+  },
+  {
+   "gem_unit_id": "G100000400206",
+   "unit_name": "GT4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register row: InfraLeuna GmbH, GT4, InBetrieb, commissioned 1998, 39.0 MW gross, 38.4 MW net"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list, data date 26 June 2026, shows this unit as in operation (InBetrieb). This matches GEM's current status.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1998,
+       "period": "",
+       "period_note": "The register gives the year only.",
+       "sources": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+       ],
+       "note": "commissioning year 1998 per the power plant list"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "39.0",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register row: InfraLeuna GmbH, GT4, InBetrieb, 1998, 39.0 MW gross, 38.4 MW net"
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list, data date 26 June 2026, shows unit GT4 at 39.0 MW gross and 38.4 MW net. GEM's 39.0 MW matches the gross figure."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Status Detail"
+   ],
+   "notes": ""
+  },
+  {
+   "gem_unit_id": "G100000411146",
+   "unit_name": "GuD2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "117.0",
+     "refs": [
+      "https://www.kraftanlagen.com/en/major-investment-in-power-generation-at-the-leuna-chemical-complex/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.kraftanlagen.com/en/major-investment-in-power-generation-at-the-leuna-chemical-complex/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Press release of 1 July 2020 lists technical data of the new combined-cycle plant: electrical net total power up to 117 MW."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Kraftanlagen M\u00fcnchen press release of 1 July 2020 gives the electrical net total power of the GuD2 combined cycle plant as up to 117 MW. GEM's 117 MW stays. The register row of 55.4 MW net is only the new gas turbine GT5 (2022)."
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.kraftanlagen.com/en/major-investment-in-power-generation-at-the-leuna-chemical-complex/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.kraftanlagen.com/en/major-investment-in-power-generation-at-the-leuna-chemical-complex/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Press release describes a gas and steam turbine combined-cycle power plant."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same press release describes GuD2 as a gas and steam turbine combined-cycle plant with heat recovery steam generator. GEM's combined cycle stays; the Beyond Fossil Fuels value of gas turbine covers only part of the block."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.mz.de/lokal/merseburg/chemiestandort-leuna-weiht-neues-gaskraftwerk-ein-3618330"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.mz.de/lokal/merseburg/chemiestandort-leuna-weiht-neues-gaskraftwerk-ein-3618330",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": ""
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Mitteldeutsche Zeitung article from May 2023 reports that Leuna inaugurated the new gas power plant, a 145 million euro investment. The regulator's list also shows the new gas turbine and steam turbine as in operation since 2022. This matches GEM's operating status.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2023,
+       "period": "May",
+       "sources": [
+        "https://www.mz.de/lokal/merseburg/chemiestandort-leuna-weiht-neues-gaskraftwerk-ein-3618330"
+       ],
+       "note": "The newspaper reported the inauguration of the new plant in May 2023."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "GEM's 117 MW covers the whole GuD2 block, so the single turbine figure in the other database is not comparable. No StromVKG award or bid was found for Leuna."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412866",
+   "concern_type": "identity",
+   "question": "Is unit CC a separate unit from the register's GT2, DT1, DT3 and EKT rows?",
+   "finding": "GEM unit CC is a 37.0 MW steam turbine started in 2000. The regulator's list for 26 June 2026 shows Leuna GT2 as a 37.0 MW gas turbine from 1994 and steam turbines of 8.7, 23.9 and 14.0 MW, with no 37.0 MW steam turbine.",
+   "recommendation": "Check whether CC is really the GT2 gas turbine, and if so rename it and correct the technology to gas turbine. Leave as is if no better match is found.",
+   "note": "The old Bundesnetzagentur address in the database sources no longer opens. The current Excel file is https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000411146",
+   "concern_type": "Capacity (MW)",
+   "question": "Should GT3 and GT4 capacities use the same basis, gross or net?",
+   "finding": "GT3 is 37.0 MW in GEM, which is the net figure (37.6 gross). GT4 is 39.0 MW, which is the gross figure (38.4 net).",
+   "recommendation": "Use gross figures for all units to follow nameplate, which makes GT3 37.6 MW. Leave GT4 as is.",
+   "note": "Source is the regulator's list dated 26 June 2026 at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Excel downloaded and read; rows for InfraLeuna GmbH units GT1, GT3, GT4, GT5, GT2."
+  },
+  {
+   "url": "https://www.kraftanlagen.com/en/major-investment-in-power-generation-at-the-leuna-chemical-complex/",
+   "used_for": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Press release of 1 July 2020."
+  },
+  {
+   "url": "https://www.mz.de/lokal/merseburg/chemiestandort-leuna-weiht-neues-gaskraftwerk-ein-3618330",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Inauguration article, May 2023."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/kraftwerksliste-node.html",
+   "used_for": [],
+   "outcome": "dead",
+   "note": "Old address in the database, replaced by the Excel file address. Not deleted."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-78-1",
+   "field": "Capacity (MW)",
+   "verdict": "other_right",
+   "reason": "The regulator's list shows GT1 at 37.0 MW net, so 37 is right and GEM's 35.0 is not supported."
+  },
+  {
+   "record": "DE-78-2",
+   "field": "Capacity (MW)",
+   "verdict": "wrong_match",
+   "reason": "The 38.4 MW figure is the net rating of GT4 in the regulator's list, while GT3 is 37.0 MW net."
+  },
+  {
+   "record": "DE-78-4",
+   "field": "Capacity (MW)",
+   "verdict": "gem_right",
+   "reason": "The 55.4 MW figure is only the new gas turbine, while the owner's press release gives up to 117 MW for the whole GuD2 block."
+  },
+  {
+   "record": "DE-78-4",
+   "field": "Turbine/Engine Technology",
+   "verdict": "gem_right",
+   "reason": "GuD2 is a gas and steam turbine combined cycle plant, and the other database describes only its gas turbine."
+  }
+ ]
+}

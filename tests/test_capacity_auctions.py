@@ -148,3 +148,12 @@ def test_the_real_registry_parses():
         assert e["award_status"]["confirmed"] == (e["award_status"]["minimum_status"] is not None), name
         for r in e.get("rounds") or []:
             assert r["id"] and r["name"], name
+
+
+def test_unsourceable_values_get_no_source_task():
+    import build_state_brief as bsb
+    r = {"Backup Power": "no", "Backup Power Data Source": "", "Owner(s)": "Acme [100%]",
+         "Owners Data Source": "", "Equipment Manufacturer/Model": "not found",
+         "Equipment Manufacturer/Model Data Source": ""}
+    got = [h for h, _ in bsb.empty_source_values(r)]
+    assert "Backup Power" not in got and "Equipment Manufacturer/Model" not in got and "Owner(s)" in got

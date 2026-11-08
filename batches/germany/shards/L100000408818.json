@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "plant_id": "L100000408818",
+  "plant_name": "Maxau Mill power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-07T14:50:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412852",
+   "unit_name": "7, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Fuel",
+    "Retired year",
+    "Status Detail",
+    "Conversion/replacement?",
+    "Notes",
+    "Unit name"
+   ],
+   "notes": "I found no document that says unit 7 is retired, and the power plant list shows a Turbine 7 still in operation. So no retired year, conversion value or rename is reported. The results list of the first long-duration capacity tender, published on 3 November 2026 at https://www.bundesnetzagentur.de/1111198, does not name this plant or its owner, so no award is reported."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412852",
+   "concern_type": "Status",
+   "question": "Do the sources support retiring unit 7 and deleting ST4 and ST5 at Maxau?",
+   "finding": "The Bundesnetzagentur power plant list at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile shows the Maxauer Papierfabrik GmbH Turbine 7 (1968, 18 MW net), Turbine 4 (2010, 19 MW net) and Turbine 5 (2020, 54 MW net) all in operation. The mill's 2024 public report (https://maxauer-papierfabrik.com/wp-content/uploads/2025/04/2024-Unterrichtung-der-Oeffentlichkeit.pdf) covers boiler 4 only, with fuels of 68.4 percent biomass, 13.6 percent substitute fuels, 10 percent hard coal, 7.4 percent fibre sludge and 0.6 percent natural gas.",
+   "recommendation": "Do not retire unit 7 yet. Ask the mill for the status of Turbine 7 and the other boilers, then decide on ST4 and ST5, which look like real steam turbines that are also in the register.",
+   "note": "The mill's own pages did not state when unit 7 stopped or what it replaced. Heavy fuel oil and natural gas, GEM's fuel for this unit, do not appear in the 2024 report, so the fuel may be wrong. The register lists the turbines as steam turbines with heat output. Whether they belong in the oil and gas tracker or in the coal or bioenergy tracker is for the project manager.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://maxauer-papierfabrik.com/wp-content/uploads/2025/04/2024-Unterrichtung-der-Oeffentlichkeit.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000412852",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Maxau unit 7 reach the retired - converted step?",
+   "finding": "Not found. The register at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile does not show unit 7 as retired, and no mill document I read gives a date.",
+   "recommendation": "Leave the step undated until the mill confirms a date.",
+   "note": "Searched the register and the mill's 2024 public report.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000412852",
+   "concern_type": "conversion-link",
+   "question": "Which earlier unit did Maxau unit 7 replace or convert from?",
+   "finding": "No document I found names an earlier unit. The mill's 2024 report only covers boiler 4.",
+   "recommendation": "Leave the conversion fields blank until the mill or a permit names the earlier unit.",
+   "note": "The Stora Enso 2018 release at https://www.chemie.de/news/1156547/stora-enso-staerkt-gruene-energieerzeugung-im-werk-maxau.html mentions a new steam turbine but not this unit.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000412852",
+   "concern_type": "source",
+   "question": "Can the dead Bundesnetzagentur links on Maxau unit 7 be backed by the register file?",
+   "finding": "The register file shows Turbine 7, 1968, steam turbine with heat output, but status in operation, not retired.",
+   "recommendation": "Add the register file link to the Turbine technology, CHP and Start year boxes only. Do not use it for status.",
+   "note": "The Fuel and Owner links at emas.de and the SEC filing were not rechecked.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://maxauer-papierfabrik.com/wp-content/uploads/2025/04/2024-Unterrichtung-der-Oeffentlichkeit.pdf",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Mill report for boiler 4 in 2024."
+  },
+  {
+   "url": "https://www.chemie.de/news/1156547/stora-enso-staerkt-gruene-energieerzeugung-im-werk-maxau.html",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Mentions the 2018 turbine investment; no unit 7 detail."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/1111198",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "Award list read; this plant is not on it."
+  }
+ ]
+}

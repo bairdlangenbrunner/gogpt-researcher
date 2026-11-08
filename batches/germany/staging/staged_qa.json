@@ -1,0 +1,785 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "Germany",
+      "state": "",
+      "postal": "",
+      "kind": "country",
+      "slug": "germany",
+      "quarter": "q4-2026",
+      "csv": "/Users/dan-gem/Documents/gas-plant-tracker/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-11-07T16:46:59-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 36
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100000412873",
+      "concern_type": "duplicate",
+      "question": "Are the four Jänschwalde awards the 900 MW CC1 unit or four new conversion units?",
+      "finding": "The tender list shows four awards to Lausitz Energie Kraftwerke AG in Brandenburg, and a trade magazine says LEAG confirmed these are fuel switches of existing units, not new build. GEM has one 900 MW new build unit listed as a replacement of the four lignite units.",
+      "recommendation": "Ask the project manager to add four gas conversion units, each linked to one lignite unit, once LEAG states their capacity. Keep CC1 until LEAG confirms the 900 MW plan is dropped.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+          "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/",
+          "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+        ]
+      },
+      "gem_plant_id": "L100000101894",
+      "plant_name": "Janschwalde power station",
+      "country": "Germany",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "The official list gives only derated award megawatts and the state, so the site comes from press reports. Capacity, turbine and start year were not found in any readable document.",
+      "record_id": "L100000101894:G100000412873:qa-duplicate-1"
+    },
+    {
+      "gem_unit_id": "G100000412873",
+      "concern_type": "validation",
+      "question": "When did unit CC1 reach pre-construction?",
+      "finding": "I did not find a document that dates the pre-construction step. The only dated item is the November 2026 award.",
+      "recommendation": "Answer: not found. Use November 2026 from the award list if a date is needed.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000101894",
+      "plant_name": "Janschwalde power station",
+      "country": "Germany",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "I looked at the tender results, two trade press articles and the permit register harvest, which holds only an auxiliary boiler permit.",
+      "record_id": "L100000101894:G100000412873:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000412862",
+      "concern_type": "Owner(s)",
+      "question": "Who owns the Lippendorf coal units now that EnBW has sold its half?",
+      "finding": "EnBW sold all its shares in the joint plant to EP Energy Transition, effective 31 December 2025. EP Energy Transition already held the other half through Lausitz Energie Kraftwerke AG.",
+      "recommendation": "Change the coal unit owner to the entity for Lausitz Energie Kraftwerke AG [50%] and EP Energy Transition [50%], after the entity check is run. Leave the new gas unit with Lausitz Energie Kraftwerke AG.",
+      "refs": {
+        "links": [
+          "https://www.enbw.com/investoren/news-und-publikationen/enbw-verkauft-ihre-anteile-am-kraftwerklippendorf.html"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Lausitz Energie Kraftwerke AG [50%]; EP Energy Transition [50%]"
+      },
+      "gem_plant_id": "L100000101983",
+      "plant_name": "Lippendorf power station",
+      "country": "Germany",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "The entity check for EP Energy Transition did not run against the database from this session, so I did not stage the name. The coal unit owner is the subject of the two open comments. The note about Vattenfall was not re-checked.",
+      "record_id": "L100000101983:G100000412862:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100000412862",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Lippendorf CC1 capacity change from 875 MW to 850 MW?",
+      "finding": "A trade magazine table lists the LEAG Lippendorf plan as up to 850 MW. GEM shows 875 MW from a source that is gone.",
+      "recommendation": "Leave 875 MW until LEAG or a permit document gives the figure.",
+      "refs": {
+        "links": [
+          "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "850"
+      },
+      "gem_plant_id": "L100000101983",
+      "plant_name": "Lippendorf power station",
+      "country": "Germany",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "The 850 MW figure is a ceiling from press, not from the owner.",
+      "record_id": "L100000101983:G100000412862:qa-capacity-mw-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100000412862",
+      "concern_type": "validation",
+      "question": "When did unit CC1 reach pre-construction?",
+      "finding": "I found no document that dates the pre-construction step.",
+      "recommendation": "Answer: not found. Ask the project manager whether the note from the November 2025 ownership announcement was the basis.",
+      "refs": {
+        "links": [
+          "https://www.enbw.com/investoren/news-und-publikationen/enbw-verkauft-ihre-anteile-am-kraftwerklippendorf.html"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000101983",
+      "plant_name": "Lippendorf power station",
+      "country": "Germany",
+      "unit_name": "CC1, timepoint 1",
+      "fields": {},
+      "researcher_notes": "The permit register search for Lippendorf found no power plant procedure.",
+      "record_id": "L100000101983:G100000412862:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100001096229",
+      "concern_type": "identity",
+      "question": "Does CC1-12 belong under Stadtwerke Karlsruhe West power station instead of RDK?",
+      "finding": "The award and the permit describe twelve gas engines at the Heizkraftwerk West site, owned by Stadtwerke Karlsruhe GmbH. GEM has the unit under RDK as a 50 MW combined cycle.",
+      "recommendation": "Move the unit to Stadtwerke Karlsruhe West power station (L100000400280) and set technology to internal combustion with 12 engines.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+          "https://www.uvp-verbund.de/trefferanzeige?docuuid=bc5c24de-953d-440e-9689-a876f5b07f03",
+          "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+        ]
+      },
+      "proposed_value": {
+        "Turbine/Engine Technology": "internal combustion"
+      },
+      "gem_plant_id": "L100000101880",
+      "plant_name": "RDK (Karlsruhe) power station",
+      "country": "Germany",
+      "unit_name": "CC1-12",
+      "fields": {},
+      "researcher_notes": "The register page names Honsellstrasse 35 and the twelve units. The award list shows 53 MW derated, so no capacity was staged. This also stands as a technology question on a combined cycle label.",
+      "record_id": "L100000101880:G100001096229:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100001096229",
+      "concern_type": "validation",
+      "question": "When did CC1-12 reach pre-construction?",
+      "finding": "The permit application documents were on display from 16 March 2026 to 17 April 2026.",
+      "recommendation": "Answer: March 2026, from the permit register entry.",
+      "refs": {
+        "links": [
+          "https://www.uvp-verbund.de/trefferanzeige?docuuid=bc5c24de-953d-440e-9689-a876f5b07f03"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000101880",
+      "plant_name": "RDK (Karlsruhe) power station",
+      "country": "Germany",
+      "unit_name": "CC1-12",
+      "fields": {},
+      "researcher_notes": "No earlier document was found.",
+      "record_id": "L100000101880:G100001096229:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001071684",
+      "concern_type": "validation",
+      "question": "When did RDK 9 reach announced?",
+      "finding": "EnBW's page cites the Karlsruhe city council decision of 29 April 2025 backing the project.",
+      "recommendation": "Answer: April 2025 is the earliest dated step I found.",
+      "refs": {
+        "links": [
+          "https://www.enbw.com/unternehmen/themen/kohleausstieg/rheinhafen-dampfkraftwerk-karlsruhe/"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000101880",
+      "plant_name": "RDK (Karlsruhe) power station",
+      "country": "Germany",
+      "unit_name": "RDK 9",
+      "fields": {},
+      "researcher_notes": "EnBW may have announced it earlier, which I did not search.",
+      "record_id": "L100000101880:G100001071684:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000400240",
+      "concern_type": "Capacity (MW)",
+      "question": "Is RDK 4S 353 MW rather than 363 MW?",
+      "finding": "EnBW's press release calls the plant a 353 MW combined cycle unit planned for closure at the earliest legal date. GEM shows 363 MW.",
+      "recommendation": "Check the nameplate in the Marktstammdatenregister, then change to 353 if it agrees.",
+      "refs": {
+        "links": [
+          "https://www.enbw.com/presse/enbw-plant-ausserbetriebnahme-von-gas-und-dampfturbinen-anlage-rdk.html",
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Systemrelevante_KW/artikel.html"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "353"
+      },
+      "gem_plant_id": "L100000101880",
+      "plant_name": "RDK (Karlsruhe) power station",
+      "country": "Germany",
+      "unit_name": "RDK 4S",
+      "fields": {},
+      "researcher_notes": "EnBW's figure may be net output. The release is undated in the text I read.",
+      "record_id": "L100000101880:G100000400240:qa-capacity-mw-4"
+    },
+    {
+      "gem_unit_id": "G100001071724",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Voerde unit 1 first reach the announced step?",
+      "finding": "The earliest dated public report I found is RWE's press release of 27 October 2025 that says an 850 MW hydrogen-ready plant could be built at Voerde. I did not find an earlier document.",
+      "recommendation": "Date the announced step to October 2025 using the RWE press release of 27 October 2025.",
+      "refs": {
+        "links": [
+          "https://www.rwe.com/en/press/rwe-generation/2025-10-27-rwe-plans-hydrogen-compatible-gas-fired-power-station-in-voerde/"
+        ]
+      },
+      "gem_plant_id": "L100000101962",
+      "plant_name": "Voerde power station",
+      "country": "Germany",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "This is an optional item under the manual because the plant has coal units. Source: https://www.rwe.com/en/press/rwe-generation/2025-10-27-rwe-plans-hydrogen-compatible-gas-fired-power-station-in-voerde/",
+      "record_id": "L100000101962:G100001071724:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001096227",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Zolling unit CC first reach the announced step?",
+      "finding": "Onyx's letter of intent with the Bavarian minister was reported on 7 and 12 May 2026. I did not find an earlier document.",
+      "recommendation": "Date the announced step to May 2026 using the Enerdata article at https://www.enerdata.net/publications/daily-energy-news/onyx-power-signs-deal-800-mw-hydrogen-ready-ccgt-project-germany.html.",
+      "refs": {
+        "links": [
+          "https://www.enerdata.net/publications/daily-energy-news/onyx-power-signs-deal-800-mw-hydrogen-ready-ccgt-project-germany.html"
+        ]
+      },
+      "gem_plant_id": "L100001062423",
+      "plant_name": "Zolling power plant",
+      "country": "Germany",
+      "unit_name": "CC",
+      "fields": {},
+      "researcher_notes": "Earlier reports may exist that I did not find.",
+      "record_id": "L100001062423:G100001096227:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001071694",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Zolling unit 1 first reach the pre-construction step?",
+      "finding": "I did not find a document that dates this step. The 42 MW unit is not described in the sources I read.",
+      "recommendation": "Ask the previous researcher or check the Marktstammdatenregister entry 5082416 for the registration date.",
+      "refs": {},
+      "gem_plant_id": "L100001062423",
+      "plant_name": "Zolling power plant",
+      "country": "Germany",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Not found. I looked at trade press and the award list only.",
+      "record_id": "L100001062423:G100001071694:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000400110",
+      "concern_type": "Start year",
+      "question": "Is the start year of Obernburg unit 1 1995, 1996 or 1956?",
+      "finding": "The Beyond Fossil Fuels database says 1956. A search result from the Umweltbundesamt plant list gives 1996 and a 1990s technical paper at https://www.osti.gov/etdeweb/biblio/640738 describes building a gas turbine at Obernburg. I could not open a document that states the date.",
+      "recommendation": "Leave 1995 as it is until the Bundesnetzagentur plant list or the owner gives the commissioning date.",
+      "refs": {},
+      "gem_plant_id": "L100000400110",
+      "plant_name": "Akzo Obernburg power station",
+      "country": "Germany",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The osti.gov page failed in the verifier. A saved copy exists at https://web.archive.org/web/20250314032145/https://www.osti.gov/etdeweb/biblio/640738.",
+      "record_id": "L100000400110:G100000400110:qa-start-year-1"
+    },
+    {
+      "gem_unit_id": "G100000400178",
+      "concern_type": "scope",
+      "question": "Is the CC unit the Trotha plant, which sits 6 km north of this plant's point?",
+      "finding": "The Bundesnetzagentur list (June 2026) shows a Trotha gas turbine of 56.2 MW gross with a steam turbine, commissioned 1994, run by Heizkraftwerk Halle-Trotha GmbH. The EVH environmental statement (https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf) places it at Brachwitzer Straße 23, about 51.5232, 11.9433, not at Dieselstraße.",
+      "recommendation": "Check whether unit CC belongs to a separate Trotha plant. If so, move it to its own plant record at Brachwitzer Straße 23 with owner Heizkraftwerk Halle-Trotha GmbH.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+          "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+          "https://www.energie-chronik.de/940206.htm"
+        ]
+      },
+      "gem_plant_id": "L100000400176",
+      "plant_name": "Halle Trotha power station",
+      "country": "Germany",
+      "unit_name": "CC",
+      "fields": {},
+      "researcher_notes": "The register is https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile. An old Energie-Chronik report (https://www.energie-chronik.de/940206.htm) confirms the combined cycle plant at Halle-Trotha started on 7 February 1994. I did not change location, owner or start year on this unit until the structure is decided.",
+      "record_id": "L100000400176:G100000400178:qa-scope-1"
+    },
+    {
+      "gem_unit_id": "G100000400178",
+      "concern_type": "Start year",
+      "question": "Should the CC unit's start year be 1994 instead of 2013?",
+      "finding": "The register and an Energie-Chronik report from February 1994 (https://www.energie-chronik.de/940206.htm) both give 1994 for the Trotha combined cycle plant. The EVH statement says the gas turbine was replaced in 2012 and again in 2020 and 2021.",
+      "recommendation": "Change the start year to 1994 if the unit is the original Trotha plant, and describe the 2012 turbine exchange in Status Detail. Leave 2013 only if GEM deliberately treats the exchange as a new unit.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+          "https://www.energie-chronik.de/940206.htm"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "1994"
+      },
+      "gem_plant_id": "L100000400176",
+      "plant_name": "Halle Trotha power station",
+      "country": "Germany",
+      "unit_name": "CC",
+      "fields": {},
+      "researcher_notes": "The Beyond Fossil Fuels database also shows 1994. The earlier 2013 source link was a brochure that could not be opened.",
+      "record_id": "L100000400176:G100000400178:qa-start-year-2"
+    },
+    {
+      "gem_unit_id": "G100000400176",
+      "concern_type": "Start year",
+      "question": "Should the Start year of units A and B stay at 2005?",
+      "finding": "The register shows both blocks with 2020, but the EVH statement (https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf) says the existing blocks A and B had their gas turbines replaced in a 2020 and 2021 upgrade. So 2020 is the date of the upgrade, not of the first start.",
+      "recommendation": "Leave 2005 unless the original start of the Dieselstraße combined cycle blocks is found to be different.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+          "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000400176",
+      "plant_name": "Halle Trotha power station",
+      "country": "Germany",
+      "unit_name": "A & B",
+      "fields": {},
+      "researcher_notes": "I did not find a document for the original commissioning year within the research budget.",
+      "record_id": "L100000400176:G100000400176:qa-start-year-3"
+    },
+    {
+      "gem_unit_id": "G100000400176",
+      "concern_type": "validation",
+      "question": "Which older unit did units A and B replace?",
+      "finding": "The database link points to a unit that does not exist. The EVH statement says the Dieselstraße site began in 1972 and that the blocks were modernised, but names no older unit.",
+      "recommendation": "Ask the project manager whether an older Dieselstraße unit exists in the tracker. If none, clear the replacement flag.",
+      "refs": {
+        "links": [
+          "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000400176",
+      "plant_name": "Halle Trotha power station",
+      "country": "Germany",
+      "unit_name": "A & B",
+      "fields": {},
+      "researcher_notes": "No document found naming a replaced unit. Searched the EVH environmental statement and the register.",
+      "record_id": "L100000400176:G100000400176:qa-validation-4"
+    },
+    {
+      "gem_unit_id": "G100000400177",
+      "concern_type": "validation",
+      "question": "Which older unit did unit C replace?",
+      "finding": "The database link points to a unit that does not exist. The EVH statement describes Block C as a newly added fast-start block, which suggests it replaced nothing.",
+      "recommendation": "Clear the replacement flag on unit C unless an older unit is identified.",
+      "refs": {
+        "links": [
+          "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000400176",
+      "plant_name": "Halle Trotha power station",
+      "country": "Germany",
+      "unit_name": "C",
+      "fields": {},
+      "researcher_notes": "The old evh.de page for the Trotha energy park no longer opens and no saved copy shows the value.",
+      "record_id": "L100000400176:G100000400177:qa-validation-5"
+    },
+    {
+      "gem_unit_id": "G100000400178",
+      "concern_type": "validation",
+      "question": "Which older unit did unit CC replace?",
+      "finding": "The database link points to a unit that does not exist. The 1994 Trotha plant replaced an old lignite plant from 1924, according to the EVH statement and Energie-Chronik.",
+      "recommendation": "Add the old lignite plant only if GEM tracks it. Otherwise clear the replacement flag.",
+      "refs": {
+        "links": [
+          "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+          "https://www.energie-chronik.de/940206.htm"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000400176",
+      "plant_name": "Halle Trotha power station",
+      "country": "Germany",
+      "unit_name": "CC",
+      "fields": {},
+      "researcher_notes": "No GEM unit ID for the old lignite plant was found.",
+      "record_id": "L100000400176:G100000400178:qa-validation-6"
+    },
+    {
+      "gem_unit_id": "G100000409755",
+      "concern_type": "Retired year",
+      "question": "Is the retired year of Irsching 3 2023 or 2024?",
+      "finding": "Uniper's plant page says final closure took effect on 31 December 2023. The Bundesnetzagentur power plant list gives 2024 as the closure year.",
+      "recommendation": "Use 2023, because the owner gives an exact date. Add the retired year only once the status is changed to retired.",
+      "refs": {
+        "links": [
+          "https://www.uniper.energy/de/deutschland/kraftwerke-deutschland/irsching",
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "proposed_value": {
+        "Retired year": "2023"
+      },
+      "gem_plant_id": "L100000400188",
+      "plant_name": "Irsching power station",
+      "country": "Germany",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "Uniper page: https://www.uniper.energy/de/deutschland/kraftwerke-deutschland/irsching. Bundesnetzagentur list: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile.",
+      "record_id": "L100000400188:G100000409755:qa-retired-year-1"
+    },
+    {
+      "gem_unit_id": "G100000409755",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Irsching 3 reach the mothballed step?",
+      "finding": "Uniper's plant page says the block was held in grid reserve from 2012 because of the grid situation in southern Germany, and was finally closed on 31 December 2023. No document gives a month for the start of the reserve.",
+      "recommendation": "Date the mothballed step to 2012, with no month. Since the unit is now retired, consider whether the step is needed at all, as GEM tracks mothballing from 2020 only.",
+      "refs": {
+        "links": [
+          "https://www.uniper.energy/de/deutschland/kraftwerke-deutschland/irsching",
+          "https://www.uniper.energy/news/de/unipers-kraftwerk-irsching-3-kehrt-im-naechsten-jahr-voruebergehend-zurueck-in-den-markt"
+        ]
+      },
+      "gem_plant_id": "L100000400188",
+      "plant_name": "Irsching power station",
+      "country": "Germany",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "Source: https://www.uniper.energy/de/deutschland/kraftwerke-deutschland/irsching. A Uniper news item at https://www.uniper.energy/news/de/unipers-kraftwerk-irsching-3-kehrt-im-naechsten-jahr-voruebergehend-zurueck-in-den-markt describes the planned temporary return to the market in 2023 before closure.",
+      "record_id": "L100000400188:G100000409755:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000406320",
+      "concern_type": "CHP",
+      "question": "Should CHP for Irsching 6 be no instead of yes?",
+      "finding": "The Bundesnetzagentur power plant list shows no heat extraction for Irsching 6 (Waermeauskopplung_KWK reads Nein). GEM has CHP as yes. The unit is a grid stability plant.",
+      "recommendation": "Check the unit's permit documents, then change CHP to no if they confirm no heat is supplied.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "proposed_value": {
+        "CHP": "no"
+      },
+      "gem_plant_id": "L100000400188",
+      "plant_name": "Irsching power station",
+      "country": "Germany",
+      "unit_name": "6",
+      "fields": {},
+      "researcher_notes": "Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile. This was noticed in passing; the unit was not part of the tasks.",
+      "record_id": "L100000400188:G100000406320:qa-chp-3"
+    },
+    {
+      "gem_unit_id": "G100000409755",
+      "concern_type": "other",
+      "question": "Was Irsching in the first StromVKG award list?",
+      "finding": "The Bundesnetzagentur award list of 3 November 2026 names eleven awards. The only Bavarian award is Gaskraftwerk Leipheim 20 GmbH. No Irsching unit or owner appears.",
+      "recommendation": "Leave as is. No auction note is needed for this plant.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+        ]
+      },
+      "gem_plant_id": "L100000400188",
+      "plant_name": "Irsching power station",
+      "country": "Germany",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3.",
+      "record_id": "L100000400188:G100000409755:qa-other-4"
+    },
+    {
+      "gem_unit_id": "G100000412866",
+      "concern_type": "identity",
+      "question": "Is unit CC a separate unit from the register's GT2, DT1, DT3 and EKT rows?",
+      "finding": "GEM unit CC is a 37.0 MW steam turbine started in 2000. The regulator's list for 26 June 2026 shows Leuna GT2 as a 37.0 MW gas turbine from 1994 and steam turbines of 8.7, 23.9 and 14.0 MW, with no 37.0 MW steam turbine.",
+      "recommendation": "Check whether CC is really the GT2 gas turbine, and if so rename it and correct the technology to gas turbine. Leave as is if no better match is found.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "gem_plant_id": "L100000400204",
+      "plant_name": "Leuna power station",
+      "country": "Germany",
+      "unit_name": "CC",
+      "fields": {},
+      "researcher_notes": "The old Bundesnetzagentur address in the database sources no longer opens. The current Excel file is https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+      "record_id": "L100000400204:G100000412866:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100000411146",
+      "concern_type": "Capacity (MW)",
+      "question": "Should GT3 and GT4 capacities use the same basis, gross or net?",
+      "finding": "GT3 is 37.0 MW in GEM, which is the net figure (37.6 gross). GT4 is 39.0 MW, which is the gross figure (38.4 net).",
+      "recommendation": "Use gross figures for all units to follow nameplate, which makes GT3 37.6 MW. Leave GT4 as is.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "gem_plant_id": "L100000400204",
+      "plant_name": "Leuna power station",
+      "country": "Germany",
+      "unit_name": "GuD2",
+      "fields": {},
+      "researcher_notes": "Source is the regulator's list dated 26 June 2026 at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+      "record_id": "L100000400204:G100000411146:qa-capacity-mw-2"
+    },
+    {
+      "gem_unit_id": "G100000400259",
+      "concern_type": "source",
+      "question": "Should the dead Bundesnetzagentur and Trebbin links get replacement sources?",
+      "finding": "The old Bundesnetzagentur landing page and the Trebbin town notice no longer open. A saved copy of the Trebbin notice shows the reserve status. The regulator's June 2026 Excel list shows status, fuel, capacity and start year for all five units.",
+      "recommendation": "Add the Excel list link and the saved Trebbin copy as new sources for the Status and Start Year boxes, and keep the old links.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+          "https://web.archive.org/web/20251008192917/https://www.stadt-trebbin.de/index.php/rathaus/bekanntmachungen/879-leag-gasturbinen-in-thyrow-werden-teil-der-kapazitaetsreserve"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000400259",
+      "plant_name": "Thyrow power station",
+      "country": "Germany",
+      "unit_name": "GT A",
+      "fields": {},
+      "researcher_notes": "The Excel list gives net 37.104 MW and gross 37.6 MW per unit for GT A to GT D and net 38.34 MW and gross 38.8 MW for GT E. GEM shows 38.0 MW and 39.0 MW. I did not change capacity because it was not in the fields to report on.",
+      "record_id": "L100000400259:G100000400259:qa-source-1"
+    },
+    {
+      "gem_unit_id": "G100001027808",
+      "concern_type": "Turbine/Engine Technology",
+      "question": "Should Ulm unit ST1 be an internal combustion engine set, not a steam turbine?",
+      "finding": "The Bundesnetzagentur power plant list shows BHKW1 (SEE936668903264) as a Verbrennungsmotor, which is an internal combustion engine. Jenbacher reports two J920 FleXtra gas engines at Fernwärme Ulm.",
+      "recommendation": "Change the technology to internal combustion, rename the unit BHKW1 and fill Number Of Engines as 2, after checking the capacity per engine in the permit.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+          "https://jenbacher.com/en/case-studies/fernwaerme-ulm-gmbh-fug"
+        ]
+      },
+      "proposed_value": {
+        "Turbine/Engine Technology": "internal combustion"
+      },
+      "gem_plant_id": "L100001023454",
+      "plant_name": "Ulm power station",
+      "country": "Germany",
+      "unit_name": "ST1",
+      "fields": {},
+      "researcher_notes": "Sources: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile and https://jenbacher.com/en/case-studies/fernwaerme-ulm-gmbh-fug. The unit name and the steam turbine entry may come from an older source.",
+      "record_id": "L100001023454:G100001027808:qa-turbine-engine-technology-1"
+    },
+    {
+      "gem_unit_id": "G100001027808",
+      "concern_type": "source",
+      "question": "Can the dead Bundesnetzagentur links on Ulm unit ST1 be backed by the register file?",
+      "finding": "The old landing page address no longer opens. The register file at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile loads and shows fuel gas, 20.543 MW net, in operation, commissioned 2022, operator Fernwärme Ulm GmbH.",
+      "recommendation": "Add the register file link beside the old link in the Fuel, Capacity, Status, Start year and Owners data source boxes. Keep the old links.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "gem_plant_id": "L100001023454",
+      "plant_name": "Ulm power station",
+      "country": "Germany",
+      "unit_name": "ST1",
+      "fields": {},
+      "researcher_notes": "The register shows the operator, which is not proof of the owner. It does not give coordinates, so the Location box needs a different document.",
+      "record_id": "L100001023454:G100001027808:qa-source-2"
+    },
+    {
+      "gem_unit_id": "G100000401331",
+      "concern_type": "Owner(s)",
+      "question": "Is the owner of Wolfsburg West Volkswagen AG, not VW Kraftwerk GmbH?",
+      "finding": "The Bundesnetzagentur power plant list at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile names Volkswagen AG as operator of the GuD West 40 and 50 units. The same list names VW Kraftwerk GmbH for the Süd units and others. I found no document that states the owner of the West blocks.",
+      "recommendation": "Leave the owner as is until a document names the holder of the West blocks. Ask the project manager if the VW annual report can be used.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "gem_plant_id": "L100000101923",
+      "plant_name": "Wolfsburg West power station",
+      "country": "Germany",
+      "unit_name": "GuD-West1",
+      "fields": {},
+      "researcher_notes": "An operator in a register is not proof of ownership. A search found a statement that VW Kraftwerk GmbH is a 100 percent Volkswagen AG subsidiary, but the Volkswagen press release page I tried did not show it.",
+      "record_id": "L100000101923:G100000401331:qa-owner-s-1",
+      "checks": [
+        7
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401331",
+      "concern_type": "Start year",
+      "question": "Should the Wolfsburg West start year be 2023, not 2022?",
+      "finding": "The Bundesnetzagentur power plant list gives commissioning year 2023 for both blocks. The 2019 plan said fall 2022 (https://power.mhi.com/regions/emea/news/2019/20190703.html).",
+      "recommendation": "Check the owner's own commissioning report, then change the start year to 2023 for both units if it agrees.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+          "https://power.mhi.com/regions/emea/news/2019/20190703.html"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2023"
+      },
+      "gem_plant_id": "L100000101923",
+      "plant_name": "Wolfsburg West power station",
+      "country": "Germany",
+      "unit_name": "GuD-West1",
+      "fields": {},
+      "researcher_notes": "I did not find a month or an owner statement.",
+      "record_id": "L100000101923:G100000401331:qa-start-year-2"
+    },
+    {
+      "gem_unit_id": "G100000401331",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which unit did Wolfsburg West GuD-West1 and GuD-West2 replace?",
+      "finding": "The Volkswagen press release from 2018 (saved copy at https://web.archive.org/web/20230602221644/https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-2108) says the combined cycle blocks replace the coal-fired boilers at Heizkraftwerk West. I did not find the GEM unit IDs of those coal units.",
+      "recommendation": "Look up the coal units of Wolfsburg West in the GEM coal tracker and link each new block to one of them, or clear the link.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20230602221644/https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-group-realigns-energy-supplies-company-power-stations-to-change-over-from-coal-to-gas-2108"
+        ]
+      },
+      "gem_plant_id": "L100000101923",
+      "plant_name": "Wolfsburg West power station",
+      "country": "Germany",
+      "unit_name": "GuD-West1",
+      "fields": {},
+      "researcher_notes": "Not found in the sources I read. The coal units are probably listed as separate units at this plant.",
+      "record_id": "L100000101923:G100000401331:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000401331",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the Beyond Fossil Fuels capacity of 49.4 MW a different plant's unit?",
+      "finding": "The register lists 49.4 MW net for the gas turbines GT31 and GT32 of the Süd plant, not West. The West blocks have 101 MW gas turbines.",
+      "recommendation": "Keep 144.0 MW for both units and treat the Beyond Fossil Fuels match as wrong.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "gem_plant_id": "L100000101923",
+      "plant_name": "Wolfsburg West power station",
+      "country": "Germany",
+      "unit_name": "GuD-West1",
+      "fields": {},
+      "researcher_notes": "Source: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+      "record_id": "L100000101923:G100000401331:qa-capacity-mw-4"
+    },
+    {
+      "gem_unit_id": "G100000412852",
+      "concern_type": "Status",
+      "question": "Do the sources support retiring unit 7 and deleting ST4 and ST5 at Maxau?",
+      "finding": "The Bundesnetzagentur power plant list at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile shows the Maxauer Papierfabrik GmbH Turbine 7 (1968, 18 MW net), Turbine 4 (2010, 19 MW net) and Turbine 5 (2020, 54 MW net) all in operation. The mill's 2024 public report (https://maxauer-papierfabrik.com/wp-content/uploads/2025/04/2024-Unterrichtung-der-Oeffentlichkeit.pdf) covers boiler 4 only, with fuels of 68.4 percent biomass, 13.6 percent substitute fuels, 10 percent hard coal, 7.4 percent fibre sludge and 0.6 percent natural gas.",
+      "recommendation": "Do not retire unit 7 yet. Ask the mill for the status of Turbine 7 and the other boilers, then decide on ST4 and ST5, which look like real steam turbines that are also in the register.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+          "https://maxauer-papierfabrik.com/wp-content/uploads/2025/04/2024-Unterrichtung-der-Oeffentlichkeit.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000408818",
+      "plant_name": "Maxau Mill power station",
+      "country": "Germany",
+      "unit_name": "7, timepoint 1",
+      "fields": {},
+      "researcher_notes": "The mill's own pages did not state when unit 7 stopped or what it replaced. Heavy fuel oil and natural gas, GEM's fuel for this unit, do not appear in the 2024 report, so the fuel may be wrong. The register lists the turbines as steam turbines with heat output. Whether they belong in the oil and gas tracker or in the coal or bioenergy tracker is for the project manager.",
+      "record_id": "L100000408818:G100000412852:qa-status-1"
+    },
+    {
+      "gem_unit_id": "G100000412852",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Maxau unit 7 reach the retired - converted step?",
+      "finding": "Not found. The register at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile does not show unit 7 as retired, and no mill document I read gives a date.",
+      "recommendation": "Leave the step undated until the mill confirms a date.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "gem_plant_id": "L100000408818",
+      "plant_name": "Maxau Mill power station",
+      "country": "Germany",
+      "unit_name": "7, timepoint 1",
+      "fields": {},
+      "researcher_notes": "Searched the register and the mill's 2024 public report.",
+      "record_id": "L100000408818:G100000412852:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000412852",
+      "concern_type": "conversion-link",
+      "question": "Which earlier unit did Maxau unit 7 replace or convert from?",
+      "finding": "No document I found names an earlier unit. The mill's 2024 report only covers boiler 4.",
+      "recommendation": "Leave the conversion fields blank until the mill or a permit names the earlier unit.",
+      "refs": {},
+      "gem_plant_id": "L100000408818",
+      "plant_name": "Maxau Mill power station",
+      "country": "Germany",
+      "unit_name": "7, timepoint 1",
+      "fields": {},
+      "researcher_notes": "The Stora Enso 2018 release at https://www.chemie.de/news/1156547/stora-enso-staerkt-gruene-energieerzeugung-im-werk-maxau.html mentions a new steam turbine but not this unit.",
+      "record_id": "L100000408818:G100000412852:qa-conversion-link-3"
+    },
+    {
+      "gem_unit_id": "G100000412852",
+      "concern_type": "source",
+      "question": "Can the dead Bundesnetzagentur links on Maxau unit 7 be backed by the register file?",
+      "finding": "The register file shows Turbine 7, 1968, steam turbine with heat output, but status in operation, not retired.",
+      "recommendation": "Add the register file link to the Turbine technology, CHP and Start year boxes only. Do not use it for status.",
+      "refs": {
+        "links": [
+          "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+        ]
+      },
+      "gem_plant_id": "L100000408818",
+      "plant_name": "Maxau Mill power station",
+      "country": "Germany",
+      "unit_name": "7, timepoint 1",
+      "fields": {},
+      "researcher_notes": "The Fuel and Owner links at emas.de and the SEC filing were not rechecked.",
+      "record_id": "L100000408818:G100000412852:qa-source-4"
+    }
+  ]
+}

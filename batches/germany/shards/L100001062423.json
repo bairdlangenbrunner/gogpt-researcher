@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "plant_id": "L100001062423",
+  "plant_name": "Zolling power plant",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-07T14:50:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001071694",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Start year",
+    "Latest Activity",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "I found nothing on this 42 MW unit beyond what GEM has. The Bundesnetzagentur award list of 3 November 2026 names only one Bavarian winner, Gaskraftwerk Leipheim 20 GmbH, so this plant won nothing."
+  },
+  {
+   "gem_unit_id": "G100001096227",
+   "unit_name": "CC",
+   "findings": {
+    "Status Detail": {
+     "value": "In May 2026 Onyx Power signed a letter of intent with the Bavarian economy minister for the 800 MW hydrogen-ready combined cycle plant at Zolling. Further permits and detailed planning are still open. The Bundesnetzagentur StromVKG award list of 3 November 2026 does not include this project.",
+     "refs": [
+      "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/zolling-soll-reservekapazitaeten-staerken-362517",
+      "https://www.enerdata.net/publications/daily-energy-news/onyx-power-signs-deal-800-mw-hydrogen-ready-ccgt-project-germany.html",
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/zolling-soll-reservekapazitaeten-staerken-362517",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.enerdata.net/publications/daily-energy-news/onyx-power-signs-deal-800-mw-hydrogen-ready-ccgt-project-germany.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Trade press articles of 8 and 12 May 2026 describe the letter of intent and pending permits. The award list names no Zolling project."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "The status stays announced. No start year or turbine was stated in the sources."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001096227",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Zolling unit CC first reach the announced step?",
+   "finding": "Onyx's letter of intent with the Bavarian minister was reported on 7 and 12 May 2026. I did not find an earlier document.",
+   "recommendation": "Date the announced step to May 2026 using the Enerdata article at https://www.enerdata.net/publications/daily-energy-news/onyx-power-signs-deal-800-mw-hydrogen-ready-ccgt-project-germany.html.",
+   "note": "Earlier reports may exist that I did not find.",
+   "refs": [
+    "https://www.enerdata.net/publications/daily-energy-news/onyx-power-signs-deal-800-mw-hydrogen-ready-ccgt-project-germany.html"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001071694",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Zolling unit 1 first reach the pre-construction step?",
+   "finding": "I did not find a document that dates this step. The 42 MW unit is not described in the sources I read.",
+   "recommendation": "Ask the previous researcher or check the Marktstammdatenregister entry 5082416 for the registration date.",
+   "note": "Not found. I looked at trade press and the award list only.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/zolling-soll-reservekapazitaeten-staerken-362517",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Article of 8 May 2026."
+  },
+  {
+   "url": "https://www.enerdata.net/publications/daily-energy-news/onyx-power-signs-deal-800-mw-hydrogen-ready-ccgt-project-germany.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, article of 12 May 2026."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Award list read; no Zolling or Onyx entry."
+  }
+ ]
+}

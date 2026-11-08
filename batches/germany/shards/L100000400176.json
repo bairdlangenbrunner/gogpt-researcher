@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "plant_id": "L100000400176",
+  "plant_name": "Halle Trotha power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-07T16:44:39-05:00",
+  "done": true,
+  "urls_attempted": 9,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400176",
+   "unit_name": "A & B",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "115.6",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register row: Heizkraftwerk Dieselstraße Block A, EVH GmbH, in Betrieb, 57.646 MW gross, 56.845 MW net; Block B, 57.950 MW gross, 57.144 MW net. Sum 115.596 MW gross, 113.989 MW net. Edition dated June 2026."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur power plant list (edition dated June 2026) shows Blocks A and B at the Dieselstraße site at 57.6 and 58.0 MW gross, which sum to 115.6 MW. The net sum is 114.0 MW, which matches the Beyond Fossil Fuels figure. GEM records nameplate, so the gross figure is used."
+    }
+   },
+   "not_found": [
+    "Start year (register gives 2020, the date of the modernised blocks; see question)",
+    "Conversion/replacement link source"
+   ],
+   "notes": "The register confirms two Dieselstraße blocks, A and B, in operation. The register capacity is higher than GEM's 97 MW because the gas turbines were replaced with stronger ones in the 2020 and 2021 upgrade."
+  },
+  {
+   "gem_unit_id": "G100000400177",
+   "unit_name": "C",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Register row: Heizkraftwerk Dieselstraße Block C, EVH GmbH, in Betrieb, 57.322 MW gross, technology GasturbinenmitAbhitzekessel (gas turbine with heat recovery boiler, no steam turbine), commissioned 2020."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur power plant list (June 2026) lists Block C as a gas turbine with a heat recovery boiler and no steam turbine. So the technology is gas turbine, not combined cycle. The 2022 EVH environmental statement describes Block C as a newly added fast-start block."
+    }
+   },
+   "not_found": [
+    "Conversion/replacement link source"
+   ],
+   "notes": "Block C is a gas turbine with a heat recovery boiler in the register, so GEM's combined cycle label looks wrong. Capacity of 57.3 MW gross is within rounding of GEM's 57 MW."
+  },
+  {
+   "gem_unit_id": "G100000400178",
+   "unit_name": "CC",
+   "findings": {},
+   "not_found": [
+    "Start year (see question)",
+    "Conversion/replacement link source"
+   ],
+   "notes": "This unit matches the Trotha plant on Brachwitzer Straße (gas turbine of 56.2 MW gross with a steam turbine, combined cycle, commissioned 1994), not the Dieselstraße site where GEM places the point. See the questions."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "EVH GmbH [100%]",
+   "refs": [
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ],
+   "verifications": [
+    {
+     "url": "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Document states EVH operates the Dieselstraße energy park and that Heizkraftwerk Halle-Trotha GmbH is a 100% EVH subsidiary."
+    },
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true,
+     "note": "Register operator for Blocks A, B and C is EVH GmbH."
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The 2022 EVH environmental statement (EVH GmbH and Heizkraftwerk Halle-Trotha GmbH) and the Bundesnetzagentur list name EVH GmbH as operator of the Dieselstraße blocks. This is consistent with GEM's owner for units A and B and C. The documents imply ownership but do not state it in those words. The register lists the Trotha plant under a different company, Heizkraftwerk Halle-Trotha GmbH, so the owner of the combined cycle unit may differ."
+  },
+  "Latitude": {
+   "value": "51.45910",
+   "refs": [
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+    "https://www.google.com/maps/search/?api=1&query=51.45910,11.99287"
+   ],
+   "verifications": [
+    {
+     "url": "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Document gives the site address Dieselstraße 141, 06130 Halle (Saale). Satellite picture shows stacks, heat storage tanks and turbine halls at the point."
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The 2022 EVH environmental statement gives the Dieselstraße energy park address as Dieselstraße 141, 06130 Halle (Saale). A satellite picture at GEM's point (imagery date unknown) shows power plant buildings, a stack and two heat storage tanks. GEM's point is correct for this site and no change is needed."
+  },
+  "Longitude": {
+   "value": "11.99287",
+   "refs": [
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+    "https://www.google.com/maps/search/?api=1&query=51.45910,11.99287"
+   ],
+   "verifications": [
+    {
+     "url": "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Document gives the site address Dieselstraße 141, 06130 Halle (Saale). Satellite picture shows stacks, heat storage tanks and turbine halls at the point."
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The 2022 EVH environmental statement gives the Dieselstraße energy park address as Dieselstraße 141, 06130 Halle (Saale). A satellite picture at GEM's point (imagery date unknown) shows power plant buildings, a stack and two heat storage tanks. GEM's point is correct for this site and no change is needed."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+    "https://www.google.com/maps/search/?api=1&query=51.45910,11.99287"
+   ],
+   "verifications": [
+    {
+     "url": "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Address Dieselstraße 141 matches the plant footprint in the picture."
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The plant footprint is visible in satellite imagery at GEM's point, so the point is exact for the Dieselstraße site."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000400178",
+   "concern_type": "scope",
+   "question": "Is the CC unit the Trotha plant, which sits 6 km north of this plant's point?",
+   "finding": "The Bundesnetzagentur list (June 2026) shows a Trotha gas turbine of 56.2 MW gross with a steam turbine, commissioned 1994, run by Heizkraftwerk Halle-Trotha GmbH. The EVH environmental statement (https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf) places it at Brachwitzer Straße 23, about 51.5232, 11.9433, not at Dieselstraße.",
+   "recommendation": "Check whether unit CC belongs to a separate Trotha plant. If so, move it to its own plant record at Brachwitzer Straße 23 with owner Heizkraftwerk Halle-Trotha GmbH.",
+   "note": "The register is https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile. An old Energie-Chronik report (https://www.energie-chronik.de/940206.htm) confirms the combined cycle plant at Halle-Trotha started on 7 February 1994. I did not change location, owner or start year on this unit until the structure is decided.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+    "https://www.energie-chronik.de/940206.htm"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400178",
+   "concern_type": "Start year",
+   "question": "Should the CC unit's start year be 1994 instead of 2013?",
+   "finding": "The register and an Energie-Chronik report from February 1994 (https://www.energie-chronik.de/940206.htm) both give 1994 for the Trotha combined cycle plant. The EVH statement says the gas turbine was replaced in 2012 and again in 2020 and 2021.",
+   "recommendation": "Change the start year to 1994 if the unit is the original Trotha plant, and describe the 2012 turbine exchange in Status Detail. Leave 2013 only if GEM deliberately treats the exchange as a new unit.",
+   "note": "The Beyond Fossil Fuels database also shows 1994. The earlier 2013 source link was a brochure that could not be opened.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://www.energie-chronik.de/940206.htm"
+   ],
+   "proposed_value": {
+    "Start year": "1994"
+   }
+  },
+  {
+   "gem_unit_id": "G100000400176",
+   "concern_type": "Start year",
+   "question": "Should the Start year of units A and B stay at 2005?",
+   "finding": "The register shows both blocks with 2020, but the EVH statement (https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf) says the existing blocks A and B had their gas turbines replaced in a 2020 and 2021 upgrade. So 2020 is the date of the upgrade, not of the first start.",
+   "recommendation": "Leave 2005 unless the original start of the Dieselstraße combined cycle blocks is found to be different.",
+   "note": "I did not find a document for the original commissioning year within the research budget.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400176",
+   "concern_type": "validation",
+   "question": "Which older unit did units A and B replace?",
+   "finding": "The database link points to a unit that does not exist. The EVH statement says the Dieselstraße site began in 1972 and that the blocks were modernised, but names no older unit.",
+   "recommendation": "Ask the project manager whether an older Dieselstraße unit exists in the tracker. If none, clear the replacement flag.",
+   "note": "No document found naming a replaced unit. Searched the EVH environmental statement and the register.",
+   "refs": [
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400177",
+   "concern_type": "validation",
+   "question": "Which older unit did unit C replace?",
+   "finding": "The database link points to a unit that does not exist. The EVH statement describes Block C as a newly added fast-start block, which suggests it replaced nothing.",
+   "recommendation": "Clear the replacement flag on unit C unless an older unit is identified.",
+   "note": "The old evh.de page for the Trotha energy park no longer opens and no saved copy shows the value.",
+   "refs": [
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400178",
+   "concern_type": "validation",
+   "question": "Which older unit did unit CC replace?",
+   "finding": "The database link points to a unit that does not exist. The 1994 Trotha plant replaced an old lignite plant from 1924, according to the EVH statement and Energie-Chronik.",
+   "recommendation": "Add the old lignite plant only if GEM tracks it. Otherwise clear the replacement flag.",
+   "note": "No GEM unit ID for the old lignite plant was found.",
+   "refs": [
+    "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+    "https://www.energie-chronik.de/940206.htm"
+   ],
+   "checks": [
+    7
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "EVH GmbH",
+   "role": "owner",
+   "lookup_result": "Name already used in GEM for these units; entity_lookup not run (no new entity named)."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Downloaded the June 2026 edition and read the Halle rows."
+  },
+  {
+   "url": "https://evh.de/sixcms/media.php/86/Umwelterkl%C3%A4rung%20der%20EVH%20GmbH%20und%20Heizkraftwerk%20Halle-Trotha%20GbmH%202022.pdf",
+   "used_for": [
+    "Owner(s)",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "EVH environmental statement 2022."
+  },
+  {
+   "url": "https://www.energie-chronik.de/940206.htm",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Report from February 1994 on the Trotha plant."
+  },
+  {
+   "url": "https://evh.de/gro%C3%9Fkunden/unternehmen/Heizkraftwerke/energiepark/trotha",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "failed",
+   "note": "Existing link no longer opens; not retried through the archive within budget."
+  },
+  {
+   "url": "https://swh.de/16948?12_06_heizkraftwerk_halle-trotha_brosch_re_web_freigegeben(1).pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Existing brochure link returns 404 on swh.de/16948; a web search describes it as a 2012 brochure."
+  },
+  {
+   "url": "https://nachhaltigkeit.evh.de/cms/wp-content/uploads/2024/10/KWT_Zahlen-Daten-Fakten.pdf",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Returned 404."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-54",
+   "field": "location",
+   "verdict": "gem_right",
+   "reason": "GEM's point is on the Dieselstraße plant footprint, while the other database's point is not."
+  },
+  {
+   "record": "DE-54-1",
+   "field": "Capacity (MW)",
+   "verdict": "other_right",
+   "reason": "The register net sum of Blocks A and B is 114.0 MW."
+  },
+  {
+   "record": "DE-54-1",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "reason": "The register gives 2020 for the upgrade but the original start year was not found."
+  },
+  {
+   "record": "DE-54-3",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "reason": "The register lists Block C as a gas turbine with heat recovery boiler and no steam turbine."
+  },
+  {
+   "record": "DE-55-1",
+   "field": "Start year",
+   "verdict": "other_right",
+   "reason": "The register and a 1994 report give 1994 for the Trotha combined cycle plant."
+  },
+  {
+   "record": "DE-55-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "gem_right",
+   "reason": "The register shows a gas turbine with a downstream steam turbine at Trotha, which is combined cycle."
+  }
+ ],
+ "location": {
+  "method": "imagery",
+  "location_route": "The satellite picture at GEM's point shows the plant footprint at the address Dieselstraße 141 given in the EVH environmental statement.",
+  "moved_m": 0,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_germany/maps/L100000400176_1.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

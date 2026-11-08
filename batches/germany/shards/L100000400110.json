@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "plant_id": "L100000400110",
+  "plant_name": "Akzo Obernburg power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-07T14:50:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400110",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Start year",
+    "Status Detail"
+   ],
+   "notes": "The start year could not be settled. A search result from the Umweltbundesamt plant list gives 1996 for commissioning or upgrade, and a 1990s paper describes a new gas turbine built by Kraftwerk Obernburg, so 1956 probably refers to older boiler plant. The Bundesnetzagentur award list shows no award for this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400110",
+   "concern_type": "Start year",
+   "question": "Is the start year of Obernburg unit 1 1995, 1996 or 1956?",
+   "finding": "The Beyond Fossil Fuels database says 1956. A search result from the Umweltbundesamt plant list gives 1996 and a 1990s technical paper at https://www.osti.gov/etdeweb/biblio/640738 describes building a gas turbine at Obernburg. I could not open a document that states the date.",
+   "recommendation": "Leave 1995 as it is until the Bundesnetzagentur plant list or the owner gives the commissioning date.",
+   "note": "The osti.gov page failed in the verifier. A saved copy exists at https://web.archive.org/web/20250314032145/https://www.osti.gov/etdeweb/biblio/640738.",
+   "refs": []
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-43-1",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "reason": "Evidence points to a gas turbine built in the mid 1990s, but no citable document gave the exact year."
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.osti.gov/etdeweb/biblio/640738",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Live page refused every route; Wayback copy exists at web.archive.org/web/20250314032145."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/kraftwerksliste-node.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Not retried this run; a replacement source was not found."
+  }
+ ]
+}

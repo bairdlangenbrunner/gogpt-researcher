@@ -291,7 +291,11 @@ def empty_source_values(r):
         v = ws(r.get(h))
         if not v:
             continue
-        if h in CAPTIVE_FIELDS + ("CHP",) and v.lower() in ("no", "not found", "unknown"):
+        if h in CAPTIVE_FIELDS + ("CHP", "Backup Power") and v.lower() == "no":
+            continue
+        # a "no" on Backup Power is the default nobody publishes, and "not found" or "unknown"
+        # is no claim at all: neither can be sourced (Germany, 2026-11-06: 358 of 457 tasks)
+        if v.lower() in ("not found", "unknown"):
             continue
         src = ref_col_for(h)
         if src not in r or ws(r.get(src)):

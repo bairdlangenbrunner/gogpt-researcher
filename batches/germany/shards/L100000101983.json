@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "plant_id": "L100000101983",
+  "plant_name": "Lippendorf power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-07T14:45:59-07:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412862",
+   "unit_name": "CC1, timepoint 1",
+   "findings": {
+    "Status Detail": {
+     "value": "LEAG bid for a gas plant of up to 850 MW at Lippendorf in the first long-duration capacity tender under the StromVKG law (bid date 8 September 2026). The Bundesnetzagentur published the results on 3 November 2026 and the project won no award. A trade magazine describes it as a new build project that must try again in the second round, expected on 29 December 2026.\n\nhttps://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/",
+     "refs": [
+      "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The ingenieur.de article of November 2026 names the LEAG Lippendorf project, says it won no award and calls it a new build for the second round. The official results list names winners only, so it does not mention Lippendorf."
+    },
+    "Owner(s)": {
+     "value": "Lausitz Energie Kraftwerke AG [100%]",
+     "refs": [
+      "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The article lists the Lippendorf gas project of up to 850 MW under the operator LEAG, which is Lausitz Energie Kraftwerke AG. This keeps the current owner for the new gas unit."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Planned retire"
+   ],
+   "notes": "The project is still alive but won nothing in the first round. The article gives up to 850 MW against 875 MW in GEM. No document I found gives a turbine make, a start year or whether the 2040 retirement plan still holds."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412862",
+   "concern_type": "Owner(s)",
+   "question": "Who owns the Lippendorf coal units now that EnBW has sold its half?",
+   "finding": "EnBW sold all its shares in the joint plant to EP Energy Transition, effective 31 December 2025. EP Energy Transition already held the other half through Lausitz Energie Kraftwerke AG.",
+   "recommendation": "Change the coal unit owner to the entity for Lausitz Energie Kraftwerke AG [50%] and EP Energy Transition [50%], after the entity check is run. Leave the new gas unit with Lausitz Energie Kraftwerke AG.",
+   "note": "The entity check for EP Energy Transition did not run against the database from this session, so I did not stage the name. The coal unit owner is the subject of the two open comments. The note about Vattenfall was not re-checked.",
+   "refs": [
+    "https://www.enbw.com/investoren/news-und-publikationen/enbw-verkauft-ihre-anteile-am-kraftwerklippendorf.html"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Lausitz Energie Kraftwerke AG [50%]; EP Energy Transition [50%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000412862",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Lippendorf CC1 capacity change from 875 MW to 850 MW?",
+   "finding": "A trade magazine table lists the LEAG Lippendorf plan as up to 850 MW. GEM shows 875 MW from a source that is gone.",
+   "recommendation": "Leave 875 MW until LEAG or a permit document gives the figure.",
+   "note": "The 850 MW figure is a ceiling from press, not from the owner.",
+   "refs": [
+    "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "850"
+   }
+  },
+  {
+   "gem_unit_id": "G100000412862",
+   "concern_type": "validation",
+   "question": "When did unit CC1 reach pre-construction?",
+   "finding": "I found no document that dates the pre-construction step.",
+   "recommendation": "Answer: not found. Ask the project manager whether the note from the November 2025 ownership announcement was the basis.",
+   "note": "The permit register search for Lippendorf found no power plant procedure.",
+   "refs": [
+    "https://www.enbw.com/investoren/news-und-publikationen/enbw-verkauft-ihre-anteile-am-kraftwerklippendorf.html"
+   ],
+   "checks": [
+    7
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Lausitz Energie Kraftwerke AG",
+   "role": "owner",
+   "lookup_result": "Existing entity, 27 units in Germany."
+  },
+  {
+   "entity_name": "EP Energy Transition",
+   "role": "owner",
+   "lookup_result": "Local lookup found nothing and the database check did not run (skipped_no_db_engine). Not staged. Run the lookup before using it."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/",
+   "used_for": [
+    "Status Detail",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Names Lippendorf and the no-award result."
+  },
+  {
+   "url": "https://www.enbw.com/investoren/news-und-publikationen/enbw-verkauft-ihre-anteile-am-kraftwerklippendorf.html",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "EnBW investor page on the sale to EP Energy Transition."
+  },
+  {
+   "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "failed",
+   "note": "The verifier did not find the word Lippendorf in the page text."
+  },
+  {
+   "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "failed",
+   "note": "The verifier did not find the word Lippendorf in this zfk article."
+  },
+  {
+   "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Verifier found Lippendorf, but I did not read the passage, so I did not cite it."
+  },
+  {
+   "url": "https://www.mdr.de/nachrichten/deutschland/wirtschaft/braunkohle-kraftwerk-ausstieg-mibrag-leag-enbw-lippendorf-100.html",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing link, not retested here."
+  }
+ ]
+}
