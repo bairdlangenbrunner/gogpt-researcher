@@ -282,6 +282,20 @@ CAPTIVE_FIELDS = ("Captive industry use", "Captive industry type",
                   "Captive non-industry use")
 
 
+# --skip: kinds of task a researcher can leave out of one run. Never a default: the
+# defaults stay the team's rules; the index records what a run skipped.
+SKIP_CHOICES = {
+    "exact-location-source": "no task to source the coordinates of a plant whose location is "
+                             "already exact",
+    "dead-links-outside-development": "the gone-links section only for plants with a unit in "
+                                      "development",
+    "comparison-only-plants": "a comparison task (another database) never brings a plant into "
+                              "the run alone; it rides on plants tasked for something else",
+}
+SKIP = set()
+LOCATION_POINT_FIELDS = ("Latitude", "Longitude", "Location accuracy")
+
+
 def empty_source_values(r):
     """(field, value) pairs where the value is present but its Data Source is empty."""
     out = []
@@ -296,6 +310,9 @@ def empty_source_values(r):
         # a "no" on Backup Power is the default nobody publishes, and "not found" or "unknown"
         # is no claim at all: neither can be sourced (Germany, 2026-11-06: 358 of 457 tasks)
         if v.lower() in ("not found", "unknown"):
+            continue
+        if ("exact-location-source" in SKIP and h in LOCATION_POINT_FIELDS
+                and ws(r.get("Location accuracy")).lower() == "exact"):
             continue
         src = ref_col_for(h)
         if src not in r or ws(r.get(src)):
@@ -1377,6 +1394,9 @@ def main():
                     help="with --data-centers: a narrow catch-up batch that holds only the data "
                          "center sites and the GEM plants they match; the index records "
                          "focus = data_centers and the statewide gates step aside (update mode)")
+    ap.add_argument("--skip", action="append", default=[], choices=sorted(SKIP_CHOICES),
+                    help="leave a kind of task out of this run only (repeatable; recorded in the "
+                         "index): " + "; ".join(f"{k}: {v}" for k, v in sorted(SKIP_CHOICES.items())))
     ap.add_argument("--existing-links", default=None,
                     help="batches/<tag>/existing_links.json from check_existing_links.py: puts a short "
                          "section on each plant's brief listing its Data Source links that are gone "
@@ -1391,6 +1411,7 @@ def main():
     ap.add_argument("--allow-stale-export", action="store_true",
                     help="warn instead of stopping when the export is over a day old")
     a = ap.parse_args()
+    SKIP.update(a.skip)
     extra = {}
     if a.extra_tasks:
         ep = Path(a.extra_tasks)
@@ -1567,7 +1588,16 @@ def main():
                + ext_plant)
         plant_tasks[pid] = own + extra.get("*", [])
         # a gone Data Source link already in the database is work too (its saved copy or replacement)
-        has_task = any(tasks[pid].values()) or bool(own) or bool(gone_links.get(pid))
+        if "dead-links-outside-development" in SKIP and not any(
+                ws(r.get("Status")).lower() in STATUSES_IN_DEVELOPMENT for r in rows):
+            gone_links.pop(pid, None)
+        drives = own
+        if "comparison-only-plants" in SKIP:
+            # an award task still brings its plant in; a comparison difference does not
+            awards = [e for _, e in ext.get(pid, []) if e.get("section") == "Capacity auction"]
+            _, award_plant = validation_tasks([(None, e) for e in awards], rows)
+            drives = [t for t in own if t not in ext_plant] + award_plant
+        has_task = any(tasks[pid].values()) or bool(drives) or bool(gone_links.get(pid))
         if a.mode == "update" and a.scope == "ladder" and not has_task:
             not_tasked.append({"plant_id": pid, "plant_name": rows[0].get(H_PLANT, "").strip(),
                                "unit_ids": [r[H_UNIT] for r in rows]})
@@ -1751,6 +1781,7 @@ def main():
         # comparisons with another database (external_compare.py): the files, read again by
         # external_compare.py --feedback; state_gate gate `external_followup` checks every lead
         "external": ({"files": ext_files, "plant_tasks": n_ext} if a.external else None),
+        "skipped_tasks": sorted(SKIP),
         # capacity auctions: the source state_gate gate `statewide-coverage` wants answered,
         # and the rounds with results out that no batch has read
         "capacity_auctions": ({"country": auction["country"], "source": capacity_auctions.source_entry(auction),

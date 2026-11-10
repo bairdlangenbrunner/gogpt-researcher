@@ -49,7 +49,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import capacity_auctions  # noqa: E402
-from paths import REPO_ROOT, US_POSTAL, gogpt_scoped_csv, scope_tag, work_dir  # noqa: E402
+from paths import REPO_ROOT, US_POSTAL, gem_export_csv, gogpt_scoped_csv, scope_tag, work_dir  # noqa: E402
 from schema_constants import (CAPACITY_THRESHOLD_EU_UK_MW, CAPACITY_THRESHOLD_MW,  # noqa: E402
                               EU_UK_COUNTRIES, OUT_OF_SCOPE_COLUMNS)
 
@@ -72,7 +72,32 @@ MATCH_WORDS = {"shared_id": "matched through the comparison's own lookup table",
                "distance_only": "matched by distance only",
                "none": "no GEM match"}
 VERDICTS = ("other_right", "gem_right", "wrong_match", "not_settled")
-FEEDBACK_COLUMNS = ["action", "other_record_id", "gem_location_id", "gem_unit_id", "field", "reason"]
+FEEDBACK_COLUMNS = ["action", "pattern", "other_record_id", "gem_location_id", "gem_unit_id", "field",
+                    "correct_gem_unit_id", "reason"]
+# `pattern`: a fixed code a plain matching script can turn into a rule. The research agent picks one
+# per point (external_checks); the converter's own set-asides and the lead answers map onto the rest.
+PATTERNS = {
+    "reserve_counted_operating": "GEM counts a unit in a grid, capacity or security reserve as operating; "
+                                 "the other database calls it mothballed or similar",
+    "split_or_combined": "the other database splits a GEM unit into parts or combines several GEM units, "
+                         "so its values are parts or totals",
+    "component_only": "the other database describes one component of a combined cycle block (only the "
+                      "gas turbine, or only the steam turbine)",
+    "gross_vs_net": "the same unit, rated gross in one dataset and net in the other",
+    "gem_confirmed": "a source confirms GEM's value; no general pattern",
+    "wrong_unit": "matched to the wrong GEM unit at the right plant (correct_gem_unit_id names the right one "
+                  "when known)",
+    "wrong_plant": "matched to a different plant",
+    "within_rounding": "the values differ only by rounding",
+    "start_year_on_shelved_or_cancelled": "GEM never records a start year on a shelved or cancelled unit",
+    "same_site": "the two points are the same site",
+    "hydrogen_field": "GEM does not research the hydrogen fields",
+    "missed_match": "a lead that is a GEM plant already (gem_location_id names it)",
+    "below_threshold": "a lead under GEM's capacity threshold",
+    "out_of_scope": "a lead GOGPT does not track",
+}
+AGENT_PATTERNS = ("reserve_counted_operating", "split_or_combined", "component_only", "gross_vs_net",
+                  "gem_confirmed", "wrong_unit", "wrong_plant")
 H_LOC, H_UNIT, H_PLANT, H_UNITNAME = "GEM location ID", "GEM unit ID", "Plant name", "Unit name"
 
 
@@ -230,6 +255,45 @@ def is_official(url, auction) -> bool:
     return any(host and urlparse(u).netloc.lower().removeprefix("www.") == host for u in links if u)
 
 
+NEW_UNIT_FIELDS = (
+    "Stage each awarded project GEM lacks as its own `newunits` record at this plant, one per award, "
+    "never a question: the add rule needs only one verified source naming the project, and a "
+    "missing capacity never holds it back. Fill at least: Unit name (GEM's form, for a conversion "
+    "\"<coal unit name> conversion, timepoint 1\" style as the plant's other units are named), "
+    "Status (from the rule above) with Status Detail naming the award, Fuel (fossil gas: natural "
+    "gas), Turbine/Engine Technology (unknown if no document says), Capacity (MW) (installed "
+    "nameplate from the owner, the permit or the register; leave it blank rather than use the "
+    "derated award figure), Start year (only if a document gives one), Owner(s) (look the "
+    "entity up), and for a conversion Conversion/replacement? conversion, Conversion from/"
+    "replacement of (fuel) and Conversion from/replacement of (GEM unit ID) naming the coal unit. "
+    "Coordinates and place come from the plant. Each filled field gets its source link. If the "
+    "sources tie no award to a particular coal unit, still stage the units and say so in the note.")
+
+
+def coal_units_text(peers) -> str:
+    """The plant's non-GOGPT units from the unfiltered export, for a conversion award."""
+    if not peers:
+        return ""
+    bits = [f"{ws(r.get(H_UNITNAME)) or '?'} ({ws(r.get(H_UNIT))}, {ws(r.get('Capacity (MW)')) or '?'} MW, "
+            f"{ws(r.get('Status')) or 'no status'})" for r in peers]
+    return " The plant's other units in GEM (coal, from the full export): " + "; ".join(bits) + "."
+
+
+def load_peers(csv_path, scope, gogpt_units):
+    """{plant id: [rows]} of the scope's units in the unfiltered export that are not GOGPT units."""
+    out = {}
+    if not csv_path or not Path(csv_path).exists():
+        return out
+    with open(csv_path, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            if ws(r.get("Country/Area")).lower() != scope["country"].lower():
+                continue
+            if ws(r.get(H_UNIT)) in gogpt_units:
+                continue
+            out.setdefault(ws(r.get(H_LOC)), []).append(r)
+    return out
+
+
 def award_text(d, label, auction) -> str:
     """One capacity auction result on a GEM plant, for the brief."""
     who = f"{describe_unit(d['_row'], d['gem_unit_id'])}: " if d["gem_unit_id"] else "Whole plant: "
@@ -307,7 +371,8 @@ def group_missing_units(leads, source) -> list[dict]:
     return out
 
 
-def build(rows, scope, header, units, plants, source, source_name, data_date, today, path="", auction=None):
+def build(rows, scope, header, units, plants, source, source_name, data_date, today, path="", auction=None,
+          peers=None):
     label = f"the {source_name}" if source_name else f"the {source} database"
     awards = {}
     thr = threshold(scope)
@@ -361,6 +426,8 @@ def build(rows, scope, header, units, plants, source, source_name, data_date, to
             if pid:
                 note = (f"The results row was matched to GEM plant {pid}, which is not a GOGPT plant in "
                         "this scope (perhaps a coal plant: a conversion is a new gas unit there). " + note).strip()
+                if won:
+                    note += " " + NEW_UNIT_FIELDS + coal_units_text((peers or {}).get(pid))
             lead = {"lead_id": f"{source}:{rid}", "source": source, "record": rid,
                           "kind": "auction_award" if won else "auction_bid",
                           "name": r.get("lead_name"), "unit_name": r.get("lead_unit_name"),
@@ -477,6 +544,12 @@ def build(rows, scope, header, units, plants, source, source_name, data_date, to
         fields = [f for f in ("Status", "Status Detail") if f in header]
         lines = [f"{label[0].upper() + label[1:]} (results of {data_date or 'unknown date'}) name this plant."]
         lines += [f"  - {award_text(d, label, auction)}" for d in items]
+        if any(d["awarded"] and not d["gem_unit_id"] for d in items):
+            lines.append("  " + NEW_UNIT_FIELDS + coal_units_text((peers or {}).get(pid)))
+            fields += [f for f in ("Unit name", "Fuel", "Turbine/Engine Technology", "Capacity (MW)",
+                                   "Start year", "Owner(s)", "Conversion/replacement?",
+                                   "Conversion from/replacement of (fuel)",
+                                   "Conversion from/replacement of (GEM unit ID)") if f in header]
         tasks.append({"kind": "fix", "plant_id": pid, "plant_name": ws(plants[pid][0].get(H_PLANT)),
                       "unit_id": None, "section": "Capacity auction", "source": source,
                       "fields": fields, "checks": [], "task": "\n".join(lines)})
@@ -495,9 +568,13 @@ def build(rows, scope, header, units, plants, source, source_name, data_date, to
         lines += ["  When you have looked at every point, add a top-level list `external_checks` to "
                   "your shard, one entry per point: {\"record\": \"<record ID>\", \"field\": \"<field, or "
                   "location>\", \"verdict\": \"other_right\" | \"gem_right\" | \"wrong_match\" | "
-                  "\"not_settled\", \"reason\": \"one plain sentence\"}. other_right means the other "
+                  "\"not_settled\", \"pattern\": \"<code>\", \"correct_gem_unit_id\": \"<G... or empty>\", "
+                  "\"reason\": \"one plain sentence\"}. other_right means the other "
                   "database was right; wrong_match means its record is a different plant or unit from "
-                  "this one. The list only tunes the comparison and is not shown to reviewers."]
+                  "this one. For gem_right and wrong_match give the pattern, one of: "
+                  + "; ".join(f"{k} ({PATTERNS[k]})" for k in AGENT_PATTERNS)
+                  + ". For a wrong unit at this plant, give the right GEM unit ID in correct_gem_unit_id. "
+                  "The list only tunes the comparison and is not shown to reviewers."]
         tasks.append({"kind": "fix", "plant_id": pid, "plant_name": ws(plants[pid][0].get(H_PLANT)),
                       "unit_id": None, "section": "External comparison", "source": source,
                       "fields": fields, "checks": [], "task": "\n".join(lines)})
@@ -562,7 +639,10 @@ def shard_outcomes(batch: Path):
         pid = p.stem.split(".")[0]
         for c in sh.get("external_checks") or []:
             if isinstance(c, dict) and ws(c.get("verdict")) in VERDICTS:
-                checks[(pid, ws(c.get("record")), ws(c.get("field")).lower())] = (ws(c["verdict"]), ws(c.get("reason")))
+                pat = ws(c.get("pattern"))
+                checks[(pid, ws(c.get("record")), ws(c.get("field")).lower())] = (
+                    ws(c["verdict"]), ws(c.get("reason")), pat if pat in PATTERNS else "",
+                    ws(c.get("correct_gem_unit_id")))
         for f, v in (sh.get("plant_findings") or {}).items():
             if isinstance(v, dict) and "value" in v:
                 found[(pid, f)] = v["value"]
@@ -597,9 +677,9 @@ def feedback(batch: Path, today: str):
                        "start_year_on_shelved_or_cancelled": "GEM never records a start year on a shelved or cancelled unit.",
                        "same_site": f"The two points are under {LOCATION_TOLERANCE_KM:g} km apart, the same site.",
                        "hydrogen_field": "GEM does not research the hydrogen fields."}[d["reason"]]
-                rows.append({"action": "ignore", "other_record_id": d["other_record_id"],
+                rows.append({"action": "ignore", "pattern": d["reason"], "other_record_id": d["other_record_id"],
                              "gem_location_id": d["gem_location_id"], "gem_unit_id": d.get("gem_unit_id") or "",
-                             "field": d["field"], "reason": why})
+                             "field": d["field"], "correct_gem_unit_id": "", "reason": why})
         for d in data["rows"]:
             pid, uid, field = d["gem_location_id"], d.get("gem_unit_id") or "", d["field"]
             verdict = None
@@ -608,14 +688,17 @@ def feedback(batch: Path, today: str):
             if verdict is None and field != "location":
                 v = found.get((uid or pid, field))
                 if v is not None and same_value(v, d["gem_value"]):
-                    verdict = ("gem_right", "The batch re-verified GEM's value with a source.")
+                    verdict = ("gem_right", "The batch re-verified GEM's value with a source.", "gem_confirmed", "")
             if not verdict:
                 continue
             action = {"gem_right": "ignore", "wrong_match": "crosswalk_fix"}.get(verdict[0])
             if action:
                 for rec in d.get("records") or [d["other_record_id"]]:
+                    pat = verdict[2] if len(verdict) > 2 else ""
                     rows.append({"action": action, "other_record_id": rec, "gem_location_id": pid,
                                  "gem_unit_id": uid, "field": field,
+                                 "pattern": pat or ("gem_confirmed" if action == "ignore" else ""),
+                                 "correct_gem_unit_id": verdict[3] if len(verdict) > 3 else "",
                                  "reason": verdict[1] or ("GEM's value was confirmed." if action == "ignore"
                                                           else "The record is a different plant or unit.")})
         for lead in data["leads"]:
@@ -625,13 +708,14 @@ def feedback(batch: Path, today: str):
             dec = ws(a.get("decision")).lower()
             for rec in lead.get("records") or [lead["record"]]:
                 if dec == "already_in_gem" and ws(a.get("gem_plant_id")):
-                    rows.append({"action": "crosswalk_fix", "other_record_id": rec,
+                    rows.append({"action": "crosswalk_fix", "pattern": "missed_match", "other_record_id": rec,
+                                 "correct_gem_unit_id": "",
                                  "gem_location_id": ws(a["gem_plant_id"]), "gem_unit_id": ws(a.get("gem_unit_id")),
                                  "field": "", "reason": f"The lead is already in GEM as {ws(a['gem_plant_id'])}. "
                                                         + ws(a.get("evidence"))[:300]})
                 elif dec in ("below_threshold", "out_of_scope"):
-                    rows.append({"action": "ignore", "other_record_id": rec, "gem_location_id": "",
-                                 "gem_unit_id": "", "field": "",
+                    rows.append({"action": "ignore", "pattern": dec, "other_record_id": rec, "gem_location_id": "",
+                                 "gem_unit_id": "", "field": "", "correct_gem_unit_id": "",
                                  "reason": ("Below GEM's add threshold. " if dec == "below_threshold"
                                             else "Not a plant GOGPT tracks. ") + ws(a.get("evidence"))[:300]})
     return out
@@ -646,7 +730,9 @@ def write_feedback(out, tag, today, root=None):
         with open(p, "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=FEEDBACK_COLUMNS)
             w.writeheader()
-            w.writerows(rows)
+            # one record ID per row, so a script can join on it
+            w.writerows(dict(r, other_record_id=rid) for r in rows
+                        for rid in [x.strip() for x in str(r["other_record_id"]).split(",") if x.strip()] or [""])
         paths.append((p, len(rows)))
     return paths
 
@@ -689,8 +775,10 @@ def main():
             continue
         names = sorted({r.get("other_source") for r in rows if r.get("other_source")})
         dates = sorted({r.get("other_data_date") for r in rows if r.get("other_data_date")})
+        peers = (load_peers(gem_export_csv(), scope, units)
+                 if any(r.get("record_type") == "award" for r in rows) else None)
         data = build(rows, scope, header, units, plants, src, " / ".join(names), dates[-1] if dates else "",
-                     today, path=path, auction=auction)
+                     today, path=path, auction=auction, peers=peers)
         out = Path(a.out) if a.out and len(paths) == 1 else work_dir() / f"external_{src}_{tag_of(scope)}.json"
         write(data, out)
         outs.append(out)

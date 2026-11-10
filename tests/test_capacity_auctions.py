@@ -157,3 +157,36 @@ def test_unsourceable_values_get_no_source_task():
          "Equipment Manufacturer/Model Data Source": ""}
     got = [h for h, _ in bsb.empty_source_values(r)]
     assert "Backup Power" not in got and "Equipment Manufacturer/Model" not in got and "Owner(s)" in got
+
+
+def test_whole_plant_award_asks_for_new_units_with_the_coal_units(tmp_path):
+    exp = tmp_path / "scoped.csv"
+    with open(exp, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(HEADER + ["Fuel"])
+        w.writerow(["Coal site", "L100000000003", "G100000000003", "CC1", "Germany", "", "pre-construction", "900", "", "51", "14", "fossil gas"])
+    scope = ec.make_scope(country="Germany")
+    header, units, plants = ec.load_export(exp, scope)
+    peers = {"L100000000003": [{"Unit name": "Unit A", "GEM unit ID": "G100000000009",
+                                "Capacity (MW)": "535", "Status": "operating"}]}
+    rows = [{c: "" for c in ec_columns()} | {"record_type": "award", "country": "Germany",
+            "gem_location_id": "L100000000003", "other_value": "awarded", "other_record_id": "Z-1",
+            "other_record_url": "https://example.org/r1"}]
+    data = ec.build(rows, scope, header, units, plants, "de-r1", "Round 1", "2026-11-03", "2026-11-06",
+                    auction=ca.entry("Germany", registry(tmp_path)), peers=peers)
+    t = data["tasks"][0]
+    assert "newunits" in t["task"] and "Unit A (G100000000009, 535 MW, operating)" in t["task"]
+    assert {"Unit name", "Fuel", "Capacity (MW)"} <= set(t["fields"])
+
+
+def test_skip_exact_location_source():
+    import build_state_brief as bsb
+    r = {"Latitude": "50", "Latitude Data Source": "", "Location accuracy": "exact",
+         "Owner(s)": "Acme [100%]", "Owners Data Source": ""}
+    bsb.SKIP.clear()
+    before = [h for h, _ in bsb.empty_source_values(r)]
+    bsb.SKIP.add("exact-location-source")
+    after = [h for h, _ in bsb.empty_source_values(r)]
+    bsb.SKIP.clear()
+    assert "Owner(s)" in after and not set(after) & set(bsb.LOCATION_POINT_FIELDS)
+    assert len(before) >= len(after)

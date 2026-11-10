@@ -12,7 +12,28 @@ A separate project can compare GEM's GOGPT data with another database and hand t
    - `ignore`: a structural false alarm (see below), a GEM value the batch confirmed, or a lead answered as below the threshold or out of scope.
    - `crosswalk_fix`: the comparison matched the wrong plant or unit, or a lead turned out to be a GEM plant already.
 
-   Columns: `action`, `other_record_id`, `gem_location_id`, `gem_unit_id`, `field`, `reason`. The feedback is for the comparison's author only. It never reaches the review app, the staging files or the workbook.
+   Columns: `action`, `pattern`, `other_record_id` (one per row), `gem_location_id`, `gem_unit_id`, `field`, `correct_gem_unit_id`, `reason`. The feedback is for the comparison's author only. It never reaches the review app, the staging files or the workbook.
+
+## Using the feedback in the matching script
+
+The feedback file is written for a plain script, with no research behind it: every column but `reason` is a code or an ID. Keep every quarter's feedback files and read them all on each run.
+
+1. **Suppress list.** Each `ignore` row is a pair the script should stop reporting: drop any output row whose `other_record_id`, GEM ID (`gem_unit_id`, or `gem_location_id` when the unit is blank) and `field` match. A row with a blank `field` (an answered lead) drops the lead for that `other_record_id`.
+2. **Crosswalk fixes.** A `crosswalk_fix` row means the pairing of `other_record_id` with that GEM ID is wrong: remove it from the crosswalk. When `correct_gem_unit_id` is filled, pair the record with that unit instead. A `missed_match` row (an answered lead) gives the GEM plant the record should be paired with in `gem_location_id`.
+3. **Patterns.** `pattern` names the reason in a fixed list, so a pattern that keeps coming back becomes one general rule in the script instead of many suppressed rows:
+
+| `pattern` | Meaning | Rule to write in the script |
+|---|---|---|
+| `reserve_counted_operating` | GEM counts a unit in a grid, capacity or security reserve as operating; the other database calls it mothballed | treat the other database's reserve or mothballed status as operating before comparing, where its record marks the reserve |
+| `split_or_combined` | the other database splits a GEM unit or combines several | compare totals per GEM unit (sum the other records mapped to it) |
+| `component_only` | the other database describes one part of a combined cycle block | skip capacity and technology rows where the other record is only a gas or steam turbine of a GEM combined cycle unit |
+| `gross_vs_net` | same unit, gross in one and net in the other | allow the usual gross to net gap (a few percent) before reporting capacity |
+| `gem_confirmed` | a source confirmed GEM's value | suppress the pair only |
+| `wrong_unit`, `wrong_plant` | the crosswalk pairs the wrong unit or plant | fix the crosswalk (step 2) |
+| `within_rounding`, `start_year_on_shelved_or_cancelled`, `same_site`, `hydrogen_field` | set aside by this repo's converter already | build the same filter into the script to keep the file small |
+| `missed_match`, `below_threshold`, `out_of_scope` | answers to leads | step 2, or drop the lead |
+
+The research agents pick the pattern from the first seven codes (`external_checks` in each shard); the converter fills the rest.
 
 Work these rows during the country's normal Update batch, as with the possible-updates backlog, not as a separate pass.
 
