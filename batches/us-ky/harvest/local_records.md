@@ -199,7 +199,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Electric Department - KYMEA Energy Center Presented by Brad Porter 8."
 - City of Madisonville, 2024-07-15, packet: City Council Meeting Agenda Packet, https://madisonvilleky.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4876,plainText=false)
   - "Purchaser intends to construct, equip and operate a 75 MW Natural Gas Reciprocating Internal Combustion Engine Generating Facility to serve its member utilities (the “Project”)."
-  - "Doug Buresh 67 North Main Street 1700 Eastpoint Parkway, Suite 220 Madisonville, Kentucky 42461 Louisville, Kentucky 40223 Email: kcotton@madisonvillegov.com Email: dburesh@kymea.org 9."
+  - "Doug Buresh 67 North Main Street 1700 Eastpoint Parkway, Suite 220 Madisonville, Kentucky 42461 Louisville, Kentucky 40223 Email: [email removed] Email: [email removed] 9."
 
 ### Liberty Station Power Plant (L100001025720), Casey County
 
@@ -1011,9 +1011,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Council, 2026-09-10, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156330/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -1031,7 +1031,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Council, 2026-09-10, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156333/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Council, 2026-09-10, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156334/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
@@ -1511,7 +1511,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning Commission, 2026-08-10, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65710/Attachments/155747/File
   - Agenda item: Request: Text Amendment to the Land Development Code Project Name: Data Centers Applicant: Louisville Metro Jurisdiction: Louisville Metro Council District: All Council Districts Case Manager: Joseph 
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning Commission, 2026-08-10, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65710/Attachments/155748/File
   - Agenda item: Request: Text Amendment to the Land Development Code Project Name: Data Centers Applicant: Louisville Metro Jurisdiction: Louisville Metro Council District: All Council Districts Case Manager: Joseph 
@@ -1532,9 +1532,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Planning Commission, 2026-08-10, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65710/Attachments/155750/File
   - Agenda item: Request: Text Amendment to the Land Development Code Project Name: Data Centers Applicant: Louisville Metro Jurisdiction: Louisville Metro Council District: All Council Districts Case Manager: Joseph 
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -1805,9 +1805,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Planning and Zoning Committee, 2026-11-03, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156330/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -1825,7 +1825,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-11-03, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156333/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-11-03, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156334/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
@@ -2082,9 +2082,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Planning and Zoning Committee, 2026-10-27, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156330/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -2102,7 +2102,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-10-27, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156333/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-10-27, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156334/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
@@ -2352,9 +2352,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Planning and Zoning Committee, 2026-10-20, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156330/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -2372,7 +2372,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-10-20, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156333/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-10-20, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156334/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
@@ -2624,9 +2624,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Planning and Zoning Committee, 2026-10-06, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156330/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -2644,7 +2644,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-10-06, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156333/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-10-06, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156334/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
@@ -2892,9 +2892,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156330/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -2912,7 +2912,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156333/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156334/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
@@ -3154,9 +3154,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156330/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -3174,7 +3174,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156333/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156334/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
@@ -3416,9 +3416,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_KRC_08-07-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156330/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
   - Also mentions: conditional use, rezon
-  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
+  - "Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org August 7, 2026 Joseph Haberman, AICP Planning & Design Manager Via email Re: 25 LDC 0014 Revised Text Amendment to Land Development Code For Data Centers Dear Mr."
   - "(KRC) regarding the proposed revised Louisville Metro Government Draft Data Center Land Development Code Text Amendment (Case No. 25-LDC- 0014, July 20, 2026, Draft)."
-  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 hello@kyrc.org www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
+  - "Sincerely, Ashley Wilmes Executive Director and Attorney Kentucky Resources Council Tom FitzGerald Of Counsel Kentucky Resources Council Post Office Box 1070 Frankfort, Kentucky 40602 502-875-2428 [email removed] www.kyrc.org KRC Recommended Revisions to Louisville Metro Revised Draft Data Center Tex"
   - "Introduction These recommendations are intended to ensure public notice and input, as well as a comprehensive and meaningful framework for regulating the location, operation, and decommissioning of all data centers."
   - "The recommendations continue to suggest inclusion of many of the provisions in the Kentucky Resources Council (KRC) Model Data Center Zoning Ordinance, with respect to strengthening the review process, the quality of information submitted in applications, and the standards of performance for data ce"
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
@@ -3436,7 +3436,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_Porter_08-03-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156333/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26
-  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 stpinlou@aol.com 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
+  - "Porter Attorney-at-Law 3109 Westone Way Louisville, KY 40241-3115 [email removed] 502-905-9991 Proposed Changes Data Center Text Amendment 4.2.60.C."
   - GEM plants in the same county: Cane Run Station, Mill Creek Station, Paddys Run power station
 - Louisville Metro Planning and Zoning Committee, 2026-09-15, packet: 25-LDC-0014_Williams_07-02-26.pdf, https://webapi.legistar.com/v1/louisville/Matters/65905/Attachments/156334/File
   - Agenda item: AN ORDINANCE AMENDING THE LOUISVILLE METRO LAND DEVELOPMENT CODE REGARDING DATA CENTERS (CASE NO. 25-LDC-0014). O-251-26

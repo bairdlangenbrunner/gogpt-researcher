@@ -1235,7 +1235,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Beaver Dam, 2026-11-09, packet: Special Common Council Meeting Special Common Council Meeting Packet 11.9.26, https://beaverdamwi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3647,plainText=false)
   - Leads named: Meta Beaver Dam
   - "Public Finance CREDIT OPINION City of Beaver Dam, WI 30 October 2026 Update to credit analysis Summary Beaver Dam, WI (Aa3) has solid reserves, a tax base with strong growth following the construction of a data center and fairly low long-term liabilities."
-  - "Contacts Credit strengths Eric Hepler +1.312.706.9975 AVP-Ratings » Growing tax base in connection with a data center eric.hepler@moodys.com » Solid reserves that are expected to continue to grow Gera M."
+  - "Contacts Credit strengths Eric Hepler +1.312.706.9975 AVP-Ratings » Growing tax base in connection with a data center [email removed] » Solid reserves that are expected to continue to grow Gera M."
   - "In 2026, net new construction spiked to 6.4%, driven by the construction of a large Meta data center."
   - "The Meta data center lies entirely within a tax increment district that was created to support the project in 2024."
   - "The city's total commitment is capped by the amount of property taxes paid by the data centers and, under 2025 Wisconsin Act 16, the city may only use property tax increment revenue to pay for projects and incentive payments related to the data center."
@@ -1338,7 +1338,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Leads named: We Energies generation
   - "KCC Backup Generator Design and Replacement • Project Budget: $524,000 • Total committed costs to date: $517,200 • Current Phase:"
   - "This project is to design, spec and replace the 30-year-old end of life backup generator for the KCC building."
-  - "Punch list phase. 19600 75th Street • Bristol, WI 53104 • 262-653-1863 Frank.Martinelli@kenoshacountywi.gov • www.kenoshacounty.org Brookside Backup Generator Design and Replacement • Project Budget: $1,925,000 • Total committed costs to date: $1,436,500 • Current Phase:"
+  - "Punch list phase. 19600 75th Street • Bristol, WI 53104 • 262-653-1863 [email removed] • www.kenoshacounty.org Brookside Backup Generator Design and Replacement • Project Budget: $1,925,000 • Total committed costs to date: $1,436,500 • Current Phase:"
   - "This project is to design, spec and replace the 30-year-old backup generator."
   - "We Energies has approached Kenosha County about installing above-ground natural gas equipment at the corner of BB and Hwy 75, which is located on Brighton Dale County Park property."
 - City of Oak Creek, 2026-11-17, agenda: Common Council Regular Meeting Agenda (PDF) agenda, https://www.oakcreekwi.gov/AgendaCenter/ViewFile/Agenda/_11172026-283
@@ -1593,7 +1593,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: A substitute ordinance relating to a temporary pause in the establishment and development of data centers. 251924
   - Also mentions: moratorium
   - "Data Center Moratorium sept 28th item 6 Date:"
-  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from dr.tyler171@gmail.com."
+  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from [email removed]."
   - "Learn why this is important Petition against Midtown zoning, data center, self… To the City Plan Commission, As a deeply invested educational professional, homeowner, and community advocate within the Milwaukee area, I am writing to you on behalf of myself and the undersigned residents of our neighb"
   - "Enclosed with this letter, please find our formal community petition outlining our critical concerns and objections regarding the uptick in interest of building data centers."
   - "At a previous meeting you yourselves admitted that data centers are entirely new to you."
@@ -1845,7 +1845,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: A substitute ordinance relating to a temporary pause in the establishment and development of data centers. 251924
   - Also mentions: moratorium
   - "Data Center Moratorium sept 28th item 6 Date:"
-  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from dr.tyler171@gmail.com."
+  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from [email removed]."
   - "Learn why this is important Petition against Midtown zoning, data center, self… To the City Plan Commission, As a deeply invested educational professional, homeowner, and community advocate within the Milwaukee area, I am writing to you on behalf of myself and the undersigned residents of our neighb"
   - "Enclosed with this letter, please find our formal community petition outlining our critical concerns and objections regarding the uptick in interest of building data centers."
   - "At a previous meeting you yourselves admitted that data centers are entirely new to you."
@@ -2062,7 +2062,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: A substitute ordinance relating to a temporary pause in the establishment and development of data centers. 251924
   - Also mentions: moratorium
   - "Data Center Moratorium sept 28th item 6 Date:"
-  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from dr.tyler171@gmail.com."
+  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from [email removed]."
   - "Learn why this is important Petition against Midtown zoning, data center, self… To the City Plan Commission, As a deeply invested educational professional, homeowner, and community advocate within the Milwaukee area, I am writing to you on behalf of myself and the undersigned residents of our neighb"
   - "Enclosed with this letter, please find our formal community petition outlining our critical concerns and objections regarding the uptick in interest of building data centers."
   - "At a previous meeting you yourselves admitted that data centers are entirely new to you."
@@ -2286,7 +2286,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: A substitute ordinance relating to a temporary pause in the establishment and development of data centers. 251924
   - Also mentions: moratorium
   - "Data Center Moratorium sept 28th item 6 Date:"
-  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from dr.tyler171@gmail.com."
+  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from [email removed]."
   - "Learn why this is important Petition against Midtown zoning, data center, self… To the City Plan Commission, As a deeply invested educational professional, homeowner, and community advocate within the Milwaukee area, I am writing to you on behalf of myself and the undersigned residents of our neighb"
   - "Enclosed with this letter, please find our formal community petition outlining our critical concerns and objections regarding the uptick in interest of building data centers."
   - "At a previous meeting you yourselves admitted that data centers are entirely new to you."
@@ -2513,7 +2513,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: A substitute ordinance relating to a temporary pause in the establishment and development of data centers. 251924
   - Also mentions: moratorium
   - "Data Center Moratorium sept 28th item 6 Date:"
-  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from dr.tyler171@gmail.com."
+  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from [email removed]."
   - "Learn why this is important Petition against Midtown zoning, data center, self… To the City Plan Commission, As a deeply invested educational professional, homeowner, and community advocate within the Milwaukee area, I am writing to you on behalf of myself and the undersigned residents of our neighb"
   - "Enclosed with this letter, please find our formal community petition outlining our critical concerns and objections regarding the uptick in interest of building data centers."
   - "At a previous meeting you yourselves admitted that data centers are entirely new to you."
@@ -2730,7 +2730,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: A substitute ordinance relating to a temporary pause in the establishment and development of data centers. 251924
   - Also mentions: moratorium
   - "Data Center Moratorium sept 28th item 6 Date:"
-  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from dr.tyler171@gmail.com."
+  - "Friday, September 25, 2026 11:32:26 PM Attachments: 3 no data center petition .pdf Some people who received this message don't often get email from [email removed]."
   - "Learn why this is important Petition against Midtown zoning, data center, self… To the City Plan Commission, As a deeply invested educational professional, homeowner, and community advocate within the Milwaukee area, I am writing to you on behalf of myself and the undersigned residents of our neighb"
   - "Enclosed with this letter, please find our formal community petition outlining our critical concerns and objections regarding the uptick in interest of building data centers."
   - "At a previous meeting you yourselves admitted that data centers are entirely new to you."
@@ -2962,7 +2962,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "I register in opposition to the proposed establishment of data centers in our city."
   - "Yes to data center moratorium (91135) Date:"
   - "All Alders Subject: [All Alders] Moratorium on data center approval Date:"
-  - "Tuesday, January 13, 2026 – 2:11pm Don Ferber he/him 4700 Allis Ave Madison, Wisconsin. 53716 Yes, by email. d_ferber@sbcglobal.net All Alders Moratorium on data center approval The Sierra Club Four Lakes Group heartily endorses the proposal for a one year moratorium on data center approvals."
+  - "Tuesday, January 13, 2026 – 2:11pm Don Ferber he/him 4700 Allis Ave Madison, Wisconsin. 53716 Yes, by email. [email removed] All Alders Moratorium on data center approval The Sierra Club Four Lakes Group heartily endorses the proposal for a one year moratorium on data center approvals."
   - GEM plants in the same county: Blount Street Station, West Campus cogeneration facility, RockGen energy center, Diesel Generators power station
 - City of Madison Common Council, 2025-12-09, agenda: City of Madison Common Council agenda 2025-12-09, https://madison.legistar1.com/madison/meetings/2025/12/27814_A_COMMON_COUNCIL_25-12-09_Agenda.pdf
   - Also mentions: moratorium
@@ -3006,7 +3006,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "I register in opposition to the proposed establishment of data centers in our city."
   - "Yes to data center moratorium (91135) Date:"
   - "All Alders Subject: [All Alders] Moratorium on data center approval Date:"
-  - "Tuesday, January 13, 2026 – 2:11pm Don Ferber he/him 4700 Allis Ave Madison, Wisconsin. 53716 Yes, by email. d_ferber@sbcglobal.net All Alders Moratorium on data center approval The Sierra Club Four Lakes Group heartily endorses the proposal for a one year moratorium on data center approvals."
+  - "Tuesday, January 13, 2026 – 2:11pm Don Ferber he/him 4700 Allis Ave Madison, Wisconsin. 53716 Yes, by email. [email removed] All Alders Moratorium on data center approval The Sierra Club Four Lakes Group heartily endorses the proposal for a one year moratorium on data center approvals."
   - GEM plants in the same county: Blount Street Station, West Campus cogeneration facility, RockGen energy center, Diesel Generators power station
 - City of Madison Common Council, 2025-11-25, agenda: City of Madison Common Council agenda 2025-11-25, https://madison.legistar1.com/madison/meetings/2025/11/27813_A_COMMON_COUNCIL_25-11-25_Agenda.pdf
   - "Bartillon Mosaic Mural Proposal- True Mosaics 2025.pdf Legislative History 10/21/25 Planning Division Referred for Introduction Finance Committee (11/17/25), Common Council (11/25/25) 10/28/25 COMMON COUNCIL Refer to the FINANCE COMMITTEE 11/17/25 FINANCE COMMITTEE RECOMMEND TO COUNCIL TO ADOPT - RE"
@@ -3163,7 +3163,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Madison Plan Commission, 2026-09-29, packet: Legistar 93441 BERC Public Comments 10-21-26.pdf, https://webapi.legistar.com/v1/madison/Matters/101542/Attachments/186324/File
   - Agenda item: Data Center Moratorium Update 93441
   - Also mentions: moratorium
-  - "Comment on Data Centers | You don't often get email from courtney.van.horn030@gmail.com., Learn why this is important Caution:"
+  - "Comment on Data Centers | You don't often get email from [email removed]., Learn why this is important Caution:"
   - "Hello, | would like to express that | am against having any data centers in the state of Wisconsin due to environmental concerns."
   - "Please consider this opinion when discussing data centers at meetings."
   - "Data Center Moratorium Comment [You don't often get email from denaebrown1997 @gmail.com."
@@ -3203,7 +3203,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Madison Plan Commission, 2026-09-29, packet: Legistar 93441 BERC Public Comments Part 2 10-21-26.pdf, https://webapi.legistar.com/v1/madison/Matters/101542/Attachments/186832/File
   - Agenda item: Data Center Moratorium Update 93441
   - Also mentions: moratorium
-  - "Sources about data center discussion You don't often get email from ilan@al.net."
+  - "Sources about data center discussion You don't often get email from [email removed]."
   - "Avoid unknown links and attachments. | wrote an article on Al at large, but there is a section dedicated to datacenters and below the article is a large list of sources."
   - "If you wish only to read the portion about data centers start where the text says | “Finally, a point that ". https://ilan.al.net/writi /ai-i ity-and-us."
   - "If you have any questions : about the technical aspects of using data centers, what they are good for, and how the tech industry who : uses them views their locations please let me know. 1 have been responsible for deciding exactly where | to store corporate data and have worked with datacenters ext"
@@ -3411,7 +3411,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Madison Plan Commission, 2026-06-29, packet: Legistar 93441 BERC Public Comments 10-21-26.pdf, https://webapi.legistar.com/v1/madison/Matters/101542/Attachments/186324/File
   - Agenda item: Data Center Moratorium Update 93441
   - Also mentions: moratorium
-  - "Comment on Data Centers | You don't often get email from courtney.van.horn030@gmail.com., Learn why this is important Caution:"
+  - "Comment on Data Centers | You don't often get email from [email removed]., Learn why this is important Caution:"
   - "Hello, | would like to express that | am against having any data centers in the state of Wisconsin due to environmental concerns."
   - "Please consider this opinion when discussing data centers at meetings."
   - "Data Center Moratorium Comment [You don't often get email from denaebrown1997 @gmail.com."
@@ -3451,7 +3451,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Madison Plan Commission, 2026-06-29, packet: Legistar 93441 BERC Public Comments Part 2 10-21-26.pdf, https://webapi.legistar.com/v1/madison/Matters/101542/Attachments/186832/File
   - Agenda item: Data Center Moratorium Update 93441
   - Also mentions: moratorium
-  - "Sources about data center discussion You don't often get email from ilan@al.net."
+  - "Sources about data center discussion You don't often get email from [email removed]."
   - "Avoid unknown links and attachments. | wrote an article on Al at large, but there is a section dedicated to datacenters and below the article is a large list of sources."
   - "If you wish only to read the portion about data centers start where the text says | “Finally, a point that ". https://ilan.al.net/writi /ai-i ity-and-us."
   - "If you have any questions : about the technical aspects of using data centers, what they are good for, and how the tech industry who : uses them views their locations please let me know. 1 have been responsible for deciding exactly where | to store corporate data and have worked with datacenters ext"
@@ -3545,7 +3545,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Madison Plan Commission, 2026-06-11, packet: Legistar 93441 BERC Public Comments 10-21-26.pdf, https://webapi.legistar.com/v1/madison/Matters/101542/Attachments/186324/File
   - Agenda item: Data Center Moratorium Update 93441
   - Also mentions: moratorium
-  - "Comment on Data Centers | You don't often get email from courtney.van.horn030@gmail.com., Learn why this is important Caution:"
+  - "Comment on Data Centers | You don't often get email from [email removed]., Learn why this is important Caution:"
   - "Hello, | would like to express that | am against having any data centers in the state of Wisconsin due to environmental concerns."
   - "Please consider this opinion when discussing data centers at meetings."
   - "Data Center Moratorium Comment [You don't often get email from denaebrown1997 @gmail.com."
@@ -3585,7 +3585,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Madison Plan Commission, 2026-06-11, packet: Legistar 93441 BERC Public Comments Part 2 10-21-26.pdf, https://webapi.legistar.com/v1/madison/Matters/101542/Attachments/186832/File
   - Agenda item: Data Center Moratorium Update 93441
   - Also mentions: moratorium
-  - "Sources about data center discussion You don't often get email from ilan@al.net."
+  - "Sources about data center discussion You don't often get email from [email removed]."
   - "Avoid unknown links and attachments. | wrote an article on Al at large, but there is a section dedicated to datacenters and below the article is a large list of sources."
   - "If you wish only to read the portion about data centers start where the text says | “Finally, a point that ". https://ilan.al.net/writi /ai-i ity-and-us."
   - "If you have any questions : about the technical aspects of using data centers, what they are good for, and how the tech industry who : uses them views their locations please let me know. 1 have been responsible for deciding exactly where | to store corporate data and have worked with datacenters ext"
@@ -3636,7 +3636,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "I register in opposition to the proposed establishment of data centers in our city."
   - "Yes to data center moratorium (91135) Date:"
   - "All Alders Subject: [All Alders] Moratorium on data center approval Date:"
-  - "Tuesday, January 13, 2026 – 2:11pm Don Ferber he/him 4700 Allis Ave Madison, Wisconsin. 53716 Yes, by email. d_ferber@sbcglobal.net All Alders Moratorium on data center approval The Sierra Club Four Lakes Group heartily endorses the proposal for a one year moratorium on data center approvals."
+  - "Tuesday, January 13, 2026 – 2:11pm Don Ferber he/him 4700 Allis Ave Madison, Wisconsin. 53716 Yes, by email. [email removed] All Alders Moratorium on data center approval The Sierra Club Four Lakes Group heartily endorses the proposal for a one year moratorium on data center approvals."
   - GEM plants in the same county: Blount Street Station, West Campus cogeneration facility, RockGen energy center, Diesel Generators power station
 - City of Racine Planning Heritage and Design Commission, 2026-08-31, minutes: City of Racine Planning Heritage and Design Commission minutes 2026-08-31, https://cityofracine.legistar.com/View.ashx?M=M&ID=1423402&GUID=7BFAF680-D6FD-405C-A26D-C08E02AC986B
   - Also mentions: conditional use
@@ -6430,7 +6430,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Dane County Advisory Committee on Data Centers, 2026-03-10, packet: ACDC February 10, 2025 Draft Minutes, https://webapi.legistar.com/v1/dane/Matters/31795/Attachments/65267/File
   - Agenda item: MINUTES OF THE FEBRUARY 10, 2026 ADVISORY COMMITTEE ON DATA CENTERS MEETING 2025 MIN-603
   - "Dane County Minutes - Final Unless Amended by Committee Advisory Committee on Data Centers Consider:"
-  - "ACDC@danecounty.gov. https://danecountyplanning.com/Planning/ACDC Webpage created for the committee can be found at the link below. https://danecountyplanning.com/ACDC 2025 ADVISORY COMMITTEE ON DATA CENTERS - FIRST MEETING PRES-253 Attachments: 2025 PRES-253.pdf Dane County Page 1 Printed on 3/3/20"
+  - "[email removed]. https://danecountyplanning.com/Planning/ACDC Webpage created for the committee can be found at the link below. https://danecountyplanning.com/ACDC 2025 ADVISORY COMMITTEE ON DATA CENTERS - FIRST MEETING PRES-253 Attachments: 2025 PRES-253.pdf Dane County Page 1 Printed on 3/3/20"
   - GEM plants in the same county: Blount Street Station, West Campus cogeneration facility, RockGen energy center, Diesel Generators power station
 - Dane County Advisory Committee on Data Centers, 2026-03-10, packet: 20260210 - ACDC Registrations.pdf, https://webapi.legistar.com/v1/dane/Matters/31795/Attachments/65268/File
   - Agenda item: MINUTES OF THE FEBRUARY 10, 2026 ADVISORY COMMITTEE ON DATA CENTERS MEETING 2025 MIN-603
@@ -6459,7 +6459,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Blount Street Station, West Campus cogeneration facility, RockGen energy center, Diesel Generators power station
 - Dane County Advisory Committee on Data Centers, 2026-02-10, minutes: Dane County Advisory Committee on Data Centers minutes 2026-02-10, https://legistar2.granicus.com/dane/meetings/2026/2/11983_M_Advisory_Committee_on_Data_Centers_26-02-10_Minutes.pdf
   - "Dane County Minutes - Final Unless Amended by Committee Advisory Committee on Data Centers Consider:"
-  - "ACDC@danecounty.gov. https://danecountyplanning.com/Planning/ACDC Webpage created for the committee can be found at the link below. https://danecountyplanning.com/ACDC 2025 ADVISORY COMMITTEE ON DATA CENTERS - FIRST MEETING PRES-253 Attachments: 2025 PRES-253.pdf Dane County Page 1 Printed on 3/20/2"
+  - "[email removed]. https://danecountyplanning.com/Planning/ACDC Webpage created for the committee can be found at the link below. https://danecountyplanning.com/ACDC 2025 ADVISORY COMMITTEE ON DATA CENTERS - FIRST MEETING PRES-253 Attachments: 2025 PRES-253.pdf Dane County Page 1 Printed on 3/20/2"
   - GEM plants in the same county: Blount Street Station, West Campus cogeneration facility, RockGen energy center, Diesel Generators power station
 - Dane County Advisory Committee on Data Centers, 2026-02-10, packet: 2025 RES-205, https://webapi.legistar.com/v1/dane/Matters/30922/Attachments/63559/File
   - Agenda item: ESTABLISHING THE DANE COUNTY ADVISORY COMMITTEE ON DATA CENTERS 2025 RES-205
@@ -6508,7 +6508,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Waukesha Plan Commission, 2025-09-24, packet: Applicant Letter - 801N. East Ave., 9-3-25, https://webapi.legistar.com/v1/waukesha/Matters/22409/Attachments/39246/File
   - Agenda item: Minor Site Plan & Architectural Review - 801 N. East Avenue - A request from AT&T to approve plans for the placement of a backup generator outside of the northeast corner of the building located in th
   - "Deployment of FirstNet in the subject area will improve public safety by putting advanced wireless technologies into the hands of public safety agencies and first responders.2 Your Online Building, Associated EP CAEL 2024086476 Electrical Permit and Signed and Sealed Plans with Generator manufacture"
-  - "Sincerely, Paige Mitchell Agent for AT&T MasTec Network Solutions, LLC 1890 Suncast Lane Batavia, IL 60510 678-779-2046 Paige.Mitchell@MasTec.com Enclosures: [1] Online Building Permit Application [1] Signed and sealed plans with Generator manufactures data/specifications 3 See 47 C.F.R. 1.6100(c)(4"
+  - "Sincerely, Paige Mitchell Agent for AT&T MasTec Network Solutions, LLC 1890 Suncast Lane Batavia, IL 60510 678-779-2046 [email removed] Enclosures: [1] Online Building Permit Application [1] Signed and sealed plans with Generator manufactures data/specifications 3 See 47 C.F.R. 1.6100(c)(4"
 - City of Waukesha Plan Commission, 2025-09-24, packet: AT_T - CD_s - Plans - address 801 North East Avenue, Waukesha, WI 53186 - FA_ 10080367 - WSCHI0028642, https://webapi.legistar.com/v1/waukesha/Matters/22409/Attachments/39247/File
   - Agenda item: Minor Site Plan & Architectural Review - 801 N. East Avenue - A request from AT&T to approve plans for the placement of a backup generator outside of the northeast corner of the building located in th
   - "N/A SHEET TITLE GENERAL NOTES SHEET NUMBER GN-1 (N) AT&T GENERAC SG050 NATURAL GAS GENERATOR W/ 3'-0" NEC CLEARANCE ON (N) 5'-0"X10'-0" CONCRETE PAD (SEE SHEET A-1 FOR ENLARGED EQUIPMENT PLAN) 4/22/2025 SUBMITTALS DATE DESCRIPTION REV ISSUED BY 4/22/2025 CONSTRUCTION 0 RM DRAWN BY:"
@@ -6811,7 +6811,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Rock County Board and committees, 2024-12-12, packet: Finance Committee 2024-12-12 Agenda Packet FIN updated, https://rockcowi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7900,plainText=false)
   - "The Rock-IT and CoreBTS teams will also update and configure switches, service provider connections, and other network equipment to create a strong disaster recovery and continuity of operations system for both the data center and user access."
   - "As part of this project, the configuration includes setting up the network to link both the IT data center and the DR site using a city-provided fiber connection."
-  - "Page 50 of 64 Switching and Firewalls for Datacenter Statement of Work Prepared for Rock County October 23, 2024 Version 1 Prepared by Core BTS, Inc. http://www.corebts.com Lisa Bowers Account Manager John Anderson Solution Architect john.anderson@corebts.com Page 51 of 64 Copyright © 2024 Core BTS,"
+  - "Page 50 of 64 Switching and Firewalls for Datacenter Statement of Work Prepared for Rock County October 23, 2024 Version 1 Prepared by Core BTS, Inc. http://www.corebts.com Lisa Bowers Account Manager John Anderson Solution Architect [email removed] Page 51 of 64 Copyright © 2024 Core BTS,"
   - "This document is provided to Rock County (“Client”) solely in support of a proposal for services (“Proposal”) for the Switching and Firewalls for Datacenter project (“Project”)."
   - "Company Confidential v.2023R02 Page 52 of 64 Rock County Statement of Work | Switching and Firewalls for Datacenter 1 Project Scope Rock County has engaged Core BTS to build redundancy of their core network by building out connectivity at the 1717 Center Avenue Site."
   - GEM plants in the same county: Riverside energy center (WI), Rock River power station
@@ -7141,7 +7141,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Increase of Revenue - Planning and Parks 2025) MILW CHESTNUT WEBSTER MONTGOMERY Bypass Channel Reach Power Plant Reach S WI FOSTER DIVISION COE SO UT H Oakland Green Park MICStream H BE AC Reach/WDNR SWM SWR H Project Area."
   - GEM plants in the same county: Port Washington power station, Vantage Lighthouse (WI-1) Data Center power station
 - Ozaukee County, 2025-04-02, agenda: Public Safety Agenda Packet agenda, https://www.ozaukeecounty.gov/AgendaCenter/ViewFile/Agenda/_04022025-3562
-  - "Phone: 414.778.1700 / Fax: 414.778.2360 / r-d@ringdu.com CU COPPER PNL PANEL RD Project Number: 224051.01 DC DATA CENTER PP POWER POLE INDICATES THE CIRCUIT NUMBER SERVING FIXTURES."
+  - "Phone: 414.778.1700 / Fax: 414.778.2360 / [email removed] CU COPPER PNL PANEL RD Project Number: 224051.01 DC DATA CENTER PP POWER POLE INDICATES THE CIRCUIT NUMBER SERVING FIXTURES."
   - "OZAUKEE COUNTY LOW VOLTAGE DRAWOUT POWER JUNCTION BOX JUSTICE CENTER CIRCUIT BREAKER G ENGINE GENERATOR Location:"
   - GEM plants in the same county: Port Washington power station, Vantage Lighthouse (WI-1) Data Center power station
 - Ozaukee County, 2025-03-27, agenda: Finance Committee Agenda Packet agenda, https://www.ozaukeecounty.gov/AgendaCenter/ViewFile/Agenda/_03272025-3557
@@ -7350,7 +7350,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "New Business: a) Summary of Written Public Input Received regarding Data Center (I-4) District – Discussion only (no action). 3."
   - "Public Comment Opportunity for Data Center (I-4) District Zoning Updates Responses DATE:"
   - "PDF Public Comment Opportunity for Data Center (I-4) District Zoning Updates Responses City Council Members, Enclosed are 19 pages with the responses received for the Public Comment Opportunity for the Data Center (I-4) District Zoning Updates on or before March 9th, 2026."
-  - "Thank you, Zaria Whitacre Public Comment Opportunity for Data Center (I-4) District Zoning Updates (Responses) 2/10/2026 14:11:36​ Julie Swenson ​ utphall@gmail.com​ N11614 State Road 79, Boyceville ​ I live near the City of Menomonie.​ Water Usage, Electricity usage​ The amount of water used affect"
+  - "Thank you, Zaria Whitacre Public Comment Opportunity for Data Center (I-4) District Zoning Updates (Responses) 2/10/2026 14:11:36​ Julie Swenson ​ [email removed]​ N11614 State Road 79, Boyceville ​ I live near the City of Menomonie.​ Water Usage, Electricity usage​ The amount of water used affect"
   - "The kind of water consumption typically seen used at the large data centers could impact ground water reserves that do not have city boundaries."
 - City of Menomonie, 2026-03-02, agenda: 3-2-26 City Council Packet agenda, https://www.menomonie-wi.gov/AgendaCenter/ViewFile/Agenda/_03022026-578
   - "Alderperson Pickard shared that she attended the Data Center Download – Citizen Lead Town Hall at the Off-Broadway Banquet Center, which was hosted on this past Sunday."
