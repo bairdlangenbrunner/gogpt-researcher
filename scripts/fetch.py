@@ -852,6 +852,43 @@ def _iepa_record(url: str, timeout: int):
     return "200", "text/plain; charset=utf-8", url, text.encode("utf-8")
 
 
+_OPENAIR_FILE = re.compile(r"^https?://openair\.wyo\.gov/filestore/", re.I)
+
+
+def _openair_file(url: str, timeout: int):
+    """
+    Wyoming Open Air filestore (2026-12-01): permit and application files under
+    `openair.wyo.gov/filestore/` answer only inside a session that has accepted
+    the site's disclaimer; a plain request is sent to the disclaimer page. The
+    Wyoming harvester's `OpenAir` class opens that session (GET the disclaimer,
+    POST its agree button) and streams the file with the session cookie. None
+    when the session or the file gave nothing.
+    """
+    if not _OPENAIR_FILE.match(url):
+        return None
+    try:
+        from paths import load_scope_module
+        oa = load_scope_module("us-wy", "harvest_permits").OpenAir()
+        fd, tmp = tempfile.mkstemp(prefix="openair_", suffix=".pdf")
+        os.close(fd)
+        os.unlink(tmp)
+        try:
+            oa.download(url, tmp)
+            raw = Path(tmp).read_bytes() if Path(tmp).exists() else b""
+        finally:
+            for f in (tmp, str(Path(tmp).with_suffix(".part"))):
+                try:
+                    os.unlink(f)
+                except OSError:
+                    pass
+    except Exception as e:
+        print(f"  [fetch] Open Air session error for {url}: {e}", file=sys.stderr)
+        return None
+    if not raw.startswith(b"%PDF"):
+        return None
+    return "200", "application/pdf", url, raw
+
+
 _OCC_DOCVIEW = re.compile(r"^https?://public\.occ\.ok\.gov/WebLink/DocView\.aspx\?(?:.*&)?id=(\d+)", re.I)
 OCC_WEBLINK = "https://public.occ.ok.gov/WebLink/"
 OCC_MAX_PAGES = 60
@@ -967,6 +1004,7 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
     ferc = host == "elibrary.ferc.gov"      # a JS shell even when rendered; read through its API
     iepa = bool(_IEPA_RECORD.match(url))    # permit files in a DocuWare cabinet; read through its session
     occ = bool(_OCC_DOCVIEW.match(url))     # an imaged OCC order; read through the viewer's text service
+    openair = bool(_OPENAIR_FILE.match(url))  # a Wyoming permit file behind the site's disclaimer session
     cached = _cache_get(url) if not headers and not (ferc or iepa or occ) else None
     learned = "" if sec else _route_for(host)
     if learned == "cf_impersonate":
@@ -1002,6 +1040,9 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
         elif occ and (got := _occ_weblink(url, timeout)):
             status, content_type, final_url, raw = got
             notes.append("occ_weblink")
+        elif openair and (got := _openair_file(url, timeout)):
+            status, content_type, final_url, raw = got
+            notes.append("openair_session")
         elif host in _IMPERSONATE_HOSTS:
             got = _impersonate(url, timeout, ua, headers, cookie)
             if got:
@@ -1009,7 +1050,7 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
                 notes.append("cf_impersonate")
             else:
                 _IMPERSONATE_HOSTS.discard(host)     # the wall changed; run the full ladder
-        if not cached and not any(n in notes for n in ("cf_impersonate", "ferc_api", "iepa_docuware", "occ_weblink")):
+        if not cached and not any(n in notes for n in ("cf_impersonate", "ferc_api", "iepa_docuware", "occ_weblink", "openair_session")):
             if pace_key:
                 with _host_turn(pace_key, pace_gap):
                     status, content_type, final_url, raw = _curl_attempts(
@@ -1048,7 +1089,7 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
                     status, content_type, final_url, raw = got
 
         text, is_pdf = _extract(url, tmp, content_type, raw, notes)
-        if is_pdf and not text.strip() and status == "200":
+        if is_pdf and not text.strip() and status == "200" and not openair:
             # Large PDFs on slow hosts truncate often enough that one empty
             # extraction is not evidence of a missing text layer.
             notes.append("pdf_retry")
