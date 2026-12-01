@@ -151,9 +151,17 @@ def pick(text, rx, limit, lo=12, hi=260):
     return out
 
 
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
+
+
 def sentences(text):
-    """A filing's text as sentences (hyphenated line breaks joined)."""
-    t = re.sub(r"-\n(?=[a-z])", "", text)
+    """A filing's text as sentences (hyphenated line breaks joined).
+
+    Email addresses are replaced with "[email removed]": the quotes land in committed harvest files
+    in a public repo, and a citizen's or a staff member's address is never committed.
+    """
+    t = EMAIL_RE.sub("[email removed]", text)
+    t = re.sub(r"-\n(?=[a-z])", "", t)
     t = re.sub(r"\s+", " ", t)
     return [s.strip() for s in re.split(r"(?<=[.;:!?])\s+(?=[A-Z(\"])", t) if s.strip()]
 
