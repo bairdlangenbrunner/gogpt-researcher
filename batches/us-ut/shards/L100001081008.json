@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "plant_id": "L100001081008",
+  "plant_name": "Creekstone Gigasite Data Center power station",
+  "state": "Utah",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T12:47:25-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001091057",
+   "unit_name": "",
+   "findings": {
+    "Status Detail": {
+     "value": "2026: Creekstone says it holds 1,143 acres and a conditional use permit for a data center with on-site generation, and has secured 43,000 Dth per day of firm Kern River gas capacity for a first block of about 220 MW, with power on site in 2027.",
+     "refs": [
+      "https://www.businesswire.com/news/home/20260723531990/en/",
+      "https://www.energytech.com/data-center-power/news/55359089/creekstone-seeking-multiple-distributed-energy-resources-for-utah-gigasite"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.businesswire.com/news/home/20260723531990/en/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.energytech.com/data-center-power/news/55359089/creekstone-seeking-multiple-distributed-energy-resources-for-utah-gigasite",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New line to add above the existing text.\n\nSources:\n- Business Wire, https://www.businesswire.com/news/home/20260723531990/en/, July 23, 2026, the paragraph on Kern River capacity and the first block of about 220 MW.\n- Energy Tech, https://www.energytech.com/data-center-power/news/55359089/creekstone-seeking-multiple-distributed-energy-resources-for-utah-gigasite, which says about 300 MW of gas by 2027 and that work began in December 2025.\n\nThe status stays pre-construction because no source shows turbines being installed.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "",
+       "sources": [
+        "https://www.ksl.com/article/51355852"
+       ],
+       "note": "KSL reports a rezoning request filed in May 2025 and a conditional use permit approved by the county commission, about August 2025. No permit application date was found."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Location",
+    "Latest Activity"
+   ],
+   "notes": "Searched the Utah air permit list, the county records and news. No air permit, address or parcel was found. The Mitsubishi turbines in some coverage belong to Intermountain Power Project, not Creekstone. The engine type is not named in any source I found. Backup Power is not stated. No Latest Activity is proposed because the project is moving."
+  }
+ ],
+ "plant_findings": {},
+ "location": null,
+ "qa": [
+  {
+   "gem_unit_id": "G100001091057",
+   "concern_type": "Start year",
+   "question": "Should the first gas block of about 220 MW be a separate unit starting in 2027, with the rest later?",
+   "finding": "Business Wire on July 23, 2026 says the first block is about 220 MW from 43,000 Dth per day of gas, with power on site in 2027, and Energy Tech says about 300 MW of gas by 2027. KSL says the full gas plan is 2 GW of a 10 GW mix. GEM has a single unit starting in 2030.",
+   "recommendation": "Split into a first unit of about 220 MW with start year 2027 and a later unit for the remainder. Keep the 2030 date for the later unit.",
+   "note": "Business Wire, https://www.businesswire.com/news/home/20260723531990/en/, paragraph on gas capacity. Energy Tech, https://www.energytech.com/data-center-power/news/55359089/creekstone-seeking-multiple-distributed-energy-resources-for-utah-gigasite. KSL, https://www.ksl.com/article/51355852, which gives the 2 GW figure.",
+   "refs": [
+    "https://www.businesswire.com/news/home/20260723531990/en/",
+    "https://www.energytech.com/data-center-power/news/55359089/creekstone-seeking-multiple-distributed-energy-resources-for-utah-gigasite",
+    "https://www.ksl.com/article/51355852"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "220",
+    "Start year": "2027"
+   }
+  },
+  {
+   "gem_unit_id": "G100001091057",
+   "concern_type": "Location",
+   "question": "Can someone find the site address for the Creekstone Gigasite?",
+   "finding": "No address or parcel appeared in the news, the Utah air permit register or the county records I could reach. GEM's point is approximate.",
+   "recommendation": "Check Millard County planning records for the conditional use permit parcel and set the point from it.",
+   "note": "Searched the Utah Division of Air Quality permit list and found no Creekstone notice."
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Creekstone Energy",
+   "role": "owner",
+   "lookup_result": "Reuse existing entity ID (found in the entity system with --pg)."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.businesswire.com/news/home/20260723531990/en/",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Business Wire July 23, 2026."
+  },
+  {
+   "url": "https://www.energytech.com/data-center-power/news/55359089/creekstone-seeking-multiple-distributed-energy-resources-for-utah-gigasite",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Energy Tech."
+  },
+  {
+   "url": "https://www.ksl.com/article/51355852",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "KSL, rezoning and permit."
+  }
+ ]
+}

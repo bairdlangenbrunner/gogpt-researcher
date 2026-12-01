@@ -1,0 +1,333 @@
+{
+ "meta": {
+  "plant_id": "L100000104225",
+  "plant_name": "Intermountain power station",
+  "state": "Utah",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T12:41:38-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409456",
+   "unit_name": "Unit 3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Unit 3 is operating.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6481, generator 3. It reads status Operating, operating year 2025, month 10.\n- Open the Daily Herald article of 5 December 2025 at https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/. It quotes the agency spokesperson: one of the two planned gas units started commercial operation last October and the second was due later in December.\n- The Energy Information Administration article at https://www.eia.gov/todayinenergy/detail.php?id=67427 says a new gas combined cycle facility opened at the same site in late 2025.\n- The EIP page lists the plant as under construction. That page is drawn by scripts and I could not read it, and the EIA table and the agency's own statement are newer and more direct.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives operating year 2025 and month 10 for generator 3. Operating month 10 in the file."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "546.6",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf",
+      "https://www.ipautah.com/ipp-renewed/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ipautah.com/ipp-renewed/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The nameplate is 546.6 MW, not 420 MW.\n\nCapacity:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6481, generator 3. It reads 546.6 MW nameplate.\n- The air permit order of October 2025 at https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf, page 1 summary, says two 487 MW natural gas and hydrogen fired combined cycle units. The agency page at https://www.ipautah.com/ipp-renewed/ says 840 MW net for both units. Those are permit and net figures, so the EIA nameplate is the one to record."
+    },
+    "Status Detail": {
+     "value": "Unit 3 began commercial operation in October 2025, according to the Intermountain Power Agency spokesperson quoted in the Daily Herald on 5 December 2025.",
+     "refs": [
+      "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "New line to place above the existing text.\n\nStatus Detail:\n- Open the Daily Herald article at https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/. The sentence that starts 'In the meantime, the Intermountain Power Agency's natural gas project is still under development' gives the October start and the December plan for the second unit."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the air permit order at https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf. It lists the two combined cycle units as the new power plant and lists three diesel emergency generators and a fire pump engine separately.\n- The units supply the grid, so the current value of no is right. The permit does not use the words backup power."
+    }
+   },
+   "not_found": [
+    "Latest Activity (not filled for an operating unit)"
+   ],
+   "notes": "Operating. EIA nameplate 546.6 MW against GEM's 420 MW."
+  },
+  {
+   "gem_unit_id": "G100000409455",
+   "unit_name": "Unit 4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Unit 4 is operating.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6481, generator 4. It reads status Operating, operating year 2025, month 12.\n- Open the Daily Herald article of 5 December 2025 at https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/. It quotes the agency spokesperson: one of the two planned gas units started commercial operation last October and the second was due later in December.\n- The Energy Information Administration article at https://www.eia.gov/todayinenergy/detail.php?id=67427 says a new gas combined cycle facility opened at the same site in late 2025.\n- The EIP page lists the plant as under construction. That page is drawn by scripts and I could not read it, and the EIA table and the agency's own statement are newer and more direct.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2025,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives operating year 2025 and month 12 for generator 4. Operating month 12 in the file."
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "546.6",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf",
+      "https://www.ipautah.com/ipp-renewed/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ipautah.com/ipp-renewed/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The nameplate is 546.6 MW, not 420 MW.\n\nCapacity:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6481, generator 4. It reads 546.6 MW nameplate.\n- The air permit order of October 2025 at https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf, page 1 summary, says two 487 MW natural gas and hydrogen fired combined cycle units. The agency page at https://www.ipautah.com/ipp-renewed/ says 840 MW net for both units. Those are permit and net figures, so the EIA nameplate is the one to record."
+    },
+    "Status Detail": {
+     "value": "Unit 4 was due to start commercial operation in December 2025, according to the Intermountain Power Agency spokesperson quoted in the Daily Herald on 5 December 2025. The EIA table for October 2026 lists it as operating from December 2025.",
+     "refs": [
+      "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "New line to place above the existing text.\n\nStatus Detail:\n- Open the Daily Herald article at https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/. The sentence that starts 'In the meantime, the Intermountain Power Agency's natural gas project is still under development' gives the October start and the December plan for the second unit."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the air permit order at https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf. It lists the two combined cycle units as the new power plant and lists three diesel emergency generators and a fire pump engine separately.\n- The units supply the grid, so the current value of no is right. The permit does not use the words backup power."
+    }
+   },
+   "not_found": [
+    "Latest Activity (not filled for an operating unit)"
+   ],
+   "notes": "Operating. EIA nameplate 546.6 MW against GEM's 420 MW."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409456",
+   "concern_type": "Status",
+   "question": "Should the Energy Institute page showing Intermountain as under construction be ignored?",
+   "finding": "The Environmental Integrity Project page lists the plant as under construction. The EIA table for October 2026 and the agency spokesperson in December 2025 both say the gas units are operating.",
+   "recommendation": "Leave Status as operating. The Environmental Integrity Project listing is out of date.",
+   "note": "The page at https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1f6g is drawn by scripts and showed no text to my fetch, so I could not read its own source documents. Evidence for operating is in the status finding.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000409455",
+   "concern_type": "Equipment Manufacturer/Model",
+   "question": "Is there a public source for the technology change flagged by the Sierra Club list?",
+   "finding": "I found no public document that describes a change of technology beyond the units being built to burn natural gas and hydrogen. The Sierra Club list itself cannot be cited.",
+   "recommendation": "Make no change. The existing Mitsubishi M501JAC and combined cycle entries match the equipment described.",
+   "note": "The air permit order at https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf describes two natural gas and hydrogen fired combined cycle combustion turbines.",
+   "refs": [
+    "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "loaded and checked"
+  },
+  {
+   "url": "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "loaded and checked"
+  },
+  {
+   "url": "https://www.ipautah.com/ipp-renewed/",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "loaded and checked"
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "loaded and checked"
+  },
+  {
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67427",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "loaded and checked"
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1f6g",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Oil and Gas Watch is the source of a facility code only. The status of Intermountain rests on the EIA-860M file for October 2026, which lists the units as operating."
+  }
+ ]
+}

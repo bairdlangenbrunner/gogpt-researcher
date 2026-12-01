@@ -1,0 +1,724 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Utah",
+      "postal": "ut",
+      "kind": "state",
+      "slug": "utah",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-01T14:51:21-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 29
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001091057",
+      "concern_type": "Start year",
+      "question": "Should the first gas block of about 220 MW be a separate unit starting in 2027, with the rest later?",
+      "finding": "Business Wire on July 23, 2026 says the first block is about 220 MW from 43,000 Dth per day of gas, with power on site in 2027, and Energy Tech says about 300 MW of gas by 2027. KSL says the full gas plan is 2 GW of a 10 GW mix. GEM has a single unit starting in 2030.",
+      "recommendation": "Split into a first unit of about 220 MW with start year 2027 and a later unit for the remainder. Keep the 2030 date for the later unit.",
+      "refs": {
+        "links": [
+          "https://www.businesswire.com/news/home/20260723531990/en/",
+          "https://www.energytech.com/data-center-power/news/55359089/creekstone-seeking-multiple-distributed-energy-resources-for-utah-gigasite",
+          "https://www.ksl.com/article/51355852"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "220",
+        "Start year": "2027"
+      },
+      "gem_plant_id": "L100001081008",
+      "plant_name": "Creekstone Gigasite Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Business Wire, https://www.businesswire.com/news/home/20260723531990/en/, paragraph on gas capacity. Energy Tech, https://www.energytech.com/data-center-power/news/55359089/creekstone-seeking-multiple-distributed-energy-resources-for-utah-gigasite. KSL, https://www.ksl.com/article/51355852, which gives the 2 GW figure.",
+      "record_id": "L100001081008:G100001091057:qa-start-year-1",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091057",
+      "concern_type": "location",
+      "question": "Can someone find the site address for the Creekstone Gigasite?",
+      "finding": "No address or parcel appeared in the news, the Utah air permit register or the county records I could reach. GEM's point is approximate.",
+      "recommendation": "Check Millard County planning records for the conditional use permit parcel and set the point from it.",
+      "gem_plant_id": "L100001081008",
+      "plant_name": "Creekstone Gigasite Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched the Utah Division of Air Quality permit list and found no Creekstone notice.",
+      "record_id": "L100001081008:G100001091057:qa-location-2",
+      "concern_type_raw": "Location"
+    },
+    {
+      "gem_unit_id": "G100001094028",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner be Will-Power UT LLC instead of Will-Power OH LLC?",
+      "finding": "The air permit application and the Public Service Commission filings both say Will-Power UT, LLC. GEM shows Will-Power, OH LLC.",
+      "recommendation": "Use the existing Will-Power entity if the team does not record the Utah subsidiary. Otherwise add Will-Power UT LLC as a new entity.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.02.05_Eagle%20Mountain%20Power%20Plant_Application_32a5238b.pdf",
+          "https://pscdocs.utah.gov/electric/25docs/25266001/342811NtcRgstrnLrgSclGnrtnPrvdr11-24-2025.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083286",
+      "plant_name": "Eagle Mountain power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Application https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.02.05_Eagle%20Mountain%20Power%20Plant_Application_32a5238b.pdf, applicant block on the first page. Notice https://pscdocs.utah.gov/electric/25docs/25266001/342811NtcRgstrnLrgSclGnrtnPrvdr11-24-2025.pdf.",
+      "record_id": "L100001083286:G100001094028:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094123",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner be RTE 73 Energy LLC instead of Enyo Renewable Energy LLC?",
+      "finding": "The approval order names RTE 73 Energy, LLC as the permit holder, with an Enyo email address as contact. GEM shows Enyo Renewable Energy LLC.",
+      "recommendation": "Keep Enyo as parent and add RTE 73 Energy LLC as owner if the entity exists, otherwise create it.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=164446&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083337",
+      "plant_name": "Fairfield power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Approval order https://daqpermitting.utah.gov/DocViewer?IntDocID=164446&contentType=application/pdf, first page. Project file https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf.",
+      "record_id": "L100001083337:G100001094123:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094123",
+      "concern_type": "Plant name",
+      "question": "Should the plant be renamed to RTE 73 Power Plant and the city changed?",
+      "finding": "The permit calls the project RTE 73 Power Plant, and the modeling review calls it RTE 73 Fairfield Power Plant. The site is near Eagle Mountain, southwest of E 1000 N and Magnolia Road.",
+      "recommendation": "Keep the name Fairfield since GEM and local news use it, and add RTE 73 as an alternate name. Check the city against the address.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=164446&contentType=application/pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083337",
+      "plant_name": "Fairfield power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Approval order https://daqpermitting.utah.gov/DocViewer?IntDocID=164446&contentType=application/pdf, source information table.",
+      "record_id": "L100001083337:G100001094123:qa-plant-name-2"
+    },
+    {
+      "gem_unit_id": "G100001094123",
+      "concern_type": "location",
+      "question": "Should the City box change from Fairfield to Eagle Mountain for this plant?",
+      "finding": "The Division of Air Quality notice at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da places the plant at 'SW of Intersection E 1000 N and Magnolia Road, Eagle Mountain, UT'. The permit coordinate falls inside Eagle Mountain city, about 4.4 km east of the town of Fairfield.",
+      "recommendation": "Change City from Fairfield to Eagle Mountain when the new coordinates are entered.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf"
+        ]
+      },
+      "proposed_value": {
+        "City": "Eagle Mountain"
+      },
+      "gem_plant_id": "L100001083337",
+      "plant_name": "Fairfield power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The permit documents call the project the RTE 73 Power Plant and the New Eagle Mountain Power Plant. The word Fairfield appears only in the file name of the public notice. The engineer review at https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf gives the same address on page 2. Plant name changes were outside this location check.",
+      "record_id": "L100001083337:G100001094123:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100001072776",
+      "concern_type": "Number Of Engines",
+      "question": "Should the two Joule units be replaced by six site units of 69 gas engines each?",
+      "finding": "The six approval orders each list 69 natural gas engines of 3,392 hp (2.531 MW), about 174.6 MW per site and 1,047.8 MW in all. GEM shows 636 engines at 2.5 MW and 1,590 MW across two units. A county harvest table showing 216 generators for site 4 was a reading error; the order says 69.",
+      "recommendation": "Replace the two units with six units, one per site, each 69 engines at 2.531 MW and 174.6 MW, and set the plant total to about 1,047.8 MW. Keep the diesel emergency fleets as separate units.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=160548&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166254&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166255&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166256&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166257&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166258&contentType=application/pdf"
+        ]
+      },
+      "proposed_value": {
+        "Number Of Engines": "69",
+        "Capacity (MW)": "174.6"
+      },
+      "researcher_notes": "The orders are at IntDocID 160548, 166254, 166255, 166256, 166257 and 166258 on daqpermitting.utah.gov. ",
+      "gem_plant_id": "L100001063347",
+      "plant_name": "Joule Capital power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "record_id": "L100001063347:G100001072776:qa-number-of-engines-1",
+      "checks": [
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001072776",
+      "concern_type": "location",
+      "question": "Should the plant point be kept, and the six site coordinates be added to the notes?",
+      "finding": "GEM's point is on the Triple C Farms parcel at 11000 N McCornick Rd. The six permits give separate coordinates, spread over about 6 km, each exact from the permit.",
+      "recommendation": "Keep the plant point. If the units are split into six, give each unit its own site coordinates from the list in the note.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=160548&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166254&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166255&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166256&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166257&contentType=application/pdf",
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=166258&contentType=application/pdf"
+        ]
+      },
+      "gem_plant_id": "L100001063347",
+      "plant_name": "Joule Capital power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Coordinates come from the source information table on the first page of each order (UTM zone 12, NAD83), converted to decimal degrees:\n- Site 1: lat 39.18322, lon -112.37697, order IntDocID 160548, issued 2026-01-22, notice received June 18, 2025\n- Site 2: lat 39.20998, lon -112.35788, order IntDocID 166254, issued 2026-09-11, notice received July 7, 2025\n- Site 3: lat 39.17457, lon -112.35796, order IntDocID 166255, issued 2026-09-11, notice received July 29, 2025\n- Site 4: lat 39.18816, lon -112.40477, order IntDocID 166256, issued 2026-09-11, notice received July 29, 2025\n- Site 5: lat 39.20279, lon -112.37653, order IntDocID 166257, issued 2026-09-11, notice received July 29, 2025\n- Site 6: lat 39.2029, lon -112.395, order IntDocID 166258, issued 2026-09-11, notice received July 29, 2025",
+      "record_id": "L100001063347:G100001072776:qa-location-2",
+      "concern_type_raw": "Location"
+    },
+    {
+      "gem_unit_id": "G100001052201",
+      "concern_type": "Location accuracy",
+      "question": "Where is the Millard County Peaking Plant site?",
+      "finding": "No document I could open gives an address or a parcel. The annual report and the saved project page say only Millard County, and the Utah air permit register has no order for it yet.",
+      "recommendation": "Leave the approximate point as is. Check again when the air permit application or the Millard County conditional use permit is filed.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100001046250",
+      "plant_name": "Millard County Peaking Plant Power Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched the Utah Division of Air Quality register, Millard County commission minutes from 2025 and 2026, the Utah public notice site and the agency pages. None names the site. I could not download the Berkeley Lab queue file, so I could not read it myself.",
+      "record_id": "L100001046250:G100001052201:qa-location-accuracy-1",
+      "checks": [
+        25
+      ]
+    },
+    {
+      "gem_unit_id": "G100001052201",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the engine count of 10 and 20 MW each be changed?",
+      "finding": "The 2025 annual report gives 183 MW. Ten engines at 20 MW would be 200 MW.",
+      "recommendation": "Keep Number Of Engines and Capacity Per Engine as they are until an air permit gives the engine model and count.",
+      "refs": {
+        "links": [
+          "https://www.uamps.com/documents/annual/2025-uamps-annual-report.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001046250",
+      "plant_name": "Millard County Peaking Plant Power Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The 183 MW figure is in https://www.uamps.com/documents/annual/2025-uamps-annual-report.pdf.",
+      "record_id": "L100001046250:G100001052201:qa-capacity-mw-2",
+      "checks": [
+        10
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001052201",
+      "concern_type": "scope",
+      "question": "Is the Veyo waste heat recovery order a GEM plant?",
+      "finding": "The Division of Air Quality order at https://daqpermitting.utah.gov/DocViewer?IntDocID=167084&contentType=application/pdf covers one Ormat energy converter that uses exhaust heat from a Kern River compressor station turbine. It burns no fuel itself.",
+      "recommendation": "Do not add it. It is waste heat, not an oil or gas fired plant.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100001046250",
+      "plant_name": "Millard County Peaking Plant Power Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The order's project description says the facility 'uses exhausted heat from the Kern River Veyo CS turbines to generate energy for the electrical grid'.",
+      "record_id": "L100001046250:G100001052201:qa-scope-3"
+    },
+    {
+      "gem_unit_id": "G100001052339",
+      "concern_type": "Operator(s)",
+      "question": "Should the operator be Mosida Energy LLC instead of Enyo Renewable Energy?",
+      "finding": "The 2026 order says Mosida Energy, LLC 'owns and operates' the plant. The project file names Enyo Renewable Energy as the parent.",
+      "recommendation": "Change the operator to Mosida Energy LLC, or leave Enyo if the team records parent operators.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=164994&contentType=application/pdf"
+        ]
+      },
+      "proposed_value": {
+        "Operator(s)": "Mosida Energy LLC"
+      },
+      "gem_plant_id": "L100001046336",
+      "plant_name": "Mosida Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "See https://daqpermitting.utah.gov/DocViewer?IntDocID=164994&contentType=application/pdf for the parent company entry.",
+      "record_id": "L100001046336:G100001052339:qa-operator-s-1"
+    },
+    {
+      "gem_unit_id": "G100001093093",
+      "concern_type": "existence",
+      "question": "Should the diesel backup engines at Novva be added as a unit?",
+      "finding": "The order at https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf lists diesel emergency generators in sections II.A.3 to II.A.6, and a compliance evaluation at https://daqpermitting.utah.gov/DocViewer?IntDocID=157795&contentType=application/pdf covers 40 emergency engines. Their summed output was not totaled.",
+      "recommendation": "Add a separate backup power unit with Backup Power yes once the engine counts are totaled from the latest order.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+          "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001082659",
+      "plant_name": "Novva Utah Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I did not total the counts because the latest orders change them. The Grist article at https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/ says Novva asked for 96 diesel generators.",
+      "record_id": "L100001082659:G100001093093:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001093093",
+      "concern_type": "identity",
+      "question": "Is the Oracle Utah Computer Center permit part of this plant?",
+      "finding": "The permit harvest matched Oracle America at 6136 West 10120 South with 4 engines, 14.9 MW. The Novva orders are for 6524 West Old Bingham Highway, a different address and owner.",
+      "recommendation": "Treat the Oracle site as a separate data center backup fleet, below the 50 MW bar, and do not merge it with Novva.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001082659",
+      "plant_name": "Novva Utah Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Novva address is on page 1 of https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf.",
+      "record_id": "L100001082659:G100001093093:qa-identity-2"
+    },
+    {
+      "gem_unit_id": "G100001096379",
+      "concern_type": "Turbine/Engine Technology",
+      "question": "Should unit 1 stay unknown for technology?",
+      "finding": "The air permit application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.07_Red_Butte_Energy_Center_Application_for_Initial_Air_Construction_Permit_2ea585ce studies Siemens SGT-A65 turbines, ProEnergy PE6000 turbines or Wartsila 18V50DF engines, and picks none.",
+      "recommendation": "Leave unknown and check the Division of Air Quality register when an approval order is issued.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.07_Red_Butte_Energy_Center_Application_for_Initial_Air_Construction_Permit_2ea585ce"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001084833",
+      "plant_name": "Red Butte Energy Centre",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The register had no Red Butte order on 1 December 2026.",
+      "record_id": "L100001084833:G100001096379:qa-turbine-engine-technology-1",
+      "checks": [
+        10,
+        17
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096379",
+      "concern_type": "location",
+      "question": "Does the 27 km from Cedar City distance fit GEM's point?",
+      "finding": "The application says the station is about 27 km northwest of Cedar City. The article says about 7 miles northeast of Newcastle. GEM's point is exact and was not reopened.",
+      "recommendation": "Leave the point as is.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.07.07_Red_Butte_Energy_Center_Application_for_Initial_Air_Construction_Permit_2ea585ce",
+          "https://www.stgeorgeutah.com/news/ai-campus-proposed-in-iron-county-could-bring-500-jobs-on-site-power-generation-public/article_bcfedf59-aa3f-4ff8-92c0-438f38266f72.html"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001084833",
+      "plant_name": "Red Butte Energy Centre",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "GEM marks this point exact, so under the location rules the satellite view was not reopened. The article distance and the road description fit the point.",
+      "record_id": "L100001084833:G100001096379:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001094122",
+      "concern_type": "Owner(s)",
+      "question": "Is Westgen Pty Ltd the right owner of the Stratos Project power station?",
+      "finding": "The old developer page that named Westgen no longer opens. News reports I read name Kevin O'Leary and a development team but do not name Westgen.",
+      "recommendation": "Leave the owner as it stands until a document names the company that holds the project. Ask the project manager if the old page can be found in a saved copy.",
+      "refs": {
+        "links": [
+          "https://www.sltrib.com/news/environment/2026/05/20/kevin-oleary-utah-data-center/",
+          "https://www.deseret.com/utah/2026/05/12/everything-about-utah-stratos-project-data-center/"
+        ]
+      },
+      "gem_plant_id": "L100001083336",
+      "plant_name": "Stratos Project power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I opened the Salt Lake Tribune article at https://www.sltrib.com/news/environment/2026/05/20/kevin-oleary-utah-data-center/ and the Deseret News article at https://www.deseret.com/utah/2026/05/12/everything-about-utah-stratos-project-data-center/. Neither names Westgen. A web search for Westgen and the project returned nothing.",
+      "record_id": "L100001083336:G100001094122:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094122",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states the technology or backup power for Stratos?",
+      "finding": "I searched and found none. The developers have not named the generating equipment, and no air permit has been filed.",
+      "recommendation": "Leave Turbine/Engine Technology as unknown and Backup Power as no. Check the Division of Air Quality notices again when a notice of intent is filed.",
+      "refs": {
+        "links": [
+          "https://www.nrdc.org/press-releases/stratos-data-center-will-emit-air-pollution-linked-premature-deaths-and-health",
+          "https://governor.utah.gov/wp-content/uploads/FAQ-on-Stratos-Project.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083336",
+      "plant_name": "Stratos Project power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I opened the NRDC press release at https://www.nrdc.org/press-releases/stratos-data-center-will-emit-air-pollution-linked-premature-deaths-and-health, which says Stratos has not indicated which kind of power generation equipment it will use. The governor's FAQ at https://governor.utah.gov/wp-content/uploads/FAQ-on-Stratos-Project.pdf says no notice of intent has been submitted. The permit harvest for this plant found no matching permit.",
+      "record_id": "L100001083336:G100001094122:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001094122",
+      "concern_type": "location",
+      "question": "Can the Stratos site point be improved beyond the approximate point near Hansel Valley?",
+      "finding": "I found no street address or parcel for the power plant. Reports only say the 40,000 acre campus is in Hansel Valley, Box Elder County.",
+      "recommendation": "Leave the point and its approximate accuracy as they are until a permit application or county record names the site.",
+      "refs": {
+        "links": [
+          "https://www.deseret.com/utah/2026/05/12/everything-about-utah-stratos-project-data-center/"
+        ]
+      },
+      "gem_plant_id": "L100001083336",
+      "plant_name": "Stratos Project power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The Deseret News article at https://www.deseret.com/utah/2026/05/12/everything-about-utah-stratos-project-data-center/ says the project is split between three parcels in northern Utah and gives no address. The ladder stopped at the first rung.",
+      "record_id": "L100001083336:G100001094122:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100000403353",
+      "concern_type": "Planned retire",
+      "question": "Does any current PacifiCorp document still support a 2032 retirement of Gadsby?",
+      "finding": "The 2025 PacifiCorp Integrated Resource Plan Volume I at https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf names Gadsby only for air quality rules and cooling water, and its gas retirement table (Table 9.32 on page 257 of the text) is an image I could not read as text. The EIA-860M table for October 2026 shows no planned retirement year for generators 1 to 6.",
+      "recommendation": "Open Table 9.32 in the plan by eye. If Gadsby is not listed, keep the 2032 year, since no document removes it, and note that the 2023 plan was its last text source.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402187",
+      "plant_name": "Gadsby power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Not found:\n- The 2025 plan update of March 31, 2026 mentions Gadsby only for cooling water rules.\n- The Division of Air Quality order of January 8, 2026 and its project file say nothing about retirement.\n- The Utah Public Service Commission order of June 25, 2026 in docket 25-035-22 does not name Gadsby; I searched the saved text of the order for the plant name.",
+      "record_id": "L100000402187:G100000403353:qa-planned-retire-1",
+      "checks": [
+        21,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403355",
+      "concern_type": "Capacity (MW)",
+      "question": "Should units 3 to 6 use the EIA nameplate or the permit ratings?",
+      "finding": "The approval order at https://daqpermitting.utah.gov/DocViewer?IntDocID=160271&contentType=application/pdf describes boiler 3 as a 105 MW unit and each gas turbine as 43.5 MW, in the General Description section. EIA lists 113.6 MW and 60.4 MW. GEM has 134 MW and 71 MW.",
+      "recommendation": "Use the EIA nameplate figures of 113.6 MW and 60.4 MW as proposed, since the rule is nameplate electrical capacity. The permit figures are likely site or ISO ratings.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=160271&contentType=application/pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402187",
+      "plant_name": "Gadsby power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "The permit rates units 1 and 2 at 65 MW and 80 MW, against 69 MW each in EIA and GEM.",
+      "record_id": "L100000402187:G100000403355:qa-capacity-mw-2",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000409456",
+      "concern_type": "Status",
+      "question": "Should the Energy Institute page showing Intermountain as under construction be ignored?",
+      "finding": "The Environmental Integrity Project page lists the plant as under construction. The EIA table for October 2026 and the agency spokesperson in December 2025 both say the gas units are operating.",
+      "recommendation": "Leave Status as operating. The Environmental Integrity Project listing is out of date.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.heraldextra.com/news/2025/dec/05/ipp-coal-fired-units-are-no-longer-operating-as-state-government-searches-for-buyers/"
+        ]
+      },
+      "gem_plant_id": "L100000104225",
+      "plant_name": "Intermountain power station",
+      "country": "United States",
+      "unit_name": "Unit 3",
+      "fields": {},
+      "researcher_notes": "The page at https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1f6g is drawn by scripts and showed no text to my fetch, so I could not read its own source documents. Evidence for operating is in the status finding.",
+      "record_id": "L100000104225:G100000409456:qa-status-1",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000409455",
+      "concern_type": "Equipment Manufacturer/Model",
+      "question": "Is there a public source for the technology change flagged by the Sierra Club list?",
+      "finding": "I found no public document that describes a change of technology beyond the units being built to burn natural gas and hydrogen. The Sierra Club list itself cannot be cited.",
+      "recommendation": "Make no change. The existing Mitsubishi M501JAC and combined cycle entries match the equipment described.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104225",
+      "plant_name": "Intermountain power station",
+      "country": "United States",
+      "unit_name": "Unit 4",
+      "fields": {},
+      "researcher_notes": "The air permit order at https://daqpermitting.utah.gov/DocViewer?IntDocID=158288&contentType=application/pdf describes two natural gas and hydrogen fired combined cycle combustion turbines.",
+      "record_id": "L100000104225:G100000409455:qa-equipment-manufacturer-model-2"
+    },
+    {
+      "gem_unit_id": "G100000402012",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Lake Side CC2 capacity change from 728 MW to 655.2 MW?",
+      "finding": "The EIA table for October 2026 lists CT21 at 185.4 MW, CT22 at 185.4 MW and ST2 at 284.4 MW, which sum to 655.2 MW. GEM shows 728 MW.",
+      "recommendation": "Change CC2 capacity to 655.2 MW, matching how Block 1 was handled, unless a plant document gives a higher nameplate.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "655.2"
+      },
+      "gem_plant_id": "L100000402188",
+      "plant_name": "Lake Side power plant",
+      "country": "United States",
+      "unit_name": "CC2",
+      "fields": {},
+      "researcher_notes": "Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56237, rows CT21, CT22 and ST2. The brief did not ask for this check, so it is raised as a question and not as a change.",
+      "record_id": "L100000402188:G100000402012:qa-capacity-mw-1"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "QTS North Virtual Drive Data Center power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the QTS North Virtual Drive gas plant carry fifteen Solar Titan 350 turbines, about 570 megawatts?",
+      "finding": "The Division of Air Quality permit register lists a notice of intent completed April 22, 2026 for site 16342 with fifteen Solar Titan 350 simple cycle turbines. Solar Turbines rates the Titan 350 at 38 megawatts.",
+      "recommendation": "Open the register at https://daqpermitting.utah.gov, search the notices of intent for site 16342, and if it still reads fifteen Titan 350 turbines enter 15 engines at 38 megawatts, 570 megawatts, with the Solar Turbines page as a second source.",
+      "researcher_notes": "The register search page is not a citable address. Solar Turbines page: https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html. The record was added with capacity blank.",
+      "refs": {
+        "links": [
+          "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+          "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Solar Turbines product page for the Titan 350 package. Verifier passed on 38,000, the kilowatt rating."
+        },
+        {
+          "url": "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Aterio project page 'Eagle Mountain Data Center Campus BTM', meaning behind the meter. It names QTS Data Centers as developer, Eagle Mountain, Utah, energy source natural gas, plant type 'Natural Gas Simple Cycle', Solar Turbines as equipment provider, phase 1 site preparation and a construction start near August 7, 2026. A first verifier run on 'Natural Gas Simple Cycle' failed on spacing; a second run on QTS, Eagle Mountain and Simple Cycle passed. Aterio is a lead site."
+        }
+      ],
+      "source_task": "ut-datacenters",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ut:plant:qa-capacity-1",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000402187",
+      "plant_name": "Gadsby power station",
+      "concern_type": "Planned retire",
+      "question": "Should the 2032 planned retirement year come off Gadsby units 1 to 6?",
+      "finding": "Neither PacifiCorp's 2025 resource plan nor its March 2026 update retires Gadsby. Volume I, printed page 234, says the preferred portfolio keeps running all existing gas units through 2045, and Table 8.3 on page 194 shows the Gadsby retirement options were studied but not picked. The update's Table 7.9 on printed page 99 keeps existing gas in the eastern area flat at 3,535 MW from 2030 to 2039.",
+      "recommendation": "Remove the 2032 planned retirement year from Gadsby units 1 to 6 and leave it blank, citing Volume I of the 2025 plan, page 234.",
+      "researcher_notes": "Volume I of PacifiCorp's 2025 resource plan, filed March 31, 2025, is at https://pscdocs.utah.gov/electric/25docs/2503522/339034RMP2025IRPVlmI3-31-2025.pdf. On printed page 234 it reads: 'the preferred portfolio continues to operate all existing natural gas units through the' end of the study, which runs to 2045. Table 8.3 on printed page 194 lists retirement options for Gadsby, Lake Side and Currant Creek from 2028 to 2045. The model did not pick any of them. The plan update, filed March 31, 2026, is at https://pscdocs.utah.gov/electric/25docs/2503522/344582RdctdRMP2025IRPUpd3-31-2026.pdf. Table 7.9 on printed page 99 shows existing eastern gas at 3,535 MW every year from 2030 to 2039. The drops in 2040 and 2044 are the Wyoming coal units that were converted to gas. The EIA monthly generator file for October 2026 lists Gadsby generators 1 to 6 with no planned retirement year. The 2032 year in GEM cites the EIA monthly file for April 2022, which is four years old. The Public Service Commission order of June 25, 2026 at https://pscdocs.utah.gov/electric/25docs/2503522/3459302503522o6-25-2026.pdf accepts the plan and says nothing new about Gadsby.",
+      "refs": {
+        "links": [
+          "https://pscdocs.utah.gov/electric/25docs/2503522/339034RMP2025IRPVlmI3-31-2025.pdf",
+          "https://pscdocs.utah.gov/electric/25docs/2503522/344582RdctdRMP2025IRPUpd3-31-2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://pscdocs.utah.gov/electric/25docs/2503522/339034RMP2025IRPVlmI3-31-2025.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "value": "existing natural gas",
+          "note": "Volume I, printed page 234: the preferred portfolio continues to operate all existing natural gas units through the end of the study. Gadsby is also named in the text."
+        },
+        {
+          "url": "https://pscdocs.utah.gov/electric/25docs/2503522/344582RdctdRMP2025IRPUpd3-31-2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "value": "Gadsby",
+          "note": "The update names Gadsby; Table 7.9 on printed page 99 keeps existing eastern gas flat through 2039."
+        }
+      ],
+      "source_task": "ut-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ut:plant:qa-planned-retire-2",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100001083337",
+      "plant_name": "Fairfield power station",
+      "concern_type": "Status",
+      "question": "Is Fairfield the RTE 73 Power Plant approved in June 2026, and should it move to pre-construction?",
+      "finding": "A Utah Division of Air Quality approval order of June 25, 2026, number DAQE-AN162540001-26, approves the RTE 73 Power Plant near Eagle Mountain in Utah County for RTE 73 Energy, LLC. It covers twelve natural gas turbines of 47,000 kW each, which is 564 MW, the same twelve by 47 MW layout GEM has for Fairfield, and the contact on the letter writes from an Enyo Energy email address. GEM has Fairfield as announced, with Enyo Renewable Energy as owner.",
+      "recommendation": "Treat RTE 73 Power Plant as another name for Fairfield, add it to Other Name(s), cite the approval order as a Status Data Source and move the status to pre-construction with a milestone of June 2026. Add RTE 73 Energy, LLC as the project company only after an entity lookup.",
+      "researcher_notes": "The approval order is at the Division of Air Quality document viewer link. Its text layer is garbled, so the automatic check could not find the words; I read every page by optical character recognition. Page 1 is the cover letter, dated June 25, 2026, to Christine Mikell of RTE 73 Energy, LLC in Cottonwood Heights, with an enyo-energy.com email. Its title is Approval Order: New Eagle Mountain Power Plant. It says the notice of intent was received on February 7, 2025. Page 3 gives the source as RTE 73 Energy, LLC - RTE 73 Power Plant, southwest of the corner of East 1000 North and Magnolia Road, Eagle Mountain. Page 4 says the plant will include twelve 47,000 kW natural gas-fired turbines. Page 6, Section II.A.2, lists twelve turbines rated 53,900 kW each at standard conditions and 46,915 kW each at the site. The order also lists one emergency diesel engine of 1,340 horsepower, about 1 MW, and one fire pump of 275 horsepower; neither is a power unit for GEM. The Division of Air Quality site number is 16254. A Daily Herald legal notice of March 26, 2026 on the Utah Legals site carries the notice of intent for the same plant; its full text sits behind a challenge page, so I did not cite it. I found nothing that says construction has started.",
+      "refs": {
+        "links": [
+          "https://daqpermitting.utah.gov/DocViewer?IntDocID=164446&contentType=application/pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=164446&contentType=application/pdf",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "The document loads as a PDF, but its text layer is garbled, so the verifier failed on RTE 73 and on Eagle Mountain. Read by optical character recognition: page 1 cover letter dated June 25, 2026; page 4 says twelve 47,000 kW natural gas-fired turbines; page 6 Section II.A.2 gives 53,900 kW at standard conditions and 46,915 kW at the site, each."
+        }
+      ],
+      "source_task": "ut-records",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ut:plant:qa-status-3",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100001083286",
+      "plant_name": "Eagle Mountain power station",
+      "concern_type": "Status",
+      "question": "Should Eagle Mountain get a dated step for the February 6, 2026 power purchase agreement in docket 26-2660-01?",
+      "finding": "In docket 26-2660-01, Will-Power asks the Utah Public Service Commission to approve a closed private generation contract for Project Aquila. Its amended application of May 7, 2026 says the power purchase agreement was signed on February 6, 2026 and that Project Aquila is still in the pre-operational phase. The plant brief cites the 2025 registration in docket 25-2660-01 but not this docket, and the registration says up to 286 megawatts against 382.8 MW in GEM.",
+      "recommendation": "Add a Status Detail entry at the top saying Will-Power signed the power purchase agreement on February 6, 2026 and filed for approval in docket 26-2660-01, with the amended application as its link, and keep the status at pre-construction. Leave the capacity at 382.8 MW unless a document gives a nameplate figure, and note the 286 megawatt delivery figure in the notes.",
+      "researcher_notes": "The amended application of May 7, 2026 is on the Public Service Commission site. Paragraph 1 on page 2 says Will-Power and the customer executed the agreement on February 6, 2026. A later paragraph says Project Aquila is still in the pre-operational phase. The first application in the docket was filed March 24, 2026. The Division of Public Utilities filed its initial comments on November 24, 2026, and Rocky Mountain Power has intervened. The commission issued a scheduling order on November 13, 2026, so the docket is still open. The 2025 registration as a large-scale generation provider, filed November 24, 2025, says Will-Power is constructing Project Aquila in Eagle Mountain to reliably deliver up to 286 megawatts. The Utah Legals site lists Will-Power notice of intent notices in the Salt Lake Tribune of August 29 and 30, 2026. Their full text sits behind a challenge page, so they are not cited; the plant agent should check whether a new air permit application followed.",
+      "refs": {
+        "links": [
+          "https://pscdocs.utah.gov/electric/26docs/26266001/345263AmndAplctn5-7-2026.pdf",
+          "https://pscdocs.utah.gov/electric/25docs/25266001/342811NtcRgstrnLrgSclGnrtnPrvdr11-24-2025.pdf",
+          "https://pscdocs.utah.gov/electric/26docs/26266001/348127DPUIntlCmnts11-24-2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://pscdocs.utah.gov/electric/26docs/26266001/345263AmndAplctn5-7-2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Amended application of May 7, 2026 in docket 26-2660-01. The verifier passed on pre-operational, on Aquila and on February 6, 2026. Page 2, paragraph 1: Will-Power and customer executed the PPA on February 6, 2026."
+        },
+        {
+          "url": "https://pscdocs.utah.gov/electric/25docs/25266001/342811NtcRgstrnLrgSclGnrtnPrvdr11-24-2025.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Notice of registration as a large-scale generation provider, November 24, 2025, docket 25-2660-01. The verifier passed on 286 megawatts and on Aquila."
+        },
+        {
+          "url": "https://pscdocs.utah.gov/electric/26docs/26266001/348127DPUIntlCmnts11-24-2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Public Utilities initial comments of November 24, 2026 in docket 26-2660-01. The verifier passed on Will-Power."
+        }
+      ],
+      "source_task": "ut-records",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ut:plant:qa-status-4",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100000402186",
+      "plant_name": "Currant Creek power station",
+      "concern_type": "existence",
+      "question": "Should Currant Creek Block 2 and Block 3 be added now that PacifiCorp has an air permit notice of intent?",
+      "finding": "The Utah Division of Air Quality notice of intent register lists, for the Currant Creek site, a notice of intent completed on August 26, 2026 and described as Block 2 and Block 3 Expansion project. Two PacifiCorp queue requests at the Mona substation, T2-014 at 56 MW for February 2028 and T2-020 at 363.25 MW for June 2029, are likely the same expansion. GEM has only the operating unit CC1 at 649 MW, and the plant brief points at the queue requests but not at the notice of intent.",
+      "recommendation": "Add Currant Creek Block 2 and Block 3 as pre-construction units once the notice of intent document or its public notice gives the unit sizes. Until then, add them with capacity blank on the strength of the register entry and the queue requests, and ask the Division of Air Quality for the notice of intent if no document is posted.",
+      "researcher_notes": "The register row sits on the Division of Air Quality permitting site, on the tab for notices of intent received. That table loads by script, so the verifier could not see it and the link is not cited. The row is for site 12524, Currant Creek, completed August 26, 2026, engineer John Jenks, with the comment Block 2 and Block 3 Expansion project. I searched the Public Service Commission dockets since 2023, two web searches and the Utah Legals notices for Currant Creek. None names the expansion; Utah Legals shows only trustee sales. No public comment notice for this notice of intent has been posted yet. The PacifiCorp resource plan texts on hand do not mention Currant Creek.",
+      "refs": {},
+      "verifications": [
+        {
+          "url": "https://daqpermitting.utah.gov/NOI_Pub_H",
+          "ok": false,
+          "contains_value": false,
+          "name_found": false,
+          "note": "The notice of intent register tab. Its rows load by a script call after the page opens, so the verifier saw no table and failed. The row was read from the saved script response: site 12524, completed August 26, 2026, Block 2 and Block 3 Expansion project."
+        }
+      ],
+      "source_task": "ut-records",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ut:plant:qa-new-units-5",
+      "concern_type_raw": "new_units"
+    }
+  ]
+}

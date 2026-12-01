@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "plant_id": "L100000402346",
+  "plant_name": "Nebo power station",
+  "state": "Utah",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T12:39:41-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402005",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56177.\n- Generators GT1 and ST1 (unit code CC1) both read '(OP) Operating', operating year 2004, nameplate 65.0 MW and 75.0 MW, which sums to the 140 MW in GEM.\n- No retirement date, planned retirement, mothballing or owner change appears there. The Utah air permit register also shows an operating permit issued 2026-10-29, so the plant is still running.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2004,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M lists operating month 6, year 2004 for GT1 and ST1"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=153055&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=153055&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Division of Air Quality approval order issued 2025-02-21 at https://daqpermitting.utah.gov/DocViewer?IntDocID=153055&contentType=application/pdf and read the General Description under Source Information.\n- It says the facility has 'a nominal electric output of 141 MW' from a natural gas-fired combustion turbine in combined-cycle mode. It is the plant's main generating unit, not a backup fleet.\n- The same order lists two small diesel emergency generators as separate equipment that only run the facility's own loads. They are not the combined cycle unit.\n- So the value stays no."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit is still operating per the October 2026 EIA-860M table. Backup Power no is supported by the 2025 approval order."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 56177 GT1 and ST1 operating, 65.0 and 75.0 MW, operating 2004."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=153055&contentType=application/pdf",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Approval order names UAMPS as operator of the Nebo plant, 141 MW nominal, combined cycle."
+  }
+ ]
+}
