@@ -49,7 +49,11 @@ repeats the earlier one):
     4. running prose: "forty-eight (48) 3,000 kW diesel-fired emergency generators",
        "12 x 2.5 MW natural gas-fired engine generator sets", "EU-001 through EU-032 ...
        2,500 kWe each".
-Only the generator's electrical rating counts (kW, kWe, MW). Horsepower, brake horsepower and
+    5. equipment list tables (Virginia DEQ): rows rated in ekW or kWe, one per ekW mention, with the
+       count from "Sixty-two (62)", "(6 units)" or reference ranges such as "1 through 32". The
+       bhp beside the ekW is ignored. Tried with the others; a table that adds up to less than the
+       threshold stays unknown_capacity, because a permit's table can list only what it changed.
+Only the generator's electrical rating counts (kW, kWe, ekW, MW). Horsepower, brake horsepower and
 mechanical kilowatts (kWm) are never converted; when that is all a document gives, the
 engines are counted, the sum stays empty and the site is `unknown_capacity`.
 
@@ -147,7 +151,7 @@ NUMBER_WORDS = {
 
 GEN_NOUN = r"(?:generators?|gen[- ]?sets?|gensets?|generator sets?|engine[- ]generators?|engines?)"
 # An electrical rating. "kWm" (mechanical) and "g/kW-hr" never match.
-RATING = (r"(?P<kw>\d[\d,]*(?:\.\d+)?)\s*-?\s*(?P<u>kWe|kW|MWe|MW|kilowatts?|megawatts?)"
+RATING = (r"(?P<kw>\d{1,3}(?:,\s?\d{3})+(?:\.\d+)?|\d[\d,]*(?:\.\d+)?)\s*-?\s*(?P<u>ekW|kWe|kW|MWe|MW|kilowatts?|megawatts?)"
           r"(?:\s*\((?:kW|kWe|MW)\))?(?![\w/-])")
 RATING_RX = re.compile(RATING, re.I)
 MECH_RX = re.compile(r"mechanical|shaft|brake|\bbhp\b|\bhp\b|horsepower|kWm\b", re.I)
@@ -157,7 +161,7 @@ MECH_RX = re.compile(r"mechanical|shaft|brake|\bbhp\b|\bhp\b|horsepower|kWm\b", 
 
 def num(s):
     try:
-        return float(str(s).replace(",", "").strip())
+        return float(re.sub(r"[,\s]", "", str(s)))
     except (TypeError, ValueError):
         return None
 
@@ -252,7 +256,7 @@ def parse_generator_lines(text):
             return
         spans.append((s, e))
         mw = mw_of(kw, unit) if kw is not None else None
-        found.append(_unit(count, num(kw) * (1 if unit.lower().startswith("k") else 1000)
+        found.append(_unit(count, num(kw) * (1000 if unit.lower().startswith("m") else 1)
                            if kw is not None else None, mw, fuel_of(label), label, basis))
 
     # 1. "forty-eight (48) 3,000 kW diesel-fired emergency generators"
@@ -267,6 +271,13 @@ def parse_generator_lines(text):
                     r"[^.;]{0,140}?\b(?:each|per (?:engine|generator|unit))\b[^.;]{0,60}?" + RATING, re.I)
     for m in p2.finditer(t):
         add(m.start(), m.end(), int(m.group("n")), m.group("kw"), m.group("u"), m.group(0), "count, then each at rating")
+
+    # 2b. "Six (6) emergency diesel generators, 2,000 ekW each"
+    p2b = re.compile(r"\((?P<n>\d{1,4})\)\s+(?P<mid>[^.;:()]{0,80}?)\b" + GEN_NOUN + r"[^.;()]{0,40}?[,:]?\s*" + RATING + r",?\s*(?:each|per (?:engine|generator|unit))\b", re.I)
+    for m in p2b.finditer(t):
+        if MECH_RX.search(m.group("mid")):
+            continue
+        add(m.start(), m.end(), int(m.group("n")), m.group("kw"), m.group("u"), m.group(0), "count, then rating each")
 
     # 3. "12 x 2.5 MW natural gas-fired engine generator sets"
     p3 = re.compile(r"\b(?P<n>\d{1,4})\s*(?:x|×)\s*" + RATING + r"(?P<tail>[^.;:()]{0,60}?)\b" + GEN_NOUN, re.I)
@@ -423,6 +434,123 @@ def parse_eu_rows(text):
     return units
 
 
+# Virginia DEQ permits: an equipment list table (Reference No. | Equipment Description | Rated
+# Capacity | Delegated Federal Requirements | Original Permit Date). Cells wrap over several lines
+# in the layout text, ratings are in ekW (electrical kW) and sit next to the engine's bhp, which
+# is ignored. Each ekW rating is one table row; the row's lines are the lines nearest to it.
+VA_EKW_RX = re.compile(r"(?P<kw>\d{1,3}(?:,\s?\d{3})+(?:\.\d+)?|\d[\d,]*(?:\.\d+)?)\s*(?:ekW|kWe)\b", re.I)
+VA_PHRASE_RX = re.compile(r"(?:^|(?<=\s))(?:(?P<w>[A-Za-z]+(?:-[A-Za-z]+)?)[ \t]*)?\((?P<n>\d{1,4})\)(?=\s*[A-Za-z])")
+VA_UNITS_RX = re.compile(r"\((?P<n>\d{1,4})\s+units?\)", re.I)
+VA_RANGE_RX = re.compile(r"\b(?P<a>[A-Z]{0,4}[- ]?\d+(?:-\d+)?)\s+(?:through|thru)\s+(?P<b>[A-Z]{0,4}[- ]?\d+(?:-\d+)?)\b", re.I)
+VA_HEADER_RX = re.compile(r"\bCapacity\b", re.I)
+
+
+def _va_tail_int(ref):
+    m = re.search(r"(\d+)$", ref)
+    return int(m.group(1)) if m else None
+
+
+def _va_left(line):
+    return re.split(r"\s{3,}", line.strip())[0] if line.strip() else ""
+
+
+def parse_va_equipment_table(text):
+    """Rows of a Virginia DEQ equipment list rated in ekW -> units. Every table in the document
+    is read; the 'not previously permitted' and 'previously permitted' tables hold different
+    engines, so both count, and only a row repeated with the same references is dropped.
+    Horsepower (bhp) beside the ekW is ignored. A row whose count is a guess carries
+    uncertain=True, which keeps a short sum from reading as below the threshold."""
+    text = re.sub(r"(\d)[ \t]*\n\s*(ekW|kWe)\b", r"\1 \2", text or "")
+    lines = text.splitlines()
+    anchors, last_valid = [], None
+    for i, ln in enumerate(lines):
+        ms = list(VA_EKW_RX.finditer(ln))
+        if len(ms) != 1:
+            continue
+        ok = last_valid is not None and i - last_valid <= 16
+        if not ok:
+            ok = any(VA_HEADER_RX.search(lines[k]) and not VA_EKW_RX.search(lines[k])
+                     for k in range(max(0, i - 15), i))
+        if ok:
+            anchors.append((i, num(ms[0].group("kw"))))
+            last_valid = i
+    if not anchors:
+        return []
+    rows = {k: {"lines": [], "phrase": None, "units": None} for k in range(len(anchors))}
+    idx = [a[0] for a in anchors]
+
+    def near(i, after=None):
+        if after is True:   # first anchor at or after the line, within 6 lines
+            c = [k for k, a in enumerate(idx) if 0 <= a - i <= 6]
+            return c[0] if c else None
+        if after is False:  # last anchor at or before the line, within 8 lines
+            c = [k for k, a in enumerate(idx) if 0 <= i - a <= 8]
+            return c[-1] if c else None
+        best = min(range(len(idx)), key=lambda k: (abs(idx[k] - i), k))
+        return best if abs(idx[best] - i) <= 6 else None
+
+    for i in range(max(0, idx[0] - 8), min(len(lines), idx[-1] + 9)):
+        ln = lines[i]
+        if not ln.strip():
+            continue
+        for m in VA_PHRASE_RX.finditer(ln):
+            w = (m.group("w") or "").lower()
+            bare = not w and not ln[:m.start()].strip()
+            if int(m.group("n")) > 400 or int(m.group("n")) < 1:
+                continue    # a year such as (2013), not an engine count
+            if bare or (w and (words_to_int(w) is not None or w in ("hundred", "thousand"))):
+                k = near(i, True)
+                if k is None:
+                    k = near(i, False)
+                if k is not None and rows[k]["phrase"] is None:
+                    rows[k]["phrase"] = int(m.group("n"))
+        for m in VA_UNITS_RX.finditer(ln):
+            k = near(i, False)
+            if k is None:
+                k = near(i, True)
+            if k is not None and rows[k]["units"] is None:
+                rows[k]["units"] = int(m.group("n"))
+        k = near(i)
+        if k is not None:
+            rows[k]["lines"].append(ln)
+
+    units, seen = [], set()
+    for k, (i, kw) in enumerate(anchors):
+        if not kw or kw <= 0:
+            continue
+        r = rows[k]
+        joined = "\n".join(r["lines"])
+        uncertain = False
+        if r["phrase"]:
+            count = r["phrase"]
+        elif r["units"]:
+            count = r["units"]
+        else:
+            left = collapse(" ".join(_va_left(x) for x in r["lines"]))
+            total = 0
+            for m in VA_RANGE_RX.finditer(left):
+                a, b = _va_tail_int(m.group("a")), _va_tail_int(m.group("b"))
+                if a is not None and b is not None and b >= a:
+                    total += b - a + 1
+            count = total or 1
+            if not total:
+                ids = set(re.findall(r"\b(?:Gen|EG|G)[ -]?\d+[A-Z]?\b", joined, re.I))
+                if len(ids) >= 2:
+                    count, uncertain = len(ids), True   # a row listing several engines by id
+                elif re.search(r"\beach\b", joined, re.I):
+                    uncertain = True
+        label = re.sub(r"\s{3,}", " ", joined)
+        key = (collapse(joined), kw, count)
+        if key in seen:
+            continue
+        seen.add(key)
+        u = _unit(count, kw, kw / 1000.0, fuel_of(joined), label, "equipment table")
+        if uncertain:
+            u["uncertain"] = True
+        units.append(u)
+    return units
+
+
 def sum_fleet(units):
     """Electrical MW of the units that give one; None when none does."""
     known = [u for u in units if u.get("mw_each")]
@@ -446,7 +574,7 @@ def classify(summed, threshold, has_generators, incomplete=False, has_documents=
     return "unknown_capacity" if incomplete else "below_threshold"
 
 
-METHOD_RANK = {"inventory form": 4, "numbered generator lines": 3, "emission unit rows": 2, "prose": 1}
+METHOD_RANK = {"equipment table": 1.5, "inventory form": 4, "numbered generator lines": 3, "emission unit rows": 2, "prose": 1}
 
 
 def extract_fleet(text):
@@ -471,6 +599,9 @@ def extract_fleet(text):
     prose = parse_generator_lines(text)
     if prose:
         readings.append(("prose", prose, []))
+    va = parse_va_equipment_table(text)
+    if va:
+        readings.append(("equipment table", va, []))
     if not readings:
         return None
     usable = [r for r in readings if sum_fleet(r[1]) is not None]
@@ -649,7 +780,11 @@ def facilities_from_harvest(scope):
         for ap in f.get("active_permits", []) or []:
             if ap.get("number") and ap["number"] not in permits and ap.get("type", "").lower().startswith("air"):
                 permits.append(ap["number"])
-        apps = [a for a in (f.get("applications") or []) if a and a[0] == "Air"]
+        # Applications are ["Air", category, number, date, state] rows (Illinois) or dicts from an air-only
+        # harvest such as Virginia's ({number, type, received}); both become the row form.
+        apps = [["Air", a.get("type", ""), a.get("number", ""), a.get("received", ""), "filed"] if isinstance(a, dict) else a
+                for a in (f.get("applications") or []) if a]
+        apps = [a for a in apps if a[0] == "Air"]
         for a in apps:
             if len(a) > 2 and a[2] not in permits:
                 permits.append(a[2])
@@ -821,6 +956,7 @@ def analyze_site(site, gem_plants, threshold, max_docs, cache, offline=False):
         how = {"inventory form": "the equipment lines of the application form",
                "numbered generator lines": "the numbered generator lines",
                "emission unit rows": "the emission unit table",
+               "equipment table": "the equipment list table (ekW ratings, bhp ignored)",
                "prose": "the text"}[fleet["method"]]
         if any(u.get("total_only") for u in fleet["units"]):
             notes.append(f"Read {label} (route: {route}). It states a total generator capacity of about {total:,.0f} MW "
@@ -866,12 +1002,18 @@ def analyze_site(site, gem_plants, threshold, max_docs, cache, offline=False):
             rec["capacity_per_engine_mw"] = sizes.most_common(1)[0][0]
         hint = status_hint_for(best["doc"].get("name", ""))
         rec["phases"] = [dict(p, status_hint=hint) for p in fleet["phases"]]
-        incomplete = any(u.get("mw_each") is None for u in units)
+        incomplete = any(u.get("mw_each") is None or u.get("uncertain") for u in units)
         notes.insert(0, f"The sum comes from {best['doc']['name'] or 'the permit document'}"
                         f"{' (dated ' + rec['issue_date'] + ')' if rec['issue_date'] and rec['issue_date'] not in best['doc']['name'] else ''}.")
         if rec["capacity_per_engine_mw"] and len(sizes) > 1:
             notes.append("Engines differ in size; capacity per engine is the most common size.")
     has_generators = bool(best)
+    if best and best["fleet"]["method"] == "equipment table":
+        # a permit amendment's table may list only the engines it added or changed
+        incomplete = True
+        if rec["summed_nameplate_mw"] is not None and rec["summed_nameplate_mw"] < threshold:
+            notes.append("The equipment table adds up to less than the threshold, but a permit's table can list only the "
+                         "engines that permit changed, so the site stays unknown until the full fleet is checked.")
     verdict = classify(rec["summed_nameplate_mw"], threshold, has_generators, incomplete)
     if not docs:
         notes.append("No permit document is on record for this site yet. Search the state's permit "

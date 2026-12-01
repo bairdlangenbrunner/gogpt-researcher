@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "plant_id": "L100001090128",
+  "plant_name": "Amazon IAD-120/121/122 Data Center power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:33:08-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001102853",
+   "unit_name": "1-52",
+   "findings": {
+    "Number Of Engines": {
+     "value": "52",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit lists 52 engines in this group.\n\nEngine count:\n- Open the DEQ permit 74205-4 dated June 16, 2026 at https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000, equipment table. Reference numbers 1 through 52 are 'Fifty-two (52) Caterpillar 3516C-HD emergency diesel engine gen-sets', each 2,500 ekW."
+    },
+    "Capacity Per Engine": {
+     "value": "2.5",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Each engine is 2,500 kilowatts electrical, which is 2.5 MW.\n\nCapacity per engine:\n- DEQ permit 74205-4 at https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000, equipment table, reference numbers 1 through 52, '2,500 ekW (each unit)'."
+    },
+    "Capacity (MW)": {
+     "value": "130.0",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "52 engines at 2.5 MW is 130.0 MW.\n\nCapacity:\n- DEQ permit 74205-4 at https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000, equipment table, reference numbers 1 through 52. The permit also lists five other sets, shown in the question about the permit."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Caterpillar: 3516C-HD",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit names the model.\n\nModel:\n- DEQ permit 74205-4 at https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000, equipment table, 'Fifty-two (52) Caterpillar 3516C-HD emergency diesel engine gen-sets'."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit calls the engines emergency sets.\n\nBackup Power:\n- DEQ permit 74205-4 at https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000, Condition 6, 'Emergency Power Generation', and the equipment table 'emergency diesel engine gen-sets'."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Still operating as a data center with a current permit.\n\nStatus:\n- DEQ amended the air permit on June 16, 2026 at https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000. It supersedes the permit of November 15, 2024. I found no retirement or owner change. The permit itself does not say the data center is running. That comes from the earlier researcher's note and the data center sources already listed."
+    }
+   },
+   "not_found": [
+    "Start year"
+   ],
+   "notes": "The permit confirms 52 engines at 2.5 MW. The permit lists five more engine sets that GEM does not carry. No permit date for the start of operation was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001102853",
+   "concern_type": "scope",
+   "question": "Should the five extra engine sets in the June 2026 Amazon permit be added to this plant?",
+   "finding": "The June 16, 2026 permit lists 57 engines in all, 136.8 MW. GEM carries 52 engines and 130.0 MW. The other five are one 1,600 ekW engine, two 600 ekW engines and two 2,000 ekW engines marked T1 and T2.",
+   "recommendation": "Add a second unit for the five sets at 6.8 MW, or raise this unit to 136.8 MW with 57 engines, and keep the 52 engine group as it is. The first choice keeps unit names true.",
+   "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000 and go to the equipment table. Reference number 55 is 'One (1) Caterpillar 3512C' at 1,600 ekW. Reference numbers 53 and 54 are 'Two (2) Caterpillar C18' at 600 ekW each. T1 and T2 are 'Two (2) Caterpillar 3516C' at 2,000 ekW each. The sum is 130 plus 1.6 plus 1.2 plus 4.0, which is 136.8 MW. The permit covers IAD-120, IAD-121, IAD-122 and IAD-619. I did not read the PJM queue rows X4-039 or C01-1744, as neither is a data center row for this site.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "136.8",
+    "Number Of Engines": "57"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000",
+   "used_for": [
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Capacity (MW)",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "DEQ permit 74205-4 dated June 16, 2026."
+  },
+  {
+   "url": "https://publicevidence.org/records/amazon-data-services-inc-iad-120-121-122-air-permit-74205-4",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Existing source, carried forward. Not rechecked, as the DEQ permit itself was read."
+  }
+ ]
+}

@@ -12,6 +12,8 @@ Settled by the request (Baird 2026-11-24):
 
 Who is working North Carolina: nobody this quarter, as far as the export shows. No row carries an "ALQ42026" note. The notes carry "NF" (Natalia Fretz) with dates from 12/19/25 to 5/26/26, and the last scoped edits are May 2026. The unfiltered export shows Jeanette Lim updating the coal side of Marshall on 2026-06-08. There is no Amalia baseline to protect. Re-pull at run time and check again.
 
+Answered by Baird 2026-11-25 (these settle the list below): project calls, including the plan placeholders and the possible new plants, are the run's to make and go on the review page as staged suggestions under the usual rules, nothing waits for Baird; Dominion's plan is read again here for North Carolina's own plants, with no hand-off to the Virginia batch; reading the Utilities Commission site through real Chrome is fine; the order is Virginia, Wyoming, Utah, Arizona, Georgia, then North Carolina.
+
 For Baird to confirm (not decided here):
 
 1. Whether Virginia and North Carolina share the Dominion resource plan reading. `scopes/us-va/note.md` exists and another session is doing Virginia. The Dominion Energy VA and NC 2025 IRP placeholders (two announced units in the NC export) overlap. Proposed: the Virginia session reads the Dominion plan in full, this batch reads only the North Carolina parts and answers the two placeholders, and the two batches name each other in their notes. Needs your call so the two sessions do not stage conflicting edits to the same placeholders.

@@ -17,6 +17,8 @@ Is anyone working Georgia? The notes columns say no:
 - No row carries Amalia's "ALQ" tag, and nothing was edited in November. There are no open Assigned Comments threads (one completed thread on the PCA Valdosta Mill owner, 2024).
 - So the baseline is Natalia's May 2026 values. Re-pull at run time and compare the latest dates again before Stage C.
 
+Answered by Baird 2026-11-25 (these settle the list below): project calls, including what each Georgia Power plan placeholder becomes and any mill or new-plant adds, are the run's to make and go on the review page as staged suggestions under the usual rules, nothing waits for Baird; shared plans are read as often as the state needs; the order is Virginia, Wyoming, Utah, Arizona, Georgia, then North Carolina.
+
 For Baird to confirm before Stage A:
 
 1. Nobody is working Georgia this cycle, and Amalia has not started it (the notes columns say so).

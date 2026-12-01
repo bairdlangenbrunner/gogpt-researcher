@@ -1,0 +1,861 @@
+{
+ "meta": {
+  "task": "fam_federal",
+  "model": "sonnet",
+  "generated": "2026-12-01T00:00:00",
+  "done": true,
+  "urls_attempted": 22,
+  "urls_verified": 21,
+  "searched": [
+   "EIA 860M October 2026 and EIA 860 2025 for Virginia oil and gas plants",
+   "Unfiltered export by name, county and Other IDs",
+   "DEQ permits, PJM letters, Tenaska release, NRG release and 10-K",
+   "Possible-updates sheet and captive LNG workbook",
+   "CAMPD annual hours 2023 to 2025 for all Virginia units",
+   "ECHO per-plant name search",
+   "FERC eLibrary search API",
+   "SEC EDGAR full-text search"
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Low Moor power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Alleghany",
+    "City": "Covington",
+    "Latitude": "37.777",
+    "Longitude": "-79.892",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Virginia Electric and Power Co [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Virginia air permit 20675-5 of April 27, 2023, first page and equipment list: 'Low Moor CT Station' with '4 simple cycle combustion turbines' burning distillate oil."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M October 2026 generator sheet, row for Low Moor: 4 units of 20.7 MW, DFO, gas turbine, operating, 1971, with latitude and longitude."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "date": "1971",
+     "source": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    }
+   ],
+   "not_found": [
+    "Start month: only the year 1971 is given by the EIA monthly file and the air permit.",
+    "Exact point: only the EIA coordinates were found; no document gives an address point that was checked in imagery."
+   ],
+   "researcher_notes": "The US Energy Information Administration monthly generator file of October 2026 lists plant 3799, Low Moor, with units GT1 to GT4 at 20.7 MW each, Petroleum Liquids, distillate oil, gas turbine, operating since 1971. The Virginia air permit 20675-5 issued April 27, 2023 describes the Low Moor CT Station with four simple cycle combustion turbines burning distillate oil, built in 1971, at 9319 Rich Patch Road, Covington. The total is 82.8 MW. Searched the unfiltered export by plant name, county, owner and Other IDs; nothing matched. The nearest plant is Covington Westvaco, 9.4 km away, which is a different plant. A 2021 Dominion resource plan update lists Lowmoor CT 1 to 4 as peaking units burning light fuel oil, 48 MW in its table. No document found shows a planned retirement.",
+   "action": "Create Low Moor power station with the four unit rows below. Set Owner to Virginia Electric and Power Co at 100 percent.",
+   "units": [
+    {
+     "unit_name": "GT1",
+     "fields": {
+      "Fuel": "fossil liquids: light fuel oil",
+      "Status": "operating",
+      "Start year": "1971",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "20.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     }
+    },
+    {
+     "unit_name": "GT2",
+     "fields": {
+      "Fuel": "fossil liquids: light fuel oil",
+      "Status": "operating",
+      "Start year": "1971",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "20.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     }
+    },
+    {
+     "unit_name": "GT3",
+     "fields": {
+      "Fuel": "fossil liquids: light fuel oil",
+      "Status": "operating",
+      "Start year": "1971",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "20.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     }
+    },
+    {
+     "unit_name": "GT4",
+     "fields": {
+      "Fuel": "fossil liquids: light fuel oil",
+      "Status": "operating",
+      "Start year": "1971",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "20.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:low-moor-power-station"
+  },
+  {
+   "plant_name": "Northern Neck power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Richmond",
+    "City": "Warsaw",
+    "Latitude": "37.95",
+    "Longitude": "-76.711",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Virginia Electric and Power Co [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Virginia air permit 40198-6 of January 1, 2024, equipment list: 'Northern Neck CT Station', 'four General Electric Model PB5221' simple cycle turbines burning number 2 distillate oil."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M October 2026 generator sheet, row for Northern Neck: 4 units of 20.7 MW, DFO, gas turbine, operating, 1971, with latitude and longitude."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "date": "1971",
+     "source": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    }
+   ],
+   "not_found": [
+    "Start month: only the year 1971 is given by the EIA monthly file and the air permit.",
+    "Exact point: only the EIA coordinates were found; no document gives an address point that was checked in imagery."
+   ],
+   "researcher_notes": "The US Energy Information Administration monthly generator file of October 2026 lists plant 3800, Northern Neck, with units GT1 to GT4 at 20.7 MW each, distillate oil, gas turbine, operating since 1971, in Richmond County. The Virginia air permit 40198-6 issued January 1, 2024 describes the Northern Neck CT Station at 819 Indian Field Rd, Warsaw, with four General Electric Model PB5221 simple cycle turbines burning number 2 distillate oil, plus a small diesel blackstart engine. The total is 82.8 MW. Searched the unfiltered export by plant name, county, owner and Other IDs; nothing matched. A 2021 Dominion resource plan update lists Northern Neck CT 1 to 4 at Warsaw as peaking units burning light fuel oil. No document found shows a planned retirement.",
+   "action": "Create Northern Neck power station with the four unit rows below. Set Owner to Virginia Electric and Power Co at 100 percent.",
+   "units": [
+    {
+     "unit_name": "GT1",
+     "fields": {
+      "Fuel": "fossil liquids: light fuel oil",
+      "Status": "operating",
+      "Start year": "1971",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "20.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     }
+    },
+    {
+     "unit_name": "GT2",
+     "fields": {
+      "Fuel": "fossil liquids: light fuel oil",
+      "Status": "operating",
+      "Start year": "1971",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "20.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     }
+    },
+    {
+     "unit_name": "GT3",
+     "fields": {
+      "Fuel": "fossil liquids: light fuel oil",
+      "Status": "operating",
+      "Start year": "1971",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "20.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     }
+    },
+    {
+     "unit_name": "GT4",
+     "fields": {
+      "Fuel": "fossil liquids: light fuel oil",
+      "Status": "operating",
+      "Start year": "1971",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "20.7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:northern-neck-power-station"
+  },
+  {
+   "plant_name": "Buchanan Generation power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Buchanan",
+    "City": "Marvin",
+    "Other Name(s)": "Garden Creek",
+    "Latitude": "37.175278",
+    "Longitude": "-81.96139",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Buchanan Generation [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-1-2-deactivation-letter.pdf"
+    ],
+    "Other Name(s) Data Source": [
+     "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-1-2-deactivation-letter.pdf"
+    ],
+    "links": [
+     "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-1-2-deactivation-letter.pdf",
+     "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-unit-1-unit-2-pjm-response.pdf",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.power-eng.com/coal/consol-energy-places-88-mw-generating-facility-into-commercial-service/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-1-2-deactivation-letter.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Letter of March 14, 2025 from Buchanan Generation, LLC to PJM: deactivation of Buchanan Units 1 and 2 'effective July 1, 2025'; the PJM market plant name given is AEP GARDEN CREEK."
+    },
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-unit-1-unit-2-pjm-response.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM letter of May 30, 2025 to Buchanan Generation, LLC: 'Buchanan Unit 1 & Unit 2 may deactivate on 7/1/2025'."
+    },
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Virginia air permit 11390-20 of October 19, 2023: 'Buchanan Generating Station', 'two General Electric LM6000PC SPRINT' simple cycle turbines burning coal seam methane gas, off State Route 2 one mile southwest of Marvin."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA-860M October 2026, Buchanan Generation LLC rows: units 1 and 2 at 44 MW each, natural gas fired combustion turbine, June 2002. The file still shows them as operating, which the PJM letters contradict."
+    },
+    {
+     "url": "https://www.power-eng.com/coal/consol-energy-places-88-mw-generating-facility-into-commercial-service/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Power Engineering story of 2002 that CONSOL Energy placed an 88 MW generating facility in service; names Buchanan."
+    },
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Air permit 11390-20, plant description: 'rated peak load of 50.58 MW output' for each turbine; a peak rating, so the EIA nameplate of 44 MW is used."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "date": "2002-06",
+     "source": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    },
+    {
+     "status": "retired",
+     "date": "2025-07-01",
+     "source": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-unit-1-unit-2-pjm-response.pdf"
+    }
+   ],
+   "not_found": [
+    "Owner shares: the EIA annual ownership table lists CONSOL Energy 50 percent with the joint venture company and FirstEnergy Generation Corp for the rest. No current document was found that confirms who holds the shares after the 2025 deactivation, so the plant company is staged alone at 100 percent.",
+    "Exact point: only the EIA coordinates were found.",
+    "Nameplate difference: permit rating 50.58 MW per turbine against EIA nameplate 44.0 MW; the EIA Nameplate Capacity column was used."
+   ],
+   "researcher_notes": "The US Energy Information Administration monthly generator file of October 2026 lists plant 55738, Buchanan Generation LLC, two units of 44 MW each, 88 MW total, gas turbines, operating since June 2002, Buchanan County. The Virginia air permit 11390-20 says the two General Electric LM6000PC SPRINT turbines burn coal seam methane gas. Buchanan Generation, LLC told PJM on March 14, 2025 that it would deactivate Units 1 and 2 on July 1, 2025, and PJM replied on May 30, 2025 that they may deactivate on that date. The EIA monthly file has not been updated. A 2002 trade story says CONSOL Energy placed the 88 MW facility in service. The unfiltered export has no plant with this name, county, owner or EIA ID 55738. No document was found that says the units were later dismantled or returned to service. Nameplate: the EIA monthly file's Nameplate Capacity column gives 44.0 MW for each unit (net summer 43 and 41 MW). The Virginia air permit 11390-20 gives a 'rated peak load of 50.58 MW output' for each turbine, which is a peak output rating, not a nameplate. GEM records nameplate, so 44 MW per unit and 88 MW total are staged. Federal Energy Regulatory Commission filings show the plant cancelled its rate schedules in July 2025 and ended its exempt wholesale generator status on July 28, 2025. EPA emissions data shows 2,747 and 1,747 operating hours for units 1 and 2 in 2023 and zero in 2024 and 2025.",
+   "action": "Create Buchanan Generation power station with the two unit rows below, status retired, retired year 2025. Set Owner to Buchanan Generation at 100 percent.",
+   "units": [
+    {
+     "unit_name": "Unit 1",
+     "fields": {
+      "Fuel": "fossil gas: coalbed methane",
+      "Status": "retired",
+      "Start year": "2002",
+      "Retired year": "2025",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "44.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Status Data Source": [
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-unit-1-unit-2-pjm-response.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Retired year Data Source": [
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-unit-1-unit-2-pjm-response.pdf"
+      ]
+     }
+    },
+    {
+     "unit_name": "Unit 2",
+     "fields": {
+      "Fuel": "fossil gas: coalbed methane",
+      "Status": "retired",
+      "Start year": "2002",
+      "Retired year": "2025",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "44.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Status Data Source": [
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-unit-1-unit-2-pjm-response.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Start year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Retired year Data Source": [
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/buchanan-unit-1-unit-2-pjm-response.pdf"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:buchanan-generation-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100000402350",
+   "plant_name": "Bear Garden power station",
+   "concern_type": "capacity",
+   "question": "Is the Bear Garden capacity of 642.8 MW too high?",
+   "finding": "The EIA 2025 annual Generator table lists Bear Garden units 1A at 145 MW, 1B at 152 MW and 1C at 262 MW, a total of 559 MW. GEM has 642.8 MW.",
+   "recommendation": "Check the Dominion nameplate in the air permit or resource plan. If it matches 559 MW, change the capacity and cite that document.",
+   "researcher_notes": "EIA 2025 annual file, Generator tab, plant Bear Garden, three rows. Separately, a possible-updates row says Dominion plans a 51 MW uprate in 2029.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip"
+   ],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100000402168",
+   "plant_name": "Louisa generation facility (VA)",
+   "concern_type": "capacity",
+   "question": "Should the Louisa capacities change to the EIA values?",
+   "finding": "The EIA 2025 table lists Louisa units 1 to 4 at 86.7 MW each and unit 5 at 198.9 MW. GEM has 85 MW and 171 MW.",
+   "recommendation": "Check the Old Dominion Electric Cooperative filings for nameplate values before changing anything.",
+   "researcher_notes": "EIA 2025 annual file, Generator tab, Louisa rows. Winter and summer ratings can differ from nameplate.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip"
+   ],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100000402360",
+   "plant_name": "Remington power station",
+   "concern_type": "capacity",
+   "question": "Should the Remington unit capacity of 190 MW be revised?",
+   "finding": "The EIA 2025 table lists Remington units at 178.5, 170, 178.5 and 178.5 MW. GEM has 190 MW each.",
+   "recommendation": "Find the owner's nameplate in an air permit or resource plan and keep 190 MW only if it is a nameplate value.",
+   "researcher_notes": "EIA 2025 annual file, Generator tab, Remington rows.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip"
+   ],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100000401626",
+   "plant_name": "Tenaska Virginia generating station",
+   "concern_type": "owner",
+   "question": "Should the parents of Tenaska Virginia drop Tokyo Electric Power and Chubu Electric?",
+   "finding": "A Tenaska release of September 19, 2025 says JERA Americas sold its indirect interest in Tenaska Virginia, closed September 15, 2025, to Tenaska and Tyr Energy. GEM still lists Tokyo Electric Power and Chubu Electric at 8.8 percent each.",
+   "recommendation": "Ask the ownership team to restate the parent shares from the release and the TC Generation structure, citing the release.",
+   "researcher_notes": "Release text: the transfer is of JERA's 50 percent interest in TC Generation LLC, shared with a Tyr Energy unit of ITOCHU. Share percentages were not published.",
+   "refs": [
+    "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tenaska press release of September 19, 2025, paragraph on the three plants including Tenaska Virginia and the transfer closing September 15, 2025."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000409245",
+   "plant_name": "Commonwealth Chesapeake power station",
+   "concern_type": "owner",
+   "question": "Did the JERA Americas share transfer of September 2025 change ownership of Commonwealth Chesapeake?",
+   "finding": "The release names Tenaska Virginia, Kiamichi and Gateway only. No link to Commonwealth Chesapeake was found.",
+   "recommendation": "Leave the owner as it is unless a document names Commonwealth Chesapeake in a sale.",
+   "researcher_notes": "Searched news and the Tenaska release; none names this plant.",
+   "refs": [
+    "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/"
+   ],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Possum Point and Ladysmith power stations",
+   "concern_type": "capacity",
+   "question": "Are the Possum Point and Ladysmith uprates real changes to capacity?",
+   "finding": "Possible-updates rows 220 and 221 list a 44 MW uprate at Possum Point unit G784 and Ladysmith units rising to 190 MW each. GEM shows Ladysmith at 187 MW.",
+   "recommendation": "Check the PJM queue entries and the Dominion resource plan for in-service dates before editing capacity.",
+   "researcher_notes": "Rows read from the possible-updates sheet on December 1, 2026. The queue agent covers PJM entries.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Dominion Energy Inc",
+   "concern_type": "owner",
+   "question": "Should the pending NextEra purchase of Dominion be recorded?",
+   "finding": "NextEra agreed on May 18, 2026 to buy Dominion in an all-stock deal (possible-updates row 219). The deal has not closed.",
+   "recommendation": "Make no owner change until the deal closes; recheck at closing.",
+   "researcher_notes": "Row 219 of the possible-updates sheet.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "CPV Smyth Generation (plant 58878)",
+   "concern_type": "status",
+   "question": "Was the 1,017 MW CPV Smyth project cancelled before 2020?",
+   "finding": "The EIA 2026 monthly file lists CPV Smyth Generation, 1,017 MW combined cycle in Smyth County, as canceled or postponed. GEM does not have it.",
+   "recommendation": "Do not add a project cancelled before 2020. Check a news date and add it as cancelled only if it was cancelled in 2020 or later.",
+   "researcher_notes": "EIA-860M October 2026, Canceled or Postponed sheet.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100000402086",
+   "plant_name": "Wolf Hills Energy power station",
+   "concern_type": "owner",
+   "question": "Does the owner of Wolf Hills Energy need any change after the August 2026 sale?",
+   "finding": "AEP's quarterly report for September 30, 2026 says AEP Generation Resources completed the purchase of 100 percent of Wolf Hills Energy, LLC in August 2026, and reports it as 263 MW net. GEM already lists AEP Generation Resources Inc at 100 percent. The FERC notice of consummation is dated August 24, 2026.",
+   "recommendation": "Keep the owner as AEP Generation Resources Inc and add the AEP quarterly report as the owner source; also compare the unit capacities with the 263 MW net figure.",
+   "researcher_notes": "AEP quarterly report, Note 6, Acquisitions table: 'AGR Wolf Hills Natural Gas Bristol, VA August 2026 263'. FERC docket EC26-81, accession 20260824-5151. The seller's name was not found because the application file could not be downloaded.",
+   "refs": [
+    "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "AEP quarterly report, Note 6 Acquisitions: 'AGR completed the acquisition of 100% of the equity interests in Wolf Hills Energy, LLC'."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402354",
+   "plant_name": "Elizabeth River power station",
+   "concern_type": "status",
+   "question": "Should the Elizabeth River units be changed from mothballed to operating?",
+   "finding": "EPA emissions data shows CT-1, CT-2 and CT-3 ran 429, 604 and 127 hours in 2023, 131, 108 and 95 hours in 2024, and 757, 258 and 788 hours in 2025. GEM lists all three as mothballed.",
+   "recommendation": "Change the status of all three units to operating and say the source is the EPA annual emissions file; confirm with a Dominion document if one is found.",
+   "researcher_notes": "Source: EPA CAMPD annual apportioned emissions for Virginia, the Elizabeth River Combustion Turbine Sta rows for 2023, 2024 and 2025, column sumOpTime. A status change rests on one publisher, so it stays yellow.",
+   "refs": [
+    "https://api.epa.gov/easey/streaming-services/emissions/apportioned/annual?stateCode=VA&year=2025"
+   ],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100000401853",
+   "plant_name": "Doswell energy center",
+   "concern_type": "owner",
+   "question": "Should the Doswell owner name change from Doswell LP to Doswell, LLC?",
+   "finding": "The Federal Energy Regulatory Commission accepted a notice of succession on June 29, 2026 that renames Doswell Limited Partnership as Doswell, LLC, effective February 13, 2026. NRG's SEC exhibit lists Doswell Limited Partnership at 1,210 MW in the LS Power portfolio NRG bought on January 30, 2026.",
+   "recommendation": "Change the owner name to Doswell LLC with NRG Energy as parent at 100 percent, citing the FERC order, and check the unit capacities against the 1,210 MW plant total.",
+   "researcher_notes": "FERC eLibrary accession 20260629-3027, docket ER26-2334, and filing 20260428-5190. SEC exhibit 99.1 of March 2, 2026, plant table row 'Doswell Limited Partnership Hanover County, VA 1210 MW'.",
+   "refs": [
+    "https://www.sec.gov/Archives/edgar/data/1013871/000110465926022295/tm267426d2_ex99-1.htm"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926022295/tm267426d2_ex99-1.htm",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Exhibit 99.1 plant table row for Doswell Limited Partnership, Hanover County, VA, 1210 MW."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Commonwealth Chesapeake, Tasley and Possum Point units 3 and 4",
+   "concern_type": "status",
+   "question": "Are the very low operating hours at Commonwealth Chesapeake and Tasley a reason to change status?",
+   "finding": "Commonwealth Chesapeake CT-004 to CT-007 ran 47 to 167 hours a year in 2023 to 2025 and Tasley TA10 about 110 hours a year. Possum Point units 3 and 4 and Bremo have no records for those years.",
+   "recommendation": "Make no status change; these units run, though rarely. Leave Possum Point units 3 and 4 alone unless GEM lists them.",
+   "researcher_notes": "EPA CAMPD annual file, sumOpTime column. GEM has Bremo units 3 and 4 as retired in 2014.",
+   "refs": [],
+   "verifications": []
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "eia-860m": {
+    "status": "searched",
+    "how": "Opened the October 2026 monthly generator file (released November 24, 2026) and filtered Virginia oil and gas plants on the Operating, Planned, Canceled or Postponed and Retired sheets. Compared every plant to the unfiltered export by EIA plant ID and name.",
+    "found": "Three operating plants at or above 50 MW are missing from GEM: Low Moor 3799 and Northern Neck 3800 (82.8 MW each) and Buchanan Generation 55738 (88 MW). All three are staged as adds. The Planned sheet holds only Chesterfield units CERC1 to CERC4 at 250 MW each, which GEM has. The Canceled or Postponed sheet lists CPV Smyth Generation, plant 58878, 1,017 MW combined cycle in Smyth County, which GEM does not have; it is a cancelled project of an earlier cycle and is not tracked before 2020. Retirements since 2020 (Possum Point 5, Yorktown 3, Chesterfield 5 and 6) are already in GEM. Smaller operating oil and gas plants not in GEM are all under 50 MW.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "work/eia/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-01"
+   },
+   "eia-860": {
+    "status": "searched",
+    "how": "Downloaded the 2025 annual release and read the Generator, Proposed, Retired and Ownership tables for Virginia oil and gas plants.",
+    "found": "Low Moor and Northern Neck are 20.7 MW per unit, unchanged. Buchanan ownership shows CONSOL Energy 50 percent and Buchanan Generation LLC 50 percent on unit 1, and CONSOL Energy and FirstEnergy Generation Corp on unit 2. Capacity differences from GEM are in questions: Bear Garden 559 MW against 642.8 in GEM, Louisa units 1 to 4 at 86.7 MW against 85 and unit 5 at 198.9 against 171, and Remington units of 178.5 and 170 MW against 190. The Proposed table has only Chesterfield CERC1 to CERC4.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+     "batches/us-va/work_scope/fam_federal/860_2025/"
+    ],
+    "date": "2026-12-01"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Attempt 1: ran the ECHO air facility search (air_rest_services.get_facilities, p_st=VA, p_fn name) for each GEM Virginia plant name and for Low Moor, Northern Neck and Buchanan Generation, then read the result list. Attempt 2: repeated the searches the service rejected with too-many-requests errors, with pauses.",
+    "found": "Every GEM plant with a power-plant name matched an ECHO air facility, including Dominion Low Moor CT Station (Covington), Dominion Northern Neck CT Station (Warsaw) and Buchanan Generation, LLC (Oakwood). Matches such as City Point Energy Center (Hopewell), Hopewell Power Generation, Louisa Generating Company and Chickahominy Power belong to plants already in GEM or fall below 50 MW in the EIA file. No new gas or oil power plant of 50 MW or more was found. Name searches for data center sites returned nothing useful and go to the data center agents.",
+    "read": [
+     "https://echodata.epa.gov/echo/air_rest_services.get_facilities",
+     "https://echodata.epa.gov/echo/air_rest_services.get_qid",
+     "scopes/us-va/work/permits/_epa.md"
+    ],
+    "date": "2026-12-01"
+   },
+   "epa-rblc": {
+    "status": "searched",
+    "how": "Searched the saved RACT/BACT/LAER Clearinghouse harvest for Virginia combustion turbine and engine entries.",
+    "found": "No entry named a new power plant of 50 MW or more outside plants GEM has and the data center sites handled by the data center agents.",
+    "read": [
+     "scopes/us-va/work/permits/_rblc.md"
+    ],
+    "date": "2026-12-01"
+   },
+   "epa-campd": {
+    "status": "searched",
+    "how": "Attempt 1: pulled the CAMPD annual apportioned emissions file for Virginia for 2023, 2024 and 2025 from api.epa.gov/easey with the demo key (35 facilities, every unit). Compared the operating hours (sumOpTime) of every unit to the GEM Virginia plants.",
+    "found": "No gas or oil unit at a GEM plant sits idle for two years, with one exception. Buchanan Units 1 and 2 report 2,747 and 1,747 hours in 2023 and zero in 2024 and 2025, which supports the July 2025 deactivation. Elizabeth River CT-1, CT-2 and CT-3, listed mothballed in GEM, ran 429, 604 and 127 hours in 2023, 131, 108 and 95 hours in 2024, and 757, 258 and 788 hours in 2025, so they are operating. Commonwealth Chesapeake CT-004 to CT-007 ran 47 to 167 hours a year and Tasley TA10 about 110 hours a year: low but operating. Chesterfield 5 and 6 and Yorktown 3 report only 2023, matching their retirements. Possum Point units 3 and 4 and Bremo have no CAMPD records for 2023 to 2025, and GEM has Bremo as retired in 2014.",
+    "read": [
+     "https://api.epa.gov/easey/streaming-services/emissions/apportioned/annual?stateCode=VA&year=2023",
+     "https://api.epa.gov/easey/streaming-services/emissions/apportioned/annual?stateCode=VA&year=2024",
+     "https://api.epa.gov/easey/streaming-services/emissions/apportioned/annual?stateCode=VA&year=2025"
+    ],
+    "date": "2026-12-01"
+   },
+   "ferc-elibrary": {
+    "status": "searched",
+    "how": "Attempt 1: POSTed the eLibrary search the page itself sends (elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch) for Doswell, Tenaska Virginia, Wolf Hills Energy and Buchanan Generation, filed June 2024 to December 2026. Attempt 2: searched docket EC26-81 for the Wolf Hills buyer. Attempts 3 and 4: tried two download addresses for the application file; one returned a web page and one a 405 error instead of the document.",
+    "found": "Doswell: Doswell, LLC filed a notice of succession for Doswell Limited Partnership effective February 13, 2026 (accession 20260428-5190, docket ER26-2334, accepted June 29, 2026). Tenaska Virginia Partners: Section 203 application EC24-91 and its notice of consummation of August 30, 2024, then rate settlement dockets. Wolf Hills: the joint application EC26-81 of March 30, 2026 by AEP Generation Resources Inc, with attached files named 'AEP Buys Wolf Hills', and the notice of consummation of August 24, 2026 (accession 20260824-5151). Buchanan Generation: notice of cancellation of its reactive rate schedule effective July 2, 2025 (ER25-2757) and of its market-based rate tariff effective July 29, 2025 (ER25-2997), and a July 28, 2025 notice ending exempt wholesale generator status (EG02-139). Together these show Buchanan stopped selling power in July 2025.",
+    "read": [
+     "https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
+    ],
+    "date": "2026-12-01"
+   },
+   "nrg": {
+    "status": "searched",
+    "how": "Read NRG's annual report on Form 10-K for 2025 and its January 29, 2026 press release on the LS Power purchase.",
+    "found": "NRG closed the LS Power purchase on January 30, 2026, 18 gas plants and about 13 GW. Neither document names plants, so Doswell is not named. GEM already shows Doswell owned by NRG Energy through Doswell LP. No Virginia project beyond the possible-updates rows was found. The SEC exhibit 99.1 of March 2026 does name Doswell Limited Partnership at 1,210 MW in the portfolio.",
+    "read": [
+     "https://nrgenergyinc.gcs-web.com/static-files/820c90f4-0232-458c-a5fa-4184fd4e5ecb",
+     "https://www.businesswire.com/news/home/20260129354070/en/NRG-Energy-Completes-Acquisition-of-13-GW-of-Power-Generation-and-CI-VPP-Portfolio-from-LS-Power/"
+    ],
+    "date": "2026-12-01"
+   },
+   "sec-edgar": {
+    "status": "searched",
+    "how": "Attempt 1: ran EDGAR full-text search through the fetch tool for Doswell, Tenaska Virginia and Wolf Hills Energy, June 2025 to December 2026. Attempt 2: opened the NRG exhibit 99.1 of March 2026 and the AEP quarterly report of October 28, 2026 and read the passages.",
+    "found": "Doswell: NRG's exhibit 99.1 (financial statements of Lightning Power, LLC, the LS Power portfolio bought by NRG) lists Doswell Limited Partnership, Hanover County, 1,210 MW, units of 2001 and 1992, simple and combined cycle. That confirms Doswell was in the portfolio NRG bought on January 30, 2026. Wolf Hills: AEP's quarterly report for September 30, 2026 says AEP Generation Resources completed the acquisition of 100 percent of the equity of Wolf Hills Energy, LLC in August 2026, a 263 MW net natural gas simple-cycle plant in Bristol, Virginia. Tenaska Virginia: the search returned zero filings.",
+    "read": [
+     "https://www.sec.gov/Archives/edgar/data/1013871/000110465926022295/tm267426d2_ex99-1.htm",
+     "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+     "https://nrgenergyinc.gcs-web.com/static-files/820c90f4-0232-458c-a5fa-4184fd4e5ecb"
+    ],
+    "date": "2026-12-01"
+   },
+   "dominion-investors": {
+    "status": "searched",
+    "how": "Read the Dominion Energy third quarter 2026 investor deck and the 2021 resource plan update tables.",
+    "found": "The 2021 resource plan update lists Lowmoor and Northern Neck as peaking light fuel oil units of 47 to 48 MW. Nothing read shows a retirement of either. The uprate rows match the possible-updates rows and are recorded as questions. The NextEra agreement of May 18, 2026 to acquire Dominion has not closed.",
+    "read": [
+     "scopes/us-va/work/irp/dominion/5.txt",
+     "scopes/us-va/work/psc/PUR-2021-00201/258656.txt"
+    ],
+    "date": "2026-12-01"
+   },
+   "tenaska": {
+    "status": "searched",
+    "how": "Read Tenaska's September 19, 2025 release on the JERA Americas, Tenaska and Tyr share transfer.",
+    "found": "JERA Americas sold its indirect interest in Tenaska Virginia (940 MW), Kiamichi and Gateway to Tenaska and Tyr Energy; the transfer closed September 15, 2025. GEM still lists Tokyo Electric Power and Chubu Electric as parents of Tenaska Virginia. Recorded as an owner question.",
+    "read": [
+     "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/"
+    ],
+    "date": "2026-12-01"
+   },
+   "eip-oil-gas-watch": {
+    "status": "searched",
+    "how": "Read the saved match of the Energy and Policy Institute sheet in the ID matching output for Virginia.",
+    "found": "The sheet repeats the three missing EIA plants and lists a Surry County 438 MW planned project with no GEM match. That sheet is a lead list only and is never cited; no public document naming the Surry project was found in this pass, so nothing is staged from it.",
+    "read": [
+     "work/ids_us-virginia.md"
+    ],
+    "date": "2026-12-01"
+   },
+   "scc-business-entities": {
+    "status": "human_wall",
+    "how": "Tried the State Corporation Commission clerk's information system and OpenCorporates by name for Buchanan Generation, LLC.",
+    "found": "The clerk's lookup needs an interactive search session and OpenCorporates blocked the fetch. Owner names used instead come from the PJM letters, EIA tables and DEQ permits. No name change affects the adds.",
+    "read": [
+     "https://cis.scc.virginia.gov/"
+    ],
+    "date": "2026-12-01",
+    "human_wall": "A person must open cis.scc.virginia.gov, search Buchanan Generation, LLC and Doswell, LLC, and read the registered agent and any name change, because the lookup needs an interactive session and OpenCorporates blocks automated reads."
+   },
+   "possible-updates-sheet": {
+    "status": "searched",
+    "how": "Read the gas and oil tab through the work profile, read-only, and listed every open Virginia row.",
+    "found": "Open Virginia rows: Oklo Aurora (rows 3 and 345), NRG plants (196), LS Power sold to NRG (197), CloudHQ MCC7 (217), NextEra and Dominion (219), Possum Point uprate (220), Ladysmith uprate (221), Bear Garden uprate (222), Project Crossroads (316), Tallmadge (346) and EdgeCore Louisa (347). The uprate rows and the Doswell owner are covered as questions; the data center and queue rows go to other agents.",
+    "read": [
+     "Update sheet tab gas/oil plants, rows listed above"
+    ],
+    "date": "2026-12-01"
+   },
+   "captive-lng-sheet": {
+    "status": "searched",
+    "how": "Read work/captive_us-virginia.json, built from the captive LNG workbook on December 1, 2026.",
+    "found": "The file has zero Virginia terminals and zero GEM-only rows. No captive LNG power plant in Virginia was found in the workbook.",
+    "read": [
+     "work/captive_us-virginia.json"
+    ],
+    "date": "2026-12-01"
+   }
+  },
+  "ids_followup": {
+   "3799": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026 lists Low Moor, four units of 20.7 MW, distillate oil, operating since 1971, owner Virginia Electric & Power Co. Air permit 20675-5 confirms four turbines. Not in the unfiltered export by name, county, owner or Other IDs. Staged as a new plant, 82.8 MW.",
+    "gem_plant_id": ""
+   },
+   "3800": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026 lists Northern Neck, four units of 20.7 MW, distillate oil, operating since 1971, Richmond County. Air permit 40198-6 confirms four GE PB5221 turbines. Not in the unfiltered export. Staged as a new plant, 82.8 MW.",
+    "gem_plant_id": ""
+   },
+   "55738": {
+    "decision": "add",
+    "evidence": "EIA-860M October 2026 lists Buchanan Generation LLC, two units of 44 MW, coal seam methane gas turbines, June 2002, showing operating. PJM letters of March and May 2025 say the units deactivated July 1, 2025. Not in the unfiltered export. Staged as a new plant, status retired, 88 MW.",
+    "gem_plant_id": ""
+   }
+  }
+ },
+ "source_log": []
+}

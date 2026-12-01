@@ -1,0 +1,71 @@
+{
+ "_about": "Queue settings for pull_queues.py --state WY. name is the State/Province value in the GEM export. Wyoming has no ISO, so no market is read from MISO, PJM or SPP: the four markets named in lbnl_entities are read from the Berkeley Lab 'Queued Up' file (PACE is PacifiCorp, CLPT is Cheyenne Light, Fuel and Power, BHP is Black Hills Power, WAPA is the WAPA Idaho and Wyoming region), which lags the utilities' own OASIS postings by up to a year, so each of the four OASIS sites is also opened by hand and answered as market PACE, CLPT, BHP or WAPA. owner and shared_owner are only used for MISO, which does not reach Wyoming, so both are empty; pjm_states is empty for the same reason. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. Known patterns set 2026-12-01 from the state plan: PacifiCorp T2-017 (Converse County, Windstar, 599.7 MW) belongs with Dave Johnston, T2-033 and T2-034 (Sweetwater County, Anticline, 600 MW each) with Jim Bridger, C2-48 and PIS005 (Naughton, 48 MW) are the Shute Creek turbines with no GEM plant yet, and the Cheyenne Light rows G22, G30 and G31 (115 MW, Cheyenne Prairie substation) belong with Cheyenne Prairie. Windstar and Anticline have no GEM plant of their own yet, so those two patterns are listed under the plant whose site is nearest and need a person to confirm.",
+ "state": "WY",
+ "name": "Wyoming",
+ "markets": [
+  "PACE",
+  "CLPT",
+  "BHP",
+  "WAPA"
+ ],
+ "lbnl_entities": {
+  "PACE": "PacifiCorp",
+  "CLPT": "CLPT",
+  "BHP": "BHP",
+  "WAPA": "WAPA-IS"
+ },
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {
+  "L100000104281": [
+   "t2-017",
+   "windstar",
+   "dave johnston"
+  ],
+  "L100000104283": [
+   "t2-033",
+   "t2-034",
+   "anticline",
+   "bridger"
+  ],
+  "L100000104285": [
+   "c2-48",
+   "pis005",
+   "naughton"
+  ],
+  "L100000401690": [
+   "\\bg22\\b",
+   "\\bg30\\b",
+   "\\bg31\\b",
+   "cheyenne prairie"
+  ],
+  "L100001080937": [
+   "cheyenne power hub",
+   "crusoe",
+   "tallgrass"
+  ],
+  "L100001047645": [
+   "seminoe"
+  ],
+  "L100001047646": [
+   "evanston"
+  ],
+  "L100001080938": [
+   "prometheus"
+  ]
+ },
+ "known_names": {
+  "L100000104281": "Dave Johnston power plant",
+  "L100000104283": "Jim Bridger steam plant",
+  "L100000104285": "Naughton power plant",
+  "L100000104286": "Neil Simpson power plants",
+  "L100000401690": "Cheyenne Prairie generating station",
+  "L100001047645": "Seminoe Power Project",
+  "L100001047646": "Evanston power station",
+  "L100001047633": "Frontier Carbon power station",
+  "L100001047687": "Microsoft power station",
+  "L100001080937": "BFC Power and Cheyenne Power Hub",
+  "L100001080938": "Prometheus Hyperscale power station"
+ }
+}

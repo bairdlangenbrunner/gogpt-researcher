@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "plant_id": "L100000402355",
+  "plant_name": "Gordonsville Energy power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:32:06-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055746",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "The shelved project at Gordonsville (PJM AH1-676, 1,275.9 MW, withdrawn) shows no revival in the sources I could open. I did not find a document that states its technology or turbine maker."
+  },
+  {
+   "gem_unit_id": "G100000401772",
+   "unit_name": "G782",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Open the Operating sheet and find Plant ID 54844, Gordonsville Energy LP. Generators GOR1 (97.2 MW) and GOR3 (53.0 MW) read status (OP) Operating, nameplate 97.2 MW and 53.0 MW, operating year 1994. The planned retirement columns are blank. So the unit is still operating and no retirement, mothballing or sale is shown."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA-860M table for October 2026. No retirement or owner change shown."
+  },
+  {
+   "gem_unit_id": "G100000401773",
+   "unit_name": "G783",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the EIA-860M table for October 2026, released November 24, 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Open the Operating sheet and find Plant ID 54844, Gordonsville Energy LP. Generators GOR2 (97.2 MW) and GOR4 (53.0 MW) read status (OP) Operating, nameplate 97.2 MW and 53.0 MW, operating year 1994. The planned retirement columns are blank. So the unit is still operating and no retirement, mothballing or sale is shown."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the EIA-860M table for October 2026. No retirement or owner change shown."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055746",
+   "concern_type": "Status",
+   "question": "Should the Gordonsville project stay shelved after the 2026 Dominion plan?",
+   "finding": "The PJM project AH1-676 (1,275.9 MW, Gordonsville 230 kV) is withdrawn in the PJM list. Dominion's 2026 resource plan update names only the existing Gordonsville 1 and 2 combined cycle units and no new unit at the site. I found no Virginia State Corporation Commission case, Orange County record or news story that revives it.",
+   "recommendation": "Leave the status as shelved and the Latest Activity date as it is. Check again when PJM's next queue cycle opens.",
+   "note": "Plan:\nOpen Dominion's 2026 integrated resource plan update, case PUR-2026-00163, at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF. In the table of existing generating units, the rows 'Gordonsville 1 ... Natural Gas 1994 90' and 'Gordonsville 2 ... 1994 97' list only the existing units. The plan's capital cost table lists 'Gordonsville $554' for the existing units. No new Gordonsville unit appears in the portfolio text I searched.\n\nQueue:\nThe PJM Reliability Resource Initiative document at https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf lists Gordonsville AH1-676 at 1,275.9 MW. The PJM queue page at https://www.pjm.com/planning/m/cycle-service-request-status is drawn by scripts, so the withdrawal row could not be checked in the page text. The pre-sweep harvest reports the row as withdrawn. The Virginia SCC filing in case PUR-2026-00102 lists AH 1-676 at Gordonsville 230 kV, Orange County, 2031.\n\nEnvironmental Integrity Project:\nThe EIP page https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1f3g is drawn by scripts and showed no text, so I could not read its sources. A web search found nothing newer than the withdrawal.",
+   "refs": [
+    "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+   ],
+   "proposed_value": {
+    "Status": "shelved"
+   }
+  },
+  {
+   "gem_unit_id": "G100001055746",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which document states the turbine design of the shelved Gordonsville project?",
+   "finding": "I searched the 2026 Dominion plan, the PJM Reliability Resource Initiative document, the Virginia SCC case PUR-2026-00102 filing and a web search. None says whether the 1,275.9 MW project is combined cycle or simple cycle, or names a turbine maker.",
+   "recommendation": "Leave Turbine/Engine Technology as unknown and Equipment Manufacturer/Model as not found. Nothing was found, so no source can be added.",
+   "note": "The brief also asks for a source for the Equipment Manufacturer/Model value. The existing Gordonsville permit at https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000 names GE Frame 7EA turbines but that is for the existing units 1 and 2, not the withdrawn project.",
+   "refs": [
+    "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+    "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055746",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which document states the backup power value for the shelved project?",
+   "finding": "I found no document about the withdrawn project that mentions backup power. It is a generating project, not a data center backup fleet.",
+   "recommendation": "Leave Backup Power as no. I looked in the 2026 plan, the PJM document and a web search and found nothing that states it.",
+   "note": "Backup Power is recorded as no. I looked for a document that states the unit's backup role.",
+   "refs": [
+    "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401772",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which document states the backup power value for unit G782?",
+   "finding": "The Title V air permit 40808-7 at https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000 lists two GE Frame 7EA combustion turbines with heat recovery boilers and steam turbines, plus a Caterpillar C175-16 emergency diesel engine and a fire pump. It does not say the turbines serve as backup power.",
+   "recommendation": "Leave Backup Power as no. The permit has no sentence that states it, and the emergency diesel engine is a separate small source.",
+   "note": "Backup Power is recorded as no. I looked for a document that states the unit's backup role. I opened the permit and read the equipment list.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401773",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which document states the backup power value for unit G783?",
+   "finding": "The Title V air permit 40808-7 at https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000 lists the same equipment as for G782 and does not say the turbines serve as backup power.",
+   "recommendation": "Leave Backup Power as no. No document found states it.",
+   "note": "Backup Power is recorded as no. I looked for a document that states the unit's backup role. I opened the permit and read the equipment list.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 54844. The file loads and the verifier passes."
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit 40808-7 issued February 26, 2026. Names GE Frame 7EA turbines."
+  },
+  {
+   "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Dominion 2026 plan update. Lists existing Gordonsville 1 and 2 only."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "PJM RRI addendum of May 2025 names Gordonsville."
+  },
+  {
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Verifier did not find AH1-676 because the page is drawn by scripts. Not a verdict on the row."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1f3g",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "fetch.py returned the page shell with no text. The page is drawn by scripts."
+  }
+ ]
+}

@@ -1,0 +1,986 @@
+{
+ "meta": {
+  "task": "fam_queues",
+  "model": "sonnet",
+  "generated": "2026-12-01T00:00:00",
+  "done": true,
+  "urls_attempted": 12,
+  "urls_verified": 10,
+  "searched": [
+   "Read all 24 needs_answer keys in the PJM harvest and the 32 unmatched entries.",
+   "Compared each with the GEM Virginia export by plant name, county and point of interconnection.",
+   "Read the State Corporation Commission Tallmadge application (case PUR-2026-00151).",
+   "Searched the web for Excursion, Stack Danville, Possum Point Unit 6 and a Doswell expansion; found no document for Excursion, Stack Danville or the 449.6 MW Doswell row beyond queue pages.",
+   "Entity searches: Tallmadge Power, Excursion Generating, STACK Danville and Expedition Generating have no entity; Takanock and Tenaska exist."
+  ],
+  "unmatched_answers": {
+   "R31": {
+    "answer": "withdrawn or below threshold: withdrawn on 2010-04-27; no plant built",
+    "project": "",
+    "county": "City of Hopewell",
+    "mw": 8.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "S90": {
+    "answer": "in service, 20 MW; Elizabeth River GT1 is the Elizabeth River power station in GEM (L100000402354); same plant",
+    "project": "Elizabeth River GT1",
+    "county": "City of Chesapeake",
+    "mw": 20.0,
+    "fuel": "Natural Gas",
+    "status": "In Service"
+   },
+   "S91": {
+    "answer": "in service, 20 MW; Elizabeth River GT2 is the Elizabeth River power station in GEM (L100000402354); same plant",
+    "project": "Elizabeth River GT2",
+    "county": "City of Chesapeake",
+    "mw": 20.0,
+    "fuel": "Natural Gas",
+    "status": "In Service"
+   },
+   "S92": {
+    "answer": "in service, 20 MW; Elizabeth River GT3 is the Elizabeth River power station in GEM (L100000402354); same plant",
+    "project": "Elizabeth River GT3",
+    "county": "City of Chesapeake",
+    "mw": 20.0,
+    "fuel": "Natural Gas",
+    "status": "In Service"
+   },
+   "S97": {
+    "answer": "withdrawn on 2012-07-12; no plant built",
+    "project": "South Anna Unit 1",
+    "county": "Orange",
+    "mw": 20.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "S98": {
+    "answer": "withdrawn on 2012-07-12; no plant built",
+    "project": "South Anna Unit 2",
+    "county": "Orange",
+    "mw": 20.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "T149": {
+    "answer": "withdrawn on 2008-05-29; no plant built",
+    "project": "",
+    "county": "King George",
+    "mw": 580.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "U3-016": {
+    "answer": "withdrawn on 2009-02-23; no plant built",
+    "project": "",
+    "county": "Goochland",
+    "mw": 550.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "U4-009": {
+    "answer": "in service, 3 MW listed for Louisa Gas Turbines Units 1 through 5; GEM has Louisa generation facility (VA) L100000402168; same plant",
+    "project": "Louisa Gas Turbines Units 1 through 5",
+    "county": "Orange",
+    "mw": 3.0,
+    "fuel": "Natural Gas",
+    "status": "In Service"
+   },
+   "W2-009": {
+    "answer": "withdrawn or below threshold: withdrawn on 2010-12-22; no plant built",
+    "project": "",
+    "county": "City of Hopewell",
+    "mw": 8.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "X1-038": {
+    "answer": "in service, 35 MW nameplate (0 MW capacity listed), Franklin Mill; GEM has Franklin Fine Paper power station (L100000104682, 36 MW, bioenergy and gas); same plant, nothing to add",
+    "project": "Franklin Mill Power Facility",
+    "county": "City of Franklin",
+    "mw": 35.0,
+    "fuel": "Natural Gas",
+    "status": "In Service"
+   },
+   "X1-053": {
+    "answer": "withdrawn or below threshold: withdrawn on 2011-09-19; no plant built",
+    "project": "",
+    "county": "City of Suffolk",
+    "mw": 20.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "X3-055": {
+    "answer": "withdrawn or below threshold: withdrawn on 2011-11-14; no plant built",
+    "project": "",
+    "county": "Fairfax",
+    "mw": 10.0,
+    "fuel": "Diesel",
+    "status": "Withdrawn"
+   },
+   "Y2-058": {
+    "answer": "withdrawn on 2015-06-02; no plant built",
+    "project": "",
+    "county": "Unknown",
+    "mw": 668.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "Y2-074": {
+    "answer": "in service, 8 MW; part of Hopewell Cogeneration Facility, GEM has Hopewell cogeneration power station (L100000402476); same plant",
+    "project": "Hopewell Cogeneration Facility (HCF)",
+    "county": "City of Hopewell",
+    "mw": 8.0,
+    "fuel": "Natural Gas",
+    "status": "In Service"
+   },
+   "Y2-077": {
+    "answer": "in service, 30 MW; part of Hopewell Cogeneration Facility, GEM L100000402476; same plant",
+    "project": "Hopewell Cogeneration Facility (HCF)",
+    "county": "City of Hopewell",
+    "mw": 30.0,
+    "fuel": "Natural Gas",
+    "status": "In Service"
+   },
+   "Y2-109": {
+    "answer": "in service, below the 50 MW add threshold (0.5 MW) or already a small unit; nothing to add",
+    "project": "Bayview",
+    "county": "Northampton",
+    "mw": 0.5,
+    "fuel": "Oil",
+    "status": "In Service"
+   },
+   "Z1-078": {
+    "answer": "withdrawn on 2014-11-10; no plant built",
+    "project": "",
+    "county": "Unknown",
+    "mw": 777.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "Z1-113": {
+    "answer": "in service, below the 50 MW add threshold (5.0 MW) or already a small unit; nothing to add",
+    "project": "HP Hood Generation Facility",
+    "county": "Rockingham",
+    "mw": 5.0,
+    "fuel": "Natural Gas",
+    "status": "In Service"
+   },
+   "AB2-145": {
+    "answer": "withdrawn on 2018-02-23; no plant built",
+    "project": "",
+    "county": "Henry",
+    "mw": 572.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "AB2-146": {
+    "answer": "withdrawn on 2016-10-03; no plant built",
+    "project": "",
+    "county": "Henry",
+    "mw": 382.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "AB2-152": {
+    "answer": "withdrawn on 2017-02-01; no plant built",
+    "project": "",
+    "county": "City of Hopewell",
+    "mw": 54.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "AC1-061": {
+    "answer": "in service, below the 50 MW add threshold (0.2 MW) or already a small unit; nothing to add",
+    "project": "Dinwiddie 2",
+    "county": "Dinwiddie",
+    "mw": 0.2,
+    "fuel": "Diesel; Methane",
+    "status": "In Service"
+   },
+   "AC1-062": {
+    "answer": "in service, below the 50 MW add threshold (1.9 MW) or already a small unit; nothing to add",
+    "project": "Amelia 1",
+    "county": "Amelia",
+    "mw": 1.9,
+    "fuel": "Diesel; Methane",
+    "status": "In Service"
+   },
+   "AC2-180": {
+    "answer": "withdrawn on 2019-11-20; no plant built",
+    "project": "",
+    "county": "Campbell",
+    "mw": 4.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "AD2-164": {
+    "answer": "withdrawn or below threshold: withdrawn on 2020-06-30; no plant built",
+    "project": "Langley AFB Generation",
+    "county": "City of Hampton",
+    "mw": 26.7,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "AE1-152": {
+    "answer": "withdrawn on 2018-10-16; no plant built",
+    "project": "",
+    "county": "City of Portsmouth",
+    "mw": 20.2,
+    "fuel": "Natural Gas; Diesel; Other; Storage",
+    "status": "Withdrawn"
+   },
+   "AH1-132": {
+    "answer": "withdrawn or below threshold: withdrawn on 2024-12-17; no plant built",
+    "project": "",
+    "county": "Frederick",
+    "mw": 14.4,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "AH1-743": {
+    "answer": "withdrawn on 2025-05-02; no plant built",
+    "project": "",
+    "county": "Shenandoah",
+    "mw": 255.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "C01-1401": {
+    "answer": "add: see newplants Tallmadge",
+    "project": "",
+    "county": "Shenandoah",
+    "mw": 376.6381,
+    "fuel": "Natural Gas",
+    "status": "Active"
+   },
+   "C01-1714": {
+    "answer": "withdrawn: twin of C01-1931, covered by the Stack Danville add",
+    "project": "",
+    "county": "Henry",
+    "mw": 520.0,
+    "fuel": "Natural Gas",
+    "status": "Withdrawn"
+   },
+   "C01-1931": {
+    "answer": "add: see newplants Stack Danville",
+    "project": "",
+    "county": "Henry",
+    "mw": 520.0,
+    "fuel": "Natural Gas",
+    "status": "Active"
+   }
+  },
+  "verify_note": "The PJM cycle page text is script-built so the verifier failed on it; the cycle rows were read from the open XML. One XML check failed on cycle-only strings (Expedition II developer)."
+ },
+ "newplants": [
+  {
+   "plant_name": "Tallmadge power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Shenandoah",
+    "City": "Strasburg",
+    "Latitude": "39.0131",
+    "Longitude": "-78.3592",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Tallmadge Power, LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF"
+    ],
+    "Owners Data Source": [
+     "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF"
+    ],
+    "links": [
+     "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "SCC application PUR-2026-00151 filed 2026-09-15 by Tallmadge Power, LLC: ten Siemens SGT-750 simple-cycle turbines, about 389 MW combined nameplate, 87 acres in Strasburg, Shenandoah County. Matched strings: Tallmadge, ten (10) Siemens SGT-750, Strasburg."
+    },
+    {
+     "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true,
+     "note": "PJM cycle queue list: C01-1401 row. The page is script-built so the verifier could not read it; the row was read from the open XML the harvest posted to."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-09-15",
+     "source": "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF"
+    }
+   ],
+   "not_found": [
+    "Start year: the queue row gives a requested in-service date only; no permit or order was found for a firm date."
+   ],
+   "researcher_notes": "PJM cycle queue row C01-1401: Shenandoah County, natural gas, 376.6 MW capacity, 405.6 MW energy, Strasburg - Buffalo Marsh 138 kV, developer Tallmadge Power, LLC, Active, queued 2026-04-25. A State Corporation Commission application of September 15, 2026 (case PUR-2026-00151) describes ten Siemens SGT-750 simple-cycle turbines with about 389 MW combined nameplate, on 87 acres in the Town of Strasburg, owned by Tallmadge Power, LLC, a subsidiary of Takanock Tallmadge, LLC. Coordinates in the application: 39.013223, -78.359150. Entity search found no entity named Tallmadge Power; Takanock exists as an operator and could be the parent. Status is pre-construction because a certificate application is filed with the State Corporation Commission. Capacity 389 MW is the nameplate from the application.",
+   "action": "Create the plant with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "Units 1-10, Siemens SGT-750",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "389.0",
+      "Number Of Engines": "10"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF"
+      ],
+      "Status Data Source": [
+       "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF"
+      ],
+      "Capacity Data Source": [
+       "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF"
+      ],
+      "Technology Data Source": [
+       "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:tallmadge-power-station"
+  },
+  {
+   "plant_name": "Stack Danville power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Henry",
+    "City": "",
+    "Owner(s)": "STACK Danville Gen Power 4, LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1931"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1931"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1931"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1931",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "interconnection.fyi page for PJM C01-1931: STACK Danville Gen Power 4, 520 MW gas, active, Henry County. A lead site, so the value stays yellow."
+    },
+    {
+     "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true,
+     "note": "PJM cycle queue list; C01-1931 row read from the open XML, the page itself is script-built."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "date": "2026-04-27",
+     "source": "https://www.interconnection.fyi/project/pjm-c01-1931"
+    }
+   ],
+   "not_found": [
+    "Start year: the queue row gives a requested in-service date only; no permit or order was found for a firm date.",
+    "Turbine/Engine Technology: searched PJM rows, interconnection.fyi, web news; no source gives it",
+    "City and exact point: only the Axton 765 kV substation area (Henry County) is named",
+    "Latitude and Longitude: searched; only the substation name is known, a person should place the point at the substation"
+   ],
+   "researcher_notes": "PJM cycle queue row C01-1931: Henry County, natural gas, 520 MW capacity and energy, AXTON 765 kV, developer STACK Danville Gen Power 4, LLC, Active, phase C01 Phase 1, queued 2026-04-27. The same developer filed C01-1714 (Gen Power 3, 520 MW) which is withdrawn, so only one 520 MW unit is counted. interconnection.fyi (a lead site) also lists C01-2109 (Gen Power 1, 650 MW gas, withdrawn) and a battery C01-2108. No DEQ permit, county record or press story was found for a gas plant in Henry County, so the technology is not known and the point is the Axton area only. Entity search found no entity named STACK Danville.",
+   "action": "Create the plant with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "Unit 1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "",
+      "Capacity (MW)": "520.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1931"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1931"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1931"
+      ],
+      "Technology Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1931"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:stack-danville-power-station"
+  },
+  {
+   "plant_name": "Excursion Generating Station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Fluvanna",
+    "City": "",
+    "Owner(s)": "Excursion Generating I, LLC [50%], Excursion Generating II, LLC [50%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2125"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2125"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-2125"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-2124",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "interconnection.fyi page for PJM C01-2124: Excursion Generating I, 800 MW gas, Bremo 230 kV (lead site)."
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-2125",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "interconnection.fyi page for PJM C01-2125: Excursion Generating II, Bremo 230 kV (lead site)."
+    },
+    {
+     "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true,
+     "note": "PJM cycle queue list; rows read from the open XML, the page itself is script-built."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "date": "2026-04-27",
+     "source": "https://www.interconnection.fyi/project/pjm-c01-2124"
+    }
+   ],
+   "not_found": [
+    "Start year: the queue row gives a requested in-service date only; no permit or order was found for a firm date.",
+    "Turbine/Engine Technology: searched PJM rows, interconnection.fyi, SCC and DEQ pages; no source",
+    "City and exact point: only the Bremo 230 kV substation area is named",
+    "Latitude and Longitude: searched; only the substation name is known, a person should place the point at the substation"
+   ],
+   "researcher_notes": "PJM cycle queue rows C01-2124 and C01-2125: Fluvanna County, natural gas, 780 MW capacity and 800 MW energy each, Bremo 230 kV, developers Excursion Generating I, LLC and Excursion Generating II, LLC, Active, queued 2026-04-27. interconnection.fyi (a lead site) shows C01-2124 with a proposed completion of March 31, 2033. The companies and point of interconnection differ from Expedition Generating Station (Cunningham 500 kV, rows AH1-712, AH1-723), a neighbor project at the same Tenaska site. No State Corporation Commission, DEQ or county document was found naming Excursion, so the site is the Bremo substation area, Fluvanna County. Tenaska is an existing entity but no source ties Excursion to it, so the owners are the two project companies. Technology not known.",
+   "action": "Create the plant with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "Unit 1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "",
+      "Capacity (MW)": "780.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2124"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2124"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2124"
+      ],
+      "Technology Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2124"
+      ]
+     }
+    },
+    {
+     "unit_name": "Unit 2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "",
+      "Capacity (MW)": "780.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2125"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2125"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2125"
+      ],
+      "Technology Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2125"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:excursion-generating-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100001026043",
+   "plant_name": "Chesterfield Energy Reliability Center",
+   "concern_type": "capacity",
+   "question": "Should the Chesterfield Energy Reliability Center units be 569 MW each instead of 250 MW?",
+   "finding": "PJM rows AF1-128 and AF1-129 list 569 MW each, 1,138 MW in all, Under Construction, at Chesterfield 230 kV. GEM has four units of 250 MW, 1,000 MW in all. The queue MW may include the plant's total export, not a unit rating.",
+   "recommendation": "Keep GEM capacity unless the State Corporation Commission order or the Dominion filing gives a different unit rating; check the order for the four turbine ratings.",
+   "researcher_notes": "Queue rows read from the PJM open XML (https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml): Chesterfield CT Units 1 and 2 (AF1-128) and Units 3 and 4 (AF1-129), 569.0 MW each.",
+   "refs": [
+    "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001080156",
+   "plant_name": "Cumberland Energy Center",
+   "concern_type": "capacity",
+   "question": "Does the Cumberland Energy Center total 3,238 MW rather than 2,932 MW?",
+   "finding": "PJM rows C01-1111 and C01-1112 list 1,619 MW each, Active, Cunningham - Elmont 500 kV, queued April 24, 2026. GEM has two units of 1,466 MW.",
+   "recommendation": "Check the State Corporation Commission filing for the unit ratings. Until a filing gives a different rating, leave GEM capacity and note the queue figure.",
+   "researcher_notes": "Rows read from the PJM cycle list; the same rows are in the open XML posted by the harvest.",
+   "refs": [
+    "https://www.pjm.com/planning/m/cycle-service-request-status"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001064676",
+   "plant_name": "Expedition Generating Station",
+   "concern_type": "uprate",
+   "question": "Do PJM rows C01-2122 and C01-2123 add 108 MW and 209 MW at Expedition Generating Station?",
+   "finding": "Both rows name Expedition Generating I and II, LLC, Cunningham 500 kV, Fluvanna County, queued April 27, 2026, with energy MW of 74. GEM has two units of 776 MW, matching AH1-712 and AH1-723.",
+   "recommendation": "Ask the Tenaska team or read State Corporation Commission case PUR-2026-00102 for added output; add nothing until a document gives a new unit capacity.",
+   "researcher_notes": "The application of July 15, 2026 describes two combined-cycle units, up to 1,540 MW summer (https://www.scc.virginia.gov/docketsearch/DOCS/8dk601%21.PDF).",
+   "refs": [
+    "https://www.pjm.com/planning/m/cycle-service-request-status",
+    "https://www.scc.virginia.gov/docketsearch/DOCS/8dk601%21.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402357",
+   "plant_name": "Greensville County power station",
+   "concern_type": "uprate",
+   "question": "Does PJM row AH1-677 mean a 67 MW uprate at Greensville County power station?",
+   "finding": "AH1-677 lists 67 MW, Greensville County, Rogers Road 500 kV, Active, developer Virginia Electric and Power Company. GEM has one 1,773 MW unit.",
+   "recommendation": "Leave GEM unchanged unless a Dominion filing gives the new unit capacity.",
+   "researcher_notes": "Row read from the PJM open XML.",
+   "refs": [
+    "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402350",
+   "plant_name": "Bear Garden power station",
+   "concern_type": "uprate",
+   "question": "Does PJM row AH1-687 mean a 51 MW uprate at Bear Garden power station?",
+   "finding": "AH1-687 lists 51 MW, Buckingham County, Bear Garden 230 kV, Active. Dominion's 2026 report says an uprate at Bear Garden was approved in its 2025 biennial review.",
+   "recommendation": "Leave GEM unchanged unless the biennial review order gives the new unit capacity.",
+   "researcher_notes": "Row read from the PJM open XML.",
+   "refs": [
+    "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402359",
+   "plant_name": "Possum Point power station",
+   "concern_type": "uprate",
+   "question": "Is PJM row AH1-696 (Possum Point Unit 6, 94 MW) an uprate of the 613 MW combined cycle unit?",
+   "finding": "AH1-696 lists 94 MW, Prince William County, Possum Point 230 kV, Engineering and Procurement. A web search found reports of about 44 MW of added output at Possum Point from gas turbine and steam turbine upgrades.",
+   "recommendation": "Leave GEM unchanged and read the Dominion 2026 resource plan update (case PUR-2026-00163) for the unit capacity before changing it.",
+   "researcher_notes": "Row read from the PJM open XML.",
+   "refs": [
+    "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402168",
+   "plant_name": "Louisa generation facility (VA)",
+   "concern_type": "uprate",
+   "question": "Is PJM row C01-1167 a 65.8 MW addition at Louisa generation facility?",
+   "finding": "C01-1167 lists 65.8 MW capacity (52.6 MW energy), Louisa CT 230 kV, developer Old Dominion Electric Cooperative, Active.",
+   "recommendation": "Ask Old Dominion Electric Cooperative or read its filings for the added unit; add nothing until a document gives a capacity.",
+   "researcher_notes": "Row read from the PJM cycle list.",
+   "refs": [
+    "https://www.pjm.com/planning/m/cycle-service-request-status"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402169",
+   "plant_name": "Marsh Run generation facility",
+   "concern_type": "uprate",
+   "question": "Is PJM row C01-1238 a 59.3 MW addition at Marsh Run generation facility?",
+   "finding": "C01-1238 lists 59.3 MW capacity (58.0 MW energy), Marsh Run 230 kV, developer Old Dominion Electric Cooperative, Active. GEM has Marsh Run unit 4 as cancelled.",
+   "recommendation": "Ask Old Dominion Electric Cooperative or read its filings; add nothing until a document gives a capacity.",
+   "researcher_notes": "Row read from the PJM cycle list.",
+   "refs": [
+    "https://www.pjm.com/planning/m/cycle-service-request-status"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000401853",
+   "plant_name": "Doswell energy center",
+   "concern_type": "uprate",
+   "question": "Is PJM row C01-1760 (449.6 MW, Doswell, LLC) a new block at the Doswell energy center?",
+   "finding": "C01-1760 lists 449.6 MW (447.4 MW energy), Four Rivers 230 kV, Hanover County, Active, queued April 27, 2026. Smaller rows AH1-679 (20 MW) and C01-1795 (8 MW) share the point and developer. A web search found only the earlier 340 MW peaker approved in 2017, not a new filing.",
+   "recommendation": "Search the State Corporation Commission and the DEQ air permit list for a Doswell expansion; add a unit only when a document gives its capacity.",
+   "researcher_notes": "Row read from the PJM cycle list.",
+   "refs": [
+    "https://www.pjm.com/planning/m/cycle-service-request-status"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM open queue XML, row named in the note"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "pjm-queue": {
+    "status": "searched",
+    "how": "Read the pull_queues.py harvest of the PJM planning queues open XML (every Virginia row, all statuses) and matched every needs_answer key to GEM plants by name, county and point of interconnection; searched the web and interconnection.fyi for the new projects.",
+    "found": "24 keys answered: 3 add decisions (Tallmadge, Stack Danville, Excursion), 3 already in GEM, 1 pair of Expedition uprate rows and 8 uprate or capacity questions; 32 unmatched rows answered in unmatched_answers.",
+    "read": [
+     "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "batches/us-va/harvest/queues.json",
+     "batches/us-va/harvest/queues.md",
+     "batches/us-va/briefs/_harvest.md"
+    ],
+    "date": "2026-12-01"
+   },
+   "pjm-cycle": {
+    "status": "searched",
+    "how": "Read the C01, AH and AF rows from the open XML harvest of the cycle list (the page is built by script, so its text is not in the page source); checked interconnection.fyi for the C01-2124, C01-2125, C01-1931 and C01-1714 pages.",
+    "found": "Cycle rows for Chesterfield, Expedition, Excursion, Cumberland, Tallmadge, Stack Danville, Doswell, Possum Point 6, Louisa and Marsh Run all answered.",
+    "read": [
+     "https://www.pjm.com/planning/m/cycle-service-request-status",
+     "https://www.interconnection.fyi/project/pjm-c01-2124",
+     "https://www.interconnection.fyi/project/pjm-c01-2125",
+     "https://www.interconnection.fyi/project/pjm-c01-1931",
+     "https://www.interconnection.fyi/project/pjm-c01-1714",
+     "batches/us-va/harvest/queues.json"
+    ],
+    "date": "2026-12-01"
+   }
+  },
+  "queues": {
+   "PJM AF1-128 - moved to TC1": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001026043",
+    "evidence": "Chesterfield CT Units 1 and 2 (AF1-128) and Units 3 and 4 (AF1-129), Chesterfield County, point of interconnection Chesterfield 230 kV, 569 MW each, Under Construction. GEM already has Chesterfield Energy Reliability Center with four 250 MW units, so the plant exists. The queue shows 569 MW per request. A question on unit capacity is staged."
+   },
+   "PJM AF1-128": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001026043",
+    "evidence": "Chesterfield CT Units 1 and 2 (AF1-128) and Units 3 and 4 (AF1-129), Chesterfield County, point of interconnection Chesterfield 230 kV, 569 MW each, Under Construction. GEM already has Chesterfield Energy Reliability Center with four 250 MW units, so the plant exists. The queue shows 569 MW per request. A question on unit capacity is staged."
+   },
+   "PJM AF1-129": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001026043",
+    "evidence": "Chesterfield CT Units 1 and 2 (AF1-128) and Units 3 and 4 (AF1-129), Chesterfield County, point of interconnection Chesterfield 230 kV, 569 MW each, Under Construction. GEM already has Chesterfield Energy Reliability Center with four 250 MW units, so the plant exists. The queue shows 569 MW per request. A question on unit capacity is staged."
+   },
+   "PJM AH1-712 - moved to TC2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001064676",
+    "evidence": "AH1-712 (Expedition Generating II, LLC, 611 MW capacity, 776 MW energy) and AH1-723 (Expedition Generating I, LLC, 712 MW capacity, 776 MW energy), Fluvanna County, Cunningham 500 kV, Active. These are the two Expedition units GEM already has at 776 MW each."
+   },
+   "PJM AH1-712": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001064676",
+    "evidence": "AH1-712 (Expedition Generating II, LLC, 611 MW capacity, 776 MW energy) and AH1-723 (Expedition Generating I, LLC, 712 MW capacity, 776 MW energy), Fluvanna County, Cunningham 500 kV, Active. These are the two Expedition units GEM already has at 776 MW each."
+   },
+   "PJM AH1-723 - moved to TC2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001064676",
+    "evidence": "AH1-712 (Expedition Generating II, LLC, 611 MW capacity, 776 MW energy) and AH1-723 (Expedition Generating I, LLC, 712 MW capacity, 776 MW energy), Fluvanna County, Cunningham 500 kV, Active. These are the two Expedition units GEM already has at 776 MW each."
+   },
+   "PJM AH1-723": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001064676",
+    "evidence": "AH1-712 (Expedition Generating II, LLC, 611 MW capacity, 776 MW energy) and AH1-723 (Expedition Generating I, LLC, 712 MW capacity, 776 MW energy), Fluvanna County, Cunningham 500 kV, Active. These are the two Expedition units GEM already has at 776 MW each."
+   },
+   "PJM C01-2122": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100001064676",
+    "evidence": "C01-2122 (108 MW, Expedition Generating I, LLC) and C01-2123 (209 MW, Expedition Generating II, LLC), Fluvanna County, Cunningham 500 kV, Active, queued 2026-04-27. Same owners and point of interconnection as the two Expedition units. They look like added output at Expedition. No document gives a new unit capacity, so a question is staged."
+   },
+   "PJM C01-2123": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100001064676",
+    "evidence": "C01-2122 (108 MW, Expedition Generating I, LLC) and C01-2123 (209 MW, Expedition Generating II, LLC), Fluvanna County, Cunningham 500 kV, Active, queued 2026-04-27. Same owners and point of interconnection as the two Expedition units. They look like added output at Expedition. No document gives a new unit capacity, so a question is staged."
+   },
+   "PJM C01-1111": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080156",
+    "evidence": "C01-1111 and C01-1112, Cumberland County, Cunningham - Elmont 500 kV, 1,619 MW each, Active, queued 2026-04-24, developer Virginia Electric and Power Company. GEM already has Cumberland Energy Center, two units at 1,466 MW. Queue figure is higher. A question on capacity is staged."
+   },
+   "PJM C01-1112": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080156",
+    "evidence": "C01-1111 and C01-1112, Cumberland County, Cunningham - Elmont 500 kV, 1,619 MW each, Active, queued 2026-04-24, developer Virginia Electric and Power Company. GEM already has Cumberland Energy Center, two units at 1,466 MW. Queue figure is higher. A question on capacity is staged."
+   },
+   "PJM AH1-677 - moved to TC2": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000402357",
+    "evidence": "AH1-677, Greensville County, Rogers Road 500 kV, 67 MW, Active, developer Virginia Electric and Power Company. Small added output at Greensville County power station (GEM 1,773 MW). No document gives a unit capacity."
+   },
+   "PJM AH1-677": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000402357",
+    "evidence": "AH1-677, Greensville County, Rogers Road 500 kV, 67 MW, Active, developer Virginia Electric and Power Company. Small added output at Greensville County power station (GEM 1,773 MW). No document gives a unit capacity."
+   },
+   "PJM AH1-687 - moved to TC2": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000402350",
+    "evidence": "AH1-687, Buckingham County, Bear Garden 230 kV, 51 MW, Active, developer Virginia Electric and Power Company. Small added output at Bear Garden power station. Dominion's 2026 report says an uprate at Bear Garden was approved in its 2025 biennial review."
+   },
+   "PJM AH1-687": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000402350",
+    "evidence": "AH1-687, Buckingham County, Bear Garden 230 kV, 51 MW, Active, developer Virginia Electric and Power Company. Small added output at Bear Garden power station. Dominion's 2026 report says an uprate at Bear Garden was approved in its 2025 biennial review."
+   },
+   "PJM AH1-696 - moved to TC2": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000402359",
+    "evidence": "AH1-696 named Possum Point Unit 6, Prince William County, Possum Point 230 kV, 94 MW, Engineering and Procurement. Added output at Possum Point power station (GEM unit G784, 613 MW). Press reports describe a roughly 44 MW uprate, so the figures differ."
+   },
+   "PJM AH1-696": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000402359",
+    "evidence": "AH1-696 named Possum Point Unit 6, Prince William County, Possum Point 230 kV, 94 MW, Engineering and Procurement. Added output at Possum Point power station (GEM unit G784, 613 MW). Press reports describe a roughly 44 MW uprate, so the figures differ."
+   },
+   "PJM C01-1167": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000402168",
+    "evidence": "C01-1167, Louisa County, Louisa CT 230 kV, 65.8 MW (52.6 MW energy), developer Old Dominion Electric Cooperative, Active. Added output at Louisa generation facility (GEM 5 units). No document gives a unit capacity."
+   },
+   "PJM C01-1238": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000402169",
+    "evidence": "C01-1238, Fauquier County, Marsh Run 230 kV, 59.3 MW (58.0 MW energy), developer Old Dominion Electric Cooperative, Active. Added output at Marsh Run generation facility. No document gives a unit capacity."
+   },
+   "PJM C01-1760": {
+    "decision": "uprate",
+    "record_id": "",
+    "plant_id": "L100000401853",
+    "evidence": "C01-1760, Hanover County, Four Rivers 230 kV, 449.6 MW (447.4 MW energy), developer Doswell, LLC, Active, queued 2026-04-27. Same point of interconnection as the Doswell energy center. It may be a new block or an expansion. No SCC or news source was found, so a question is staged and no add is made."
+   },
+   "PJM C01-1401": {
+    "decision": "add",
+    "record_id": "us-va:new:tallmadge-power-station",
+    "plant_id": "",
+    "evidence": "C01-1401, Shenandoah County, Strasburg - Buffalo Marsh 138 kV, 376.6 MW capacity, 405.6 MW energy, developer Tallmadge Power, LLC, Active. A Virginia State Corporation Commission application of September 15, 2026 (case PUR-2026-00151) describes ten Siemens SGT-750 simple-cycle turbines, about 389 MW nameplate, on 87 acres in Strasburg."
+   },
+   "PJM C01-1931": {
+    "decision": "add",
+    "record_id": "us-va:new:stack-danville-power-station",
+    "plant_id": "",
+    "evidence": "C01-1931, Henry County, AXTON 765 kV, 520 MW, developer STACK Danville Gen Power 4, LLC, Active, queued 2026-04-27. The earlier twin request C01-1714 (Gen Power 3, 520 MW) is withdrawn. One plant with one 520 MW unit is added."
+   },
+   "PJM C01-2124": {
+    "decision": "add",
+    "record_id": "us-va:new:excursion-generating-station",
+    "plant_id": "",
+    "evidence": "C01-2124 (Excursion Generating I, LLC) and C01-2125 (Excursion Generating II, LLC), Fluvanna County, Bremo 230 kV, 780 MW each (800 MW energy), Active, queued 2026-04-27. A different point of interconnection and different companies from Expedition. One plant with two units is added."
+   },
+   "PJM C01-2125": {
+    "decision": "add",
+    "record_id": "us-va:new:excursion-generating-station",
+    "plant_id": "",
+    "evidence": "C01-2124 (Excursion Generating I, LLC) and C01-2125 (Excursion Generating II, LLC), Fluvanna County, Bremo 230 kV, 780 MW each (800 MW energy), Active, queued 2026-04-27. A different point of interconnection and different companies from Expedition. One plant with two units is added."
+   }
+  },
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+   "used_for": [
+    "queue rows"
+   ],
+   "outcome": "verified",
+   "note": "AF1-128, AH1-696 and Chesterfield CT rows pass"
+  },
+  {
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "used_for": [
+    "cycle list lead"
+   ],
+   "outcome": "failed",
+   "note": "script-built page, verifier could not read rows"
+  },
+  {
+   "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF",
+   "used_for": [
+    "Tallmadge"
+   ],
+   "outcome": "verified",
+   "note": "application text passes"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-2124",
+   "used_for": [
+    "Excursion"
+   ],
+   "outcome": "verified",
+   "note": "lead site"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-2125",
+   "used_for": [
+    "Excursion"
+   ],
+   "outcome": "verified",
+   "note": "lead site"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1931",
+   "used_for": [
+    "Stack Danville"
+   ],
+   "outcome": "verified",
+   "note": "lead site"
+  },
+  {
+   "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8dk601%21.PDF",
+   "used_for": [
+    "Expedition"
+   ],
+   "outcome": "verified",
+   "note": "1,540 MW"
+  }
+ ]
+}

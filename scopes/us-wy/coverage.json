@@ -1,0 +1,251 @@
+[
+ {
+  "id": "open-air",
+  "role": "permit_record",
+  "name": "Wyoming Open Air (Air Quality Division permit record: every facility, application, permit and analysis PDF)",
+  "url": "https://openair.wyo.gov/",
+  "what": "Use scopes/us-wy/work/permits/ from scopes/us-wy/harvest_permits.py. It accepts the disclaimer, searches facilities by wildcard name, pages through results, opens each power-like or data center facility, and downloads the application analysis and permit PDFs through the session (they are slow, about 100 KB a second). Searched by name for every GEM plant and lead: Cheyenne Power Hub (F032395), Cheyenne Prairie (F024912), Microsoft (F032074, permit P0039454), Seminoe (F032397), Evanston, Frontier Carbon, Prometheus, Dave Johnston, Jim Bridger, Naughton and Neil Simpson.",
+  "proof": {
+   "kind": "html",
+   "expect": "IMPACT"
+  }
+ },
+ {
+  "id": "govdelivery-air-nsr",
+  "role": "permit_notices",
+  "name": "Wyoming DEQ air permit notices (new source review, Title V, industrial siting feeds on GovDelivery)",
+  "url": "https://public.govdelivery.com/topics/WYDEQ_3/feed.rss",
+  "what": "harvest_permits.py reads the three RSS feeds (topics WYDEQ_3 air new source review, WYDEQ_19 Title V, WYDEQ_6 industrial siting) and keeps every notice for a power plant, engine fleet or data center. A notice lists only permits that went to public comment, so Open Air is the complete record.",
+  "proof": {
+   "kind": "html",
+   "expect": "Wyoming"
+  }
+ },
+ {
+  "id": "govdelivery-title-v",
+  "name": "Wyoming DEQ Title V notices (GovDelivery topic 19)",
+  "url": "https://public.govdelivery.com/topics/WYDEQ_19/feed.rss",
+  "what": "Read with the notices feed above.",
+  "proof": {
+   "kind": "html",
+   "expect": "Wyoming"
+  }
+ },
+ {
+  "id": "industrial-siting",
+  "role": "permit_record",
+  "name": "Wyoming Industrial Siting Council and Division (permit applications, council meetings, the 88 permit folders)",
+  "url": "https://deq.wyoming.gov/industrial-siting-2/permitting/",
+  "what": "Second permit record system, for facilities above the council's construction cost threshold of $290,444,666 (the biggest data center and power projects). The page embeds a public Google Drive folder (1qTJr8dLMvaG0XDMWAZnorAvugnT4ztrR) with 88 permit folders, and the council page embeds another (1sDRlfH2eizyaRFOhCI2-cflW14HFZl8u). harvest_permits.py lists both through the anonymous embeddedfolderview address, keeps the power-like folders and matches them to GEM plants. Searched by name for Cheyenne Power Hub, Prometheus Hyperscale, Project Jade and every GEM plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Industrial Siting"
+  }
+ },
+ {
+  "id": "isd-drive",
+  "name": "Industrial Siting permit folders (public Google Drive listing)",
+  "url": "https://drive.google.com/embeddedfolderview?id=1qTJr8dLMvaG0XDMWAZnorAvugnT4ztrR#list",
+  "what": "The anonymous folder listing the permit harvester reads.",
+  "proof": {
+   "kind": "html",
+   "expect": "Wyoming"
+  }
+ },
+ {
+  "id": "psc-dms",
+  "name": "Wyoming Public Service Commission docket system (dockets, orders, applications, certificates of public convenience)",
+  "url": "https://dms.wyo.gov/",
+  "what": "Use batches/us-wy/harvest/psc_dockets.md from scopes/us-wy/harvest_psc.py. The system is an ASP.NET site with a session in the address; the script runs the public search for electric and cooperative dockets, opens each generation docket (certificates of public convenience and necessity, authority and rate cases naming a plant, a resource plan, a data center tariff), downloads attachments with the page's own referer and searches them for every GEM plant, lead and utility. The old dms.psc.wyo.gov address is dead and has no saved copy.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket"
+  }
+ },
+ {
+  "id": "psc-site",
+  "name": "Wyoming Public Service Commission site (hot topics, public notices, resource plan page)",
+  "url": "https://psc.wyo.gov/home/hot-topics",
+  "what": "Names the Rocky Mountain Power 2025 resource plan docket and the Cheyenne Light and Black Hills Power dockets.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket"
+  }
+ },
+ {
+  "id": "laramie-legistar",
+  "role": "local_records",
+  "name": "Laramie County commissioners and planning (Legistar API)",
+  "url": "https://webapi.legistar.com/v1/laramiecounty/Events?$top=1",
+  "what": "Use batches/us-wy/harvest/local_records.md from scopes/us-wy/harvest_local.py. Reads every event since 2024, the agenda and minutes files, and the files attached to every power, zoning or land use agenda item. The county's own sites (laramiecounty.com, laramiecountywy.gov) did not answer.",
+  "proof": {
+   "kind": "json",
+   "expect": "EventId"
+  }
+ },
+ {
+  "id": "cheyenne-granicus",
+  "role": "local_records",
+  "name": "City of Cheyenne council, committees and planning (Granicus agendas and minutes)",
+  "url": "https://cheyenne.granicus.com/ViewPublisherRSS.php?view_id=5&mode=agendas",
+  "what": "harvest_local.py reads the agenda and minutes feeds for view 5 and every document they link. The city site (cheyennecity.org) answers only through the browser-impersonation route.",
+  "proof": {
+   "kind": "html",
+   "expect": "Cheyenne"
+  }
+ },
+ {
+  "id": "converse-agendas",
+  "role": "local_records",
+  "name": "Converse County commissioners and planning (AgendaCenter)",
+  "url": "https://www.conversecountywy.gov/AgendaCenter",
+  "what": "Dave Johnston and the Windstar queue request are in this county. harvest_local.py searches the agenda center by date range and reads every file.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "campbell-agendas",
+  "role": "local_records",
+  "name": "Campbell County commissioners and planning (AgendaCenter)",
+  "url": "https://www.campbellcountywy.gov/AgendaCenter",
+  "what": "Neil Simpson, Wygen, Dry Fork and Gillette are in this county.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  }
+ },
+ {
+  "id": "county-city-unposted",
+  "role": "local_records",
+  "name": "Counties and cities with no readable agenda list (Sweetwater, Natrona, Lincoln, Carbon, Uinta, Albany, Sublette, Casper, Gillette, Rock Springs, Evanston, Kemmerer)",
+  "url": "https://www.carboncountywy.gov/AgendaCenter",
+  "what": "Listed in NOT_POSTED in harvest_local.py with what was tried for each. Carbon County's agenda center lists no files. Natrona County refused every route (403). Evanston, Sweetwater (Bridger), Natrona (Prometheus Hyperscale near Casper) and Carbon (Seminoe) hold GEM leads, so a person opens each body's page or asks its clerk.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "A person opens the Natrona, Sweetwater, Lincoln, Uinta and Carbon county commission pages and the Casper, Evanston and Rock Springs council pages in a browser and downloads agendas that name the Prometheus Hyperscale, Evanston, Seminoe and Bridger projects, or asks each clerk for them. No script signs in or sends mail."
+ },
+ {
+  "id": "wy-queues",
+  "name": "Interconnection queues: PacifiCorp, Cheyenne Light, Black Hills Power and WAPA (OASIS, and the Berkeley Lab Queued Up file)",
+  "url": "https://www.oasis.oati.com/ppw/",
+  "what": "Use batches/us-wy/harvest/queues.json from pull_queues.py --state WY, which reads the Berkeley Lab file for PACE, CLPT, BHP and WAPA-IS (it lags the utilities by up to a year). The live OASIS queue pages need a person; answer each as market PACE, CLPT, BHP or WAPA. Seeded: PacifiCorp T2-017, T2-033, T2-034, C2-48, PIS005 and Cheyenne Light G22, G30, G31.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The live PacifiCorp, Black Hills and WAPA OASIS queue pages are served by OATI and answer with a stub page to a script. A person opens them in a browser and reads the newest queue list."
+ },
+ {
+  "id": "irp-plans",
+  "name": "Resource plans: PacifiCorp, Idaho Power, Black Hills, Basin Electric, Tri-State, Gillette",
+  "url": "https://psc.wyo.gov/electric/integrated-resource-plan",
+  "what": "scopes/us-wy/irp_plans.json lists every plan; irp_plans.py --state Wyoming downloads and indexes them. Black Hills' own site returns access denied, so its plan needs a person.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource"
+  },
+  "human_wall": "A person opens the Black Hills Energy regulatory pages (blackhillsenergy.com answers access denied to every script and browser route) and downloads the 2023 Cheyenne Light and Black Hills Power resource plan and its approval order."
+ },
+ {
+  "id": "pacificorp-irp",
+  "name": "PacifiCorp 2025 IRP and 2025 IRP Update",
+  "url": "https://www.pacificorp.com/energy/integrated-resource-plan.html",
+  "what": "Volumes I and II, the January 30, 2026 draft update and the March 31, 2026 final update.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO and the Clean Air Markets data",
+  "url": "https://echo.epa.gov/",
+  "what": "Look up every Wyoming facility by name or EPA program ID for permits and emissions.",
+  "proof": {
+   "kind": "html",
+   "expect": "ECHO"
+  }
+ },
+ {
+  "id": "epa-rblc",
+  "name": "EPA RACT/BACT/LAER Clearinghouse (RBLC)",
+  "url": "https://www.epa.gov/catc/ractbactlaer-clearinghouse-rblc-basic-information",
+  "what": "Wyoming gas turbine and engine determinations since 2018.",
+  "proof": {
+   "kind": "html",
+   "expect": "RBLC"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA 860M monthly generator inventory",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read through eia860m.py and match_ids.py. EIA lists Dave Johnston, Bridger and Naughton as coal only; that never drives a conversion change.",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ },
+ {
+  "id": "ferc-elibrary",
+  "name": "FERC eLibrary",
+  "url": "https://elibrary.ferc.gov/",
+  "what": "Interconnection agreements and filings for Wyoming gas projects.",
+  "proof": {
+   "kind": "html",
+   "expect": "FERC"
+  }
+ },
+ {
+  "id": "sec-edgar",
+  "name": "SEC EDGAR filings (Black Hills, Tallgrass, Crusoe, PacifiCorp parent Berkshire Hathaway Energy, Idaho Power, Tri-State)",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=black+hills&type=10-K",
+  "what": "Read only through fetch.py, which sends the declared-identity User-Agent.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "wy-news",
+  "name": "Wyoming news (WyoFile, Cowboy State Daily, Wyoming Tribune Eagle, Casper Star-Tribune, Oil City News, Gillette News Record)",
+  "url": "https://wyofile.com/",
+  "what": "Search for each lead and every data center site; news is a lead, never the only source for a value.",
+  "proof": {
+   "kind": "html",
+   "expect": "Wyoming"
+  }
+ },
+ {
+  "id": "possible-updates-sheet",
+  "name": "Possible updates sheet and Update sheet tabs for Wyoming",
+  "url": "https://docs.google.com/spreadsheets/",
+  "what": "Read through possible_updates.py under the work gws profile; never a public address.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "Read only with the work Google profile; no script signs in with Baird's credentials."
+ },
+ {
+  "id": "captive-lng-sheet",
+  "name": "Captive LNG workbook (no Wyoming row on 2026-11-24)",
+  "url": "https://docs.google.com/spreadsheets/",
+  "what": "Run captive_lng.py --state Wyoming each batch.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "Read only with the work Google profile."
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center fleets (data_center_fleets.py --state Wyoming)",
+  "url": "https://openair.wyo.gov/",
+  "what": "Reads the harvested air permit files for backup engine fleets at the 50 MW summed threshold: Cheyenne Power Hub, Microsoft (permit P0039454), the Crusoe campus and others.",
+  "proof": {
+   "kind": "html",
+   "expect": "IMPACT"
+  }
+ }
+]

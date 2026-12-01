@@ -443,6 +443,13 @@ def main(argv=None):
     ap.add_argument("--batch", default=None, help="default batches/<tag>")
     ap.add_argument("--offline", action="store_true", help="reuse saved text; fetch nothing")
     a = ap.parse_args(argv)
+    if a.state and len(a.state.strip()) == 2:
+        # a postal code (the gate prints `--state KY`): the plant match and the US IRPs tab
+        # file both need the full name, or every [GEM: ...] tag and correction silently drops
+        from paths import US_POSTAL
+        full = {v: k for k, v in US_POSTAL.items()}.get(a.state.strip().upper())
+        if full:
+            a.state = full.title()
     tag = scope_tag(state=a.state, country=a.country)
     settings, sp = load_settings(tag)
     if settings is None:

@@ -1,10 +1,10 @@
-# Kentucky interconnection queues, gas and oil (2026-11-07)
+# Kentucky interconnection queues, gas and oil (2026-11-24)
 
 A queue entry is a lead, not proof that a plant exists or will be built. The queue file or page below is the citation.
 
 ## Sources
 
-- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4080 projects, 63 in Kentucky, 1 state-hidden leads of the state's own owners, 0 ERAS rows, 120 state-hidden entries of owners shared with other states not kept, 64 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
+- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4104 projects, 63 in Kentucky, 1 state-hidden leads of the state's own owners, 0 ERAS rows, 177 state-hidden entries of owners shared with other states not kept, 67 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
 - PJM serial queue (A01 through AJ1): open XML https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml, plain GET; 13 Kentucky gas, oil or thermal-unknown entries (https://www.pjm.com/planning/service-requests/serial-service-request-status)
 - PJM cycle queue (Transition Cycle 1 and 2, Cycle 1): open XML posted to https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll with an empty grid filter; 6 Kentucky gas, oil or thermal-unknown entries (https://www.pjm.com/planning/m/cycle-service-request-status)
 - TVA queue, read from the Berkeley Lab Queued Up file: open workbook https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx, tab "03. Complete Queue Data", plain GET; 38201 requests in the file, 66 Kentucky requests in the TVA queue; newest queue date in the file 2025-12-24, so requests filed after that are missing (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)
@@ -12,7 +12,7 @@ A queue entry is a lead, not proof that a plant exists or will be built. The que
 
 ## Completeness
 
-- MISO generator interconnection queue (includes ERAS rows): 4080 rows read, 64 for the state, 1 gas or oil, 2 fuel not shown
+- MISO generator interconnection queue (includes ERAS rows): 4104 rows read, 64 for the state, 1 gas or oil, 2 fuel not shown
 - PJM serial queue (A01 through AJ1): 9263 rows read, 228 for the state, 13 gas or oil, 0 fuel not shown
 - PJM cycle queue (Transition Cycle 1 and 2, Cycle 1): 1792 rows read, 78 for the state, 6 gas or oil, 0 fuel not shown
 - TVA queue, read from the Berkeley Lab Queued Up file: 38201 rows read, 66 for the state, 7 gas or oil, 26 fuel not shown
@@ -92,6 +92,10 @@ No queue entry matched.
 
 No queue entry matched.
 
+### East Kentucky Power Cooperative Mason County power station (L100001089535), , Mason County
+
+- PJM AB1-169; Natural Gas; 1100 MW; Mason County; Withdrawn; queued 2015-10-30; in service 2023-06-30; point of interconnection: Stuart 345kV; Dayton (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+
 ### Elmer Smith Station (L100000103939), Owensboro, Daviess County
 
 No queue entry matched.
@@ -147,6 +151,11 @@ No queue entry matched.
 - LGEE LGE-GIS-2022-003; Gas; 660 MW; Jefferson County; active; queued 2022-06-21; in service 2027-04-01; point of interconnection: Mill Creek Substation 345 kV bus (same county, gas or oil, check it is this plant). Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
 - LGEE LGE-GIS-2024-006; Gas+Oil; 94 MW; Jefferson County; active; queued 2024-05-03; in service 2026-05-04; point of interconnection: Cane Run CT Substation 138kV (same county, gas or oil, check it is this plant). Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
 
+### Paducah American Energy Hub gas plant (L100001089534), , Mccracken County
+
+- TVA 222; Gas; 122 MW; Mccracken County; withdrawn; queued 2009-07-16 (same county, gas or oil, check it is this plant). Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 226; Gas; 122 MW; Mccracken County; withdrawn; queued 2010-12-01 (same county, gas or oil, check it is this plant). Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+
 ### Paradise Fossil Plant (L100000103946), Drakesboro, Muhlenberg County
 
 - TVA 243; Gas; 1184 MW; Muhlenberg County; operational; queued 2013-11-21 (same county, gas or oil, check it is this plant). Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
@@ -178,6 +187,15 @@ No queue entry matched.
 - PJM AB1-169; Natural Gas; 1100 MW; Mason County; Withdrawn; queued 2015-10-30; in service 2023-06-30; point of interconnection: Stuart 345kV; Dayton (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 - PJM C01-1227; Natural Gas; 758 MW; Mason County; Active; queued 2026-04-27; in service 2031-12-31; point of interconnection: Spurlock - Meldahl Dam 345 kV; EKPC (point of interconnection or name matches the plant). Citation: https://www.pjm.com/planning/m/cycle-service-request-status
 
+### TenKey Franklin Data Center power station (L100001089536), Franklin, Simpson County
+
+No queue entry matched.
+
+### Todd County TVA queue 628 power station (L100001089537), , Todd County
+
+- TVA 628; Gas; 1600 MW; Todd County; active; queued 2024-06-12; in service 2030-06-01; point of interconnection: PARADISE - MONTGOMERY 500 KV (same county, gas or oil, check it is this plant). Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- TVA 629; Gas; 1224 MW; Todd County; withdrawn; queued 2024-06-12 (same county, gas or oil, check it is this plant). Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+
 ### Trimble County power station (L100000103951), Bedford, Trimble County
 
 - LGEE LGE-CS2025-005; Gas; 17 MW; Trimble County; active; queued 2025-12-18; in service 2026-10-01; point of interconnection: Trimble County Switching Station, 345 kV (Unit #5) (same county, gas or oil, check it is this plant). Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
@@ -194,8 +212,6 @@ No queue entry matched.
 
 - LGEE LGE-GIS-2009-001; Gas; 123 MW; Mccraken County; operational; queued 2009-02-23; in service 2010-05-01; point of interconnection: Grahamville ‚Äì South Paducah 161 kV line. Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
 - LGEE LGE-GIS-2024-002; Gas; 75 MW; Hopkins County; active; queued 2024-02-14; in service 2027-04-01; point of interconnection: 2MADSNV LP W to 2 EARLINGTN N 69 kV line. Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
-- TVA 628; Gas; 1600 MW; Todd County; active; queued 2024-06-12; in service 2030-06-01; point of interconnection: PARADISE - MONTGOMERY 500 KV. Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
-- TVA 629; Gas; 1224 MW; Todd County; withdrawn; queued 2024-06-12. Citation: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
 
 ## Entries with fuel not shown (state's own transmission owner with the state blanked, a PJM entry with no fuel, or an SPP thermal entry with no fuel)
 

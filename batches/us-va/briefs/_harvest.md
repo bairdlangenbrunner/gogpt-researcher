@@ -1,0 +1,505 @@
+# Pre-sweep harvest: items that match no GEM plant
+
+These are leads for new plants, uprates or retirements. A queue entry or a docket title is not proof. Read the source, then stage a new plant, a monitor item or nothing, and say which.
+
+## Public Service Commission dockets
+
+- Docket PUR-2021-00013, Virginia Electric and Power Co., filed 2021-01-19: Virginia Electric and Power Co. - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations
+- Docket PUR-2021-00018, Appalachian Power Company, filed 2021-03-08: Appalachian Power Company - For approval of a rate adjustment clause pursuant to VA Code section 56-585.1 A 4
+- Docket PUR-2021-00045, Virginia Electric and Power Company, filed 2021-03-01: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated rider CCR, for recovery of costs incurred to comply with VA Code section 10.1-1402.03
+- Docket PUR-2021-00047, Appalachian Power Company, filed 2021-06-02: Appalachian Power Company - For approval of rate adjustment clause - Dresden Generating Facility
+- Docket PUR-2021-00083, Virginia Electric and Power Company, filed 2021-04-27: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider GT, under VA Code section 56-585.1 A 6
+- Docket PUR-2021-00102, Virginia Electric and Power Company, filed 2021-05-24: Virginia Electric and Power Company - For Approval of a Rate Adjustment Clause Pursuant to VA Code Section 56-585.1 A 4
+- Docket PUR-2021-00118, Virginia Electric and Power Company, filed 2021-08-03: Virginia Electric and Power Company - For approval of rate adjustment clause Rider - US 3
+- Docket PUR-2021-00119, Virginia Electric and Power Company, filed 2021-08-03: Virginia Electric and Power Company - For approval of rate adjustment clause US-4
+- Docket PUR-2021-00201, Virginia Electric and Power Company, filed 2021-09-01: Virginia Electric and Power Company - 2021 Update to its 2020 IRP according to VA Code section 56-597
+- Docket PUR-2021-00202, Mobilitie Management, LLC, filed 2021-08-30: Mobilitie Management, LLC - Application to Cancel Certificate of Public Convenience and Necessity
+- Docket PUR-2021-00228, United Energy Trading, LLC, filed 2021-09-27: United Energy Trading, LLC - Application for Natural Gas Competitive Service Provider
+- Docket PUR-2021-00229, Virginia Electric and Power Company, filed 2021-10-05: Virginia Electric and Power Company - For approval of a rate adjustment clause designated Rider SNA under § 56-585.1 A 6 of the Code of Virginia
+- Docket PUR-2021-00236, Appalachian Power Company, filed 2021-11-30: Appalachian Power Company - For Approval to Continue a Rate Adjustment Clause, Rider EE-RAC
+- Docket PUR-2021-00248, Virginia Electric and Power Company, filed 2021-10-12: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider PPA, under § 56-585.1 A 5 d of the Code of Virginia, for the Rate Year commencing September 1, 2022
+- Docket PUR-2021-00256, Northern Neck Electric Cooperative, filed 2021-12-17: Northern Neck Electric Cooperative - For approval of an electric vehicle charging tariff rider
+- Docket PUR-2022-00001, Appalachian Power Company, filed 2022-03-21: Appalachian Power Company - For approval of a rate adjustment clause, the E-RAC, for costs to comply with state and federal environmental regulations pursuant to § 56-585.1 A 5 e of the Code of Virginia
+- Docket PUR-2022-00006, Virginia Electric and Power Company, filed 2022-01-26: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to VA Code section 56-585.1 A 5 e
+- Docket PUR-2022-00033, Virginia Electric and Power Company, filed 2022-02-28: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CCR, for the recovery of costs incurred to comply with VA Code section 10.1-1402.03 and 56-585.1 A 5 e
+- Docket PUR-2022-00051, Appalachian Power Company, filed 2022-05-02: Appalachian Power Company - 2022 Integrated Resource Plan Filing
+- Docket PUR-2022-00065, Virginia Electric and Power Company, filed 2022-05-05: Virginia Electric and Power Company - For approval of a rate adjustment rider T-1
+- Docket PUR-2022-00095, Single Source Integrated Services, Inc., filed 2022-06-13: Single Source Integrated Services, Inc. - Request to Cancel the Certificates of Public Convenience and Necessity
+- Docket PUR-2022-00120, Virginia Electric and Power Company, filed 2022-08-02: Virginia Electric and Power Company - For approval of rate adjustment clause designated Rider US-3
+- Docket PUR-2022-00121, Virginia Electric and Power Company, filed 2022-08-02: Virginia Electric and Power Company - For approval of rate adjustment clause designated Rider US-4
+- Docket PUR-2022-00140, Virginia Electric and Power Company, filed 2022-08-17: Virginia Electric and Power Company - For revision of Rate Adjustment Clause, Designated Rider GT, under VA Code section 56-585.1 A 6
+- Docket PUR-2022-00146, Appalachian Power Company, filed 2022-09-29: Appalachian Power Company - For approval of Rate Adjustment Clause
+- Docket PUR-2022-00147, Virginia Electric and Power Company, filed 2022-09-01: Virginia Electric and Power Company - 2022 Update to its Integrated Resource Plan pursuant to Va. Code section 56-597 et seq.
+- Docket PUR-2022-00150, Appalachian Power Company, filed 2022-11-30: Appalachian Power Company - For RAC for costs related to the Dresden Generating Facility
+- Docket PUR-2022-00162, Virginia Electric and Power Company, filed 2022-10-07: Virginia Electric and Power Company - For revision of a rate adjustment clause designated Rider SNA under VA Code section 56-585.1 A 6
+- Docket PUR-2022-00185, ACN Communication Services Virginia, L.L.C., filed 2022-10-26: ACN Communication Services Virginia, L.L.C. - Petition for approval to discontinue the Certificate of Public Convenience and Necessity
+- Docket PUR-2022-00202, Virginia Electric and Power Company, filed 2022-12-02: Virginia Electric and Power Company - For revision of rate adjustment clause, designated Rider PPA, under VA Code section 56-585.1.A 5, for the Rate Year commencing September 1, 2023
+- Docket PUR-2022-00216, Brightspeed of Virginia, LLC, filed 2022-12-27: Brightspeed of Virginia, LLC - Application for amended and reissued certificates of public convenience and necessity to reflect a company name change.
+- Docket PUR-2022-00217, Brightspeed of Appalachia, LLC, filed 2022-12-29: Brightspeed of Appalachia, LLC - Application for amended and reissued certificates of public convenience and necessity to reflect a company name change.
+- Docket PUR-2023-00005, Virginia Electric and Power Company, filed 2023-01-25: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to VA Code section 56-585.1 A 5 e
+- Docket PUR-2023-00017, VA Light and Power LLC, filed 2023-02-09: VA Light and Power LLC - Registration as a supplier of natural gas to residents of Virginia
+- Docket PUR-2023-00022, Virginia Electric and Power Company, filed 2023-03-06: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CCR, for the recovery of costs incurred to comply with § 10.1-1402.03 of the Code of Virginia, pursuant to § 56-585.1 A 5 e
+- Docket PUR-2023-00065, Virginia Electric and Power Company, filed 2023-05-08: Virginia Electric and Power Company - For approval of a rate adjustment clause pursuant to 56-585.1 A 4 of the Code of Virginia
+- Docket PUR-2023-00066, Virginia Electric and Power Company, filed 2023-05-04: Virginia Electric and Power Company - 2023 Integrated Resource Plan filing pursuant to Va. Code section 56-597, et seq.
+- Docket PUR-2023-00115, ExteNet Telecom Solutions, LLC, filed 2023-07-03: ExteNet Telecom Solutions, LLC - Application for an Amended And Reissued Certificate of Public Convenience & Necessity to Reflect its Current Name
+- Docket PUR-2023-00136, Virginia Electric and Power Company, filed 2023-08-02: Virginia Electric and Power Company - For a revision of a rate adjustment clause, designated Rider GT, under VA Code section 56-585.1 A 6
+- Docket PUR-2023-00169, Appalachian Power Company, filed 2023-12-06: Appalachian Power Company - For approval to Continue a Rate Adjustment Clause Designated Rider EE-RAC
+- Docket PUR-2023-00171, Virginia Electric and Power Company, filed 2023-10-04: Virginia Electric and Power Company - For revision of a rate adjustment clause designated Rider SNA under VA Code section 56-585.1 A 6
+- Docket PUR-2023-00186, MetTel of VA, Inc., filed 2023-10-05: MetTel of VA, Inc. - Application for Cancellation and Reissuance of Certificate of Public Convenience and Necessity to Reflect Company Name Change to MetTel of VA, LLC
+- Docket PUR-2023-00201, Davis Magette III and Life Essentials, Inc., filed 2023-11-13: Davis Magette III and Life Essentials, Inc. - Joint Application for Transfer of a Public Utility Furnishing Water and Amending a Certificate of Public Convenience and Necessity
+- Docket PUR-2024-00013, Virginia Electric and Power Company, filed 2024-01-25: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to VA Code section 56-585.1 A5e
+- Docket PUR-2024-00015, Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC, filed 2024-01-23: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC - Petition for a declaratory judgment
+- Docket PUR-2024-00016, Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC and Hyperscale Energy 1, LLC, filed 2024-01-25: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC and Hyperscale Energy 1, LLC - For approval of an affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+- Docket PUR-2024-00029, Virginia Electric and Power Company, filed 2024-03-05: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CCR, for the recovery of costs incurred to comply with § 10.1-1402.03 of the Code of Virginia, pursuant to § 56-585.1 A5e
+- Docket PUR-2024-00062, Reston RELAC LLC & springRELAC LLC, filed 2024-04-29: Reston RELAC LLC & springRELAC LLC - For approval of acquisition or disposition of control of utility, transfer of certificate and approval rates
+- Docket PUR-2024-00071, Virginia Electric and Power Company, filed 2024-05-01: Virginia Electric and Power Company - For approval of a rate adjustment clause Rider T-1
+- Docket PUR-2024-00079, Appalachian Power Company, filed 2024-06-07: Appalachian Power Company - Rate adjustment clause
+- Docket PUR-2024-00097, Virginia Electric and Power Company, filed 2024-06-10: Virginia Electric and Power Company - For approval of rate adjustment clause, designated Rider GEN, and the consolidation of Riders, B, BW, GV, US-2, US-3, and US-4 pursuant to VA Code sections 56-586.1 A 7, et al.
+- Docket PUR-2024-00129, Appalachian Power Company, filed 2024-08-23: Appalachian Power Company - For Approval of Rate Adjustment Clause pursuant to section 56-585.1 A 5 B of the Code of Virginia
+- Docket PUR-2024-00137, Virginia Electric and Power Company, filed 2024-08-05: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider DIST, VA Code section 56-585.1 A 6 and the consolidation of Riders GT and U pursuant to VA Code section 56-585.1 A 7
+- Docket PUR-2024-00144, Ex Parte: Electric Utilities and Data Center Load Growth, filed 2024-10-03: Ex Parte: Electric Utilities and Data Center Load Growth
+- Docket PUR-2024-00154, Virginia Electric and Power Company, filed 2024-08-23: Virginia Electric and Power Company - For revision of rate adjustment clause, designated Rider SNA, under VA Code section 56-585.1 A 6
+- Docket PUR-2024-00168, Appalachian Power Company, filed 2024-11-27: Appalachian Power Company - For approval of rate adjustment clause for costs related to the Dresden generating facility
+- Docket PUR-2024-00184, Virginia Electric and Power Company, filed 2024-10-11: Virginia Electric and Power Company - 2024 Integrated Resource Plan filing pursuant to Va. Code section 56-597 et seq.
+- Docket PUR-2024-00187, Commonwealth Utilities, Inc., filed 2024-10-04: Commonwealth Utilities, Inc. - To amend its certificate ofpublic convenience and necessity and for approval of acquisition of facilities
+- Docket PUR-2024-00205, Virginia Electric and Power Company, filed 2024-11-01: Virginia Electric and Power Company - For approval of a rate adjustment clause designated Rider SMR under Virginia Code sections 56-585.1:14 and 56-585.1 A 6
+- Docket PUR-2024-00213, Rappahannock Electric Cooperative, Hyperscale Energy Service, LLC, Hyperscale Energy 1, LLC, & Hyperscale Energy 2, LLC, filed 2024-11-20: Rappahannock Electric Cooperative, Hyperscale Energy Service, LLC, Hyperscale Energy 1, LLC, & Hyperscale Energy 2, LLC - For approval of affiliate arrangements & for future, limited exemptions pursuant to Ch. 4 of Title 56 of the Code of VA
+- Docket PUR-2025-00001, Appalachian Power Company, filed 2025-05-20: Appalachian Power Company - For approval of Environmental Rate Adjustment Clause Rider E
+- Docket PUR-2025-00017, Virginia Electric and Power Company, filed 2025-01-24: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to § 56-585.1 A 5 e of the Code of Virginia
+- Docket PUR-2025-00063, Virginia Electric and Power Company, filed 2025-04-04: Virginia Electric and Power Company - For revision of rate adjustment clause Rider CCR, for recovery of costs incurred to comply with section 10.1-1402.3 of the Code of Virginia pursuant to section 56-585.1 A 5 e
+- Docket PUR-2025-00076, Virginia Electric and Power Company, filed 2025-05-02: Virginia Electric and Power Company - For approval of a rate adjustment clause pursuant to Va Code section 56-585.1 A 4
+- Docket PUR-2025-00136, Virginia Electric and Power Company, filed 2025-08-12: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider DIST, under § 56-585.1 A 6 of the Code of Virginia and the consolidation of Riders DIST and RBB pursuant to § 56-585.1 A 7 of the Code of Virginia
+- Docket PUR-2025-00152, Sunset Bay Utilities, Inc. and Chincoteague Island, Virginia, filed 2025-08-26: Sunset Bay Utilities, Inc. and Chincoteague Island, Virginia - For Approval of Acquisition or Disposition of Assets
+- Docket PUR-2025-00164, Virginia Electric and Power Company, filed 2025-09-09: Virginia Electric and Power Company - For revision of Rate Adjustment Clause, designated Rider SNA
+- Docket PUR-2025-00178, RAPPAHANNOCK ELECTRIC, filed 2025-09-29: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, Hyperscale Energy 1, LLC, and Hyperscale Energy 2, LLC - Application for approval pursuant to Chapter 3 and Chapter 4 of Title 56 of the Virginia Code
+- Docket PUR-2025-00184, Virginia Electric and Power Company, filed 2025-10-17: Virginia Electric and Power Company - For the 2025 Integrated Resource Plan filing pursuant to VA Code section 56-597 et seq.
+- Docket PUR-2025-00192, Massanutten Public Service Corporation, filed 2025-10-20: Massanutten Public Service Corporation - Petition to Cancel its Certificates of Public Convenience and Necessity
+- Docket PUR-2025-00196, Virginia Electric and Power Company, filed 2025-11-05: Virginia Electric and Power Company - For approval of a rate adjustment clause designated Rider SMR under §§ 56-585.1:14 and 56-585.1 A 6 of the Code of Virginia
+- Docket PUR-2025-00202, Appalachian Power Company, filed 2025-12-03: Appalachian Power Company - For approval of a Rate Adjustment Clause pursuant to VA Code section 56-585.1 A 4
+- Docket PUR-2025-00211, Virginia Electric and Power Company, filed 2025-12-01: Virginia Electric and Power Company - For approval of its Virtual Power Plant Pilot Program under VA Code section 56-585.1:16
+- Docket PUR-2025-00229, American Water Works Company, Inc., Alpha Mergers Sub, Inc., Essential Utilities, Inc., and Aqua Virginia, Inc., filed 2025-12-22: American Water Works Company, Inc., Alpha Mergers Sub, Inc., Essential Utilities, Inc., and Aqua Virginia, Inc. - Joint Petition for approval of an acquisition of a public utility pursuant to Chapter 5 of Title 56 of the Code of Virginia
+- Docket PUR-2026-00006, Virginia Electric and Power Company, filed 2026-01-28: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to VA Code section 56-585.1 A 5 e
+- Docket PUR-2026-00043, Virginia Electric and Power Company, filed 2026-04-03: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CCR, for the recovery of costs incurred to comply with Va Code section 10.1-1402.03 pursuant to Va Code section 56-585.1 A 5 e
+- Docket PUR-2026-00056, Virginia Electric and Power Company, filed 2026-07-09: Virginia Electric and Power Company - For approval of a rate adjustment clause Rider T 1 pursuant to § 56-585.1 A 4 of the Code of Virginia
+- Docket PUR-2026-00080, Virginia Electric and Power Company, filed 2026-06-08: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider GEN, under VA Code section 56-585.1 A 6
+- Docket PUR-2026-00083, Kentucky Utilities Company d/b/a Old Dominion Power Company and Louisville Gas and Electric Company, filed 2026-06-01: Kentucky Utilities Company d/b/a Old Dominion Power Company and Louisville Gas and Electric Company - For Authority Regarding the Assumption and Issuance of Indebtness and Affiliate Transaction Related to Merger
+- Docket PUR-2026-00091, Rappahannock Electric Cooperative and Hyperscale Generation Services, LLC, filed 2026-06-23: Rappahannock Electric Cooperative and Hyperscale Generation Services, LLC - For approval of an affiliate arrangement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+- Docket PUR-2026-00112, DOMINION ENERGY, INC., ET AL., filed 2026-07-17: Dominion Energy, Inc., Virginia Electric and Power Company, OSW Project LLC, WG Dev.,CS HoldCo, LLC, and NextEra Energy, Inc. - For approval of a disposition and acquisition of control of public utility pursuant to Chapter 5 of Title 56 of the Code of VA
+- Docket PUR-2026-00119, Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy, LLC, filed 2026-07-28: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy, LLC - For Approval of Affiliate Arrangements pursuant to Chapter 4 of Title 56 of the Code of Virginia
+- Docket PUR-2026-00122, Ubiquity Virginia, LLC, filed 2026-07-31: Ubiquity Virginia, LLC - For Authority to Discontinue Service and Cancel Certificates of Public Convenience and Necessity (Certificate Nos. T-812 & TT-332A)
+- Docket PUR-2026-00126, Virginia Electric and Power Company, filed 2026-08-12: Virginia Electric and Power Company - For revision of rate adjustment clause, designated Rider DIST, under § 56-585.1 A 6 of the Code of Virginia
+- Docket PUR-2026-00151, Tallmadge Power, LLC, filed 2026-09-16: Tallmadge Power, LLC - For a Certificate of Public Convenience and Necessity for an Electric Generating Facility and Associated Facilities
+- Docket PUR-2026-00163, EX PARTE: IN RE: VA POWER IRP, filed 2026-10-16: Commonwealth of Virginia, ex rel. State Corporation Commission, In re: Virginia Electric and Power Company's 2026 Integrated Resource Plan
+- Docket PUR-2026-00167, Virginia Electric and Power Company, filed 2026-10-13: Virginia Electric and Power Company - For revision of rate adjustment clause designated Rider SNA
+- Docket PUR-2026-00174, Appalachian Power Company, filed 2026-11-02: Appalachian Power Company - For approval of a rate adjustment clause to recover costs related to construction of a small modular nuclear reactor
+
+## Interconnection queue entries, gas and oil
+
+- PJM R31: no project name; Natural Gas; 8.0 MW; Withdrawn; City of Hopewell; point of interconnection Hopewell 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM S90: Elizabeth River GT1; Natural Gas; 20.0 MW; In Service; City of Chesapeake; point of interconnection Elizabeth River 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM S91: Elizabeth River GT2; Natural Gas; 20.0 MW; In Service; City of Chesapeake; point of interconnection Elizabeth River 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM S92: Elizabeth River GT3; Natural Gas; 20.0 MW; In Service; City of Chesapeake; point of interconnection Elizabeth River 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM S97: South Anna Unit 1; Natural Gas; 20.0 MW; Withdrawn; Orange; point of interconnection South Anna 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM S98: South Anna Unit 2; Natural Gas; 20.0 MW; Withdrawn; Orange; point of interconnection South Anna 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM T149: no project name; Natural Gas; 580.0 MW; Withdrawn; King George; point of interconnection Birchwood 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM U3-016: no project name; Natural Gas; 550.0 MW; Withdrawn; Goochland; point of interconnection Midlothian 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM U4-009: Louisa Gas Turbines Units 1 through 5; Natural Gas; 3.0 MW; In Service; Orange; point of interconnection Louisa 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM W2-009: no project name; Natural Gas; 8.0 MW; Withdrawn; City of Hopewell; point of interconnection Hopewell 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM X1-038: Franklin Mill Power Facility; Natural Gas; 35.0 MW; In Service; City of Franklin; point of interconnection Union Camp 115kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM X1-053: no project name; Natural Gas; 20.0 MW; Withdrawn; City of Suffolk; point of interconnection Suffolk 34.5kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM X3-055: no project name; Diesel; 10.0 MW; Withdrawn; Fairfax; point of interconnection Occoquan 34.5kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Y2-058: no project name; Natural Gas; 668.0 MW; Withdrawn; Unknown; point of interconnection Broadford-Jackson's Ferry 765kV; AEP. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Y2-074: Hopewell Cogeneration Facility (HCF); Natural Gas; 8.0 MW; In Service; City of Hopewell; point of interconnection Hopewell 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Y2-077: Hopewell Cogeneration Facility (HCF); Natural Gas; 30.0 MW; In Service; City of Hopewell; point of interconnection Hopewell 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Y2-109: Bayview; Oil; 0.5 MW; In Service; Northampton; point of interconnection Bayview 25kV; ODEC. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Z1-078: no project name; Natural Gas; 777.0 MW; Withdrawn; Unknown; point of interconnection Broadford-Jackson Ferry Phase II 765kV; AEP. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Z1-113: HP Hood Generation Facility; Natural Gas; 5.0 MW; In Service; Rockingham; point of interconnection West Winchester 13kV; APS. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AB2-145: no project name; Natural Gas; 572.0 MW; Withdrawn; Henry; point of interconnection Axton 138kV; AEP. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AB2-146: no project name; Natural Gas; 382.0 MW; Withdrawn; Henry; point of interconnection Axton 138kV; AEP. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AB2-152: no project name; Natural Gas; 54.0 MW; Withdrawn; City of Hopewell; point of interconnection Hopewell 230kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC1-061: Dinwiddie 2; Diesel; Methane; 0.2 MW; In Service; Dinwiddie; point of interconnection Locks 34.5kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC1-062: Amelia 1; Diesel; Methane; 1.9 MW; In Service; Amelia; point of interconnection Jetersville 34.5kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC2-180: no project name; Natural Gas; 4.0 MW; Withdrawn; Campbell; point of interconnection Babcock & Wilcox 69kV; AEP. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AD2-164: Langley AFB Generation; Natural Gas; 26.7 MW; Withdrawn; City of Hampton; point of interconnection Peninsula 34.5kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AE1-152: no project name; Natural Gas; Diesel; Other; Storage; 20.2 MW; Withdrawn; City of Portsmouth; point of interconnection Gosport 34.5 kV; Dominion. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AH1-132: no project name; Natural Gas; 14.4 MW; Withdrawn; Frederick; point of interconnection Double Toll Gate - Strasburg 34.5 kV; APS. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AH1-743: no project name; Natural Gas; 255.0 MW; Withdrawn; Shenandoah; point of interconnection not shown; APS. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1401: no project name; Natural Gas; 376.6381 MW; Active; Shenandoah; point of interconnection Strasburg - Buffalo Marsh 138 kV; APS. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1714: no project name; Natural Gas; 520.0 MW; Withdrawn; Henry; point of interconnection AXTON 765 kV; AEP. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1931: no project name; Natural Gas; 520.0 MW; Active; Henry; point of interconnection AXTON 765 kV; AEP. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+
+## Local planning and fiscal court records
+
+Read local_records.md in the harvest folder in full. Each lead it names, and each power or data center project it mentions with no GEM plant, is answered: a new plant, a monitor item or nothing, with the reason. Bodies with no posted minutes are listed there too; say what a person must do to read them.
+- 2026-05-18, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05182026-753
+- 2026-05-18, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05182026-753
+- 2026-05-12, cumberland: leads Dominion Energy generation, Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05122026-755
+- 2026-05-05, cumberland: leads Dominion Energy generation. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05052026-751
+- 2026-04-20, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_04202026-749
+- 2026-04-14, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_04142026-748
+- 2026-04-14, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_04142026-748
+- 2026-03-23, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_03232026-747
+- 2026-03-10, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_03102026-743
+- 2026-03-10, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_03102026-743
+- 2026-01-13, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_01132026-734
+- 2026-01-12, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_01122026-735
+- 2026-01-08, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_01082026-732
+- 2026-01-08, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_01082026-732
+- 2026-01-08, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_01082026-733
+- 2026-01-08, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_01082026-733
+- 2025-09-16, cumberland: leads Goochland VALCO2. https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_09162025-721
+- 2026-08-12, hanover: leads Doswell. https://www.hanovercounty.gov/AgendaCenter/ViewFile/Minutes/_08122026-746
+- 2026-06-10, hanover: leads Doswell. https://www.hanovercounty.gov/AgendaCenter/ViewFile/Minutes/_06102026-724
+- 2026-01-14, hanover: leads Doswell. https://www.hanovercounty.gov/AgendaCenter/ViewFile/Minutes/_01142026-683
+- 2025-12-15, hanover: leads Doswell. https://www.hanovercounty.gov/AgendaCenter/ViewFile/Agenda/_12152025-679
+- 2025-02-26, hanover: leads Doswell. https://www.hanovercounty.gov/AgendaCenter/ViewFile/Minutes/_02262025-555
+- 2026-09-17, caroline: leads Doswell. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_09172026-566?packet=true
+- 2026-06-23, caroline: leads Doswell. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_06232026-556?packet=true
+- 2026-04-14, caroline: leads Data center developers. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_04142026-546?packet=true
+- 2026-03-24, caroline: leads Doswell, Rappahannock and Hyperscale. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_03242026-543?packet=true
+- 2026-02-26, caroline: leads Rappahannock and Hyperscale. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_02262026-540?packet=true
+- 2026-02-10, caroline: leads Data center developers. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_02102026-538?packet=true
+- 2026-01-27, caroline: leads Data center developers. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_01272026-536?packet=true
+- 2026-01-22, caroline: leads Data center developers. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_01222026-535?packet=true
+- 2025-01-14, caroline: leads Goochland VALCO2. https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_01142025-489?packet=true
+- 2026-08-10, mecklenburg: leads Dominion Energy generation. https://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_08102026-234
+- 2026-07-13, mecklenburg: leads Dominion Energy generation. https://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_07132026-232
+- 2025-01-13, mecklenburg: leads Data center developers. https://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_01132025-171
+- 2024-10-03, surry: leads Doswell. https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=814,plainText=false)
+- 2024-10-03, surry: leads Doswell. https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=816,plainText=false)
+- 2024-10-03, surry: leads Doswell. https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=871,plainText=false)
+- 2024-04-22, surry: leads Data center developers. https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=710,plainText=false)
+- 2024-03-25, surry: leads Data center developers. https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=666,plainText=false)
+- 2024-03-07, surry: leads Dominion Energy generation. https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=648,plainText=false)
+- 2024-02-08, surry: leads Dominion Energy generation. https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=662,plainText=false)
+- 2024-01-16, surry: leads Data center developers. https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=724,plainText=false)
+- 2026-10-15, orange: leads Dominion Energy generation. https://orangecova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1132,plainText=false)
+- 2026-04-14, orange: leads Dominion Energy generation. https://orangecova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1016,plainText=false)
+- 2024-02-27, orange: leads Dominion Energy generation. https://orangecova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=586,plainText=false)
+- 2024-02-15, orange: leads Dominion Energy generation. https://orangecova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=582,plainText=false)
+- 2024-01-18, orange: leads Dominion Energy generation. https://orangecova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=559,plainText=false)
+- 2025-10-07, powhatan: leads Dominion Energy generation. https://www.powhatanva.gov/AgendaCenter/ViewFile/Agenda/_10072025-1358
+- 2025-09-02, powhatan: leads Dominion Energy generation. https://www.powhatanva.gov/AgendaCenter/ViewFile/Minutes/_09022025-1339
+- 2025-08-18, powhatan: leads Data center developers, Rappahannock and Hyperscale. https://www.powhatanva.gov/AgendaCenter/ViewFile/Agenda/_08182025-1334
+- 2026-10-20, dinwiddie: leads Data center developers, Rappahannock and Hyperscale. https://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_10202026-867?packet=true
+- 2026-09-15, dinwiddie: leads Data center developers, Rappahannock and Hyperscale. https://www.dinwiddieva.us/AgendaCenter/ViewFile/Minutes/_09152026-862
+- 2026-09-15, dinwiddie: leads Data center developers. https://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_09152026-862?packet=true
+- 2026-08-18, dinwiddie: leads Data center developers. https://www.dinwiddieva.us/AgendaCenter/ViewFile/Minutes/_08182026-857
+- 2026-08-18, dinwiddie: leads Dominion Energy generation. https://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_08182026-857?packet=true
+- 2026-07-21, dinwiddie: leads Dominion Energy generation. https://www.dinwiddieva.us/AgendaCenter/ViewFile/Minutes/_07212026-855
+- 2026-05-19, dinwiddie: leads Dominion Energy generation. https://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05192026-846?packet=true
+- 2026-06-16, king-george: leads Data center developers. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_06162026-1506
+- 2026-06-16, king-george: leads Data center developers. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_06162026-1507
+- 2026-02-17, king-george: leads Dominion Energy generation. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_02172026-1462
+- 2026-02-17, king-george: leads Dominion Energy generation. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_02172026-1463
+- 2026-02-03, king-george: leads Data center developers, Doswell. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_02032026-1453
+- 2026-02-03, king-george: leads Data center developers, Doswell. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_02032026-1454
+- 2026-01-20, king-george: leads Data center developers, Dominion Energy generation, Rappahannock and Hyperscale, Stack Danville. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_01202026-1447
+- 2026-01-20, king-george: leads Data center developers, Dominion Energy generation, Rappahannock and Hyperscale, Stack Danville. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_01202026-1448
+- 2025-12-09, king-george: leads Dominion Energy generation. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Agenda/_12092025-1432
+- 2025-09-25, king-george: leads Doswell. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_09252025-1409
+- 2025-07-08, king-george: leads Rappahannock and Hyperscale. https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_07082025-1301
+- 2026-10-27, charles-city: leads Charles City data center. https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_10272026-652
+- 2026-06-23, charles-city: leads Rappahannock and Hyperscale. https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_06232026-634
+- 2026-06-02, charles-city: leads Rappahannock and Hyperscale. https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632
+- 2026-02-24, charles-city: leads Charles City data center. https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_02242026-618
+- 2026-02-05, charles-city: leads Charles City data center. https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_02052026-616
+- 2026-02-05, charles-city: leads Charles City data center. https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_02052026-615
+- 2026-01-08, charles-city: leads Charles City data center. https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_01082026-614
+- 2025-06-05, charles-city: leads Charles City data center, Rappahannock and Hyperscale. https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_06052025-589
+- 2025-05-01, charles-city: leads Rappahannock and Hyperscale. https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_05012025-586
+- 2026-11-24, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_11242026-779
+- 2026-10-23, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_10232026-766
+- 2026-10-23, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_10232026-766
+- 2026-09-22, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_09222026-757
+- 2026-09-22, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_09222026-757
+- 2026-08-25, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_08252026-751
+- 2026-08-25, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_08252026-751
+- 2026-07-28, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_07282026-745
+- 2026-06-23, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_06232026-740
+- 2026-06-15, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_06152026-736
+- 2026-05-26, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_05262026-728
+- 2026-05-26, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_05262026-728
+- 2026-05-13, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_05132026-723
+- 2026-05-11, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_05112026-721
+- 2026-04-28, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_04282026-717
+- 2026-04-28, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_04282026-717
+- 2026-03-24, botetourt: leads Data center developers, Rappahannock and Hyperscale. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_03242026-707
+- 2026-03-24, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_03242026-707
+- 2026-03-09, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_03092026-704
+- 2026-02-24, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_02242026-694
+- 2026-02-24, botetourt: leads Data center developers, Rappahannock and Hyperscale. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_02242026-694
+- 2026-01-27, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_01272026-683
+- 2026-01-27, botetourt: leads Data center developers. https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_01272026-683
+- 2026-06-30, shenandoah: leads Tallmadge Power. https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Agenda/_06302026-660
+- 2026-03-18, shenandoah: leads Tallmadge Power. https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Agenda/_03182026-625
+- 2026-03-18, shenandoah: leads Tallmadge Power. https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Minutes/_03182026-625
+- 2026-02-18, shenandoah: leads Tallmadge Power. https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Agenda/_02182026-611
+- 2026-02-18, shenandoah: leads Tallmadge Power. https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Minutes/_02182026-611
+- 2026-02-02, shenandoah: leads Tallmadge Power. https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Minutes/_02022026-607
+- 2026-08-26, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5225,plainText=false)
+- 2026-06-24, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5182,plainText=false)
+- 2026-03-25, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3981,plainText=false)
+- 2026-03-25, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4001,plainText=false)
+- 2026-02-25, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3911,plainText=false)
+- 2026-01-20, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3830,plainText=false)
+- 2025-10-22, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3766,plainText=false)
+- 2025-10-22, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4015,plainText=false)
+- 2025-09-17, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3728,plainText=false)
+- 2025-09-17, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4016,plainText=false)
+- 2025-08-27, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3658,plainText=false)
+- 2025-07-23, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3620,plainText=false)
+- 2025-07-15, chesterfield: leads Data center developers. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3965,plainText=false)
+- 2025-06-17, chesterfield: leads Rappahannock and Hyperscale. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3964,plainText=false)
+- 2025-03-26, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2142,plainText=false)
+- 2025-02-26, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2039,plainText=false)
+- 2025-02-26, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2040,plainText=false)
+- 2025-02-26, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2110,plainText=false)
+- 2025-02-18, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2035,plainText=false)
+- 2025-01-22, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4023,plainText=false)
+- 2025-01-21, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2009,plainText=false)
+- 2024-09-25, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4029,plainText=false)
+- 2024-06-26, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1892,plainText=false)
+- 2024-05-21, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2060,plainText=false)
+- 2024-05-15, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1852,plainText=false)
+- 2024-05-15, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1880,plainText=false)
+- 2024-04-24, chesterfield: leads Dominion Energy generation. https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1857,plainText=false)
+- 2026-11-18, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6453,plainText=false)
+- 2026-11-05, stafford: leads Data center developers, Dominion Energy generation, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6421,plainText=false)
+- 2026-10-20, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6369,plainText=false)
+- 2026-10-07, stafford: leads Data center developers, Dominion Energy generation, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6347,plainText=false)
+- 2026-10-07, stafford: leads Data center developers, Dominion Energy generation, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6426,plainText=false)
+- 2026-09-15, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6305,plainText=false)
+- 2026-09-09, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6290,plainText=false)
+- 2026-08-26, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6252,plainText=false)
+- 2026-08-18, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6256,plainText=false)
+- 2026-08-18, stafford: leads Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6359,plainText=false)
+- 2026-07-08, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6172,plainText=false)
+- 2026-07-07, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6279,plainText=false)
+- 2026-06-23, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6180,plainText=false)
+- 2026-06-16, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6147,plainText=false)
+- 2026-06-16, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6179,plainText=false)
+- 2026-06-10, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6130,plainText=false)
+- 2026-06-02, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6120,plainText=false)
+- 2026-05-27, stafford: leads Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6181,plainText=false)
+- 2026-05-19, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6086,plainText=false)
+- 2026-05-19, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6121,plainText=false)
+- 2026-05-13, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6063,plainText=false)
+- 2026-05-13, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6139,plainText=false)
+- 2026-05-05, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6122,plainText=false)
+- 2026-04-22, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6017,plainText=false)
+- 2026-04-22, stafford: leads Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6182,plainText=false)
+- 2026-04-21, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6023,plainText=false)
+- 2026-04-21, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6126,plainText=false)
+- 2026-04-07, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5982,plainText=false)
+- 2026-03-25, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5935,plainText=false)
+- 2026-03-03, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5898,plainText=false)
+- 2026-02-25, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5886,plainText=false)
+- 2026-02-25, stafford: leads Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6078,plainText=false)
+- 2026-02-03, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5827,plainText=false)
+- 2026-02-03, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5903,plainText=false)
+- 2026-01-20, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5787,plainText=false)
+- 2026-01-20, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5904,plainText=false)
+- 2026-01-06, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5717,plainText=false)
+- 2025-12-16, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5833,plainText=false)
+- 2025-12-02, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5659,plainText=false)
+- 2025-12-02, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5799,plainText=false)
+- 2025-11-06, stafford: leads Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5610,plainText=false)
+- 2025-11-06, stafford: leads Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5800,plainText=false)
+- 2025-10-29, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5585,plainText=false)
+- 2025-10-21, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5571,plainText=false)
+- 2025-10-08, stafford: leads Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5621,plainText=false)
+- 2025-09-16, stafford: leads Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5558,plainText=false)
+- 2025-09-02, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5475,plainText=false)
+- 2025-08-27, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5461,plainText=false)
+- 2025-08-19, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5446,plainText=false)
+- 2025-08-19, stafford: leads Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5557,plainText=false)
+- 2025-07-23, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5411,plainText=false)
+- 2025-07-23, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5512,plainText=false)
+- 2025-07-01, stafford: leads Dominion Energy generation, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5366,plainText=false)
+- 2025-06-17, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5595,plainText=false)
+- 2025-06-16, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5353,plainText=false)
+- 2025-06-12, stafford: leads Appalachian Power, ODEC and NOVEC, Data center developers, Dominion Energy generation. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5341,plainText=false)
+- 2025-06-11, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5334,plainText=false)
+- 2025-06-11, stafford: leads Data center developers, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5511,plainText=false)
+- 2025-06-05, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5326,plainText=false)
+- 2025-06-03, stafford: leads Dominion Energy generation, Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5372,plainText=false)
+- 2025-05-20, stafford: leads Rappahannock and Hyperscale. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5596,plainText=false)
+- 2025-05-06, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5252,plainText=false)
+- 2025-04-01, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5598,plainText=false)
+- 2025-03-04, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5144,plainText=false)
+- 2025-02-18, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5104,plainText=false)
+- 2025-01-21, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4973,plainText=false)
+- 2024-10-01, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4821,plainText=false)
+- 2024-09-17, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4805,plainText=false)
+- 2024-09-17, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4823,plainText=false)
+- 2024-09-12, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4784,plainText=false)
+- 2024-08-20, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4951,plainText=false)
+- 2024-07-24, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4740,plainText=false)
+- 2024-07-02, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4716,plainText=false)
+- 2024-06-18, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4718,plainText=false)
+- 2024-06-12, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4678,plainText=false)
+- 2024-04-16, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4562,plainText=false)
+- 2024-04-02, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4532,plainText=false)
+- 2024-04-02, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4558,plainText=false)
+- 2024-03-19, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4538,plainText=false)
+- 2024-03-05, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4452,plainText=false)
+- 2024-01-16, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4294,plainText=false)
+- 2024-01-02, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4260,plainText=false)
+- 2024-01-02, stafford: leads Data center developers. https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4325,plainText=false)
+- 2026-04-14, prince-william: leads Digital Gateway. https://pwcgov.granicus.com/MinutesViewer.php?view_id=23&clip_id=3817
+- 2026-11-19, loudoun: leads Appalachian Power, ODEC and NOVEC. https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2541
+- 2026-11-17, loudoun: leads Data center developers, Dominion Energy generation. https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2475
+- 2026-11-12, loudoun: leads Appalachian Power, ODEC and NOVEC, Data center developers. https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2158
+- 2026-11-05, loudoun: leads Data center developers. https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2388
+- 2026-11-05, loudoun: leads Data center developers, Dominion Energy generation. https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2394
+- 2026-11-05, loudoun: leads Data center developers. https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=e3f455d0-966e-4b24-8d8d-cd5a02f4721c&Agenda=Agenda&lang=English
+- 2026-11-05, loudoun: leads Dominion Energy generation. https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2604
+- 2026-09-15, loudoun: leads Digital Gateway. https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1543
+- 2025-03-27, accomack: leads Appalachian Power, ODEC and NOVEC. https://go.boarddocs.com/va/coa/Board.nsf/pfiles/DEQSNS738934/$file/February%2024%2C%202025%20Extension%20Request.pdf
+- 2025-03-27, accomack: leads Appalachian Power, ODEC and NOVEC. https://go.boarddocs.com/va/coa/Board.nsf/pfiles/DERM4X597933/$file/JPA.pdf
+- 2025-03-27, accomack: leads Appalachian Power, ODEC and NOVEC. https://go.boarddocs.com/va/coa/Board.nsf/pfiles/DERMBW5A8164/$file/ACOE%20E-mail.pdf
+- 2024-03-28, accomack: leads Appalachian Power, ODEC and NOVEC. https://go.boarddocs.com/va/coa/Board.nsf/pfiles/D3PK6R505C9D/$file/VMRC%232022-0409%20Application.pdf
+- 2026-04-07, culpeper-county: leads Dominion Energy generation. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DSHJ944BF632/$file/20.%20Attachment%20T%20Interconnection%20Study.pdf
+- 2026-03-11, culpeper-county: leads Dominion Energy generation. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DRUT2675329B/$file/20.%20Attachment%20T%20Interconnection%20Study.pdf
+- 2026-03-11, culpeper-county: leads Data center developers. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DRST9K764362/$file/3.Building%20Design%20Narrative.pdf
+- 2026-03-11, culpeper-county: leads Data center developers. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DRSTB67683E9/$file/17.%20Area%20Character-%20Adjacent%20Strucutres%20Facades%20from%20Route%2029...pdf
+- 2026-02-11, culpeper-county: leads Dominion Energy generation. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DQYTDE76DA42/$file/20.%20Attachment%20T%20Interconnection%20Study.pdf
+- 2025-03-11, culpeper-county: leads Appalachian Power, ODEC and NOVEC, Dominion Energy generation. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DEGRWS6FF9E7/$file/2024%20Fairfax%20County%20data%20center%20report%20(section%20on%20noise).pdf
+- 2025-01-09, culpeper-county: leads Data center developers. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCCJ584B76AB/$file/10.%2012.04.2024%20A1%20and%20RA%20Division-%20Public%20Submittals.pdf
+- 2025-01-08, culpeper-county: leads Data center developers, Rappahannock and Hyperscale. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DCQLU458309C/$file/7.%2001.08.2025%20TM%2041-111%20Z-458-23-1%20Public%20Submittal.pdf
+- 2024-12-04, culpeper-county: leads Data center developers. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DBMLZX590C6C/$file/10.%2012.04.2024%20A1%20and%20RA%20Division-%20Public%20Submittals.pdf
+- 2024-11-20, culpeper-county: leads Data center developers. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/DB7SA271A8EA/$file/10.%2011.20.2024%20A1%20and%20RA%20Division-%20Public%20Submittals.pdf
+- 2024-10-09, culpeper-county: leads Data center developers, Rappahannock and Hyperscale. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D9QPS7572821/$file/7.%2010.02.2024%20TM%2041-111%20Z-458-23-1%20Public%20Submittal.pdf
+- 2024-07-02, culpeper-county: leads Dominion Energy generation. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D6NH9Q476907/$file/7.%20Case%20No.%20Z-462-24-1%2C%20Staff%20Case%20Analysis%2C%204-24-24.pdf
+- 2024-06-12, culpeper-county: leads Data center developers, Dominion Energy generation. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D68RW66FEDA6/$file/7.%20Z-463-24-1%20Public%20Submittals.pdf
+- 2024-06-04, culpeper-county: leads Dominion Energy generation. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D5KHJN48BD9E/$file/5.%20Case%20No.%20Z-462-24-1%2C%20Staff%20Case%20Analysis%2C%204-24-24.pdf
+- 2024-05-08, culpeper-county: leads Dominion Energy generation. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D4MP9B62F93E/$file/3.%20Case%20No.%20Z-462-24-1%2C%20Staff%20Case%20Analysis%2C%204-24-24.pdf
+- 2024-05-07, culpeper-county: leads Data center developers. https://go.boarddocs.com/va/ccva/Board.nsf/pfiles/D4ZMKS59032D/$file/7.%205-6-24%2C%20Case%20No.%20Z-459-23-1%2C%20Public%20Submittal%20-%20PEC.pdf
+- 2024-11-19, culpeper-town: leads Data center developers. https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/DAYTJD778956/$file/PEC%20WS%20Follow%20Up%203%20-Why%20Everthing%20is%20Getting%20Louder_The%20Atlantic_2019.pdf
+- 2024-11-19, culpeper-town: leads Data center developers. https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/DAYTJ777892F/$file/PEC%20WS%20Follow%20Up.pdf
+- 2024-11-19, culpeper-town: leads Data center developers. https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/DB6JAX49F969/$file/PEC%20Comments_Town_%20CTC_2024118.pdf
+- 2024-10-31, culpeper-town: leads Data center developers. https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/DAJS3E70B2F0/$file/Rezoning%20Proffer%20Amendment%20-%20RZ-5107-2024_PEC%20Comments_20241030.pdf
+- 2024-05-28, culpeper-town: leads Data center developers. https://go.boarddocs.com/va/tocva/Board.nsf/pfiles/D5CR9A6C2283/$file/GAP-TA%20Culpeper%20Small%20Area%20Plan.pdf
+- 2026-11-18, fluvanna: leads Bremo. https://www.fluvanna.gov/sites/default/files/fileattachments/board_of_supervisors/page/23861/2026-11-18_-_supplemental_information_-_presentations.pdf
+- 2026-11-10, henrico: leads Doswell. https://henrico.gov/pdfs/manager/meetings2026/111026ag.pdf
+- 2026-10-27, henrico: leads Rappahannock and Hyperscale. https://henrico.gov/pdfs/manager/meetings2026/102726regmins.PDF
+- 2026-10-13, henrico: leads Bremo. https://henrico.gov/pdfs/manager/meetings2026/101326ag.pdf
+- 2026-10-13, henrico: leads Bremo. https://henrico.gov/pdfs/manager/meetings2026/101326regmins.PDF
+- 2026-06-23, henrico: leads Bremo. https://henrico.gov/pdfs/manager/meetings2026/062326ag.pdf
+- 2026-06-23, henrico: leads Bremo. https://henrico.gov/pdfs/manager/meetings2026/6-23-26Agend-O-Gram.pdf
+- 2026-06-23, henrico: leads Bremo. https://henrico.gov/pdfs/manager/meetings2026/062326regmins.PDF
+- 2025-12-02, henrico: leads Dominion Energy generation. https://henrico.gov/pdfs/manager/meetings2025/12225ag.pdf
+- 2025-12-02, henrico: leads Dominion Energy generation. https://henrico.gov/pdfs/manager/meetings2025/12225regmins.PDF
+- 2025-06-10, henrico: leads Data center developers. https://henrico.gov/pdfs/manager/meetings2025/061025RegMins.PDF
+- 2025-05-13, henrico: leads Bremo. https://henrico.gov/pdfs/manager/meetings2025/051325ag.pdf
+- 2025-05-13, henrico: leads Bremo. https://henrico.gov/pdfs/manager/meetings2025/5-13-25Agend-O-Gram.pdf
+- 2025-05-13, henrico: leads Bremo. https://henrico.gov/pdfs/manager/meetings2025/051325regmins.PDF
+- 2024-05-14, henrico: leads Rappahannock and Hyperscale. https://henrico.gov/pdfs/manager/meetings2024/051424regmins.PDF
+- 2026-07-22, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/30a10ead-9ce2-4e77-ad66-33d4923e832e
+- 2026-07-22, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3793cd07-0fad-4ff7-8753-2c98344760c1
+- 2026-07-09, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/a6b27963-3f7b-4be9-822a-ae8351932612
+- 2026-07-09, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/e6a0255d-85b9-4028-a415-fbed4f2306d6
+- 2026-06-08, loudoun-landmark: leads Data center developers. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3b3a9aa0-b45b-4e35-b21d-57df17dd1d3c
+- 2026-02-19, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/9dabf2a1-aeef-4c00-b3bb-0f239e465d4a
+- 2025-12-02, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/bb19b107-9b07-43bc-b0e4-d9e5b1ccb3b7
+- 2025-12-02, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5f8c589d-9f71-4864-8df1-b6eb9c4c46bd
+- 2025-10-14, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3bb257ab-a866-4e33-aab4-100736699577
+- 2025-06-26, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/d7302e24-b74a-42ae-9643-a5926a33a321
+- 2025-06-26, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/36394e10-fe9c-42f8-bbe3-ce1f435c191d
+- 2025-06-26, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3ae3d9f2-3e7e-471d-aeed-ed0617619e8c
+- 2025-06-26, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/f19b4ecf-5011-440a-a179-93e5ea7059f4
+- 2025-05-15, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/94f474f3-dc2b-422c-ae14-b39c673cdb04
+- 2024-12-06, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/117f5e41-f73a-435b-af07-1cc7d89b77ee
+- 2024-10-31, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/d8a6e776-a815-410a-9403-1aa14089dc81
+- 2024-09-10, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/42b5b13a-d2e8-4209-a9b6-150c6459a837
+- 2024-08-15, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/acd0f535-ea21-4518-9464-e9a7a5fa83fc
+- 2024-08-08, loudoun-landmark: leads Data center developers. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/2f6e2661-3577-457f-807b-3ad11fc909a6
+- 2024-08-08, loudoun-landmark: leads Data center developers. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/0489fb35-967e-49e7-9dfd-69b08094fd99
+- 2024-08-02, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/e424710e-8e03-4954-ae90-78fd925ed190
+- 2024-05-08, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/922d1750-253b-44dc-8857-bdcff5e78c3f
+- 2024-02-23, loudoun-landmark: leads Data center developers. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5559b31b-97b3-4553-a352-d0f61565a67c
+- 2024-01-04, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/910581e2-5c05-41c3-8540-9705f73d0067
+- 2023-12-08, loudoun-landmark: leads Data center developers. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/16f9b8bf-7683-4adb-8ad2-f46dda6fda9f
+- 2023-12-08, loudoun-landmark: leads Data center developers. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/c0d519ea-6204-4b7a-a342-f44ae2770541
+- 2023-03-20, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/C45139F2-20A1-4B1D-A828-36BC68011724
+- 2022-08-03, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/87C58167-1E6F-4881-B98E-0EC8E9668AC3
+- 2022-03-14, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/B49BECD1-BEE8-4D7E-BAB6-D3CD5298C551
+- 2022-03-14, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/ECF154C4-92CE-42BC-94F7-38BE421A5C9F
+- 2022-03-14, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/F3DDE931-3313-465B-840E-FFA9AF62B36B
+- 2022-02-24, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/F5A1B6B5-05AF-4EC2-B35A-94ABE4075516
+- 2022-01-27, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/A9AA63A9-744F-4F24-B5B3-0AEDBE3AFA56
+- 2021-08-01, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/8D2B8D83-D0F0-41E7-B48A-AFCA0D35E7CF
+- 2021-06-10, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/6C3FBFCF-C47E-4023-87E3-9ADBEB073E8A
+- 2020-07-21, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/E25987D4-B44A-444E-9B76-943DCFE26396
+- 2020-06-15, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/9DDB02B7-BBCD-4DEF-802F-81B46114C2AF
+- 2020-06-05, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/41268F8C-8EF5-41EC-AEFF-60FC1C98A57A
+- 2020-04-06, loudoun-landmark: leads Digital Dulles. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/2DD71E24-086C-4A6C-BF88-DAF495ACD8CE
+- 2019-05-17, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/71A9231E-0F6D-4503-8545-0B3A2ADBCA2E
+- 2019-05-17, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/B724EF63-7619-48EB-9569-F3E4A05CDD83
+- 2019-03-21, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/89B33BDC-070A-4D74-8818-02DEC7734256
+- 2019-03-21, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/EEEE85B1-6D04-4FFB-837E-C889964568D7
+- 2018-10-09, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/52B9E202-7404-4E86-9B82-36C7715C5393
+- 2015-02-10, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/E8D4EA39-AD34-4EB7-9447-E52BBA0BE8FA
+- 2014-07-09, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/8696CF9D-1770-4E5D-BFDE-E80FC9FBD802
+- 2014-07-09, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/A821BFCA-B75F-42A0-BECB-8B87A609D5FB
+- 2014-02-06, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/C5FFF70B-20B8-4116-88A3-D7CA6AF286A8
+- 2012-09-13, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/D7D436C2-F641-428C-8071-ABCB99BBC502
+- 2012-04-05, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3952C2CA-B61C-4F24-A7B6-D0E5AEE9B3C6
+- 2012-03-28, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/19675630-DD20-49FD-A73F-2FC38FC3273D
+- 2012-03-27, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/7A2E71FF-3D18-489A-B7EE-9C1BDD20CDE9
+- 2012-03-16, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/96F8C21E-49E8-45A0-BE45-879628E38246
+- 2012-03-12, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/6C9BE067-2113-47B1-B40F-62B479B4DA0A
+- 2012-03-06, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/D18AA1B9-6B60-4129-B7A1-50A0D952267D
+- 2011-10-17, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5ACF35EB-BE9C-410F-A5D6-ED5C7F5F6F77
+- 2011-01-21, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/D5F44AE2-F7E1-40A6-9C56-82918BBDCA9D
+- 2009-11-24, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/9FC176F3-053D-4CB2-8155-81F7D520A97A
+- 2007-10-22, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/1433A7FE-6D3F-4E5A-A396-0A9779D4A37E
+- 2007-10-22, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/16F9EE5A-074F-4404-BF44-416EEA6D40BE
+- 2005-04-18, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/69E38E9D-ECE4-4394-9C2B-98E124DECE31
+- 2004-11-19, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/0F5E9AEB-72FB-4D6D-A935-CA9A81898B16
+- 2004-08-17, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/CF5F7E6D-3499-4D5F-A08B-4BDEFAD45804
+- 2003-09-16, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/13B24B83-A82D-4C5D-B910-91F60B18A515
+- 2002-07-11, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/207D9F03-F5B5-4046-B29E-507806476F1C
+- 2001-06-28, loudoun-landmark: leads Loudoun Energy Center peaker. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/8423A861-A4C1-4563-AB04-F2C5E9751CE6
+- 2000-08-17, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/294AFA85-9D1E-4E3B-94D2-B6F329811AD3
+- 2000-04-24, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/44B6E6B0-128B-42F5-A253-C31BE1CBB978
+- 1998-07-28, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/D5C58455-5490-4F26-8AEA-46F618D88C67
+- 1998-04-08, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/989E2639-9722-4D88-BAAE-E737D0311C0C
+- 1998-04-08, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/2D981A06-DB13-4DDA-B581-1B0C2D4BCD76
+- 1998-03-16, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/160E4FD4-77E1-4889-B622-319197BBEE44
+- 1998-03-16, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/2E00E6D2-2872-4759-B5D8-1D530C84BFF1
+- 1998-03-16, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/F84F7DE3-2DF6-45D3-97FE-4AFC93A61242
+- 1998-01-13, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/E8B70AAF-7A09-4C4E-BD8D-71DCFE43BBB4
+- 1997-11-13, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/473E46D5-C6C4-428D-82C2-36E60CBAF03E
+- 1996-10-03, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/8E4DB002-19B6-4DD0-9817-A55F174D3F5A
+- 1996-02-29, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/1DEF9381-2E29-4264-A220-4974C8C4884F
+- 1996-02-06, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/A0B51BE7-49F7-49AF-9FA7-0D8644B876FD
+- 1996-02-06, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/DB63B396-D8B2-404E-B5C4-36378168BFA2
+- 1995-02-01, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/4501369B-E5B1-4D4E-AB46-14BC20F110A3
+- 1995-01-18, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/C6D89D91-B511-4D89-89D6-B5C690F8CA25
+- 1994-04-21, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/50DAA0C0-D7E2-47B5-9B7F-E46ED20488D0
+- 1994-04-07, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/A2348C26-2BC9-489C-ABB9-F339E943AC87
+- 1994-03-28, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/036C291E-A629-4F8E-A0C3-9F3864A3C78C
+- 1753-01-01, loudoun-landmark: leads Doswell. https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/F156BAB8-19DB-4C17-849F-C39580556577
+- 2026-08-07, goochland-land: leads Goochland VALCO2. https://goochlandcountyva-energovweb.tylerhost.net/apps/selfservice/#/permit/258aaae7-87de-4ec1-bc18-8226e498e294
+- 2026-06-10, goochland-land: leads Goochland VALCO2. https://goochlandcountyva-energovweb.tylerhost.net/apps/selfservice/#/permit/04ffbb3e-dc61-49bc-bf4c-50bba43ee984
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Doswell. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Goochland VALCO2. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+- date not shown, hanover-land: leads Goochland VALCO2. https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx

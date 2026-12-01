@@ -1,0 +1,5695 @@
+{
+ "generated": "2026-12-01",
+ "sources": [
+  {
+   "name": "PJM serial queue (A01 through AJ1)",
+   "market": "PJM",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "how": "open XML https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml, plain GET; 142 Virginia gas, oil or thermal-unknown entries",
+   "reached": true,
+   "rows_read": 9263,
+   "min_rows": 4500,
+   "short": false,
+   "state_rows": 1505,
+   "gas_oil": 142,
+   "fuel_unknown": 0
+  },
+  {
+   "name": "PJM cycle queue (Transition Cycle 1 and 2, Cycle 1)",
+   "market": "PJM",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "how": "open XML posted to https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll with an empty grid filter; 45 Virginia gas, oil or thermal-unknown entries",
+   "reached": true,
+   "rows_read": 1792,
+   "min_rows": 900,
+   "short": false,
+   "state_rows": 489,
+   "gas_oil": 45,
+   "fuel_unknown": 0
+  }
+ ],
+ "entries": [
+  {
+   "source": "PJM",
+   "queue_id": "A02",
+   "project_name": "Chesapeake",
+   "county": "Accomack",
+   "state": "VA",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 315.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "1997-04-01",
+   "in_service": "2001-08-22",
+   "withdrawn": "",
+   "poi": "Oak Hall 138 kV (Oil CT)",
+   "owner": "DPL",
+   "note": "Energy MW 315, capacity MW 315",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000409245",
+     "plant": "Commonwealth Chesapeake power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "E22",
+   "project_name": "",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 960.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2000-11-29",
+   "in_service": "2005-01-01",
+   "withdrawn": "2002-08-08",
+   "poi": "Burches Hill 500kV",
+   "owner": "PEPCO",
+   "note": "Energy MW 960, capacity MW 960",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001083417",
+     "plant": "Cloud HQ MCC Campus power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089783",
+     "plant": "CloudHQ MDC Campus power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001090129",
+     "plant": "Digital Carver Brickyard / Third Second Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089943",
+     "plant": "Iron Mountain Manassas Data Centers power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "G00_W40",
+   "project_name": "",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 264.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2001-02-05",
+   "in_service": "2005-05-01",
+   "withdrawn": "2002-11-04",
+   "poi": "Warren 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 264, capacity MW 264",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "N11",
+   "project_name": "Wolf Hills Energy Plant",
+   "county": "Washington",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2004-10-11",
+   "in_service": "2005-06-01",
+   "withdrawn": "",
+   "poi": "Wolf Hills 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 15, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402086",
+     "plant": "Wolf Hills Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "P08",
+   "project_name": "",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 600.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2005-09-14",
+   "in_service": "2014-06-01",
+   "withdrawn": "2009-04-24",
+   "poi": "Possum Point",
+   "owner": "Dominion",
+   "note": "Energy MW 600, capacity MW 600",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "P38",
+   "project_name": "Bremo",
+   "county": "Buckingham",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 625.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2005-12-22",
+   "in_service": "2011-03-30",
+   "withdrawn": "",
+   "poi": "Bremo 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 675, capacity MW 625",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402350",
+     "plant": "Bear Garden power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "R19",
+   "project_name": "Ladysmith CT Units 3 & 4",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 340.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2006-10-03",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Ladysmith 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 340, capacity MW 340",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "R31",
+   "project_name": "",
+   "county": "City of Hopewell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 8.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2006-10-30",
+   "in_service": "2010-10-01",
+   "withdrawn": "2010-04-27",
+   "poi": "Hopewell 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 18, capacity MW 8",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "R77",
+   "project_name": "",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 600.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2007-01-23",
+   "in_service": "2012-05-01",
+   "withdrawn": "2009-07-20",
+   "poi": "Morrisville 500kV",
+   "owner": "APS",
+   "note": "Energy MW 600, capacity MW 600",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "R80",
+   "project_name": "Possum Point Unit 6",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 60.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-01-26",
+   "in_service": "2015-04-30",
+   "withdrawn": "",
+   "poi": "Possum Point 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 60",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S102",
+   "project_name": "Ladysmith Combustion Turbine Unit 5",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 170.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2009-03-31",
+   "withdrawn": "",
+   "poi": "Ladysmith 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 170, capacity MW 170",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S52",
+   "project_name": "",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 600.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2007-05-29",
+   "in_service": "2012-05-01",
+   "withdrawn": "2009-07-02",
+   "poi": "Morrisville 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 50, capacity MW 600",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S81",
+   "project_name": "Bellemeade",
+   "county": "City of Richmond",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 22.0,
+   "status": "Deactivated",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2010-04-27",
+   "withdrawn": "",
+   "poi": "Basin 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 22, capacity MW 22",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104236",
+     "plant": "Spruance power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S82",
+   "project_name": "Gravel Neck Gas Turbine #3",
+   "county": "Surry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 19.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2010-05-06",
+   "withdrawn": "",
+   "poi": "Surry 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 19",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402356",
+     "plant": "Gravel Neck power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S83",
+   "project_name": "Gravel Neck Gas Turbine #4",
+   "county": "Surry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 19.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2010-05-06",
+   "withdrawn": "",
+   "poi": "Surry 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 19",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402356",
+     "plant": "Gravel Neck power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S84",
+   "project_name": "Gravel Neck Gas Turbine #5",
+   "county": "Surry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 19.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2010-05-06",
+   "withdrawn": "",
+   "poi": "Surry 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 19",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402356",
+     "plant": "Gravel Neck power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S85",
+   "project_name": "Gravel Neck Gas Turbine #6",
+   "county": "Surry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 19.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2010-05-06",
+   "withdrawn": "",
+   "poi": "Surry 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 19",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402356",
+     "plant": "Gravel Neck power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S86",
+   "project_name": "Darbytown GT1",
+   "county": "Henrico",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Darbytown 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402353",
+     "plant": "Darbytown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089955",
+     "plant": "Iron Mountain Henrico Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089971",
+     "plant": "QTS Richmond V Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S87",
+   "project_name": "Darbytown GT2",
+   "county": "Henrico",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Darbytown 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402353",
+     "plant": "Darbytown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089955",
+     "plant": "Iron Mountain Henrico Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089971",
+     "plant": "QTS Richmond V Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S88",
+   "project_name": "Darbytown GT3",
+   "county": "Henrico",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Darbytown 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402353",
+     "plant": "Darbytown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089955",
+     "plant": "Iron Mountain Henrico Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089971",
+     "plant": "QTS Richmond V Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S89",
+   "project_name": "Darbytown GT4",
+   "county": "Henrico",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Darbytown 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402353",
+     "plant": "Darbytown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089955",
+     "plant": "Iron Mountain Henrico Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089971",
+     "plant": "QTS Richmond V Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S90",
+   "project_name": "Elizabeth River GT1",
+   "county": "City of Chesapeake",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Elizabeth River 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S91",
+   "project_name": "Elizabeth River GT2",
+   "county": "City of Chesapeake",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Elizabeth River 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S92",
+   "project_name": "Elizabeth River GT3",
+   "county": "City of Chesapeake",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Elizabeth River 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S93",
+   "project_name": "Remington GT1",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Remington 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 15, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S94",
+   "project_name": "Remington GT2",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Remington 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 15, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S95",
+   "project_name": "Remington GT3",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Remington 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 15, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S96",
+   "project_name": "Remington GT4",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2008-06-01",
+   "withdrawn": "",
+   "poi": "Remington 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 15, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S97",
+   "project_name": "South Anna Unit 1",
+   "county": "Orange",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2013-06-01",
+   "withdrawn": "2012-07-12",
+   "poi": "South Anna 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S98",
+   "project_name": "South Anna Unit 2",
+   "county": "Orange",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2013-06-01",
+   "withdrawn": "2012-07-12",
+   "poi": "South Anna 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "S99",
+   "project_name": "",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2007-07-31",
+   "in_service": "2013-05-01",
+   "withdrawn": "2009-04-03",
+   "poi": "Possum Point 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "T06",
+   "project_name": "Yorktown 3",
+   "county": "York",
+   "state": "VA",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2007-08-03",
+   "in_service": "2014-05-01",
+   "withdrawn": "2012-07-12",
+   "poi": "Yorktown 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104246",
+     "plant": "Yorktown power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "T149",
+   "project_name": "",
+   "county": "King George",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 580.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2008-01-28",
+   "in_service": "2012-01-01",
+   "withdrawn": "2008-05-29",
+   "poi": "Birchwood 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 580, capacity MW 580",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "T167",
+   "project_name": "Four Rivers NUG CC",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 120.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2008-01-31",
+   "in_service": "2017-06-01",
+   "withdrawn": "2014-01-10",
+   "poi": "Four Rivers 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 190, capacity MW 120",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "T168",
+   "project_name": "",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1010.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2008-01-31",
+   "in_service": "2013-06-01",
+   "withdrawn": "2009-07-21",
+   "poi": "Four Rivers 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 1010, capacity MW 1010",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "T180",
+   "project_name": "",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 650.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2008-01-31",
+   "in_service": "2012-06-01",
+   "withdrawn": "2010-03-10",
+   "poi": "Gainesville 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 690, capacity MW 650",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001083417",
+     "plant": "Cloud HQ MCC Campus power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089783",
+     "plant": "CloudHQ MDC Campus power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001090129",
+     "plant": "Digital Carver Brickyard / Third Second Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089943",
+     "plant": "Iron Mountain Manassas Data Centers power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "T66",
+   "project_name": "Tasley",
+   "county": "Accomack",
+   "state": "VA",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 6.7,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2007-09-21",
+   "in_service": "2009-03-26",
+   "withdrawn": "",
+   "poi": "Tasley",
+   "owner": "DPL",
+   "note": "Energy MW 6.7, capacity MW 6.7",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000409245",
+     "plant": "Commonwealth Chesapeake power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "U1-093",
+   "project_name": "Ladysmith Unit 3",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2008-04-29",
+   "in_service": "2009-10-01",
+   "withdrawn": "",
+   "poi": "Ladysmith 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "U1-094",
+   "project_name": "Ladysmith Unit 4",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2008-04-29",
+   "in_service": "2009-10-01",
+   "withdrawn": "",
+   "poi": "Ladysmith 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "U1-095",
+   "project_name": "Ladysmith Unit 5",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2008-04-29",
+   "in_service": "2009-03-31",
+   "withdrawn": "",
+   "poi": "Ladysmith 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "U3-016",
+   "project_name": "",
+   "county": "Goochland",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 550.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2008-09-04",
+   "in_service": "2012-05-01",
+   "withdrawn": "2009-02-23",
+   "poi": "Midlothian 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 550, capacity MW 550",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "U4-009",
+   "project_name": "Louisa Gas Turbines Units 1 through 5",
+   "county": "Orange",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 3.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2008-11-17",
+   "in_service": "2009-05-26",
+   "withdrawn": "",
+   "poi": "Louisa 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 3, capacity MW 3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "V1-031",
+   "project_name": "",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 875.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2009-04-28",
+   "in_service": "2016-04-01",
+   "withdrawn": "2012-01-30",
+   "poi": "Possum Point 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 950, capacity MW 875",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "V2-030",
+   "project_name": "Warren County",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 875.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2009-07-14",
+   "in_service": "2014-10-30",
+   "withdrawn": "",
+   "poi": "Front Royal 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 950, capacity MW 875",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "V4-018",
+   "project_name": "Warren County",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 415.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2009-11-25",
+   "in_service": "2014-10-30",
+   "withdrawn": "",
+   "poi": "Front Royal 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 475, capacity MW 415",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "W1-073",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 498.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2010-04-27",
+   "in_service": "2014-06-01",
+   "withdrawn": "2010-08-30",
+   "poi": "Ladysmith CT 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 612, capacity MW 498",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "W1-074",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 498.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2010-04-27",
+   "in_service": "2014-06-01",
+   "withdrawn": "2010-08-30",
+   "poi": "Remington CT 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 610, capacity MW 498",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "W2-009",
+   "project_name": "",
+   "county": "City of Hopewell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 8.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2010-05-19",
+   "in_service": "2011-05-31",
+   "withdrawn": "2010-12-22",
+   "poi": "Hopewell 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 18, capacity MW 8",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "W3-047",
+   "project_name": "Warren County",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 60.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2010-08-31",
+   "in_service": "2014-10-30",
+   "withdrawn": "",
+   "poi": "Front Royal 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 39, capacity MW 60",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X1-038",
+   "project_name": "Franklin Mill Power Facility",
+   "county": "City of Franklin",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 35.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2011-03-29",
+   "in_service": "2012-06-06",
+   "withdrawn": "",
+   "poi": "Union Camp 115kV",
+   "owner": "Dominion",
+   "note": "Energy MW 35, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X1-053",
+   "project_name": "",
+   "county": "City of Suffolk",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-03-31",
+   "in_service": "2011-12-01",
+   "withdrawn": "2011-09-19",
+   "poi": "Suffolk 34.5kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X1-080",
+   "project_name": "",
+   "county": "Prince George",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 135.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-04-28",
+   "in_service": "2015-06-01",
+   "withdrawn": "2014-06-25",
+   "poi": "Poe-Suffolk 115kV",
+   "owner": "Dominion",
+   "note": "Energy MW 135, capacity MW 135",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402476",
+     "plant": "Hopewell cogeneration power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X2-076",
+   "project_name": "Brunswick Combined Cycle Power Station",
+   "county": "Brunswick",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1376.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2011-07-28",
+   "in_service": "2016-03-07",
+   "withdrawn": "",
+   "poi": "Carson-Wake 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 1525.5, capacity MW 1376",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402351",
+     "plant": "Brunswick County power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X2-082",
+   "project_name": "",
+   "county": "Chesterfield",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1420.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-07-28",
+   "in_service": "2015-12-01",
+   "withdrawn": "2012-12-05",
+   "poi": "Chesterfield 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 1575, capacity MW 1420",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104233",
+     "plant": "Chesterfield power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X3-032",
+   "project_name": "",
+   "county": "Prince George",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-08-31",
+   "in_service": "2015-06-01",
+   "withdrawn": "2014-06-25",
+   "poi": "Poe-Suffolk 115kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402476",
+     "plant": "Hopewell cogeneration power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X3-055",
+   "project_name": "",
+   "county": "Fairfax",
+   "state": "VA",
+   "fuel": "Diesel",
+   "facility_type": "Generation Interconnection",
+   "mw": 10.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-09-29",
+   "in_service": "2013-02-28",
+   "withdrawn": "2011-11-14",
+   "poi": "Occoquan 34.5kV",
+   "owner": "Dominion",
+   "note": "Energy MW 10, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X3-076",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 412.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2011-10-28",
+   "in_service": "2015-05-01",
+   "withdrawn": "2013-06-07",
+   "poi": "Loudoun-Meadowbrook 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 510, capacity MW 412",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402169",
+     "plant": "Marsh Run generation facility",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080258",
+     "plant": "Remington Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "X4-039",
+   "project_name": "Stonewall Energy Park",
+   "county": "Loudoun",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 750.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-01-30",
+   "in_service": "2017-04-28",
+   "withdrawn": "",
+   "poi": "Pleasant View-Brambleton 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 800, capacity MW 750",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001090128",
+     "plant": "Amazon IAD-120/121/122 Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401992",
+     "plant": "Potomac Energy Center",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083421",
+     "plant": "Vantage Ashburn I Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083422",
+     "plant": "Vantage Ashburn II Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083423",
+     "plant": "Vantage Ashburn III Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083424",
+     "plant": "Vantage Sterling Data Center VA16 power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y1-048",
+   "project_name": "Four Rivers NUG CC-1",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2012-04-02",
+   "in_service": "2016-06-01",
+   "withdrawn": "2014-01-10",
+   "poi": "Four Rivers 115kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y1-066",
+   "project_name": "Four Rivers NUG CC-1",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 13.3,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-04-27",
+   "in_service": "2013-09-01",
+   "withdrawn": "",
+   "poi": "Four Rivers 115kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 13.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-058",
+   "project_name": "",
+   "county": "Unknown",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 668.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2012-08-27",
+   "in_service": "2017-05-15",
+   "withdrawn": "2015-06-02",
+   "poi": "Broadford-Jackson's Ferry 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 762, capacity MW 668",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-074",
+   "project_name": "Hopewell Cogeneration Facility (HCF)",
+   "county": "City of Hopewell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 8.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-10-19",
+   "in_service": "2013-06-01",
+   "withdrawn": "",
+   "poi": "Hopewell 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 8, capacity MW 8",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-077",
+   "project_name": "Hopewell Cogeneration Facility (HCF)",
+   "county": "City of Hopewell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 30.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-10-23",
+   "in_service": "2017-12-20",
+   "withdrawn": "",
+   "poi": "Hopewell 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 30, capacity MW 30",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-097",
+   "project_name": "",
+   "county": "Brunswick",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1376.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2012-10-31",
+   "in_service": "2018-12-01",
+   "withdrawn": "2013-11-18",
+   "poi": "Brunswick 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 1551, capacity MW 1376",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402351",
+     "plant": "Brunswick County power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-109",
+   "project_name": "Bayview",
+   "county": "Northampton",
+   "state": "VA",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 0.5,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-11-02",
+   "in_service": "2013-07-19",
+   "withdrawn": "",
+   "poi": "Bayview 25kV",
+   "owner": "ODEC",
+   "note": "Energy MW 0.5, capacity MW 0.5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y3-039",
+   "project_name": "Clinch River Power Plant",
+   "county": "Russell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2013-02-28",
+   "in_service": "2016-05-27",
+   "withdrawn": "",
+   "poi": "Clinch River Unit 1",
+   "owner": "AEP",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104234",
+     "plant": "Clinch River Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y3-040",
+   "project_name": "Clinch River Power Plant",
+   "county": "Russell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2013-02-28",
+   "in_service": "2016-05-23",
+   "withdrawn": "",
+   "poi": "Clinch River Unit 2",
+   "owner": "AEP",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104234",
+     "plant": "Clinch River Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-078",
+   "project_name": "",
+   "county": "Unknown",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 777.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-10-30",
+   "in_service": "2018-06-15",
+   "withdrawn": "2014-11-10",
+   "poi": "Broadford-Jackson Ferry Phase II 765kV",
+   "owner": "AEP",
+   "note": "Energy MW 777, capacity MW 777",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-086",
+   "project_name": "Greensville Generating Facility",
+   "county": "Greensville",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1630.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2013-10-30",
+   "in_service": "2018-12-08",
+   "withdrawn": "",
+   "poi": "Heritage-Carson",
+   "owner": "Dominion",
+   "note": "Energy MW 1681, capacity MW 1630",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402357",
+     "plant": "Greensville County power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-113",
+   "project_name": "HP Hood Generation Facility",
+   "county": "Rockingham",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 5.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2013-10-31",
+   "in_service": "2015-05-11",
+   "withdrawn": "",
+   "poi": "West Winchester 13kV",
+   "owner": "APS",
+   "note": "Energy MW 12, capacity MW 5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA1-083",
+   "project_name": "Doswell Facility",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2014-10-27",
+   "in_service": "2015-08-31",
+   "withdrawn": "",
+   "poi": "Four Rivers 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA1-145",
+   "project_name": "Doswell SC Units 2 & 3",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 340.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2014-10-31",
+   "in_service": "2018-05-30",
+   "withdrawn": "",
+   "poi": "Four Rivers 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 340, capacity MW 340",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-079",
+   "project_name": "Possum Point Unit 6",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 28.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-03-30",
+   "in_service": "2016-07-27",
+   "withdrawn": "",
+   "poi": "Possum Point 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 28, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-127",
+   "project_name": "Bear Garden Facility",
+   "county": "Buckingham",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 32.2,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-04-30",
+   "in_service": "2016-05-01",
+   "withdrawn": "",
+   "poi": "Bear Garden 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 7, capacity MW 32.2",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402350",
+     "plant": "Bear Garden power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-117",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 17.3,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2015-10-28",
+   "in_service": "2016-04-24",
+   "withdrawn": "2015-11-04",
+   "poi": "Cunningham 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 17.3, capacity MW 17.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-181",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 37.3,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-10-30",
+   "in_service": "2017-03-07",
+   "withdrawn": "",
+   "poi": "Cunningham 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 28, capacity MW 37.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-050",
+   "project_name": "Doswell Complex 5 & 6",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-03-04",
+   "in_service": "2018-02-28",
+   "withdrawn": "",
+   "poi": "Four Rivers 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-051",
+   "project_name": "",
+   "county": "City of Chesapeake",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 765.5,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-03-14",
+   "in_service": "2021-01-01",
+   "withdrawn": "2018-10-03",
+   "poi": "Chesapeake 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 840, capacity MW 765.5",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000409245",
+     "plant": "Commonwealth Chesapeake power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-068",
+   "project_name": "C4GT",
+   "county": "Charles City",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1060.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-03-31",
+   "in_service": "2023-12-31",
+   "withdrawn": "2021-01-11",
+   "poi": "Chickahominy 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 1060, capacity MW 1060",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402394",
+     "plant": "C4GT power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-145",
+   "project_name": "",
+   "county": "Henry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 572.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-29",
+   "in_service": "2021-01-01",
+   "withdrawn": "2018-02-23",
+   "poi": "Axton 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 572, capacity MW 572",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-146",
+   "project_name": "",
+   "county": "Henry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 382.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-29",
+   "in_service": "2021-01-01",
+   "withdrawn": "2016-10-03",
+   "poi": "Axton 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 382, capacity MW 382",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-152",
+   "project_name": "",
+   "county": "City of Hopewell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 54.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-29",
+   "in_service": "2019-06-30",
+   "withdrawn": "2017-02-01",
+   "poi": "Hopewell 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 54, capacity MW 54",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-061",
+   "project_name": "Dinwiddie 2",
+   "county": "Dinwiddie",
+   "state": "VA",
+   "fuel": "Diesel; Methane",
+   "facility_type": "Generation Interconnection",
+   "mw": 0.2,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-09-20",
+   "in_service": "2017-06-01",
+   "withdrawn": "",
+   "poi": "Locks 34.5kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 0.2",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-062",
+   "project_name": "Amelia 1",
+   "county": "Amelia",
+   "state": "VA",
+   "fuel": "Diesel; Methane",
+   "facility_type": "Generation Interconnection",
+   "mw": 1.9,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-09-20",
+   "in_service": "2018-08-24",
+   "withdrawn": "",
+   "poi": "Jetersville 34.5kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 1.9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-107",
+   "project_name": "Chickahominy Power",
+   "county": "Charles City",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1600.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-10-26",
+   "in_service": "2024-03-01",
+   "withdrawn": "2022-02-13",
+   "poi": "Chickahominy 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 1600, capacity MW 1600",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402394",
+     "plant": "C4GT power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000407478",
+     "plant": "Chickahominy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-134",
+   "project_name": "Doswell Facility (Doswell Complex 5 & 6)",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 50.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2016-10-28",
+   "in_service": "2018-02-28",
+   "withdrawn": "",
+   "poi": "Four Rivers 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 50",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-159",
+   "project_name": "",
+   "county": "City of Chesapeake",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 369.1,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-10-31",
+   "in_service": "2021-01-01",
+   "withdrawn": "2018-10-03",
+   "poi": "Chesapeake 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 250.1, capacity MW 369.1",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000409245",
+     "plant": "Commonwealth Chesapeake power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-125",
+   "project_name": "Ladysmith Combustion Turbines Unit 1",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 14.9,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2017-03-24",
+   "in_service": "2019-05-17",
+   "withdrawn": "",
+   "poi": "Ladysmith 230 kV I",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 14.9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-126",
+   "project_name": "Ladysmith Combustion Turbines Unit 2",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2017-03-24",
+   "in_service": "2019-05-17",
+   "withdrawn": "",
+   "poi": "Ladysmith 230 kV II",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 15",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-127",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 8.2,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-03-24",
+   "in_service": "2017-06-01",
+   "withdrawn": "2019-04-12",
+   "poi": "Ladysmith CT Unit 3",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 8.2",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-128",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 7.9,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-03-24",
+   "in_service": "2017-06-01",
+   "withdrawn": "2019-04-12",
+   "poi": "Ladysmith CT Unit 4",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 7.9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-129",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 7.4,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-03-24",
+   "in_service": "2017-06-01",
+   "withdrawn": "2019-04-12",
+   "poi": "Ladysmith CT Unit 5",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 7.4",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-131",
+   "project_name": "",
+   "county": "Chesterfield",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 14.3,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-03-24",
+   "in_service": "2017-06-01",
+   "withdrawn": "2018-12-17",
+   "poi": "Chesterfield 230kV 7",
+   "owner": "Dominion",
+   "note": "Energy MW 14, capacity MW 14.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104233",
+     "plant": "Chesterfield power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-132",
+   "project_name": "",
+   "county": "Chesterfield",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 8.8,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-03-24",
+   "in_service": "2017-06-01",
+   "withdrawn": "2018-12-17",
+   "poi": "Chesterfield 230kV 8",
+   "owner": "Dominion",
+   "note": "Energy MW 11, capacity MW 8.8",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104233",
+     "plant": "Chesterfield power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-133",
+   "project_name": "Warren County Power Station",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2017-03-24",
+   "in_service": "2018-09-04",
+   "withdrawn": "",
+   "poi": "Warren County 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-180",
+   "project_name": "",
+   "county": "Campbell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 4.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-03-31",
+   "in_service": "2018-10-01",
+   "withdrawn": "2019-11-20",
+   "poi": "Babcock & Wilcox 69kV",
+   "owner": "AEP",
+   "note": "Energy MW 12, capacity MW 4",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD2-097",
+   "project_name": "Spruance Operating Services LLC",
+   "county": "Henrico",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 11.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2018-03-21",
+   "in_service": "2019-10-01",
+   "withdrawn": "",
+   "poi": "Spruance NUG 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 66, capacity MW 11",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104236",
+     "plant": "Spruance power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD2-164",
+   "project_name": "Langley AFB Generation",
+   "county": "City of Hampton",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 26.7,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-03-26",
+   "in_service": "2022-06-01",
+   "withdrawn": "2020-06-30",
+   "poi": "Peninsula 34.5kV",
+   "owner": "Dominion",
+   "note": "Energy MW 26.7, capacity MW 26.7",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE1-121",
+   "project_name": "",
+   "county": "Pittsylvania",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 483.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-09-18",
+   "in_service": "2022-06-01",
+   "withdrawn": "2021-01-08",
+   "poi": "Axton 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 529.5, capacity MW 483",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001042994",
+     "plant": "Pittsylvania power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE1-122",
+   "project_name": "",
+   "county": "Pittsylvania",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 483.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-09-18",
+   "in_service": "2023-06-01",
+   "withdrawn": "2019-07-18",
+   "poi": "Axton 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 529.5, capacity MW 483",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001042994",
+     "plant": "Pittsylvania power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE1-152",
+   "project_name": "",
+   "county": "City of Portsmouth",
+   "state": "VA",
+   "fuel": "Natural Gas; Diesel; Other; Storage",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.2,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-09-24",
+   "in_service": "2020-10-16",
+   "withdrawn": "2018-10-16",
+   "poi": "Gosport 34.5 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 21.5, capacity MW 20.2",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE1-178",
+   "project_name": "Wolf Hills Energy Plant",
+   "county": "Washington",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 19.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2018-09-25",
+   "in_service": "2021-05-25",
+   "withdrawn": "",
+   "poi": "Wolf Hills 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 19, capacity MW 19",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402086",
+     "plant": "Wolf Hills Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-007",
+   "project_name": "",
+   "county": "City of Chesapeake",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 967.6,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-10-10",
+   "in_service": "2022-06-01",
+   "withdrawn": "2020-12-11",
+   "poi": "Chesapeake 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 967.6, capacity MW 967.6",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000409245",
+     "plant": "Commonwealth Chesapeake power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-132",
+   "project_name": "Remington GT3",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 17.7,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2019-03-01",
+   "in_service": "2019-10-17",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 17.7",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-183",
+   "project_name": "Greensville Power Station",
+   "county": "Greensville",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 75.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2019-03-18",
+   "in_service": "2023-08-30",
+   "withdrawn": "",
+   "poi": "Rogers Road 500 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 75, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402357",
+     "plant": "Greensville County power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-184",
+   "project_name": "Warren County Power Station",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 15.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2019-03-18",
+   "in_service": "2020-08-11",
+   "withdrawn": "",
+   "poi": "Warren County 500 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 15, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF1-128 - moved to TC1",
+   "project_name": "Chesterfield CT Units 1 and 2",
+   "county": "Chesterfield",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 569.0,
+   "status": "Under Construction",
+   "stage": "",
+   "queue_date": "2019-09-18",
+   "in_service": "2029-12-31",
+   "withdrawn": "",
+   "poi": "Chesterfield 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 569, capacity MW 569",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001026043",
+     "plant": "Chesterfield Energy Reliability Center",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000104233",
+     "plant": "Chesterfield power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF1-129",
+   "project_name": "Chesterfield CT Units 3&4",
+   "county": "Chesterfield",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 569.0,
+   "status": "Under Construction",
+   "stage": "",
+   "queue_date": "2019-09-18",
+   "in_service": "2029-12-31",
+   "withdrawn": "",
+   "poi": "Chesterfield 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 569, capacity MW 569",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001026043",
+     "plant": "Chesterfield Energy Reliability Center",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000104233",
+     "plant": "Chesterfield power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF2-053",
+   "project_name": "",
+   "county": "Charles City",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 200.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2019-12-26",
+   "in_service": "2024-06-01",
+   "withdrawn": "2020-01-21",
+   "poi": "Chickahominy 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 200, capacity MW 200",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402394",
+     "plant": "C4GT power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000407478",
+     "plant": "Chickahominy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-108 - moved to TC2",
+   "project_name": "",
+   "county": "City of Richmond",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 9.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2021-08-04",
+   "in_service": "2025-12-31",
+   "withdrawn": "",
+   "poi": "Spruance NUG 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104236",
+     "plant": "Spruance power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-132",
+   "project_name": "",
+   "county": "Frederick",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 14.4,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2021-08-23",
+   "in_service": "2022-01-01",
+   "withdrawn": "2024-12-17",
+   "poi": "Double Toll Gate - Strasburg 34.5 kV",
+   "owner": "APS",
+   "note": "Energy MW 14.4, capacity MW 14.4",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-228",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 18.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2021-09-08",
+   "in_service": "2024-10-01",
+   "withdrawn": "2024-12-18",
+   "poi": "Marsh Run 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 18, capacity MW 18",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402169",
+     "plant": "Marsh Run generation facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-229",
+   "project_name": "",
+   "county": "Louisa",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 6.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2021-09-08",
+   "in_service": "2025-04-01",
+   "withdrawn": "2024-12-18",
+   "poi": "Louisa 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 6, capacity MW 6",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402355",
+     "plant": "Gordonsville Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402168",
+     "plant": "Louisa generation facility (VA)",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-676 - moved to TC2",
+   "project_name": "",
+   "county": "Orange",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1275.9,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2025-04-04",
+   "in_service": "2031-05-31",
+   "withdrawn": "2025-11-26",
+   "poi": "Gordonsville 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 1294.6, capacity MW 1275.9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402355",
+     "plant": "Gordonsville Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-677 - moved to TC2",
+   "project_name": "",
+   "county": "Greensville",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 67.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-07",
+   "in_service": "2025-12-31",
+   "withdrawn": "",
+   "poi": "Rogers Road 500 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 67",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402357",
+     "plant": "Greensville County power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-678 - moved to TC2",
+   "project_name": "",
+   "county": "Brunswick",
+   "state": "VA",
+   "fuel": "Natural Gas; Other",
+   "facility_type": "Generation Interconnection",
+   "mw": 34.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-07",
+   "in_service": "2025-09-04",
+   "withdrawn": "",
+   "poi": "Heritage 500 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 34",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402351",
+     "plant": "Brunswick County power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-679 - moved to TC2",
+   "project_name": "",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-11",
+   "in_service": "2027-05-31",
+   "withdrawn": "",
+   "poi": "Four Rivers 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-681 - moved to TC2",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 27.3,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-06-03",
+   "in_service": "2026-05-01",
+   "withdrawn": "",
+   "poi": "Cunningham 500 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 27.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-682 - moved to TC2",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 21.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-04",
+   "in_service": "2027-11-30",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 21",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-683 - moved to TC2",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 25.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-04",
+   "in_service": "2027-10-15",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 25",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-684 - moved to TC2",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 23.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2025-04-08",
+   "in_service": "2028-09-01",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 23",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-685 - moved to TC2",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 26.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2025-04-08",
+   "in_service": "2028-09-01",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 26",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-687 - moved to TC2",
+   "project_name": "",
+   "county": "Buckingham",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 51.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-08",
+   "in_service": "2029-06-01",
+   "withdrawn": "",
+   "poi": "Bear Garden 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 51",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402350",
+     "plant": "Bear Garden power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-691 - moved to TC2",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 26.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-08",
+   "in_service": "2029-05-31",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 26",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-692 - moved to TC2",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 26.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-08",
+   "in_service": "2028-11-30",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 26",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-693 - moved to TC2",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2025-04-08",
+   "in_service": "2029-04-15",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-694 - moved to TC2",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 18.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-08",
+   "in_service": "2028-10-15",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 18",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-696 - moved to TC2",
+   "project_name": "",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 94.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2025-04-07",
+   "in_service": "2030-06-01",
+   "withdrawn": "",
+   "poi": "Possum Point 230kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 94",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-712 - moved to TC2",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 611.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-06",
+   "in_service": "2031-05-30",
+   "withdrawn": "",
+   "poi": "Cunningham 500 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 776, capacity MW 611",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-717 - moved to TC2",
+   "project_name": "",
+   "county": "Surry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 92.7,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2025-04-10",
+   "in_service": "2031-12-31",
+   "withdrawn": "2025-11-26",
+   "poi": "Gravel Neck 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 85, capacity MW 92.7",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402356",
+     "plant": "Gravel Neck power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-723 - moved to TC2",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 712.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2025-04-06",
+   "in_service": "2031-05-30",
+   "withdrawn": "",
+   "poi": "Cunningham 500 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 776, capacity MW 712",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-020",
+   "project_name": "",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 11.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2022-12-10",
+   "in_service": "2022-12-31",
+   "withdrawn": "",
+   "poi": "Warren County 500 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 19, capacity MW 11",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-280",
+   "project_name": "",
+   "county": "Brunswick",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 34.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-02",
+   "in_service": "2023-02-24",
+   "withdrawn": "",
+   "poi": "Carson-Wake 500kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 34",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402351",
+     "plant": "Brunswick County power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-281",
+   "project_name": "",
+   "county": "Greensville",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 44.9,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-03",
+   "in_service": "2025-12-31",
+   "withdrawn": "",
+   "poi": "Heritage-Carson",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 44.9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402357",
+     "plant": "Greensville County power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-282",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 11.3,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-03",
+   "in_service": "2023-02-27",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 11.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-283",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 12.3,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-02",
+   "in_service": "2023-02-27",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 12.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-284",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 10.2,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-02",
+   "in_service": "2023-03-01",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 10.2",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-285",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 9.9,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-02",
+   "in_service": "2023-02-27",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 9.9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-286",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 9.4,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-02",
+   "in_service": "2023-02-27",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 9.4",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-287",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 18.3,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-02",
+   "in_service": "2023-02-27",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 18.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-288",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 16.9,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-02",
+   "in_service": "2023-02-27",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 16.9",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI2-289",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 16.3,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2023-03-03",
+   "in_service": "2023-02-27",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Energy MW 0, capacity MW 16.3",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-678",
+   "project_name": "",
+   "county": "Brunswick",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 34.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-07",
+   "in_service": "2025-09-04",
+   "withdrawn": "",
+   "poi": "Heritage 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 34.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402351",
+     "plant": "Brunswick County power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-687",
+   "project_name": "",
+   "county": "Buckingham",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 51.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-08",
+   "in_service": "2029-06-01",
+   "withdrawn": "",
+   "poi": "Bear Garden 230kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 51.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402350",
+     "plant": "Bear Garden power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF1-128",
+   "project_name": "Chesterfield CT Units 1 and 2",
+   "county": "Chesterfield",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 569.0,
+   "status": "UC",
+   "stage": "TC1 / FINAL AGREEMENT",
+   "queue_date": "2019-09-18",
+   "in_service": "2029-12-31",
+   "withdrawn": "",
+   "poi": "Chesterfield 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 569.0, capacity MW 569.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001026043",
+     "plant": "Chesterfield Energy Reliability Center",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000104233",
+     "plant": "Chesterfield power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-684",
+   "project_name": "Remington GT1",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 23.0,
+   "status": "EP",
+   "stage": "TC2 / Final Agreement",
+   "queue_date": "2025-04-08",
+   "in_service": "2028-04-15",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 23.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-685",
+   "project_name": "Remington GT2",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 26.0,
+   "status": "EP",
+   "stage": "TC2 / Final Agreement",
+   "queue_date": "2025-04-08",
+   "in_service": "2028-05-31",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 26.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-693",
+   "project_name": "Remington GT4",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "EP",
+   "stage": "TC2 / Final Agreement",
+   "queue_date": "2025-04-08",
+   "in_service": "2029-04-15",
+   "withdrawn": "",
+   "poi": "Remington CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 20.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402360",
+     "plant": "Remington power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-681",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 27.3,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-06-03",
+   "in_service": "2026-05-01",
+   "withdrawn": "",
+   "poi": "Cunningham 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Tenaska Virginia Partners, L.P.; Energy MW 0.0, capacity MW 27.3",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-712",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 611.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-06",
+   "in_service": "2031-05-30",
+   "withdrawn": "",
+   "poi": "Cunningham 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Expedition Generating II, LLC; Energy MW 776.0, capacity MW 611.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-723",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 712.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-06",
+   "in_service": "2031-05-30",
+   "withdrawn": "",
+   "poi": "Cunningham 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Expedition Generating I, LLC; Energy MW 776.0, capacity MW 712.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-677",
+   "project_name": "",
+   "county": "Greensville",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 67.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-07",
+   "in_service": "2025-12-31",
+   "withdrawn": "",
+   "poi": "Rogers Road 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 67.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402357",
+     "plant": "Greensville County power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-679",
+   "project_name": "",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-11",
+   "in_service": "2027-05-31",
+   "withdrawn": "",
+   "poi": "Four Rivers 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Doswell, LLC; Energy MW 20.0, capacity MW 20.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-676",
+   "project_name": "",
+   "county": "Orange",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1275.9,
+   "status": "Withdrawn",
+   "stage": "TC2 / Decision Point 1",
+   "queue_date": "2025-04-04",
+   "in_service": "2031-05-31",
+   "withdrawn": "2025-11-26",
+   "poi": "Gordonsville 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 1294.6, capacity MW 1275.9",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402355",
+     "plant": "Gordonsville Energy power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-741",
+   "project_name": "",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 97.0,
+   "status": "Withdrawn",
+   "stage": "TC2 / RRI APPLICATION REVIEW",
+   "queue_date": "",
+   "in_service": "2030-12-31",
+   "withdrawn": "2025-05-02",
+   "poi": "",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company; Energy MW 115.0, capacity MW 97.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001083417",
+     "plant": "Cloud HQ MCC Campus power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089783",
+     "plant": "CloudHQ MDC Campus power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001090129",
+     "plant": "Digital Carver Brickyard / Third Second Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001089943",
+     "plant": "Iron Mountain Manassas Data Centers power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-696",
+   "project_name": "Possum Point Unit 6",
+   "county": "Prince William",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 94.0,
+   "status": "EP",
+   "stage": "TC2 / Final Agreement",
+   "queue_date": "2025-04-07",
+   "in_service": "2030-06-01",
+   "withdrawn": "",
+   "poi": "Possum Point 230kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 94.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-743",
+   "project_name": "",
+   "county": "Shenandoah",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 255.0,
+   "status": "Withdrawn",
+   "stage": "TC2 / RRI APPLICATION REVIEW",
+   "queue_date": "",
+   "in_service": "2029-04-30",
+   "withdrawn": "2025-05-02",
+   "poi": "",
+   "owner": "APS",
+   "note": "Developer: Lighthouse Storage, LLC; Energy MW 333.78, capacity MW 255.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-717",
+   "project_name": "",
+   "county": "Surry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 92.7,
+   "status": "Withdrawn",
+   "stage": "TC2 / Decision Point 1",
+   "queue_date": "2025-04-10",
+   "in_service": "2031-12-31",
+   "withdrawn": "2025-11-26",
+   "poi": "Gravel Neck 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 85.0, capacity MW 92.7",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402356",
+     "plant": "Gravel Neck power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-108",
+   "project_name": "",
+   "county": "City of Richmond",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 9.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2021-08-04",
+   "in_service": "2025-12-31",
+   "withdrawn": "",
+   "poi": "Spruance NUG 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Spruance Operating Services LLC; Energy MW 0.0, capacity MW 9.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104236",
+     "plant": "Spruance power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-694",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 18.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-08",
+   "in_service": "2028-10-15",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 18.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-691",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 26.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-08",
+   "in_service": "2029-05-31",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 26.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-692",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 26.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-08",
+   "in_service": "2028-11-30",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 26.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-682",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 21.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-04",
+   "in_service": "2027-11-30",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 21.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-683",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 25.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2025-04-04",
+   "in_service": "2027-10-15",
+   "withdrawn": "",
+   "poi": "Ladysmith CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 25.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1126",
+   "project_name": "",
+   "county": "Caroline",
+   "state": "VA",
+   "fuel": "Fuel Cell,Natural Gas,Hybrid",
+   "facility_type": "Generation Interconnection",
+   "mw": 50.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Application Submission",
+   "queue_date": "2026-02-13",
+   "in_service": "2027-06-18",
+   "withdrawn": "2026-02-16",
+   "poi": "",
+   "owner": "Dominion",
+   "note": "Developer: QHVC Fund I, LLC; Energy MW 50.0, capacity MW 0.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001089970",
+     "plant": "Clean Arc Data Centers VA-1 power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1087",
+   "project_name": "",
+   "county": "Chesterfield",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 6.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-23",
+   "in_service": "2026-12-31",
+   "withdrawn": "",
+   "poi": "Chesterfield 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 6.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104233",
+     "plant": "Chesterfield power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1088",
+   "project_name": "",
+   "county": "Chesterfield",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 6.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-23",
+   "in_service": "2026-12-31",
+   "withdrawn": "",
+   "poi": "Chesterfield 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 0.0, capacity MW 6.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104233",
+     "plant": "Chesterfield power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1111",
+   "project_name": "",
+   "county": "Cumberland",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1619.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2030-12-31",
+   "withdrawn": "",
+   "poi": "Cunningham - Elmont 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 1694.0, capacity MW 1619.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080156",
+     "plant": "Cumberland Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1112",
+   "project_name": "",
+   "county": "Cumberland",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1619.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2026-06-18",
+   "withdrawn": "",
+   "poi": "Cunningham - Elmont 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 1694.0, capacity MW 1619.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080156",
+     "plant": "Cumberland Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1167",
+   "project_name": "",
+   "county": "Louisa",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 65.8,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-07",
+   "in_service": "2027-04-01",
+   "withdrawn": "",
+   "poi": "Louisa CT 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Old Dominion Electric Cooperative; Energy MW 52.6, capacity MW 65.8",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402168",
+     "plant": "Louisa generation facility (VA)",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1238",
+   "project_name": "",
+   "county": "Fauquier",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 59.3,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-07",
+   "in_service": "2028-04-01",
+   "withdrawn": "",
+   "poi": "Marsh Run 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Old Dominion Electric Cooperative; Energy MW 58.0, capacity MW 59.3",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402169",
+     "plant": "Marsh Run generation facility",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1242",
+   "project_name": "",
+   "county": "Warren",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 5.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2026-04-27",
+   "withdrawn": "",
+   "poi": "Warren County 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 11.0, capacity MW 5.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402361",
+     "plant": "Warren County (VA) power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1284",
+   "project_name": "",
+   "county": "Russell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 2.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-22",
+   "in_service": "2026-05-01",
+   "withdrawn": "",
+   "poi": "Clinch River 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Appalachian Power Company; Energy MW 0.0, capacity MW 2.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104234",
+     "plant": "Clinch River Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1285",
+   "project_name": "",
+   "county": "Russell",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 2.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-22",
+   "in_service": "2026-05-01",
+   "withdrawn": "",
+   "poi": "Clinch River 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Appalachian Power Company; Energy MW 0.0, capacity MW 2.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104234",
+     "plant": "Clinch River Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1401",
+   "project_name": "",
+   "county": "Shenandoah",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 376.6381,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-25",
+   "in_service": "2031-02-01",
+   "withdrawn": "",
+   "poi": "Strasburg - Buffalo Marsh 138 kV",
+   "owner": "APS",
+   "note": "Developer: Tallmadge Power, LLC; Energy MW 405.645, capacity MW 376.6381",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1714",
+   "project_name": "",
+   "county": "Henry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 520.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2029-04-15",
+   "withdrawn": "2026-09-24",
+   "poi": "AXTON 765 kV",
+   "owner": "AEP",
+   "note": "Developer: STACK Danville Gen Power 3, LLC; Energy MW 520.0, capacity MW 520.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1735",
+   "project_name": "",
+   "county": "Prince William County",
+   "state": "VA",
+   "fuel": "Fuel Cell,Natural Gas,Nuclear,Hybrid",
+   "facility_type": "Generation Interconnection",
+   "mw": 750.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Application Review",
+   "queue_date": "2026-04-27",
+   "in_service": "2030-01-01",
+   "withdrawn": "2026-08-03",
+   "poi": "LadySmith - Possum Point 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Oklo Power LLC; Energy MW 750.0, capacity MW 750.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402358",
+     "plant": "Ladysmith power station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000402359",
+     "plant": "Possum Point power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1744",
+   "project_name": "",
+   "county": "Loudoun",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 7.6,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-21",
+   "in_service": "2026-07-01",
+   "withdrawn": "",
+   "poi": "Belmont 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Potomac Energy Center, LLC; Energy MW 0.0, capacity MW 7.6",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001090128",
+     "plant": "Amazon IAD-120/121/122 Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401992",
+     "plant": "Potomac Energy Center",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083421",
+     "plant": "Vantage Ashburn I Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083422",
+     "plant": "Vantage Ashburn II Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083423",
+     "plant": "Vantage Ashburn III Data Center power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001083424",
+     "plant": "Vantage Sterling Data Center VA16 power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1760",
+   "project_name": "",
+   "county": "Hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 449.621,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-05-31",
+   "withdrawn": "",
+   "poi": "Four Rivers 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Doswell, LLC; Energy MW 447.363, capacity MW 449.621",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1795",
+   "project_name": "",
+   "county": "hanover",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 8.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-23",
+   "in_service": "2029-06-01",
+   "withdrawn": "",
+   "poi": "Four Rivers 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Doswell, LLC; Energy MW 8.0, capacity MW 8.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401853",
+     "plant": "Doswell energy center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1931",
+   "project_name": "",
+   "county": "Henry",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 520.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2029-04-15",
+   "withdrawn": "",
+   "poi": "AXTON 765 kV",
+   "owner": "AEP",
+   "note": "Developer: STACK Danville Gen Power 4, LLC; Energy MW 520.0, capacity MW 520.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2109",
+   "project_name": "",
+   "county": "Pittsylvania",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 650.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2029-04-23",
+   "withdrawn": "2026-09-24",
+   "poi": "AXTON 765 kV",
+   "owner": "AEP",
+   "note": "Developer: STACK Danville Gen Power 1, LLC; Energy MW 650.0, capacity MW 650.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001042994",
+     "plant": "Pittsylvania power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2110",
+   "project_name": "",
+   "county": "Pittsylvania",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 650.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2029-04-23",
+   "withdrawn": "2026-09-24",
+   "poi": "AXTON 765 kV",
+   "owner": "AEP",
+   "note": "Developer: STACK Danville Gen Power 2, LLC; Energy MW 650.0, capacity MW 650.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001042994",
+     "plant": "Pittsylvania power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2122",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 108.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-05-30",
+   "withdrawn": "",
+   "poi": "Cunningham 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Expedition Generating I, LLC; Energy MW 74.0, capacity MW 108.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2123",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 209.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-05-30",
+   "withdrawn": "",
+   "poi": "Cunningham 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Expedition Generating II, LLC; Energy MW 74.0, capacity MW 209.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2124",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 780.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2033-03-31",
+   "withdrawn": "",
+   "poi": "Bremo 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Excursion Generating I, LLC; Energy MW 800.0, capacity MW 780.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-2125",
+   "project_name": "",
+   "county": "Fluvanna",
+   "state": "VA",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 780.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2033-03-31",
+   "withdrawn": "",
+   "poi": "Bremo 230 kV",
+   "owner": "Dominion",
+   "note": "Developer: Excursion Generating II, LLC; Energy MW 800.0, capacity MW 780.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001064676",
+     "plant": "Expedition Generating Station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000401626",
+     "plant": "Tenaska Virginia generating station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  }
+ ],
+ "by_plant": {
+  "L100001090128": [
+   "X4-039",
+   "C01-1744"
+  ],
+  "L100000402350": [
+   "P38",
+   "AA2-127",
+   "AH1-687 - moved to TC2",
+   "AH1-687"
+  ],
+  "L100000402351": [
+   "X2-076",
+   "Y2-097",
+   "AH1-678 - moved to TC2",
+   "AI2-280",
+   "AH1-678"
+  ],
+  "L100000402394": [
+   "AB2-068",
+   "AC1-107",
+   "AF2-053"
+  ],
+  "L100001026043": [
+   "AF1-128 - moved to TC1",
+   "AF1-129",
+   "AF1-128"
+  ],
+  "L100000104233": [
+   "X2-082",
+   "AC2-131",
+   "AC2-132",
+   "AF1-128 - moved to TC1",
+   "AF1-129",
+   "AF1-128",
+   "C01-1087",
+   "C01-1088"
+  ],
+  "L100000407478": [
+   "AC1-107",
+   "AF2-053"
+  ],
+  "L100001089972": [],
+  "L100001089970": [
+   "C01-1126"
+  ],
+  "L100000104234": [
+   "Y3-039",
+   "Y3-040",
+   "C01-1284",
+   "C01-1285"
+  ],
+  "L100001083417": [
+   "E22",
+   "T180",
+   "AH1-741"
+  ],
+  "L100001089783": [
+   "E22",
+   "T180",
+   "AH1-741"
+  ],
+  "L100000409245": [
+   "A02",
+   "T66",
+   "AB2-051",
+   "AC1-159",
+   "AE2-007"
+  ],
+  "L100001080156": [
+   "C01-1111",
+   "C01-1112"
+  ],
+  "L100000402353": [
+   "S86",
+   "S87",
+   "S88",
+   "S89"
+  ],
+  "L100001090129": [
+   "E22",
+   "T180",
+   "AH1-741"
+  ],
+  "L100000401853": [
+   "T167",
+   "T168",
+   "Y1-048",
+   "Y1-066",
+   "AA1-083",
+   "AA1-145",
+   "AB2-050",
+   "AC1-134",
+   "AH1-679 - moved to TC2",
+   "AH1-679",
+   "C01-1760",
+   "C01-1795"
+  ],
+  "L100000402354": [],
+  "L100001064676": [
+   "AB1-117",
+   "AB1-181",
+   "AH1-681 - moved to TC2",
+   "AH1-712 - moved to TC2",
+   "AH1-723 - moved to TC2",
+   "AH1-681",
+   "AH1-712",
+   "AH1-723",
+   "C01-2122",
+   "C01-2123",
+   "C01-2124",
+   "C01-2125"
+  ],
+  "L100000402355": [
+   "AH1-229",
+   "AH1-676 - moved to TC2",
+   "AH1-676"
+  ],
+  "L100000402356": [
+   "S82",
+   "S83",
+   "S84",
+   "S85",
+   "AH1-717 - moved to TC2",
+   "AH1-717"
+  ],
+  "L100000402357": [
+   "Z1-086",
+   "AE2-183",
+   "AH1-677 - moved to TC2",
+   "AI2-281",
+   "AH1-677"
+  ],
+  "L100000402476": [
+   "X1-080",
+   "X3-032"
+  ],
+  "L100001089955": [
+   "S86",
+   "S87",
+   "S88",
+   "S89"
+  ],
+  "L100001089943": [
+   "E22",
+   "T180",
+   "AH1-741"
+  ],
+  "L100000402358": [
+   "R19",
+   "S102",
+   "U1-093",
+   "U1-094",
+   "U1-095",
+   "W1-073",
+   "AC2-125",
+   "AC2-126",
+   "AC2-127",
+   "AC2-128",
+   "AC2-129",
+   "AH1-682 - moved to TC2",
+   "AH1-683 - moved to TC2",
+   "AH1-691 - moved to TC2",
+   "AH1-692 - moved to TC2",
+   "AH1-694 - moved to TC2",
+   "AI2-282",
+   "AI2-283",
+   "AI2-284",
+   "AI2-285",
+   "AI2-286",
+   "AH1-694",
+   "AH1-691",
+   "AH1-692",
+   "AH1-682",
+   "AH1-683",
+   "C01-1126",
+   "C01-1735"
+  ],
+  "L100000402168": [
+   "AH1-229",
+   "C01-1167"
+  ],
+  "L100000402169": [
+   "X3-076",
+   "AH1-228",
+   "C01-1238"
+  ],
+  "L100001080255": [],
+  "L100001080252": [],
+  "L100001042994": [
+   "AE1-121",
+   "AE1-122",
+   "C01-2109",
+   "C01-2110"
+  ],
+  "L100000402359": [
+   "E22",
+   "P08",
+   "R80",
+   "S99",
+   "T180",
+   "V1-031",
+   "AA2-079",
+   "AH1-696 - moved to TC2",
+   "AH1-741",
+   "AH1-696",
+   "C01-1735"
+  ],
+  "L100000401992": [
+   "X4-039",
+   "C01-1744"
+  ],
+  "L100001089971": [
+   "S86",
+   "S87",
+   "S88",
+   "S89"
+  ],
+  "L100001080258": [
+   "X3-076"
+  ],
+  "L100000402360": [
+   "S93",
+   "S94",
+   "S95",
+   "S96",
+   "W1-074",
+   "X3-076",
+   "AE2-132",
+   "AH1-684 - moved to TC2",
+   "AH1-685 - moved to TC2",
+   "AH1-693 - moved to TC2",
+   "AI2-287",
+   "AI2-288",
+   "AI2-289",
+   "AH1-684",
+   "AH1-685",
+   "AH1-693"
+  ],
+  "L100000104236": [
+   "S81",
+   "AD2-097",
+   "AH1-108 - moved to TC2",
+   "AH1-108"
+  ],
+  "L100000401626": [
+   "AB1-117",
+   "AB1-181",
+   "AH1-681 - moved to TC2",
+   "AH1-712 - moved to TC2",
+   "AH1-723 - moved to TC2",
+   "AH1-681",
+   "AH1-712",
+   "AH1-723",
+   "C01-2122",
+   "C01-2123",
+   "C01-2124",
+   "C01-2125"
+  ],
+  "L100001083421": [
+   "X4-039",
+   "C01-1744"
+  ],
+  "L100001083422": [
+   "X4-039",
+   "C01-1744"
+  ],
+  "L100001083423": [
+   "X4-039",
+   "C01-1744"
+  ],
+  "L100001083425": [],
+  "L100001083424": [
+   "X4-039",
+   "C01-1744"
+  ],
+  "L100000402361": [
+   "G00_W40",
+   "R77",
+   "S52",
+   "V2-030",
+   "V4-018",
+   "W3-047",
+   "AC2-133",
+   "AE2-184",
+   "AI2-020",
+   "C01-1242"
+  ],
+  "L100001083407": [],
+  "L100000402086": [
+   "N11",
+   "AE1-178"
+  ],
+  "L100000104246": [
+   "T06"
+  ]
+ },
+ "unmatched_gas_oil": [
+  "R31",
+  "S90",
+  "S91",
+  "S92",
+  "S97",
+  "S98",
+  "T149",
+  "U3-016",
+  "U4-009",
+  "W2-009",
+  "X1-038",
+  "X1-053",
+  "X3-055",
+  "Y2-058",
+  "Y2-074",
+  "Y2-077",
+  "Y2-109",
+  "Z1-078",
+  "Z1-113",
+  "AB2-145",
+  "AB2-146",
+  "AB2-152",
+  "AC1-061",
+  "AC1-062",
+  "AC2-180",
+  "AD2-164",
+  "AE1-152",
+  "AH1-132",
+  "AH1-743",
+  "C01-1401",
+  "C01-1714",
+  "C01-1931"
+ ],
+ "hidden_fuel_leads": [],
+ "needs_answer": [
+  "PJM AF1-128 - moved to TC1",
+  "PJM AF1-129",
+  "PJM AH1-677 - moved to TC2",
+  "PJM AH1-687 - moved to TC2",
+  "PJM AH1-696 - moved to TC2",
+  "PJM AH1-712 - moved to TC2",
+  "PJM AH1-723 - moved to TC2",
+  "PJM AH1-687",
+  "PJM AF1-128",
+  "PJM AH1-712",
+  "PJM AH1-723",
+  "PJM AH1-677",
+  "PJM AH1-696",
+  "PJM C01-1111",
+  "PJM C01-1112",
+  "PJM C01-1167",
+  "PJM C01-1238",
+  "PJM C01-1401",
+  "PJM C01-1760",
+  "PJM C01-1931",
+  "PJM C01-2122",
+  "PJM C01-2123",
+  "PJM C01-2124",
+  "PJM C01-2125"
+ ]
+}

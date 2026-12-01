@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "plant_id": "L100000402394",
+  "plant_name": "C4GT power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:36:12-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403793",
+   "unit_name": "C4GT",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://virginiamercury.com/2022/03/17/chickahominy-power-cancels-plans-for-natural-gas-plant-in-charles-city/"
+     ],
+     "verifications": [
+      {
+       "url": "https://virginiamercury.com/2022/03/17/chickahominy-power-cancels-plans-for-natural-gas-plant-in-charles-city/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "C4GT is named in the same article: 'Another natural gas plant known as C4GT ... was canceled this July.' The Virginia Mercury article from March 17, 2022 is at https://virginiamercury.com/2022/03/17/chickahominy-power-cancels-plans-for-natural-gas-plant-in-charles-city/ and in the paragraph that starts 'Both plants would have operated as' it says the plan was to operate as 'merchant generators,' selling electricity into the grid as a business venture. So this was a plant that would sell to the grid, not a plant that serves as backup power for a site. It does not use the words backup power, so this supports the current value of no only by implication."
+    }
+   },
+   "not_found": [],
+   "notes": "Backup Power stays no. The task asked only for a source for this value, and the cancelled status and 1060 MW capacity were not reopened. The Sierra Club page already in the database returned a redirect to every fetch route, so it could not be checked again this time."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://virginiamercury.com/2022/03/17/chickahominy-power-cancels-plans-for-natural-gas-plant-in-charles-city/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Fetched with browser impersonation; the page names C4GT and calls both plants merchant generators selling into the grid."
+  },
+  {
+   "url": "https://www.powermag.com/developer-abandons-virginia-gas-fired-power-project/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "not relevant",
+   "note": "Loaded and names C4GT as a 1,100-MW gas plant, but says nothing about grid sale versus backup, so it is not cited."
+  },
+  {
+   "url": "https://www.sierraclub.org/press-releases/2021/07/sierra-club-developers-make-right-decision-abandon-troubled-c4gt-power-plant",
+   "used_for": [],
+   "outcome": "blocked",
+   "note": "Existing database link. Returned HTTP 302 with no body through curl, browser impersonation and the clearance route. Not dead; kept in place and not cited."
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "done": true,
+ "key": "plan Appalachian Power Company",
+ "evidence": "Read from start to end by section: the 2025 West Virginia integrated resource plan for the whole Appalachian Power system (211 PDF pages, filed October 1, 2025, case 25-0859-E-IRP) and the three public parts of the 2022 Virginia plan (57, 46 and 50 pages, filed April 29, 2022). In the 2025 plan Table 1 on page 46 lists Clinch River 1-2 in Virginia as gas, 470 MW, retirement assumed 2030. The plan names no preferred portfolio. The Delayed Environmental Portfolio is called the lowest cost, and in it Clinch River keeps running past its expected May 2030 retirement (page 66 and page 117). In the other portfolios the plan adds unsited gas: about 1,200 MW of combined cycle by 2032 growing to 2,500 MW by 2035 in the Reference Portfolio, 2,400 MW of combined cycle plus 200 MW of combustion turbine by 2033 in the Winter Peak Reference Portfolio (page 117), and 600 MW combined cycle plus 200 MW turbine in the Winter Peak Delayed Environmental Portfolio. No gas resource is given a site in Virginia. The 2022 Virginia plan has no new gas in its Hybrid Plan and assumes Clinch River runs through 2036. Its Base Portfolio with gas assumes Unit 1 stops December 31, 2025 and Unit 2 May 31, 2026, with no final date announced (part 2, page 37). The company web page lists a 2026 combined cycle request for up to 1,500 MW with no site named.",
+ "pages": {
+  "2025 WV plan (doc 1)": "46 (Table 1 resources), 66 and 117 (Clinch River past 2030), 74-78 (gas options), 103-108 (Reference, High and Low Growth, Delayed), 114 (Table 28), 116 (Table 29), 117 (winter peak results), 136-137 (action plan)",
+  "2022 VA plan (docs 2-4)": "doc 2 pages 12 and 42; doc 3 pages 37 and 45 (action plan item 5); doc 4 retirement study"
+ },
+ "read_by_hand": true,
+ "newer_checked": "Checked the company planning page and the SCC. The company page lists only its West Virginia plan and its Virginia Clean Economy Act plan. A web search found no Appalachian Power Virginia plan after the May 2022 filing (case PUR-2022-00051). The tab says Virginia no longer requires these plans. The newest plan overall is the 2025 West Virginia plan, filed October 1, 2025, next due 2028. The SCC docket search is a script-driven page and gave no case list from this tool, so a newer Virginia filing cannot be ruled out beyond the harvest note that none exists after April 2022.",
+ "names_checked": [
+  "Clinch River 1-2 (Carbo, Russell County, Virginia): gas steam, 470 MW, matched to GEM Clinch River Plant L100000104234",
+  "Ceredo 1-6 (West Virginia, 505 MW): other_scope, no record",
+  "Dresden (Ohio, 580 MW): other_scope, no record",
+  "Amos and Mountaineer (West Virginia coal and gas conversion): other_scope, no record",
+  "Clifty Creek and Kyger Creek (OVEC, Indiana and Ohio): other_scope",
+  "Unsited combined cycle and combustion turbine options: watch items",
+  "Wythe battery (Virginia, 52 MW): storage, not in scope",
+  "Virginia hydro and solar: not gas or oil"
+ ],
+ "gas_resources": [
+  {
+   "resource": "Clinch River 1-2",
+   "state": "Virginia",
+   "fuel": "gas steam",
+   "mw": 470,
+   "status": "operating",
+   "plan_retirement": "May 2030 in the Reference portfolios; kept running through 2035 in Delayed Environmental portfolios",
+   "gem": "L100000104234"
+  },
+  {
+   "resource": "Combined cycle, 1,200 to 2,500 MW by 2035, unsited",
+   "state": "not sited",
+   "portfolio": "Reference, Low Growth and others from 2032",
+   "outcome": "watch item"
+  },
+  {
+   "resource": "Combined cycle 2,400 MW and combustion turbine 200 MW by 2033, plus 1,200 MW in 2035, unsited",
+   "portfolio": "Winter Peak Reference",
+   "outcome": "watch item"
+  },
+  {
+   "resource": "Combined cycle 600 MW and turbine 200 MW, unsited",
+   "portfolio": "Winter Peak Delayed Environmental",
+   "outcome": "watch item"
+  },
+  {
+   "resource": "2026 combined cycle request, up to 1,500 MW, no site named",
+   "outcome": "watch item"
+  },
+  {
+   "resource": "Ceredo, Dresden, Amos and Mountaineer gas conversions",
+   "state": "West Virginia and Ohio",
+   "outcome": "other_scope"
+  }
+ ],
+ "irp_summary": "Appalachian Power's 2025 West Virginia plan names no preferred portfolio and adds unsited gas, up to 2,500 MW of combined cycle, in the portfolios that retire coal or meet winter peak; Clinch River's two gas units are assumed to retire in May 2030 in some portfolios and to run on in the others. One question was staged on Clinch River and two watch items for the unsited gas; no add. The next plan is due 2028-10-15.",
+ "newplants": [],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Appalachian Power unsited combined cycle in 2025 plan",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "Appalachian Power Co",
+   "capacity_mw": "2500",
+   "refs": {
+    "links": [
+     "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true,
+     "note": "The 2025 West Virginia plan, a 43 MB PDF. The verifier passed on the company name but did not complete on the long phrases, so the plan was read by hand from the saved text. Table 1 on PDF page 46 lists Clinch River 1-2, Virginia, gas, 1958, retirement 2030, 470 MW."
+    }
+   ],
+   "researcher_notes": "The 2025 plan picks combined cycle gas in several portfolios: about 1,200 MW by 2032 growing to 2,500 MW by 2035 in the Reference Portfolio, and 2,400 MW plus 200 MW of combustion turbine by 2033 in the Winter Peak Reference Portfolio (PDF page 117, Table 28 on page 114). The plan gives no site and says it is not a commitment. Nothing places any of it in Virginia. Do not add unless a later filing names a Virginia site."
+  },
+  {
+   "plant_name": "Appalachian Power 2026 combined cycle purchase request",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Appalachian Power Co",
+   "capacity_mw": "1500",
+   "refs": {
+    "links": [
+     "https://www.appalachianpower.com/business/b2b/energy-rfps/2026-CombinedCycleRFP"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.appalachianpower.com/business/b2b/energy-rfps/2026-CombinedCycleRFP",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Appalachian Power web page for its 2026 combined cycle request for proposals. It says: 'APCo is pursuing up to 1500 MW of accredited nameplate capacity from Combined Cycle Thermal Resources', commercial operation no later than 3/31/2031, proposals due September 17, 2026, projects located in the AEP Locational Deliverability Area."
+    }
+   ],
+   "researcher_notes": "A company web page says Appalachian Power wants up to 1,500 MW of combined cycle gas capacity, new or existing, bought by acquiring the project company, with commercial operation by March 31, 2031. Proposals were due September 17, 2026. The page names no site and says projects must be in the AEP Locational Deliverability Area, which spans several states. Check for the winning bids and any Virginia State Corporation Commission approval case in 2027."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100000104234",
+   "plant_name": "Clinch River Plant",
+   "concern_type": "planned_retirement",
+   "question": "Should the Clinch River gas units carry a planned retirement of May 2030 in their Status Detail?",
+   "finding": "The 2025 plan lists Clinch River 1-2 as 470 MW of gas in Virginia with an assumed retirement of 2030, and says May 2030 in its Reference portfolios (PDF pages 46, 66 and 117). In the Delayed Environmental portfolios the plant keeps running to the end of 2035. The 2022 plan had said Unit 1 could stop December 31, 2025 and Unit 2 May 31, 2026, with no final date announced (part 2, page 37), and that date has passed.",
+   "recommendation": "Add a dated Status Detail line on both operating units saying the 2025 Appalachian Power plan assumes retirement in May 2030 but is not a firm closure notice, and cite the West Virginia plan; leave the status as operating and do not enter a retired year.",
+   "researcher_notes": "The unit names in GEM, Unit 1, timepoint 2 and Unit 2, timepoint 2, are 237.5 MW each, 475 MW in all, matching the plan's 470 MW. Clinch River is a retirement assumption for planning, not an announced date. No Virginia filing newer than 2022 was found to confirm it.",
+   "refs": [
+    "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+    "https://www.scc.virginia.gov/docketsearch/DOCS/72l301%21.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true,
+     "note": "The 2025 West Virginia plan, a 43 MB PDF. The verifier passed on the company name but did not complete on the long phrases, so the plan was read by hand from the saved text. Table 1 on PDF page 46 lists Clinch River 1-2, Virginia, gas, 1958, retirement 2030, 470 MW."
+    },
+    {
+     "url": "https://www.scc.virginia.gov/docketsearch/DOCS/72l301%21.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Part 2 of the public 2022 Virginia plan. Page 37 says in the Base Portfolio with natural gas, Clinch River Unit 1 ceases operation December 31, 2025 and Unit 2 May 31, 2026, and that no final retirement date has been announced."
+    }
+   ]
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+   "used_for": [
+    "2025 plan, all sections"
+   ],
+   "outcome": "verified",
+   "note": "43 MB PDF; verifier passed on the company name; read by hand from saved text."
+  },
+  {
+   "url": "https://www.scc.virginia.gov/docketsearch/DOCS/72l201%21.PDF",
+   "used_for": [
+    "2022 plan part 1"
+   ],
+   "outcome": "verified",
+   "note": "Clinch River and Dresden/Ceredo statements on pages 12 and 42."
+  },
+  {
+   "url": "https://www.scc.virginia.gov/docketsearch/DOCS/72l301%21.PDF",
+   "used_for": [
+    "Clinch River dates",
+    "action plan"
+   ],
+   "outcome": "verified",
+   "note": "pages 37 and 45."
+  },
+  {
+   "url": "https://www.scc.virginia.gov/docketsearch/DOCS/72l401%21.PDF",
+   "used_for": [
+    "2022 plan appendix, retirement study"
+   ],
+   "outcome": "verified",
+   "note": "Read; no new gas."
+  },
+  {
+   "url": "https://www.appalachianpower.com/community/projects/irp/powering-our-future",
+   "used_for": [
+    "newer plan check"
+   ],
+   "outcome": "verified",
+   "note": "Lists West Virginia plan and Virginia Clean Economy Act plan only; links to the 2026 combined cycle request page."
+  },
+  {
+   "url": "https://www.appalachianpower.com/business/b2b/energy-rfps/2026-CombinedCycleRFP",
+   "used_for": [
+    "unsited 1,500 MW request"
+   ],
+   "outcome": "verified",
+   "note": "Page text."
+  },
+  {
+   "url": "https://rga.lis.virginia.gov/Published/2022/RD206",
+   "used_for": [
+    "web search for newer plan"
+   ],
+   "outcome": "verified",
+   "note": "Search found nothing newer than the 2022 report."
+  }
+ ],
+ "source_entry": {
+  "status": "searched",
+  "how": "Read all four plan documents by section, the plan page and the 2026 combined cycle request page, and ran a web search for a newer Virginia plan.",
+  "found": "Clinch River assumed retirement May 2030 (or run on); only unsited combined cycle gas in the plans and an unsited 1,500 MW request; no Virginia gas site and no Virginia plan newer than 2022.",
+  "read": [
+   "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+   "https://www.scc.virginia.gov/docketsearch/DOCS/72l201%21.PDF",
+   "https://www.scc.virginia.gov/docketsearch/DOCS/72l301%21.PDF",
+   "https://www.scc.virginia.gov/docketsearch/DOCS/72l401%21.PDF",
+   "https://www.appalachianpower.com/community/projects/irp/powering-our-future",
+   "https://www.appalachianpower.com/business/b2b/energy-rfps/2026-CombinedCycleRFP"
+  ],
+  "date": "2026-12-01"
+ }
+}

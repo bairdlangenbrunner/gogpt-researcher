@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "plant_id": "L100001080159",
+  "plant_name": "Dominion Energy VA and NC 2025 IRP power station 5",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:30:53-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090003",
+   "unit_name": "1 IRP",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "City",
+    "Owner(s)",
+    "Operator(s)",
+    "Latitude",
+    "Longitude"
+   ],
+   "notes": "This is a generic placeholder for Dominion's 2025 plan update. No filing ties it to a named site, so no value was changed. The 2026 plan update does not carry this unit as sized in GEM."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090003",
+   "concern_type": "Status",
+   "question": "Should this placeholder be restated from Dominion's 2026 plan update?",
+   "finding": "GEM shows Capacity 882 MW and start year 2036 from the 2025 plan update. The 2026 plan update (filed October 15, 2026) no longer lists a unit of this size. Its Table 5-4 on page 59 of the file and its build table on page 104 of the file give generic units of 933 MW for the 2x Advanced CT in 2035, 2039 and 2041.",
+   "recommendation": "Leave the unit as is for now. Ask the project manager whether to restate the generic placeholders from the 2026 plan; if yes, the closest match is a start year of 2035. and a capacity of 933 MW.",
+   "note": "Open the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF and go to page 59 of the file, Table 5-4, rows 'Two 2x1 CC 2034 3,083', '2X Advanced CT 2034 933' and '4X CT (Aero) 2033 228'. The Company Preferred Plan expansion summary on page 104 of the file lists combined cycle additions of 3,083 MW in 2034 and 2036 and combustion turbine additions of 933 MW in 2035, 2039 and 2041. Open the 2025 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF and go to page 58, which lists the generic '2x1 CC 1466' and '2X Advanced Class CT 882' units that GEM used. The Cumberland Energy Center, announced in May 2026 at about 3,000 MW, matches the 2034 combined cycle block and is already on the GEM units that Amalia Llano combined. I searched the 2026 plan text for Cumberland and found no mention. No document I opened ties this placeholder to a named project or site.",
+   "refs": [
+    "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+    "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "933",
+    "Start year": "2035"
+   },
+   "irp": true
+  },
+  {
+   "gem_unit_id": "G100001090003",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that names the turbine maker or model for this placeholder?",
+   "finding": "I found no document that names a turbine maker or model for this unit. The 2026 plan update only says the company is considering advanced-class gas turbines.",
+   "recommendation": "Leave Equipment Manufacturer/Model as not found. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF, page 43 of the file, section 4.5.6 Natural Gas Resources, which names no maker, and found nothing else.",
+   "note": "The unit is a generic modeling resource, so no equipment has been chosen.",
+   "refs": [
+    "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001090003",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states the Backup Power value for this placeholder?",
+   "finding": "No document I opened says whether this unit has backup power. It is a generic plan resource with no site or design.",
+   "recommendation": "Leave Backup Power as it is. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF and found no statement about backup power for generic gas units.",
+   "note": "The plan text on pages 43 and 44 discusses combined cycle and advanced turbine design but not backup power.",
+   "refs": [
+    "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001090003",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Where is the city for this placeholder?",
+   "finding": "No document places this generic unit at a city. Dominion's 2026 plan update gives no site for it.",
+   "recommendation": "Leave City and the coordinates blank and approximate. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF, the 2025 update at https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF and the Cumberland Energy Center announcements, and none names a site for this unit.",
+   "note": "The point in GEM is a placeholder location. Nothing was found that supports moving it.",
+   "refs": [
+    "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Dominion 2026 plan update, text read in full from the saved copy."
+  },
+  {
+   "url": "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Dominion 2025 plan update."
+  }
+ ]
+}

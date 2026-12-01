@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000402357",
+  "plant_name": "Greensville County power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:32:26-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402082",
+   "unit_name": "GV01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status and retirement check:\n- The EIA-860M generator table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists plant 59913, generators CT01, CT02, CT03 and ST01, status OP, nameplate 369.8, 369.8, 369.8 and 663.9 MW, operating December 2018.\n- No planned retirement year or month is shown, and the unit does not appear in the Retired sheet.\n- I found no mothballing or owner change in the sources opened."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/26611/638659883687400000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26611/638659883687400000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- Open the Virginia Department of Environmental Quality Title V air permit at https://www.deq.virginia.gov/home/showpublisheddocument/26611/638659883687400000.\n- The equipment list names the combined cycle gas turbine generators CT-1, CT-2 and CT-3 as the main units. The emergency units are listed apart in the section on emergency units: EG-1, a 2500 kW emergency generator, and EG-2 and EG-3, two 150 kW emergency generators. So the combined cycle unit is grid generation and not backup power.\n- The value no stays as it is."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating per EIA-860M October 2026. Backup Power no is supported by the air permit, which lists emergency engines separately from this unit. The Virginia-wide tasks in the brief belong to the scope-wide agent and were not researched here."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read with python; plant row checked."
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26611/638659883687400000",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit 52525-6 issued 2022-04-01; text read through fetch.py; verifier passed on 'combined cycle' and 'Greensville'."
+  }
+ ]
+}

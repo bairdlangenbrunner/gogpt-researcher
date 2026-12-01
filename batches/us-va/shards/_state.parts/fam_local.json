@@ -1,0 +1,433 @@
+{
+ "meta": {
+  "task": "fam_local",
+  "model": "sonnet",
+  "generated": "2026-12-01T00:00:00",
+  "done": true,
+  "urls_attempted": 18,
+  "urls_verified": 12,
+  "searched": [
+   "Read the 4,274 keyword-matching records in the harvest of 49 Virginia city, county and town bodies, grouped by named lead.",
+   "Read the Charles City board minutes and agendas for the Pointe One data center.",
+   "Read the Loudoun land use portal records for Digital Dulles.",
+   "Read the Goochland portal records for the VALCO2 Tuckahoe Tech Park permit.",
+   "The harvest rerun was still writing when this file was made, so records from the Greensville, Warrenton, Strasburg and Prince William indexes are not covered.",
+   "Opened the King George, Shenandoah, Cumberland, Dinwiddie, Caroline, Culpeper and Loudoun records that name turbines or generator yards, and checked the GEM export for PointOne, Digital Dulles, Loudoun Energy, Tallmadge, Stack and Excursion: none is in GEM."
+  ],
+  "rerun_note": "Harvest rerun PID 34766 was still running at write time. Re-read local_records.json after it ends for Strasburg, Warrenton and the rest of Greensville."
+ },
+ "newplants": [
+  {
+   "plant_name": "Digital Dulles power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "City": "Sterling",
+    "Latitude": "39.03",
+    "Longitude": "-77.43",
+    "Location accuracy": "approximate",
+    "Owner(s)": ""
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5f8c589d-9f71-4864-8df1-b6eb9c4c46bd"
+    ],
+    "links": [
+     "https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5f8c589d-9f71-4864-8df1-b6eb9c4c46bd",
+     "https://www.pecva.org/work/energy-work/data-centers/new-study-highlights-public-health-impacts-of-gas-turbine-powered-data-centers/"
+    ],
+    "Owners Data Source": []
+   },
+   "verifications": [
+    {
+     "url": "https://www.pecva.org/work/energy-work/data-centers/new-study-highlights-public-health-impacts-of-gas-turbine-powered-data-centers/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Piedmont Environmental Council article. It says another data center developer in Loudoun is proposing 23 gas turbines at the Digital Dulles site. This is an advocacy group, so it is a second source only."
+    },
+    {
+     "url": "https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5f8c589d-9f71-4864-8df1-b6eb9c4c46bd",
+     "ok": false,
+     "contains_value": false,
+     "name_found": false,
+     "note": "Loudoun County land use portal record SPEX-2025-0145, applied 2025-12-02, status In Review. The portal is a script page, so the verifier cannot read it. The harvested text reads: DIGITAL DULLES - ELECTRIC GENERATING PLANT: A Special Exception to Allow for an Electric Generating Facility, 43787 Beaver Meadow Rd, Sterling. A reviewer should open the address in a browser."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2025-12-02",
+     "source": "https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5f8c589d-9f71-4864-8df1-b6eb9c4c46bd"
+    }
+   ],
+   "not_found": [
+    "Capacity: no county record or article read gives megawatts; the staff report and application packet sit behind the portal and were not found elsewhere",
+    "Owner: the portal text names no company; a third-party site links the campus to Digital Realty but no primary record does",
+    "Start year: none given in any record read"
+   ],
+   "researcher_notes": "Loudoun County land use portal record SPEX-2025-0145 is a special exception to allow an electric generating facility named Digital Dulles, applied for on December 2, 2025 and still in review. A related record, PCOR-2025-0083 of October 14, 2025, is a waiver request for a natural gas electric generating facility on parcel 092-16-1968 in the General Industry zone. A Piedmont Environmental Council article says the plan is 23 gas turbines. No capacity is given, so capacity is left blank. The point is placed near the Sterling address and is approximate.",
+   "action": "Create the Digital Dulles power station with one gas unit. Fill the owner and capacity when the county staff report or the air permit application is found.",
+   "units": [
+    {
+     "unit_name": "23 gas turbines",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Number Of Engines": "23"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/bb19b107-9b07-43bc-b0e4-d9e5b1ccb3b7",
+       "https://www.pecva.org/work/energy-work/data-centers/new-study-highlights-public-health-impacts-of-gas-turbine-powered-data-centers/"
+      ],
+      "Status Data Source": [
+       "https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5f8c589d-9f71-4864-8df1-b6eb9c4c46bd"
+      ],
+      "Technology Data Source": [
+       "https://www.pecva.org/work/energy-work/data-centers/new-study-highlights-public-health-impacts-of-gas-turbine-powered-data-centers/"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:digital-dulles-power-station"
+  },
+  {
+   "plant_name": "PointOne Charles City data center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Charles City",
+    "City": "",
+    "Other Name(s)": "Pointe One",
+    "Latitude": "37.35",
+    "Longitude": "-77.07",
+    "Location accuracy": "approximate",
+    "Owner(s)": "PointOne [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [],
+    "Location Data Source": [
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_10072026-649"
+    ],
+    "Owners Data Source": [
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_10072026-649"
+    ],
+    "links": [
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_04282026-625",
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_10072026-649"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_04282026-625",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Charles City Board of Supervisors minutes of April 28, 2026. A resident asks about the data center project and its onsite natural gas power plant."
+    },
+    {
+     "url": "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Board minutes of June 2, 2026. A resident says the Pointe One data center plans gas-powered turbines, diesel generators and an electrical substation."
+    },
+    {
+     "url": "https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_10072026-649",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Board of Zoning Appeals agenda of October 7, 2026, item 1, AA-01-2026: an appeal by PointOne Richmond, LLC against zoning determination ZDL-01-2026 of June 24, 2026, on tax map parcels 7-92, 7-93, 7-94B, 7-94D, 7-12-C, 4-13 and 7-133."
+    },
+    {
+     "url": "https://baxtel.com/campus/pointone-charles-city-ric-campus",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Baxtel, a lead site. Lists 35 Solar Titan 130 gas turbines, 252 diesel generators of 3 MW, 18 house generators and 4 black start engines, with a state air permit application in December 2025. Not used as a sole citation."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-06-24",
+     "source": "https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_10072026-649"
+    }
+   ],
+   "not_found": [
+    "Capacity: the county records give no megawatts; the state air permit application was not found",
+    "Start year: county minutes say the site will not be operating for five to seven years from mid 2025",
+    "Exact point: only tax map parcel numbers were read"
+   ],
+   "researcher_notes": "Charles City County board minutes of April 28 and June 2, 2026 describe a Pointe One data center with its own natural gas power plant, gas-powered turbines and diesel generators. The project is allowed by right, so no zoning case lists the equipment. The Board of Zoning Appeals agenda of October 7, 2026 has an appeal by PointOne Richmond, LLC against a zoning determination. Baxtel gives turbine and engine counts but is a lead site only, so the unit shown is the gas plant with count and capacity left blank. The diesel generators should be added as a second unit once the air permit application is read. The GEM export holds no PointOne, Pointe One or Charles City plant, so this is not a duplicate.",
+   "action": "Create the PointOne Charles City data center power station with one gas unit. Look up the Virginia DEQ air permit application to fill counts and megawatts.",
+   "units": [
+    {
+     "unit_name": "Gas turbines",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632"
+      ],
+      "Status Data Source": [
+       "https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_10072026-649"
+      ],
+      "Technology Data Source": [
+       "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:pointone-charles-city-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Tuckahoe Tech Park (VALCO2 Goochland County, LLC)",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "VALCO2 Goochland County, LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": []
+   },
+   "verifications": [],
+   "researcher_notes": "Goochland County permit portal records PRE-2026-00033 (June 10, 2026) and CU-2026-00014 (August 7, 2026) are a conditional use permit application for a data center campus of about 867 acres near Route 288 and Patterson Avenue. The harvested text names no generators or power plant. Board and planning agendas for 2024 to 2026 were searched for turbines and megawatts and none named generation. The portal address is a script page that could not be verified, so the address is not given here. Check the staff report when it is posted."
+  },
+  {
+   "plant_name": "King George Technology Center (Green Energy Ventures)",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Green Energy Ventures, LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_10212025-1416"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_10212025-1416",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "King George Board of Supervisors minutes of October 21, 2025. A resident says the applicant revealed active plans to implement gas turbines to provide its own power, after a supervisor asked about power supply."
+    }
+   ],
+   "researcher_notes": "The project is a 13 building data center campus on parcels of tax maps 21 and 22, rezoned to Industrial with proffers. The only statement about generation is a resident's report in the October 21, 2025 minutes that the applicant plans gas turbines. In the January 20, 2026 minutes a supervisor asks the applicant where it gets power for a power bridge and says there is no gas line. No turbine count, megawatts or air permit application was found in the county files read. Recheck when the county file or a state air permit application names the equipment."
+  }
+ ],
+ "qa": [],
+ "dc_leads": [
+  {
+   "site": "takanock-tallmadge-llc-takanock-tallmadg",
+   "address": "https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Agenda/_04162025-535",
+   "says": "Shenandoah County Economic Development Authority minutes of April 16, 2025: staff say the Takanock data center plans to use natural gas for its back up turbines, which could also run the data center before final grid connection. No count or megawatts."
+  },
+  {
+   "site": "remington-technology-par-remington",
+   "address": "https://www.pecva.org/work/energy-work/data-centers/new-study-highlights-public-health-impacts-of-gas-turbine-powered-data-centers/",
+   "says": "Piedmont Environmental Council article says 13 onsite gas turbines are proposed. Already in GEM as L100001080258."
+  },
+  {
+   "site": "databank-data-center-cul-databank-data-c",
+   "address": "https://www.culpepercounty.gov (Planning Commission packet of 2026-03-11, landscape plan sheet 'Culpeper Data Center transformer and generator yards')",
+   "says": "Landscape plan shows transformer and generator yards for building 1. Fuel and count not stated."
+  },
+  {
+   "site": "amazon-amazon-data-services-inc-caroline",
+   "address": "https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_01222026-535?packet=true",
+   "says": "Caroline Planning Commission packet of January 22, 2026 for a four building data center on 95 acres next to MC Dean: generator yards face inward, fuel not stated. Not shown to be Amazon's site."
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "local-planning-records": {
+    "status": "searched",
+    "how": "Read the harvest of agendas, minutes and packets from the county and town bodies. Scanned every record under every lead (Doswell, Rappahannock and Hyperscale, Dominion Energy generation, Cumberland, Chesterfield, Marsh Run and Louisa, Digital Dulles, Charles City, Tallmadge, Remington, Stack Danville, data center developers) for gas turbine, generator fleet, combined cycle, power station, microgrid and on-site generation wording.",
+    "found": "Adds: Digital Dulles (Loudoun) and PointOne (Charles City). Watch: Tuckahoe Tech Park (Goochland), King George Technology Center. Already in GEM: Cumberland Energy Center L100001080156 (county conditional use permit CUP 26-03, dual-fuel combined cycle, agenda of 2026-09-08) and Chesterfield Energy Reliability Center L100001026043; the Chesterfield site was also a rezoning for a fusion plant in 2025. Doswell: Hanover and Caroline records name only data center rezonings (Hunting Hawk, a Caroline 1,001 acre rezoning) and no gas generation. Rappahannock Electric: no project record in the bodies read. Fluvanna: Bremo appears only as a dam and a solar permit; no Excursion record. Henry County: no Stack record. Dinwiddie added an Emerging Technologies district in 2024 that allows an on-site electric generating facility by conditional use; no application was found. The Loudoun Energy Center peaker (site plan STPL-2001-0064, 2001, status Void) never reached construction and is not in GEM; nothing to add.",
+    "read": [
+     "batches/us-va/harvest/local_records.json",
+     "batches/us-va/harvest/local_records.md",
+     "Charles City, Goochland, Cumberland, Hanover, Caroline, King George, Fluvanna, Henry, Dinwiddie, Chesterfield, Loudoun, Shenandoah, Culpeper, Stafford, Surry, Mecklenburg, Orange, Greensville (28 files read so far) agendas, minutes and packets",
+     "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_09082026-776",
+     "https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_10212025-1416",
+     "https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Agenda/_04162025-535",
+     "https://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_12112024-748?html=true"
+    ],
+    "date": "2026-12-01"
+   },
+   "local-land-use-portals": {
+    "status": "searched",
+    "how": "Read portal record descriptions from Loudoun LandMARC, Goochland, Chesterfield Accela and other Tyler and Accela portals in the harvest.",
+    "found": "Loudoun SPEX-2025-0145, LEGI-2025-0059 and PCOR-2025-0083 for Digital Dulles; Goochland CU-2026-00014 for VALCO2.",
+    "read": [
+     "Loudoun LandMARC (Digital Dulles, Loudoun Energy Center 2001)",
+     "Goochland portal (VALCO2)",
+     "Chesterfield Accela"
+    ],
+    "date": "2026-12-01",
+    "human_walls": [
+     {
+      "body": "Prince William County Tyler EnerGov portal",
+      "attempts": [
+       "1. Harvest call to the search service: HTTP 500 for every module, with and without a keyword.",
+       "2. eservice.pwcgov.org: Cloudflare 403 after clearance.",
+       "3. Board agendas and minutes read through Granicus instead (191 documents read)."
+      ],
+      "human_wall": "A person must open egcss.pwcgov.org/SelfService in a browser and search Digital Gateway, CloudHQ and data center cases, or ask the Prince William Planning Office."
+     },
+     {
+      "body": "Greensville County",
+      "attempts": [
+       "1. The index page at the old address showed no dated links.",
+       "2. Fetched the board agendas and minutes page again: status 200, and the rerun then listed documents.",
+       "3. The rerun is still downloading; 28 text files were scanned and none named a plant or turbines."
+      ],
+      "human_wall": "No wall remains for the board files read so far. A person should confirm the rerun finishes and that the Brunswick and Greensville gas items are covered."
+     },
+     {
+      "body": "Town of Warrenton",
+      "attempts": [
+       "1. Town agenda page: no dated documents.",
+       "2. Municode Meetings portal opened (status 200); the rerun reads it.",
+       "3. No files had been saved when this file was written."
+      ],
+      "human_wall": "A person should open warrenton-va.municodemeetings.com and search Council and Planning Commission items for data center, generator and gas plant cases if the rerun saves nothing."
+     },
+     {
+      "body": "Town of Strasburg",
+      "attempts": [
+       "1. /meetings and /meetings/recent loaded through browser impersonation (status 200).",
+       "2. The first harvest found no dated links; the rerun reads the media files.",
+       "3. No files had been saved when this file was written."
+      ],
+      "human_wall": "A person should open strasburgva.com/meetings/recent and read Takanock data center items by hand if the rerun saves nothing."
+     },
+     {
+      "body": "City of Danville and Pittsylvania County (Stack Danville)",
+      "attempts": [
+       "1. Danville Agendas and Minutes page lists only a request form.",
+       "2. Archive holds public notices only.",
+       "3. Pittsylvania WebLink archive sends every search to a sign-in page."
+      ],
+      "human_wall": "Ask the Danville City Clerk and the Pittsylvania Clerk to the Board for council and planning packets on Stack Danville since 2025."
+     }
+    ]
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_04282026-625",
+   "used_for": [
+    "PointOne"
+   ],
+   "outcome": "verified",
+   "note": "minutes"
+  },
+  {
+   "url": "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+   "used_for": [
+    "PointOne"
+   ],
+   "outcome": "verified",
+   "note": "minutes"
+  },
+  {
+   "url": "https://www.charlescityva.us/AgendaCenter/ViewFile/Agenda/_10072026-649",
+   "used_for": [
+    "PointOne"
+   ],
+   "outcome": "verified",
+   "note": "agenda"
+  },
+  {
+   "url": "https://baxtel.com/campus/pointone-charles-city-ric-campus",
+   "used_for": [
+    "PointOne counts"
+   ],
+   "outcome": "verified",
+   "note": "lead site only"
+  },
+  {
+   "url": "https://www.pecva.org/work/energy-work/data-centers/new-study-highlights-public-health-impacts-of-gas-turbine-powered-data-centers/",
+   "used_for": [
+    "Digital Dulles"
+   ],
+   "outcome": "verified",
+   "note": "23 turbines"
+  },
+  {
+   "url": "https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5f8c589d-9f71-4864-8df1-b6eb9c4c46bd",
+   "used_for": [
+    "Digital Dulles"
+   ],
+   "outcome": "failed",
+   "note": "script page, verifier cannot read"
+  },
+  {
+   "url": "https://www.kinggeorgecountyva.gov/AgendaCenter/ViewFile/Minutes/_10212025-1416",
+   "used_for": [
+    "King George watch"
+   ],
+   "outcome": "verified",
+   "note": "minutes"
+  },
+  {
+   "url": "https://www.shenandoahcountyva.us/AgendaCenter/ViewFile/Agenda/_04162025-535",
+   "used_for": [
+    "Takanock dc lead"
+   ],
+   "outcome": "verified",
+   "note": "EDA agenda"
+  },
+  {
+   "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_09082026-776",
+   "used_for": [
+    "Cumberland already in GEM"
+   ],
+   "outcome": "verified",
+   "note": "agenda"
+  },
+  {
+   "url": "https://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_12112024-748?html=true",
+   "used_for": [
+    "Dinwiddie ET district"
+   ],
+   "outcome": "verified",
+   "note": "agenda"
+  }
+ ]
+}

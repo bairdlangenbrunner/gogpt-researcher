@@ -13,13 +13,11 @@ Settled by the request (planning session 2026-11-24):
 
 Someone is already working Virginia. Amalia Llano edited about eight plants from 2026-11-15 to 2026-11-20 and tagged 18 rows "ALQ42026": Chesterfield Energy Reliability Center (4 rows), CloudHQ MDC Campus (2), Cumberland Energy Center, Expedition, Remington Data Center, Vantage Ashburn II and Wolf Hills (5). Her values are the baseline. The run adds sources and questions around them and changes one of her values only when a document disagrees, saying so on the card. Natalia Fretz (38 rows) and Sarah Clark (27) made the earlier edits, and Natalia holds the one open comment thread.
 
-For Baird to confirm before Stage C:
+Answered by Baird 2026-11-25:
 
-- **Low Moor, Northern Neck and Buchanan** (found by the ID join in EIA, see below): add all three on the EIA record plus one document each? Low Moor and Northern Neck are Dominion oil peakers (82.8 MW each) and may be retired or oil-only, so the add may be a status of operating oil units. Buchanan is 88 MW of gas.
-- **Commonwealth Chesapeake:** EIA says operating, GEM says mothballed for all seven units. A status change needs two independent publishers. Is a question with no edit acceptable if only EIA says operating?
-- **Remington fuel cells:** Amalia's note says 488 gas fuel cells replaced the turbines. Fuel cells are out of scope. Confirm that the 503.1 MW construction row is retired or cancelled in GEM only if a document says the turbines are no longer planned, and that any diesel backup fleet at the site becomes its own unit.
-- **Dominion's 2026 update** is joint with North Carolina and another agent is working North Carolina in parallel. Settle who reads the PDF's shared sections (see the overlap rule below). The default here: this run reads the whole PDF and stages only Virginia plants and placeholders, and flags anything North Carolina to a question.
-- **The three Dominion placeholders** (IRP power stations 1, 5 and 7) may stay as placeholders, be replaced by named plants, or be removed. Confirm the rule: replace only where the 2026 update or a filing names the plant, otherwise keep and add a Status Detail line.
+- **Project calls are the run's to make, as suggestions on the review page.** Low Moor, Northern Neck and Buchanan, Commonwealth Chesapeake's status, the Remington fuel cells, and what each Dominion placeholder (IRP power stations 1, 5 and 7) becomes are researched and staged as the documents support, under the usual rules: an add on one verified source, a status change green only on two publishers, fuel cells out of scope. A placeholder that a filing ties to a named project is staged as that project's edit with a question card saying so. Nothing here waits for Baird.
+- **Shared plans are read as often as each state needs.** This run reads Dominion's whole 2026 update for Virginia; the North Carolina run reads it again for its own plants. No hand-off between the two batches.
+- **Virginia runs first**, then Wyoming, Utah, Arizona, Georgia and North Carolina.
 
 ## What the export already shows (2026-11-24 pull)
 
@@ -61,7 +59,7 @@ Real tasks:
 
 - **IDs to type:** EIP IDs for Dominion IRP placeholder 7, Cumberland and Remington Data Center. IDs have no Data Source and no lane; list them for the human.
 - **Capacity gaps against EIA:** Bear Garden (559 against 642.8 MW), Louisa 5 (198.9 against 171) and Remington 2 (170 against 190).
-- **Commonwealth Chesapeake:** EIA 55381 says operating (see Decisions).
+- **Commonwealth Chesapeake:** EIA 55381 says operating (see Known leads).
 - **Doswell** units GEN8 and GEN9: the Sierra Club list flags an owner change; the completed comment threads cover LS Power to NRG, so confirm and carry the answer.
 - **Gordonsville:** EIP says proposed, Sierra Club says planned, GEM says shelved. PJM selected it for the Reliability Resource Initiative in May 2025 and the project was withdrawn in November 2025, so shelved is the starting view.
 - **Pittsylvania:** two Sierra Club rows to paste, listed for Baird.
@@ -138,7 +136,7 @@ The repo CLAUDE.md hard requirements apply in full. Virginia leans on these:
 - **Status Detail and Notes** are additive, newest on top, and Status Detail carries its own links.
 - **Dates.** Start year never goes on shelved or cancelled units, and retired year never goes on mothballed ones.
 - **Sources.** Wayback copies are citable. gem.wiki is never cited, and the Sierra Club list is reference only. Cleanview, interconnection.fyi and everydatacenter.com start a search but never carry a value alone.
-- **North Carolina overlap.** The Dominion update serves both states and another agent is doing North Carolina in the same week. The Virginia run stages only Virginia plants and the placeholders GEM split to Virginia. Anything about a North Carolina unit goes to a question, not an edit, and the final report names the page's overlap so the two batches are reconciled by hand.
+- **North Carolina overlap.** The Dominion update serves both states. The Virginia run stages only Virginia plants and the placeholders GEM puts in Virginia; the North Carolina run reads the same plan again for its own plants (Baird 2026-11-25).
 
 ## Guardrails (all exist; nothing to build)
 
@@ -209,8 +207,8 @@ Follow the Kentucky, Wisconsin and Oklahoma harvesters and their tests (`tests/t
 - **Wolf Hills.** AEP Generation Resources bought 100 percent in August 2026; the rows still say Last Updated 2021. Settle owner and notes.
 - **Tenaska Virginia.** Answer Natalia's open thread with a document (the FERC or Tenaska filing for the JERA Americas share transfer).
 - **Clinch River.** Appalachian Power's 2030 retirement and any later statement.
-- **Commonwealth Chesapeake.** Mothballed or operating (Decisions).
-- **Low Moor, Northern Neck and Buchanan Generation.** Adds on the EIA record plus one document each, if Baird agrees (Decisions).
+- **Commonwealth Chesapeake.** Mothballed or operating: EIA 55381 says operating; stage the status the documents support.
+- **Low Moor, Northern Neck and Buchanan Generation.** Adds on the EIA record plus one document each where they are in scope and live.
 - **Out of scope:** Dominion's 2.6 GW in Grant County, West Virginia. Say so in the scope-wide notes; it belongs to a West Virginia batch.
 - **Capacity gaps** at Bear Garden and Remington 2.
 - **Ownership.** Tenaska Virginia, Doswell, Hopewell, Potomac Energy Center (Blackstone), Possum Point and any pending sales.
@@ -232,7 +230,7 @@ B. **Harvest.**
    - `irp_plans.py --state Virginia`.
    - `check_existing_links.py --state Virginia --batch batches/us-va`.
    - `access_audit.py batches/us-va --retry`.
-   - Stop here and report to Baird before the sweep, as in Wisconsin.
+   - No stop before the sweep (changed 2026-12-01; the unattended run rules are in `notes/autonomous_run_plan_2026-12-01.md`).
 C. **Briefs and sweep.**
    - `build_state_brief.py --state Virginia --mode update --scope all --batch batches/us-va --worklist work/worklist_us-va.csv --extra-tasks batches/us-va/extra_tasks.json --validation work/validation_us-virginia.json --ids work/ids_us-virginia.json --irp work/irp_us-virginia.json --captive work/captive_us-virginia.json --location work/location_us-va.json --existing-links batches/us-va/existing_links.json --harvest batches/us-va/harvest --data-centers`.
    - `build_sweep_args.py --batch batches/us-va`.
@@ -271,4 +269,6 @@ The backup fleet census reuses the DEQ harvest. Its own plan is written when thi
 
 ## Stage status
 
-- Stage A: not started. The start scripts and four access probes have run (2026-11-24); probe material is in `scopes/us-va/work/probe/`.
+- Stage A (2026-11-25): fresh pull and start scripts rerun on the October 2026 EIA file (validation 14 fixes, 1 open comment thread, 20 ID tasks, 7 location candidates). No Virginia row changed after the 2026-11-24 list, so Amalia's baseline is as above. `queues.json` (known patterns from the first run; 24 requests to answer), `extra_tasks.json`, `coverage.json` (36 sources, all proven by `access_check.py`), `irp_plans.json` and the SCC harvester with its test are written. The DEQ and local harvesters are being built.
+- Stage B (2026-11-30): permit, commission, queue, resource plan, existing link and data center steps ran 2026-11-25. The local harvest stopped on 2026-11-27 after 13 bodies and was rerun in full: 49 bodies, 4,274 records with findings in `batches/us-va/harvest/local_records.json`. Surry and Orange moved from AgendaCenter (frozen at May 2021) to CivicClerk (`surrycova`, `orangecova`). Still open before the sweep: Greensville, Warrenton and Strasburg list no documents (Strasburg's meeting pages do load through `fetch.py --render`, so the reader needs fixing; Warrenton's AgendaCenter answers), Chesapeake's Accela listing failed, Hanover's eTRAKiT read only the first page for Doswell and Chickahominy, and the EnerGov keyword search (module 2) returns HTTP 500 on all six portals. `access_audit.py --retry`: 57 give-ups, 36 now pass, 17 gone (no saved copy either), 4 other.
+- Fresh pull 2026-12-01 (108 Virginia unit rows, 34 tagged ALQ42026, up from 18). Amalia is working Virginia data centers herself: since 2026-11-24 she added Amazon IAD-120/121/122, Digital Carver Brickyard, Chirisa Richmond, Clean Arc VA-1, Iron Mountain Henrico, Iron Mountain Manassas and QTS Richmond V, edited Cloud HQ MCC, NRG Data Center 3 and 4, and set Pittsylvania to cancelled. Commonwealth Chesapeake, Vantage Ashburn I, the three Dominion placeholders, Gordonsville and Wise were also touched. All of these are baseline: the sweep cites around them and `dedup_check.py` runs on a pull taken at assembly time, so her adds are never staged twice. Re-pull before assembly and again before the page is built.

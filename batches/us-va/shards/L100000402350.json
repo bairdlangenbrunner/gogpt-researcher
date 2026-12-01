@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "plant_id": "L100000402350",
+  "plant_name": "Bear Garden power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:33:08-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402032",
+   "unit_name": "CC1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "559",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://prnewswire.com/news-releases/dominion-virginia-power-brings-bear-garden-power-station-into-service-122498073.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://prnewswire.com/news-releases/dominion-virginia-power-brings-bear-garden-power-station-into-service-122498073.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "EIA's nameplate for the combined cycle block is 559 MW. GEM shows 642.8 MW.\n\nCapacity:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 56807. Generator 1A is 145.0 MW, 1B is 152.0 MW and 1C is 262.0 MW. That sums to 559 MW nameplate. All three are Natural Gas Fired Combined Cycle, operating since May 2011.\n- A Dominion press release from 2011 at https://prnewswire.com/news-releases/dominion-virginia-power-brings-bear-garden-power-station-into-service-122498073.html says the station 'will generate about 580 megawatts'. That is close to 559 MW.\n- GEM's 642.8 MW is the winter capacity that an earlier researcher chose. Our rule is nameplate, so 559 MW is the nameplate figure. The 51 MW uprate in PJM project AH1-687 is planned for 2029 and is not built, so it does not change the capacity today.\n- The permit at https://www.deq.virginia.gov/home/showpublisheddocument/5863/639300753026170000 describes two dual fuel combustion turbines and one steam turbine, which agrees with three EIA generators."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5863/639300753026170000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5863/639300753026170000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The permit describes a grid power plant.\n\nBackup Power:\n- Open the Title V permit issued November 10, 2026 at https://www.deq.virginia.gov/home/showpublisheddocument/5863/639300753026170000, page 3, Facility Description. It says 'The Bear Garden Generation Station is an electric power generation facility.' It lists a 600 kW emergency diesel generator for the site itself only.\n- It does not use the words backup power. I rate this medium for that reason."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5863/639300753026170000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5863/639300753026170000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- EIA-860M October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 56807, status Operating for 1A, 1B and 1C.\n- DEQ renewed the Title V operating permit on November 10, 2026 at https://www.deq.virginia.gov/home/showpublisheddocument/5863/639300753026170000.\n- A Cumberland County planning commission visit on August 26, 2026 toured the plant as an operating site. I found no retirement or owner change.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2011,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives operating month 5 and year 2011 for all three generators."
+      }
+     ]
+    }
+   },
+   "not_found": [],
+   "notes": "Operating check done. The capacity difference is explained. The Number of Engines fields stay blank because the plant uses frame turbines."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402032",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Bear Garden capacity change from 642.8 MW to the 559 MW nameplate?",
+   "finding": "EIA lists 559 MW nameplate for the three generators. GEM's note says 642.8 MW is the winter capacity, chosen because it was the highest figure.",
+   "recommendation": "Change Capacity to 559 and keep the winter and summer figures in the notes. Add the 51 MW uprate only when PJM project AH1-687 is built in 2029.",
+   "note": "EIA at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 56807, rows 1A 145.0, 1B 152.0, 1C 262.0. The earlier note by the first researcher calls 559 MW the nameplate and 642.8 MW the winter capacity. Our rule uses nameplate. The PJM list at https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf gives AH1-687 as a 51 MW uprate for 2029.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "559"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 56807 rows."
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5863/639300753026170000",
+   "used_for": [
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "DEQ Title V permit 32004 renewed November 10, 2026."
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/dominion-virginia-power-brings-bear-garden-power-station-into-service-122498073.html",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "2011 Dominion release, about 580 MW."
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Lists AH1-687 Bear Garden uprate of 51 MW for 2029."
+  },
+  {
+   "url": "https://news.dominionenergy.com/news?item=71652",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "HTTP 404 with no Wayback copy. The PR Newswire copy of the same release replaced it."
+  },
+  {
+   "url": "https://www.dominionenergy.com/projects-and-facilities/natural-gas-facilities",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "The page redirects and then returns 404 on the new address. A search snippet gives 590 MW net, which I could not read on the page."
+  }
+ ]
+}

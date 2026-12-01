@@ -9,6 +9,8 @@ Settled by the request (Baird 2026-11-24):
 - The batch stages into Amalia's page (`amalia` in `review_app/artifacts.json`, https://claude.ai/artifact/7bnX9RMity3Yw5mdaojNaL). Add `batches/us-az/staging` to that page's dirs before the rebuild.
 - Mode is `update`, every plant, in the order `worklist.py` gives (31 priority-1 rows first, then the operating rest, then the 13 cancelled rows).
 
+Answered by Baird 2026-11-25 (these settle the list below): project calls, including the three new siting cases, Desert Sun and Saddleback and the APS placeholders, are the run's to make and go on the review page as staged suggestions under the usual rules, nothing waits for Baird; shared plans are read as often as the state needs; the order is Virginia, Wyoming, Utah, Arizona, Georgia, then North Carolina.
+
 For Baird to confirm before Stage C (the plan takes the default shown unless he says otherwise):
 
 - Nobody appears to be working Arizona now. No note carries "ALQ42026" and no row was edited in November 2026. Default: run it now. Dan O'Beirne edited Coolidge, Desert Sun and Marigold in August 2026 (notes tagged "DOB Aug'26"), so his values on those three are the starting point and change only on a document.

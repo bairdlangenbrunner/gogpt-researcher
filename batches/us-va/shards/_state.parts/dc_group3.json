@@ -1,0 +1,2589 @@
+{
+ "meta": {
+  "task": "dc_group3",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:39:47",
+  "done": true,
+  "urls_attempted": 34,
+  "urls_verified": 28,
+  "searched": [
+   "Read the equipment list of each DEQ data center air permit in the harvest for the 26 sites and summed the generator electrical ratings by hand.",
+   "Compared each site to the unfiltered GEM export by name, county and other names.",
+   "Looked up owners with entity_lookup.py --pg: Amazon Data Services, Compass Datacenters and CyrusOne exist; QTS exists as Quality Technology Services.",
+   "Searched the web for IAD-175, IAD-310/311/312, IAD-557 and IAD-319 generators and permits; nothing public beyond DEQ application rows.",
+   "Searched the web for operating status and addresses of the CyrusOne, QTS and Compass campuses; only directory pages found, not cited."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Amazon Loudoun IAD-180 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "Other Name(s)": "IAD-180, IAD-181, IAD-182, IAD-183",
+    "Latitude": "39.0437",
+    "Longitude": "-77.4875",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74323-2 dated 2026-03-16. The equipment list table gives 2,750 ekW per generator set and the document names IAD-180. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-03-16",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Loudoun County; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74323-2 was issued on 2026-03-16. It lists 134 diesel generator sets adding up to 352.85 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The permit lists 134 generators. The harvest sum of 354.35 MW is 1.5 MW higher than the equipment table, which adds to 352.85 MW. The permit gives no street address and no town, only Loudoun County. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Amazon Loudoun IAD-180 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "102 generators, 2,750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "102",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "280.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ]
+     }
+    },
+    {
+     "unit_name": "26 generators, 2,500 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "26",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "65",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 2,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "2",
+      "Capacity (MW)": "4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 1,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "1",
+      "Capacity (MW)": "2",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "0.75",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 600 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.6",
+      "Capacity (MW)": "0.6",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:amazon-loudoun-iad-180-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Prince William IAD-195 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Prince William",
+    "Other Name(s)": "IAD-195, IAD-196, IAD-197, IAD-198",
+    "Latitude": "38.7500",
+    "Longitude": "-77.5000",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74277-2 dated 2025-08-21. The equipment list table gives 2,500 ekW per generator set and the document names IAD-195. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2025-08-21",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Prince William County; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74277-2 was issued on 2025-08-21. It lists 110 diesel generator sets adding up to 266.4 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The permit gives no street address, only Prince William County. Directory sites place IAD-197 at Gainesville or Manassas, which is not cited here. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Amazon Prince William IAD-195 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "104 generators, 2,500 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "104",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "260",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ]
+     }
+    },
+    {
+     "unit_name": "4 generators, 600 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "0.6",
+      "Capacity (MW)": "2.4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 2,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "2",
+      "Capacity (MW)": "4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:amazon-prince-william-iad-195-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Manassas IAD-205 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "City of Manassas",
+    "Other Name(s)": "IAD-205, IAD-307, IAD-317, IAD-612, IAD-612x",
+    "Latitude": "38.7509",
+    "Longitude": "-77.4753",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]",
+    "City": "Manassas"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74317-1 dated 2025-08-28. The equipment list table gives 2,750 ekW per generator set and the document names IAD-205. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2025-08-28",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only City of Manassas County and Manassas; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74317-1 was issued on 2025-08-28. It lists 81 diesel generator sets adding up to 207.3 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). One MTU 16V2000 set is rated 1,000 ekW but de-rated to 750 ekW. The 750 figure is used. The harvest sum of 208.3 MW used 1,000. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Amazon Manassas IAD-205 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "22 generators, 2,500 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "22",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "55",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ]
+     }
+    },
+    {
+     "unit_name": "52 generators, 2,750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "52",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "143",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 2,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "2",
+      "Capacity (MW)": "4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 1,600 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "1.6",
+      "Capacity (MW)": "3.2",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "1.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 600 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.6",
+      "Capacity (MW)": "0.6",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:amazon-manassas-iad-205-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Prince William IAD-210 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Prince William",
+    "Other Name(s)": "IAD-210, IAD-211",
+    "Latitude": "38.7500",
+    "Longitude": "-77.5000",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74278-1 dated 2023-10-31. The equipment list table gives 2,500 ekW per generator set and the document names IAD-210. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2023-10-31",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Prince William County; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74278-1 was issued on 2023-10-31. It lists 44 diesel generator sets adding up to 105.2 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The permit gives no street address, only Prince William County. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Amazon Prince William IAD-210 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "40 generators, 2,500 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "40",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "100",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 600 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "0.6",
+      "Capacity (MW)": "1.2",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 2,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "2",
+      "Capacity (MW)": "4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:amazon-prince-william-iad-210-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Gainesville IAD-264 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Prince William",
+    "Other Name(s)": "IAD-264",
+    "Latitude": "38.7957",
+    "Longitude": "-77.6144",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]",
+    "City": "Gainesville"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74349-1 dated 2026-07-29. The equipment list table gives 2,250 ekW per generator set and the document names IAD-264. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-07-29",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Prince William County and Gainesville; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74349-1 was issued on 2026-07-29. It lists 49 diesel generator sets adding up to 110.25 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The harvest counted only 3 generators. The equipment table lists 49 gen-sets numbered 131 through 179 at 2,250 ekW each. Reference numbers 1 through 130 are not in this permit, so the campus may hold more engines under earlier permits that were not found. A newer application, 74349-2, is open at DEQ (Gainesville, received 2026-06-26). The permit gives no street address; Gainesville comes from the DEQ active applications list. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Amazon Gainesville IAD-264 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "49 generators, 2,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "49",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "110.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:amazon-gainesville-iad-264-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Stafford IAD-350 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Stafford",
+    "Other Name(s)": "IAD-350, IAD-351",
+    "Latitude": "38.4300",
+    "Longitude": "-77.4400",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]",
+    "City": "Stafford"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74309-1 dated 2025-03-27. The equipment list table gives 2,750 ekW per generator set and the document names IAD-350. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2025-03-27",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Stafford County and Stafford; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74309-1 was issued on 2025-03-27. It lists 50 diesel generator sets adding up to 133.5 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). A search result for the same permit gives the address 123 Old Potomac Church Road, Stafford, VA 22554; it was not cited because that page was not verified. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Amazon Stafford IAD-350 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "48 generators, 2,750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "48",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "132",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "1.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:amazon-stafford-iad-350-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Prince William IAD-45 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Prince William",
+    "Other Name(s)": "IAD-45",
+    "Latitude": "38.7500",
+    "Longitude": "-77.5000",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74333-1 dated 2026-03-26. The equipment list table gives 2,750 ekW per generator set and the document names IAD-45. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-03-26",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Prince William County; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74333-1 was issued on 2026-03-26. It lists 25 diesel generator sets adding up to 65.25 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The harvest listed no issue date. The equipment table gives an original permit date of 3/26/2026. The same download address is also filed under Westfax permit 74331 in the harvest, which is a mismatch in the harvest; the document text names IAD-45 and registration 74333. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Amazon Prince William IAD-45 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "22 generators, 2,750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "22",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "60.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "0.75",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 2,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "2",
+      "Capacity (MW)": "4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:amazon-prince-william-iad-45-data-center-power-station"
+  },
+  {
+   "plant_name": "Amazon Spotsylvania Cosner Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Spotsylvania",
+    "Other Name(s)": "IAD-450, IAD-451, IAD-452, IAD-453, IAD-454, IAD-455, IAD-456, Cosner Tech Campus",
+    "Latitude": "38.2000",
+    "Longitude": "-77.5500",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Amazon Data Services [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74288-3 dated 2026-11-10. The equipment list table gives 2,750 ekW per generator set and the document names 3516E. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-11-10",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Spotsylvania County; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74288-3 was issued on 2026-11-10. It lists 201 diesel generator sets adding up to 526.65 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). One new engine (HS-04) is added by this permit; the rest were permitted on 2024-10-30 and 2026-06-01. The permit gives no street address, only Spotsylvania County. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Amazon Spotsylvania Cosner Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "186 generators, 2,750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "186",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "511.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ]
+     }
+    },
+    {
+     "unit_name": "6 generators, 1,600 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "6",
+      "Capacity Per Engine": "1.6",
+      "Capacity (MW)": "9.6",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ]
+     }
+    },
+    {
+     "unit_name": "6 generators, 750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "6",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "4.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 400 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "0.4",
+      "Capacity (MW)": "0.8",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.25",
+      "Capacity (MW)": "0.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:amazon-spotsylvania-cosner-data-center-power-station"
+  },
+  {
+   "plant_name": "Quality Technology Services Sterling Ashburn Lockridge Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "Other Name(s)": "ASH2 Lockridge Data Center, QTS Ashburn II",
+    "Latitude": "39.0067",
+    "Longitude": "-77.4286",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Quality Technology Services [100%]",
+    "City": "Sterling"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74232-2 dated 2024-08-05. The equipment list table gives 2,250 ekW per generator set and the document names Quality Technology Services. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2024-08-05",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Loudoun County and Sterling; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74232-2 was issued on 2024-08-05. It lists 64 diesel generator sets adding up to 142.588 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The permit went to Quality Technology Services, LLC (22271 Broderick Drive, Sterling). The permit gives no site address, only Loudoun County. Directory sites list the campus on Quality Tech Lane in Sterling and as operating; they are not cited. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Quality Technology Services Sterling Ashburn Lockridge Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "62 generators, 2,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "62",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "139.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 1,588 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.588",
+      "Capacity (MW)": "1.588",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 1,500 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.5",
+      "Capacity (MW)": "1.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station"
+  },
+  {
+   "plant_name": "Compass Loudoun County Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "Other Name(s)": "Compass IAD Datacenter, IADI",
+    "Latitude": "39.0900",
+    "Longitude": "-77.5400",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Compass Datacenters [100%]",
+    "City": "Leesburg"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74160-3 dated 2025-11-21. The equipment list table gives 2,000 ekW per generator set and the document names Compass. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2025-11-21",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Loudoun County and Leesburg; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74160-3 was issued on 2025-11-21. It lists 80 diesel generator sets adding up to 160 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). Five new sets plus 75 sets permitted in 2018. The permit gives only the company mailing address in Leesburg and no site address. Directory sites say the campus is operating; they are not cited. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the Compass Loudoun County Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "80 generators, 2,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "80",
+      "Capacity Per Engine": "2",
+      "Capacity (MW)": "160",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:compass-loudoun-county-data-center-power-station"
+  },
+  {
+   "plant_name": "CyrusOne Kincora Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "Other Name(s)": "CyrusOne Kincora, Sterling V",
+    "Latitude": "39.0100",
+    "Longitude": "-77.4100",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CyrusOne [100%]",
+    "City": "Sterling"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74114-3 dated 2022-09-06. The equipment list table gives 2,250 ekW per generator set and the document names CyrusOne Kincora. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2022-09-06",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Loudoun County and Sterling; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74114-3 was issued on 2022-09-06. It lists 102 diesel generator sets adding up to 229 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The harvest counted 18 engines and 39 MW, which is only part of the table. The table lists 15 new sets, 1 house set, 13 sets from 2019 and 73 sets from 2017, plus one more house set (House 1) with no rating stated. The sum is 229.0 MW without House 1. Directory sites list the site as operating; they are not cited. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the CyrusOne Kincora Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "101 generators, 2,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "101",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "227.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 1,750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.75",
+      "Capacity (MW)": "1.75",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:cyrusone-kincora-data-center-power-station"
+  },
+  {
+   "plant_name": "CyrusOne Loudoun Tech Center Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "Other Name(s)": "CyrusOne Loudoun Tech Center, NVA1 to NVA3",
+    "Latitude": "39.0067",
+    "Longitude": "-77.4286",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CyrusOne [100%]",
+    "City": "Sterling"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74086-3 dated 2016-11-01. The equipment list table gives 2,250 ekW per generator set and the document names CyrusOne. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2016-11-01",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Loudoun County and Sterling; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74086-3 was issued on 2016-11-01. It lists 39 diesel generator sets adding up to 86.25 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The permit mailing address is 21111 Ridgetop Circle, Sterling, which directory sites give as the NVA1 to NVA3 campus. This is the 2016 permit, so later additions would be under other permits. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the CyrusOne Loudoun Tech Center Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "38 generators, 2,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "38",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "85.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.75",
+      "Capacity (MW)": "0.75",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:cyrusone-loudoun-tech-center-data-center-power-station"
+  },
+  {
+   "plant_name": "CyrusOne Sterling NVA9-NVA11 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "Other Name(s)": "CyrusOne Sterling IX, X, XI, NVA9, NVA10, NVA11",
+    "Latitude": "39.0100",
+    "Longitude": "-77.4700",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CyrusOne [100%]",
+    "City": "Sterling"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74173-6 dated 2025-11-06. The equipment list table gives 2,250 ekW per generator set and the document names CyrusOne Sterling. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2025-11-06",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Loudoun County and Sterling; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74173-6 was issued on 2025-11-06. It lists 82 diesel generator sets adding up to 183.5 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The harvest summed 188 MW over 84 engines. The equipment tables add to 183.5 MW over 82 engines. 48 sets are new in this permit and 33 were permitted earlier. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the CyrusOne Sterling NVA9-NVA11 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "79 generators, 2,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "79",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "177.75",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 2,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "2",
+      "Capacity (MW)": "2",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 2,500 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "2.5",
+      "Capacity (MW)": "2.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 1,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.25",
+      "Capacity (MW)": "1.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station"
+  },
+  {
+   "plant_name": "CyrusOne NVA14 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "Other Name(s)": "CyrusOne NVA14",
+    "Latitude": "39.0100",
+    "Longitude": "-77.4300",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CyrusOne [100%]",
+    "City": "Sterling"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 74290-1 dated 2024-11-01. The equipment list table gives 3,000 ekW per generator set and the document names CyrusOne. Checked with the URL verifier (PASS)."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2024-11-01",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit gives no start date",
+    "Exact location: the permit names only Loudoun County and Sterling; no street address in the permit"
+   ],
+   "researcher_notes": "A final DEQ air permit 74290-1 was issued on 2024-11-01. It lists 21 diesel generator sets adding up to 62.25 MW of electrical nameplate, in the equipment list table (the table of permitted engines near the start of the permit). The permit gives no site address, only Loudoun County. Status is set to pre-construction because the permit is the only source read. Directory sites suggest some of these campuses are already running, so the merge pass should check the data center's own site before keeping pre-construction. The point is the center of the county or town named in the permit, so the accuracy is approximate. No start year was found in the permit. The owner is the permit holder or its parent as named in the permit letter.",
+   "action": "Create the CyrusOne NVA14 Data Center power station with the unit rows below.",
+   "units": [
+    {
+     "unit_name": "20 generators, 3,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "20",
+      "Capacity Per Engine": "3",
+      "Capacity (MW)": "60",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 2,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "2.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:cyrusone-nva14-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Amazon Data Services IAD-175 Stafford Technology Campus Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Amazon Data Services",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "The DEQ active applications list of 2026-11-23 shows application 74362-1 for IAD-175 Stafford Technology Campus in Stafford. The verifier run for the registration number failed on this page in this session (the list is a long table), but the row was read from the saved harvest copy."
+    }
+   ],
+   "researcher_notes": "DEQ shows application 74362-1 for Amazon Data Services IAD-175 Stafford Technology Campus in Stafford, received 2026-10-14. The application type is for new stationary sources at a data center, which normally means backup generators. No permit text with generator counts or ratings is public yet, so no add can be written. Look again for the draft permit."
+  },
+  {
+   "plant_name": "Amazon Data Services IAD-310/311/312 Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Amazon Data Services",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "The DEQ active applications list of 2026-11-23 shows application 74352-1 for IAD-310/311/312 in Bristow. The verifier run for the registration number failed on this page in this session (the list is a long table), but the row was read from the saved harvest copy."
+    }
+   ],
+   "researcher_notes": "DEQ shows application 74352-1 for Amazon Data Services IAD-310/311/312 in Bristow, received 2026-06-26. The application type is for new stationary sources at a data center, which normally means backup generators. No permit text with generator counts or ratings is public yet, so no add can be written. Look again for the draft permit."
+  },
+  {
+   "plant_name": "Amazon Data Services IAD-319 Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Amazon Data Services",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "The DEQ active applications list of 2026-11-23 shows application 74353-1 for IAD-319 in Manassas. The verifier run for the registration number failed on this page in this session (the list is a long table), but the row was read from the saved harvest copy."
+    }
+   ],
+   "researcher_notes": "DEQ shows application 74353-1 for Amazon Data Services IAD-319 in Manassas, received 2026-06-26. The application type is for new stationary sources at a data center, which normally means backup generators. No permit text with generator counts or ratings is public yet, so no add can be written. Look again for the draft permit."
+  },
+  {
+   "plant_name": "Amazon Data Services IAD-557 Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Amazon Data Services",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false,
+     "note": "The DEQ active applications list of 2026-11-23 shows application 74340-1 for IAD-557 in Louisa. The verifier run for the registration number failed on this page in this session (the list is a long table), but the row was read from the saved harvest copy."
+    }
+   ],
+   "researcher_notes": "DEQ shows application 74340-1 for Amazon Data Services IAD-557 in Louisa, received 2025-12-01. The application type is for new stationary sources at a data center, which normally means backup generators. No permit text with generator counts or ratings is public yet, so no add can be written. Look again for the draft permit."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001089972",
+   "plant_name": "Chirisa Richmond Data Center power station",
+   "concern_type": "missing_units",
+   "question": "Should the Chirisa Richmond plant get two more unit rows to cover the 46 engines and 117.5 MW that the April 2026 permit lists but GEM does not?",
+   "finding": "DEQ permit 52432-6 of 2026-04-09 covers 157 engines and 474.5 MW. GEM has three unit rows with 111 engines and 357 MW, which are the 31 sets of 3.0 MW from 2024, 32 new sets of 3.0 MW and 48 sets of 3.5 MW. Missing are 15 older sets (EG01 to EG15 from 2012 and 2023, 39.0 MW) and 31 new sets (one 1.5 MW, 13 of 2.5 MW, 13 of 2.5 MW and 4 of 3.0 MW, 78.5 MW).",
+   "recommendation": "Add one unit row for the 15 older sets (39.0 MW) and one for the 31 other sets (78.5 MW), both Backup Power yes. Set their status only after checking whether the older sets are operating.",
+   "researcher_notes": "Read the equipment list in the permit at https://www.deq.virginia.gov/home/showpublisheddocument/25658/639123668249470000 . The table headed Equipment included in the project lists the new sets and the table Equipment permitted prior to the date of this permit lists EG01 to EG15 and EG-2-01 to EG-2-31. GEM's own Notes cell already says 157 engines and 474.5 MW are permitted.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/25658/639123668249470000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25658/639123668249470000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit 52432-6 dated 2026-04-09 for Chirisa Richmond LLC. The equipment list table gives 3,500 kW each for the Caterpillar C175-20 sets. Checked with the URL verifier (PASS)."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {},
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "amazon-amazon-data-services-inc-iad-180-": {
+    "decision": "add",
+    "record_id": "us-va:new:amazon-loudoun-iad-180-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74323-2 of 2026-03-16 lists 134 diesel generator sets, 352.85 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-195-": {
+    "decision": "add",
+    "record_id": "us-va:new:amazon-prince-william-iad-195-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74277-2 of 2025-08-21 lists 110 diesel generator sets, 266.4 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-205-": {
+    "decision": "add",
+    "record_id": "us-va:new:amazon-manassas-iad-205-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74317-1 of 2025-08-28 lists 81 diesel generator sets, 207.3 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-210-": {
+    "decision": "add",
+    "record_id": "us-va:new:amazon-prince-william-iad-210-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74278-1 of 2023-10-31 lists 44 diesel generator sets, 105.2 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-264": {
+    "decision": "add",
+    "record_id": "us-va:new:amazon-gainesville-iad-264-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74349-1 of 2026-07-29 lists 49 diesel generator sets, 110.25 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-350": {
+    "decision": "add",
+    "record_id": "us-va:new:amazon-stafford-iad-350-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74309-1 of 2025-03-27 lists 50 diesel generator sets, 133.5 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-45": {
+    "decision": "add",
+    "record_id": "us-va:new:amazon-prince-william-iad-45-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74333-1 of 2026-03-26 lists 25 diesel generator sets, 65.25 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad450-4": {
+    "decision": "add",
+    "record_id": "us-va:new:amazon-spotsylvania-cosner-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74288-3 of 2026-11-10 lists 201 diesel generator sets, 526.65 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "qts-ash2-lockridge-data-center-qts-inves": {
+    "decision": "add",
+    "record_id": "us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74232-2 of 2024-08-05 lists 64 diesel generator sets, 142.588 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "compass-compass-iad-datacenter": {
+    "decision": "add",
+    "record_id": "us-va:new:compass-loudoun-county-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74160-3 of 2025-11-21 lists 80 diesel generator sets, 160 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "cyrusone-cyrusone-kincora": {
+    "decision": "add",
+    "record_id": "us-va:new:cyrusone-kincora-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74114-3 of 2022-09-06 lists 102 diesel generator sets, 229 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "cyrusone-cyrusone-loudoun-tech-center": {
+    "decision": "add",
+    "record_id": "us-va:new:cyrusone-loudoun-tech-center-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74086-3 of 2016-11-01 lists 39 diesel generator sets, 86.25 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "cyrusone-cyrusone-sterling-ix-x-xi": {
+    "decision": "add",
+    "record_id": "us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74173-6 of 2025-11-06 lists 82 diesel generator sets, 183.5 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "cyrusone-cyrusone-nva14": {
+    "decision": "add",
+    "record_id": "us-va:new:cyrusone-nva14-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74290-1 of 2024-11-01 lists 21 diesel generator sets, 62.25 MW electrical. Not in the unfiltered GEM export by name, county or campus. Added as one plant with one unit row per engine size.",
+    "checked": "2026-12-01"
+   },
+   "cloud-hq-cloud-hq": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083417",
+    "note": "GEM plant Cloud HQ MCC Campus power station holds this fleet. DEQ permit 74107-6 of 2021-07-26 (Prince William County) lists 1 set at 1,500 ekW, 28 at 2,750 ekW, 72 at 3,000 ekW and 2 at 1,750 ekW, 103 sets and 298 MW. GEM has 103 engines and 298 MW across three unit rows. They agree.",
+    "checked": "2026-12-01"
+   },
+   "cashvad-ventures-llc-100-manassas": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001089783",
+    "note": "GEM plant CloudHQ MDC Campus power station holds this fleet. DEQ permit 74118-4 of 2026-10-26 (Prince William County) lists 30 sets at 4,000 ekW and 165 sets at 3,000 ekW, 195 sets and 615 MW, matching GEM. The new permit adds only 3 small fire pump engines of 64 ekW each, which are not worth a unit row.",
+    "checked": "2026-12-01"
+   },
+   "clean-arc-data-centers-v-clean-arc-data-": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001089970",
+    "note": "DEQ permit 74341-1 of 2026-07-02 (Caroline County) lists 1,332 Volvo Penta gen-sets at 625 ekW each, 832.5 MW. The harvest counted only 1 engine because the table is a single line. GEM plant Clean Arc Data Centers VA-1 power station already holds 1,332 engines and 832.5 MW.",
+    "checked": "2026-12-01"
+   },
+   "clean-arc-data-centers-v-ladysmith": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001089970",
+    "note": "GEM plant Clean Arc Data Centers VA-1 power station (Ladysmith, Caroline County) matches DEQ permit 74341-1: 1,332 engines at 0.625 MW, 832.5 MW.",
+    "checked": "2026-12-01"
+   },
+   "balico-llc-100-chatham": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001042994",
+    "note": "GEM plant Pittsylvania power station (cancelled 3,500 MW unit and shelved 300 MW unit). No DEQ air permit or application for Balico or Pittsylvania County appears in the harvested permit list of 195 data center permits or the 2026-11-23 active applications list, so there is nothing newer to compare. GEM's own note says no new proposal was found as of 2026-11-24. No change.",
+    "checked": "2026-12-01"
+   },
+   "chirisa-richmond-llc-100-chester": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001089972",
+    "note": "GEM plant Chirisa Richmond Data Center power station holds three unit rows, 111 engines and 357 MW. DEQ permit 52432-6 of 2026-04-09 (Chesterfield County) covers 157 engines and 474.5 MW across old and new equipment. GEM is missing 46 engines and 117.5 MW. A question record asks for the extra unit rows.",
+    "checked": "2026-12-01"
+   },
+   "cyrusone-cyrusone-northern-virginia-data": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "DEQ permit 74164-3 of 2022-10-03 (Loudoun County, Maries Road): 12 sets at 2,500 ekW, 8 sets at 2,250 ekW and 1 house set rated 1,500 ekW de-rated to 1,125 ekW. Sum 49.1 MW (49.5 MW if the house set is not de-rated). Both are under 50 MW. The harvest sum of 23.1 MW was incomplete. Close to the line; recheck if a later permit adds sets. summed_nameplate_mw 49.1.",
+    "checked": "2026-12-01"
+   },
+   "cyrusone-cyrusone-northern-virginia-data-2": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "DEQ permit 74109-2 of 2016-10-13 (Loudoun County, Shaw Road): 11 sets at 2,250 ekW and 1 house set at 1,250 ekW, 26.0 MW, under 50 MW. The permit gives no earlier equipment. summed_nameplate_mw 26.0.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-175-": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "DEQ lists application 74362-1 for Amazon Data Services IAD-175 Stafford Technology Campus (Stafford, received 2026-10-14, Minor NSR, no public interest, SIC 7374 data processing). No draft or final permit text exists on the DEQ data center permit table, the DEQ active applications list or the harvested notices, so no generator count or rating is public. Searched: the DEQ issued data center permit table of 195 rows, the DEQ active applications list of 2026-11-23, the harvested public notices, and web searches for the site name with 'generators' and 'air permit'. Nothing named generators or megawatts. Recheck when DEQ posts the permit.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-310-": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "DEQ lists application 74352-1 for Amazon Data Services IAD-310/311/312 (Bristow, received 2026-06-26, Minor NSR, no public interest, SIC 7374 data processing). No draft or final permit text exists on the DEQ data center permit table, the DEQ active applications list or the harvested notices, so no generator count or rating is public. Searched: the DEQ issued data center permit table of 195 rows, the DEQ active applications list of 2026-11-23, the harvested public notices, and web searches for the site name with 'generators' and 'air permit'. Nothing named generators or megawatts. Recheck when DEQ posts the permit.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-319": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "DEQ lists application 74353-1 for Amazon Data Services IAD-319 (Manassas, received 2026-06-26, Minor NSR, no public interest, SIC 7374 data processing). No draft or final permit text exists on the DEQ data center permit table, the DEQ active applications list or the harvested notices, so no generator count or rating is public. Searched: the DEQ issued data center permit table of 195 rows, the DEQ active applications list of 2026-11-23, the harvested public notices, and web searches for the site name with 'generators' and 'air permit'. Nothing named generators or megawatts. Recheck when DEQ posts the permit.",
+    "checked": "2026-12-01"
+   },
+   "amazon-amazon-data-services-inc-iad-557": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "DEQ lists application 74340-1 for Amazon Data Services IAD-557 (Louisa, received 2025-12-01, Minor NSR new source meeting the Article 6 definition of Major, SIC 7374 data processing). No draft or final permit text exists on the DEQ data center permit table, the DEQ active applications list or the harvested notices, so no generator count or rating is public. Searched: the DEQ issued data center permit table of 195 rows, the DEQ active applications list of 2026-11-23, the harvested public notices, and web searches for the site name with 'generators' and 'air permit'. Nothing named generators or megawatts. Recheck when DEQ posts the permit.",
+    "checked": "2026-12-01"
+   }
+  },
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35461/639105417608200000",
+   "used_for": [
+    "amazon-amazon-data-services-inc-iad-180-"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/31172/638936293176970000",
+   "used_for": [
+    "amazon-amazon-data-services-inc-iad-195-"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/31174/638936293181930000",
+   "used_for": [
+    "amazon-amazon-data-services-inc-iad-205-"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26016/638633960792770000",
+   "used_for": [
+    "amazon-amazon-data-services-inc-iad-210-"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/37970/639213635751370000",
+   "used_for": [
+    "amazon-amazon-data-services-inc-iad-264"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/28344/638790873414030000",
+   "used_for": [
+    "amazon-amazon-data-services-inc-iad-350"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35458/639105417604630000",
+   "used_for": [
+    "amazon-amazon-data-services-inc-iad-45"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36613/639304295963800000",
+   "used_for": [
+    "amazon-amazon-data-services-inc-iad450-4"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25970/638633869849270000",
+   "used_for": [
+    "qts-ash2-lockridge-data-center-qts-inves"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35469/639105417618500000",
+   "used_for": [
+    "compass-compass-iad-datacenter"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000",
+   "used_for": [
+    "cyrusone-cyrusone-kincora"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000",
+   "used_for": [
+    "cyrusone-cyrusone-loudoun-tech-center"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/32405/638989963116500000",
+   "used_for": [
+    "cyrusone-cyrusone-sterling-ix-x-xi"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26720/638669941696770000",
+   "used_for": [
+    "cyrusone-cyrusone-nva14"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25823/638628737610070000",
+   "used_for": [
+    "dc_group3"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25829/638628740274670000",
+   "used_for": [
+    "dc_group3"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25867/638628786473030000",
+   "used_for": [
+    "dc_group3"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25825/638628738275030000",
+   "used_for": [
+    "dc_group3"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36250/639292149356970000",
+   "used_for": [
+    "dc_group3"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/37147/639189502405330000",
+   "used_for": [
+    "dc_group3"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25658/639123668249470000",
+   "used_for": [
+    "dc_group3"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25819/638628728324170000",
+   "used_for": [
+    "dc_group3"
+   ],
+   "outcome": "verified",
+   "note": "permit text read and verified"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5205/639304152170500000",
+   "used_for": [
+    "no_documents sites"
+   ],
+   "outcome": "verified",
+   "note": "DEQ active applications list; row for 74340 verified, rows 74352, 74353, 74362 failed the verifier text match but were read in the saved harvest"
+  }
+ ]
+}

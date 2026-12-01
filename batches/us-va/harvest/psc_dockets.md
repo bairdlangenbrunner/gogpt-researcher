@@ -1,0 +1,3031 @@
+# State Corporation Commission of Virginia dockets on generation (2026-11-25)
+
+PUR cases from 2021 on. A document's www.scc.virginia.gov/docketsearch/DOCS address is a stable public link and can be cited. Copies of documents read are in scopes/us-va/work/psc/ and are not committed.
+
+## Sources
+
+- SCC case list (Breeze OData): 1362 PUR cases from 2021 (https://www.scc.virginia.gov/DocketSearchAPI/breeze/CASES_ESTABDATE/GetCasesEstDate)
+- SCC case details and documents: up to 12 filings read per key case (https://www.scc.virginia.gov/DocketSearchAPI/breeze/CaseDetails/GetDocuments)
+- SCC full-text search: 48 plant and lead names searched; hits are leads, not proof (https://www.scc.virginia.gov/DocketSearch/Home/FilterPdfSearch)
+
+## Matched to GEM plants
+
+### Bear Garden power station (L100000402350)
+
+- **PUR-2021-00113**, VIRGINIA ELECTRIC AND POWER CO: Application of Virginia Electric and Power Company for Revision of a Rate Adjustment Clause: Rider R, Bear Garden Generating Station, for the Rate Years commencing April 1, 2022 and April 1, 2023
+  - Closed; opened 2021-06-09; 46 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142119
+  - Leads named: Bear Garden
+  - Technology: combined-cycle | combined cycle
+  - Megawatts: DESIGN FOR GS-3 RIDER R PRICING TOTAL GS-3 REVENUE REQUIREMENT $5,694,798 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,361,411 = GS-3 KW RATE $0,280 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,283 PER ON-PEAK KW k-3 © (5 Rider R Rate Design Workpapers Rate Year 2 (Effective April 1, 2023) VIRGINIA ELECTRIC AND POWER COMPANY RIDER R FORECAST KWH SALES AND CUSTOMERS BY REVENUE CLASS INCLUDES MICRON REVENUE CLASS=A. | DESIGN FOR GS-3 RIDER R PRICING :Enca======:s===i=s=s===s=== TOTAL GS-3 REVENUE REQUIREMENT $5,263,445 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,236,237 = GS-3 KW RATE $0,248 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,250 PER ON-PEAK KW
+  - Equipment: I WitnesstefaR SchedulS$6B Statenrf^it 1 I14 I Page 1 I I FOR REVISION OF RATE ADJUSTMENT CLAUSE: | CM S? o o CM ?i w aS o o c‘ as _ CM CXI CO ~ _ a? _se O o ~ O O O CM -J £ O) CXI X ■O 0) xr 6 •’f c> d d d d d d xr o o b- I 0) O E ° LU I i I 2 c o CD O CD o’ O O CO’ CM ID D) CO CD O r-' 8 3 o O o 5 ° CD 3 I U E Ct OT O CM to io ._ O Sac ^1 ge I O- £ S? £ £ O « - c CO CM CO CM CD xT s CD tD CD XT CO CO CD CO ID CD O CM CM o CO ID g 0. | CD ceect u u Cu 2 .e ST S* §T •SH E 2 is S> - 1 ©So 5 ijp — = 3“ § 5 £ tt a ex ore® 1 8 § a: ® <-> •o o> ® D Ct ra ? 32 SI 5 | •* re it ± gE 5 1 rs I o E 3 E£|E ■E 2 -= SS| > 0 § I 8 K 8 xi s ■S I -6 1 -6 s 2 1 .= “5 3 ” II 2 <2 O) D 1 re 2 § <£ © © © 8S £ il 8 O < u.
+  - In service: These expenses associated with commercial operation 7 of the Station reflect a 9.0% decrease in actual expenses relative to the projected 8 expenses presented for this period in the 2020 Annual Update. | The Bear Garden plant in service and construction work in progress balance 12 was $635.13 million as of December 31, 2019, and capital expenditures during 2020 13 totaled $709.7 thousand.12 14 Staff did not discover any material discrepancies in this year's audit.
+  - Location: My testimony supports the Company’s 2021 Biennial Update to the Rider R rate 13 adjustment clause (“RAC”) for the Bear Garden Generating Station, a natural gas and oil- 14 fired combined cycle electric generation facility and associated transmission 15 interconnection facilities located in Buckingham County, Virginia (collectively, “Bear 16 Garden” or the “Project”). | PUR-2021-00113 Rider R - Bear Garden Generating Station Appendix D Rider R History Rider R is designed to recover costs associated with the Bear Garden Generating Station ("Bear Garden") a 580 megawatt (nominal) natural gas- and oil-fired combined-cycle electric generating facility and associated transmission interconnection facilities in Buckingham County, Virginia.
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51w%4001%21.PDF
+  - read: Virginia Electric and Power Company - Rider R - Bear Garden Generating Station tariff sheet for Rate (application, 2022-03-15): https://www.scc.virginia.gov/docketsearch/DOCS/6rfy01%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging receipt of Company's revised tariff sheet (application, 2023-05-31): https://www.scc.virginia.gov/docketsearch/DOCS/7sk%4001%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application consisting of 14 Pages, Filing Exhibit (application, 2022-01-27): https://www.scc.virginia.gov/docketsearch/DOCS/6g_s01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application consisting of 14 Pages, Filing Exhibit (application, 2022-01-27): https://www.scc.virginia.gov/docketsearch/DOCS/6g_t01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 3/11/22. (order, 2022-03-11): https://www.scc.virginia.gov/docketsearch/DOCS/6r1201%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Letter enclosing Table of Conte (application, 2023-05-30): https://www.scc.virginia.gov/docketsearch/DOCS/7sj901%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging receipt of Company's Table of Contents an (application, 2023-05-31): https://www.scc.virginia.gov/docketsearch/DOCS/7skb01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3C - Confidential Application consisting of 14 Pages,  (application, 2022-01-27): https://www.scc.virginia.gov/docketsearch/DOCS/6g_%2501%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Appli. for revision of rate adjustment clause: Rider R, B (testimony, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51wb01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 1 of 3 - Tabl (testimony, 2021-12-15): https://www.scc.virginia.gov/docketsearch/DOCS/67bv01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 2 of 3 - Test (testimony, 2021-12-15): https://www.scc.virginia.gov/docketsearch/DOCS/67bw01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Brunswick County power station (L100000402351)
+
+- **PUR-2021-00239**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider BW, Brunswick County Power Station, for the Rate Years Commencing September 1, 2022 and September 1, 2023
+  - Closed; opened 2021-10-05; 43 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142459
+  - Technology: combined-cycle | natural gas-fired
+  - Megawatts: TOTAL GS-3 REVENUE REQUIREMENT $13,934,103 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,732,521 = GS-3 KW RATE $0,672 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,681 PER ON-PEAK KW Rider BW Rate Design Workpapers 2023 Rate Year (Effective September 1, 2023) K3 VIRGINIA ELECTRIC AND POWER COMPANY RIDER BW FORECAST KIVH SALES AND CUSTOMERS BY REVENUE CLASS INCLUDES MICRON REVENUE CLASS=A. | DESIGN FOR GS-3 RIDER BW PRICING TOTAL GS-3 REVENUE REQUIREMENT $11,552,065 DIVIDED BY TOTAL GS-3 KW DEMANDS 21 ,488,683 = GS-3 KW RATE $0,538 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,538 PER ON-PEAK KW
+  - In service: The plant in service and 7 construction work in progress balances were $1,196.05 million, as of December 31, 2020, 8 and capital expenditures during 2020 totaled $17.41 million.
+  - Location: The purpose of my testimony is to discuss and sponsor the updated rate adjustment clause 8 (“RAC”), Rider BW, to recover the costs associated with the Brunswick County Power 9 Station located in Brunswick County, Virginia. | PUE-2012-00128,1 is designed to recover costs related to the Brunswick County Power Station, a natural gas-fired combined-cycle generating facility in Brunswick County, Virginia, pursuant to Code § 56-585.1 A 6. | PUR-2020-00230.1 © 3 Through its Application, the Company seeks to recover costs associated with the 4 Brunswick Project, a 1,358 megawatt (nominal) natural gas-fired combined-cycle electric 5 generating facility and associated electric transmission interconnection facilities located in 6 Brunswick County, Virginia. | My testimony supports the Company’s 2021 Biennial Update to the Rider BW rate I 13 adjustment clause (“RAC”) for the Brunswick County Power Station (“Brunswick” or the 14 “Station”), an approximate 1,358 megawatt (nominal) natural gas-fired 3x1 combined- I 15 cycle electric generation facility located in Brunswick County, Virginia and its associated I 16 transmission interconnection facilities.
+  - read: Virginia Electric and Power Company - Public Version - Rider BW Biennial Update Filing. (part 1 of 4 (application, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qvy01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - One hard copy of key documentation supporting (application, 2021-11-15): https://www.scc.virginia.gov/docketsearch/DOCS/60h001%21.PDF
+  - read: Virginia Electric and Power Company - Rider BW- Brunswick County Power Station tariff sheet for the  (application, 2022-06-30): https://www.scc.virginia.gov/docketsearch/DOCS/7fsg01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application, filed with the Commission on 10/5/21. (application, 2022-04-06): https://www.scc.virginia.gov/docketsearch/DOCS/6wnb01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 5/26/22. (order, 2022-05-26): https://www.scc.virginia.gov/docketsearch/DOCS/77h%2301%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2C - Confidential Application, filed with the Commissi (application, 2022-04-06): https://www.scc.virginia.gov/docketsearch/DOCS/6wnc01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Rider BW Biennial Update Filing. (part 3 of 4 (testimony, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qw001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 1 of 3 - Test (testimony, 2022-03-04): https://www.scc.virginia.gov/docketsearch/DOCS/6_r001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 2 of 3 - Test (testimony, 2022-03-04): https://www.scc.virginia.gov/docketsearch/DOCS/6_r101%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 3 of 3 - Test (testimony, 2022-03-04): https://www.scc.virginia.gov/docketsearch/DOCS/6_r201%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3 - Direct Testimony of Christopher D. Dibble on behal (testimony, 2022-04-06): https://www.scc.virginia.gov/docketsearch/DOCS/6wnd01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 4 - Direct Testimony of Justin A. Wooldridge on behalf (testimony, 2022-04-06): https://www.scc.virginia.gov/docketsearch/DOCS/6wnf01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### C4GT power station (L100000402394)
+
+No case matched.
+
+### Chesterfield Energy Reliability Center (L100001026043)
+
+- **PUR-2026-00022**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CERC, Chesterfield Energy Reliability Center Project, for the Rate Year commencing January 1, 2027
+  - Active; opened 2026-03-04; 46 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146798
+  - Leads named: Chesterfield Energy Reliability Center
+  - Technology: combined cycle | combustion turbine
+  - Megawatts: DESIGN FOR GS-3 RIDER CERC PRICING TOTAL GS-3 REVENUE REQUIREMENT $6,747,298 DIVIDED BY TOTAL GS-3 KW DEMANDS 19,596,396 = GS-3 KW RATE $0,344 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.983468 = GS-4 KW PRICE (TRANSMISSION) $0,315 PER ON-PEAK KW 260310077 Company Exhibit No.
+  - Equipment: Brandsafway Industries, LLC - Purchase Orders (ES) Burns & McDonnell Engineering Co - Purchase Order (ES) Environmental Resources Management, Inc. - Purchase Orders (ES) GE Vernova Operations, LLC - Change Orders and Purchase Orders (ES) KFT Fire Trainer, LLC - Purchase Order (ES) Moran Environmental Recovery, LLC - Purchase Order (ES) Rudy L. | This Model Starts 2028 Commercial On-line Date (COD) 6/1/2029 Operating life 35 End date 6/1/2064 Regulatory Assumptions: | This Model Starts Commercial On-line Date (COD) Operating life End date Regulatory Assumptions: | CL (D <D g 75 S “E 75 “O •g E c o S c —- 03 +3 O X _2 (D o CD _ c _o ™ .2 £ m g tJ Ln .2 D CD rd ~ 6b J ■"■"^Saj-OoSSo CD id o "■Un G 'r D O J (D <D n o 4J .E > < 5 < in CC = < < £ 03 O m g r-< j? cn «g- LT) co r-^ oo cn o rd ra 03 V~I CD 260310077 Company Exhibit No.
+  - In service: Testing, commissioning, and commercial operation is expected to be complete by June 1, 2029. | Testing, commissioning, and commercial operation is expected to be 3 complete by June 1,2029. | Warehouse Installation N/A Q3 2026 Complete Construction Full Mobilization Q4 2026 Q4 2026 Commercial Operation Complete 6/01/2029 6/01/2029 1 Table 1 builds on construction milestones that were initially reported in Miscikowski Schedule 7 in Case No.
+  - read: Virginia Electric and Power Company - Notice of Intent to File Petition. (application, 2026-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/8%40t801%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Application for revision o (application, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40tb01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40tf01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40tj01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 – Public Application of Virginia Electric and Power  (application, 2026-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/8%23%23l01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES – Extraordinarily Sensitive Application of Virgini (application, 2026-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/8%23%23m01%21.PDF
+  - read: Virginia Electric and Power Company - Staff Comments on the Hearing Examiner's Report of 10/06/2026. (report, 2026-10-15): https://www.scc.virginia.gov/docketsearch/DOCS/8f5q01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40tg01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40th01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40t%2401%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony of Anna L. Clayton, Division of Utili (testimony, 2026-08-04): https://www.scc.virginia.gov/docketsearch/DOCS/8dty01%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony of Cameron T. Hunt, Division of Utili (testimony, 2026-08-04): https://www.scc.virginia.gov/docketsearch/DOCS/8dtz01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Chesterfield power station (L100000104233)
+
+- **PUR-2023-00054**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company for Approval and Certification of Electric Transmission Facilities: Chesterfield-Hopewell Lines #211 and #228 Partial Rebuild Project
+  - C; opened 2023-04-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/143984
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2023-00222**, APB Partners Chesterfield, LLC: APB Partners Chesterfield, LLC - Application for a Certificate of Public Convenience and Necessity to Provide Local Exchange Telecommunications Services in the Commonwealth of Virginia
+  - Closed; opened 2023-12-05; 8 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144745
+  - Megawatts: After relocating to Virginia, he formed a renewable energy company with a team of talented individuals where, as CFO, he led the development and financing of bioenergy facilities with rated outputs up to 50 MW.
+  - read: APB Partners Chesterfield, LLC - Public Version -  Application for a Certificate of Public Convenien (application, 2023-12-05): https://www.scc.virginia.gov/docketsearch/DOCS/7w1d01%21.PDF
+  - read: APB Partners Chesterfield, LLC - Final Order - 3/13/24. (order, 2024-03-13): https://www.scc.virginia.gov/docketsearch/DOCS/7xv801%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2025-00037**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a Certificates of Public Convenience and Necessity to construct/operate the proposed Chesterfield Energy and approval of designated Rider CERC
+  - Under Appeal; opened 2025-03-04; 339 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145916
+  - Full-text search hits for: chesterfield energy reliability center, spruance
+  - Technology: combined cycle | combustion turbine | gas-fired | natural gas-fired
+  - Megawatts: The CERC Project will be an approximately 944 MW (nominal) flexible fuel 4 250310032 electric generating facility comprised of four natural gas-fired, General Electric Vernova (“GEV”) 7-F combustion turbines. | CERC will consist of four 236 MW combustion turbines that will generate 944 MW nominal (summer peak) of immediate and reliable dispatchable energy, serving up to 240,000 homes. | This NSPS, in part, aims to limit GHG emissions across all new and reconstructed stationary combustion turbines capable of selling greater than 25 MW of electricity to a utility power distribution system.
+  - Equipment: The CERC Project will be an approximately 944 MW (nominal) flexible fuel 4 250310032 electric generating facility comprised of four natural gas-fired, General Electric Vernova (“GEV”) 7-F combustion turbines. | The Project is designed around four (4) efficient, reliable, heavy-duty, large frame GE Vernova 7F.05 simple-cycle combustion turbine electric generating units, with DLN2.6+ and APS combustion, and dual-fuel capability.
+  - In service: Brattle’s independent analysis is presented by Company Witness Sheilendranath, which projects that the Company would start to experience capacity requirement violations during times of extreme weather—both during summer heatwaves and during winter cold snaps—at or before the time when the CERC facility is planned to be placed in service in 2029.
+  - Location: The desktop analysis reviewed a study area consisting of approximately 868 acres located on the existing Chesterfield Power Station property extending north to Battery Brook Road in Chesterfield County. | Erosion and Sediment Control This Project is located in Chesterfield County, which is the Virginia Stormwater Management Program Authority for all projects in the county. | Therefore, D+A recommended that no additional archaeological survey is required for this parcel. | The Applicant proposes to construct and operate, in Chesterfield County, Virginia, certain electric facilities as described on pages 4-9 of the Application.
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Application for approval o (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/845d01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Vol. 1 - Application for approval or a certif (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/845n01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Vol. 2 - Application for approval or a certif (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/845y01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Vol. 2 - Application for approval or a certif (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/845z01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Vol. 2 - Application for approval or a certif (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/846001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Vol. 2 - Application for approval or a certif (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/846101%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Vol. 2 - Application for approval or a certif (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/846201%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Vol. 2 - Application for approval or a certif (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/846301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Vol. 2 - Application for approval or a certif (application, 2025-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/846401%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to File Petiti (application, 2025-03-04): https://www.scc.virginia.gov/docketsearch/DOCS/846501%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter requesting the Department of Environmental Qualit (application, 2025-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/846v01%21.PDF
+  - read: Sierra Club - Letter enclosing Application to Appear Pro Hac Vice Before a Virginia Tribunal of Doro (application, 2025-04-30): https://www.scc.virginia.gov/docketsearch/DOCS/859301%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2025-00154**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Chesterfield-Lanexa Corridor Lines #92, #I92, #217, #287, and #2129 Partial Rebuild
+  - C; opened 2025-09-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146475
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2026-00022**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CERC, Chesterfield Energy Reliability Center Project, for the Rate Year commencing January 1, 2027
+  - Active; opened 2026-03-04; 46 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146798
+  - Leads named: Chesterfield Energy Reliability Center
+  - Technology: combined cycle | combustion turbine
+  - Megawatts: DESIGN FOR GS-3 RIDER CERC PRICING TOTAL GS-3 REVENUE REQUIREMENT $6,747,298 DIVIDED BY TOTAL GS-3 KW DEMANDS 19,596,396 = GS-3 KW RATE $0,344 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.983468 = GS-4 KW PRICE (TRANSMISSION) $0,315 PER ON-PEAK KW 260310077 Company Exhibit No.
+  - Equipment: Brandsafway Industries, LLC - Purchase Orders (ES) Burns & McDonnell Engineering Co - Purchase Order (ES) Environmental Resources Management, Inc. - Purchase Orders (ES) GE Vernova Operations, LLC - Change Orders and Purchase Orders (ES) KFT Fire Trainer, LLC - Purchase Order (ES) Moran Environmental Recovery, LLC - Purchase Order (ES) Rudy L. | This Model Starts 2028 Commercial On-line Date (COD) 6/1/2029 Operating life 35 End date 6/1/2064 Regulatory Assumptions: | This Model Starts Commercial On-line Date (COD) Operating life End date Regulatory Assumptions: | CL (D <D g 75 S “E 75 “O •g E c o S c —- 03 +3 O X _2 (D o CD _ c _o ™ .2 £ m g tJ Ln .2 D CD rd ~ 6b J ■"■"^Saj-OoSSo CD id o "■Un G 'r D O J (D <D n o 4J .E > < 5 < in CC = < < £ 03 O m g r-< j? cn «g- LT) co r-^ oo cn o rd ra 03 V~I CD 260310077 Company Exhibit No.
+  - In service: Testing, commissioning, and commercial operation is expected to be complete by June 1, 2029. | Testing, commissioning, and commercial operation is expected to be 3 complete by June 1,2029. | Warehouse Installation N/A Q3 2026 Complete Construction Full Mobilization Q4 2026 Q4 2026 Commercial Operation Complete 6/01/2029 6/01/2029 1 Table 1 builds on construction milestones that were initially reported in Miscikowski Schedule 7 in Case No.
+  - read: Virginia Electric and Power Company - Notice of Intent to File Petition. (application, 2026-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/8%40t801%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Application for revision o (application, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40tb01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40tf01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40tj01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 – Public Application of Virginia Electric and Power  (application, 2026-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/8%23%23l01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES – Extraordinarily Sensitive Application of Virgini (application, 2026-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/8%23%23m01%21.PDF
+  - read: Virginia Electric and Power Company - Staff Comments on the Hearing Examiner's Report of 10/06/2026. (report, 2026-10-15): https://www.scc.virginia.gov/docketsearch/DOCS/8f5q01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40tg01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40th01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2026-03-03): https://www.scc.virginia.gov/docketsearch/DOCS/8%40t%2401%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony of Anna L. Clayton, Division of Utili (testimony, 2026-08-04): https://www.scc.virginia.gov/docketsearch/DOCS/8dty01%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony of Cameron T. Hunt, Division of Utili (testimony, 2026-08-04): https://www.scc.virginia.gov/docketsearch/DOCS/8dtz01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Chickahominy power station (L100000407478)
+
+- **PUR-2021-00211**, Chickahominy Pipeline, LLC: Chickahominy Pipeline, LLC - Petition for Declaratory Judgment
+  - C; opened 2021-09-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142401
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2023-00110**, Virginia Electric and Power Co: Virginia Electric and Power Co - Approval and certification of electric transmission facilities: 230 kV Elmont-White Oak Line #2075, 230 kV Chickahominy-White Oak Line #2294, and White Oak Substation Expansion
+  - C; opened 2023-06-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/144199
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2025-00077**, Virginia Electric and Power Company: Virginia Electric and Power Company - Approval and Certification of Electric Transmission Facilities: Chickahominy-Elmont Line #557 Rebuild and New Future 230 kV Lines
+  - C; opened 2025-05-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/146108
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2026-00179**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Co.- For Approval and Certification of Electric Transmission Facilities: Chickahominy to Bermuda Hundred to Darbytown Corridors 230 kV Lines #2050, #2091, and #286 Partial Rebuild
+  - A; opened 2026-11-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/147369
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Clinch River Plant (L100000104234)
+
+No case matched.
+
+### Cloud HQ MCC Campus power station (L100001083417)
+
+No case matched.
+
+### CloudHQ MDC Campus power station (L100001089783)
+
+No case matched.
+
+### Commonwealth Chesapeake power station (L100000409245)
+
+No case matched.
+
+### Cumberland Energy Center (L100001080156)
+
+- **PUR-2023-00036**, 1650 Cumberland Solar 1, LLC: 1650 Cumberland Solar 1, LLC - Application for a License as a Non-exempt Subscriber Organization in the Shared Solar Program
+  - P; opened 2023-03-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/143945
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2023-00039**, 1671 Cumberland Solar 1, LLC: 1671 Cumberland Solar 1, LLC - Application for a License as a Non-exempt Subscriber Organization in the Shared Solar Program
+  - P; opened 2023-03-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/143950
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2026-00070**, 1671 Cumberland Solar 1, LLC: 1671 Cumberland Solar 1, LLC - For limited waiver and extention of the shared solar facility substantial complettion deadline in Rule 20 VAC 5-340-40 E of the Commission's Rules Governing Shared Solor Program
+  - C; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146939
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2026-00149**, 1650 Cumberland Solar 1, LLC: 1650 Cumberland Solar 1, LLC - For a Limited Waiver and Extension of the Shared Solar Facility Substantial Completion Deadline in Rule 20VAC5-340-0 E of the Commission’s Rules Governing Shared Solar Program Solar Program
+  - C; opened 2026-09-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/147200
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Darbytown power station (L100000402353)
+
+- **PUR-2026-00179**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Co.- For Approval and Certification of Electric Transmission Facilities: Chickahominy to Bermuda Hundred to Darbytown Corridors 230 kV Lines #2050, #2091, and #286 Partial Rebuild
+  - A; opened 2026-11-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/147369
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Dominion Energy VA and NC 2025 IRP power station 1 (L100001080154)
+
+No case matched.
+
+### Dominion Energy VA and NC 2025 IRP power station 5 (L100001080159)
+
+No case matched.
+
+### Dominion Energy VA and NC 2025 IRP power station 7 (L100001080161)
+
+No case matched.
+
+### Doswell energy center (L100000401853)
+
+No case matched.
+
+### Elizabeth River power station (L100000402354)
+
+No case matched.
+
+### Expedition Generating Station (L100001064676)
+
+- **PUR-2026-00102**, Expedition Generating 1, LLC and Expedition Generating 11, LLC: Expedition Generating 1, LLC and Expedition Generating 11, LLC - For certificates of public convenience and necessity to construct and operate a natural gas-fired electric generating facility and associated facilities in Fluvanna County, Virginia
+  - Active; opened 2026-07-17; 44 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147008
+  - Leads named: Expedition
+  - Technology: combined-cycle | combustion turbine | duct fir | gas-fired
+  - Megawatts: The Project will add a nominal summer capacity of up to 1,540 MW of new dispatchable electric generation in Central Virginia, at a location with ready access to existing electric transmission infrastructure, natural gas supply, and water resources. | As one of the largest privately held energy companies in the United States, Tenaska markets natural gas and power, develops energy projects, and manages an electric generating fleet of more than 6,600 MW across the country. | The Expedition Generating Station will consist of two combined-cycle generating units with a combined nominal summer capacity of up to 1,540 MW, which will be supported by associated infrastructure, including fuel supply facilities. | As one of the largest privately held energy companies in the United States, Tenaska markets natural gas and power, develops 6 260730118 energy projects, and manages an electric generating fleet of more than 6,600 MW across the country.
+  - Equipment: Transmission Owner Analysis PJM performed a power flow analysis of the transmission system using a 2028 load flow model and the results were verified by Dominion. | (a) Mitsubishi 501JAC or (b) General Electric Vernova 7HA.03. | Steam Turbine Generator Each steam turbine will have a nominal generating capacity of approximately 390 MW (depending on the manufacturer selected and ambient operating conditions), and will be a multi-shaft turbine with a high pressure/intermediate pressure turbine and low pressure (“LP”) turbine discharging to the condenser. | Private Employment by Industry Supersector in Fluvanna County - 2024 17 Construction 867 Trade, Transportation and Utilities Education and Health Services Professional and Business Services Manufacturing Other Services Leisure and Hospitality Financial Activities Natural Resources and Mining Information 60 0 100 200 300 400 500 600 700 800 900 1,000 Figure 9:
+  - In service: The Project is targeting commercial operations in late 2031. | Current planning assumptions include target energization/backfeed in Q4 2030 to support target commercial operations in Q4 2031.
+  - Location: PUR-2026-00102 EXPEDITION GENERATING II, LLC For certificates of public convenience and necessity to construct and operate a natural gas-fired electric generating facility and associated facilities in Fluvanna County, Virginia APPLICATION PUBLIC VERSION FILED: | The Project will be located in a predominately rural area of Fluvanna County characterized by managed commercial timberland, and the 3 260730118 surrounding land uses are largely consistent with this rural, forested character. | Generation Facility and Associated Facilities The Expedition Generating Station will be located on the north side of Branch Road on two parcels totaling approximately 426 acres (the “Site”). | Expedition owns one parcel and holds an option contract for the other.
+  - read: Expedition Generating 1, LLC, et al. - Public Version - Application for CPCN to construct and operat (application, 2026-07-15): https://www.scc.virginia.gov/docketsearch/DOCS/8dk601%21.PDF
+  - read: Richmond Building and Construction Trades Council - Application to Appear Pro Hac Vice Before a Virg (application, 2026-10-22): https://www.scc.virginia.gov/docketsearch/DOCS/8fbp01%21.PDF
+  - read: Richmond Building and Construction Trades Council - Application to Appear Pro Hac Vice Before a Virg (application, 2026-10-22): https://www.scc.virginia.gov/docketsearch/DOCS/8fbr01%21.PDF
+  - read: Expedition Generating I, LLC and Expedition Generating II, LLC - Letter to the Supreme Court enclosi (application, 2026-10-29): https://www.scc.virginia.gov/docketsearch/DOCS/8ffv01%21.PDF
+  - read: Expedition Generating I, LLC and Expedition Generating II, LLC - Letter to the Supreme Court enclosi (application, 2026-10-29): https://www.scc.virginia.gov/docketsearch/DOCS/8ffw01%21.PDF
+  - read: Expedition Generating 1, LLC, et al. - Proof of certified mailing of the pro hac vice application, m (application, 2026-10-30): https://www.scc.virginia.gov/docketsearch/DOCS/8fgv01%21.PDF
+  - read: Expedition Generating 1, LLC, et al. - Proof of certified mailing of the pro hac vice application, m (application, 2026-10-30): https://www.scc.virginia.gov/docketsearch/DOCS/8fgw01%21.PDF
+  - read: Expedition Generating I, LLC and Expedition Generating II, LLC - Proof of receipt by the Supreme Cou (application, 2026-11-04): https://www.scc.virginia.gov/docketsearch/DOCS/8fj%2301%21.PDF
+  - read: Expedition Generating I, LLC and Expedition Generating II, LLC - Proof of receipt by the Supreme Cou (application, 2026-11-20): https://www.scc.virginia.gov/docketsearch/DOCS/8fw%2501%21.PDF
+  - read: Expedition Generating 1, LLC, et al. - Public Version - Application for CPCN to construct and operat (application, 2026-07-15): https://www.scc.virginia.gov/docketsearch/DOCS/8dhd01%21.PDF
+  - not read: Expedition Generating 1, LLC, et al. - Public Version - Application for CPCN to construct and operat (application, 2026-07-15): https://www.scc.virginia.gov/docketsearch/DOCS/8dh%2301%21.PDF
+  - read: Expedition Generating 1, LLC, et al. - Public Version - Application for CPCN to construct and operat (application, 2026-07-15): https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2026-00121**, East Coast Transport, Inc., Expedition Generating I, LLC and Expedition Generating II, LLC: East Coast Transport, Inc., Expedition Generating I, LLC and Expedition Generating II, LLC - For approval of affiliate agreements pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - Closed; opened 2026-07-29; 7 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147092
+  - Leads named: Expedition
+  - Technology: combined-cycle | gas fired | natural gas-fired
+  - Megawatts: The new facility will have a capacity of up to 1,540 MW, and PJM Interconnection, LLC (“PJM”) has selected the Project as a critical resource for ensuring reliability of the regional electric grid.6 The Project site is near the existing Fluvanna Facility and has access to electric transmission, natural gas supply, and water and wastewater infrastructure.
+  - In service: Expedition estimates that the Project will take approximately three to four years to develop, and that, at the earliest, construction will begin in late 2027.
+  - Location: ECTI seeks to enter into an agreements with Expedition to provide water service pursuant to its existing tariffs to Expedition’s proposed Expedition Generating Station in Fluvanna County, Virginia. | Customer is developing and intends to construct, own, and operate a power plant (the Expedition I Generating Station) to be located in Fluvanna County, Virginia. | An affiliate of Customer, Expedition Generation II, LLC (“Expedition II Customer”), is developing and intends to construct, own, and operate another separate power plant (the Expedition II Generating Station) to be located in Fluvanna County, Virginia on the same Premises on which the Expedition I Generating Station is to be located. | Customer is developing and intends to construct, own, and operate a power plant (the Expedition II Generating Station) to be located in Fluvanna County, Virginia.
+  - read: East Coast Transport, Inc., Expedition Generating I, LLC and Expedition Generating II, LLC - Applica (application, 2026-07-29): https://www.scc.virginia.gov/docketsearch/DOCS/8dql01%21.PDF
+  - read: East Coast Transport, Inc., Expedition Generating I, LLC, and Expedition Generating II, LLC - Order  (order, 2026-08-31): https://www.scc.virginia.gov/docketsearch/DOCS/8%23cj01%21.PDF
+  - read: East Coast Transport, Inc., et al. - Order Granting Approval - 10/20/2026 (order, 2026-10-20): https://www.scc.virginia.gov/docketsearch/DOCS/8f9c01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Gordonsville Energy power station (L100000402355)
+
+- **PUR-2026-00050**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Charlottesville-Gordonsville 230 kV Rebuild Project
+  - A; opened 2026-04-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/146896
+  - Leads named: Gordonsville
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Gravel Neck power station (L100000402356)
+
+No case matched.
+
+### Greensville County power station (L100000402357)
+
+- **PUR-2021-00112**, VIRGINIA ELECTRIC AND POWER CO: Application of Virginia Electric and Power Company for Revision of a Rate Adjustment Clause: Rider GV, Greensville County Power Station, for the Rate Years Commencing April 1, 2022 and April 1, 2023
+  - Closed; opened 2021-06-09; 41 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142118
+  - Technology: natural gas-fired | combined-cycle | gas-fired
+  - Megawatts: DESIGN FOR GS-3 RIDER GV PRICING TOTAL GS-3 REVENUE REQUIREMENT $13,711,949 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,361,411 = GS-3 KW RATE $0,673 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,680 PER ON-PEAK KW 220120080 Rider GV Rate Design Workpapers Rate ¥ ear 2 (Effective April 1, 2023) 220120080 VIRGINIA ELECTRIC AND POWER COMPANY RIDER GV FORECAST KWH SALES AND CUSTOMERS BY REVENUE CLASS INCLUDES MICRON REVENUE CLASS=A. | DESIGN FOR GS-3 RIDER GV PRICING TOTAL GS-3 REVENUE REQUIREMENT $12,182,949 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,236,237 = GS-3 KW RATE $0,574 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,580 PER ON-PEAK KW
+  - Equipment: EBk.^, •6B, Filing Schedule 460!-, Statement^.
+  - In service: Amortization of pre-COD costs was calculated beginning with the Greensville 18 County Project commercial operations date of December 8, 2018, and continues over a 19 42-month period ending June 2022, the same number of months over which the pre-COD 20 costs were incurred. | Greensville County's plant in service and construction work in progress balance 14 was $ 1.25 billion as of December 31, 2020, and capital expenditures during 2020 15 totaled $17.78 million. 16 Staff did not discover any material discrepancies in this year's audit. 6 The revenue requirement calculations presented in the Application are consistent with the Stipulation the Commission adopted in Case No.
+  - Location: My testimony supports the Company’s 2021 Biennial Update to the Rider GV rate 13 adjustment clause (“RAC”) for the Greensville County Power Station, a 1,588 megawatt 14 (“MW”) (nominal) gas-fired combined-cycle electric generating facility in Greensville 15 County, Virginia, and its related transmission interconnection facilities (the “Project” or 16 “Greensville County Project”). | PUR-2020-00100 3 ("2020 RAC Order").1 4 Through its Application, the Company seeks to recover costs associated 5 with the Greensville County Power Station, a 1,588 megawatt (nominal) natural 6 gas-fired combined-cycle electric generating facility and associated electric 7 transmission interconnection facilities located in Greensville County, Virginia 8 (collectively, the "Greensville Project" or "Project").
+  - read: Virginia Electric & Power Company - Public Version - Appli. for revision of rate adjustment clause:  (application, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51z001%21.PDF
+  - read: Virginia Electric and Power Company - Tariff Compliance Filing. (application, 2022-01-18): https://www.scc.virginia.gov/docketsearch/DOCS/6%23kk01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application consisting of 12 Pages, Filing Exhibit (application, 2021-11-10): https://www.scc.virginia.gov/docketsearch/DOCS/5z%40l01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application consisting of 12 Pages, Filing Exhibit (application, 2021-11-10): https://www.scc.virginia.gov/docketsearch/DOCS/5z%40m01%21.PDF
+  - read: Virginia Electric and Power Company - Comments to the Hearing Examiner's Report of A. Ann Berkebile, (report, 2021-11-29): https://www.scc.virginia.gov/docketsearch/DOCS/63ls01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 12/8/21. (order, 2021-12-08): https://www.scc.virginia.gov/docketsearch/DOCS/65mp01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2C - Confidential Application consisting of 12 Pages,  (application, 2021-11-10): https://www.scc.virginia.gov/docketsearch/DOCS/5zlr01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Version - Appli. for revision of rate adjustment clause: Ride (testimony, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51z101%21.PDF
+  - read: Virginia Electric & Power Co. - Public Version - Appli. for revision of rate adjustment clause: Ride (testimony, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51z201%21.PDF
+  - read: Virginia Electric & Power Co. - Public Version - Appli. for revision of rate adjustment clause: Ride (testimony, 2021-06-09): https://www.scc.virginia.gov/docketsearch/DOCS/51z301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony prepared by: Justin  (testimony, 2021-10-15): https://www.scc.virginia.gov/docketsearch/DOCS/5t4801%21.PDF
+  - read: Virginia Electric and Power Company - Rebuttal Testimony. (testimony, 2021-10-29): https://www.scc.virginia.gov/docketsearch/DOCS/5wdq01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2023-00094**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider GV, Greensville County Power Station, For the Rate Years Commencing April 1, 2024 and April 1, 2025
+  - Closed; opened 2023-06-01; 51 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144121
+  - Technology: natural gas-fired | combined-cycle | combined cycle | combustion turbine
+  - Megawatts: DESIGN FOR GS-3 RIDER GV PRICING 0 TOTAL GS-3 REVENUE REQUIREMENT $12,289,241 DIVIDED BY TOTAL GS-3 KW DEMANDS 22,564,906 = GS-3 KW RATE $0,545 PER ON-PEAK KW C. | DESIGN FOR GS-3 RIDER GV PRICING €) TOTAL GS-3 REVENUE REQUIREMENT $12,548,438 DIVIDED BY TOTAL GS-3 KW DEMANDS 23,191,800 = GS-3 KW RATE $0,541 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974169 = GS-4 KW PRICE (TRANSMISSION) $0,571 PER ON-PEAK KW. | My testimony supports the Company’s 2023 Biennial Update to the Rider GV rate 13 adjustment clause (“RAC”) for the Greensville County Power Station, a 1,588 megawatt 14 (“MW”) (nominal) gas-fired combined-cycle electric generating facility in Greensville 15 County, Virginia, and its related transmission interconnection facilities (the “Project” or 16 “Greensville County Project”).
+  - Equipment: S W -O2J ge- <<u m <3 ills I m tt < u i ° 8. e g I § tn u EOJ S. «£ m 5 js! $ I ■£ s 2 S' s £ £ Sf O> a) OJ ‘5 ru» «j O g uS E B c ra o □ < co iX Z Q < = £ ° = >5 3 I I cH CM m rx O r-l CM m rr in U3 r* oo m id co oi t-H rS «M 1-1 r4 r-f ~l I I Company Exhibit No. | X- — « d - oi — 9 — ° d co o d o o d d o - •s’3 o 5 I I T3 CD T3 *-. ■D <0 a> o E ° aP CO CD CM o £ - CO CM CO b- — * I 6 £ o m co - 05 • £ o m co 05 « £ o •w co 05 > £ o m co 05 • o m mm co d £ o co o> co co cm ■4-' o o o d ge o m co □> se m cm o r-’ LLI I 2 5 « T- R m CO £ a) $5 * m 11 ? 8 cm CM co 03 co o I O * O E O' tn <° b? m ee fc in gss I S O Q. | James also serves as chairman on several industry users’ groups (power generation, Mitsubishi, 7FA) and anticipates joining the Board of Directors of c2Adopt.
+  - In service: Amortization of pre-COD costs was calculated beginning with the Greensville 4 County Project commercial operations date of December 8, 2018, and continues over a 5 42-month period ending June 2022, the same number of months over which the pre-COD 6 costs were incurred.
+  - Retirements: Because the 2045 retirement scenario produces higher Rate Year revenue requirements, the Company requests that the revenue requirements for both retirement scenarios be included in the public notice to be directed in this proceeding. 5 2021 RAC Order at 5, Ordering Paragraph (5). 4 y w a p GREENSVILLE COUNTY PROJECT AND EXPENDITURE UPDATE a A. | In this update I sponsor two revenue requirement schedules with different retirement 4 scenarios for the Project based on Commission Staffs and the Company’s positions in 5 the 2021 Depreciation Study. | Confidential Schedule 1A calculates a revenue requirement 6 that retires the Project by 2058 while Confidential Schedule IB retires the Project by 7 2045. | Has the Company prepared its rate design based on two service life assumptions for 16 the power station — a retirement date of 2058 (“2058 Retirement”) and.a retirement 17 date of 2045 (“2045 Retirement”)? 18 A.
+  - Location: My testimony supports the Company’s 2023 Biennial Update to the Rider GV rate 13 adjustment clause (“RAC”) for the Greensville County Power Station, a 1,588 megawatt 14 (“MW”) (nominal) gas-fired combined-cycle electric generating facility in Greensville 15 County, Virginia, and its related transmission interconnection facilities (the “Project” or 16 “Greensville County Project”).
+  - read: Virginia Electric & Power Company - Public Version - Volume 1 - Application for revision of rate adj (application, 2023-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/7smr01%21.PDF
+  - read: Virginia Electric and Power Company - Greensville Power Station tariff sheet with revised rates effe (application, 2024-02-29): https://www.scc.virginia.gov/docketsearch/DOCS/7xkf01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's tariff sheets  (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7x_201%21.PDF
+  - read: Virginia Electric and Power Company - Revised Rider GV -Greensville Power Station ("Rider GV") tarif (application, 2024-05-07): https://www.scc.virginia.gov/docketsearch/DOCS/7z1n01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application, consisting of 14 Typed Pages and Fili (application, 2023-11-15): https://www.scc.virginia.gov/docketsearch/DOCS/7vpz01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 2/21/24. (order, 2024-02-21): https://www.scc.virginia.gov/docketsearch/DOCS/7xdx01%21.PDF
+  - read: Virginia Electric and Power Company - Confidential and Extraordinarily Sensitive Version - Applicati (application, 2023-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/7sn101%21.PDF
+  - read: Virginia Electric and Power Company - Confidential and Extraordinarily Sensitive Version - Applicati (application, 2023-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/7sn201%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2C - Confidential Application consisting of 14 Types P (application, 2023-11-15): https://www.scc.virginia.gov/docketsearch/DOCS/7vq001%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 1 - Appli. for revision of rate adjustment clause: Ri (testimony, 2023-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/7sms01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 1 - Appli. for revision of rate adjustment clause: Ri (testimony, 2023-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/7smt01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 1 - Appli. for revision of rate adjustment clause: Ri (testimony, 2023-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/7sm%2501%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2024-00096**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval to amend CPCN for the Brunswick and Greensville County Power Stations to construct and operate an LNG Storage Facility pursuant to VA Code section 56-580 D
+  - C; opened 2024-06-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/145200
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2025-00030**, Virginia Electric & Power Co. & Dominion Energy Generation Marketing, Eastern Shore Solar, Summit Farms Solar, Scott: Virginia Electric & Power Co. & Dominion Energy Generation Marketing, Eastern Shore Solar, Summit Farms Solar, Scott - II Solar, Southhampton Solar, Wilkinson Solar, Greensville County Solar, et al. - For approval of amended affiliate agreement
+  - C; opened 2025-02-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/145898
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Hopewell cogeneration power station (L100000402476)
+
+- **PUR-2021-00111**, VIRGINIA ELECTRIC AND POWER CO: Application of Virginia Electric and Power Company for Revision of a Rate Adjustment Clause: Rider B, Biomass Conversions of the Altavista, Hopewell, and Southampton Power Stations, for the Rate Year Commencing April 1, 2022
+  - Closed; opened 2021-06-09; 47 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142117
+  - Megawatts: DESIGN FOR GS-3 RIDER B PRICING TOTAL GS-3 REVENUE REQUIREMENT $1,535,355 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,361,411 = GS-3 KW RATE $0,075 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,074 PER ON-PEAK KW | DESIGN FOR GS-3 RIDER B PRICING TOTAL GS-3 REVENUE REQUIREMENT $1,535,355 P P I DIVIDED BY TOTAL GS-3 KW DEMANDS ° GS-3 KW RATE 20,361,411 $0,075 PER ON-PEAK KW I C. | TO PRIMARY RATIO = GS-4 KW PRICE (TRANSMISSION) $0,076 PER ON-PEAK KW 0.974222 $0,074 PER ON-PEAK KW I I I I I I I I I I I I c I . .'1 I I I I I I I I I I I I I I I I Company Exhibit No.
+  - In service: The actual O&M expenditures for the period are $9,410,609 for Altavista, $8,061,991 for 22 Hopewell and $9,420,179 for Southampton as detailed in my Confidential Schedule 2. 3 1 These expenses associated with commercial operation of the projects reflect a decrease in 2 actual expenses of approximately 8.9% relative to the projected expenses presented for 3 this period in the 2020 Annual Update. | The actual capital expenses for the period were $951,832 for Altavista, $3,855,074 for 19 Hopewell and $544,607 for Southampton as detailed on my Confidential Schedule 2. 20 These expenses associated with commercial operation of the Station reflect an increase of 21 approximately $348,000 in actual expenses relative to the projected expenses presented 22 for this period in the 2020 Annual Update. | JRR Schedule I Pago Mor27 © tj r» cn m rj m <n «r in JR O q m ui m S «n m to m ■ —- i 1 3 o 3 , m cm m ^ in o' ra w Altavista Biomass Actual Commercial Operation Period Costs 33 As s Virginia Electric and Power Company ForTheCalendarYear 2020 38 3 (000's) Sg s ^ a s « (O ^ 3 8 5 a s a 3asi S? ^ 5 3« sass 3 2. £ 2o 13 a. isi1 ° i 111 « e « □ % O Q. | JRR Schedule I Page J5 of 27 For The Calendar Year 2020 (000's) •S 3 * as a lo | ill us if jsla^ V tU o o >3 t2gl< 0) 111 • m io r* oj m S S I ro ^ m H »H rH io r> rt Virginia Electric and Power Company Southampton Actual Commercial Operation Period Costs For The Calendar Year 2020 (ooo's) a ass Schedule I Pogc l6of27 Company Exhibit No.__ Witness:
+  - read: Virginia Electric & Power Co. - Public Version - Appli. for revision of rate adjustment clause: Ride (application, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51xp01%21.PDF
+  - read: Virginia Electric and Power Company - Rider B - Biomass Conversions tariff sheet with revised rate e (application, 2022-02-24): https://www.scc.virginia.gov/docketsearch/DOCS/6mwg01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application consisting of 13 Pages of Text and Fil (application, 2021-11-18): https://www.scc.virginia.gov/docketsearch/DOCS/61gv01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application consisting of 13 Pages of Text and Fil (application, 2021-11-18): https://www.scc.virginia.gov/docketsearch/DOCS/61gw01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 2/10/22. (order, 2022-02-10): https://www.scc.virginia.gov/docketsearch/DOCS/6j_h01%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Appli. for revision of rate adjustment clause: Rider B, B (testimony, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51xq01%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Appli. for revision of rate adjustment clause: Rider B, B (testimony, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51xr01%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Appli. for revision of rate adjustment clause: Rider B, B (testimony, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51xs01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 1 of 2 - Pref (testimony, 2021-10-20): https://www.scc.virginia.gov/docketsearch/DOCS/5%25%40d01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 3 of 4 - Pref (testimony, 2021-10-20): https://www.scc.virginia.gov/docketsearch/DOCS/5%25%40f01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 4 of 4 - Pref (testimony, 2021-10-20): https://www.scc.virginia.gov/docketsearch/DOCS/5%25%40g01%21.PDF
+  - read: Virginia Electric and Power Company - Rebuttal Testimony. (testimony, 2021-11-03): https://www.scc.virginia.gov/docketsearch/DOCS/5xm301%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2022-00088**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider B, Biomass Conversions of the Altavista, Hopewell and Southampton Power Stations for the Rate Years commencing April 1, 2023 and April 1, 2024
+  - Closed; opened 2022-06-13; 42 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143171
+  - Megawatts: DESIGN FOR GS-3 RIDER B PRICING TOTAL GS-3 REVENUE REQUIREMENT $3,236,539 DIVIDED BY TOTAL GS-3 KW DEMANDS 17,420,890 = GS-3 KW RATE $0,186 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974184 = GS-4 KW PRICE (TRANSMISSION) $0,142 PER ON-PEAK KW © ■V! | GS-2 KW BILLING UNITS 11,592,606 GS-2T ON-PEAK KW BILLING UNITS 1,142,089 COMBINED GS-2/GS-2T KW - 50% LF OR LESS 12,734,695 GS-2 KWH BILLING UNITS 2,740,247,880 GS-2T KWH BILLING UNITS 343,103,537 COMBINED GS-2/GS-2T KWH - 50% LF OR LESS 3,083,351,417 $0.000479 $1 ,476,925 $.000568 $1,751,344 BILLING UNITS - GREATER THAN 50% LOAD FACTOR = = = —= ==== ========: | TOTAL GS-3 REVENUE REQUIREMENT $3,316,052 DIVIDED BY TOTAL GS-3 KW DEMANDS 18,822,684 = GS-3 KW RATE $0,176 PER ON-PEAK KW C.
+  - Equipment: U In bh. 2 3 Isa r a fits im !p§" |p "Is§'h s "S§ S3 s ips' |l| E^§s'I | |!S!S5I ge'i 3 agg §Ei § If i H q g MS i’l S S. 1 a || SS§M’§I 3 ®*S I3 s - 9 §rf §d I 1 1 § § I I I § af si £ Ta i ■B "5 s ‘:s« § 2 t d d £ H 1 i i 2 3 I < ill I s g h i 1 ii ih H5 5 b5 m a d's i! 3. -s 1s h S I i 5 illH ?lll 2 i n ■ a a 3 □233322 a a a a s a s ft sass m ft 2 S $ s S ft s Company Exhibit No.
+  - In service: Altavista's, 11 Hopewell's, and Southampton's plant in service and construction work in progress balances 12 were $75.52 million, $70.22 million, and $66.17 million, respectively, as of 13 December 31, 2021, and capital expenditures during 2021 totaled $1.06 million, $0.07 14 million, and $1.12 million, respectively.
+  - Retirements: Staff does 16 note, however, this amortization period is an estimate based on an expected retirement of 17 these units sometime in 2028, as required by the Virginia Clean Economy Act ("VCEA").10 8 See Application of Virginia Electric and Power Company, For revision of a rate adjustment clause: | Rep. 218, Final Order (Feb. 26, 2021). 9 Using (75) months, the Company is estimating that these units will retire in July 2028. 10 The VCEA requires the Company to retire all biomass-fired electric units that do not co-fire with coal by December 31, 2028. | See Code § 56-585.5. 5 M mi <3 1 Prior to the enactment of the VCEA in April 2020, the expected retirement for the biomass US © 2 units was 2043. | The Company started accelerating depreciation expense beginning April 3 2020 for these units based on an expected retirement date of December 31, 2028, as was 4 identified in Case No.
+  - Location: Rider B 2021 generation function-related facility costs were 1 Application of Virginia Electric and Power Company, For a certificate ofpublic convenience and necessity to construct and operate an electric generation facility in Wise County, Virginia, andfor approval of a rate adjustment clause under §§ 56-585.1, 56-580 D, and 56-46.1 of the Code of Virginia, Case No.
+  - read: Virginia Electric and Power Company - Public Version - Key documentation supporting the project and  (application, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bpw01%21.PDF
+  - read: Virginia Electric and Power Company - Rider B - Biomass Conversions tariff sheet for Rate Year 1 wit (application, 2023-02-13): https://www.scc.virginia.gov/docketsearch/DOCS/7qbj01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's revised tariff (application, 2023-02-14): https://www.scc.virginia.gov/docketsearch/DOCS/7qc101%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application of Virginia Electric and Power Company (application, 2022-11-17): https://www.scc.virginia.gov/docketsearch/DOCS/7p3g01%21.PDF
+  - read: Virginia Electric and Power Company - Staff comments on the Hearing Examiner's Report. (report, 2022-12-13): https://www.scc.virginia.gov/docketsearch/DOCS/7pgt01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 1/26/23. (order, 2023-01-26): https://www.scc.virginia.gov/docketsearch/DOCS/7q0h01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3C - Confidential Application of Virginia Electric and (application, 2022-11-17): https://www.scc.virginia.gov/docketsearch/DOCS/7p3h01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application, Direct Testimony, and Schedules. (testimony, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bx701%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application, Direct Testimony, and Schedules. (testimony, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bx801%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application, Direct Testimony, and Schedules. (testimony, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bx901%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application, Direct Testimony, and Schedules. (testimony, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bx%4001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 1 of 3 - Pref (testimony, 2022-10-19): https://www.scc.virginia.gov/docketsearch/DOCS/7_hv01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2023-00054**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company for Approval and Certification of Electric Transmission Facilities: Chesterfield-Hopewell Lines #211 and #228 Partial Rebuild Project
+  - C; opened 2023-04-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/143984
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Ladysmith power station (L100000402358)
+
+- **PUR-2021-00082**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Elmont-Ladysmith 500 kV Transmission Line #574 Rebuild and Related Projects
+  - C; opened 2021-04-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/142064
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2024-00159**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company: For approval and certification of electric transmission facilities: Partial Rebuildof Lines #256 and #2090/2355 and New230 kV Lines #2372 (Ladysmith - New Post)and #2378 (Lee's Hill - New Post)
+  - C; opened 2024-08-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145510
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2026-00082**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: 230 kV Elmont-Ladysmith Line #2490
+  - A; opened 2026-06-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/146972
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Louisa generation facility (VA) (L100000402168)
+
+No case matched.
+
+### Marsh Run generation facility (L100000402169)
+
+- **PUR-2026-00063**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Remington CT-Marsh Run CT Lines Line #299 Rebuild Project.
+  - A; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146927
+  - Leads named: Marsh Run, Remington
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### NRG Data Center power station 3 (L100001080255)
+
+No case matched.
+
+### NRG Data Center power station 4 (L100001080252)
+
+No case matched.
+
+### Pittsylvania power station (L100001042994)
+
+- **PUR-2021-00085**, Axton Solar, LLC: Axton Solar, LLC - Application for Certificate of Public Convenience and Necessity for a Nominal 201.1 MW Solar Generating Facility Located in Henry and Pittsylvania Counties
+  - C; opened 2021-04-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/142073
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2022-00063**, Firefly Energy LLC and Appalachian Power Company: Firefly Energy LLC and Appalachian Power Company - Application for Certificates of Public Convenience and Necessity for Solar Generating and Associated Facilities in Pittsylvania County, Virginia
+  - C; opened 2022-04-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/143109
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2023-00099**, Pittsylvania CSG LLC: Pittsylvania CSG LLC - Application for a License as a Non-exempt Subscriber Organization in the Shared Solar Program
+  - P; opened 2023-06-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/144134
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2024-00076**, Firefly Energy LLC: Firefly Energy LLC - For CPCN for Solar Generating and Associated Facilities in Pittsylvania County, Virginia
+  - C; opened 2024-04-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145163
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Possum Point power station (L100000402359)
+
+- **PUR-2023-00029**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Possum Point 2nd Transformer and New 230 kV Tie Line #2216
+  - C; opened 2023-03-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/143928
+  - Leads named: Possum Point
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2024-00142**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Aquia Harbour - Possum Point Lines #29, #252, #2083, and #568 Rebuild
+  - C; opened 2024-08-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/145424
+  - Leads named: Possum Point
+  - Full-text search hits for: spruance
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Potomac Energy Center (L100000401992)
+
+- **PUR-2021-00061**, The Potomac Edison Company: The Potomac Edison Company - Petition for approval to transfer utility assets pursuant to Chapter 7 of Title 56 of the Code of Virginia
+  - C; opened 2021-03-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/141911
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2021-00068**, The Potomac Edison Company: The Potomac Edison Company - Petition for declaratory judgment and, if necessary Interim authority under Chapter 10.1 of Title 56 of the Code of Virginia
+  - C; opened 2021-04-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/141928
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2021-00134**, J. W. Chisman, III and the Virginia Pilot Association: J. W. Chisman, III and the Virginia Pilot Association - Application for approval of a revision of tariffs to reflect discontinuance of pilotage services on the Potomac River
+  - C; opened 2021-06-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/142220
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2021-00289**, Potomac Energy Center, LLC f/k/a Panda Stonewall LLC: Potomac Energy Center, LLC f/k/a Panda Stonewall LLC - Application to amend and reissue its Certificate of Public Convenience and Necessity to reflect its new name
+  - Closed; opened 2021-12-07; 3 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142690
+  - Technology: combined cycle | natural gas-fired | combined-cycle
+  - Megawatts: PUE-2013-00104, Green Energy Partners/Stonewall LLC ("Green Energy Partners") filed an application with the State Corporation Commission ("Commission") for a certificate of public convenience and necessity ("Certificate") to construct and operate a 750 megawatt natural gas-fired, combined-cycle electric generating facility in Loudoun County, Virginia ("Project"). | ET-204a to Panda Stonewall.12 On December 1, 2021, Potomac Energy Center, LLC, f/k/a Panda Stonewall LLC ("Potomac Energy") filed an application ("Application") requesting that the Commission amend 1 Application of Green Energy Partners/Stonewall LLC, For a certificate ofpublic convenience and necessity for a 750 MW electric generating facility in Loudoun County, Case No.
+  - Location: PUE-2013-00104, Green Energy Partners/Stonewall LLC ("Green Energy Partners") filed an application with the State Corporation Commission ("Commission") for a certificate of public convenience and necessity ("Certificate") to construct and operate a 750 megawatt natural gas-fired, combined-cycle electric generating facility in Loudoun County, Virginia ("Project"). | ET-204a authorizing Panda Stonewall LLC to operate an electric generating facility in Loudoun County, Virginia, is hereby canceled and shall be reissued as amended Certificate No.
+  - read: Potomac Energy Center, LLC f/k/a Panda Stonewall LLC - Application to amend and reissue its Certific (application, 2021-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/65k%2301%21.PDF
+  - read: Potomac Energy Center, LLC - Order Reissuing Certificate - 12/7/21. (order, 2021-12-07): https://www.scc.virginia.gov/docketsearch/DOCS/65m_01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2026-00178**, Potomac Edison Co.: Potomac Edison Co. - for approval and certification of electric transmission facilities: Gore-Stonewall-Millville-Doubs 500 kV and 138kV transmission line upgrade
+  - A; opened 2026-11-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/147368
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Remington Data Center power station (L100001080258)
+
+- **PUR-2026-00063**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Remington CT-Marsh Run CT Lines Line #299 Rebuild Project.
+  - A; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146927
+  - Leads named: Marsh Run, Remington
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Remington power station (L100000402360)
+
+- **PUR-2026-00063**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Remington CT-Marsh Run CT Lines Line #299 Rebuild Project.
+  - A; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146927
+  - Leads named: Marsh Run, Remington
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Spruance power station (L100000104236)
+
+No case matched.
+
+### Tenaska Virginia generating station (L100000401626)
+
+- **PUR-2024-00112**, East Coast Transport, Inc., Tenaska, Inc. Tenaska Virginia Partners, L.P., & Tenaska Operations, Inc.: East Coast Transport, Inc., Tenaska, Inc. Tenaska Virginia Partners, L.P., & Tenaska Operations, Inc. - For approval of arrangements between affiliates pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - Closed; opened 2024-06-24; 5 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145284
+  - Technology: combined-cycle | natural gas-fired
+  - Location: Tenaska Virginia is a limited partnership that converts natural gas into electricity through the operation and management of a natural gas-fired electric generation facility located in Fluvanna County (the “Fluvanna Facility”).
+  - read: East Coast Transport, Inc., Tenaska, Inc. Tenaska Virginia Partners, L.P., & Tenaska Operations, Inc (application, 2024-06-21): https://www.scc.virginia.gov/docketsearch/DOCS/7z%25%2401%21.PDF
+  - read: East Coast Transport, Inc. Tenaska, Inc. Tenaska Virginia Partners, L.P. and Tenaska Operations, Inc (order, 2024-07-09): https://www.scc.virginia.gov/docketsearch/DOCS/802l01%21.PDF
+  - read: East Coast Transport, Inc., et al. - Order Granting Approval - 9/12/24. (order, 2024-09-12): https://www.scc.virginia.gov/docketsearch/DOCS/81bc01%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Vantage Asburn I Data Center power station (L100001083421)
+
+No case matched.
+
+### Vantage Ashburn II Data Center power station (L100001083422)
+
+No case matched.
+
+### Vantage Ashburn III Data Center power station (L100001083423)
+
+No case matched.
+
+### Vantage Fredericksburg Data Center power station (L100001083425)
+
+No case matched.
+
+### Vantage Sterling Data Center VA16 power station (L100001083424)
+
+No case matched.
+
+### Warren County (VA) power station (L100000402361)
+
+- **PUR-2021-00115**, VIRGINIA ELECTRIC AND POWER CO: Application of Virginia Electric and Power Company for Revision of a Rate Adjustment Clause: Rider W, Warren County Power Station, for the Rate Year commencing April 1, 2022
+  - Closed; opened 2021-06-09; 37 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142121
+  - Technology: combined-cycle | natural gas-fired | gas-fired
+  - Megawatts: DESIGN FOR GS-3 RIDER W PRICING m TOTAL GS-3 REVENUE REQUIREMENT $11,627,264 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,361,411 = GS-3 KW RATE $0,571 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,578 PER ON-PEAK KW Company Exhibit No.__ Witness: | DESIGN FOR GS-3 RIDER W PRICING £3 TOTAL GS-3 REVENUE REQUIREMENT $11,627,264 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,361,411 = GS-3 KW RATE $0,571 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 ■= GS-4 KW PRICE (TRANSMISSION) $0,578 PER ON-PEAK KW
+  - Equipment: Q cm" re <1 Ge M J > > M at £ Ox »n re' re' o' M CM -n <r> _ Ox CM CM 00 $ H CM S S 1 © CM ^ x© — r- ~ x©^ rM^ re r-- re tn \© tn tn tn 00 je oo »n CM s OO 00 o o 2 tj-" m" cm" ’4-" m - VO tt m <N SS x© y u _ « <N OO oo CM — X© M oo g « F Ge Ge Ge Ge Ge Ge CM at E- s O £ § O CM Q /«—s •o e? £ § H o 5 s> > 1 o U e?« O JG Z 1 8 2 2’S ■? ’E f H P3 a: 5 o at s 8 9 a si S' 3 Q = m < t “4 < "c □ 1?
+  - Location: Through its Application, the Company seeks to recover costs associated with the Warren County Power Station, a natural gas-fired combined-cycle electric generating facility and associated transmission interconnection facilities located in Warren County, Virginia.3 1 Application of Virginia Electric and Power Company, For revision ofrate adjustment clause: | My testimony supports the Company’s 2021 Annual Update to the Rider W rate 13 adjustment clause (“RAC”) for the Warren County Power Station, a 1,342 megawatt 14 (nominal) natural gas-fired combined-cycle electric generation facility and associated 15 transmission interconnection facilities located in Warren County, Virginia (collectively, 16 the “Warren County Project” or the “Project”). | PUR-2020-00103 Rider W - Warren County Power Station Appendix C Rider W History 1 Rider W is designed to recover costs associated with the Warren County Power Station 2 a 1,342-megawatt natural gas-fired combined-cycle electric generating facility and associated 3 transmission interconnection facilities constructed in Warren County, Virginia. | Through its Application, the Company seeks to recover costs associated 15 with the Warren County Power Station, a 1,342-megawatt (nominal) gas-fire combined- 16 cycle generating facility, and associated interconnection facilities located in Warren 17 County, Virginia (collectively, the "Warren County Facilities").
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51w601%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51w801%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51w901%21.PDF
+  - read: Virginia Electric and Power Company - Tariff sheet with revised rates effective for usage on and aft (application, 2022-02-24): https://www.scc.virginia.gov/docketsearch/DOCS/6mwk01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter stating that the Company's revised rate adjustmen (application, 2022-02-25): https://www.scc.virginia.gov/docketsearch/DOCS/6n6g01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application, consisting of 12, Typed Pages and Fil (application, 2022-01-12): https://www.scc.virginia.gov/docketsearch/DOCS/6d6401%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 2/8/22. (order, 2022-02-08): https://www.scc.virginia.gov/docketsearch/DOCS/6j9101%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3C - Confidential Application, consisting of 12, Typed (application, 2022-01-12): https://www.scc.virginia.gov/docketsearch/DOCS/6d6501%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2021-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/51w701%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony prepared by: R. Chri (testimony, 2021-12-08): https://www.scc.virginia.gov/docketsearch/DOCS/65q%2501%21.PDF
+  - read: Virginia Electric and Power Company - Rebuttal Testimony. (testimony, 2021-12-22): https://www.scc.virginia.gov/docketsearch/DOCS/68%23%2301%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 4 - Direct Testimony of Christopher D. Dibble, consist (testimony, 2022-01-12): https://www.scc.virginia.gov/docketsearch/DOCS/6d6601%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+- **PUR-2022-00090**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider W, Warren County Power Station, For the Rate Years Commencing April 1, 2023 and April 1, 2024
+  - Closed; opened 2022-06-13; 50 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143173
+  - Technology: combined-cycle | natural gas-fired
+  - Megawatts: TOTAL GS-3 REVENUE REQUIREMENT $10,154,557 DIVIDED BY TOTAL GS-3 KW DEMANDS 17,420,890 = GS-3 KW RATE $0,583 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974184 = GS-4 KW PRICE (TRANSMISSION) $0,443 PER ON-PEAK KW Rider W Workpapers (Rate Year 2) VIRGINIA ELECTRIC AND POWER COMPANY RIDER W FORECAST KWH SALES AND CUSTOMERS BY REVENUE CLASS INCLUDES MICRON p REVENUE CLASS=A. | DESIGN FOR GS-3 RIDER W PRICING @9 TOTAL GS-3 REVENUE REQUIREMENT $10,757,275 DIVIDED BY TOTAL GS-3 KW DEMANDS 18,822,684 = GS-3 KW RATE $0,572 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974184 = GS-4 KW PRICE (TRANSMISSION) $0,422 PER ON-PEAK KW
+  - Equipment: C^p I Filing Schedule 4?6B Statement Page 1 of^6 Application of Virginia Electric and Power Company I For revision of rate adjustment clause: | The increase in O&M expenditures 17 is primarily due to the decision to move the CRI/TMK rotor refurbishment, which was a 18 leased rotor from Mitsubishi to assist with moving to staggered unit outages, from 2025 19 to 2022.
+  - In service: The Warren County Power Station began commercial operations on December I 10, 2014, therefore, the enhanced ROE adder of 100-basis points will cease after December 9, I 5 I I a I a 2024. | The Warren County Power Station began commercial operations on December 10, 2014, therefore, the enhanced ROE adder of 100-basis points will cease after December 9, 5 2024.
+  - Location: My testimony supports the Company’s 2022 Biennial Update to the Rider W rate 13 adjustment clause (“RAC”) for the Warren County Power Station, a 1,342 megawatt 14 (nominal) natural gas-fired combined-cycle electric generation facility and associated 15 transmission interconnection facilities located in Warren County, Virginia (collectively, 16 the “Warren County Project” or the “Project”).
+  - read: Virginia Electric and Power Company - Public Version - Key documentation supporting the project and  (application, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bpy01%21.PDF
+  - read: Virginia Electric and Power Company - Letter enclosing Rider W tariff sheet for Rate Year 1 and Ride (application, 2023-03-01): https://www.scc.virginia.gov/docketsearch/DOCS/7qmf01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's revised tariff (application, 2023-03-01): https://www.scc.virginia.gov/docketsearch/DOCS/7qmy01%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging receipt of Company's revised tariff sheet (application, 2023-05-31): https://www.scc.virginia.gov/docketsearch/DOCS/7sk801%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Application of Virginia Electric and Power  (application, 2023-01-11): https://www.scc.virginia.gov/docketsearch/DOCS/7p%25201%21.PDF
+  - read: Virginia Electric and Power - Final Order - 2/23/22. (order, 2023-02-23): https://www.scc.virginia.gov/docketsearch/DOCS/7qgm01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Letter enclosing Table of Conte (application, 2023-05-30): https://www.scc.virginia.gov/docketsearch/DOCS/7sjb01%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging receipt of Company's Table of Contents an (application, 2023-05-31): https://www.scc.virginia.gov/docketsearch/DOCS/7sk901%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2C - Confidential Application of Virginia Electric and (application, 2023-01-11): https://www.scc.virginia.gov/docketsearch/DOCS/7p%25301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application, Direct Testimony, and Schedules. (testimony, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bx001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application, Direct Testimony, and Schedules. (testimony, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bx101%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application, Direct Testimony, and Schedules. (testimony, 2022-06-13): https://www.scc.virginia.gov/docketsearch/DOCS/7bx201%21.PDF
+  - Match: name in the case caption, check it is this plant and not a county or town
+
+### Wise Innovation Hub power station (L100001083407)
+
+No case matched.
+
+### Wolf Hills Energy power station (L100000402086)
+
+No case matched.
+
+### Yorktown power station (L100000104246)
+
+No case matched.
+
+## Key cases that match no GEM plant (leads, possible new plants, uprates or retirements)
+
+- **PUR-2021-00013**, Virginia Electric and Power Co.: Virginia Electric and Power Co. - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations
+  - Closed; opened 2021-01-19; 72 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/141727
+  - Megawatts: DESIGN FOR GS-3 RIDER E PRICING paDaacossmsonnoocannongccocsass Uni TOTAL GS-3 REVENUE REQUIREMENT $8,033,298 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,632,433 = GS-3 KW RATE $0,371 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974186 = GS-4 KW PRICE (TRANSMISSION) $0,306 PER ON-PEAK KW Company Exhibit No.__ Virginia Electric and Power Company Witness: | DESIGN FOR GS-3 RIDER E PRICING BsassBaBBaBasssssBsBsaAaaanse&a TOTAL GS-3 REVENUE REQUIREMENT 58,033,298 DIVIDED BY TOTAL GS-3 KtV DEMANDS 21,632,433 = GS-3 KW RATE SO.371 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974186 O GS-4 KW PRICE (TRANSMISSION) 50.306 PER ON-PEAK KW Company Exhibit No.
+  - Equipment: None of the cost categories are 4 projected to exhibit variances greater titan 5% from the original project budget. 5 LVWWTS 6 The overall project forecast for LVWWTS is approximately $1.6 million above the 7 original budget, but there have not been material changes in the forecast from the 8 previous Rider update filing. | Commercial On-line Date (COD) a o o This Model Starts p: a! ,'T ,4) if&aS '5 '5 -p | o iffff g * I \ £5 3 •8 SS« * o 2L? ■gfifi-s o iS X X Company Exhibit No-.^M Witness: | CD O 2? .SP‘ S8 a g .a. e o CN o O 0- cio $ O) 1 S2 tM. & 8 04 O a o Q o O O 0 o 1 o iff I 1 ii This Model Starts I Q I S’ 2 nj — £ it nn 8 2 S 5 c. c ■s ^ a: 2? | CAG Filing Schedulej£6B Statemenj 4 Page 3 61^4 Corrected April 16, 2621 U • I * • I O& M endon Company Exhibit No.__ Witness:
+  - Retirements: These 17 units will be retired after they meet their capacity obligations to PJM in 2023.
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9h01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9%2401%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9j01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9k01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9l01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9m01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9n01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9_01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2021-01-19): https://www.scc.virginia.gov/docketsearch/DOCS/4r9p01%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging the receipt of Revised Tariff Sheet. (application, 2023-02-22): https://www.scc.virginia.gov/docketsearch/DOCS/7qf_01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application, consisting of 15 Typed Pages and Fili (application, 2021-06-09): https://www.scc.virginia.gov/docketsearch/DOCS/528d01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application, consisting of 15 Typed Pages and Fili (application, 2021-06-09): https://www.scc.virginia.gov/docketsearch/DOCS/528%2301%21.PDF
+- **PUR-2021-00018**, Appalachian Power Company: Appalachian Power Company - For approval of a rate adjustment clause pursuant to VA Code section 56-585.1 A 4
+  - Closed; opened 2021-03-08; 39 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/141738
+  - Megawatts: One objective in the rate design of 6 these classes is to develop rates in a way that deters rate migration between classes 7 particularly when a customer may be eligible for service under both classes, as is the case 8 for MGS/GS customers (load requirements of 25 to 1,000 kW).
+  - read: Appalachian Power Company - Application for approval to implement factors to recover its actual and  (application, 2021-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/4s8x01%21.PDF
+  - read: Appalachian Power Company - Application for approval to implement factors to recover its actual and  (application, 2021-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/4s8y01%21.PDF
+  - read: Appalachian Power Company - Rider T-RAC tariff filing. (application, 2021-06-07): https://www.scc.virginia.gov/docketsearch/DOCS/51k901%21.PDF
+  - read: Appalachian Power Company - Letter enclosing approved APCo Tariff Revisions. (application, 2021-06-23): https://www.scc.virginia.gov/docketsearch/DOCS/545401%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 - Application including Schedule 46, filed 3/5/21. (application, 2021-04-26): https://www.scc.virginia.gov/docketsearch/DOCS/4t9101%21.PDF
+  - read: Appalachian Power Company - Letter stating Appalachian will not file comments on the Hearing Examine (report, 2021-05-03): https://www.scc.virginia.gov/docketsearch/DOCS/4%25ql01%21.PDF
+  - read: Appalachian Power Company - Final Order - 5/18/21. (order, 2021-05-18): https://www.scc.virginia.gov/docketsearch/DOCS/4xww01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony prepared by: Edward R. Kaufman, Division of Uti (testimony, 2021-04-09): https://www.scc.virginia.gov/docketsearch/DOCS/4sx%2501%21.PDF
+  - read: Appalachian Power Company - Rebuttal Testimony. (testimony, 2021-04-16): https://www.scc.virginia.gov/docketsearch/DOCS/4t2401%21.PDF
+  - read: Appalachian Power Company - Exhibit 3 - Direct Testimony of Brian J. Frantz, consisting of 1 Summary (testimony, 2021-04-26): https://www.scc.virginia.gov/docketsearch/DOCS/4t9201%21.PDF
+  - read: Appalachian Power Company - Exhibit 4 - Direct Testimony of Michelle M. Howell, consisting of 1 Summ (testimony, 2021-04-26): https://www.scc.virginia.gov/docketsearch/DOCS/4t9301%21.PDF
+  - read: Appalachian Power Company - Exhibit 5 - Direct Testimony of Jennifer B. Sebastian, consisting of 1 S (testimony, 2021-04-26): https://www.scc.virginia.gov/docketsearch/DOCS/4t9401%21.PDF
+- **PUR-2021-00045**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated rider CCR, for recovery of costs incurred to comply with VA Code section 10.1-1402.03
+  - Closed; opened 2021-03-01; 101 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/141870
+  - Equipment: JRR Schedule&6B Filing Schedu!eJ_dB Statement13 Page r* I S’ S 3 to W V» U> V* V* 2 a § 1 I m w v> vy v> v» v* tn I 2 8 t/v v» <A vt tn v> v> i'? §. | JW Filing Schedule$6B Statemt|nr3 Statei Page£o£9i ! ^39 § Mgj ggs'S.S. a » e» ! pis ipB! ^^4 a ! « |1^ mh 5 B§8!-!
+  - read: Virginia Electric and Power Company - Public Version - Petition for approval of a rate adjustment cl (application, 2021-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/4s4%2301%21.PDF
+  - read: VA Electric & Power Co - Public Version - Petition for approval of a rate adjustment clause, designa (application, 2021-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/4s4k01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Petition for approval of a rate adjustment clause, designa (application, 2021-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/4s4l01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Petition for approval of a rate adjustment clause, designa (application, 2021-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/4s4m01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Petition for approval of a rate adjustment clause, designa (application, 2021-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/4s4n01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Petition for approval of a rate adjustment clause, designa (application, 2021-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/4s4_01%21.PDF
+  - read: Virginia Committee for Fair Utility Rates - Agreement to Adhere to Protective Order signed by Stephe (application, 2021-06-07): https://www.scc.virginia.gov/docketsearch/DOCS/51j401%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition, consisting of 12 Typed Pages and Filing  (application, 2021-07-27): https://www.scc.virginia.gov/docketsearch/DOCS/5cc501%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition, consisting of 12 Typed Pages and Filing  (application, 2021-07-27): https://www.scc.virginia.gov/docketsearch/DOCS/5cc601%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition, consisting of 12 Typed Pages and Filing  (application, 2021-07-27): https://www.scc.virginia.gov/docketsearch/DOCS/5cc701%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES - CD containing Extraordinarily Sensitive  Petitio (application, 2021-07-27): https://www.scc.virginia.gov/docketsearch/DOCS/5cc801%21.PDF
+  - read: Virginia Electric and Power Company - Staff Comments to the Hearing Examiner's Report issued on 9/3/ (report, 2021-09-24): https://www.scc.virginia.gov/docketsearch/DOCS/5_8b01%21.PDF
+- **PUR-2021-00047**, Appalachian Power Company: Appalachian Power Company - For approval of rate adjustment clause - Dresden Generating Facility
+  - Closed; opened 2021-06-02; 46 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/141872
+  - Technology: combined-cycle | gas-fired | natural gas-fired
+  - Megawatts: ISSfiS Jdi= |iMi @9 § I a sf s! e § s i II I g 3 s’ S’ s a § §i 5 H 9 5 X tn §■ 5s co 5 ! i § § I R I i o ! mm- OP I 2II“ UJ o SS38 E h PL i £ 1 MW t a x c? c<" m'gs rt ^*» «*» '"‘ „■ 8’g CM ihi pH shi •o § Q 83 88 88 88 8 o 8 3 I 8 o b. b. k k. o o o o 88 8 3 ii §5 <X it i3 s 2 §i H i § 8 o 8 S 8 S S 8883 3 1 ? f ? s a o iiii'Iillliif iiiili § s § s s 8§L e 33333333 3383 H £ tn S° § 3 § 1 UH c A. g ss !!■ i £ i O. | I HMD I r/an»WU t MMUB3I I tuna u*u * M'AlLM ajim Ur> iNaMtttc**- im t m’-DIBlt LHLOUI I I tap-xMlll I rufljurt i U.M»> UM.1J MJ4MW* «Lnu» i njnmkk iiaj’iD » t mmiib i HtnUUfl t n*>ui M?7IU ItCMAIXO HttW LFCattirmOodal ■ue.— • CIlDt > «kO im nJC.«» 15W njur > OJILW I l»,W l2% U41M1 OCin4jiw^i AKjieaMIOcMl «Kk*kwr»v»vi wxrMwvi .rw n» I <HRtl * I LtV.’M liXJf.- —-HT1U. ‘"‘i— AIOIMMMCXAiaVA Ata* SuMsVAAnse I VW. | The RAC ("G-RAC") 15 is designed to recover the costs associated with APCo's Dresden Generating Plant 1 1 ("Dresden"), a 665 megawatt natural gas-fired combined-cycle generating plant located in 2 Dresden, Ohio. i 3 Specifically, my testimony will discuss the Company's proposed revenue allocation 4 methodologies and rate design. | PUR-2019-00038), that "[t]he Dresden facility has undergone upgrades that the Company estimates have increased its Winter Net Real Power Capability from 613MW to 659MW and its summer PJM capacity from 555MW to 558MW." See Ex. 8 (Helmick Direct) at 2, Case No.
+  - Equipment: "For this world class The online application allows applicants to ap- 1°7 p m The "Moana Jr" ccss here any way we can." manufacturer to return to Pulaski ply at lhe r convenience from any laptop or desktop C4SI Performing Xaloy CEO Kamal K.
+  - Location: Virginia VoniiHfltrniite tdan arnendmcBt and m ten of the Cuonl) I vtJe The pripcHtc*» 'd'pxl tn thne ic- to camWer the requrtt lined below at a tpcclal |lnirtnotH’<*uat) ZufflnghjdirMiue tti amend So* qaetu ate c« • • ._ ,.................. ..........Uuf parcel' uiul l«2.1R3aii^iotbe __uiU! mretiflg. | The rec­ reation site ie located in Scott County and is cur­ Appaleebisn Telemen- Shepard. 1853 Mabe* onp I--? tai Health Network's Stanleytown R^d, Road. rently closed due to the lack of a rampground hMl.
+  - read: Appalachian Power Company - Petition for approval of a rate adjustment clause and Request for Waiver (application, 2021-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/50gy01%21.PDF
+  - read: Appalachian Power Company - Tariff Compliance Filing. (application, 2022-03-31): https://www.scc.virginia.gov/docketsearch/DOCS/6v7s01%21.PDF
+  - read: Appalachian Power Company - Letter acknowledging receipt of Company's clean version of a revised Sch (application, 2022-04-21): https://www.scc.virginia.gov/docketsearch/DOCS/703601%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 - Petition and Filing Schedules, filed 6/1/21. (application, 2021-11-17): https://www.scc.virginia.gov/docketsearch/DOCS/616301%21.PDF
+  - read: Appalachian Power Company - Letter stating that Appalachian Power Company will not file comments on  (report, 2021-12-07): https://www.scc.virginia.gov/docketsearch/DOCS/65gs01%21.PDF
+  - read: Appalachian Power Company - Final Order - 1/28/22. (order, 2022-01-28): https://www.scc.virginia.gov/docketsearch/DOCS/6gq%2401%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 1 of 5 - Testimony of Anna L. Clayton, D (testimony, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qp%2501%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 2 of 5 - Testimony of Anna L. Clayton, D (testimony, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qpv01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 3 of 5 - Testimony of Anna L. Clayton, D (testimony, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qpw01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 4 of 5 - Testimony of Farris M. Maddox,  (testimony, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qpx01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 5 of 5 - Testimony of Katya Kuleshova, D (testimony, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qpy01%21.PDF
+  - read: Appalachian Power Company - Letter stating that Appalachian Power Company will not file rebuttal tes (testimony, 2021-10-12): https://www.scc.virginia.gov/docketsearch/DOCS/5s%40r01%21.PDF
+- **PUR-2021-00083**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider GT, under VA Code section 56-585.1 A 6
+  - Closed; opened 2021-04-27; 57 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142070
+  - Megawatts: This initial roll out of the map addresses large 4 scale DER installations (i.e., 1 MW or greater) connecting directly to the distribution 5 grid. | In order to calculate the appropriate 19 forecast demand units, the ratio of forecast kWh to actual 2020 kWh is applied to the 20 actual 2020 kW distribution demand units, resulting in a calculation of kW distribution 21 demand units for the proposed rate year. | Plus Distribution Demand Charge First 700 kW of Distribution Demand @ $ 2.507 per kW Next 4,300 kW of Distribution Demand @ $ 2.002 per kW Additional kW of Distribution Demand @ $ 1.724 per kW 3. | Plus Generation Adjustment Demand Charge First 700 kW of Demand @ ($0,982) per kW Next 4,300 kW of Demand @ ($0,784) per kW Additional kW of Demand @ ($0,675) per kW 3.
+  - Equipment: Electric vehicles (“EVs”) continue to gain market share, largely due to advancements in 7 battery technology, additional EV model availability, declining costs, and benefits 8 provided to customers and the environment. | Any 15 portion of distribution plant above this minimum would then be the demand component. 16 For example, within the Company’s model, the minimum system component for Account 17 364 is a 35 foot pole. | Miller joined the Customer Rates Department in 2015, beginning as an intern and then becoming a full-time employee as a Regulatory Analyst I in 2016, working with the Company’s cost of service model. | II It Q6 88 55 92 ae a? ss as S! # II £ ge £ S £g 23 5? 88 88 55 23 88 ’T «» u_ ffl * § i 1 o s o i no S 8 • J Company Exhibit No.
+  - read: Virginia Electric and Power Company - Petition and Request for Limited Waivers. (part 1 of 4) (application, 2021-08-13): https://www.scc.virginia.gov/docketsearch/DOCS/5f%23x01%21.PDF
+  - read: Virginia Electric and Power Company - Petition and Request for Limited Waivers. (part 2of 4) (application, 2021-08-13): https://www.scc.virginia.gov/docketsearch/DOCS/5f%23y01%21.PDF
+  - read: Virginia Electric and Power Company - Petition and Request for Limited Waivers. (part 3 of 4) (application, 2021-08-13): https://www.scc.virginia.gov/docketsearch/DOCS/5f%23z01%21.PDF
+  - read: Virginia Electric and Power Company - Petition and Request for Limited Waivers. (part 4 of 4) (application, 2021-08-13): https://www.scc.virginia.gov/docketsearch/DOCS/5ff001%21.PDF
+  - read: Virginia Electric and Power Company - Company's New and Revised Tariff Sheets effective 6/1/22. (application, 2022-05-20): https://www.scc.virginia.gov/docketsearch/DOCS/76ms01%21.PDF
+  - read: Virginia Electric and Power Company - Order Granting Waiver - 5/6/21. (order, 2021-05-06): https://www.scc.virginia.gov/docketsearch/DOCS/4v%40t01%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 2 - Petition and Supporting Schedules, filed with the Co (application, 2022-03-23): https://www.scc.virginia.gov/docketsearch/DOCS/6t%24h01%21.PDF
+  - read: Virginia Electric and Power Company - Staff Comments to the Senior Hearing Examiner's Report issued  (report, 2022-05-04): https://www.scc.virginia.gov/docketsearch/DOCS/733301%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 5/13/22. (order, 2022-05-13): https://www.scc.virginia.gov/docketsearch/DOCS/753p01%21.PDF
+  - read: Virginia Electric and Power Company - Order Nunc Pro Tunc - 5/19/22. (order, 2022-05-19): https://www.scc.virginia.gov/docketsearch/DOCS/76kz01%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony. (part 1 of 4 - Testimony of Scott C. (testimony, 2022-02-22): https://www.scc.virginia.gov/docketsearch/DOCS/6m%23j01%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony. (part 2 of 4 - Testimony of Phillip  (testimony, 2022-02-22): https://www.scc.virginia.gov/docketsearch/DOCS/6m%23k01%21.PDF
+- **PUR-2021-00102**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval of a Rate Adjustment Clause Pursuant to VA Code Section 56-585.1 A 4
+  - Closed; opened 2021-05-24; 63 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142103
+  - Megawatts: Transmission demand for the customers serviced by 2 DOMLSE totaled 16,266.2 MW at the time of the 2020 Dom Zone NSPL. 3 Please continue your discussion of the NITS rate. 4 The annual NITS rate of $61,729.41 per MW is apphed to the DOMLSE transmission 5 demands described above to calculate the NITS expense. | As shown on Schedule 2, Page 1, Table 2, Line 1, the application 3 of the allocation factor to the Total TEC to the Dom Zone based on DOMLSE’s 4 megawatt (“MW”) contribution to the Dom Zone Network Service Peak Load results in 5 total TEC of $18,231,086 to DOMLSE. | (ii) 75% of the highest average kW measured 23 in any 30-minute interval during the on-peak hours of the billing months of June through 8 M © UF3 1 September of the preceding 11 billing months; or (iii) 100 kW. | PUR-2021 -00058, and similar to Rate 8 Schedules 1 and 1G, the Company is proposing transmission-related standby charges for 9 residential eligible customer-generators with an installed capacity of more than 15 kW 10 that are served under Rate Schedule IS.
+  - Equipment: I ut «» I! &I ' I si >A 5 5 3 ». a 1 Is5' 332 a EcSt ££ 1 a * s S'2 a «* «• 111, ifs II IH Is l!.|t!I 5 ft Ot S RS's SE |» gs'a aa gE EE c. =. t t «e ® ct si . | DMW PJM Settlement, lnSe"0„;“ 2750 Monroe Blv^ge 105 of 4g8 Settlement Audubon, PA 19403 CUSTOMER ACCOUNT: | DMW PJM Settlement, In Schedule 46A Statement 12 © l*v Settlement ^ 2750 Monroe Bly4,ge 1130f498 m ■att-QLL ^ © i)£ Audubon, PA 19403 CUSTOMER ACCOUNT: | DMW PJM Settlement, 'HV:!Settlement*^ 2750 Monroe Blvu^ge ne of 498 Audubon, PA 19403 CUSTOMER ACCOUNT:
+  - In service: What are the costs of new facilities that the Company has projected to be added to 19 transmission plant in-service for 2021 that were used to calculate the 2021 NITS 20 rate? 21 A. | The Company has projected approximately $835.6 million of additions to transmission 22 plant in-service that was used to calculate its 2021 NITS rate. | This amount was offset by 23 retirements and other adjustments, resulting in $803.1 million of projected net additions 28 1 to transmission plant in-service for 2021. | Please provide a brief description for each of the categories of project types that 8 represent the projected net additions to transmission plant in-service for 2021. 9 A.
+  - Retirements: This amount was offset by 23 retirements and other adjustments, resulting in $803.1 million of projected net additions 28 1 to transmission plant in-service for 2021.
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4yj701%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4yj801%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4yj901%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4yk%4001%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4ykb01%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4ykc01%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4ykd01%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4yk%2301%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4ykf01%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4ylg01%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4ylh01%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of a rate adjustment clause pursuant  (application, 2021-05-21): https://www.scc.virginia.gov/docketsearch/DOCS/4yl%2401%21.PDF
+- **PUR-2021-00118**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of rate adjustment clause Rider - US 3
+  - Closed; opened 2021-08-03; 48 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142124
+  - Technology: combined cycle
+  - Megawatts: (i) Colonial Trail West Solar Facility (“CTW Solar”), an approximately 142 megawatt (“MW”) (nominal alternating current (“AC”)) facility located in Surry County; and (ii) Spring Grove 1 Solar Facility (“SGI Solar”), an approximately 98 MW (nominal AC) facility located in Surry County (collectively, the “US-3 Solar Projects” or the “Projects”). | As Company Witness Prideaux explains, the total forecasted costs for the combined US-3 Solar Projects are still on budget and the total forecast remains at $409.9 million (excluding financing costs), or $1,708 per kilowatt at the 240 MW (nominal AC) rating. | TOTAL GS-3 REVENUE REQUIREMENT $4,839,816 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,493,326 = GS-3 KW RATE $0,236 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,237 PER ON-PEAK KW
+  - Equipment: I Hl is ..P Ji1 a si IlJ 0 Jlllfci PMlilli il lillllllllbi I] a ? ) § c a i? «§ i “1 WmSuRJc [Jfi0 i$p M • I- o §a|« seee o<a= EO f I" gH pxs «r°E EE !£« gg I 1- I gE-§ |EES <U li 5“”E SE | gE»§ IeJS SSI I i" F’’ ’’ k «■ 11- i' §8»§ ISIJS Ef’E ES jSsS —= § i- M fs« ff ?g°°S EE I 28 sw I >• | §a-§ Ssss 4°°£ BB r m I ?:- !! ?M lass Vs 5£ css §§! | These plans are based on third-party service agreements, land lease 9 agreements, manufacturer-recommended capital replacements, asset retirement obligation 10 accretion expenses and expected insurance expenses. | (M £ dl d ge> n rn a - ’t ri CM — HliJ a & So <3 v» Vi <n e* m c£| m £ o ' CM 00 8 |r 8 8 ' sx B!
+  - In service: Prideaux explains the following status updates as they relate to the US-3 Solar Projects: • CTW Solar was placed into commercial operations on December 26, 2019, and construction activity in 2020 primarily focused on re-establishment of vegetation as required for Virginia Department of Environmental Quality permit compliance. | As discussed by Company Witness Prideaux, CTW Solar began commercial 8 operations in December 2019 and SGI Solar began commercial operations in November 9 2020. | The US-3 plant in service and 12 construction work in progress balance was $289.61 million as of December 31, 2019, 13 and capital expenditures during 2020 totaled $109.70 million.16 Staff did not discover any material discrepancies in this year's audit. | Harrii^ Schedule Page 2 of jf* Virginia Electric and Power Company Spring Grove 1 Solar Project Cash Working Capital Pre-COD January 1, 2020 to November 30, 2020 Working Expense Capital Average Daily (Lead) Lag Net (Lead) (Provided) Line No.
+  - Location: (i) Colonial Trail West Solar Facility (“CTW Solar”), an approximately 142 megawatt (“MW”) (nominal alternating current (“AC”)) facility located in Surry County; and (ii) Spring Grove 1 Solar Facility (“SGI Solar”), an approximately 98 MW (nominal AC) facility located in Surry County (collectively, the “US-3 Solar Projects” or the “Projects”). | The purpose of my testimony is to provide the status of construction of the approximately 14 142 megawatt (“MW”) (nominal alternating current (“AC”)) Colonial Trail West Solar 15 Facility located in Surry County (“CTW Solar”); and the approximately 98 MW AC 16 Spring Grove 1 Solar Facility located in Surry County (“SGI Solar”) (together, the “US-3 17- Solar Projects” or the “Projects”).
+  - read: Virginia Electric & Power Company - Public Version - Application for revision of rate adjustment cla (application, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c2q01%21.PDF
+  - read: Virginia Electric and Power Company - Rider US-3 - US-3 Solar Projects tariff sheet with revised rat (application, 2022-04-27): https://www.scc.virginia.gov/docketsearch/DOCS/71d701%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of revised tariff sheets an (application, 2022-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/7_s%2301%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application (12 pages), Filing Schedules 3, 3A, 4, (application, 2022-03-01): https://www.scc.virginia.gov/docketsearch/DOCS/6_8%4001%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application (12 pages), Filing Schedules 3, 3A, 4, (application, 2022-03-01): https://www.scc.virginia.gov/docketsearch/DOCS/6_8b01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 3/24/22. (order, 2022-03-24): https://www.scc.virginia.gov/docketsearch/DOCS/6tg401%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2C - Confidential Application (12 pages), Filing Sched (application, 2022-03-01): https://www.scc.virginia.gov/docketsearch/DOCS/6_8c01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Appli. for revision of rate adjustment clause:  (testimony, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c2r01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Appli. for revision of rate adjustment clause:  (testimony, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c2s01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Appli. for revision of rate adjustment clause:  (testimony, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c2t01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Appli. for revision of rate adjustment clause:  (testimony, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c2%2501%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (testimony, 2022-01-31): https://www.scc.virginia.gov/docketsearch/DOCS/6hdj01%21.PDF
+- **PUR-2021-00119**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of rate adjustment clause US-4
+  - Closed; opened 2021-08-03; 45 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142125
+  - Technology: combined cycle
+  - Megawatts: As Company Witness Prideaux explains, the total forecasted costs for the US-4 Solar Project are still on budget and the total forecast remains at $145.6 million (excluding financing costs), or $1,456 per kilowatt at the 100 MW (nominal AC) rating. | DESIGN FOR GS-3 RIDER US-4 PRICING 0 TOTAL GS-3 REVENUE REQUIREMENT $1,486,960 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,493,326 = GS-3 KW RATE $0,073 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974222 = GS-4 KW PRICE (TRANSMISSION) $0,074 PER ON-PEAK KW Company Exhibit No. | DESIGN FOR GS-3 RIDER US-4 PRICING es TOTAL GS-3 REVENUE REQUIREMENT $1 ,486,960 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,493,326 = GS-3 KW RATE $0,073 PER ON-PEAK KW C.
+  - Equipment: I R0O o« r !b""SR6 © © © ff o B s[ gss« k«b=”ii Jl ! !«ook?3 © z I! egg- °s“6>sl I- ! ^oogjg [oC© ’ga§ K 1^’ ogofi ■I?! •i ;• I Roogaj •§&' l©9o: i gg?- ’S’o'Bbl^ 1* S, ■ iRoogeg gaS HIS’-O-• g ge&o =aoS 'Kg I© Bo I’l I I v'|L ~ |°o’0s5 i||s-’Ba - .L. | These plans are based on third-party service agreements, land lease 21 agreements, manufacturer-recommended capital replacements, asset retirement obligation 22 accretion expenses, and expected insurance expenses.
+  - In service: Since January 20, 2021, the site has produced test energy, and the Project was placed into commercial operations on July 6, 2021. | Because the Project has not yet been in service for a full calendar year, the 2021 Annual Update does not include any information related to performance or adjustments related to the Performance Guarantee. | Since January 20,2021, the site has produced test energy, and the Project was placed into commercial operations on July 6,2021. | Since January 20, 2021, the site has 20 produced test energy, and the Project was placed into commercial operations on July 6, 21 2021.
+  - Location: Prideaux provides the status of construction of the approximately 100 megawatt (“MW”) (nominal alternating current (“AC”)) Sadler Solar Facility located in Greensville County, Virginia (“Sadler Solar,” “US-4 Solar Project,” or the “Project”), as well as the actual construction expenditures through December 31,2020, and projected construction expenditures through 2021 and 2022. | My testimony addresses the development of the revenue requirement in support of the 13 2021 Annual Update to the Rider US-4 rate adjustment clause (“RAC”) for the 14 approximately 100 megawatt (“MW”) (nominal alternating current (“AC”)) Sadler Solar 15 Facility located in Greensville County, Virginia ( “Sadler Solar,” “US-4 Solar Project,” 16 or the “Project”).
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c3001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c3501%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c3601%21.PDF
+  - read: Virginia Electric and Power Company - Rider US-4 - US-4 Solar Projects tariff sheet with revised rat (application, 2022-04-27): https://www.scc.virginia.gov/docketsearch/DOCS/71d801%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application, consisting of 12 Typed Pages and Fili (application, 2022-02-15): https://www.scc.virginia.gov/docketsearch/DOCS/6l3901%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 3/18/22. (order, 2022-03-18): https://www.scc.virginia.gov/docketsearch/DOCS/6ry%2301%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2C - Confidential Application, consisting of 12 Typed  (application, 2022-02-15): https://www.scc.virginia.gov/docketsearch/DOCS/6l3%4001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c3101%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c3201%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c3301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2021-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/5c3401%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Testimony. (part 1 of 3 - Prefiled T (testimony, 2022-01-25): https://www.scc.virginia.gov/docketsearch/DOCS/6g3s01%21.PDF
+- **PUR-2021-00201**, Virginia Electric and Power Company: Virginia Electric and Power Company - 2021 Update to its 2020 IRP according to VA Code section 56-597
+  - Closed; opened 2021-09-01; 9 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142389
+  - Technology: combustion turbine | gas-fired | natural gas-fired | peaking
+  - Megawatts: On February 1, 2021, the SCC issued • Placed approximately 250 MW of Company-owned its Final Order on the 2020 Plan setting forth information for solar in service (in 2020); the Company to include in future integrated resource plans • Developed and plans to petition for approval and update filings. | In certain approximately 256 MW of solar and 33 MW of energy instances, the Company evaluates the longer 25-year storage; period of 2022 to 2046 (the "Study Period"). | It is also worth nuclear units at North Anna Power Station; noting that this 2021 Update is a snapshot in time amidst a continuing global pandemic, adding to the usual caveats • Completed construction of the 12 MW Coastal about the dynamic nature of long-term planning. | For context, the Company and C are very similar over the first 15 years.This general currently has approximately 100 MW of energy alignment suggests a common pathway for the Company storage under development, in addition to its to pursue now while allowing new technologies to mature. 16 MW of pilot projects.
+  - Equipment: PJM's model selection with a better understanding of PJM modeling and forecast criteria suggest that its forecast is more focused on short­ results, present significant technical and practical challenges term accuracy. | Specifically, PJM model testing has been and call into question the use of the PJM load forecast in focused on higher accuracy in the 3-year forecast horizon, a long-term planning model.These challenges include: | Instead, PJM forecasts non-data in its model as one of the key forecast methodology center zonal load separately, making the cause and effect of changes.This change was based on the model accuracy economic variables more difficult to isolate in its forecast results of short-term (i.e., one to three years out) historical models. out-of-sample testing. | PJM issues its load forecast report once testing, use of such a variable represents gaps in model a year in late December or early January.2 By the time specification that should be directly addressed, especially the forecast is utilized in the Company's modeling, the when the results are to be relied upon for long-term assumptions, which are mostly locked in by September planning.
+  - Retirements: If the Company retires all carbon-emitting units by the end of 2045, approximately 10 GW of new incremental battery storage would be needed to continue to reliably As can be seen in the table above. | Plan A is presented retires all carbon-emitting units by the end of 2045, in compliance with SCC and NCUC orders and for cost approximately 10 GW of new incremental battery storage comparison purposes only. | Based on these factors, the retirement of the three biomass units was Bear Garden $149 $119 $9 $159 modeled in 2028 in Alternative Plans B and C in order to meet the VCEA biomass retirement date. | Chesterfield units 5 & 6 will be deactivated no later than May 31, 2023.
+  - read: Virginia Electric and Power Company - 2021 Update to the 2020 Integrated Resource Plan. (part 1 of 3 (application, 2021-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/5jk%2501%21.PDF
+  - read: Virginia Electric and Power Company - 2021 Update to the 2020 Integrated Resource Plan. (part 2 of 3 (application, 2021-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/5jkv01%21.PDF
+  - read: Virginia Electric and Power Company - 2021 Update to the 2020 Integrated Resource Plan. (part 3 of 3 (application, 2021-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/5jkw01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Virginia Addendum 1 to the 2021 Update to the (application, 2021-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/5jkx01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 10/28/21. (order, 2021-10-28): https://www.scc.virginia.gov/docketsearch/DOCS/5w3301%21.PDF
+- **PUR-2021-00202**, Mobilitie Management, LLC: Mobilitie Management, LLC - Application to Cancel Certificate of Public Convenience and Necessity
+  - Closed; opened 2021-08-30; 3 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142391
+  - read: Mobilitie Management, LLC - Application to Cancel Certificate of Public Convenience and Necessity. (application, 2021-08-30): https://www.scc.virginia.gov/docketsearch/DOCS/5j0x01%21.PDF
+  - read: Mobilitie Management, LLC - Order Cancelling Certificates - 9/27/21. (order, 2021-09-27): https://www.scc.virginia.gov/docketsearch/DOCS/5p2j01%21.PDF
+- **PUR-2021-00228**, United Energy Trading, LLC: United Energy Trading, LLC - Application for Natural Gas Competitive Service Provider
+  - Pending; opened 2021-09-27; 19 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142438
+  - read: United Energy Trading, LLC - Application for Natural Gas Competitive Service Provider. (application, 2021-09-23): https://www.scc.virginia.gov/docketsearch/DOCS/5_vp01%21.PDF
+  - read: United Energy Trading, LLC - Supplemental Application Information. (application, 2021-11-03): https://www.scc.virginia.gov/docketsearch/DOCS/5xg301%21.PDF
+  - read: United Energy Trading, LLC - Public Version - Application renewal and changes, and 2024 Competitive  (application, 2025-03-17): https://www.scc.virginia.gov/docketsearch/DOCS/84b%2401%21.PDF
+  - read: United Energy Trading, LLC - Order Granting License - 1/26/22. (order, 2022-01-26): https://www.scc.virginia.gov/docketsearch/DOCS/6gdq01%21.PDF
+- **PUR-2021-00229**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause designated Rider SNA under § 56-585.1 A 6 of the Code of Virginia
+  - Closed; opened 2021-10-05; 85 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142439
+  - Megawatts: Surry Unit 1 (838 MW) (nameplate) and Surry Unit 2 (838 MW) (nameplate). located in Surry, Virginia, received initial operating licenses in May 1972 and January 1973, respectively. | North Anna Unit 1 (838 MW) (nameplate) and North Anna Unit 2 (834 MW) © (nameplate), located in Louisa County, Virginia, received initial operating licenses in April 1978 IM and August 1980, respectively. | The nuclear unit retirements fill 14 approximately 3,349 MW of the summer peak capacity gap. 4 ft) P p Figure 1. | As shown in Figure 7 16 Plan B without the Program requires an additional 6.2 GW of solar and onshore wind, 17 approximately 16,200 MW of cumulative capacity purchases as well as over 89,000 GWh 18 of incremental REC purchases.
+  - Equipment: The unshaded area 8 between the red solid line and grey area represents the RPS deficiency payment that the 9 PLEXOS model has selected to satisfy RPS requirement in addition to purchased RECs. 10 Figure 5. | The model was set up to optimize Plan B to meet the 16 RPS compliance as well as to follow VCEA provisions through the extended study period 17 up to year 2060 with and without the Program. | The model was also set up to optimize the amount of renewable resources. 21 purchased RECs, and RPS deficiency payments needed to satisfy the RPS requirement 22 through 2060. 12 © 1 Q. | The customer benefit for extending the units for another 20 years was derived as the 4 difference between the with and without the Program costs calculated by the PLEXOS 5 model.
+  - In service: Virginia Electric and Power Company Subsoquent Uconao Renewal Projected Capital Spending P Project In-Service Data* 2021.
+  - Retirements: These 10 figures reflect the same assumption related to existing unit retirements assumed in 11 Alternative Plan B of the 2021 IRP Update. 12 As seen in Figure 1, given these assumptions, there is a summer peak demand capacity 13 gap of 8,572 megawatts (“MW”) by year 2046. | Storm” = retirement of Mount Storm 6 Power Station; “VCHEC” = retirement of Virginia City Hybrid Energy Center. 7 As seen in Figure 2, there is an energy gap of 87,801 gigawatt-hours (“GWh”) by year 8 2046. | Sartain, the VCEA requires the development of 4 <S| n..J\ 1 significant energy efficiency, solar, wind, and energy storage resources, and also P 2 mandates the retirement of all generation units that emit CO2 as a byproduct of 3 combustion by 2045, unless the retirement of a particular unit would threaten grid 4 reliability and security.
+  - Location: North Anna Unit 1 (838 MW) (nameplate) and North Anna Unit 2 (834 MW) © (nameplate), located in Louisa County, Virginia, received initial operating licenses in April 1978 IM and August 1980, respectively. | North Anna Unit 1 (838 MW) (nameplate) and North Anna Unit 2 (834 MW) s (nameplate), located in Louisa County, Virginia, received initial operating licenses in April 1978 5* and August 1980, respectively.
+  - read: Virginia Electric and Power Company - Public Version - Volume 1 of 2 - Petition and Request for Waiv (application, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qx%4001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Volume 1 of 2 - Petition and Request for Waiv (application, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qx%2301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Volume 2 of 2 - Petition and Request for Wavi (application, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qxf01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Volume 2 of 2 - Petition and Request for Waiv (application, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qxg01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Volume 2 of 2 - Petition and Request for Waiv (application, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qxh01%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition and Request for W (application, 2021-11-16): https://www.scc.virginia.gov/docketsearch/DOCS/60%25101%21.PDF
+  - read: Virginia Electric and Power Company - Rider SNA tariff and Rider SNA rate design workpapers supporti (application, 2022-07-15): https://www.scc.virginia.gov/docketsearch/DOCS/7j2501%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging receipt of revised tariff sheets and stat (application, 2022-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/7_sp01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public PETITION, to include a Table of Contents, 1 (application, 2022-04-27): https://www.scc.virginia.gov/docketsearch/DOCS/71k901%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public PETITION, to include a Table of Contents, 1 (application, 2022-04-27): https://www.scc.virginia.gov/docketsearch/DOCS/71k%4001%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 7/1/22. (order, 2022-07-01): https://www.scc.virginia.gov/docketsearch/DOCS/7fs_01%21.PDF
+  - read: Virginia Electric and Power Company - Confidential & Extraordinarily Sensitive Version - Petition fo (application, 2021-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/5qsh01%21.PDF
+- **PUR-2021-00236**, Appalachian Power Company: Appalachian Power Company - For Approval to Continue a Rate Adjustment Clause, Rider EE-RAC
+  - Pending; opened 2021-11-30; 67 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142455
+  - Megawatts: The program is open to small businesses with peak monthly demand of 200 kW or less. | The C&I programs achieved net realized peak demand reductions of 2,771.59 kW, with a portfolio-level net-to-gross ratio of 86%. | Results of Peak Savings Estimation The realized gross peak kW reductions of the C&I Lighting Program during the period January 2020 through December 2020 totaled 2,594.63 kW. 2.4. | To qualify, the facility must have a peak monthly demand of 200 kW or less.
+  - Equipment: In early 2021, the Company successfully launched the three residential programs approved in the 2020 EE-RAC Order (the Residential Low Income Single Family, the Residential Low Income Multi-family, and the Residential ENERGY STAR® Manufactured Homes Program). | The Residential ENERGY STAR® Manufactured Homes Program continues to gain interest and through the first six months, has provided rebates on 61 homes. | PUE-2014-00039), the Commission 19 approved five additional EE programs: the Residential Home Performance Program, the 20 Residential Efficient Products Program, the Residential Appliance Recycling Program, 21 the Residential ENERGY STAR® Manufactured Homes Program, and the Commercial & 22 Industrial (C&I) Prescriptive Program. | PUR-2019-00122), the Commission 10 approved three new programs: the Residential Low Income Single Family, the 11 Residential Low Income Multi-family, and the Residential ENERGY STAR** 12 Manufactured Homes programs.
+  - read: Appalachian Power Company - Petition for approval to continue a rate adjustment clause, the EE-RAC,  (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yp01%21.PDF
+  - read: Appalachian Power Company - Petition for approval to continue a rate adjustment clause, the EE-RAC,  (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yq01%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yr01%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63ys01%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yt01%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63y%2501%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yv01%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yw01%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yx01%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yy01%21.PDF
+  - read: Appalachian Power Co - Petition for approval to continue a rate adjustment clause, EE-RAC, & for app (application, 2021-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/63yz01%21.PDF
+  - read: Appalachian Power Company - Clean (final) version of Rider EE-RAC for Standard Tariff Sheet Number 6 (application, 2022-08-03): https://www.scc.virginia.gov/docketsearch/DOCS/7n0601%21.PDF
+- **PUR-2021-00248**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider PPA, under § 56-585.1 A 5 d of the Code of Virginia, for the Rate Year commencing September 1, 2022
+  - Closed; opened 2021-10-12; 56 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142614
+  - Megawatts: Code § 56-585.5 E 2 and E 5 require the Company to petition the Commission for the necessary approvals to construct or acquire 2,700 MW of energy storage capacity by 2035: | Ultimately, the Company plans to petition for approval of thousands of MW of new solar or onshore wind PPAs, and nearly 1,000 MW of energy storage PPAs by 2035, consistent with these requirements. | GS-4 12 MONTHS ENDED RATE 08/31/2023 SCHEDULE NET FORECAST KWH 10 890,563,623 GS4 14,890,253,525 VIRGINIA ELECTRIC AND POWER COMPANY CALCULATION OF RIDER PPA RECOVERY FACTORS REFLECTS FORECASTED KWH SALES FOR THE 12 MONTHS ENDED AUGUST 31, 2023 RATE SCHEDULES CATEGORIZED INTO CUSTOMER CLASSES WITH MICRON AND 100MW CUSTOMER PER VCEA REMOVED CUSTOMER CLASS=E. | A Customer with a peak demand in calendar year 2019 that exceeded 100 MW and that elected to purchase Electric Supply Service from a Competitive Service Provider prior to April 1, 2019 pursuant to Virginia Code § 56- 577 A3.
+  - Equipment: C(M Filing Schedule 46.bJ^ Siatemenril Page 2 o$2£> 2 i J o o lOaSlOO&SIfssIOIllfSs u c? &} a xr J2 § o npjsS'£'g£'sffffs«PR-g??3S2?a?5? fe I 5S e 16 o a! t£ 3 g T § _ 3|£§s?^^££22i?ssfSS2§f§ Jg- s x 5 o 3 t5g'§ ge s 2— w <N o = 5 ■8 5 ■e §> 1 Wg § o sllOs^alsalOOIlsS-sOO o § & f ! o o i § u .2 i3?.«S34g.5«Ss«§.SsS.§g.l.«s-5sg « I essa»s3aagsg5Sgggg,g.g,§,a§,a,si I 1 <§ a 5 s -■—> G? £? — - Q £;
+  - In service: PUR-2021-00146, 18 that will enter commercial operations during the rate year in this proceeding. [=5 1 Specifically, I will address the development of the revenue requirement for the RAC 2 recovery for the rate year of September 1, 2022 through August 31, 2023 (the “Rate 3 Year”). 4 Q.
+  - read: Virginia Electric & Power Company - Public Version - Vol. 1 of 1 - Petition for approval of a rate a (application, 2021-12-15): https://www.scc.virginia.gov/docketsearch/DOCS/67j901%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Vol. 1 of 1 - Petition for approval of a rate a (application, 2021-12-15): https://www.scc.virginia.gov/docketsearch/DOCS/67jc01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Vol. 1 of 1 - Petition for approval of a rate a (application, 2021-12-15): https://www.scc.virginia.gov/docketsearch/DOCS/67jd01%21.PDF
+  - read: Virginia Electric & Power Company - Extraordinarily Sensitive Version - Petition for approval of a r (application, 2021-12-15): https://www.scc.virginia.gov/docketsearch/DOCS/67j%2301%21.PDF
+  - read: Virginia Electric and Power Company - Rider PPA tariff and Rider PPA rate design workpapers effectiv (application, 2022-08-05): https://www.scc.virginia.gov/docketsearch/DOCS/7n2j01%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging receipt of Virginia Electric and Power Co (application, 2022-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/7n7n01%21.PDF
+  - read: Virginia Electric and Power Company - Order on Waiver Requests - 11/10/21. (order, 2021-11-10): https://www.scc.virginia.gov/docketsearch/DOCS/5z9b01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Petition of Virginia Electric and Power Com (application, 2022-06-15): https://www.scc.virginia.gov/docketsearch/DOCS/7cl201%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES - Extraordinarily Sensitive Petition of Virginia E (application, 2022-06-15): https://www.scc.virginia.gov/docketsearch/DOCS/7cl301%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter comments on the 6/21/22, Report of A. Ann Berkebi (report, 2022-07-01): https://www.scc.virginia.gov/docketsearch/DOCS/7fxd01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 8/3/22. (order, 2022-08-03): https://www.scc.virginia.gov/docketsearch/DOCS/7mym01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Vol. 1 of 1 - Petition for approval of a rate a (testimony, 2021-12-15): https://www.scc.virginia.gov/docketsearch/DOCS/67j%4001%21.PDF
+- **PUR-2021-00256**, Northern Neck Electric Cooperative: Northern Neck Electric Cooperative - For approval of an electric vehicle charging tariff rider
+  - Closed; opened 2021-12-17; 7 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142629
+  - Leads named: Northern Neck
+  - Megawatts: The maximum demand of a level 2 EV charger is on average approximately 7.0 kW per month. | Distribution savings are difficult to quantify but 8 it is Logical to assume that adding 6 to 8 kW to the average household demand on-peak would have an adverse effect on distribution costs. | Loss Factor Adjustment 0.9336 5 Adjusted Total Rate $ 8.41 6 kW per month x _ 7,00 7 Potential Value/Month $ 58.86 8 Probability Factor X 24.0% 9 Expected Value/Month $ 14.13 10 11 EV Charging kWh 300 350 400 12 Schedule EV-1 ESS Credit Rate x $ (0.02761) $ (0.02761) $ (0.02761) 13 Direct Credit $ (8.28) $ (9.66) $ (11.04) 14 15 Net Expected Value of Power Cost Savings L9 + L13 $ 5.84 $ 4.46 $ 3.08 16 Less:
+  - Equipment: As discussed in Paragraph (9), the distribution surcharge is calculated by subtracting the Schedule R-7 distribution demand charge of $0.35 per kW from a constant factor of $2.67 per kW resulting in a distribution demand surchar ge of $2.44 per kW.
+  - read: Northern Neck Electric Cooperative - Application for approval of an electric charging tariff rider. (application, 2021-12-16): https://www.scc.virginia.gov/docketsearch/DOCS/67_v01%21.PDF
+  - read: Northern Neck Electric Cooperative - Letter enclosing Supplement to the Application. (application, 2022-03-07): https://www.scc.virginia.gov/docketsearch/DOCS/6pkd01%21.PDF
+  - read: Northern Neck Electric Cooperative - Letter enclosing revised application pages. (application, 2022-05-06): https://www.scc.virginia.gov/docketsearch/DOCS/745601%21.PDF
+  - read: Northern Neck Electric Cooperative - Order - 2/1/22. (order, 2022-02-01): https://www.scc.virginia.gov/docketsearch/DOCS/6hlz01%21.PDF
+  - read: Northern Neck Electric Cooperative - Order - 6/9/22. (order, 2022-06-09): https://www.scc.virginia.gov/docketsearch/DOCS/7%40qs01%21.PDF
+  - read: Northern Neck Electric Cooperative - Response to Commission Order. (order, 2022-07-21): https://www.scc.virginia.gov/docketsearch/DOCS/7kd%4001%21.PDF
+  - read: Northern Neck Electric Cooperative - Final Order - 8/12/22. (order, 2022-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/7n6t01%21.PDF
+- **PUR-2022-00001**, Appalachian Power Company: Appalachian Power Company - For approval of a rate adjustment clause, the E-RAC, for costs to comply with state and federal environmental regulations pursuant to § 56-585.1 A 5 e of the Code of Virginia
+  - Closed; opened 2022-03-21; 115 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142800
+  - Technology: aeroderivative | combined cycle | combined-cycle | combustion turbine
+  - Megawatts: If the roughly 2,100 MW (nameplate) Virginia jurisdictional share of capacity of the Plants is available to Virginia customers, the Company will avoid incurring substantial cost which will be passed along to the Virginia ratepayers, to obtain some other source of capacity to cover the Virginia portion of the PJM capacity obligation. 8 2021 E-RAC Order at 12. 9 © to? | By his estimation, it would take 8,800 MW (nameplate) to be placed in service by 2028 in order to match the capacity that the Plants provide for the benefit of Virginia customers. | Note that energy on the PJM market is 16 overwhelmingly generated from fossil fuels: for example, per PJM, on March 14, 2022 at 17 noon, a relatively clear and sunny day across the PJM, renewables accounted for only 18 12,324 MW of the 98,829 MW in load. | Having 18 the Plants and their 4,200 MW of capacity allows the Company to avoid incurring 19 substantial cost to obtain another source of capacity to cover its PJM capacity 20 obligation.
+  - Equipment: RGGI In 2020, the Virginia General Assembly amended the Clean Energy and Community Flood and Preparedness Act to direct the Virginia DEQ to adopt regulations to establish a cap- and-trade program for carbon dioxide emissions to comply with the RGGI Model Rule. | In Case 1 and 2,1 used resources selected by the Plexos model in two of the resource 18 plan scenarios included in the 2021 VCEA RPS Plan, which is attached to my 19 testimony as APCo Exhibit No. | I used a spreadsheet model to compute a forecast of the annual revenue requirement 6 on the new resource additions using customary ratemaking principles. | RECs were made available to the Plexos® model as a resource option that could be selected if they were a less costly VCEA compliance option than other renewable resources, based on an assumed REC price curve.
+  - In service: The Leatherwood (20 MW) solar facility was placed in-service in September 2021. | Construction on the first unit is scheduled to begin 10 in 2022 with a planned in-service date of November 2023, followed by the next unit, 11 which will begin construction in 2023 with a planned in service date of November 12 2024. 13 Q. | The rate base in the rate year represents an average of the items includable in rate base. 22 The starting point for the rate base forecast is the projected CWIP and projected net plant 23 in service as of November 30, 2022.
+  - Retirements: This study established depreciation rates using Amos Plant 23 estimated retirement dates of 2032 for Units 1 and 2 and 2033 for Unit 3 and a 24 Mountaineer Plant estimated retirement date of 2040. | The 2019 depreciation study that was filed by the Company, modified by Staff and 9 approved by the Commission in the 2020 Triennial Review established depreciation rates 10 using Amos estimated retirement dates of 2032 for Units 1 and 2 and 2033 for Unit 3 and 11 a Mountaineer estimated retirement date of 2040.
+  - read: Appalachian Power Company - (Public Version) Petition for approval of a rate adjustment clause, the  (application, 2022-03-18): https://www.scc.virginia.gov/docketsearch/DOCS/6snv01%21.PDF
+  - read: Appalachian Power Company - (Public Version) Petition for approval of a rate adjustment clause, the  (application, 2022-03-18): https://www.scc.virginia.gov/docketsearch/DOCS/6snw01%21.PDF
+  - read: Appalachian Power Company - (Public Version) Petition for approval of a rate adjustment clause, the  (application, 2022-03-18): https://www.scc.virginia.gov/docketsearch/DOCS/6snx01%21.PDF
+  - read: Appalachian Power Company - (Public Version) Petition for approval of a rate adjustment clause, the  (application, 2022-03-18): https://www.scc.virginia.gov/docketsearch/DOCS/6sny01%21.PDF
+  - read: Appalachian Power Company - (Public Version) Petition for approval of a rate adjustment clause, the  (application, 2022-03-18): https://www.scc.virginia.gov/docketsearch/DOCS/6snz01%21.PDF
+  - read: Appalachian Power Company - Letter enclosing a clean and redline version of Rider E-RAC for Standard (application, 2022-11-29): https://www.scc.virginia.gov/docketsearch/DOCS/7p7t01%21.PDF
+  - read: Appalachian Power Company - Staff letter acknowledging receipt of Company's tariff filing effective  (application, 2022-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/7pbj01%21.PDF
+  - read: Appalachian Power Company - Exhibit 4 - Public Petition of Appalachian Power Company, for approval o (application, 2022-09-21): https://www.scc.virginia.gov/docketsearch/DOCS/7ntv01%21.PDF
+  - read: Appalachian Power Company - Exhibit 4 - Public Petition of Appalachian Power Company, for approval o (application, 2022-09-21): https://www.scc.virginia.gov/docketsearch/DOCS/7ntw01%21.PDF
+  - read: Appalachian Power Company - Exhibit 4 - Public Petition of Appalachian Power Company, for approval o (application, 2022-09-21): https://www.scc.virginia.gov/docketsearch/DOCS/7ntx01%21.PDF
+  - read: Appalachian Power Company - Exhibit 4 - Public Petition of Appalachian Power Company, for approval o (application, 2022-09-21): https://www.scc.virginia.gov/docketsearch/DOCS/7nty01%21.PDF
+  - read: Appalachian Power Company - Exhibit 4 - Public Petition of Appalachian Power Company, for approval o (application, 2022-09-21): https://www.scc.virginia.gov/docketsearch/DOCS/7ntz01%21.PDF
+- **PUR-2022-00006**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to VA Code section 56-585.1 A 5 e
+  - Closed; opened 2022-01-26; 94 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142840
+  - Megawatts: DESIGN FOR GS-3 RIDER E PRICING TOTAL GS-3 REVENUE REQUIREMENT $9,855,374 DIVIDED BY TOTAL GS-3 KW DEMANDS 20,877,438 = GS-3 KW RATE $0,472 PER ON-PEAK KW C.
+  - Equipment: I s S' I *n CT «n *O IL" CT CT «/» ■■S' i s IL" 5d CT • ■ i ■ 1 s I V> CT it • ■ ■ ■?■ t- CT tf> I I e S f U £ £g f ® Sg; £ ge ’ 8 S f 3 •s I s s I 3s u Q. 8S| 5 3 ■j i3 □ H 03 O < ffl §. i h a O 52 o 5 8 11 a 8 §• H IH J2 i 5 §i§f I§S§§ I? | Statement-.!-] Page 25 of^ I © I I § ! § |O gs Ml] 3 I I s 3a G 23 gE I §11 « I s 3 s gg I 51 e ! i R-« «£33 I 1 s I nn gg b 8 t I i i H IIS58 8 SV £ a 3 | 3 H3 18 s a I IH i 5 5 m 18 s jv I lb ! i f 1 ill Eg I 9l| G o I i 111 ES ! 3V d j' I § I no 11 I i! no gg 2V 11 no lg § 8 I 3 g a i m sp ■ 5?? 58 ! 3*1 * I § a. n • in gg I ! h H i I 5 .h hill h5 in n1 ?i0! f u •.§ 3i| Vi I fi s . ? | CAd Filing Schedule 44g§ Statement^ I Page 61 of^ I I I £ se se £ se c£ ©? s£| •o M- a> co § CO CM O O CO g g o tn s a - t- •«- co . h- -t d V O O CM J= v> t- o T- o CM 4 M; yt- o *" CO — § § ~ a o o o cm’ d cm 6 -CM- d- cm- ' i o m o o cd •2 O $ I ■Q 0) £ 5 § & £ * o s ge o o o o a? o o o o b- b- S* O O 3? | H I 8 SH f « « 8 §i t! 8 i. § I UfH £ § s £!i H I I i se? i § f UM U I mh n f MH H I I c* 8 §0 ! g I 8 m h i SO I * § I 8 UfH H § § I Uh L U I fl UH H § U!i H £ I ! 4 s SH s 5 f 8 §1 UH I ,‘j s bM 5“ 8 gE f;
+  - Retirements: Storm to retire by 2028.6 • The Project is likely to comply with future modifications to the Effluent Guidelines given the Project’s zero discharge design.78 • Modeling conducted at the time the Company resumed the Project reflected a positive NPV of $100 million, with a continued positive NPV shortly thereafter:8 • There are benefits beyond purely economic of preserving the Mt.
+  - read: Virginia Electric and Power Company - Public Version - One copy of key documentation supporting the  (application, 2022-01-25): https://www.scc.virginia.gov/docketsearch/DOCS/6g9y01%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging receipt and accepts the tariff filing eff (application, 2022-10-05): https://www.scc.virginia.gov/docketsearch/DOCS/7_4301%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's tariff filing  (application, 2022-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/7_sf01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, f (application, 2022-07-13): https://www.scc.virginia.gov/docketsearch/DOCS/7jj001%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, f (application, 2022-07-13): https://www.scc.virginia.gov/docketsearch/DOCS/7jj101%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, f (application, 2022-07-13): https://www.scc.virginia.gov/docketsearch/DOCS/7jk%2301%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, f (application, 2022-07-13): https://www.scc.virginia.gov/docketsearch/DOCS/7jkf01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, f (application, 2022-07-13): https://www.scc.virginia.gov/docketsearch/DOCS/7jkg01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, f (application, 2022-07-13): https://www.scc.virginia.gov/docketsearch/DOCS/7jkh01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES - Extraordinarily Sensitive Petition of Va. Electr (application, 2022-07-13): https://www.scc.virginia.gov/docketsearch/DOCS/7jqv01%21.PDF
+  - read: Virginia Electric and Power Company - Comments of the Commission Staff on the Hearing Examiner's Rep (report, 2022-08-22): https://www.scc.virginia.gov/docketsearch/DOCS/7nd_01%21.PDF
+  - read: Virginia Electric and Power Company - Comments on Hearing Examiner's Report. (report, 2022-08-22): https://www.scc.virginia.gov/docketsearch/DOCS/7ndr01%21.PDF
+- **PUR-2022-00033**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CCR, for the recovery of costs incurred to comply with VA Code section 10.1-1402.03 and 56-585.1 A 5 e
+  - Closed; opened 2022-02-28; 76 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142945
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nvz01%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of r (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nzc01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Version - Petition for revision of rate adjustment clause: Ri (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nzd01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Version - Petition for revision of rate adjustment clause: Ri (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nz%2301%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Petition for revision of rate adjustment clause: Rider CC (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nzk01%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Petition for revision of rate adjustment clause: Rider CC (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nzl01%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Petition for revision of rate adjustment clause: Rider CC (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nzm01%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Petition for revision of rate adjustment clause: Rider CC (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nzn01%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Petition for revision of rate adjustment clause: Rider CC (application, 2022-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/6nz_01%21.PDF
+  - read: Virginia Electric and Power Company - Letter enclosing Rider CCR tariff effective for usage on and a (application, 2022-11-02): https://www.scc.virginia.gov/docketsearch/DOCS/7_vs01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's Rider CCR tari (application, 2022-11-07): https://www.scc.virginia.gov/docketsearch/DOCS/7_xr01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Petition of Virginia Electric and Power Com (application, 2022-08-23): https://www.scc.virginia.gov/docketsearch/DOCS/7nfz01%21.PDF
+- **PUR-2022-00051**, Appalachian Power Company: Appalachian Power Company - 2022 Integrated Resource Plan Filing
+  - Closed; opened 2022-05-02; 90 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/142990
+  - Technology: combined cycle | combined-cycle | combustion turbine | gas fired
+  - Megawatts: The Company has a portfolio of 630MW of purchase power agreements consisting of five wind ES-1 ____ J aPJiAIMKJAN POWES ____ I 2022 Integrated Resource Plan & £ farms, one hydro-electric facility and three solar facilities planned to come online in 2022. | During the reporting period, wind contracts of 375MW will expire. t=* APCo analyzed various scenarios that would provide adequate supply and demand resources to meet its projected peak load obligations and minimize costs to its customers, including energy costs, for the next fifteen years. | Incremental Behind the Meter (BTM) DER rooftop solar resources were included with a Nameplate capacity of 340MW by 2036 and reducing its capacity obligation by 83MW. | Furthermore, grid transformation mandates for APCo included 200MW of Virginia solar by 2028.
+  - Equipment: These models are discussed below. 2.4.4.1.1 Consumed Natural Gas Pricing Model The forecast price of natural gas used in the Company's energy models comes from a model of natural gas prices for each state's three primary consuming sectors: residential, commercial, and industrial. | In the state natural gas price models sectoral prices are related to East North Census region's sectoral prices, with the forecast being obtained from ElA's "2021 Annual Energy Outlook." The natural gas price model is based upon 1980-2020 historical data. 2.4.4.1.2 Regional Coal Production Model A regional coal production forecast is used as an input in the mine power energy sales model. | In the development of the regional coal production forecast, projections, of Appalachian and U.S. coal production were obtained from ElA's "2021 Annual Energy Outlook." The estimation period for the model was 1998-2020. | The residential usage model is estimated using a Statistically Adjusted End-Use model (SAE), which was developed by Itron, a consulting firm with expertise in energy modeling.
+  - Retirements: NPV of Revenue Requirements - Amos and Mountaineer Unit Retirement Analysis 87 v 2022 Integrated Resource Plan Executive Summary This Integrated Resource Plan (IRP, Plan or Report) is submitted by Appalachian Power Company (APCo or Company) based upon the best information available at the time of preparation. | Includes a retirement analysis of the Company's Amos and Mountaineer units, consistent with the Stipulation adopted in Case PUR-2020-00015. | Including natural gas resources in the portfolios reduced the overall net revenue requirement over the full planning horizon, with the model preferring to choose a combustion turbine as a replacement resource over the selection of storage resources when the Amos and Mountaineer plants are scheduled to retire in 2040. | ------- S ZlKaaWiSKMK) ------ 8 t 2022 Integrated Resource Plan P 7.0 Unit Retirement Analysis & As a component of a settlement entered into on September 11, 2020 in Virginia State Corporation Commission Case No.
+  - Location: The company's work at the Commonwealth Crossing site in Henry County is complete and included construction of a new substation and the addition of nearly six miles of transmission line. | As part of a multi-year broadband expansion pilot project, Appalachian Power received approval to install up to 238 miles of fiber optic cable on our utility poles in rural Grayson County, Virginia. | The company's work at the Commonwealth Crossing site in Henry County p is complete and included construction of a new substation and the addition of nearly six miles of p transmission line. | As part of a multi-year broadband expansion pilot project, Appalachian Power received approval to install upto 238 miles of fiber optic cable on our utility poles in rural Grayson County, Virginia.
+  - read: Appalachian Power Company - Public Version - 2022 Integrated Resource Planning Report  (part 1 of 3) (application, 2022-04-29): https://www.scc.virginia.gov/docketsearch/DOCS/72l201%21.PDF
+  - read: Appalachian Power Company - Public Version - 2022 Integrated Resource Planning Report  (part 2 of 3) (application, 2022-04-29): https://www.scc.virginia.gov/docketsearch/DOCS/72l301%21.PDF
+  - read: Appalachian Power Company - Public Version - 2022 Integrated Resource Planning Report  (part 3 of 3) (application, 2022-04-29): https://www.scc.virginia.gov/docketsearch/DOCS/72l401%21.PDF
+  - read: Appalachian Power Company's Integrated Resource Plan filing pursuant to Va. Code sec. 56-597 et seq. (order, 2022-08-08): https://www.scc.virginia.gov/docketsearch/DOCS/7n3l01%21.PDF
+  - read: Appalachian Power Company's Integrated Resource Plan filing pursuant to Va. Code sec. 56-597 et seq. (order, 2022-08-08): https://www.scc.virginia.gov/docketsearch/DOCS/7n3m01%21.PDF
+  - read: In re: Appalachian Power Company's Integrated Resource Plan filing pursuant to Va. Code sec. 56-597  (order, 2022-10-03): https://www.scc.virginia.gov/docketsearch/DOCS/7_2h01%21.PDF
+  - read: In re: Appalachian Power Company's Integrated Resource Plan filing pursuant to Va. Code sec. 56-597  (order, 2022-10-20): https://www.scc.virginia.gov/docketsearch/DOCS/7_j901%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 - IRP Filing of Appalachian Power Company, filed with the Comm (application, 2022-10-25): https://www.scc.virginia.gov/docketsearch/DOCS/7__501%21.PDF
+  - read: Appalachian Power Company - Exhibit 20 - Sierra Club-PE-21: Petition for Reconsideration or Clarific (application, 2022-10-25): https://www.scc.virginia.gov/docketsearch/DOCS/7__p01%21.PDF
+  - read: In re: Appalachian Power Company's Integrated Resource Plan filing pursuant to Va. Code sec. 56-597  (order, 2023-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/7pyf01%21.PDF
+  - read: Appalachian Power Company - Exhibit 2C - Confidential IRP Filing of Appalachian Power Company, filed (application, 2022-10-25): https://www.scc.virginia.gov/docketsearch/DOCS/7__601%21.PDF
+  - read: Appalachian Voices - Direct Testimony of Gregory Abbott. (testimony, 2022-09-02): https://www.scc.virginia.gov/docketsearch/DOCS/7nl501%21.PDF
+- **PUR-2022-00065**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment rider T-1
+  - Closed; opened 2022-05-05; 57 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143113
+  - Megawatts: Transmission demand for the customers serviced by 9 DOMLSE totaled 16,464.0 MW at the time of the 2021 Dom Zone NSPL. 10 Q. | As shown on Schedule 2, Page 1, Table 2, Line 1, the application 5 of the allocation factor to the Total TEC to the Dorn Zone based on DOMLSE’s 6 megawatt (“M W”) contribution to the Dom Zone Network Service Peak Load results in 7 total TEC of $16,535,656 to DOMLSE. | (ii) 75% of the highest average kW 18 measured in any 30-minute interval during the on-peak hours of the billing months of 19 June through September of the preceding 11 billing months; or (iii) 100 kW. | The distribution-related and transmission-related standby charges for residential eligible customer-generators with an installed capacity of more than 15 kW proposed to be included in Schedule 1S, as set forth in the Direct Testimony and Rebuttal Testimony of Company Witness Paul B.
+  - Equipment: UJ ad $8 2 8 i Q fl _3 K o i <S fl s o *si3 81 s «. ri S 8 w o ro s‘S I Ifi o K □ sig I gE E 1§ If Is s a ' CM 8 & § 1 S. | DMW PJM Settlement, lnc?cheduie46A ,-i Statement 12 2750 Monroe Blvd, ^ge 313 of 609 Audubon, PA 19403 © &• CUSTOMER ACCOUNT: | DMW PJM Settlement, lncsche<fuie46A 2750 Monroe Blv< Statement " 12' ge 314 of 509 Audubon, PA 194' CUSTOMER ACCOUNT: | DMW yni pjm | Settlement^ PJM Settlement, IncscheduimeA 2750 Monroe Blv< Statement 12 P Audubon, PA 194i ge 360 of 509 ©J CUSTOMER ACCOUNT:
+  - In service: What are the costs of new facilities that the Company has projected to be added to 7 transmission plant in-service for 2022 that were used to calculate the 2022 NETS 8 rate? 9 A. | The Company has projected approximately $1.068 billion of additions to transmission 10 plant in-service that was used to calculate its 2022 NITS rate. | This amount was offset by 11 retirements and other adjustments, resulting in $1.035 billion of projected net additions to 12 transmission plant in-service for 2022. | This last category includes $67.8 16 million for physical security and $2.4 million for cyber security, with the remaining $11.4 17 million for single point-of-failure protection and equipment changes. 18 Q- Please provide a brief description for each of the categories of project types that 19 represent the projected net additions to transmission plant in-service for 2022. 20 A.
+  - Retirements: This amount was offset by 11 retirements and other adjustments, resulting in $1.035 billion of projected net additions to 12 transmission plant in-service for 2022.
+  - read: Virginia Electric and Power Company - Volume 1 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73cz01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 1 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d001%21.PDF
+  - read: Virginia Electric and Power Company - Volume 1 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d101%21.PDF
+  - read: Virginia Electric and Power Company - Volume 1 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d201%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d301%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d401%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d501%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d801%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d901%21.PDF
+  - read: Virginia Electric and Power Company - Volume 3 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73d%4001%21.PDF
+  - read: Virginia Electric and Power Company - Volume 3 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73db01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 3 of 3 - Application for approval of a rate adjustment  (application, 2022-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/73dc01%21.PDF
+- **PUR-2022-00095**, Single Source Integrated Services, Inc.: Single Source Integrated Services, Inc. - Request to Cancel the Certificates of Public Convenience and Necessity
+  - Closed; opened 2022-06-13; 2 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143191
+  - read: Single Source Integrated Services, Inc. - Order Cancelling Certificate - 7/26/22. (order, 2022-07-26): https://www.scc.virginia.gov/docketsearch/DOCS/7ldz01%21.PDF
+- **PUR-2022-00120**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of rate adjustment clause designated Rider US-3
+  - Closed; opened 2022-08-02; 47 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143309
+  - Megawatts: (i) Colonial Trail West Solar Facility (“CTW Solar”), an approximately 142 megawatt (“MW”) (nominal alternating current (“AC”)) facihty located in Surry County; and (ii) Spring Grove 1 Solar Facility (“SGI Solar”), an approximately 98 MW (nominal AC) facility located in Surry County (collectively, the “US-3 Solar Facilities” or the “Facilities”). | As Company Witness Walker explains, the total forecasted costs for the combined US-3 Solar Facilities are still on budget, and the total forecast remains at $409.9 million 4 (excluding financing costs), or $l,708/kW at the 240 MW (nominal AC) rating. | DESIGN FOR GS-3 RIDER US-3 PRICING TOTAL GS-3 REVENUE REQUIREMENT $3,903,706 DIVIDED BY TOTAL GS-3 KW DEMANDS 17,627,789 = GS-3 KW RATE $0,221 PER ON-PEAK KW C. | PROPOSED GS-4 ESS KW CHG - PRIMARY $10,265 PER ON-PEAK KW PROPOSED GS-4 ESS KW CHG - TRANS. $10,000 PER ON-PEAK KW RATIO OF TRANS CHG TO PRIMARY CHG 0.974184 PRIMARY KW DEMAND UNITS 29,597,093 TRANSMISSION KW DEMAND UNITS 1,725,145 ADJ TO TRANSMISSION KW TO REFLECT TRANSMISSION DISCOUNT (X RATIO) 1,680,609 TOTAL GS-4 KW DEMANDS (ADJUSTED) 31,277,702 CALCULATION FOR GS-4 KW PRICING :=^l====:===:
+  - Equipment: Seeg ggg | go oo o Seeg gg| | go oo o g g.5og g ?So§ Sess h25 8 8s I a 8= §5S« 89 ge'g gf! | I a- a hJ I goop gE I a § a gr-5 B£ aagg SH I i- less §e= I a- a h-§ 8 IM ins S' ME I a r; 33 r-g gE a«as ggg | §= a ga-! mi a MS see | a- a ga-§ M I g a §”°g H a«^ | g. a bm isfig §”S S3 I a a 3«sS =e= | h a !M I«gg §°°5 S3 §8^ »«= [ g- 8 a a §M 236 = I a a r-s ss §“"g ££ assa is? | a- a bm a?35 a a a«’s it! | I a I i! 0II- f-1P«sa si s« r- 3 I S 3 S = S B RS I M CJ 3 Q 5 a at I s> ii ilf 3 M M M M M M M I 1st h ■6 u) I D E 3 I 5 9 6 c HOOIMila‘Halill!lHH5=H3a5Ha« 3 I ge a £ I MlIHIIIlIIlIliOOiOilhiiiiii 5 H 3 3 I I s a£ I I dpimmimiomoi’ immh s I £ B i K 5 c S 3 X I § 8a aaa8 I | These plans are based on third-party service agreements, land lease 15 agreements, manufacturer-recommended capital replacements, material expenses, asset 16 retirement obfigation accretion expenses, and expected insurance expenses, [BEGIN 17 CONFIDENTIAL INFORMATION] 18 19 [END CONFIDENTIAL INFORMATION] 20 Q.
+  - In service: Walker explains the following status updates as they relate to the US-3 Solar Facilities: • CTW Solar was placed into commercial operations on December 26, 2019, and construction activity in 2021 primarily focused on the continued re-establishment of vegetation as required for Virginia Department of Environmental Quality permit compliance. | As discussed by Company Witness Prideaux, CTW Solar began commercial 4 operations in December 2019 and SGI Solar began commercial operations in November 5 2020. | Rept. 239, 246, Order Granting Certificates (Jan. 24, 2019). 5 . ’2 ‘■Hi'ii: 1 (4) The guaranteed capacity factor herein of 25% or greater shall remain 2 in place for a period of 20 years from the date that the first Project 3 enters commercial operations.9 4 The CTW and SGI solar facilities entered commercial operations on December 26, 5 2019, and November 30, 2020, respectively. | CTW's and SGl's 14 plant in service and construction work in progress balances collectively were $247.51 10 Staff notes that the Company has filed its 2021 depreciation study with an effective date of January 1,2022, which is currently being reviewed by Staff.
+  - Location: (i) Colonial Trail West Solar Facility (“CTW Solar”), an approximately 142 megawatt (“MW”) (nominal alternating current (“AC”)) facihty located in Surry County; and (ii) Spring Grove 1 Solar Facility (“SGI Solar”), an approximately 98 MW (nominal AC) facility located in Surry County (collectively, the “US-3 Solar Facilities” or the “Facilities”). | (i) Colonial Trail West Solar Facility I (“CTW Solar”), an approximately 142 megawatt (“MW”) (nominal alternating current (“AC”)) I facility located in Surry County; and (ii) Spring Grove 1 Solar Facility (“SGI Solar”), an approximately 98 MW (nominal AC) facility located in Surry County (collectively, the “US-3 I Solar Facilities” or the “Facilities”). | Collier provides testimony 2 Please refer to Appendix C to my testimony for Rider US-3 history. 3 These two solar facilities (collectively, "US-3 Solar Facilities") are in Surry County, Virginia. 2 Z-I.'I JrX in this proceeding on the proposed Rider US-3 revenue apportionment and rate design for r~- 2 the 2023 Rate Year.
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2022-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/7my%2401%21.PDF
+  - read: Virginia Electric and Power Company - Rider US-3 - US-3 Solar Projects tariff with rates effective f (application, 2023-04-27): https://www.scc.virginia.gov/docketsearch/DOCS/7rs101%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt and accepts the filing of C (application, 2023-04-28): https://www.scc.virginia.gov/docketsearch/DOCS/7rt201%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Application of Virginia Electric and Power  (application, 2023-02-23): https://www.scc.virginia.gov/docketsearch/DOCS/7qhx01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 4/10/23. (order, 2023-04-10): https://www.scc.virginia.gov/docketsearch/DOCS/7rh701%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2C - Confidential Application of Virginia Electric and (application, 2023-02-23): https://www.scc.virginia.gov/docketsearch/DOCS/7qhy01%21.PDF
+  - read: Va Electric & Power Co - Public Version - Appli for revision of rate adjustment clause: Rider US-3,  (testimony, 2022-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/7myj01%21.PDF
+  - read: Va Electric & Power Co - Public Version - Appli for revision of rate adjustment clause: Rider US-3,  (testimony, 2022-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/7myk01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Prefiled Staff Testimony. (part 1 of 3 - Testim (testimony, 2023-01-20): https://www.scc.virginia.gov/docketsearch/DOCS/7px_01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Prefiled Staff Testimony. (part 2 of 3 - Testim (testimony, 2023-01-20): https://www.scc.virginia.gov/docketsearch/DOCS/7pxp01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Prefiled Staff Testimony. (part 3 of 3 - Testim (testimony, 2023-01-20): https://www.scc.virginia.gov/docketsearch/DOCS/7pxq01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3 - Public Direct Testimony of Mark F. Walker, on beha (testimony, 2023-02-23): https://www.scc.virginia.gov/docketsearch/DOCS/7qhz01%21.PDF
+- **PUR-2022-00121**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of rate adjustment clause designated Rider US-4
+  - Closed; opened 2022-08-02; 49 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143310
+  - Megawatts: As Company Witness Walker explains the total forecasted costs for the US-4 Solar Facility are still on budget and the total forecast remains at $145.6 million (excluding financing costs), or $l,456/kW at the 100 MW (nominal AC) rating. | DESIGN FOR GS-3 RIDER US-4 PRICING TOTAL GS-3 REVENUE REQUIREMENT $1,589,738 DIVIDED BY TOTAL GS-3 KW DEMANDS 17,627,789 = GS-3 KW RATE $0,090 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974184 = GS-4 KW PRICE (TRANSMISSION) $0,068 PER ON-PEAK KW | As Company Witness Walker explains the total forecasted costs for the US-4 I Solar Facility are still on budget and the total forecast remains at $145.6 million (excluding I financing costs), or $l,456/kW at the 100 MW (nominal AC) rating.
+  - Equipment: Additionally, 1 will briefly describe the at 3 Company's proposed Operation and Maintenance ("O&M") model. 4 Q- PLEASE PROVIDE A BRIEF SUMMARY OF THE COMPANY'S APPLICATION. 5 A.
+  - In service: Walker, Sadler Solar was placed into commercial operations on July 6, 2021. | Because the Facility has not yet been in service for a full calendar year, the 2022 Annual Update does not include any information related to performance or adjustments related to the Performance Guarantee. | Because the Facility has not yet been in service for a full calendar year, the 2022 Annual Update does not include any information related to performance or adjustments related to I the Performance Guarantee. | Walker explains the following status updates as they relate to the US-4 Solar Facility: • Sadler Solar was placed into commercial operations on July 6, 2021.
+  - Location: Walker provides the status of construction of the approximately 100 MW (nominal AC) Sadler Solar Facility located in Greensville County, Virginia, as well as the actual construction expenditures through December 31, 2021, and projected construction expenditures through 2022 and 2023. | The purpose of my testimony is to provide the status of construction of the approximately 14 100 megawatt (“MW”) (nominal alternating current (“AC”)) Sadler Solar Facility located 15 in Greensville County, Virginia (“Sadler Solar,” “US-4 Solar Project,” or the “Project”), 16 which was initially approved by the State Corporation Commission of Virginia 17 (“Commission”) in Case No. | My testimony addresses the development of the revenue requirement in support of the 13 2022 Annual Update to the Rider US-4 rate adjustment clause (“RAC”) for the 14 approximately 100 megawatt (“MW”) (nominal alternating current) Sadler Solar Facility 15 located in Greensville County, Virginia (“Sadler Solar,” “US-4 Solar Facility,” or the 16 “Facility”). | O 0) X3 ■u £ o o o < o h. p © Appendix C Rider US-4 Revenue Requirement History 3 'mi Appendix C Rider US-4 is designed to recover costs associated with the Sadler Solar Facility, a 100 MW utihty scale solar photovoltaic generating facility located in Greensville County, Virginia.
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2022-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/7mz101%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (application, 2022-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/7mz401%21.PDF
+  - read: Virginia Electric and Power Company - Rider US-4 - US-4 Solar Projects tariff with rates effective f (application, 2023-04-27): https://www.scc.virginia.gov/docketsearch/DOCS/7rs201%21.PDF
+  - read: Virginia Electric and Powe Company - Staff letter acknowledging receipt of Company's revised tariff  (application, 2023-06-09): https://www.scc.virginia.gov/docketsearch/DOCS/7sqz01%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 2 - Public Application of Virginia Electric & Power Comp (application, 2023-02-08): https://www.scc.virginia.gov/docketsearch/DOCS/7q9f01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 4/6/23. (order, 2023-04-06): https://www.scc.virginia.gov/docketsearch/DOCS/7r%23%2501%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 2C - Confidential Application of Virginia Electric & Pow (application, 2023-02-08): https://www.scc.virginia.gov/docketsearch/DOCS/7q9g01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2022-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/7mz201%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Application for revision of rate adjustment c (testimony, 2022-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/7mz301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 1 of 3 - Pref (testimony, 2023-01-11): https://www.scc.virginia.gov/docketsearch/DOCS/7ptm01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 2 of 3 - Pref (testimony, 2023-01-11): https://www.scc.virginia.gov/docketsearch/DOCS/7ptn01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony. (part 3 of 3 - Pref (testimony, 2023-01-11): https://www.scc.virginia.gov/docketsearch/DOCS/7pt_01%21.PDF
+- **PUR-2022-00140**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of Rate Adjustment Clause, Designated Rider GT, under VA Code section 56-585.1 A 6
+  - Closed; opened 2022-08-17; 44 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143389
+  - Megawatts: This initial roll out of the map addresses large 22 scale DER installations (i.e., 1 MW or greater) connecting directly to the distribution 10 ■8 1 grid. | In order to 13 calculate the appropriate forecast demand units, the ratio of forecast kWh to actual 2021 14 kWh is applied to the actual 2021 kW distribution demand units, resulting in a calculation 15 of kW distribution demand units for the proposed rate year.
+  - Equipment: Electric vehicles (“EVs”) continue to gain market share, largely due to advancements in 15 battery technology, additional EV model availability, declining costs, rising gas prices, 16 and benefits provided to customers and the environment. | Miller joined the Customer Rates Department in 2015, beginning as an intern and then becoming a full-time employee as a Regulatory Analyst I in 2016, working with the Company’s cost of service model. | Staff is 17 additionally aware that over the past few years there has been a significant increase 18 in the price of many manufacturing materials including steel, as stated by the 19 Company, and driven in part by supply shortages.
+  - In service: (b) Please provide a trial balance that supports the actual Plant in Service and Accumulated Depreciation balances as of March 2022. | (c) Regarding (b) above, please explain why the monthly allocation of projected Plant in Service is not held constant during the period presented (e.g., Plant in Service allocated to Account 364 decreases from 2.7% to 2.4% between March 2022 and May 2023). | On tab Annual Tax Depr, please update Column B to reflect the Plant in Service balances in Attachment Staff Set 01-07 (TIS) CORRECTED (including the Telecom CW1P closed to Plant in June 2023). | The Company provided revised cost estimates as part of its 2021 Rider GT proceeding in August 2021 The last physical security substation project was placed in service on December 31, 2021.
+  - read: Virginia Electric and Power Company - Revised Tariff Compliance Filing. (application, 2023-05-08): https://www.scc.virginia.gov/docketsearch/DOCS/7s1301%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's revised Rider  (application, 2023-05-10): https://www.scc.virginia.gov/docketsearch/DOCS/7s3%2301%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, P (application, 2023-03-22): https://www.scc.virginia.gov/docketsearch/DOCS/7r4c01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES - Extraordinarily Sensitive Version to Petition of (application, 2023-03-22): https://www.scc.virginia.gov/docketsearch/DOCS/7r4d01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 4/27/23. (order, 2023-04-27): https://www.scc.virginia.gov/docketsearch/DOCS/7rrs01%21.PDF
+  - read: Virginia Electric and Power Company - Petition, Direct Testimony, and Schedules. (part 1 of 4) (testimony, 2022-08-16): https://www.scc.virginia.gov/docketsearch/DOCS/7nbj01%21.PDF
+  - read: Virginia Electric and Power Company - Petition, Direct Testimony, and Schedules. (part 2 of 4) (testimony, 2022-08-16): https://www.scc.virginia.gov/docketsearch/DOCS/7nbk01%21.PDF
+  - read: Virginia Electric and Power Company - Petition, Direct Testimony, and Schedules. (part 3 of 4) (testimony, 2022-08-16): https://www.scc.virginia.gov/docketsearch/DOCS/7nbl01%21.PDF
+  - read: Virginia Electric and Power Company - Petition, Direct Testimony, and Schedules. (part 4 of 4) (testimony, 2022-08-16): https://www.scc.virginia.gov/docketsearch/DOCS/7nbm01%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony. (part 1 of 4 - Testimony of Daniel M (testimony, 2023-02-21): https://www.scc.virginia.gov/docketsearch/DOCS/7qq301%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony. (part 2 of 4 - Testimony of Phillip  (testimony, 2023-02-21): https://www.scc.virginia.gov/docketsearch/DOCS/7qq401%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony. (part 3 of 4 - Testimony of Armando  (testimony, 2023-02-21): https://www.scc.virginia.gov/docketsearch/DOCS/7qq501%21.PDF
+- **PUR-2022-00146**, Appalachian Power Company: Appalachian Power Company - For approval of Rate Adjustment Clause
+  - Pending; opened 2022-09-29; 48 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143437
+  - read: Appalachian Power Company - Petition for Approval to Modify Rate Adjustment Clause, RPS-RAC. (application, 2022-09-29): https://www.scc.virginia.gov/docketsearch/DOCS/7nyb01%21.PDF
+  - read: Appalachian Power Company - Letter enclosing Schedule 46, as well as a Supplemental Schedule 46 to t (application, 2023-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7pys01%21.PDF
+  - read: Appalachian Power Company - Supplemental Tariff Filing. (application, 2023-05-26): https://www.scc.virginia.gov/docketsearch/DOCS/7sht01%21.PDF
+  - read: Appalachian Power Company - Comments on the Hearing Examiner's Report of the Staff of the State Corp (report, 2023-04-12): https://www.scc.virginia.gov/docketsearch/DOCS/7rj101%21.PDF
+  - read: Appalachian Power Company - Final Order - 5/12/13. (order, 2023-05-12): https://www.scc.virginia.gov/docketsearch/DOCS/7s4801%21.PDF
+  - read: Appalachian Power Company - Supplemental Direct Testimony. (testimony, 2022-12-08): https://www.scc.virginia.gov/docketsearch/DOCS/7p%23m01%21.PDF
+  - read: Appalachian Power Company - Public Version - Prefiled Staff Testimony. (part 1 of 2 - Testimony of R (testimony, 2023-02-01): https://www.scc.virginia.gov/docketsearch/DOCS/7q3601%21.PDF
+  - read: Appalachian Power Company - Public Version - Prefiled Staff Testimony. (part 2 of 2 - Testimony of S (testimony, 2023-02-01): https://www.scc.virginia.gov/docketsearch/DOCS/7q3701%21.PDF
+  - read: Appalachian Power Company - Public Version - Rebuttal Testimony. (testimony, 2023-02-15): https://www.scc.virginia.gov/docketsearch/DOCS/7qcx01%21.PDF
+  - read: Appalachian Power Company - Errata to the Hearing Examiner's Report - 3/23/23. (report, 2023-03-23): https://www.scc.virginia.gov/docketsearch/DOCS/7r4301%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 - Petition of Appalachian Power Company without Testimony, fil (testimony, 2023-03-09): https://www.scc.virginia.gov/docketsearch/DOCS/7qrh01%21.PDF
+  - read: Appalachian Power Company - Exhibit 3 - Direct Testimony of Hallie L. Long, on behalf of Appalachian (testimony, 2023-03-09): https://www.scc.virginia.gov/docketsearch/DOCS/7qr%2401%21.PDF
+- **PUR-2022-00147**, Virginia Electric and Power Company: Virginia Electric and Power Company - 2022 Update to its Integrated Resource Plan pursuant to Va. Code section 56-597 et seq.
+  - Closed; opened 2022-09-01; 5 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143441
+  - Technology: combined cycle | combustion turbine | gas-fired | natural gas fired
+  - Megawatts: Over the past year, the Company has received approvals related to nearly 2,600 megawatts (“MW”) of offshore wind, over 850 MW of solar, and over 100 MW of energy storage. | Plan D shows the Company building over 6,000 MW of incremental energy storage and more than 1,000 MW of incremental SMRs to meet this need when compared to Plan B. | Even with these additional resources, Plan D results in the Company purchasing 5,000 MW of capacity in 2045 and beyond, raising concerns about system reliability and energy independence, including over-reliance on out-of-state capacity to meet customer needs. | The resource additions shown here are incremental to existing generation and approved generation under construction, including nearly 2,600 MW of offshore wind. 3 <gi Summary Table: 2022 Update Results Plan A Plan B Plan C Plan D Plan E NPV Total (SB) $68.1 $83.7 $77.2 $88.9 $88.1 Approximate CO:
+  - Equipment: Based on the @9 concerns noted above, the Company allowed the model to select 1% of RECs for RPS Program compliance as purchases from a Virginia REC market. | As with the 2020 Plan and the 2021 Update, the load forecasts in the 2022 Update include a downward post-model adjustment for both energy efficiency and retail choice, as described further in Section 4.1.3, Energy Efficiency Adjustment, and Section 4.1.4, Retail Choice Adjustment, respectively. | In the 2021 Update, the Company revised its EV forecasting process to incorporate a separately developed EV forecast from ICF that the Company then added to energy, peak, and sales forecast as a post-model adjustment. | The results of that sensitivity can be seen in Section 2.6, Sensitivity Analyses. 4.5.2 New Solar Resources In all Alternative Plans, the Company limited the model to selecting a maximum of 1,200 MW of utility-scale solar per year, which is based on an assumed amount of new solar generation available each year.
+  - Retirements: If the Company retires all carbon-emitting units by the end of 2045, the Company will need to build and buy significant incremental capacity to reliably meet customer load. | However, it is possible that delays in construction timelines may impact the Company’s existing unit retirement assumptions and new generation additions in future filings. 10 1.6 Infrastructure Investment and Jobs Act The Infrastructure Investment and Jobs Act (“IIJA”) was enacted on November 15, 2021, to comprehensively invest in the nation’s infrastructure. | The Company has concerns regarding whether Plans D/E would be capable of maintaining a reliable system with the retirement of all carbon-emitting units—the traditional synchronous generators relied on for system reliability—by the end of 2045. | Based on these factors, the retirement of the three biomass units was modeled in 2028 in Alternative Plans B through E, which is consistent with the VCEAspecified retirement date for biomass.
+  - read: Virginia Electric and Power Company - 2022 update to the 2020 Integrated Resource Plan. (part 1 of 3 (application, 2022-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/7nkm01%21.PDF
+  - read: Virginia Electric and Power Company - 2022 update to the 2020 Integrated Resource Plan. (part 2 of 3 (application, 2022-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/7nkn01%21.PDF
+  - read: Virginia Electric and Power Company - 2022 update to the 2020 Integrated Resource Plan. (part 3 of 3 (application, 2022-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/7nk_01%21.PDF
+  - read: Virginia Electric and Power Company - Virginia Addendum 1 to the 2022 update to the 2020 Integrated  (application, 2022-09-01): https://www.scc.virginia.gov/docketsearch/DOCS/7nkp01%21.PDF
+  - read: In re: Virginia Electric and Power Company's 2022 Update to its Integrated Resources Plan pursuant t (order, 2022-10-31): https://www.scc.virginia.gov/docketsearch/DOCS/7_qx01%21.PDF
+- **PUR-2022-00150**, Appalachian Power Company: Appalachian Power Company - For RAC for costs related to the Dresden Generating Facility
+  - Closed; opened 2022-11-30; 46 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143447
+  - Technology: combined cycle | combustion turbine | combined-cycle | natural gas-fired
+  - Megawatts: S5555S 5S5555 mmimn 555|5££3«SS£ S3is38 mxmsms msss £§§«£££€«•£$ 9§ss9Sfis§eag M M p ! <© M 63 MW 1’-' ss.e £ I 1 9 !■ 5 3 s’ s | ! d BpiiF ssssss H OSHFm 4 0 HOiyq 1 i h 5 * II ili 8 1111 !53* Pl 5 iPi 5 Id 5 1 E td £2 J I B SWP-1 I 1 ||3'P|IP" •5 I ? l> ds ill lh Hi|!!r-3!BW ill I E I H ! z- aasasssHSE. e-I= „pliihh s iimyi } I............................. | In July 2011, the Commission approved Appalachian’s request for authority to Xi acquire Dresden from Appalachian’s affiliate, AEP Generating Company.2 Dresden is a 665 MW,3 natural gas-fired, combined-cycle electric generating station located in Dresden, Ohio. | In July 2011, the Commission approved Appalachian’s request for authority to c acquire Dresden from Appalachian’s affiliate, AEP Generating Company.2 Dresden is a 665 MW,3 natural gas-fired, combined-cycle electric generating station located in Dresden, Ohio. | Dresden is a 6651 MW natural gas combined cycle facility located near the Muskingum 11 River in Dresden, Ohio.
+  - read: Appalachian Power Company - Petition for a rate adjustment clause, and Request for Waiver. (part 2 o (application, 2022-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7p9s01%21.PDF
+  - read: Appalachian Power Company - Tariff Compliance Filing. (application, 2023-08-15): https://www.scc.virginia.gov/docketsearch/DOCS/7%253h01%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 - Petition to include Schedule 46, filed 11/30/22 and addition (application, 2023-05-03): https://www.scc.virginia.gov/docketsearch/DOCS/7s0f01%21.PDF
+  - read: Appalachian Power Company - Final Order - 8/3/23. (order, 2023-08-03): https://www.scc.virginia.gov/docketsearch/DOCS/7twl01%21.PDF
+  - read: Appalachian Power Company - Exhibit 2C - Confidential Petition including Schedule 46 and a CD contai (application, 2023-05-03): https://www.scc.virginia.gov/docketsearch/DOCS/7s0g01%21.PDF
+  - read: Appalachian Power Company - Public Version - Prefiled Staff Testimony. (part 1 of 3 - Testimony of A (testimony, 2023-04-07): https://www.scc.virginia.gov/docketsearch/DOCS/7rfz01%21.PDF
+  - read: Appalachian Power Company - Public Version - Prefiled Staff Testimony. (part 2 of 3 - Testimony of C (testimony, 2023-04-07): https://www.scc.virginia.gov/docketsearch/DOCS/7rg001%21.PDF
+  - read: Appalachian Power Company - Public Version - Prefiled Staff Testimony. (part 3 of 3 - Testimony of M (testimony, 2023-04-07): https://www.scc.virginia.gov/docketsearch/DOCS/7rg101%21.PDF
+  - read: Appalachian Power Company - Rebuttal Testimony of Melissa D. Helmick. (testimony, 2023-04-21): https://www.scc.virginia.gov/docketsearch/DOCS/7rnx01%21.PDF
+  - read: Appalachian Power Company - Petition for a rate adjustment clause, and Request for Waiver. (part 1 o (testimony, 2022-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7p9r01%21.PDF
+  - read: Appalachian Power Company - Exhibit 3 - Direct Testimony of John A. Stevens, on behalf of Appalachia (testimony, 2023-05-03): https://www.scc.virginia.gov/docketsearch/DOCS/7s0h01%21.PDF
+  - read: Appalachian Power Company - Exhibit 4 - Direct Testimony of Melissa D. Helmick, on behalf of Appalac (testimony, 2023-05-03): https://www.scc.virginia.gov/docketsearch/DOCS/7s0%2401%21.PDF
+- **PUR-2022-00162**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of a rate adjustment clause designated Rider SNA under VA Code section 56-585.1 A 6
+  - Closed; opened 2022-10-07; 50 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143493
+  - Megawatts: DESIGN FOR GS-3 RIDER SNA PRICING ======□===== TOTAL GS-3 REVENUE REQUIREMENT $4,838,152 DIVIDED BY TOTAL GS-3 KW DEMANDS 17,966,018 = GS-3 KW RATE $0,269 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974184 = GS-4 KW PRICE (TRANSMISSION) $0,201 PER ON-PEAK KW
+  - Equipment: MH MH Hf MH MH Hin 5 ? m « ms s s ms m SSS SS 5555 5 5 5S5S S55 -gE i >ss L s i I Hii ,!
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2022-10-06): https://www.scc.virginia.gov/docketsearch/DOCS/7_%40901%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2022-10-06): https://www.scc.virginia.gov/docketsearch/DOCS/7_%40d01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2022-10-06): https://www.scc.virginia.gov/docketsearch/DOCS/7_%40%2301%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of r (application, 2022-10-06): https://www.scc.virginia.gov/docketsearch/DOCS/7_%40g01%21.PDF
+  - read: Virginia Electric and Power Company - Letter enclosing Rider SNA tariff and rate design workpapers s (application, 2023-07-18): https://www.scc.virginia.gov/docketsearch/DOCS/7tkh01%21.PDF
+  - read: Virginia Electric and Power Company - Letter acknowledging receipt of Company's tariff sheet which h (application, 2023-07-25): https://www.scc.virginia.gov/docketsearch/DOCS/7tp%2501%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 2 - Petition, including Filing Schedules 3, 4, 5, and 8  (application, 2023-04-26): https://www.scc.virginia.gov/docketsearch/DOCS/7rqv01%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 2ES -  CD containing Extraordinarily Sensitive Petition, (application, 2023-04-26): https://www.scc.virginia.gov/docketsearch/DOCS/7rqx01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 6/15/23. (order, 2023-06-15): https://www.scc.virginia.gov/docketsearch/DOCS/7s%25b01%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 2C - Confidential Petition, including Filing Schedules 3 (application, 2023-04-26): https://www.scc.virginia.gov/docketsearch/DOCS/7rqw01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (testimony, 2022-10-06): https://www.scc.virginia.gov/docketsearch/DOCS/7_%40%4001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (testimony, 2022-10-06): https://www.scc.virginia.gov/docketsearch/DOCS/7_%40b01%21.PDF
+- **PUR-2022-00185**, ACN Communication Services Virginia, L.L.C.: ACN Communication Services Virginia, L.L.C. - Petition for approval to discontinue the Certificate of Public Convenience and Necessity
+  - Closed; opened 2022-10-26; 3 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143646
+  - read: ACN Communication Services Virginia, L.L.C. - Petition for approval to discontinue the Certificate o (application, 2022-10-26): https://www.scc.virginia.gov/docketsearch/DOCS/7_n701%21.PDF
+  - read: ACN Communication Services Virginia, LLC - Order Cancelling Certificate - 12/8/22. (order, 2022-12-08): https://www.scc.virginia.gov/docketsearch/DOCS/7p%23g01%21.PDF
+- **PUR-2022-00202**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause, designated Rider PPA, under VA Code section 56-585.1.A 5, for the Rate Year commencing September 1, 2023
+  - Closed; opened 2022-12-02; 47 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143695
+  - Megawatts: Code § 56-585.5 E 2 and E 5 require the Company to petition the Commission for the necessary approvals to construct or acquire 2,700 MW of energy storage capacity by 2035: 2Va. | Ultimately, the Company plans to petition for approval of thousands of MW of new solar or onshore wind PPAs, and nearly 1,000 MW of energy storage PPAs by 2035, consistent with these requirements. | A Customer with a peak demand in calendar year 2019 that exceeded 100 MW and that elected to purchase Electric Supply Service from a Competitive Service Provider prior to April 1, 2019 pursuant to Virginia Code § 56- 577 A 3. n. | A Customer with a peak demand in calendar year 2019 that exceeded 100 MW and that elected to purchase Electric Supply Service from a Competitive Service Provider prior to April 1, 2019 pursuant to Virginia Code § 56-577 A3.
+  - read: Va. Electric & Power Co. - Public Version - Vol. 1 - Petition for revision of a rate adjustment clau (application, 2022-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/7pc001%21.PDF
+  - read: Va. Electric & Power Co. - Public Version - Vol. 1 - Petition for revision of a rate adjustment clau (application, 2022-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/7pc401%21.PDF
+  - read: Va. Electric & Power Co. - Extraordinarily Sensitive Version - Vol. 1 - Petition for revision of a r (application, 2022-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/7pc501%21.PDF
+  - read: Virginia Electric and Power Company - Letter enclosing the Rider PPA tariff sheet and rate design wo (application, 2023-07-26): https://www.scc.virginia.gov/docketsearch/DOCS/7tq%4001%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's revised tariff (application, 2023-08-02): https://www.scc.virginia.gov/docketsearch/DOCS/7tw701%21.PDF
+  - read: Va. Electric & Power Co. - Extraordinarily Sensitive Version - Vol. 1 - Petition for revision of a r (application, 2022-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/7pc601%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, c (application, 2023-05-24): https://www.scc.virginia.gov/docketsearch/DOCS/7sf801%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES - Extraordinarily Sensitive Petition of Virginia E (application, 2023-05-24): https://www.scc.virginia.gov/docketsearch/DOCS/7sf901%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 7/7/23. (order, 2023-07-07): https://www.scc.virginia.gov/docketsearch/DOCS/7td901%21.PDF
+  - read: Va. Electric & Power Co. - Public Version - Vol. 1 - Petition for revision of a rate adjustment clau (testimony, 2022-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/7pc101%21.PDF
+  - read: Va. Electric & Power Co. - Public Version - Vol. 1 - Petition for revision of a rate adjustment clau (testimony, 2022-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/7pc201%21.PDF
+  - read: Va. Electric & Power Co. - Public Version - Vol. 1 - Petition for revision of a rate adjustment clau (testimony, 2022-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/7pc301%21.PDF
+- **PUR-2022-00216**, Brightspeed of Virginia, LLC: Brightspeed of Virginia, LLC - Application for amended and reissued certificates of public convenience and necessity to reflect a company name change.
+  - Closed; opened 2022-12-27; 3 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143779
+  - read: Brightspeed of Virginia, LLC - Application for amended and reissued certificates of public convenien (application, 2022-12-16): https://www.scc.virginia.gov/docketsearch/DOCS/7ppn01%21.PDF
+  - read: Central Telephone Company of Virginia d/b/a CenturyLink - Order Reissuing Certificates - 4/10/23. (order, 2023-04-10): https://www.scc.virginia.gov/docketsearch/DOCS/7rh%4001%21.PDF
+- **PUR-2022-00217**, Brightspeed of Appalachia, LLC: Brightspeed of Appalachia, LLC - Application for amended and reissued certificates of public convenience and necessity to reflect a company name change.
+  - Closed; opened 2022-12-29; 3 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143780
+  - read: Brightspeed of Appalachia, LLC - Application for amended and reissued certificates of public conveni (application, 2022-12-16): https://www.scc.virginia.gov/docketsearch/DOCS/7pr501%21.PDF
+  - read: United Telephone Southeast LLC d/b/a CenturyLink - Order Reissuing Certificates - 4/10/23. (order, 2023-04-10): https://www.scc.virginia.gov/docketsearch/DOCS/7rhb01%21.PDF
+- **PUR-2023-00005**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to VA Code section 56-585.1 A 5 e
+  - Closed; opened 2023-01-25; 94 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143807
+  - Megawatts: DESIGN FOR GS-3 RIDER E PRICING 05 :===ksk=: :========o TOTAL GS-3 REVENUE REQUIREMENT $10,641,907 DIVIDED BY TOTAL GS-3 KW DEMANDS 18,213,312 = GS-3 KW RATE $0,584 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974184 = GS-4 KW PRICE (TRANSMISSION) $0,435 PER ON-PEAK KW
+  - Equipment: E gE ?w 3 o bl CM o □ s a o O a ft> 2 8 z1 0 SoS £5 I- 1 “ a> o £ § 5 - I £ < S 2 ‘ 3 JZ S « i i IJ j > > 2 2 s £S o «J — E Z M •§ Q. nn o ~ *6 1 s t i 1 S “ Q. □ j ° w r'" w «' flii > > ir i Mi z_ z o 2£ 2^2 “ c c is 2 = f ? ? | I! gsa a 8 8= 8 850 — = g 8 8-=gE gse f OO ooeo oo o 2 2 2 850 — 3 s 8!! = <,=h = o =j gsE= === = a = a 8 g" 8 8 5»8g5 ges 51' 5 8B! .ooggoo || gefioooooRo 1 8 8- 8 850 = i 8 s-sSS 8es I go[goog 8I§ 8!! ocogSo. | I m. 2 a a ■ I a s 5 I n« in *> s 3 CD 6 ® 3 S 2 d. a -«■. 2 a a 8 s 8 ro ;9 & a a & S 28 I 8 | i ' 5 2 5 ci am • I 5 iS 488 £ <2 38 « CT u» CD CT CT tn ^i| o^8 i- 54 5 s » 3 5 £ ' T- CT CM I I Hi " •» gE 6 3 2 r- o> r-_ _. —T w S CO 1 I CT 8 *9 .5 ®. | X ®. ®. ~ ft CM g I CM «O «* 09 5 n d Ji S ° 2 S5S » a X g d “ ’ ~ fe a 8 3 CM CM" «* tn I _ . 8 s s s s3 7 7 S rf 3 S 3 IIs “ »■ 8 3 3 CM *» g co •» ® r~ s o <o <o 8 ▼- to v g ci ~ E a ~ co s 6 a s 3 »* I — St 8 I S 8 3 S 8 S S 3 Ipii I f'-_ i-. 4 s. c. co £ 3 a X ge N 3 *» *» CO •« g I *- <n S’ S S?
+  - In service: The Company expects to complete construction and place the system in service by Q4 2023. | The Company expects to complete I construction and place the system in service by Q4 2023.
+  - read: Va. Electric & Power Co. - Public Version - Vol 1. - Petition for revision of rate adjustment clause (application, 2023-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7pzl01%21.PDF
+  - read: Va. Electric & Power Co. - Public Version - Vol 2 - Petition for revision of rate adjustment clause; (application, 2023-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7pzr01%21.PDF
+  - read: Va. Electric & Power Co. - Public Version - Vol 2 - Petition for revision of rate adjustment clause; (application, 2023-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7pzs01%21.PDF
+  - read: Va. Electric & Power Co. - Public Version - Vol. 2 - Petition for revision of rate adjustment clause (application, 2023-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7pzt01%21.PDF
+  - read: Va. Electric & Power Co. - Extraordinarily Sensitive Version - Petition for revision of rate adjustm (application, 2023-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7pz%2501%21.PDF
+  - read: Va. Electric & Power Co. - Extraordinarily Sensitive Version - Petition for revision of rate adjustm (application, 2023-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7pzv01%21.PDF
+  - read: Sierra Club - Application for Dorothy Jaffe and Eliane Holmlund to appear Pro Hac Vice before a Virg (application, 2023-03-10): https://www.scc.virginia.gov/docketsearch/DOCS/7q%25n01%21.PDF
+  - read: Virginia Electric and Power Company - Letter enclosing Rider E tariff sheet effective for usage on a (application, 2023-10-06): https://www.scc.virginia.gov/docketsearch/DOCS/7v3w01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's revised tariff (application, 2023-10-06): https://www.scc.virginia.gov/docketsearch/DOCS/7v4501%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Petition of Virginia Electric and Power Com (application, 2023-07-12): https://www.scc.virginia.gov/docketsearch/DOCS/7t%24z01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Petition of Virginia Electric and Power Com (application, 2023-07-12): https://www.scc.virginia.gov/docketsearch/DOCS/7tj001%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Petition of Virginia Electric and Power Com (application, 2023-07-12): https://www.scc.virginia.gov/docketsearch/DOCS/7tj201%21.PDF
+- **PUR-2023-00017**, VA Light and Power LLC: VA Light and Power LLC - Registration as a supplier of natural gas to residents of Virginia
+  - Pending; opened 2023-02-09; 22 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143902
+  - Location: Its registered office in the State of Delaware is located at 16192 Coastal Highway, Lewes, Delaware 19958, County of Sussex.
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qdh01%21.PDF
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qd%2401%21.PDF
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qdj01%21.PDF
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qdk01%21.PDF
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qdl01%21.PDF
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qdm01%21.PDF
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qd_01%21.PDF
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qdn01%21.PDF
+  - read: VA light and Power - Application for registration as a supplier of natural gas to residents of Virgi (application, 2023-02-16): https://www.scc.virginia.gov/docketsearch/DOCS/7qdp01%21.PDF
+  - read: VA Light and Power LLC - Order Granting License - 4/7/23. (order, 2023-04-07): https://www.scc.virginia.gov/docketsearch/DOCS/7rg801%21.PDF
+- **PUR-2023-00022**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CCR, for the recovery of costs incurred to comply with § 10.1-1402.03 of the Code of Virginia, pursuant to § 56-585.1 A 5 e
+  - Closed; opened 2023-03-06; 53 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/143912
+  - In service: Saiia also substantially completed the construction of Phase 2 of the Reymet Landfill in December 2022 with an expected in-service date of QI 2023. | Saiia also substantially completed the construction of Phase 2 of the Reymet Landfill in December 2022 with an expected in-service date of QI 2023. c In parallel, Charah beneficiated 50,852 cubic yards of coal ash in 2022, and an additional 18,515 cubic yards of CCR was excavated and is awaiting beneficiation.
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of r (application, 2023-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/7q_f01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2023-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/7q_g01%21.PDF
+  - read: Virginia Electric & Power Co - Public Version - Petition for revision of rate adjustment clause: Rid (application, 2023-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/7q_l01%21.PDF
+  - read: Virginia Electric & Power Co - Public Version - Petition for revision of rate adjustment clause: Rid (application, 2023-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/7q_m01%21.PDF
+  - read: Virginia Electric & Power Co - Public Version - Petition for revision of rate adjustment clause: Rid (application, 2023-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/7q_n01%21.PDF
+  - read: Virginia Electric & Power Co - Public Version - Petition for revision of rate adjustment clause: Rid (application, 2023-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/7q__01%21.PDF
+  - read: Virginia Electric & Power Co - Public Version - Petition for revision of rate adjustment clause: Rid (application, 2023-02-28): https://www.scc.virginia.gov/docketsearch/DOCS/7q_p01%21.PDF
+  - read: Virginia Electric and Power Company - Letter enclosing Rider CCR tariff effective for usage on and a (application, 2023-11-02): https://www.scc.virginia.gov/docketsearch/DOCS/7vjl01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's revised tariff (application, 2023-11-06): https://www.scc.virginia.gov/docketsearch/DOCS/7vkh01%21.PDF
+  - read: Virginia Electric and Power Company - Order Notice and Hearing - 3/22/23. (order, 2023-03-22): https://www.scc.virginia.gov/docketsearch/DOCS/7r2_01%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 2 - Petition, consisting of 16 Typed Pages and Filing Sc (application, 2023-08-10): https://www.scc.virginia.gov/docketsearch/DOCS/7%252101%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 2 - Petition, consisting of 16 Typed Pages and Filing Sc (application, 2023-08-10): https://www.scc.virginia.gov/docketsearch/DOCS/7%252201%21.PDF
+- **PUR-2023-00065**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause pursuant to 56-585.1 A 4 of the Code of Virginia
+  - Closed; opened 2023-05-08; 45 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144077
+  - Megawatts: Transmission demand for the customers serviced by 9 DOMLSE totaled 17,100.1 MW at the time of the 2022 Dom Zone NSPL. 10 Q. | IM KS — o nS -S tn Witness: 0MW«.. | As shown on Schedule 2, Page 1, Table 2, Line 1, the application 14 of the allocation factor to the Total TEC to the Dom Zone based on DOMLSE’s 15 megawatt (“MW”) contribution to the Dom Zone Network Service Peak Load results in 16 total TEC of $16,125,941 to DOMLSE. | PUR-2022-00065, a small number of 2 net-metered accounts on Rate Schedules 1,1G, and IS are subject to a minimum © 3 Subsection A 4 charge per kW (applicable beginning July 1, 2020, to net metered 4 installations greater than 15 kW based on a change in the Code of Virginia).
+  - Equipment: H M & K a I E 8 I > E If |( | |sf.. 3§ O p I §■ s.si g I s|I “ i ! sE 1 i &- a? as It if I sill rss S’8 §£ g£ £ SR idid & GE. 3 i Q ?8 Bps H Hf IS| Eg 3 8 ^58 |c_ g.c g£ E II s I! 82 s< ? | DMW C PJM Settlement, |Reschedule46AW1 2750 Monroe Blv< Statement 12 p ge 326 of 496 Audubon, PA 1941 CUSTOMER ACCOUNT: | MIB © Schedule 4 6B UH Docket No. | (N •S « oo rq" cq* s u« .2 .tz O ta Ge Ge o 5 » = K £ •a £ < > & CJ) a> I iDxrv-)s©r'Oooso rq 3 ■^rMcMrsirqrqrJm «*-i(NCN(Neqcqrqencncn *>,5000000000 G u.
+  - In service: What are the costs of new facilities that the Company has projected to be added to 17 transmission plant in-service for 2023 that were used to calculate the 2023 NITS 18 rate? 19 A. | The Company has projected approximately $1.478 billion of additions to transmission 20 plant in-service that was used to calculate its 2023 NITS rate. | This amount was offset by 21 retirements and other adjustments, resulting in $1,446 billion of projected net additions to 22 transmission plant in-service for 2023. | Please provide a brief description for each of the categories of project types that 6 represent the projected net additions to transmission plant in-service for 2023. 7 A.
+  - Retirements: This amount was offset by 21 retirements and other adjustments, resulting in $1,446 billion of projected net additions to 22 transmission plant in-service for 2023.
+  - read: Virginia Electric and Power Company -  Volume 1 of 3 - Application for approval of a rate adjustment (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7s0001%21.PDF
+  - read: Virginia Electric and Power Company -  Volume 1 of 3 - Application for approval of a rate adjustment (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7s0101%21.PDF
+  - read: Virginia Electric and Power Company -  Volume 2 of 3 - Application for approval of a rate adjustment (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7s0201%21.PDF
+  - read: Virginia Electric and Power Company -  Volume 2 of 3 - Application for approval of a rate adjustment (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7s0301%21.PDF
+  - read: Virginia Electric and Power Company -  Volume 2 of 3 - Application for approval of a rate adjustment (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7s0401%21.PDF
+  - read: Virginia Electric and Power Company -  Volume 2 of 3 - Application for approval of a rate adjustment (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7s0501%21.PDF
+  - read: Virginia Electric and Power Company -  Volume 3 of 3 - Application for approval of a rate adjustment (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7s0601%21.PDF
+  - read: Virginia Electric and Power Company -  Volume 3 of 3 - Application for approval of a rate adjustment (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7s0701%21.PDF
+  - read: Virginia Electric and Power Company - Revised Tariff Rider T1. (application, 2023-08-04): https://www.scc.virginia.gov/docketsearch/DOCS/7tx801%21.PDF
+  - read: Virginia Electric and Power Company - Staff Letter acknowledging receipt of Revised Tariff Sheet Rid (application, 2023-08-21): https://www.scc.virginia.gov/docketsearch/DOCS/7%256j01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of revised tariff sheet for (application, 2023-09-27): https://www.scc.virginia.gov/docketsearch/DOCS/7%25%25c01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Application of Virginia Electric and Power Company (application, 2023-06-22): https://www.scc.virginia.gov/docketsearch/DOCS/7t1g01%21.PDF
+- **PUR-2023-00066**, Virginia Electric and Power Company: Virginia Electric and Power Company - 2023 Integrated Resource Plan filing pursuant to Va. Code section 56-597, et seq.
+  - Closed; opened 2023-05-04; 239 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144078
+  - Full-text search hits for: commonwealth chesapeake, buchanan generation
+  - Technology: combined cycle | combined-cycle | combustion turbine | natural gas-fired
+  - Megawatts: PUR-2020-00035 In the future, the Company should also Include one or more plans without [a 970 MW CT| "placeholder*1 additions to Section 2.2 Final Order at 9 address reliability concerns for comparison purposes and to imorove transparency in the Compan/s planning processes Alternative Plans Case No. | Provide a schedule identifying the Company's contribution towards meeting the 5,000 MW target identified in Code § 56- Solar and Wind Generating Facilities 585.1:4. including (a) a list of each project in service or under construction; | The Company’s supply-side portfolio consists of 21,713 megawatts (“MW”) of generation capacity, including approximately 1,164 MW of resources owned by third parties from which the Company purchases the output through power purchase agreements (“PPAs”). | Plan D shows the Company building over 4,500 MW of incremental energy storage and more than 3,000 MW of incremental SMRs to meet this need when compared to Plan B.
+  - Equipment: PUR-2022-00147 Model any Impacts of the Inflation Reducation Act Section 4.6 Final Orderat2 Federal Tax Credit Assumptions Case No. | PUR-2O2O-OOO3S We direct the Company to continue to model energy efficiency targets after 2025 Section 4.1.3 Final Order at 12 Energy Efficiency Adjustment Case No. | For this plan, the Company proposes not to force Alternative Plans the model to select any specific resource nor exdude any reasonable resource and allow the model to optimize the Section 4.11 accompanying resource plan. | Model future solar PV tracking resources using two alternative capacity factor values:
+  - In service: Complete construction of CVOW with a target in-service date of late 2026;
+  - Retirements: In order to retire all carbon-emitting units by the end of 2045, the Company will need to build and buy significant incremental capacity to reliably meet customer load. | This technology is not currently allowed under the VCEA, which requires the Company’s carbon-emitting generators in Virginia to retire by 2045, barring a petition for relief due to reliability or security concerns. • Hydrogen. | These bills eliminate a statutory requirement for the Company—barring a petition for relief on the basis that such requirement would threaten the reliability or security of electric service—to retire all biomass-fired electric generating units that do not co-fire with coal by December 31,2028. | Plan B has a REC deficiency starting in 2039, a while Plan D shows significant additional capacity and energy need due to unit retirements. 2.2 Alternative Plans The 2023 Plan presents alternative paths forward for the Company to meet the future capacity and energy needs of its customers, as well as applicable requirements for procuring and retiring RECs under the Virginia RPS Program.
+  - Location: Figure 4.1.4.1 identifies the Choice Customer peak demand and energy forecast adjustment in this 2023 Plan. 54 K3 Figure 4.1.4.1 - Retail Choice Adjustment Estimated Retail Estimated Retail Choice Choice Sales Coincident Peak (MW) (MWh) 5,109,922 802 4.1.5 Data Center Forecast The Company serves the largest data center market in the world, located in 30 square miles of Loudoun County. | There are data centers located in other areas of Virginia, but roughly 80% of the industry is located in Loudoun County. | Two BESS came online on the distribution grid in 2022: • BESS-1, a 2 MW/4 MWh AC lithium-ion BESS, that is studying the prevention of solar backfeeding onto the transmission grid at a substation located in New Kent County; and • BESS-2, a 2 MW/4 MWh AC lithium-ion BESS, that is studying batteries as a non-wires alternative to reduce transformer loading at a substation located in Hanover County. | (“Amazon”); the Board of Supervisors of Culpeper County, Virginia (“Culpeper”); the Data Center Coalition (“DCC”); and Advanced Energy United (“Advanced Energy”) filed timely notices of participation in this matter.
+  - read: Virginia Electric and Power Company - 2023 Integrated Resource Planning Guidelines. (part 1 of 6) (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7rwl01%21.PDF
+  - read: Virginia Electric and Power Company - 2023 Integrated Resource Planning Guidelines. (part 2 of 6) (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7rwm01%21.PDF
+  - read: Virginia Electric and Power Company - 2023 Integrated Resource Planning Guidelines. (part 3 of 6) (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7rwn01%21.PDF
+  - read: Virginia Electric and Power Company - 2023 Integrated Resource Planning Guidelines. (part 4 of 6) (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7rw_01%21.PDF
+  - read: Virginia Electric and Power Company - 2023 Integrated Resource Planning Guidelines. (part 5 of 6) (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7rwp01%21.PDF
+  - read: Virginia Electric and Power Company - 2023 Integrated Resource Planning Guidelines. (part 6 of 6) (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7rwq01%21.PDF
+  - read: Virginia Electric and Power Company - Virginia Addenda 1 and 2 to the  2023 Integrated Resource Plan (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7rwr01%21.PDF
+  - read: Virginia Electric and Power Company - Virginia Addenda 1 and 2 to the  2023 Integrated Resource Plan (application, 2023-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7rws01%21.PDF
+  - read: In re: Virginia Electric and Power Company's Integrated Resource Plan filing pursuant to Va. Code se (application, 2023-05-23): https://www.scc.virginia.gov/docketsearch/DOCS/7sd%2301%21.PDF
+  - read: In re: Virginia Electric and Power Company's Integrated Resource Plan filing pursuant to Va. Code se (application, 2023-07-10): https://www.scc.virginia.gov/docketsearch/DOCS/7t%23801%21.PDF
+  - read: In re: Virginia Electric and Power Company's Integrated Resource Plan filing pursuant to Va. Code se (application, 2023-07-24): https://www.scc.virginia.gov/docketsearch/DOCS/7t_201%21.PDF
+  - read: Virginia Electric and Power Company - Letter enclosing corrected Appendix 4G and Appendix 4I to the  (application, 2023-06-09): https://www.scc.virginia.gov/docketsearch/DOCS/7sqw01%21.PDF
+- **PUR-2023-00115**, ExteNet Telecom Solutions, LLC: ExteNet Telecom Solutions, LLC - Application for an Amended And Reissued Certificate of Public Convenience & Necessity to Reflect its Current Name
+  - Closed; opened 2023-07-03; 4 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144213
+  - read: ExteNet Telecom Solutions (Virginia), LLC - Application for an Amended And Reissued Certificate of P (application, 2023-06-30): https://www.scc.virginia.gov/docketsearch/DOCS/7t9%2301%21.PDF
+  - read: ExteNet Telecom Solutions (Virginia), LLC - Letter enclosing Amended Exhibit B to Original Applicati (application, 2023-08-15): https://www.scc.virginia.gov/docketsearch/DOCS/7%253c01%21.PDF
+  - read: Hudson Fiber Network (Virginia), LLC - Order Reissuing Certificates - 10/10/23. (order, 2023-10-10): https://www.scc.virginia.gov/docketsearch/DOCS/7v4k01%21.PDF
+- **PUR-2023-00136**, Virginia Electric and Power Company: Virginia Electric and Power Company - For a revision of a rate adjustment clause, designated Rider GT, under VA Code section 56-585.1 A 6
+  - Closed; opened 2023-08-02; 71 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144323
+  - Megawatts: This initial 14 roll out addressed large-scale DER installations (i.e., 1 MW or greater) connecting 15 directly to the distribution grid. | In order to 13 calculate the appropriate forecast demand units, the ratio of forecast kWh to actual 2022 14 kWh is applied to the actual 2022 kW distribution demand units, resulting in a calculation 15 of kW distribution demand units for the proposed rate year.
+  - Equipment: Electric vehicles (“EVs”) continue to gain market share, largely due to advancements in 4 battery technology, additional EV model availability, declining costs, and benefits 5 provided to customers and the environment. | It is a control system 12 that utilizes a distribution model, intelligent grid devices, and a telecommunications 13 network to automatically isolate outages and reroute power to restore most customers in a 14 matter of seconds or minutes. | F S 8 m in i w § 1 ■s § P 1 ? ■g £ s sS 2 b * I s E c”ge |1« IS Q. £ § S 5 1 ?H •5 is 75 £ 11 isH i 3 J3 « < s n <o >. o I „ m „tn t s s *o I W S ill £ a a I c H •c ? □ 11“ il = f a a g g I ill If ra JO s ■g g ra # 1 ‘5b 5 5 £ g E E g 3 d i trt TH IN f*» to r- ro o a a 3 3 in Company Exhibit No. | I CO o Hl 5 g q 8 2r* III a " 5« ge g I I 5 hj nJ2 00 6 iU Hi36 o I 2 5 I 8 r ag oi I < £ R £ ! v> 1 2 ! v> 8 i I 8 ! v> 8 t I I v> *8 I I a§e p * 8 Is 12 ■s * 5s a B c I Is ga:a «“S *85 S o ■Q 1 111 if i i g n Ii ss 1 I 8 uj II I II I £ J2 sei I Pi g„ in f !§8 in i ?
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of a (application, 2023-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/7t%25z01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2023-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/7tv001%21.PDF
+  - read: Virginia Electric and Power Company - Volume 1 of 3 - Petition for revision of a rate adjustment cla (application, 2023-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/7tv201%21.PDF
+  - read: Virginia Electric and Power Company - Volume 1 of 3 - Petition for revision of a rate adjustment cla (application, 2023-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/7tv301%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Petition for revision of a rate adjustment cla (application, 2023-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/7tv401%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Petition for revision of a rate adjustment cla (application, 2023-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/7tv501%21.PDF
+  - read: Virginia Electric and Power Company - Volume 3 of 3 - Petition for revision of a rate adjustment cla (application, 2023-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/7tv601%21.PDF
+  - read: Virginia Electric and Power Company - Volume 3 of 3 - Petition for revision of a rate adjustment cla (application, 2023-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/7tv701%21.PDF
+  - read: Virginia Electric and Power Co. - Rider GT - Grid Transformation  tariff with rates effective for us (application, 2024-05-08): https://www.scc.virginia.gov/docketsearch/DOCS/7z3m01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's tariff filing  (application, 2024-05-13): https://www.scc.virginia.gov/docketsearch/DOCS/7z7201%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition, Filing Schedules 3, 3A, 4, 5, and 8 & Fi (application, 2024-02-27): https://www.scc.virginia.gov/docketsearch/DOCS/7x%24x01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition, Filing Schedules 3, 3A, 4, 5, and 8 & Fi (application, 2024-02-27): https://www.scc.virginia.gov/docketsearch/DOCS/7x%24y01%21.PDF
+- **PUR-2023-00169**, Appalachian Power Company: Appalachian Power Company - For approval to Continue a Rate Adjustment Clause Designated Rider EE-RAC
+  - Pending; opened 2023-12-06; 99 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144485
+  - Technology: peaking
+  - Megawatts: The program was open to small businesses with peak monthly demand of 200 kW or less. | The C&I programs achieved net realized peak demand reductions of 2,072.86 kW, with a portfolio-level net-to-gross ratio of 79%. | Results of Peak Savings Estimation The realized gross peak kW reductions of the Business Energy Solutions Program during the period January 2022 through December 2022 totaled 2,065.81 kW. | The program was open to small businesses with peak monthly demand of 200 kW or less. 3.
+  - Equipment: PUE-2014-00039), the Commission 4 approved five additional EE programs consisting of the Residential Home Performance 5 Program, the Residential Efficient Products Program, the Residential Appliance 6 Recycling Program, the Residential ENERGY STAR® Manufactured Homes Program, 7 and the Commercial & Industrial Prescriptive Program. | PUR-2019-00122), the Commission 18 approved three new programs consisting of the Residential Low Income Single Family, 19 the Residential Low Income Multifamily, and the Residential ENERGY STAR® 20 Manufactured Homes programs. | Both of the low-income programs are currently active. 21 The ENERGY STAR Manufactured Homes Program expired at the end of 2022. 22 In its 2021 EE-RAC Order (Case No. | H M m a s' 3 3 a 8 8 CO CM in s T-< “I w ■CA a00^ aa a 8 S£§§I r- cm oo 3' 8' p co 6b 3' CM a of m 3 r-t* CO S to m m a' a' s r> a 8 S co 3 5 3 & 2 <7» < <A <A I lA rH «■ LH in g at 8 R in ri 8 <© <*» O •£ CO m o 3 O CM l© CO 3 s 1 Ot S CO 1 3' 3' CM CO §§ a3gR3 ID CO o 5 CM a CM H' & S' m < v> tA I I 8 83 S in H ’-1 CO m "i rM °i b* rM Ot cM CO 2 50 in r* R ID ID CO at co s a CM 2 S' I !B B B a al V> v> I 3 1 !
+  - read: Appalachian Power Company - 60-Day Notice of Intent to file Petition for Approval to Continue a Rate (application, 2023-09-19): https://www.scc.virginia.gov/docketsearch/DOCS/7w1x01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1l01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1m01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1n01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1_01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1p01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1q01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1r01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1s01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1t01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1%2501%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for approval to continue a rate adjustment cla (application, 2023-11-30): https://www.scc.virginia.gov/docketsearch/DOCS/7w1v01%21.PDF
+- **PUR-2023-00171**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of a rate adjustment clause designated Rider SNA under VA Code section 56-585.1 A 6
+  - Closed; opened 2023-10-04; 55 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144488
+  - Megawatts: DESIGN FOR GS-3 RIDER SNA PRICING TOTAL GS-3 REVENUE REQUIREMENT $6,362,885 DIVIDED BY TOTAL GS-3 KW DEMANDS 22,657,821 = GS-3 KW RATE $0,281 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974169 = GS-4 KW PRICE (TRANSMISSION) $0,302 PER ON-PEAK KW | DESIGN FOR GS-3 RIDER SNA PRICING =============================== TOTAL GS-3 REVENUE REQUIREMENT $6,362,885 DIVIDED BY TOTAL GS-3 KW DEMANDS 22,657,821 = GS-3 KW RATE $0,281 PER ON-PEAK KW C.
+  - Equipment: W!| i-mi s?..§j 3 §s §ni| I! ' . ■■ =fflS» i.;,! 3 a-5§ni3 § ! ii J §31 $•■■•51." W5J 1-s.s ^ 55 i jumi IS! ' i| • " sl»si| Hl| ,«»•« 3 §s SO 33 4' Ij - " ’ill® .-in 51 ! |S Si’| 55 •i! • ” MIISII i jis Is’ ’! 5 !« M’l IJ ill II Is • ” PI liil s.|!| i’”i ■ I ts S»‘5 II $ h " s^h-m ^■§B § § g5 ?n is sri s|!fm h»'5 !e?'"5s gE- SO IB § V" i ms 1 s .. oooo I ’pl I III § i J? h Ph s 4 f J ss I 11 Company Exhibit No.
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of r (application, 2023-10-03): https://www.scc.virginia.gov/docketsearch/DOCS/7%25zf01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2023-10-03): https://www.scc.virginia.gov/docketsearch/DOCS/7%25zg01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2023-10-03): https://www.scc.virginia.gov/docketsearch/DOCS/7%25zk01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2023-10-03): https://www.scc.virginia.gov/docketsearch/DOCS/7%25zl01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2023-10-03): https://www.scc.virginia.gov/docketsearch/DOCS/7v0d01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to file applic (application, 2023-11-09): https://www.scc.virginia.gov/docketsearch/DOCS/7vmn01%21.PDF
+  - read: Virginia Electric and Power Company - Rider SNA tariff and rate design workpapers filing. (application, 2024-07-18): https://www.scc.virginia.gov/docketsearch/DOCS/807t01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of revised tariff sheet app (application, 2024-08-27): https://www.scc.virginia.gov/docketsearch/DOCS/811p01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Petition of Virginia Electric and Power Com (application, 2024-04-24): https://www.scc.virginia.gov/docketsearch/DOCS/7yr901%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES - Extraordinarily Sensitive Petition of Virginia E (application, 2024-04-24): https://www.scc.virginia.gov/docketsearch/DOCS/7yrb01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 7/3/24. (order, 2024-07-03): https://www.scc.virginia.gov/docketsearch/DOCS/800101%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2C - Confidential Petition of Virginia Electric and Po (application, 2024-04-24): https://www.scc.virginia.gov/docketsearch/DOCS/7yr%4001%21.PDF
+- **PUR-2023-00186**, MetTel of VA, Inc.: MetTel of VA, Inc. - Application for Cancellation and Reissuance of Certificate of Public Convenience and Necessity to Reflect Company Name Change to MetTel of VA, LLC
+  - Closed; opened 2023-10-05; 2 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144512
+  - Location: The registered office is located in the county or @ city of -Richmond Article IV The LLC's principal office address, including the street and number, is 101 Crawfords Corner Road, Suite 4-311 Holmdel NJ__ 07733 (number/street) (city or town) (state) (zip) Signature(s) of Organizer(s):
+  - read: MetTel of VA, Inc. - Application for Cancellation and Reissuance of Certificate of Public Convenienc (application, 2023-10-04): https://www.scc.virginia.gov/docketsearch/DOCS/7v3601%21.PDF
+  - read: MetTel of VA, Inc - Order Reissuing Certificate - 11/14/2023. (order, 2023-11-14): https://www.scc.virginia.gov/docketsearch/DOCS/7vnt01%21.PDF
+- **PUR-2023-00201**, Davis Magette III and Life Essentials, Inc.: Davis Magette III and Life Essentials, Inc. - Joint Application for Transfer of a Public Utility Furnishing Water and Amending a Certificate of Public Convenience and Necessity
+  - Closed; opened 2023-11-13; 15 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144655
+  - Equipment: Weeks, Jr., President Date [SIGNATURE PA GE ASSET PURCHASE AGREEMENT]
+  - Location: Relevant History & Rationalefor Proposed Transaction The Water System is located in Courtland, Southampton County, Virginia. | Said Certificate was granted to Buyer for Buyer to furnish water service in Southampton, County, Virginia, and Suny County, Virginia, subject to the provisions of said Order and all applicable provisions of the Virginia Code. | (d) “Business” shall mean the waterworks and water utility operations of Seller (“Water Systems”), including, without limitation, the furnishing of sewage facilities and water or other public utility services to customers in Darden’s Mill Estates, Southampton County, Virginia listed on the customer list attached hereto as Exhibit F (tire “Customers”). | Beginning at a point, an iron pipe, which iron pipe serves as a comer point for the parcel herein being conveyed.
+  - read: Davis Magette III and Life Essentials, Inc. - Joint Application for Transfer of a Public Utility Fur (application, 2023-11-08): https://www.scc.virginia.gov/docketsearch/DOCS/7vn101%21.PDF
+  - read: Davis Magette III and Life Essentials, Inc. - Joint Application for Transfer of a Public Utility Fur (application, 2023-11-08): https://www.scc.virginia.gov/docketsearch/DOCS/7vn201%21.PDF
+  - read: Davis Magette III and Life Essentials, Inc. - Joint Application for Transfer of a Public Utility Fur (application, 2023-11-08): https://www.scc.virginia.gov/docketsearch/DOCS/7vn301%21.PDF
+  - read: Davis Magette III and Life Essentials, Inc. - Joint Application for Transfer of a Public Utility Fur (application, 2023-11-08): https://www.scc.virginia.gov/docketsearch/DOCS/7vn401%21.PDF
+  - read: Davis Magette, III & Life Essentials, Inc. - Final Order - 4/29/2024. (order, 2024-04-29): https://www.scc.virginia.gov/docketsearch/DOCS/7ytf01%21.PDF
+- **PUR-2024-00013**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to VA Code section 56-585.1 A5e
+  - Closed; opened 2024-01-25; 49 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144865
+  - Megawatts: DESIGN FOR GS-3 RIDER E PRICING TOTAL GS-3 REVENUE REQUIREMENT $6,677,405 DIVIDED BY TOTAL GS-3 KW DEMANDS 22,638,247 = GS-3 KW RATE $0,294 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.974169 = GS-4 KW PRICE (TRANSMISSION) $0,317 PER ON-PEAK KW
+  - Equipment: Si H. s- I miOitioHl -eJnrfuoaoQTfflsj- 8 S 3 I ggO.UUU.2.gh o >-. ®. «l “1 ». «l gE?2 3 8B238SS^3z 2.i5s^§U. tO©t'~r-r-Rrtc’^*-*x-u5ina> §gggg§§§§'§'§§*§§' H ! i £ i I w §£ f a u § i I i I JJ §! £.. | E®3 Filing Schedule Page 3 Treasury Capital Structure Model | Quarterly Regulated Capital Structure As of 12/31/2020 • gI Virginia Electric and Power Company Total Capital Net Outstandins Principal Welshtins AnnualCost: | Eiling Schedule Page 7 Treasury Capital Structure Model | Regulated Capital Structure s AS Of 12/31/2022 Virginia Electric and Power Company Total Capital Wet Outstanding Principal Weightins Annual Cost EmbeddedCost. | Witness: ®L Filing Schedulers Statement 5 Page 10 6f 15 @ 3 P rr-s .. >n. s & a rrj - s L ■*.« i ge •g oo «. t > 5 rr.s..
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of r (application, 2024-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7ww_01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Ver. - Petition for revision of rate adjustment clause: Rider (application, 2024-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7wx001%21.PDF
+  - read: Virginia Electric & Power Co - Public Ver - Petition for revision of rate adjustment clause: Rider E (application, 2024-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7wx901%21.PDF
+  - read: Virginia Electric & Power Co - Public Ver - Petition for revision of rate adjustment clause: Rider E (application, 2024-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7wx%4001%21.PDF
+  - read: Virginia Electric & Power Co - Public Ver - Petition for revision of rate adjustment clause: Rider E (application, 2024-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7wxb01%21.PDF
+  - read: Virginia Electric & Power Co - Public Ver - Petition for revision of rate adjustment clause: Rider E (application, 2024-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/7wxc01%21.PDF
+  - read: Virginia Electric and Power Company - Rider E tariff sheet effective for usage on and after 11/1/24; (application, 2024-10-08): https://www.scc.virginia.gov/docketsearch/DOCS/81t%2301%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's revised tariff (application, 2024-10-11): https://www.scc.virginia.gov/docketsearch/DOCS/81w_01%21.PDF
+  - read: Virginia Electric and Power Co - Exhibit 2ES - Extraordinarily Sensitive Petition of Virginia Electr (application, 2024-07-10): https://www.scc.virginia.gov/docketsearch/DOCS/807401%21.PDF
+  - read: Virginia Electric and Power Co - Exhibit 2 - Petition of Virginia Electric and Power Co, consisting  (application, 2024-07-10): https://www.scc.virginia.gov/docketsearch/DOCS/80dg01%21.PDF
+  - read: Virginia Electric and Power Company - Staff Comments to the Chief Hearing Examiner's Report issued o (report, 2024-08-09): https://www.scc.virginia.gov/docketsearch/DOCS/80p%4001%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 9/19/24. (order, 2024-09-19): https://www.scc.virginia.gov/docketsearch/DOCS/81%23c01%21.PDF
+- **PUR-2024-00015**, Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC - Petition for a declaratory judgment
+  - Closed; opened 2024-01-23; 26 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144872
+  - Megawatts: Although not every project likely will come to fruition, Rappahannock’s territory is seeing increased interest from data centers, particularly “hyperscale” data center campuses, whose respective electric loads can easily reach 200-500 MW. | If the data centers currently under development, as well as those in earlier stages of development that Rappahannock is aware of, are all developed, more than 8,000 MW of load could be added to Rappahannock’s service territory alone. | For comparison, the Cooperative’s 2022 system peak load was approximately 1,105 MW. 15. | Moreover, Old Dominion Electric Cooperative (“ODBC”), Rappahannock’s generation and transmission provider, had an estimated 2022 peak load of 3,267MW.
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC - P (application, 2024-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/7wvn01%21.PDF
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC - O (order, 2024-02-07): https://www.scc.virginia.gov/docketsearch/DOCS/7x4q01%21.PDF
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC - O (order, 2024-02-26): https://www.scc.virginia.gov/docketsearch/DOCS/7xhv01%21.PDF
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC and Hyperscale Energy 1, LLC - Re (order, 2024-02-27): https://www.scc.virginia.gov/docketsearch/DOCS/7x%24d01%21.PDF
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC - O (order, 2024-04-05): https://www.scc.virginia.gov/docketsearch/DOCS/7ygx01%21.PDF
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, & Hyperscale Energy 1, LLC - Fin (order, 2024-10-02): https://www.scc.virginia.gov/docketsearch/DOCS/81n901%21.PDF
+- **PUR-2024-00016**, Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC and Hyperscale Energy 1, LLC: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC and Hyperscale Energy 1, LLC - For approval of an affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - Closed; opened 2024-01-25; 5 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144874
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC - A (application, 2024-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/7wwl01%21.PDF
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy 1, LLC - O (order, 2024-04-17): https://www.scc.virginia.gov/docketsearch/DOCS/7ymd01%21.PDF
+- **PUR-2024-00029**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CCR, for the recovery of costs incurred to comply with § 10.1-1402.03 of the Code of Virginia, pursuant to § 56-585.1 A5e
+  - Closed; opened 2024-03-05; 54 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/144972
+  - Equipment: JT Filing Schedule Treasury Capital Structure Model | Quarterly Regulated Capital Structure Page 2 o: | Filing Schedule1^ Treasury Capital Structure Model | Regulated Capital Structure Page 5 o:
+  - Location: Code § 10.1- 1402.05, in coordination with the Prince William County Service Authority, the Company has K identified forty-six residential parcels that are not served by a municipal water supply within a one-mile buffer of the proposed facility boundary. | Code § 10.1- & 1402.05, in coordination with the Prince William County Service Authority, the Company has identified forty-six residential parcels that are not served by a municipal water supply within a one-mile buffer of the proposed facility boundary.
+  - read: Virginia Electric and Power Co. - Public Ver. - Petition for the 2024 revision of rate adjustment cl (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7xnp01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Ver. - Petition for 2024 revision of rate adjustment clause R (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7xnt01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Ver. - Petition for 2024 revision of rate adjustment clause R (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7xn%2501%21.PDF
+  - read: Virginia Electric & Power Co. - Public Ver. - Petition for 2024 revision of rate adjustment clause R (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7xnv01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Ver. - Petition for 2024 revision of rate adjustment clause R (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7xnw01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Ver. - Petition for 2024 revision of rate adjustment clause R (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7xnx01%21.PDF
+  - read: Virginia Electric & Power Co. - Public Ver. - Petition for 2024 revision of rate adjustment clause R (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7xny01%21.PDF
+  - read: Virginia Electric & Power Co. - Extraordinarily Sensitive Version - Petition for 2024 revision of ra (application, 2024-03-05): https://www.scc.virginia.gov/docketsearch/DOCS/7xnz01%21.PDF
+  - read: Virginia Electric & Power Co. - Letter Enclosing Rider CCR Tariff Effective for Usage on and After 1 (application, 2024-11-07): https://www.scc.virginia.gov/docketsearch/DOCS/82gm01%21.PDF
+  - read: Virginia Electric and Power Company - Staff Letter acknowledging receipt of  Revised Tariff Sheet &  (application, 2024-11-13): https://www.scc.virginia.gov/docketsearch/DOCS/82%24%2501%21.PDF
+  - read: Virginia Electric and Power Company - Supplemental documents filed in compliance with the 2023 Final (order, 2024-04-05): https://www.scc.virginia.gov/docketsearch/DOCS/7yh001%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Petition of Virginia Electric and Power Com (application, 2024-08-15): https://www.scc.virginia.gov/docketsearch/DOCS/80vp01%21.PDF
+- **PUR-2024-00062**, Reston RELAC LLC & springRELAC LLC: Reston RELAC LLC & springRELAC LLC - For approval of acquisition or disposition of control of utility, transfer of certificate and approval rates
+  - Active; opened 2024-04-29; 15 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145134
+  - Location: (“RELAC”) which provides chilled water for air conditioning services to customers in certain residential and commercial areas located in the Lake Anne, Reston area of Fairfax County, Virginia. | Reston RELAC owns all of the common stock of Reston/Lake Anne Air Conditioning Corp, and currently services approximately 345 customers, of which two are condo associations consisting of approximately 300 customers, and 15 commercial customers in Reston, Fairfax County, Virginia. | (c) Each parcel of the Real Estate has physical and legal vehicular and pedestrian access to and from public roadways as may be reasonably necessary to the operation of the Business as currently conducted, except where the failure to have such access does not have a Material Adverse Effect. | The Seller shall, prior to the Closing Date, cause the cooling towers presently located at 2414 Granite Ridge Road, Rockville, Virginia to be moved to the location of the facilities in Reston, Virginia.
+  - read: Reston RELAC LLC and springRELAC LLC - Joint Petition for Approval of Acquisition or Disposition of  (application, 2024-04-29): https://www.scc.virginia.gov/docketsearch/DOCS/7zz301%21.PDF
+  - read: Reston RELAC LLC and springRELAC LLC - Finalized Purchase of Business Agreement. (application, 2024-06-27): https://www.scc.virginia.gov/docketsearch/DOCS/7zwl01%21.PDF
+  - read: Reston RELAC LLC and springRELAC LLC - Order Granting Approval - 8/26/2024. (order, 2024-08-26): https://www.scc.virginia.gov/docketsearch/DOCS/811d01%21.PDF
+  - read: Reston RELAC LLC and springRELAC LLC - Order Directing Update - 3/26/25. (order, 2025-03-26): https://www.scc.virginia.gov/docketsearch/DOCS/84jm01%21.PDF
+- **PUR-2024-00071**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause Rider T-1
+  - Closed; opened 2024-05-01; 45 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145154
+  - Megawatts: Transmission demand for the customers serviced by 13 DOMLSE totaled 17,814.1 MW at the time of the 2023 Dom Zone NSPL. 14 Q. | As shown on Schedule 2, Page 1, Table 2, line 1, the application 3 of the allocation factor to the Total TEC to the Dorn Zone based on DOMLSE’s 4 megawatt (“MW”) contribution to the Dom Zone Network Service Peak Load results in 5 total TEC of $21,336,406 to DOMLSE. | PUR-2022-00065, a small number of 12 net-metered accounts on Rate Schedules 1, 1G, and IS are subject to a minimum 13 Subsection A 4 charge per kW (applicable beginning July 1, 2020, to net metered 14 installations greater than 15 kW based on a change in the Code of Virginia). | DESIGN FOR GS-3 A 4 RATE ADJUSTMENT CLAUSE TOTAL GS-3 REVENUE REQUIREMENT $124,778,017 DIVIDED BY TOTAL GS-3 KW DEMANDS 23,325,255 = GS-3 KW RATE $5,349 PER ON-PEAK KW D.
+  - In service: What are the costs of new facilities that the Company has projected to be added to 4 transmission plant in-service for 2024 that were used to calculate the 2024 NITS 5 rate? 6 A. | The Company has projected approximately $1.418 billion of additions to transmission 7 plant in-service that was used to calculate its 2024 NITS rate. | This amount was offset by 8 retirements and other adjustments, resulting in $1,385 billion of projected net additions to 9 transmission plant in-service for 2024. | Please provide a brief description for each of the categories of project types that 16 represent the projected net additions to transmission plant in-service for 2024. 17 A.
+  - Retirements: This amount was offset by 8 retirements and other adjustments, resulting in $1,385 billion of projected net additions to 9 transmission plant in-service for 2024.
+  - read: Virginia Electric and Power Company - Volume 1 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yx%4001%21.PDF
+  - read: Virginia Electric and Power Company - Volume 1 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxb01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxc01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxd01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yx%2301%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxf01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxg01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxh01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yx%2401%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxj01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxk01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 3 - Application for approval of a rate adjustment claus (application, 2024-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/7yxl01%21.PDF
+- **PUR-2024-00079**, Appalachian Power Company: Appalachian Power Company - Rate adjustment clause
+  - Closed; opened 2024-06-07; 35 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145166
+  - In service: The rate base is comprised of the Virginia jurisdictional 13 month average projected 12 balances for CW1P, projected net plant in service, and accumulated deferred income taxes 13 through September 30, 2025. 14 Q.
+  - read: Appalachian Power Company - Notice of Intent to file application for transmission rate adjustment cl (application, 2024-04-02): https://www.scc.virginia.gov/docketsearch/DOCS/7zmz01%21.PDF
+  - read: Appalachian Power Company - Application for approval of a rate adjustment clause under Va. Code sec. (application, 2024-06-03): https://www.scc.virginia.gov/docketsearch/DOCS/7zmw01%21.PDF
+  - read: Appalachian Power Company - Clean and redline versions of VA Standard Tariff Sheet No. 53, and FOAD  (application, 2024-08-21): https://www.scc.virginia.gov/docketsearch/DOCS/80y201%21.PDF
+  - read: Appalachian Power Company - Staff letter acknowledging receipt of Company's revised tariff sheets ef (application, 2024-08-23): https://www.scc.virginia.gov/docketsearch/DOCS/810y01%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 - Application and Schedule 46, filed with the Commission on Ju (application, 2024-07-17): https://www.scc.virginia.gov/docketsearch/DOCS/807j01%21.PDF
+  - read: Appalachian Power Company - Comments on the Hearing Examiner's Report. (report, 2024-07-24): https://www.scc.virginia.gov/docketsearch/DOCS/80c201%21.PDF
+  - read: Appalachian Power Company - Comments on the Hearing Examiner's Report by the Staff of the State Corp (report, 2024-07-29): https://www.scc.virginia.gov/docketsearch/DOCS/80f501%21.PDF
+  - read: Appalachian Power Company - Final Order - 8/19/24. (order, 2024-08-19): https://www.scc.virginia.gov/docketsearch/DOCS/80xk01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 1 of 3 - Testimony of Patrick W. Carr -  (testimony, 2024-07-03): https://www.scc.virginia.gov/docketsearch/DOCS/7zzl01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 2 of 3 - Testimony of Farris M. Maddox - (testimony, 2024-07-03): https://www.scc.virginia.gov/docketsearch/DOCS/7zzm01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 3 of 3 - Testimony of Sarah M. Cuba - Di (testimony, 2024-07-03): https://www.scc.virginia.gov/docketsearch/DOCS/7zzn01%21.PDF
+  - read: Appalachian Power Company - Letter stating the Company will not file Rebuttal Testimony. (testimony, 2024-07-10): https://www.scc.virginia.gov/docketsearch/DOCS/802w01%21.PDF
+- **PUR-2024-00097**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of rate adjustment clause, designated Rider GEN, and the consolidation of Riders, B, BW, GV, US-2, US-3, and US-4 pursuant to VA Code sections 56-586.1 A 7, et al.
+  - Closed; opened 2024-06-10; 76 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145201
+  - Equipment: It p - jg'Ol <D ra 0) Q c co 1 to I s:^1 <A !}S5 "3 2 5 co D> 15 §1 S-l 2 « M Eo H “ S s O ge s x Is- 3 Ml.
+  - read: VA Electric & Power Co. - Extraordinarily Sensitive Version - Petition for approval of a rate adjust (application, 2024-06-04): https://www.scc.virginia.gov/docketsearch/DOCS/7znk01%21.PDF
+  - read: VA Electric & Power Co. - Vol. 1 - Public Version - Petition for approval of a rate adjustment claus (application, 2024-06-04): https://www.scc.virginia.gov/docketsearch/DOCS/7znm01%21.PDF
+  - read: VA Electric & Power Co - Vol 3 - Public Ver - Petition for approval of a rate adjustment clause, des (application, 2024-06-04): https://www.scc.virginia.gov/docketsearch/DOCS/7zn%2501%21.PDF
+  - read: VA Electric & Power Co - Vol 3 - Public Ver - Petition for approval of a rate adjustment clause, des (application, 2024-06-04): https://www.scc.virginia.gov/docketsearch/DOCS/7znv01%21.PDF
+  - read: VA Electric & Power Co. - Extraordinarily Sensitive Version - Petition for approval of a rate adjust (application, 2024-06-04): https://www.scc.virginia.gov/docketsearch/DOCS/7zrg01%21.PDF
+  - read: VA Electric & Power Co. - Vol. 1 - Public Version - Petition for approval of a rate adjustment claus (application, 2024-06-04): https://www.scc.virginia.gov/docketsearch/DOCS/7zrh01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy of Virginia - Notice of Intent to File App (application, 2024-08-30): https://www.scc.virginia.gov/docketsearch/DOCS/814t01%21.PDF
+  - read: Virginia Committee for Fair Utility Rates - Agreement to Adhere signed by Michael Gorman. (application, 2024-10-08): https://www.scc.virginia.gov/docketsearch/DOCS/81td01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's tariff sheets, (application, 2025-03-06): https://www.scc.virginia.gov/docketsearch/DOCS/847001%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Public Version of Petition on behalf of Virginia E (application, 2024-12-11): https://www.scc.virginia.gov/docketsearch/DOCS/82y401%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES - Extraordinarily Sensitive Version of Petition on (application, 2024-12-11): https://www.scc.virginia.gov/docketsearch/DOCS/82y501%21.PDF
+  - read: Appalachian Voices - Comments on the Hearing Examiner's Report dated 1/7/25. (report, 2025-01-28): https://www.scc.virginia.gov/docketsearch/DOCS/83k%2301%21.PDF
+- **PUR-2024-00129**, Appalachian Power Company: Appalachian Power Company - For Approval of Rate Adjustment Clause pursuant to section 56-585.1 A 5 B of the Code of Virginia
+  - Closed; opened 2024-08-23; 38 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145316
+  - Technology: combined cycle | combustion turbine
+  - Megawatts: Delivery Year Net CONE Price Unit 2021/2022 $ 321.57 MW-day 2022/2023 $ 260.50 MW-day 2023/2024 $ 274.96 MW-day The foregoing response is made by John A.
+  - read: Appalachian Power Company - 60-Day Notice of Application of Intent to File Petition for Continued Ap (application, 2024-05-29): https://www.scc.virginia.gov/docketsearch/DOCS/814%2501%21.PDF
+  - read: Petition of Appalachian Power Company for Approval of a Rate Adjustment Clause Pursuant to § 56-585. (application, 2024-08-23): https://www.scc.virginia.gov/docketsearch/DOCS/810t01%21.PDF
+  - read: Appalachian Power Company - Tariff Compliance Filing. (application, 2026-01-08): https://www.scc.virginia.gov/docketsearch/DOCS/89yg01%21.PDF
+  - read: Appalachian Power Company - Staff letter acknowledging receipt of Company's revised Rider DR-RAC and (application, 2026-01-29): https://www.scc.virginia.gov/docketsearch/DOCS/8%40%40b01%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 - Petition of Appalachian Power Company, filed with the Commis (application, 2025-01-29): https://www.scc.virginia.gov/docketsearch/DOCS/83lz01%21.PDF
+  - read: Appalachian Power Company - Final Order - 4/22/2025. (order, 2025-04-22): https://www.scc.virginia.gov/docketsearch/DOCS/853801%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony of Richard W. Michaux, Division of Utility Acco (testimony, 2024-12-18): https://www.scc.virginia.gov/docketsearch/DOCS/833901%21.PDF
+  - read: Appalachian Power Company - Rebuttal Testimony of John A. Stevens. (testimony, 2025-01-07): https://www.scc.virginia.gov/docketsearch/DOCS/839d01%21.PDF
+  - read: Appalachian Power Company - Exhibit 4 - Direct Testimony of John A. Steven, on behalf of APCo, filed (testimony, 2025-01-29): https://www.scc.virginia.gov/docketsearch/DOCS/83m101%21.PDF
+  - read: Appalachian Power Company - Exhibit 5 - Direct Testimony of Elizabeth A. Kerim, on behalf of APCo, f (testimony, 2025-01-29): https://www.scc.virginia.gov/docketsearch/DOCS/83m201%21.PDF
+  - read: Appalachian Power Company - Exhibit 6 - Prefiled Testimony of Richard W. Michaux, Jr., on behalf of  (testimony, 2025-01-29): https://www.scc.virginia.gov/docketsearch/DOCS/83m301%21.PDF
+  - read: Appalachian Power Company - Exhibit 7 - Prefiled Testimony of R. Davis Little, on behalf of the Comm (testimony, 2025-01-29): https://www.scc.virginia.gov/docketsearch/DOCS/83m401%21.PDF
+- **PUR-2024-00137**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider DIST, VA Code section 56-585.1 A 6 and the consolidation of Riders GT and U pursuant to VA Code section 56-585.1 A 7
+  - Closed; opened 2024-08-05; 76 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145411
+  - Technology: peaking
+  - Megawatts: II:v, I'V 0.6241 p/kWh Schedules GS-1, DP-1 0.4002p/kWh Schedule GS-2 (Noil-Demand Billing) 0.2894 p/kWh Schedule GS-2 (Demand Billing) S 1.044,kW.'I Schedule GS-2T S0.8061W2 Schedule DP-2_________________________________ 0.2599p/kWli Schedules GS-3.
+  - Equipment: As discussed by Company Witness Eisenrauch, the Company has worked to secure supplies of transformers and manufacturing slots which has resulted in an uptick of additional transformers delivered in the second half of 2023 and into 2024. | While supply chain issues still persist, the Company is very encouraged with the recent uptick in delivery of transformers and believes that its manufacturers will continue to meet their delivery schedules. 9 (39 21. | While supply chain issues still persist, the Company is very encouraged with the recent uptick in delivery of transformers and believes that its manufacturers will continue to meet their delivery schedules. 9 250510020 21. | Fritz Phase I Statement 6b Virginia Electric and Power Company Case No.
+  - read: VA Electric & Power Co - Public - Vol 1 - Pet. for approval of a rate adj. clause, designated Rider  (application, 2024-08-01): https://www.scc.virginia.gov/docketsearch/DOCS/80lh01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to File Applic (application, 2024-09-03): https://www.scc.virginia.gov/docketsearch/DOCS/815%2501%21.PDF
+  - read: Virginia Electric and Power Company - 2024 Rider DIST Tariff and Workpapers. (application, 2025-05-13): https://www.scc.virginia.gov/docketsearch/DOCS/85jw01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's Rider DIST tar (application, 2025-05-14): https://www.scc.virginia.gov/docketsearch/DOCS/85kc01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 4ES– Extraordinarily Sensitive Petition of Virginia El (application, 2025-02-04): https://www.scc.virginia.gov/docketsearch/DOCS/83ts01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2– Public Petition of Virginia Electric and Power Comp (application, 2025-02-04): https://www.scc.virginia.gov/docketsearch/DOCS/859y01%21.PDF
+  - read: Virginia Electric and Power Company - Staff Comments to the Chief Hearing Examiner's Report issued M (report, 2025-04-01): https://www.scc.virginia.gov/docketsearch/DOCS/84r%4001%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 5/1/25. (order, 2025-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/85%40701%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3C – Confidential Petition of Virginia Electric and Po (application, 2025-02-04): https://www.scc.virginia.gov/docketsearch/DOCS/83tr01%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony - (Volume I of II). (testimony, 2024-12-20): https://www.scc.virginia.gov/docketsearch/DOCS/834x01%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony - (Volume II of II). (testimony, 2024-12-20): https://www.scc.virginia.gov/docketsearch/DOCS/834y01%21.PDF
+  - read: Virginia Electric and Power Company - Rebuttal Testimony. (testimony, 2025-01-10): https://www.scc.virginia.gov/docketsearch/DOCS/83%40m01%21.PDF
+- **PUR-2024-00144**, Ex Parte: Electric Utilities and Data Center Load Growth: Ex Parte: Electric Utilities and Data Center Load Growth
+  - Active; opened 2024-10-03; 73 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145480
+  - Equipment: Panelists Scott Gaskill, Dominion Energy Virginia, Vice President - Regulatory Affairs Brian George, Google, LLC, Global Energy Market Development and Policy, US Federal Lead James Wilson, Wilson Energy Economics, Principal - Economist and Consultant Cliona Robb, Virginia Manufacturers Association, Attorney Jack Robb, Old Dominion Electric Cooperative, Sr.
+  - Location: (1) A public technical conference shall be convened at 9:15 a.m. on Monday, December 16, 2024, in the Commission’s second floor courtroom located in 1300 East Main Street, Richmond, Virginia 23219. | (1) A public technical conference shall be convened at 9:30 a.m. on Friday, December 12, 2025, in the Commission’s second floor courtroom located in 1300 East Main Street, Richmond, Virginia 23219.
+  - read: Ex Parte: Electric Utilities and Load Growth - Supplemental Order and Notice of Agenda for Technical (order, 2024-11-18): https://www.scc.virginia.gov/docketsearch/DOCS/82lt01%21.PDF
+  - read: Ex Parte: Electric and Utilities and Data Center Load Growth - SCC_ Supplemental Order. (order, 2024-12-30): https://www.scc.virginia.gov/docketsearch/DOCS/838101%21.PDF
+  - read: Ex Parte: Electric Utilities and Load Growth - Supplemental Order and Notice of Agenda for Technical (order, 2025-11-25): https://www.scc.virginia.gov/docketsearch/DOCS/89fz01%21.PDF
+- **PUR-2024-00154**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause, designated Rider SNA, under VA Code section 56-585.1 A 6
+  - Closed; opened 2024-08-23; 64 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145501
+  - Megawatts: DESIGN FOR GS-3 RIDER SNA PRICING TOTAL GS-3 REVENUE REQUIREMENT $20,257,604 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,616,075 = GS-3 KW RATE $0,937 PER ON-PEAK KW C.
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to File Applic (application, 2024-08-30): https://www.scc.virginia.gov/docketsearch/DOCS/815201%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of r (application, 2024-10-01): https://www.scc.virginia.gov/docketsearch/DOCS/81mk01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2024-10-01): https://www.scc.virginia.gov/docketsearch/DOCS/81ml01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2024-10-01): https://www.scc.virginia.gov/docketsearch/DOCS/81m_01%21.PDF
+  - read: Virginia Electric and Power Company - Rider SNA tariff and rate design workpapers effective for usag (application, 2025-07-18): https://www.scc.virginia.gov/docketsearch/DOCS/86%25%2301%21.PDF
+  - read: Virginia Electric and Power Company - Revised Rider SNA tariff sheet. (application, 2025-08-08): https://www.scc.virginia.gov/docketsearch/DOCS/877p01%21.PDF
+  - read: Virginia Electric and Power Company - Order on Motion - 9/12/24. (order, 2024-09-12): https://www.scc.virginia.gov/docketsearch/DOCS/81b%4001%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 – Petition of Virginia Electric and Power Company, c (application, 2025-04-22): https://www.scc.virginia.gov/docketsearch/DOCS/855401%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES – Extraordinarily Sensitive Petition of Virginia E (application, 2025-04-22): https://www.scc.virginia.gov/docketsearch/DOCS/855601%21.PDF
+  - read: Virginia Electric and Power Company - Staff comments to the Hearing Examiner's Report issued on 5/20 (report, 2025-06-03): https://www.scc.virginia.gov/docketsearch/DOCS/86%40s01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 7/1/25. (order, 2025-07-01): https://www.scc.virginia.gov/docketsearch/DOCS/86%24q01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of tariff sheet filed pursu (order, 2025-07-25): https://www.scc.virginia.gov/docketsearch/DOCS/86yd01%21.PDF
+- **PUR-2024-00168**, Appalachian Power Company: Appalachian Power Company - For approval of rate adjustment clause for costs related to the Dresden generating facility
+  - Closed; opened 2024-11-27; 37 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145525
+  - Technology: combined cycle | combined-cycle | combustion turbine | natural gas-fired
+  - Megawatts: In July 2011, the Commission approved Appalachian’s request for authority to acquire Dresden from Appalachian’s affiliate, AEP Generating Company. ’ Dresden is a 665 MW,3 natural gas-fired, combined-cycle electric generating station located in Dresden, Ohio. | Dresden is a 6651 MW natural gas combined cycle facility located near the Muskingum 11 River in Dresden, Ohio. | In July 2011, the Commission approved Appalachian’s request for authority to acquire Dresden from Appalachian’s affiliate, AEP Generating Company.* Dresden is a 665 MW,3 natural gas-fired, combined-cycle electric generating station located in Dresden, Ohio.
+  - Equipment: RxfBS 3$ at Ikctsbtr 1 2024 with JYopa^d G-RAL SMALL GE.VEKAL SEKVKE SdsdiaJe 3illX-skiiUax£s Owona i’oo $8 77 Eetffy QjArgf' 0.0348? | S-RAC Eaegy Fuel C^-ge j’l.SlO.M} ~S6 410 K* Diffii-OcPeA B*^«>Ofi?*ak T*AC Eoegy C&XX* TRAC Ob Ped: 291 OX CO TRAC OffR-ai DisrifGuoc® CtseCSKTsB 409 90 4D9 96 D-ao-Ou F«*k Racm-CCPesk C 00132 25,010.03 Re^s^Dei ES-RAC 41 8W CO TnxRicte CraBi PR?-D 93-RAC 1.500 OJ 1,252,140 iO J4’,36O.» 32 S39 96 7«0,58P.W 1.612 6S9 96 241140045 APCo Exhibit No.
+  - In service: The 20 approved depreciation study in the 2023 Triennial was based on plant in-service as of 21 December 31, 2022 (the 2022 Depreciation Study).
+  - read: Appalachian Power Company - 60-Day Notice of Intent to File Petition for Approval of Rate Adjustment (application, 2024-09-10): https://www.scc.virginia.gov/docketsearch/DOCS/82rk01%21.PDF
+  - read: Appalachian Power Company - Petition for approval of a rate adjustment clause, and request for waive (application, 2024-11-26): https://www.scc.virginia.gov/docketsearch/DOCS/82rl01%21.PDF
+  - read: Appalachian Power Company - Schedules 3, 4, 5 and 8 for 2022 that were omitted inadvertently from th (application, 2024-12-10): https://www.scc.virginia.gov/docketsearch/DOCS/82wp01%21.PDF
+  - read: Appalachian Power Company - Clean & redline versions of VA Standard Tariff Sheet No. 58 & FOAD Tarif (application, 2025-09-11): https://www.scc.virginia.gov/docketsearch/DOCS/87xs01%21.PDF
+  - read: Appalachian Power Company - Staff letter acknowledging receipt of and accepting Company's VA Standar (application, 2025-09-15): https://www.scc.virginia.gov/docketsearch/DOCS/87z501%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 – Petition of Appalachian Power Company, consisting of 9 Typed (application, 2025-04-30): https://www.scc.virginia.gov/docketsearch/DOCS/85jh01%21.PDF
+  - read: Appalachian Power Company - Comments on the Hearing Examiner's Report. (report, 2025-06-18): https://www.scc.virginia.gov/docketsearch/DOCS/86b201%21.PDF
+  - read: Appalachian Power Company - Final Order - 9/9/25. (order, 2025-09-09): https://www.scc.virginia.gov/docketsearch/DOCS/87v901%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 2 of 3 - Alexander W. Elmes - Division o (testimony, 2025-04-01): https://www.scc.virginia.gov/docketsearch/DOCS/84pw01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 3 of 3 - Kayla R. Emery - Division of Pu (testimony, 2025-04-01): https://www.scc.virginia.gov/docketsearch/DOCS/84pz01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony. (part 1 of 3 - Hamza S. Ababneh - Division of  (testimony, 2025-04-01): https://www.scc.virginia.gov/docketsearch/DOCS/84rg01%21.PDF
+  - read: Appalachian Power Company - Letter stating it will not file Rebuttal Testimony. (testimony, 2025-04-03): https://www.scc.virginia.gov/docketsearch/DOCS/84ts01%21.PDF
+- **PUR-2024-00184**, Virginia Electric and Power Company: Virginia Electric and Power Company - 2024 Integrated Resource Plan filing pursuant to Va. Code section 56-597 et seq.
+  - Closed; opened 2024-10-11; 242 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145558
+  - Full-text search hits for: chesterfield energy reliability center
+  - Technology: combined cycle | combined-cycle | combustion turbine | gas-fired
+  - Megawatts: PUR-2020-00035 In the future, the Company should also Include one or more plans without [a 970 MW CT] "placeholder” additions to Chapter 5 Final Order at 9 address reliability concerns for comparison purposes and to improve transparency In the Company's planning processes Comparative Analysis of Strategic Pathways that Underpin the Primary Portfolios Over 15 Years____________ Case No. | Provide a schedule Identifying the Company’s contribution towards meeting the 5,000 MW target identified In Code § Solar and Wind Generating Facilities 56-585.1:4, including (a) a list of each project In service or under construction; | Dominion Energy’s supply-side portfolio consists of 20,131 megawatts (“MW”) of generation capacity, including approximately 1,277 MW of resources owned by third parties from which the Company purchases the output through power purchase agreements (“PPAs”). | In 2023, the Company connected 15 data center campuses with an ultimate capacity of 933 MW.
+  - Equipment: PUR-2020-00035 We agree that It Is appropriate to model retirements as part of the PLEXOS modeling; however, we will also require the Chapter 5.5 Final Order at 10 Company, for the time being, to continue to file a separate retirement analysis comparable to the economic analysis Retirement Analysis performed In this case Case No. | PUR-2020-00035 We direct the Company to continue to model energy efficiency targets after 2025 Append be 2A Final Order at 12 load Forecast Methodologies Case No. | In the Order on Reconsideration, the Commission approved the Company's request to run one of the capacity factors contained in Directive #7 as a sensitivity; however, if the Company chooses to do so, it shall model the actual capacity performance of Dominion's Company-owned solar tracking fleet as the baseline assumption and use 25% as the sensitivity. | Economic Assumptions used in the Sales and Hourly Budget Forecast Model Appendix 2C 2C-1:
+  - In service: Solar and Wind Generating Facilities Since July 1, 2018 Cost Nameplate In Service Project Name Status Type Recovery (MWac) Date Mechanism Surry Solar ____________ Under Construction 20 : 2025 (proj.) PPA RAC Switchgrass Solar______________ Under Construction 69 2025 : | For example, apart from the advanced gas combustion turbine—which has a book life of 20 years—every gas resource available to the model has a book life of 36 years.26 Thus, the model might believe that it is “economic” to select a gas plant with a 36-year book life to begin operation in 2037, but only because the Company made the decision not to model any impacts of Code § 56-585.5 B 2.
+  - Retirements: The Company has not made any decision regarding the retirement of any current generating unit and does not anticipate any such retirements before 2045. | Stakeholder Input Case During the Stakeholder Process, stakeholders requested a case that contemplated VCEA compliance, including no new natural gas-fired generation and retirements of carbon-emitting generation units by 2045. | At the state level, the VCEA mandates the retirement of carbon-emitting units by 2045 unless retirement of the unit would threaten the reliability or security of electric service to customers. | Units that elect natural gas co-firing but do not install CCS, must retire by January 1, 2039.
+  - Location: This facility, located in Bath County, Virginia, is one of the largest pumped storage hydroelectric power plants in the world.
+  - read: Virginia Electric and Power Company - Application to Appear Pro Hac Vice before a Virginia Tribunal  (application, 2024-10-15): https://www.scc.virginia.gov/docketsearch/DOCS/81z001%21.PDF
+  - read: Virginia Electric and Power Company - 2024 Integrated Resource Plan filing pursuant to Va. Code § 56 (application, 2024-10-15): https://www.scc.virginia.gov/docketsearch/DOCS/820101%21.PDF
+  - read: Virginia Electric and Power Company - 2024 Integrated Resource Plan filing pursuant to Va. Code § 56 (application, 2024-10-15): https://www.scc.virginia.gov/docketsearch/DOCS/820201%21.PDF
+  - read: Virginia Electric and Power Company -Letter enclosing Application to Appear Pro Hac Vice before a V (application, 2024-10-28): https://www.scc.virginia.gov/docketsearch/DOCS/82%40t01%21.PDF
+  - read: Sierra Club - Application to Appear Pro Hac Vice before a Virginia Tribunal  of Dorothy Elizabeth Ja (application, 2024-11-06): https://www.scc.virginia.gov/docketsearch/DOCS/82fl01%21.PDF
+  - read: Virginia Electric and Power Company - SCC Directed 2024 IRP Supplement. (application, 2024-11-15): https://www.scc.virginia.gov/docketsearch/DOCS/82l101%21.PDF
+  - read: City of Alexandria, Virginia - Agreement to Adhere to Protective Order signed by Ryan Freed. (application, 2025-01-24): https://www.scc.virginia.gov/docketsearch/DOCS/83%24401%21.PDF
+  - read: Appalachian Voices - Post-Hearing Brief with Issues Matrix and Recommended Updates to IRP Directives (application, 2025-05-19): https://www.scc.virginia.gov/docketsearch/DOCS/85nk01%21.PDF
+  - read: Virginia Electric and Power Company - Order - 10/11/24. (order, 2024-10-11): https://www.scc.virginia.gov/docketsearch/DOCS/81xf01%21.PDF
+  - read: Virginia Electric and Power Company - Order Granting Motion to Withdraw as a Respondent - 4/11/2025. (order, 2025-04-11): https://www.scc.virginia.gov/docketsearch/DOCS/84yl01%21.PDF
+  - not read: Virginia Electric and Power Company - Exhibit 2 - 2024 Integrated Resource Plan, consisting of 81 Pa (application, 2025-04-15): https://www.scc.virginia.gov/docketsearch/DOCS/864k01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3 - 2024 SCC Directed IRP Supplement, filed with the S (application, 2025-04-15): https://www.scc.virginia.gov/docketsearch/DOCS/864l01%21.PDF
+- **PUR-2024-00187**, Commonwealth Utilities, Inc.: Commonwealth Utilities, Inc. - To amend its certificate ofpublic convenience and necessity and for approval of acquisition of facilities
+  - Closed; opened 2024-10-04; 10 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145608
+  - Location: CU is a Virginia public service corporation that provides water service to several subdivisions in Culpeper County, Virginia. | CU’s principal office and place of business is located at: 218 North Main Street, Culpeper, VA 22701. 2. | ALL that certain tract or parcel of land situate in I Jefferson Magisterial District, Culpeper County, Virginia, designated as WELL LOT "A", containing Q.2851 acre, more or less, as shown on record plat Of oECFIOL’ OHE, :%AVAh’AUGK MZA^S CtonSiStJing Of Lets numbered 1 2, 14 through 21. inclusive. 2% and 3j;. prepared oy George F. | Virginia; together with ill wells, pipes, tanks, buildings, I equipment and other fixtures and appurtenances located on said well lot. and ALL that certain tract or parcel of land situate in Jefferson Magisterial District, Culpeper County, I Virginia, designated au WELL LOT "S". containing ■» II J.2S26 acre, more or less, as shown on record plat H Cf SECTION 0NC.
+  - read: Commonwealth Utilities, Inc. - Public Version - Application to Amend Its Certificate of Public Conve (application, 2024-10-04): https://www.scc.virginia.gov/docketsearch/DOCS/81p601%21.PDF
+  - read: Commonwealth Utilities, Inc. - Order Granting Approval - 4/11/2025. (order, 2025-04-11): https://www.scc.virginia.gov/docketsearch/DOCS/84yk01%21.PDF
+- **PUR-2024-00205**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause designated Rider SMR under Virginia Code sections 56-585.1:14 and 56-585.1 A 6
+  - Closed; opened 2024-11-01; 58 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145642
+  - Megawatts: DESIGN FOR GS-3 RIDER SMR PRICING TOTAL GS-3 REVENUE REQUIREMENT $1,673,698 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,616,075 = GS-3 KW RATE $0,077 PER ON-PEAK KW C. | DESIGN FOR GS-3 RIDER SMR PRICING VI TOTAL GS-3 REVENUE REQUIREMENT $1,686,416 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,616,075 = GS-3 KW RATE $0,078 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.983579 = GS-4 KW PRICE (TRANSMISSION) $0,069 PER ON-PEAK KW Company Exhibit No.__ Virginia Electric and Power Company Witness:
+  - Equipment: The 17 primary economic benefits include the creation of new jobs, the opportunities for the 18 deployment of new advanced technologies, and the utilization and expansion of local 19 firms for goods and services, including the use of existing manufacturing in the state. 13 1 Q. | CM CM r r b- b- r « ™ b- r- il in in 38 88 SS SS SS 23 Sos; 38 Si 88 33 .. .! 8 8 do is d d ss d d h xf r x-’ 7s 8 8 w 8 3 H JS-S SS 2 <is §8 co 2 o s0e 85 §S< ft 2 w ge £ 8 3 S3 I. ... 5 £ S S ..
+  - Location: Code”), which is designed to recover projected and actual project development costs associated with the development of one or more small modular reactors (“SMRs”) on Company-owned property adjacent to the existing North Anna Power Station (“North Anna”) in Louisa County, Virginia.
+  - read: Virginia Electric and Power Company - Notice of Intent to File Petition. (application, 2024-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/82%23y01%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for Approval of a (application, 2024-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/82%23z01%21.PDF
+  - read: VA Electric and Power Company - Public Version - Petition for Approval of a Rate Adjustment Clause D (application, 2024-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/82f201%21.PDF
+  - read: VA Electric and Power Company - Public Version - Petition for Approval of a Rate Adjustment Clause D (application, 2024-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/82f301%21.PDF
+  - read: Virginia Electric and Power Company - Rider SMR Tariff Sheet and Supporting Workpapers. (application, 2025-08-06): https://www.scc.virginia.gov/docketsearch/DOCS/875y01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of tariff sheet, effective  (application, 2025-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/878901%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 - Petition of Virginia Electric and Power Company, c (application, 2025-05-27): https://www.scc.virginia.gov/docketsearch/DOCS/86c001%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES - Extraordinarily Sensitive Petition of Virginia E (application, 2025-05-27): https://www.scc.virginia.gov/docketsearch/DOCS/86c101%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 7/29/2025. (order, 2025-07-29): https://www.scc.virginia.gov/docketsearch/DOCS/870801%21.PDF
+  - read: VA Electric and Power Company - Public Version - Petition for Approval of a Rate Adjustment Clause D (testimony, 2024-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/82f001%21.PDF
+  - read: VA Electric and Power Company - Public Version - Petition for Approval of a Rate Adjustment Clause D (testimony, 2024-11-01): https://www.scc.virginia.gov/docketsearch/DOCS/82f101%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony of Carol B. Myers, D (testimony, 2025-04-22): https://www.scc.virginia.gov/docketsearch/DOCS/852z01%21.PDF
+- **PUR-2024-00213**, Rappahannock Electric Cooperative, Hyperscale Energy Service, LLC, Hyperscale Energy 1, LLC, & Hyperscale Energy 2, LLC: Rappahannock Electric Cooperative, Hyperscale Energy Service, LLC, Hyperscale Energy 1, LLC, & Hyperscale Energy 2, LLC - For approval of affiliate arrangements & for future, limited exemptions pursuant to Ch. 4 of Title 56 of the Code of VA
+  - Closed; opened 2024-11-20; 11 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145730
+  - Megawatts: REC's 2023 non-coincident peak demand was 948 megawatts ("MW") and ODBC's 2023 peak demand was 2.682 MW.
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, Hyperscale Energy 1, LLC, and H (application, 2025-05-23): https://www.scc.virginia.gov/docketsearch/DOCS/85s501%21.PDF
+  - read: Rappahannock Electric Cooperative, et al. and Hyperscale Energy 2, LLC - Order Granting Approval - 2 (order, 2025-02-18): https://www.scc.virginia.gov/docketsearch/DOCS/83w001%21.PDF
+- **PUR-2025-00001**, Appalachian Power Company: Appalachian Power Company - For approval of Environmental Rate Adjustment Clause Rider E
+  - Closed; opened 2025-05-20; 56 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145830
+  - Technology: combustion turbine | gas-fired
+  - Equipment: RGGI In 2020, the Virginia General Assembly amended the Clean Energy and Community Flood and Preparedness Act to direct the Virginia DEQ to adopt regulations to establish a cap- and-trade program for carbon dioxide emissions to comply with the RGGI Model Rule.
+  - In service: Please see Staff 2-14 Attachment 1 for APCo Total Company and APCo Virginia Retail balances of electric plant in service, construction work in progress, accumulated depreciation and accumulated deferred income taxes for Amos and Mountaineer CCR and ELG investments as of December 31, 2023.
+  - read: Appalachian Power Company - Notice of Intent to file a Petition for Approval of an Environmental Rat (application, 2025-01-02): https://www.scc.virginia.gov/docketsearch/DOCS/84%25y01%21.PDF
+  - read: Appalachian Power Co. - Public Version - Pet. for approval of a rate adjustment clause, E-RAC, for c (application, 2025-05-16): https://www.scc.virginia.gov/docketsearch/DOCS/85nx01%21.PDF
+  - read: Appalachian Power Company - Tariff Compliance Filing. (application, 2026-01-29): https://www.scc.virginia.gov/docketsearch/DOCS/8%40%40%2301%21.PDF
+  - read: Appalachian Power Company - Staff letter acknowledging receipt of and accepting Company's V.A. S.C.C (application, 2026-02-25): https://www.scc.virginia.gov/docketsearch/DOCS/8%40ph01%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 - Petition of Appalachian Power Company, filed with the Commis (application, 2025-11-07): https://www.scc.virginia.gov/docketsearch/DOCS/899101%21.PDF
+  - read: Appalachian Power Company - Staff Comments to Hearing Examiner's Report issued on 12/2/2025. (report, 2025-12-16): https://www.scc.virginia.gov/docketsearch/DOCS/89_d01%21.PDF
+  - read: Appalachian Power Company - Comments to Hearing Examiner's Report issued on 12/2/2025. (report, 2025-12-16): https://www.scc.virginia.gov/docketsearch/DOCS/89_j01%21.PDF
+  - read: Appalachian Power Company - Final Order - 1/15/26. (order, 2026-01-15): https://www.scc.virginia.gov/docketsearch/DOCS/8%401r01%21.PDF
+  - read: Appalachian Power Company - Exhibit 2C – Confidential Petition of Appalachian Power Company and Supp (application, 2025-11-07): https://www.scc.virginia.gov/docketsearch/DOCS/899201%21.PDF
+  - read: Appalachian Power Company - Supplemental Testimony of Timothy A. Morris and a corrected Schedule 3. (testimony, 2025-07-30): https://www.scc.virginia.gov/docketsearch/DOCS/871c01%21.PDF
+  - read: Appalachian Power Company - Supplemental Testimony of Timothy A. Morris. (testimony, 2025-09-18): https://www.scc.virginia.gov/docketsearch/DOCS/884g01%21.PDF
+  - read: Appalachian Power Company - Prefiled Staff Testimony of Sean M. Welsh, Division of Utility Accountin (testimony, 2025-10-01): https://www.scc.virginia.gov/docketsearch/DOCS/88b%4001%21.PDF
+- **PUR-2025-00017**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to § 56-585.1 A 5 e of the Code of Virginia
+  - Closed; opened 2025-01-24; 56 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/145856
+  - Megawatts: DESIGN FOR GS-3 RIDER E PRICING TOTAL GS-3 REVENUE REQUIREMENT $3,646,921 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,873,254 = GS-3 KW RATE $0,167 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.983579 = GS-4 KW PRICE (TRANSMISSION) $0,145 PER ON-PEAK KW 250130068 Company Exhibit No.
+  - Equipment: See attached Filing Schedule 8 for relevant responsive information. 250130069 Treasury Capital Structure Model | Regulated Capital Structure As of 12/31/2022 Virginia Electric and Power Company Total Capital Net: | This Model Starts 2025 Commercial On-line Date (COD) 7/1/2020 Operating life 24 End date 6/1/2044 Regulatory Assumptions: | This Model Starts Commercial OnJIno Date (COD) Operating Mo End date Regulatory Assumptions: | W* BB° 11 1' 1 ■ r< d S5 Rsfl SH i i 'i ,1’ ” ’ 8 ris ?8 ° as r o' || 1^1 «sh | d I- - - 1 HW Fs n Li § III I § 1 i i 11 I | fl I 1 1 s li HI II r©i*° ao sf P 8 4> £h2 ct fifl y 2 »f p ? 8 11 >Ogoo afi“g n gE 1 Oil i»l * i 1-5 S§ 21 3 til 10 o H as aB- -Hg | 10 H S8 h b g i 11 is 5 PiliSio ii r;". g w u.
+  - In service: The Temporary System will remain 23 in service until the Permanent System is installed and commissioned. 3 250130066 1 The Company issued a request for proposals (“RFP”) related to Permanent System 2 construction and installation in Q3 2023. | The rate base balance is comprised of the 13-month average of balances for construction 3 work in progress, projected net plant in service, cash working capital, ARO, ARC, 4 accumulated ARC depreciation and accumulated deferred income taxes from October 31, 5 2025 to October 31,2026.
+  - read: Virginia Electric and Power Company - ES Version - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83hk01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 1 - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83h_01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 1 - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83hp01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 1 - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83hq01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 1 - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83hr01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 2 - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83hs01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 2 - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83ht01%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 2 - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83h%2501%21.PDF
+  - read: VA Electric & Power Co - Public Version - Vol. 2 - Petition for revision of rate adjustment clause:  (application, 2025-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/83hv01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Intent to File Petition Pursuan (application, 2025-02-05): https://www.scc.virginia.gov/docketsearch/DOCS/83pc01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to File Applic (application, 2025-03-04): https://www.scc.virginia.gov/docketsearch/DOCS/846601%21.PDF
+  - read: Virginia Electric and Power Company - Rider E tariff sheet effective for usage on and after 11/1/25; (application, 2025-10-09): https://www.scc.virginia.gov/docketsearch/DOCS/88gm01%21.PDF
+- **PUR-2025-00063**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause Rider CCR, for recovery of costs incurred to comply with section 10.1-1402.3 of the Code of Virginia pursuant to section 56-585.1 A 5 e
+  - Closed; opened 2025-04-04; 54 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146054
+  - In service: With respect to the landfill, the Company intends to award the bid in late Q2 2025 (assuming all permits have been obtained) to allow landfill construction to begin no later than Q3 2025. | The 6 Company intends to award the bid in late Q2 2025 (assuming all permits have been 7 obtained) to allow landfill construction to begin no later than Q3 2025, as noted in Table 8 1.
+  - Location: Code § 10.1- 1402.05, in coordination with the Prince William County Service Authority, the Company has identified forty-six residential parcels that are not served by a municipal water supply within a one-mile buffer of the proposed facility boundary.
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of r (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84vj01%21.PDF
+  - read: VA Electric & Power Company - Public Ver.- Petition for revision of rate adjustment clause: Rider CC (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84v_01%21.PDF
+  - read: VA Electric & Power Company - Public Ver.- Petition for revision of rate adjustment clause: Rider CC (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84vp01%21.PDF
+  - read: VA Electric & Power Company - Public Ver.- Petition for revision of rate adjustment clause: Rider CC (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84vq01%21.PDF
+  - read: VA Electric & Power Company - Public Ver.- Petition for revision of rate adjustment clause: Rider CC (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84vr01%21.PDF
+  - read: VA Electric & Power Company - Public Ver.- Petition for revision of rate adjustment clause: Rider CC (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84vs01%21.PDF
+  - read: VA Electric & Power Company - Public Ver.- Petition for revision of rate adjustment clause: Rider CC (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84vt01%21.PDF
+  - read: VA Electric & Power Company - Public Ver.- Petition for revision of rate adjustment clause: Rider CC (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84v%2501%21.PDF
+  - read: VA Electric & Power Company - Public Ver.- Petition for revision of rate adjustment clause: Rider CC (application, 2025-04-04): https://www.scc.virginia.gov/docketsearch/DOCS/84vv01%21.PDF
+  - read: Virginia Electric and Power Company - Rider CCR rate design workpapers supporting a revenue requirem (application, 2025-12-08): https://www.scc.virginia.gov/docketsearch/DOCS/89kc01%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of and accepting Company's  (application, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8%239p01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 – Petition of Virginia Electric and Power Company. (application, 2025-09-18): https://www.scc.virginia.gov/docketsearch/DOCS/88cn01%21.PDF
+- **PUR-2025-00076**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause pursuant to Va Code section 56-585.1 A 4
+  - Closed; opened 2025-05-02; 38 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146107
+  - Megawatts: Transmission demand for the customers serviced by 13 DOMLSE totaled 18,276.3 MW at the time of the 2024 Dom Zone NSPL. 14 Q Please continue your discussion of the NITS rate. 15 A. | As shown on Schedule 2, Page 1, Table 2, line 1, the application 5 of the allocation factor to the Total TEC to the Dom Zone based on DOMLSE’s 6 megawatt (“MW”) contribution to the Dom Zone Network Service Peak Load results in 7 total TEC of S23,508,296 to DOMLSE. | PUR-2022-00065, a small number of 8 net-metered accounts on Rate Schedules 1, 1G, and 1S are subject to a minimum 9 Subsection A 4 charge per kW (applicable beginning July 1, 2020, to net metered 10 installations greater than 15 kW based on a change in the Code of Virginia). | DESIGN FOR GS-3 A 4 RATE ADJUSTMENT CLAUSE TOTAL GS-3 REVENUE REQUIREMENT $132,361,050 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,873,787 = GS-3 KW RATE $6,051 PER ON-PEAK KW D.
+  - In service: What are the costs of new facilities that the Company has projected to be added to 11 transmission plant in-service for 2025 that were used to calculate the 2025 NITS 12 rate? 13 A. | The Company has projected approximately $2,194 billion of additions to transmission 14 plant in-service that was used to calculate its 2025 NITS rate. | This amount was offset by 15 retirements and other adjustments, resulting in $2,162 billion of projected net additions to 16 transmission plant in-service for 2025. | Please provide a brief description for each of the categories of project types that 2 represent the projected net additions to transmission plant in-service for 2025. 3 A.
+  - Retirements: This amount was offset by 15 retirements and other adjustments, resulting in $2,162 billion of projected net additions to 16 transmission plant in-service for 2025.
+  - read: Virginia Electric and Power Company - Volume 1 of 3 - Application for Approval of a Rate Adjustment  (application, 2025-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/85%40801%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for Approval of a Rate Adjustment  (application, 2025-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/85%40901%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for Approval of a Rate Adjustment  (application, 2025-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/85%40%4001%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for Approval of a Rate Adjustment  (application, 2025-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/85%40b01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for Approval of a Rate Adjustment  (application, 2025-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/85%40c01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 2 of 3 - Application for Approval of a Rate Adjustment  (application, 2025-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/85%40d01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 3 of 3 - Application for Approval of a Rate Adjustment  (application, 2025-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/85%40%2301%21.PDF
+  - read: Virginia Electric and Power Company - Notice of Intent to file an Application. (application, 2025-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/85cb01%21.PDF
+  - read: Virginia Electric and Power Company - Rider T1 tariff sheet and rate design workpapers supporting an (application, 2025-08-07): https://www.scc.virginia.gov/docketsearch/DOCS/876101%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's Rider T1 tarif (application, 2025-08-27): https://www.scc.virginia.gov/docketsearch/DOCS/87l%2301%21.PDF
+  - not read: Virginia Electric and Power Company - Exhibit 2 - Application of Virginia Electric and Power Company (application, 2025-06-17): https://www.scc.virginia.gov/docketsearch/DOCS/86gb01%21.PDF
+  - read: Office of the Attorney General's Division of Consumer Counsel - Comments to the Hearing Examiner's R (report, 2025-06-27): https://www.scc.virginia.gov/docketsearch/DOCS/86ht01%21.PDF
+- **PUR-2025-00136**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider DIST, under § 56-585.1 A 6 of the Code of Virginia and the consolidation of Riders DIST and RBB pursuant to § 56-585.1 A 7 of the Code of Virginia
+  - Closed; opened 2025-08-12; 87 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146339
+  - Megawatts: This initial roll out addressed large-scale DER installations (/.e., 1 MW or greater) connecting directly to the distribution grid. | In order to 13 calculate the appropriate forecast demand units, the ratio of forecast kWh to actual 2024 14 kWh is applied to the actual 2024 kW distribution demand units, resulting in a calculation 15 of kW distribution demand units for the proposed rate year.
+  - Equipment: PUR-2025-00136 Statement 3 - Documentation Supporting Filing Schedule 46B, Statement 2 (submitted electronically only) Schedule 46C Company Witness Danny Freeman Statement 1 - CBA Model Results Schedule 46D Company Witness Eleanor K. | Freeman’s Figure 1 is reproduced below, which shows the principal CBA model results. 250830016 Company Exhibit No. | It is a control system 12 that utilizes a distribution model, IGDs, and a telecommunications network to 9 250830017 automatically isolate outages and reroute power to restore most customers in a matter of 2 seconds or minutes. | This was achieved by identifying additional manufacturers 2 whose transformers adhere to the Company’s required standards and specifications, along 3 with manufacturer efficiency improvements, added manufacturing equipment, and 4 increased manufacturing shifts. 5 While certain voltage and size transformers are still in short supply, most of these units 6 started arriving in volume during the second half of 2024.
+  - In service: The rate base is comprised of the Virginia jurisdictional projected 13-month average of 16 balances for projected net plant in service and accumulated deferred income taxes from 17 May 31,2026 to May 31, 2027.
+  - read: Virginia Electric & Power Company - Public Version - Petition for revision of a rate adjustment clau (application, 2025-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/878w01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES – Extraordinarily Sensitive Petition and Schedules (application, 2026-02-10): https://www.scc.virginia.gov/docketsearch/DOCS/8%40jz01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 05/11/2026. (order, 2026-05-11): https://www.scc.virginia.gov/docketsearch/DOCS/8c5701%21.PDF
+  - read: Virginia Electric and Power Company - Confidential/Extraordinarily Sensitive Version - Petition for  (application, 2025-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/878k01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Petition for revision of a rate adjustment clau (testimony, 2025-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/878x01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Petition for revision of a rate adjustment clau (testimony, 2025-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/878y01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Petition for revision of a rate adjustment clau (testimony, 2025-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/878z01%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Petition for revision of a rate adjustment clau (testimony, 2025-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/879001%21.PDF
+  - read: Virginia Electric & Power Company - Public Version - Petition for revision of a rate adjustment clau (testimony, 2025-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/879101%21.PDF
+  - read: Virginia Electric & Power Company - Corrected versions of the Petition, the pre-filed Direct Testimo (testimony, 2025-08-15): https://www.scc.virginia.gov/docketsearch/DOCS/87c101%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Volume 1 - Prefiled Staff  (testimony, 2025-12-23): https://www.scc.virginia.gov/docketsearch/DOCS/89r%2301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony of Madhu S. Mangalam (testimony, 2025-12-23): https://www.scc.virginia.gov/docketsearch/DOCS/89rf01%21.PDF
+- **PUR-2025-00152**, Sunset Bay Utilities, Inc. and Chincoteague Island, Virginia: Sunset Bay Utilities, Inc. and Chincoteague Island, Virginia - For Approval of Acquisition or Disposition of Assets
+  - Closed; opened 2025-08-26; 4 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146473
+  - Technology: peaking
+  - Equipment: LJ Q X s o {3 »K5s UJ z M ah h bs§ CN v> 4fl QJ h I J!s 0 e?p8 1!^ CM ■ IS | s§| CM 3 I o 8§ HI I »i'8! u J*mS5 2.JLd y i Jiiifew c> . o3« £ i I 5 „ "W WcH n*?hw i ;auan h zg ?i I i so ?9 £5 *3 ag Q“ S 8 g Hgg ? 31 jfe-< I I ii|fe i_ ^5§S I 1 tn k- P Etjo^ J uc < a t S| J IF ts 5 gE 53 ; | Source(s) P/G Range P/EBITDA Range Pratt’s Stats (now Deal Stats) 1.923 to 6.141 7.692 to 13.927 and Biz Comps (Average of 3.893) (Average of 10.573) Water & Wastewater Pratt’s Stats (now Deal Stats) 1.825 to 9.866 4.631 to 30.351 Other Utility Types (Average of 4.179) (Average of 14.997) Valuing a Business - The Analysis & Appraisal of Closely Held Companies, Fifth Edition, Shannon Pratt, Beaverton, Oregon. | (2) The side yard setback abutting a street, road, right-of-way, or easement shall be 15 feet for both main and accessory structures excluding steps, and a landing not greater titan 5 feet by 5 feet.
+  - Location: The subject has been identified by the assessor's parcel identification number(s), legal description, and its common and civic address. | The parcel to the east, adjacent to the subject property is a waterfront, residential condominium complex known as Sunset Bay Villas. | The parcel to the west is the U.S. | The subject site has typical physical features and locational attributes relative to competitive parcels.
+  - Coordinates: 37.931655, -75.381825
+  - read: Sunset Bay Utilities LLC and Chincoteague Island, Virginia - Application for Approval of Acquisition (application, 2025-08-25): https://www.scc.virginia.gov/docketsearch/DOCS/87jc01%21.PDF
+  - read: Sunset Bay Utilities, Inc. - Order Granting Approval - 1/16/2025. (order, 2026-01-16): https://www.scc.virginia.gov/docketsearch/DOCS/8%402901%21.PDF
+- **PUR-2025-00164**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of Rate Adjustment Clause, designated Rider SNA
+  - Closed; opened 2025-09-09; 57 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146502
+  - Megawatts: DESIGN FOR GS-3 RIDER SNA PRICING TOTAL GS-3 REVENUE REQUIREMENT $20,691,422 DIVIDED BY TOTAL GS-3 KW DEMANDS 19,274,756 = GS-3 KW RATE $1.073 PER ON-PEAK KW C. | DESIGN FOR GS-3 RIDER SNA PRICING TOTAL GS-3 REVENUE REQUIREMENT $20,690,875 DIVIDED BY TOTAL GS-3 KW DEMANDS 19,274,756 = GS-3 KW RATE $1,073 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.983361 = GS-4 KW PRICE (TRANSMISSION) $0,886 PER ON-PEAK KW 251020011 Company Exhibit No.
+  - Equipment: CD 4 CD b 00 b 4s. '~4 4x GJ tO 00 00 CD b b -4 L-x GO Ge GO CD 00 CD GO CD GO CD GO GJ S S 4 tO 4 tO NJ CD GJ 4s. -N gj -x GJ O CD CD -4 CD CD CD CD CD CO 00 GJ E GJ NJ -4 p nj CD 4s- NJ O 00 JO CD tO 00 ‘-4 b ’-x 00 b 00 CO b CD b ‘-4 b b b b b O b 00 4s. 00 § §§ § a CD O 4 O GJ O -x CD <d NJ nj GJ 00 GJ 4s. | Er GO GO GO GO GO GO GO GO GO 7) . > M s § § aa> 00 4 CD 4x 00 b 4s. '-4 4x NJ b 'oo NJ b 4s- NJ -x 'CD ’-4 GJ -x GO CD ■O GO Ge 00 CD CD CD GJ GO CD CD CD CD GO GJ CD 2§ S O o o -4 tO -4 CO CO GJ NJ 4s. | CD CD O o GJ It "O S- O Tj Q tD m CD O GO GO CD (D -x -x GO GO GO GO GO GJ GJ GO GO Ge GO GJ Q.
+  - In service: The rate base balance is comprised of the 13-month average of balances for construction 16 work in progress (“CWIP”), projected net plant in service, and accumulated deferred 17 income taxes from August 31, 2026 to August 31,2027.
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2025-10-07): https://www.scc.virginia.gov/docketsearch/DOCS/88fs01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2025-10-07): https://www.scc.virginia.gov/docketsearch/DOCS/88fw01%21.PDF
+  - read: Virginia Electric and Power Company - Revised Rider SNA tariff sheet and workpapers supporting a rev (application, 2026-07-21): https://www.scc.virginia.gov/docketsearch/DOCS/8dk%2501%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company’s Rider SNA tari (application, 2026-07-28): https://www.scc.virginia.gov/docketsearch/DOCS/8d_x01%21.PDF
+  - read: Virginia Electric and Power Company - Order on Waiver Request - 9/26/2025. (order, 2025-09-26): https://www.scc.virginia.gov/docketsearch/DOCS/888w01%21.PDF
+  - not read: Virginia Electric and Power Company - Exhibit 2 – Petition and Filing Schedules 8 & 46 of Dominion,  (application, 2026-04-21): https://www.scc.virginia.gov/docketsearch/DOCS/8b%25401%21.PDF
+  - not read: Virginia Electric and Power Company - Exhibit 2ES – Extraordinarily Sensitive Petition and Filing Sc (application, 2026-04-21): https://www.scc.virginia.gov/docketsearch/DOCS/8b%25601%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 07/01/2026. (order, 2026-07-01): https://www.scc.virginia.gov/docketsearch/DOCS/8d8501%21.PDF
+  - not read: Virginia Electric and Power Company - Exhibit 2C – Confidential Petition and Filing Schedules 8 & 46 (application, 2026-04-21): https://www.scc.virginia.gov/docketsearch/DOCS/8b%25501%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2025-10-07): https://www.scc.virginia.gov/docketsearch/DOCS/88ft01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2025-10-07): https://www.scc.virginia.gov/docketsearch/DOCS/88f%2501%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2025-10-07): https://www.scc.virginia.gov/docketsearch/DOCS/88fv01%21.PDF
+- **PUR-2025-00178**, RAPPAHANNOCK ELECTRIC: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, Hyperscale Energy 1, LLC, and Hyperscale Energy 2, LLC - Application for approval pursuant to Chapter 3 and Chapter 4 of Title 56 of the Virginia Code
+  - Closed; opened 2025-09-29; 12 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146529
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, Hyperscale Energy 1, LLC, and Hy (application, 2025-09-26): https://www.scc.virginia.gov/docketsearch/DOCS/889m01%21.PDF
+  - read: Rappahannock Electric Cooperative, et al. - Order Denying Approval - 11/20/25. (order, 2025-11-20): https://www.scc.virginia.gov/docketsearch/DOCS/89dv01%21.PDF
+- **PUR-2025-00184**, Virginia Electric and Power Company: Virginia Electric and Power Company - For the 2025 Integrated Resource Plan filing pursuant to VA Code section 56-597 et seq.
+  - Closed; opened 2025-10-17; 2 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146551
+  - Technology: combined cycle | combined-cycle | combustion turbine | gas fired
+  - Megawatts: PUR-2020-00035 In the future, the Company should also include one or more plans without [a 970 MW CT] '’placeholder1' additions to Not Applicable. | Dominion Energy’s generation portfolio consists of 20,571 megawatts (“MW”) of generation capacity, including approximately 1,343 MW of resources owned by third parties from which the Company purchases the output through power purchase agreements (“PPAs”). | On January 23, 2025, the DOM Zone set a new alltime record peak of 24,678 MW. | The Company has connected six new data center campuses in 202510 as of October 1st, with an ultimate capacity of 456 MW.
+  - Equipment: PUR-2020-00035 We agree that it is appropriate to model retirements as part of the PLEX05 modeling; however, we will also require the Chapter 5.5 Final Order at 10 Company, for the time being, to continue to fife a separate retirement analysis comparable to the economic analysis Retirement Analysis performed in this case Case No. | PUR-2020-00035 We direct the Company to continue to model energy efficiency targets after 2025 Chapter 2.1 Final Order at 12 The Load Forecast Case No. | (1) participation in the reliability pricing model (“RPM”) forward capacity market, like any other capacity supplier, or (2) utilization of the fixed resource requirement (“FRR”) alternative. | In addition, large-scale nuclear, long duration energy storage in the form of a 10-hour battery, and solar+storage hybrid technology was made available to the model for selection with the model choosing not to select any of these resources.
+  - Retirements: It is important to note that since the Forced Retirements by 2045 Portfolio includes generation units (z.e., large-scale nuclear) chosen at the end of the Plannmg Period, only a couple of years of cost recovery of those units is included in the NPV. | The Company has not made any decision regarding the retirement of any current generating unit and does not anticipate any such retirements before 2045. | For the Forced Retirement by 2045 Portfolio, because the Company retires synchronous generators with higher levels of inertia, the RoCoF increases from 0.36 Hz/s in 2029 to 0.41 Hz/s in 2045. | At the state level, the VCEA mandates the retirement of carbon-emitting units by 2045 unless retirement of the unit would threaten the reliability or security of electric service to customers.
+  - read: Virginia Electric and Power Company - 2025 update to the 2024 Integrated Resource Plan. (application, 2025-10-15): https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 12/23/2025. (order, 2025-12-23): https://www.scc.virginia.gov/docketsearch/DOCS/89rq01%21.PDF
+- **PUR-2025-00192**, Massanutten Public Service Corporation: Massanutten Public Service Corporation - Petition to Cancel its Certificates of Public Convenience and Necessity
+  - Closed; opened 2025-10-20; 3 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146561
+  - Equipment: Excavator GLP050VXEV5E086 serial VA Yale Forklift # B875B08829D VA 2003 Haulotte Model AD105S80 Manlift Vehicles 28 of 128 ATTACfWftW3 Period:
+  - Location: Massanutten is a Virginia public service corporation that provided water and sewer services in and around Massanutten Village, a mountain resort community located in Rockingham County, Virginia. | Greene Green eHurl ocker 4908 Monument Avenue, 2ud Floor Richmond, VA 23230 (804)672-4542 BGreene@GreeneHuiiocker.com 4929-6434-7763, v. 1 1 Section 6(o)(iii) of the approved Asset Turnover Agreement (“Agreement”) provides that Massanutten “shall be responsible for notifying the [Commission] regarding this Agreement.” A copy of the Agreement is included as Exhibit B to Attachment 1. | The Court directs the Clerk to record this Order in the current land records for Rockingham County, Virginia and to be indexed in the names of BOARD OF SUPERVISORS OF ROCKINGHAM COUNTY, BOARD OF THE MASSANUTTEN WATER AND SEWER AUTHORITY, MASSANUTTEN PUBLIC SERVICE CORPORATION, GREAT EASTERN RESORT CORPORATION, GREAT EASTERN RESORT MANAGEMENT, INC., EAGLE TRACE OWNERS ASSOCIATION.
+  - read: Massanutten Public Service Corporation - Petition to Cancel its Certificates of Public Convenience a (application, 2025-10-17): https://www.scc.virginia.gov/docketsearch/DOCS/88p801%21.PDF
+  - read: Massanutten Public Service Corporation - Staff memorandum stating Company has complied with the requ (order, 2026-02-23): https://www.scc.virginia.gov/docketsearch/DOCS/8%40_%4001%21.PDF
+  - read: Massanutten Public Service Corporation - Order Cancelling Certificates - 03/11/2026. (order, 2026-03-11): https://www.scc.virginia.gov/docketsearch/DOCS/8%40zg01%21.PDF
+- **PUR-2025-00196**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause designated Rider SMR under §§ 56-585.1:14 and 56-585.1 A 6 of the Code of Virginia
+  - Closed; opened 2025-11-05; 52 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146575
+  - Megawatts: DESIGN FOR GS-3 RIDER SNA PRICING TOTAL GS-3 REVENUE REQUIREMENT $20,691,422 DIVIDED BY TOTAL GS-3 KW DEMANDS 19,274,756 = GS-3 KW RATE $1.073 PER ON-PEAK KW C. | DESIGN FOR GS-3 RIDER SMR PRICING TOTAL GS-3 REVENUE REQUIREMENT $855,150 DIVIDED BY TOTAL GS-3 KW DEMANDS 19,274,756 = GS-3 KW RATE $0,044 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.983361 = GS-4 KW PRICE (TRANSMISSION) $0,040 PER ON-PEAK KW 251110042 Company Exhibit No.
+  - Equipment: While the current assumptions and model include new nuclear generation being selected in 2040, the Company is continuing to explore opportunities for innovative financing and off-take strategies that would potentially enable the deployment of new nuclear as soon as the end of 2033. | While the current assumptions and model include new nuclear 11 generation being selected in 2040, the Company is continuing to explore opportunities for 12 innovative financing and off-take strategies that would potentially enable the deployment 13 of new nuclear as soon as the end of 2033. | The 15 primary economic benefits include the creation of new jobs, the opportunities for the 16 deployment of new advanced technologies, and the utilization and expansion of local 17 firms for goods and services, including the use of existing manufacturing in the state. 18 Q. | Ct Ct 3t % ii ii Ct ct tt % ct ct tt % Si ii 3t tt % % oa I- y a> t> co q> o <o c* •< ss 28 o o ■n m °S 8S o o o o SB o o o o SB O O O O o o o o ss M £ b-‘ bl in u> in in in in gg o 6 CD CD 88 o d CD CD ge O O in m p CD CD CD CD b r- Jo in CD CO co CO coCO b- b- o o cd cd CM CM •O-' E I?
+  - Location: Code”), which is designed to recover projected and actual project development costs associated with the development of one or more small modular reactors (“SMRs”) on Company-owned property adjacent to the existing North Anna Power Station (“North Arma”) in Louisa County, Virginia.
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2025-11-03): https://www.scc.virginia.gov/docketsearch/DOCS/896f01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2025-11-03): https://www.scc.virginia.gov/docketsearch/DOCS/896g01%21.PDF
+  - read: Virginia Electric and Power Company - Rider SMR tariff sheet and workpapers supporting a revenue req (application, 2026-07-27): https://www.scc.virginia.gov/docketsearch/DOCS/8d_301%21.PDF
+  - read: Virginia Electric and Power Company - Staff Letter acknowledging receipt of Company's revised Rider  (application, 2026-07-28): https://www.scc.virginia.gov/docketsearch/DOCS/8dp101%21.PDF
+  - read: Virginia Electric & Power Company – Exhibit 2 – Petition and Filing Schedules 8 & 46 of Virginia Ele (application, 2026-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/8c3k01%21.PDF
+  - read: Virginia Electric & Power Company – Exhibit 2ES – Extraordinarily Sensitive Petition and Filing Sche (application, 2026-05-05): https://www.scc.virginia.gov/docketsearch/DOCS/8c3l01%21.PDF
+  - read: Virginia Electric and Power Company - Comments to Hearing Examiner's Report issued on 06/09/2026. (report, 2026-06-23): https://www.scc.virginia.gov/docketsearch/DOCS/8d1%4001%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 07/10/2026. (order, 2026-07-10): https://www.scc.virginia.gov/docketsearch/DOCS/8dcr01%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of a (testimony, 2025-11-03): https://www.scc.virginia.gov/docketsearch/DOCS/896%2301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2025-11-03): https://www.scc.virginia.gov/docketsearch/DOCS/896h01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2025-11-03): https://www.scc.virginia.gov/docketsearch/DOCS/896%2401%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2025-11-03): https://www.scc.virginia.gov/docketsearch/DOCS/896j01%21.PDF
+- **PUR-2025-00202**, Appalachian Power Company: Appalachian Power Company - For approval of a Rate Adjustment Clause pursuant to VA Code section 56-585.1 A 4
+  - Closed; opened 2025-12-03; 46 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146585
+  - Technology: peaking
+  - Megawatts: ICS.® C 4® 3€ 4«*.® EXmOfiPssk Faw CIF^k $7kW D 3fcWh 005132 n^ao.co 25 080 00 Rv**t>ve Dnfn RVAR 0.0b D 102-00 W,® S/kyuh MWS P $ 19,600® 41^®.® TsxR»0»C*6» 0.00050 D 3 PW-D WWW c BC tiftC 3*w 1 5&X30 :G3^20.® 3 1^34 £70 00 M5.66&® 3 291,760,® 32Al 1.35 3 Mas: so T7?£71.« J 1,555,391 56 251210063 APCo Exhibit No.__ Witness:
+  - In service: The Wildwood Business Park project, or substation, was placed in service 19 on September 30, 2025.
+  - Location: I am pleased to inform you that the Appalachian Power Company application for the Electric Infrastructure Program for the site located at the Summit View Business Park in Franklin County has been approved.
+  - read: Appalachian Power Company - Application for approval of a rate adjustment clause under VA Code § 56- (application, 2025-12-02): https://www.scc.virginia.gov/docketsearch/DOCS/89j201%21.PDF
+  - read: Appalachian Power Company - 60-Day Notice of Appalachian Power Company's Intent to file an Applicati (application, 2025-12-10): https://www.scc.virginia.gov/docketsearch/DOCS/89lq01%21.PDF
+  - read: Appalachian Power Company - Clean and redline versions of VA Standard Tariff Sheet No. 53 and FOAD T (application, 2026-03-04): https://www.scc.virginia.gov/docketsearch/DOCS/8%40%25801%21.PDF
+  - read: Appalachian Power Company - Staff letter acknowledging receipt of VA Standard Tariff Sheet No. 53 &  (application, 2026-03-09): https://www.scc.virginia.gov/docketsearch/DOCS/8%40wy01%21.PDF
+  - read: Appalachian Power Company - Exhibit 2 – Application of Appalachian Power Company, filed with the Com (application, 2026-01-27): https://www.scc.virginia.gov/docketsearch/DOCS/8%409401%21.PDF
+  - read: Appalachian Power Company - Comments on the Hearing Examiner's Report. (report, 2026-02-09): https://www.scc.virginia.gov/docketsearch/DOCS/8%40%24401%21.PDF
+  - read: Appalachian Power Company - Staff comments to the Hearing Examiner's Report issued on 02/05/2026. (report, 2026-02-09): https://www.scc.virginia.gov/docketsearch/DOCS/8%40%24801%21.PDF
+  - read: Appalachian Power Company - Final Order - 03/02/2026. (order, 2026-03-02): https://www.scc.virginia.gov/docketsearch/DOCS/8%40s701%21.PDF
+  - read: Appalachian Power Company - Application for approval of a rate adjustment clause under VA Code § 56- (testimony, 2025-12-02): https://www.scc.virginia.gov/docketsearch/DOCS/89j301%21.PDF
+  - read: Appalachian Power Company - Application for approval of a rate adjustment clause under VA Code § 56- (testimony, 2025-12-02): https://www.scc.virginia.gov/docketsearch/DOCS/89j401%21.PDF
+  - read: Appalachian Power Company - Application for approval of a rate adjustment clause under VA Code § 56- (testimony, 2025-12-02): https://www.scc.virginia.gov/docketsearch/DOCS/89j501%21.PDF
+  - read: Appalachian Power Company - Application for approval of a rate adjustment clause under VA Code § 56- (testimony, 2025-12-02): https://www.scc.virginia.gov/docketsearch/DOCS/89j601%21.PDF
+- **PUR-2025-00211**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its Virtual Power Plant Pilot Program under VA Code section 56-585.1:16
+  - Closed; opened 2025-12-01; 126 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146609
+  - Technology: gas-fired
+  - Megawatts: The Company believes this process will provide a viable path for the Company to reach over 450 MW of aggregated DERs across the Commonwealth by 2030 as shown in Figure 3. | The 450 MW directive in the CEA is a cap on the pilot program, not a minimum. | As such, the Commission declines to adopt CESC’s recommendation to direct Dominion to revise its proposal to include an aggregate of 450 MW of resources by July 1, 2028. 31 In Commonwealth of Virginia ex rel. | The Commission recognizes that the timeline by which the pilot program must achieve the 15 MW target is a goal, not a mandate.
+  - Equipment: The Residential Home Energy Services Program also consolidates five previously standalone program offerings, including Welcome Kits, Virtual Audit, Retrofit, Multi-family, and Manufactured Housing. 23. | Manufactured Housing 9 8 Res. | Manufactured Housing 91 8 Res. | Manufactured Housing 94.0000% 94.0000% 175 8 Res.
+  - read: Virginia Electric and Power Company - Application for approval of its Virtual Plant Pilot Program un (application, 2025-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/89hy01%21.PDF
+  - read: Solar United Neighbors - Application to Appear Pro Hac Vice before a Virginia Tribunal of Grant Snyd (application, 2026-01-22): https://www.scc.virginia.gov/docketsearch/DOCS/8%404d01%21.PDF
+  - not read: Virginia Electric and Power Company - Order on Motion - 04/16/2026. (order, 2026-04-16): https://www.scc.virginia.gov/docketsearch/DOCS/8bq101%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 4 – DSM Application of Virginia Electric and Power Compa (application, 2026-06-02): https://www.scc.virginia.gov/docketsearch/DOCS/8c%25q01%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 4ES – Extraordinarily Sensitive DSM Application of Virgi (application, 2026-06-02): https://www.scc.virginia.gov/docketsearch/DOCS/8c%25s01%21.PDF
+  - read: Virginia Electric & Power Company - Exhibit 5 – VPP Pilot Application of Virginia Electric and Power (application, 2026-06-02): https://www.scc.virginia.gov/docketsearch/DOCS/8c%25t01%21.PDF
+  - read: Virginia Electric and Power Company - Final Order - 08/03/2026. (order, 2026-08-03): https://www.scc.virginia.gov/docketsearch/DOCS/8dth01%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of its Virtual Plant Pilot Program un (testimony, 2025-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/89hz01%21.PDF
+  - read: Virginia Electric and Power Company - Application for approval of its Virtual Plant Pilot Program un (testimony, 2025-12-01): https://www.scc.virginia.gov/docketsearch/DOCS/89%24001%21.PDF
+  - read: Dragon Energy LLC - Prefiled Testimony of Evan Jones and Mark Franko. (testimony, 2026-03-23): https://www.scc.virginia.gov/docketsearch/DOCS/8b6%4001%21.PDF
+  - not read: Clean Energy Solutions Coalition - Direct Testimony of Samuel Ressin. (testimony, 2026-03-23): https://www.scc.virginia.gov/docketsearch/DOCS/8b6m01%21.PDF
+  - read: Appalachian Voices - Direct Testimony of Jim Grevatt. (testimony, 2026-03-23): https://www.scc.virginia.gov/docketsearch/DOCS/8b6t01%21.PDF
+- **PUR-2025-00229**, American Water Works Company, Inc., Alpha Mergers Sub, Inc., Essential Utilities, Inc., and Aqua Virginia, Inc.: American Water Works Company, Inc., Alpha Mergers Sub, Inc., Essential Utilities, Inc., and Aqua Virginia, Inc. - Joint Petition for approval of an acquisition of a public utility pursuant to Chapter 5 of Title 56 of the Code of Virginia
+  - Closed; opened 2025-12-22; 24 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146691
+  - read: American Water Works Company, Inc., et al. - Public Version - Joint Petition for approval of an acqu (application, 2025-12-22): https://www.scc.virginia.gov/docketsearch/DOCS/89qv01%21.PDF
+  - read: American Water Works Company, Inc., Alpha Merger Sub, Inc., Essential Utilities, Inc., and Aqua Virg (order, 2026-06-22): https://www.scc.virginia.gov/docketsearch/DOCS/8czn01%21.PDF
+- **PUR-2026-00006**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider E, for the recovery of costs incurred to comply with state and federal environmental regulations pursuant to VA Code section 56-585.1 A 5 e
+  - Closed; opened 2026-01-28; 56 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146720
+  - Megawatts: DESIGN FOR GS-3 RIDER E PRICING TOTAL GS-3 REVENUE REQUIREMENT $4,014,540 DIVIDED BY TOTAL GS-3 KW DEMANDS 19,432,337 = GS-3 KW RATE $0,207 PER ON-PEAK KW C.
+  - Equipment: Additionally, due to certain quality assurance issues the Company recently encountered with the chiller Original Equipment Manufacturer as detailed in Company Witness Rowe’s pre-filed direct testimony, the Project schedule is expected to be delayed by approximately 12 months. | Rowe also outlines certain quality assurance issues the Company has recently encountered with its chiller Original Equipment Manufacturer, which are expected to delay the Project schedule by approximately 12 months. | The quality assurance issues themselves have resulted in certain delays in the 16 manufacturing, delivery, and construction timelines as certain components have had to be 17 remade or repaired.
+  - In service: The 4 260680022 1 Temporary System will be removed and the Permanent System placed in service once 2 commissioning is complete, likely early in Q4 of 2026. 3 My Schedule 1 contains recent construction photos for the LDTCS Project. 4 Q.
+  - read: Virginia Electric and Power d/b/a Dominion Energy Virginia - Notice of Intent to File Application. (application, 2026-01-20): https://www.scc.virginia.gov/docketsearch/DOCS/8%405y01%21.PDF
+  - read: VA Electric & Power Co. - Public Version - Petition for Revision of Rate Adjustment Cl.: Rider E, fo (application, 2026-01-23): https://www.scc.virginia.gov/docketsearch/DOCS/8%406101%21.PDF
+  - read: Virginia Electric and Power Company - Rider E – Environmental Projects tariff sheet and rate design  (application, 2026-10-01): https://www.scc.virginia.gov/docketsearch/DOCS/8%23x701%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of and accepting Company's  (application, 2026-10-02): https://www.scc.virginia.gov/docketsearch/DOCS/8%23z%2301%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Final Order - 09/22/2026 (order, 2026-09-22): https://www.scc.virginia.gov/docketsearch/DOCS/8%23s901%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony of Anna L. Clayton,  (testimony, 2026-05-22): https://www.scc.virginia.gov/docketsearch/DOCS/8cc%4001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony of John A. Ellis, Di (testimony, 2026-05-22): https://www.scc.virginia.gov/docketsearch/DOCS/8ccb01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Prefiled Staff Testimony of C. Ross Newton, D (testimony, 2026-05-22): https://www.scc.virginia.gov/docketsearch/DOCS/8ccc01%21.PDF
+  - read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Prefiled Staff Testimony. (testimony, 2026-05-22): https://www.scc.virginia.gov/docketsearch/DOCS/8ccd01%21.PDF
+  - read: Virginia Electric and Power Company - Rebuttal Testimony to the Pre-Filed Testimony of Anna L. Clayt (testimony, 2026-06-05): https://www.scc.virginia.gov/docketsearch/DOCS/8cmx01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3 – Direct Testimony of David M. Rowe on behalf of Vir (testimony, 2026-06-22): https://www.scc.virginia.gov/docketsearch/DOCS/8d1j01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 3ES – Extraordinarily Sensitive Direct Testimony of Da (testimony, 2026-06-22): https://www.scc.virginia.gov/docketsearch/DOCS/8d1k01%21.PDF
+- **PUR-2026-00043**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider CCR, for the recovery of costs incurred to comply with Va Code section 10.1-1402.03 pursuant to Va Code section 56-585.1 A 5 e
+  - Active; opened 2026-04-03; 46 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146849
+  - Equipment: E < t/> 03 O -I § *0 § o 1b t/) X £_ g S o § I IS gE O’ s I2 S- 5.
+  - Location: Code § 10.1- 1402.05, in coordination with the Prince William County Service Authority, the Company has identified forty-six residential parcels that are not served by a municipal water supply within a one-mile buffer of the proposed facility boundary.
+  - not read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to File Applic (application, 2026-03-31): https://www.scc.virginia.gov/docketsearch/DOCS/8bhy01%21.PDF
+  - not read: Virginia Electric and Power Company - Extraordinarily Sensitive Version - Petition for revision of r (application, 2026-04-03): https://www.scc.virginia.gov/docketsearch/DOCS/8b%24201%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2026-04-03): https://www.scc.virginia.gov/docketsearch/DOCS/8b%24601%21.PDF
+  - not read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (application, 2026-04-03): https://www.scc.virginia.gov/docketsearch/DOCS/8b%24b01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2 – Petition of Virginia Electric and Power Company, f (application, 2026-09-09): https://www.scc.virginia.gov/docketsearch/DOCS/8%23mv01%21.PDF
+  - read: Virginia Electric and Power Company - Exhibit 2ES – Extraordinarily Sensitive Petition of Virginia E (application, 2026-09-09): https://www.scc.virginia.gov/docketsearch/DOCS/8%23mw01%21.PDF
+  - read: Virginia Electric and Power Company - Staff Comments on the Hearing Examiner's Report of 10/26/2026 (report, 2026-10-30): https://www.scc.virginia.gov/docketsearch/DOCS/8fgk01%21.PDF
+  - not read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (testimony, 2026-04-03): https://www.scc.virginia.gov/docketsearch/DOCS/8b%24701%21.PDF
+  - not read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (testimony, 2026-04-03): https://www.scc.virginia.gov/docketsearch/DOCS/8b%24801%21.PDF
+  - not read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (testimony, 2026-04-03): https://www.scc.virginia.gov/docketsearch/DOCS/8b%24901%21.PDF
+  - not read: Virginia Electric and Power Company - Public Version - Petition for revision of rate adjustment clau (testimony, 2026-04-03): https://www.scc.virginia.gov/docketsearch/DOCS/8b%24%4001%21.PDF
+  - read: Virginia Electric and Power Company - Prefiled Staff Testimony of Michael T. Watkins, Division of Ut (testimony, 2026-08-13): https://www.scc.virginia.gov/docketsearch/DOCS/8dyv01%21.PDF
+- **PUR-2026-00056**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause Rider T 1 pursuant to § 56-585.1 A 4 of the Code of Virginia
+  - Under Appeal; opened 2026-07-09; 146 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146917
+  - Megawatts: DESIGN FOR GS-3 A 4 RATE ADJUSTMENT CLAUSE TOTAL GS-3 REVENUE REQUIREMENT $158,736,716 DIVIDED BY TOTAL GS-3 KW DEMANDS 25,402,692 = GS-3 KW RATE $6,249 PER ON-PEAK KW D.
+  - Equipment: Such installations will pay the Rider T1 energy char ge or the Rider T1 demand char ge, whichever is greater.
+  - read: Virginia Electric and Power Company - Volume 1 - Application for approval of a rate adjustment claus (application, 2026-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/8c1l01%21.PDF
+  - not read: Virginia Electric and Power Company - Volume 2 - Application for approval of a rate adjustment claus (application, 2026-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/8c1r01%21.PDF
+  - read: Virginia Electric and Power Company - Volume 3 - Application for approval of a rate adjustment claus (application, 2026-05-01): https://www.scc.virginia.gov/docketsearch/DOCS/8c1s01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to File Applic (application, 2026-05-06): https://www.scc.virginia.gov/docketsearch/DOCS/8c2401%21.PDF
+  - read: Scout Development, LLC - Application to Appear Pro Hac Vice Before a Virginia Tribunal of Weston Ada (application, 2026-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/8%23%23901%21.PDF
+  - read: Scout Development, LLC - Application to Appear Pro Hac Vice Before a Virginia Tribunal of Robert B.  (application, 2026-06-08): https://www.scc.virginia.gov/docketsearch/DOCS/8%23%23b01%21.PDF
+  - read: Scout Development, LLC - Letter to the Supreme Court Enclosing The Pro Hac Vice Application, Motion, (application, 2026-06-17): https://www.scc.virginia.gov/docketsearch/DOCS/8cwz01%21.PDF
+  - read: Scout Development, LLC - Letter to the Supreme Court Enclosing The Pro Hac Vice Application, Motion, (application, 2026-06-17): https://www.scc.virginia.gov/docketsearch/DOCS/8cx001%21.PDF
+  - read: Virginia Electric and Power Company - Rider T1 tariff sheet and supporting workpapers effective for  (application, 2026-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/8dy101%21.PDF
+  - read: Virginia Electric and Power Company - Staff letter acknowledging receipt of Company's Revised Rider  (application, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dyt01%21.PDF
+  - read: Virginia Electric and Power Company - Order on Motion - 06/03/2026. (order, 2026-06-03): https://www.scc.virginia.gov/docketsearch/DOCS/8ckk01%21.PDF
+  - read: Virginia Electric and Power Company - Order on Motion - 07/10/2026. (order, 2026-07-10): https://www.scc.virginia.gov/docketsearch/DOCS/8dd001%21.PDF
+- **PUR-2026-00080**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a rate adjustment clause, designated Rider GEN, under VA Code section 56-585.1 A 6
+  - Active; opened 2026-06-08; 34 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146968
+  - Technology: combined cycle | combustion turbine | combined-cycle
+  - Megawatts: CTW Solar was curtailed for a total of 457.2 megawatt hours (“MWh”) in 2024 and 20 6,961 MWh in 2025. | DESIGN FOR COMBINED GS-3 RIDER GEN PRICING TOTAL GS-3 REVENUE REQUIREMENT $35,391,006 DIVIDED BY TOTAL GS-3 KW DEMANDS 21,148,677 = GS-3 KW RATE $1,673 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.983468 = GS-4 KW PRICE (TRANSMISSION) $1,688 PER ON-PEAK KW 260610071 Company Exhibit No. | TO PRIMARY RATIO 0.982331 = GS-4 KW PRICE (TRANSMISSION) $1,950 PER ON-PEAK KW 260610071 Company Exhibit No.
+  - Equipment: CD 15 2 t 5 > 3 e 5 8 2 2 p <D <v ai <u § § c .t oj 2 2 2 H S' ,e s ? g i "SEcSgratlajairo S! t 2 § >° CJ = X ■S £ » > § t “ -a. - “22! .S'ag<MroCnMrag2 2.3o^|gE°--E£“ |5 H fllili! | James also serves as chairman on several industry users’ groups (power generation, Mitsubishi, 7FA) and is a member of the Board for Experience Power and Datacenters Exchange. 260610068 Confidential Information Redacted Company Exhibit No. | These plans are based 7 on third-party service agreements, land lease agreements, manufacturer-recommended 8 capital replacements, material expenses, asset retirement obligation accretion expenses, 9 expected insurance expenses, and costs associated with the Company’s in-house solar 10 operations management, such as labor, benefits, and vehicle leasing arrangements. 11 Q. | SS £ .................................................. 3? ge s? 3? 5? s?
+  - In service: Construction is expected to be substantially complete in the fourth quarter of 2027, after 9 which LNG vaporization and testing of send out capabilities will commence. 10 Commercial operation is expected in the second quarter of 2028. 11 Q. | The LNG Storage Project is scheduled to commence commercial operations 12 starting in April 2028. 13 Q.
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2026-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/8cn801%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2026-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/8cn%2301%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to file Applic (application, 2026-06-02): https://www.scc.virginia.gov/docketsearch/DOCS/8cn501%21.PDF
+  - read: Virginia Electric and Power Company - Order - 11/02/2026 (order, 2026-11-02): https://www.scc.virginia.gov/docketsearch/DOCS/8f%24f01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2026-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/8cn901%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2026-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/8cn%4001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2026-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/8cnb01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2026-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/8cnc01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2026-06-01): https://www.scc.virginia.gov/docketsearch/DOCS/8cnd01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Supplemental Testimony of Renee T. Lipscomb (testimony, 2026-11-09): https://www.scc.virginia.gov/docketsearch/DOCS/8fm701%21.PDF
+  - read: Virginia Electric and Power Company - Supplemental Testimony of Eleanor K. Keeton (testimony, 2026-11-09): https://www.scc.virginia.gov/docketsearch/DOCS/8fm801%21.PDF
+- **PUR-2026-00083**, Kentucky Utilities Company d/b/a Old Dominion Power Company and Louisville Gas and Electric Company: Kentucky Utilities Company d/b/a Old Dominion Power Company and Louisville Gas and Electric Company - For Authority Regarding the Assumption and Issuance of Indebtness and Affiliate Transaction Related to Merger
+  - Closed; opened 2026-06-01; 14 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146973
+  - read: Kentucky Utilities Company dba Old Dominion Power Company and Louisville Gas and Electric Company -  (application, 2026-05-29): https://www.scc.virginia.gov/docketsearch/DOCS/8chz01%21.PDF
+  - read: Kentucky Utilities Company d/b/a Old Dominion Power Company and Louisville Gas and Electric Company  (application, 2026-08-03): https://www.scc.virginia.gov/docketsearch/DOCS/8dt201%21.PDF
+  - read: Kentucky Utilities Company d/b/a Old Dominion Power Company and Louisville Gas and Electric Company  (application, 2026-08-03): https://www.scc.virginia.gov/docketsearch/DOCS/8dt301%21.PDF
+  - read: Kentucky Utilities Company d/b/a Old Dominion Power Company and Louisville Gas and Electric Company  (order, 2026-06-22): https://www.scc.virginia.gov/docketsearch/DOCS/8cz_01%21.PDF
+  - read: Kentucky Utilities Company d/b/a Old Dominion Power Company and Louisville Gas and Electric Company  (order, 2026-08-31): https://www.scc.virginia.gov/docketsearch/DOCS/8%23cl01%21.PDF
+- **PUR-2026-00091**, Rappahannock Electric Cooperative and Hyperscale Generation Services, LLC: Rappahannock Electric Cooperative and Hyperscale Generation Services, LLC - For approval of an affiliate arrangement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - Closed; opened 2026-06-23; 6 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/146988
+  - Leads named: Hyperscale Generation
+  - Full-text search hits for: hyperscale generation
+  - read: Rappahannock Electric Cooperative and Hyperscale Generation Services, LLC - Application for approval (application, 2026-06-22): https://www.scc.virginia.gov/docketsearch/DOCS/8d0_01%21.PDF
+  - read: Rappahannock Electric Cooperative - Executed Operating Services Agreement and Trademark License Agre (application, 2026-11-16): https://www.scc.virginia.gov/docketsearch/DOCS/8fsp01%21.PDF
+  - read: Rappahannock Electric Cooperative and Hyperscale Generation Services, LLC - Extension Order - 08/11/ (order, 2026-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/8dy201%21.PDF
+  - read: Rappahannock Electric Cooperative and Hyperscale Generation Services, LLC - Order - 09/18/2026 (order, 2026-09-18): https://www.scc.virginia.gov/docketsearch/DOCS/8%23qw01%21.PDF
+- **PUR-2026-00112**, DOMINION ENERGY, INC., ET AL.: Dominion Energy, Inc., Virginia Electric and Power Company, OSW Project LLC, WG Dev.,CS HoldCo, LLC, and NextEra Energy, Inc. - For approval of a disposition and acquisition of control of public utility pursuant to Chapter 5 of Title 56 of the Code of VA
+  - Active; opened 2026-07-17; 571 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147078
+  - Full-text search hits for: cumberland energy center, hyperscale generation
+  - read: Sierra Club - Application to Appear pro hac vice Before a Virginia Tribunal of Érida Tosini-Corea an (application, 2026-07-27): https://www.scc.virginia.gov/docketsearch/DOCS/8d_201%21.PDF
+  - read: Virginia Poverty Law Center and New Virginia Majority - Application to Appear Pro Hac Vice before a  (application, 2026-08-04): https://www.scc.virginia.gov/docketsearch/DOCS/8d%25%4001%21.PDF
+  - read: Sierra Club - Application to Appear Pro Hac Vice before a Virginia Tribunal of Amanda Paige Demmerle (application, 2026-08-04): https://www.scc.virginia.gov/docketsearch/DOCS/8d%25k01%21.PDF
+  - read: Dominion Energy, Inc., et al. - Letter to the Supreme Court enclosing the Pro Hac Vice Application,  (application, 2026-08-06): https://www.scc.virginia.gov/docketsearch/DOCS/8dvx01%21.PDF
+  - read: Dominion Energy, Inc., et al - Proof of Certified Mailing of the Pro Hac Vice Application, Motion, $ (application, 2026-08-06): https://www.scc.virginia.gov/docketsearch/DOCS/8dw501%21.PDF
+  - read: Apartment and Office Building Association of Metropolitan Washington - Application to Appear Pro Hac (application, 2026-08-07): https://www.scc.virginia.gov/docketsearch/DOCS/8dw_01%21.PDF
+  - read: Dominion Energy, Inc., et al. - Letter to the Supreme Court enclosing the Pro Hac Vice Application,  (application, 2026-08-10): https://www.scc.virginia.gov/docketsearch/DOCS/8dxf01%21.PDF
+  - read: Dominion Energy, Inc., et al. - Letter to the Supreme Court enclosing the Pro Hac Vice Application,  (application, 2026-08-10): https://www.scc.virginia.gov/docketsearch/DOCS/8dxg01%21.PDF
+  - read: Dominion Energy, Inc., Virginia Electric and Power Company, OSW Project LLC, CS HoldCo, LLC, and Nex (application, 2026-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/8dxr01%21.PDF
+  - read: Dominion Energy, Inc., Virginia Electric and Power Company, OSW Project LLC, CS HoldCo, LLC, and Nex (application, 2026-08-11): https://www.scc.virginia.gov/docketsearch/DOCS/8dxs01%21.PDF
+  - read: Dominion Energy, Inc., et al  -  Proof of Receipt by the Supreme Court of Virginia of the Pro Hac Vi (application, 2026-08-13): https://www.scc.virginia.gov/docketsearch/DOCS/8dzj01%21.PDF
+  - read: Dominion Energy, Inc., et al  -  Proof of receipt by the Supreme Court of the Virginia Pro Hac Vice  (application, 2026-08-26): https://www.scc.virginia.gov/docketsearch/DOCS/8%238k01%21.PDF
+- **PUR-2026-00119**, Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy, LLC: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy, LLC - For Approval of Affiliate Arrangements pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - Closed; opened 2026-07-28; 7 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147089
+  - Full-text search hits for: hyperscale generation
+  - Equipment: Under the retail model contemplated by this Application (the “Retail Model”), a Retail DSA enters into a Power Supply Agreement directly with a large-load member (each a "Customer” or "Customers"), procures the power supply necessary to serve that Customer (including through the wholesale markets managed by PJM Interconnection, L.L.C. | Further, the Retail Model will explicitly allow a Retail DSA to serve more than one dedicated Customer. | Consistent with the Enabling Legislation, the Cooperative’s duty to furnish reasonably adequate sendee to a member served under the Retail Model is satisfied by the Retail DSA’s direct sale of power supply to that member. | Accordingly, under the Retail Model, REC does not hold, 4 260750012 assume, or retain any provider-of-last-resort or other power-supply obligation with respect to a member served by a Retail DSA; each Retail DSA holds the obligation to provide retail power supply to its Customer(s) as provided by law.
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC, and Hyperscale Energy [y], LLC - (application, 2026-07-27): https://www.scc.virginia.gov/docketsearch/DOCS/8d_s01%21.PDF
+  - read: Rappahannock Electric Cooperative, et al. - Extension Order - 08/17/2026 (order, 2026-08-17): https://www.scc.virginia.gov/docketsearch/DOCS/8%232201%21.PDF
+  - read: Rappahannock Electric Cooperative, Hyperscale Energy Services, LLC and Hyperscale Energy [y], LLC -  (order, 2026-10-23): https://www.scc.virginia.gov/docketsearch/DOCS/8fc%4001%21.PDF
+- **PUR-2026-00122**, Ubiquity Virginia, LLC: Ubiquity Virginia, LLC - For Authority to Discontinue Service and Cancel Certificates of Public Convenience and Necessity (Certificate Nos. T-812 & TT-332A)
+  - Closed; opened 2026-07-31; 2 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147094
+  - read: Ubiquity Virginia, LLC - Order Cancelling Certificates - 09/04/2026 (order, 2026-09-04): https://www.scc.virginia.gov/docketsearch/DOCS/8%23h401%21.PDF
+- **PUR-2026-00126**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause, designated Rider DIST, under § 56-585.1 A 6 of the Code of Virginia
+  - Active; opened 2026-08-12; 21 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147100
+  - Megawatts: This initial roll out addressed large-scale DER installations (/.e., 1 MW or greater) connecting directly to the distribution grid. | In order to 4 calculate the appropriate forecast demand units, the ratio of forecast kWh to actual 2025 5 kWh is applied to the actual 2025 kW distribution demand units, resulting in a calculation 6 of kW distribution demand units for the proposed rate year.
+  - Equipment: Freeman’s Figure 1 in his pre-filed direct testimony, which provides the principal CBA model results. 260820064 3 f (TQ 00 £ & CD 4^ O II 260820064 Company Exhibit No. | It is a control system 16 that utilizes a distribution model, IGDs, and a telecommunications network to 17 automatically isolate outages and reroute power to restore most customers in a matter of 18 seconds or minutes. | These included 3 implementation of a Citrix environment for secure remote access, development of a 4 disaster recovery environment to enhance operational resiliency and business continuity, 5 and deployment of a model validation server to improve data quality and reduce manual 6 processing risks. 7 3. | Electric vehicles (“EVs”) continue to gain market share, largely due to advancements in battery technology, additional EV model availability, declining costs, and benefits provided to customers and the environment.
+  - In service: The rate base is comprised of the Virginia jurisdictional projected 13-month average of 14 balances for projected net plant in service and accumulated deferred income taxes from 15 May 31, 2027 to May 31, 2028.
+  - Retirements: The Phase I 17 Telecommunications project exceeded its cost cap in December 2025, and a subsequent 18 retirement of computer hardware assets in February 2026 reduced the capital 19 expenditures balance as well as monthly depreciation expense within the project.
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to File Applic (application, 2026-08-06): https://www.scc.virginia.gov/docketsearch/DOCS/8dyl01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia -  Public Version - Petition for  (application, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dyq01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia -  Public Version - Petition for  (application, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dz201%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Confidential and Extraordinaril (application, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dyp01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia -  Public Version - Petition for  (testimony, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dyr01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia -  Public Version - Petition for  (testimony, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dyy01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia -  Public Version - Petition for  (testimony, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dyz01%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia -  Public Version - Petition for  (testimony, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dz001%21.PDF
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia -  Public Version - Petition for  (testimony, 2026-08-12): https://www.scc.virginia.gov/docketsearch/DOCS/8dz101%21.PDF
+- **PUR-2026-00151**, Tallmadge Power, LLC: Tallmadge Power, LLC - For a Certificate of Public Convenience and Necessity for an Electric Generating Facility and Associated Facilities
+  - Active; opened 2026-09-16; 14 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147203
+  - Leads named: Tallmadge
+  - Full-text search hits for: tallmadge, takanock
+  - Technology: combustion turbine | gas-fired | simple-cycle | peaking
+  - Megawatts: In January 2026, Elevate Renewables, an ArcLight portfolio company, acquired the Prospect Power Storage project, a 150 MW / 600 MWh battery energy storage system in Rockingham County, Virginia, contracted under a 15-year power purchase agreement with Dominion Energy Virginia. | The Project will add approximately 377 MW-Installed Capacity (ICAP) of new, dispatchable generation capacity to the PJM system. | To the contrary, the Project 8 PUBL will enhance system reliability by adding approximately 377 MW-ICAP of new, dispatchable generation capacity to the PJM region. | Turbines The Project will consist of ten (10) Siemens SGT-750 simple-cycle combustion turbine generators (“CTGs”) with a combined nameplate capacity of approximately 389 MW and an aggregate gross generating capacity of approximately 441 MW under applicable winter reference conditions.
+  - Equipment: Each of the ten (10) Siemens SGT-750 combustion turbine generators (“CTGs”) will be equipped with an exhaust emissions-control system consisting of selective catalytic reduction (“SCR”) for control of nitrogen oxides (“NOx”) and an oxidation catalyst for control of carbon monoxide (“CO”) and volatile organic compounds (“VOC”). | The Company requests that the Commission include the ten (10) Siemens SGT-750 combustion turbine generators, as well as the alternative turbine options, in any public notice ordered for this proceeding. | Overall facility description The Project’s proposed facility (“Facility”) is a simple-cycle combustion turbine generation facility built around ten (10) Siemens SGT-750 units that are arranged as a turbine plant with shared balance-of-plant systems. | Turbines The Project will consist of ten (10) Siemens SGT-750 simple-cycle combustion turbine generators (“CTGs”) with a combined nameplate capacity of approximately 389 MW and an aggregate gross generating capacity of approximately 441 MW under applicable winter reference conditions.
+  - Location: The Company is a wholly owned subsidiary of Takanock Tallmadge, LLC, and its principal place of business is located at 121 Rivers Edge Drive, Suite 3100, Traverse City, Michigan. | Project Site The Project will be developed on approximately 87 acres of land located in the Town of Strasburg, Shenandoah County, Virginia. | The switching station and gen-tie line are located wholly within the Project parcel. | In January 2026, Elevate Renewables, an ArcLight portfolio company, acquired the Prospect Power Storage project, a 150 MW / 600 MWh battery energy storage system in Rockingham County, Virginia, contracted under a 15-year power purchase agreement with Dominion Energy Virginia.
+  - Coordinates: 39.013223, -78.359150 | 39.012913, -78.356933
+  - read: Tallmadge Power, LLC - Public Version - Application for a Certificate of Public Convenience and Nece (application, 2026-09-15): https://www.scc.virginia.gov/docketsearch/DOCS/8%23_v01%21.PDF
+  - read: Tallmadge Power, LLC - Public Version - Application for a Certificate of Public Convenience and Nece (application, 2026-09-15): https://www.scc.virginia.gov/docketsearch/DOCS/8%23p101%21.PDF
+  - read: Tallmadge Power, LLC - Public Version - Application for a Certificate of Public Convenience and Nece (testimony, 2026-09-15): https://www.scc.virginia.gov/docketsearch/DOCS/8%23_w01%21.PDF
+  - read: Tallmadge Power, LLC - Public Version - Application for a Certificate of Public Convenience and Nece (testimony, 2026-09-15): https://www.scc.virginia.gov/docketsearch/DOCS/8%23_x01%21.PDF
+  - read: Tallmadge Power, LLC - Public Version - Application for a Certificate of Public Convenience and Nece (testimony, 2026-09-15): https://www.scc.virginia.gov/docketsearch/DOCS/8%23_y01%21.PDF
+  - read: Tallmadge Power, LLC - Public Version - Application for a Certificate of Public Convenience and Nece (testimony, 2026-09-15): https://www.scc.virginia.gov/docketsearch/DOCS/8%23_z01%21.PDF
+- **PUR-2026-00163**, EX PARTE: IN RE: VA POWER IRP: Commonwealth of Virginia, ex rel. State Corporation Commission, In re: Virginia Electric and Power Company's 2026 Integrated Resource Plan
+  - Active; opened 2026-10-16; 1 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147281
+  - not read: Virginia Electric and Power Company - 2026 Integrated Resource Plan Update and Integrated Resource P (application, 2026-10-15): https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF
+- **PUR-2026-00167**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause designated Rider SNA
+  - Active; opened 2026-10-13; 11 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147302
+  - Megawatts: DESIGN FOR COMBINED GS-3 RIDER SNA PRICING TOTAL QS-3 REVENUE REQUIREMENT $25,123,617 DIVIDED BY TOTAL GS-3 KW DEMANDS 22,599,357 = GS-3 KW RATE $1,112 PER ON-PEAK KW C. | TO PRIMARY RATIO 0.983468 = GS-4 KW PRICE (TRANSMISSION) $1,156 PER ON-PEAK KW 261030004 Company Exhibit No. | TO PRIMARY RATIO 0.979752 = GS-5 KW PRICE (TRANSMISSION) $1.300 PER ON-PEAK KW 261030004 Company Exhibit No.
+  - Equipment: Q. 0. _ orapsQSQSQsSo: o u o OUOOOOUO «1 II 1 i i i i a>4ICIVU«C£(Q I I ???????? >1 11 € II O 8- I B B S £££££»ps. a K a OS q: 5itiSiSi5iaSi^ _ *B ® e u cu a ’o 11Issss^gI IQ r a •# e “ llliislig? .g5SSSSg|2g.| g‘?Ecg’??gE |gws cu .? .S J £ 0 I S£eS?|B|E„„„a,o ?? | I n H M i i H h h £ a. ge sS« "o X P S S’ S « 5 S S 8 2 ,5 ,5 ,5 o a M c « .te Q S S o S q q q O .□ O a S' n ffl U. 0. 3 Q U 5^ Ih "“iS "3 ■^.3 I I I-I III I I 1111111111111 s I I I I I I I •=h aas ott ao$aia>4>4>fiwttva>aouoStt4>voa>ftla>5va> Oh <sg Q.Q.Q.O.Q.Q.D.Q.XQ.&CLCLCbU&a.Q.O.Q.Q.D.Q,a.a.Q.(^&:LQ.&Q. | CM CM © S 2 I I i o © ge©g s ! sco llsi 51 IO © » |o 2 s sS gs: # °S2?15 © ^ lA V s “sss N ® - g ®®S- o a o ci «r 2 M tM h- © ’®-5- ID <0»- csi eui n -. ’-. | S 9 •“» « A g ’ge I Is o I g I s 5*1 1l if I fib |g II£ U s L£ E ts h *8 Q-Oi s I V V £ a s S V I2 2 ul 9 $ u I 2 I 9 g 2d §o i- S g = 1 § S «> g a s = 15 5s L Is Ck.
+  - In service: The rate base balance is comprised of the 13-month average of balances for construction 8 work in progress (“CWIP”), projected net plant in service, and accumulated deferred 9 income taxes from August 31, 2027 to August 31, 2028.
+  - read: Virginia Electric and Power Company d/b/a Dominion Energy Virginia - Notice of Intent to File and Ap (application, 2026-10-13): https://www.scc.virginia.gov/docketsearch/DOCS/8f3_01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2026-10-13): https://www.scc.virginia.gov/docketsearch/DOCS/8f3z01%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (application, 2026-10-13): https://www.scc.virginia.gov/docketsearch/DOCS/8f4301%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2026-10-13): https://www.scc.virginia.gov/docketsearch/DOCS/8f4001%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2026-10-13): https://www.scc.virginia.gov/docketsearch/DOCS/8f4101%21.PDF
+  - read: Virginia Electric and Power Company - Public Version - Petition for revision of a rate adjustment cl (testimony, 2026-10-13): https://www.scc.virginia.gov/docketsearch/DOCS/8f4201%21.PDF
+- **PUR-2026-00174**, Appalachian Power Company: Appalachian Power Company - For approval of a rate adjustment clause to recover costs related to construction of a small modular nuclear reactor
+  - Active; opened 2026-11-02; 3 filings listed; link https://www.scc.virginia.gov/docketsearch#caseDetails/147360
+  - Megawatts: The Project The proposed development consists of the construction of a 300 Megawatt electric (MWe) small modular reactor within the Lynchburg MSA (i.e., the counties of Amherst, Appomattox, Bedford, and Campbell, and the City of Lynchburg). | There is the potential for up to three subsequent phases, each consisting of an additional 300 MWe small modular reactor. | The analysis showed the proposed 300 MWe SMR facility would employ approximately 140 people earning an average salary of $119,400.
+  - Equipment: No, the evaluation of the design and manufacture of the different types of SMR 28 technologies is still under consideration. 261080066 APCo Exhibit No. | These policies 20 are reviewed and updated periodically to reflect evolving federal guidance and best 21 practices. 22 This structured model has produced strong and measurable results. | As these data indicate, the region's largest industry sectors that year were Education and Health Services (18,159 jobs), followed by Trade, Transportation and Utilities (17,718 jobs), and Manufacturing (13,899 jobs). | As these data show, the highest paying industry sectors that year were Manufacturing ($1,425 per week).
+  - Location: The purpose of my testimony is to discuss the current accounting for Project 11 Development Costs incurred associated with the Company’s SMR Project (the Project) at 12 the Joshua Falls site in Campbell County, Virginia. | The ESP would evaluate and 14 confirm the suitability of the Joshua Falls site in Campbell County, Virginia, for potential 15 future advanced nuclear generation.
+  - read: Appalachian Power Company - 60-Day Notice of Intent to File Application for Approval of a Rate Adjus (application, 2026-10-22): https://www.scc.virginia.gov/docketsearch/DOCS/8fhh01%21.PDF
+  - read: Appalachian Power Company - Public Version - Petition for recovery, pursuant to §§ 56-585.1 and 56- (application, 2026-10-30): https://www.scc.virginia.gov/docketsearch/DOCS/8fht01%21.PDF
+
+## Other relevant cases (wires, solar, storage, owner-only; not read)
+
+- **PUR-2021-00001**, Appalachian Power Company: Appalachian Power Company - For approval of the Central Virginia Transmission Reliability Project
+  - C; opened 2021-01-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/141704
+- **PUR-2021-00004**, All Points Northern Neck, LLC: All Points Northern Neck, LLC - Petition for Eligible Telecommunications Carrier Designation
+  - C; opened 2021-01-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/141710
+  - Leads named: Northern Neck
+- **PUR-2021-00006**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - For approval of an Amendment to a Money Pool Agreement
+  - P; opened 2021-01-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/141713
+- **PUR-2021-00010**, Virginia Electric and Power Co: Virginia Electric and Power Co - For approval and certification of electric transmission facilities: 230 kV Lines #2113 and #2154 Transmission Line Rebuilds and Related Projects
+  - C; opened 2021-01-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/141724
+- **PUR-2021-00011**, Coho Climate Advisors LLC: Coho Climate Advisors LLC - Application for Electric and Natural Gas Aggregator License
+  - P; opened 2021-01-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/141725
+- **PUR-2021-00017**, Virginia Natural Gas, Inc. and Sequent Energy Management, L.P.: Virginia Natural Gas, Inc. and Sequent Energy Management, L.P. - Application for exemption from approval, or alternatively for approval of future exemptions, under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-01-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/141737
+- **PUR-2021-00019**, Aqua Virginia, Inc., Great Bay Utilities, Inc. & Essential Utilities, Inc.: Aqua Virginia, Inc., Great Bay Utilities, Inc. & Essential Utilities, Inc. - Joint Application to Update Authority Granted for Continued Participation in a Tax Allocation Agreement Pursuant to the Affiliates Act, Va. Code sections 56-76 et seq.
+  - C; opened 2021-01-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/141741
+- **PUR-2021-00024**, Appalachian Power Company: Appalachian Power Company - Application for approval of an affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-02-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/141751
+- **PUR-2021-00025**, Appalachian Power Company: Appalachian Power Company - Application for approval of an affiliate agreement pursuant to Chapter 4 Title 56 of the Code of Virginia
+  - C; opened 2021-02-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/141752
+- **PUR-2021-00026**, Old Dominion Electric Cooperative: Old Dominion Electric Cooperative - for a declaratory judgment
+  - C; opened 2021-02-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/141753
+- **PUR-2021-00033**, Virginia-American Water Company & American Water Works Company, Inc.: Virginia-American Water Company & American Water Works Company, Inc. - Application for authority to receive capital contributions from an affiliate pursuant to section 56-76 of the Virginia Code
+  - C; opened 2021-02-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/141851
+- **PUR-2021-00034**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - To Revise its Fuel Factor pursuant to section 56-249.6 of Title 56 of the Code of Virginia
+  - P; opened 2021-02-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/141854
+- **PUR-2021-00038**, QCT, LLC: QCT, LLC - Application for Certificate of Public Convenience and Necessity to Provide Facilities-Based and Resold Competitive Local Exchange and Interexchange Services in the Commonwealth of Virginia
+  - C; opened 2021-02-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/141861
+- **PUR-2021-00042**, Virginia Electric and Power Company & Dominion Energy Services, Inc.: Virginia Electric and Power Company & Dominion Energy Services, Inc. - Application for approval to enter into an affiliate transaction under Chapter 4, Title 56 of the Code of Virginia
+  - C; opened 2021-02-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/141866
+  - Full-text search hits for: excursion
+- **PUR-2021-00043**, Benchmark Utility Services LLC: Benchmark Utility Services LLC - Application for a Certificate of Public Convenience and Necessity to Provide Resold and Facilities-Based Local Exchange telecommunications Services within the Commonwealth of Virginia
+  - C; opened 2021-02-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/141867
+- **PUR-2021-00048**, Appalachian Power Company: Appalachian Power Company - For approval of rate adjustment clause Renewable Portfolio Standard Program
+  - C; opened 2021-05-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/141873
+- **PUR-2021-00049**, Appalachian Power Company: Appalachian Power Company - For Approval of Transmission Line Project; 138 kV Rebuild Project Reusens to New London
+  - C; opened 2021-04-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/141876
+- **PUR-2021-00050**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of its 2021 annual update to Rate Schedule PT-1
+  - C; opened 2021-03-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/141877
+- **PUR-2021-00052**, Virginia Electric and Power Company and Atlantic Coast Pipeline, LLC: Virginia Electric and Power Company and Atlantic Coast Pipeline, LLC - For approval to enter into an Equipment Sale and Transfer Agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-03-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/141884
+- **PUR-2021-00053**, BTR Fiber, LLC: BTR Fiber, LLC - For certificates of public convenience and necessity to provide local exchange and interexchange telecommunications services in the Commonwealth of Virginia
+  - C; opened 2021-03-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/141886
+- **PUR-2021-00055**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Annual Information filing for Calendar Year 2020
+  - C; opened 2021-03-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/141896
+- **PUR-2021-00056**, Destination Energy LLC: Destination Energy LLC - Application for a Natural Gas Broker License
+  - P; opened 2021-03-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/141897
+- **PUR-2021-00058**, Virginia Electric and Power Company: Virginia Electric and Power Company - For a 2021 triennial review of the rates, terms and conditions for the provision of generation, distribution and transmission services pursuant to § 56-585.1 A of the Code of Virginia
+  - C; opened 2021-03-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/141907
+  - Full-text search hits for: excursion
+- **PUR-2021-00061**, The Potomac Edison Company: The Potomac Edison Company - Petition for approval to transfer utility assets pursuant to Chapter 7 of Title 56 of the Code of Virginia
+  - C; opened 2021-03-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/141911
+- **PUR-2021-00063**, Shenandoah Telephone Company and Shenandoah Cable Television, LLC: Shenandoah Telephone Company and Shenandoah Cable Television, LLC - Application for approval of affiliate transactions under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-03-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/141918
+- **PUR-2021-00066**, Appalachian Power Company: Appalachian Power Company - For approval of rate adjustment clause Amherst 5 MW Solar Facility
+  - C; opened 2021-08-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/141925
+- **PUR-2021-00068**, The Potomac Edison Company: The Potomac Edison Company - Petition for declaratory judgment and, if necessary Interim authority under Chapter 10.1 of Title 56 of the Code of Virginia
+  - C; opened 2021-04-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/141928
+- **PUR-2021-00070**, Virginia Electric and Power Company and Dominion Energy South Carolina, Inc.: Virginia Electric and Power Company and Dominion Energy South Carolina, Inc. - Application for approval of a Revised Services Agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-04-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/141930
+- **PUR-2021-00071**, Red Truck Wireless, LLC: Red Truck Wireless, LLC - Application for a certificate of public convenience and necessity to provide competitive local exchange telecommunications service in the Commonwealth of Virginia
+  - C; opened 2021-04-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/141932
+- **PUR-2021-00072**, Northern Neck Electric Cooperative: Northern Neck Electric Cooperative - For approval to obtain financing
+  - C; opened 2021-04-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/142026
+  - Leads named: Northern Neck
+- **PUR-2021-00074**, C & P Isle of Wight & Life Essentials, LLC: C & P Isle of Wight & Life Essentials, LLC - Joint Application for Transfer of Certificate of Public convenience & Necessity to Own & Operate a Public Utility Furnishing Sewerage Facilities or Water
+  - C; opened 2021-04-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/142034
+- **PUR-2021-00075**, Virginia Electric and Power Company and Central Virginia Electric Cooperative: Virginia Electric and Power Company and Central Virginia Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2021-04-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/142036
+- **PUR-2021-00082**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Elmont-Ladysmith 500 kV Transmission Line #574 Rebuild and Related Projects
+  - C; opened 2021-04-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/142064
+- **PUR-2021-00084**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - Annual Informational Filing for Appalachian Natural Gas Distribution Company for the Year Ended 12/31/20
+  - C; opened 2021-04-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/142072
+- **PUR-2021-00085**, Axton Solar, LLC: Axton Solar, LLC - Application for Certificate of Public Convenience and Necessity for a Nominal 201.1 MW Solar Generating Facility Located in Henry and Pittsylvania Counties
+  - C; opened 2021-04-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/142073
+- **PUR-2021-00086**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - Application for Approval to Implement SAVE Rates for Each Customer Class for Year 3 of its SAVE Plan
+  - C; opened 2021-04-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/142074
+- **PUR-2021-00090**, Virginia-American Water Company: Virginia-American Water Company - For Authority to Acquire Utility Assets and for a Certificate of Public Convenience and Necessity
+  - C; opened 2021-05-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/142078
+- **PUR-2021-00091**, Virginia Electric and Power Company: Virginia Electric and Power Company - Application for Amended Authority to Participate in a $6 Billion 5-Year Revolving Credit Facility
+  - P; opened 2021-05-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/142079
+- **PUR-2021-00092**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company -- For Revision of Service Territory Boundary Lines under the Utility Facilities Act
+  - C; opened 2021-05-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/142081
+- **PUR-2021-00097**, Virginia Electric and Power Company: Virginia Electric and Power Company - To Revise its Fuel Factor Pursuant to VA Code section 56-249.6
+  - P; opened 2021-05-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/142088
+- **PUR-2021-00100**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company: For Approval and Certification of Electric Transmission Facilities: Beaumeade-Belmont 230 kV Transmission Line #227
+  - C; opened 2021-05-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/142094
+- **PUR-2021-00101**, LTS Telecom Services (East) LLC: LTS Telecom Services (East) LLC - Application for a Certificate of Public Convenience and Necessity to Provide Competitive Local Exchange Telecommunications Services
+  - C; opened 2021-05-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/142097
+- **PUR-2021-00103**, Prince George Electric Cooperative: Prince George Electric Cooperative - For approval of a Letter of Credit Agreement on Behalf of an Affiliated Entity Pursuant to Chapter 3 and Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-05-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/142104
+- **PUR-2021-00106**, Appalachian Power Company: Appalachian Power Company - Petition for Authority to Transfer Utility Assets Pursuant to Chapter 6 of Title 56 of the Code of Virginia
+  - C; opened 2021-05-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/142110
+- **PUR-2021-00109**, Wave Energy LLC: Wave Energy LLC - Application for a License as a Competitive Service Provider of Natural Gas
+  - P; opened 2021-05-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/142115
+- **PUR-2021-00110**, VIRGINIA ELECTRIC AND POWER CO: Application of Virginia Electric and Power Company for Revision of a Rate Adjustment Clause: Rider U, New Underground Distribution Facilities, for the Rate Year Commencing April 1, 2022
+  - P; opened 2021-06-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/142116
+- **PUR-2021-00121**, Atmos Energy Corporation: Atmos Energy Corporation - Application for Approval of a 2021 SAVE Rider Projected Factor
+  - C; opened 2021-06-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/142128
+- **PUR-2021-00126**, Collegiate Clean Energy LLC, University of Lynchburg, and Madison Energy Holdings LLC: Collegiate Clean Energy LLC, University of Lynchburg, and Madison Energy Holdings LLC - Petition for injunctive and declaratory relief against Appalachian Power Company
+  - C; opened 2021-06-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/142209
+- **PUR-2021-00127**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a plan for electric distribution grid transformation projects
+  - P; opened 2021-06-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/142210
+- **PUR-2021-00128**, Roanoke Gas Company: Roanoke Gas Company - Application for approval of an affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-06-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/142213
+- **PUR-2021-00129**, Uniti Dark Fiber LLC: Uniti Dark Fiber LLC - Application for Certificates of Public Convenience & Necessity to Provide Facilities-Based & Resold Competitive Local Exchange & Interexchange Services in the Commonwealth of Virginia
+  - C; opened 2021-06-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/142214
+- **PUR-2021-00134**, J. W. Chisman, III and the Virginia Pilot Association: J. W. Chisman, III and the Virginia Pilot Association - Application for approval of a revision of tariffs to reflect discontinuance of pilotage services on the Potomac River
+  - C; opened 2021-06-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/142220
+- **PUR-2021-00136**, Virginia Natural Gas, Inc. and PowerSecure, Inc.: Virginia Natural Gas, Inc. and PowerSecure, Inc. - Application for approval of affiliate transactions and future exemptions from the filing and prior approval requirements under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-06-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/142223
+- **PUR-2021-00137**, Virginia Electric and Power Co.: Virginia Electric and Power Co. - For approval and certification of electric transmission facilities: Line #235 Extension to Cloud 230 kV and Related Projects
+  - C; opened 2021-07-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/142225
+- **PUR-2021-00138**, Virginia Electric and Power Company: Virginia Electric and Power Company - For an update of the 100 percent renewable energy tariff, designated Rider TRG, pursuant to §§ 56-577 A 5 and 56-234 of the Code of Virginia
+  - C; opened 2021-07-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/142227
+- **PUR-2021-00139**, Secure Energy Solutions, LLC: Secure Energy Solutions, LLC - Application for Electricity and Natural Gas Aggregator License in Virginia
+  - P; opened 2021-07-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/142228
+- **PUR-2021-00141**, Virginia Electric and Power Company and Dominion Solar Projects IV, Inc.: Virginia Electric and Power Company and Dominion Solar Projects IV, Inc. - For approval to enter into standard interconnection agreements through future exemptions
+  - C; opened 2021-07-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/142230
+- **PUR-2021-00142**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of the Coastal Virginia Offshore Wind Commercial Project and Rider Offshore Wind
+  - C; opened 2021-07-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/142236
+- **PUR-2021-00146**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of RPS Development Plan, approval & certification of proposed CE-2 Solar Projects, revision of rate adjustment clause, designated Rider CE & a prudence determination to enter into power purchase agreement
+  - C; opened 2021-07-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/142243
+- **PUR-2021-00151**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of five voluntary tariffs to support transportation electrification, pursuant to section 56-234 A of the Code of Virginia
+  - P; opened 2021-07-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/142253
+  - Full-text search hits for: chesterfield energy reliability center
+- **PUR-2021-00156**, RPS-COST ALLOCATION: In Re: Establishing A Proceeding Concerning the Allocation of RPS-Related Costs and the Determination Of Certain Proxy Values For Virginia Electric and Power
+  - C; opened 2021-08-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/142259
+- **PUR-2021-00157**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of its 2021 SAVE Rider update
+  - C; opened 2021-08-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/142262
+- **PUR-2021-00161**, Rappahannock Electric Cooperative: Rappahannock Electric Cooperative - Application for Approval of FFB U8 Loan Package.
+  - C; opened 2021-08-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/142268
+- **PUR-2021-00170**, Virginia Electric and Power Company and Tredegar Solar, LLC: Virginia Electric and Power Company and Tredegar Solar, LLC - For approval of a Power Purchase Agreement and a Renewable Energy Credit Purchase and Sale Agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-08-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/142282
+- **PUR-2021-00171**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - For an Adjustment of Electric Base Rates
+  - C; opened 2021-09-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/142283
+  - Full-text search hits for: excursion
+- **PUR-2021-00187**, Qloop, Inc.: Qloop, Inc. - Application for Certificate of Public Convenience and Necessity to Provide Facilities-Based Competitive Local exchange and Interexchange Private Line Service in the Commonwealth of Virginia of Quantum Loophole, Inc.
+  - C; opened 2021-08-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/142365
+- **PUR-2021-00194**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Transmission Lines #2002 and #238/249 230 kV Partial Rebuild
+  - C; opened 2021-08-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/142373
+- **PUR-2021-00197**, B&D Communications, LLC: B&D Communications, LLC - Application for Certificates of Public Convenience & Necessity to Provide Local Exchange & Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2021-08-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/142383
+- **PUR-2021-00199**, New Energy Equity LLC: New Energy Equity LLC - For Licensure as a Non-Exempt Shared Solar Subscriber Organization with Virginia Electric and Power Company d/b/a Dominion
+  - P; opened 2021-08-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/142385
+- **PUR-2021-00205**, Appalachian Power Company: Appalachian Power Company - Fuel Factor Filing
+  - P; opened 2021-09-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/142395
+- **PUR-2021-00206**, Appalachian Power Company: Appalachian Power Company - Application for approval of 2021 RPS Plan and related requests
+  - C; opened 2021-12-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/142396
+- **PUR-2021-00211**, Chickahominy Pipeline, LLC: Chickahominy Pipeline, LLC - Petition for Declaratory Judgment
+  - C; opened 2021-09-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142401
+- **PUR-2021-00213**, Virginia Electric and Power Company and Birdseye Renewable Energy: Virginia Electric and Power Company and Birdseye Renewable Energy - Application for Approval of a Services Agreement
+  - C; opened 2021-09-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142403
+- **PUR-2021-00217**, All Points Northern Neck, LLC: All Points Northern Neck, LLC - Application for authority to provide exchange and interexchange service in the Commonwealth of Virginia
+  - C; opened 2021-09-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/142409
+  - Leads named: Northern Neck
+- **PUR-2021-00218**, GTT Communications, Inc., GTT Americas, LLC, GC Pivotal, LLC d/b/a Global Capacity, & The Spruce House Partnership LLC: GTT Communications, Inc., GTT Americas, LLC, GC Pivotal, LLC d/b/a Global Capacity, & The Spruce House Partnership LLC - Joint Petition for Approval for The Spruce House Partnership to Dispose of a 25 Percent or Greater Indirect Ownership Interest in GC
+  - C; opened 2021-09-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/142417
+- **PUR-2021-00219**, Appalachian Power Company: Appalachian Power Company - For approval of Fieldale to Ridgeway 138 kV Rebuild Project
+  - C; opened 2021-11-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/142420
+- **PUR-2021-00220**, Virginia Electric and Power Company: Virginia Electric and Power Company - To revise its cogeneration and small power production tariff pursuant to PURPA Section 210
+  - C; opened 2021-09-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/142423
+- **PUR-2021-00221**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of utility financing
+  - C; opened 2021-09-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/142426
+- **PUR-2021-00225**, B-A-R-C Electric Cooperative & BARConnects, LLC: B-A-R-C Electric Cooperative & BARConnects, LLC - Joint Petition for approval of affiliate agreements pursuant to the Affiliates Act, Va. Code section 56-79 et seq.
+  - R; opened 2021-09-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/142431
+- **PUR-2021-00230**, Appalachian Natural Gas Distribution Company, ANGD LLC & Utility Pipeline, LTD: Appalachian Natural Gas Distribution Company, ANGD LLC & Utility Pipeline, LTD - Application for Authority Under Chapter 4 of the Title 56 of the Code of Virginia
+  - C; opened 2021-09-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/142440
+- **PUR-2021-00233**, Lumos Telephone of Botetourt LLC: Lumos Telephone of Botetourt LLC - Application for Amended and Reissued Certificates of Public Convenience and Necessity to Reflect its Current Name
+  - C; opened 2021-09-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/142446
+- **PUR-2021-00234**, Lumos Telephone LLC: Lumos Telephone LLC - Application for Amended and Reissued Certificates of Public Convenience and Necessity to Reflect its Current Name
+  - C; opened 2021-09-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/142447
+- **PUR-2021-00237**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Revision of its Renewable Energy Tariff, Rider G
+  - C; opened 2021-10-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/142456
+- **PUR-2021-00238**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider US-2, Scott, Whitehouse, and Woodland Solar Power Stations, for the Rate Year Commencing September 1, 2022
+  - C; opened 2021-10-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/142458
+- **PUR-2021-00242**, CenturyTel Broadband Services, LLC: CenturyTel Broadband Services, LLC - Application for Certificates of Public Convenience and Necessity to Provide Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2021-10-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/142465
+- **PUR-2021-00244**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Community Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Community Electric Cooperative - For revision of service territory boundary lines
+  - C; opened 2021-10-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/142524
+- **PUR-2021-00245**, Virginia Electric and Power Co d/b/a Dominion Energy Virginia and Community Electric Cooperative: Virginia Electric and Power Co d/b/a Dominion Energy Virginia and Community Electric Cooperative - For revision of service territory boundary lines
+  - C; opened 2021-10-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/142525
+- **PUR-2021-00252**, Fusion Connect, Inc., Fusion Communications, LLC and Fusion Cloud Services, LLC: Fusion Connect, Inc., Fusion Communications, LLC and Fusion Cloud Services, LLC - Joint Petition for Approval of an Acquisition of Control pursuant to the Utility Transfers Act, VA Code section 56-88 et seq.
+  - C; opened 2021-10-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/142622
+- **PUR-2021-00253**, Fusion Cloud Services LLC: Fusion Cloud Services LLC - Application for a Certificate of Public Convenience and Necessity to Provide Competitive Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2021-10-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/142623
+- **PUR-2021-00258**, Virginia Natural Gas, Inc. & Southern Company Gas, AGL Services Company, and Southern Company Gas Capital Corp: Virginia Natural Gas, Inc. & Southern Company Gas, AGL Services Company, and Southern Company Gas Capital Corp - For authority to issue short-term debt, long-term debt and common stock to an affiliate under Chapters 3 and 4, Title 56 of the Code of VA
+  - C; opened 2021-10-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/142633
+- **PUR-2021-00261**, Washington Gas Light Company: Washington Gas Light Company - Application for Approval of the SAVE Rider for Calendar Year 2022
+  - C; opened 2021-10-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/142639
+- **PUR-2021-00268**, Appalachian Power Company and Transource West Virginia, LLC: Appalachian Power Company and Transource West Virginia, LLC - Application for approval of an affiliate transaction pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-11-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142647
+- **PUR-2021-00270**, Appalachian Power Company & AEP Appalachian Transmission Company, Inc.: Appalachian Power Company & AEP Appalachian Transmission Company, Inc. - Application for approval of an affiliate transaction pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-11-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142649
+- **PUR-2021-00271**, Appalachian Power Company: Appalachian Power Company - Application Under Title 56, Chapter 3, of the Code of Virginia
+  - C; opened 2021-11-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/142654
+- **PUR-2021-00272**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities; 230 kV Line #293 and 115 kV Line #83 Rebuild Project
+  - C; opened 2021-11-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/142659
+- **PUR-2021-00276**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 500 kV Line # 514 Partial Rebuild Project
+  - C; opened 2021-11-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/142663
+- **PUR-2021-00277**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2021-11-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/142671
+- **PUR-2021-00278**, GTT Communications, Inc., GTT Americas, LLC and GC Pivotal, LLC d/b/a Global Capacity: GTT Communications, Inc., GTT Americas, LLC and GC Pivotal, LLC d/b/a Global Capacity - Joint Petition for approval of the Transfer of Control of GC Pivotal, LLC d/b/a Global Capacity
+  - C; opened 2021-11-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/142672
+- **PUR-2021-00280**, Virginia Electric and Power Company: Virginia Electric and Power Company - Approval and certification of electric transmission facilities: DT 230 kV line loop and DTC substation
+  - C; opened 2021-12-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142675
+- **PUR-2021-00281**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider RGGI, pursuant to § 56-585.1 A 5 e of the Code of Virginia
+  - P; opened 2021-12-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/142676
+  - Full-text search hits for: buchanan generation
+- **PUR-2021-00282**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company: For revision of a rate adjustment clause, designated Rider RPS, under section 56-585.1 A 5 d of the Code of Virginia for the Rate Year commencing 9/1/22
+  - C; opened 2021-12-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/142679
+- **PUR-2021-00291**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Line #2011 Extension from Cannon Branch to Winters Branch
+  - C; opened 2021-12-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/142767
+- **PUR-2021-00292**, Virginia Electric and Power Co and Blue Ocean Energy Management LLC: Virginia Electric and Power Co and Blue Ocean Energy Management LLC - Application for approval of an Affiliate Agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2021-12-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/142774
+- **PUR-2021-00293**, Appalachian Power Company: Appalachian Power Company - Petition for approval of a voluntary energy Curtailment Service Rider
+  - C; opened 2021-12-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/142775
+- **PUR-2021-00296**, Chrislynn Energy Services, Inc.: Chrislynn Energy Services, Inc. - Application for a license to conduct business as an aggregator of electricity and natural gas in the Commonwealth of Virginia
+  - P; opened 2021-12-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/142779
+- **PUR-2021-00297**, Virginia Electric and Power Company and Dominion Privatization South Carolina, LLC: Virginia Electric and Power Company and Dominion Privatization South Carolina, LLC - For approval to enter into an Inventory Purchase and Sale Agreement under Chapter 4, Title 56 of the Code of Virginia
+  - C; opened 2021-12-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/142780
+- **PUR-2021-00298**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of a new rate schedule and tariff, designated Schedule 17, Renewable Natural Gas Receipt Service; implementation of a Renewable Natural Gas Pilot Program; and approval to modify Terms and Conditions
+  - C; opened 2021-12-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/142781
+- **PUR-2021-00299**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Rappahannock Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Rappahannock Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2021-12-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/142782
+- **PUR-2021-00301**, Columbia Gas of Virginia, Inc.: Columbia Gas of Virginia, Inc. - For approval of a proposal to establish an economic development program to acquire utility rights-of-way for qualified economic development sites pursuant to § 56-235.12 of the Code of Virginia
+  - C; opened 2022-01-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/142791
+- **PUR-2022-00003**, Rappahannock Electric Cooperative & Rappahannock Electric Communications, Inc.: Rappahannock Electric Cooperative & Rappahannock Electric Communications, Inc. - Application and Request for Expedited Consideration
+  - C; opened 2022-01-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/142833
+- **PUR-2022-00004**, BIF IV Intrepid OpCo LLC: BIF IV Intrepid OpCo LLC - Application for Certificates of Public Convenience and Necessity to Provide Facilities-Based and Resold Competitive Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2022-01-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/142835
+- **PUR-2022-00005**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Northern Virginia Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Northern Virginia Electric Cooperative - For a revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-01-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/142839
+- **PUR-2022-00008**, Barr Tell USA, Inc.: Barr Tell USA, Inc. - Application for Certificate of Public Convenience and Necessity to Offer Local Exchange Telecommunications Service as a Facilities based Competitive Local Exchange Carrier
+  - C; opened 2022-01-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/142843
+- **PUR-2022-00009**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & BARC Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & BARC Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-01-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/142845
+- **PUR-2022-00011**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of an amendment to its conservation and ratemaking efficiency plan
+  - C; opened 2022-01-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/142847
+- **PUR-2022-00012**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Aviator 230 kV Line Loop and Aviator Substation
+  - C; opened 2022-02-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142852
+- **PUR-2022-00014**, Appalachian Power Company: Appalachian Power Company - For approval of T- RAC
+  - C; opened 2022-04-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/142862
+- **PUR-2022-00018**, Virginia Natural Gas, Inc. and The Southern Company: Virginia Natural Gas, Inc. and The Southern Company - For approval to enter into a tax allocation agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2022-02-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/142916
+- **PUR-2022-00020**, Appalachian Power Company: Appalachian Power Company - For Approval of a Broadband Rate Adjustment Clause
+  - C; opened 2022-06-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/142921
+- **PUR-2022-00021**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Application to Revise its Fuel Factor
+  - P; opened 2022-02-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/142926
+- **PUR-2022-00023**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Community Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Community Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-02-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/142933
+- **PUR-2022-00024**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-02-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/142935
+- **PUR-2022-00025**, Virginia Electric and Power Company and Sol Madison Solar, LLC: Virginia Electric and Power Company and Sol Madison Solar, LLC - Application for approval to enter into an affiliate agreement Pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2022-02-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/142937
+- **PUR-2022-00027**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Nimbus 230 kV Line Loop and Nimbus Substation and 230 kV Farmwell-Nimbus Transmission Line
+  - C; opened 2022-02-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/142939
+- **PUR-2022-00034**, NOVA FIBER, LLC: Nova Fiber, LLC, For certificates of public convenience and necessity to provide local exchange and interexchange telecommunications services in the Commonwealth of Virginia
+  - C; opened 2022-03-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/142946
+- **PUR-2022-00035**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of its 2022 annual update to Rate Schedule PT-1
+  - C; opened 2022-03-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142948
+- **PUR-2022-00037**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - For approval of Utility Financing
+  - P; opened 2022-03-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142950
+- **PUR-2022-00038**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Verified Application for an Order Authorizing an Amendment to a Money Pool Agreement with an Affiliate
+  - C; opened 2022-03-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/142951
+- **PUR-2022-00041**, Virginia Electric and Power Co d/b/a Dominion Energy Virginia and Rappahannock Electric Cooperative: Virginia Electric and Power Co d/b/a Dominion Energy Virginia and Rappahannock Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-03-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/142960
+- **PUR-2022-00042**, Shenandoah Valley Electric Cooperative & Virginia Electric and Power Company d/b/a Dominion Energy Virginia: Shenandoah Valley Electric Cooperative & Virginia Electric and Power Company d/b/a Dominion Energy Virginia - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-03-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/142965
+- **PUR-2022-00046**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-03-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/142980
+- **PUR-2022-00047**, Atmos Energy Corporation: Atmos Energy Corporation - Application for Approval of a SmartChoice Carbon Offset Rider
+  - C; opened 2022-03-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/142984
+- **PUR-2022-00049**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - Petition for Declaratory Judgment
+  - C; opened 2022-04-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/142988
+  - Full-text search hits for: buchanan generation
+- **PUR-2022-00052**, Virginia Natural Gas: Virginia Natural Gas - For a general rate increase and authority to revise Terms and Conditions
+  - C; opened 2022-04-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/142993
+- **PUR-2022-00062**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of new broadband capacity projects pursuant to VA Code section 56-585.1:9 and for revision of rate adjustment clause: Rider RBB for the Rate Year Commencing Dec. 1, 2022
+  - C; opened 2022-05-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/143080
+- **PUR-2022-00063**, Firefly Energy LLC and Appalachian Power Company: Firefly Energy LLC and Appalachian Power Company - Application for Certificates of Public Convenience and Necessity for Solar Generating and Associated Facilities in Pittsylvania County, Virginia
+  - C; opened 2022-04-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/143109
+- **PUR-2022-00064**, Virginia Electric and Power Company: Virginia Electric and Power Company - To revise its fuel factor
+  - P; opened 2022-05-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/143112
+- **PUR-2022-00066**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - Application for Approval to Implement SAVE Rates for Each Customer Class for Year 4 of its SAVE Plan
+  - C; opened 2022-05-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/143114
+- **PUR-2022-00067**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Annual Informational Filing
+  - C; opened 2022-05-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/143115
+- **PUR-2022-00068**, Virginia Electric and Power Company, Dominion Privatization Holdings, Inc. and Dominion Privatization Virginia, LLC: Virginia Electric and Power Company, Dominion Privatization Holdings, Inc. and Dominion Privatization Virginia, LLC - For approval to enter into affiliate agreements and for authority to transfer utility assets
+  - C; opened 2022-05-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/143119
+- **PUR-2022-00070**, Virginia Electric and Power Company: Virginia Electric and Power Company - For authority to suspend a rate adjustment clause, designated Rider RGGI, under VA Code section 56-585.1 A 5 e, and for alternate recovery mechanism of certain compliance costs
+  - C; opened 2022-05-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/143124
+  - Full-text search hits for: commonwealth chesapeake
+- **PUR-2022-00071**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - 2021 AIF
+  - C; opened 2022-05-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/143128
+- **PUR-2022-00072**, Rappahannock Electric Company: Rappahannock Electric Company - Application for Approval of RESP V50 Loan Package
+  - C; opened 2022-05-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/143129
+- **PUR-2022-00075**, Virginia Electric and Power Company: Virginia Electric and Power Company - For an exception to the PJM GATS Business Rules for the Scott Solar Facility and BESS-3
+  - C; opened 2022-05-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/143135
+- **PUR-2022-00081**, Rappahannock Electric Cooperative: Rappahannock Electric Cooperative - For extension of the Peak Time Rebate Pilot Program
+  - C; opened 2022-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/143149
+- **PUR-2022-00085**, Atmos Energy Corporation: Atmos Energy Corporation - For approval of a 2022 SAVE Rider Projected Factor and True-Up Factor
+  - C; opened 2022-06-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/143160
+- **PUR-2022-00089**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of a rate adjustment clause: Rider U, new underground distribution facilities, for the Rate Year Commencing April 1, 2023
+  - C; opened 2022-06-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/143172
+- **PUR-2022-00092**, Atlantic Broadband Enterprises, LLC: Atlantic Broadband Enterprises, LLC - Application for Cancellation & Reissuance of Cert of p-c-n to provide Competitive Local Exchange & Interexchange Telecommunication Services to Reflect Company Name Change to Cogeco US Enterprise, LLC d/b/a Breezeline
+  - C; opened 2022-06-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/143178
+- **PUR-2022-00096**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-06-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/143257
+- **PUR-2022-00100**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Central Virginia Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Central Virginia Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-06-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/143264
+- **PUR-2022-00101**, Virginia Electric and Power Company: Virginia Electric and Power Company - Application for an update of the 100 percent renewable energy tariff, designated Rider TRG, pursuant to VA Code section 56-577 A 5 and 56-234
+  - C; opened 2022-07-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/143267
+- **PUR-2022-00102**, Virginia Electric and Power Company & Old Dominion Electric Cooperative: Virginia Electric and Power Company & Old Dominion Electric Cooperative - Joint Petition for Authority to Transfer Utility Assets Pursuant at to the Utility Transfers Act, Va. Code sec. 56-88 et seq.
+  - C; opened 2022-06-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/143268
+- **PUR-2022-00105**, Virginia Electric and Power Company and Dominion Energy, Inc., and Dominion Energy Services, Inc.: Virginia Electric and Power Company and Dominion Energy, Inc., and Dominion Energy Services, Inc. - For approval to enter into a Bill of Sale Agreement
+  - C; opened 2022-07-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/143272
+- **PUR-2022-00106**, Fiber BidCo LLC, FiberLight of Virginia, LLC, Thermo Acquisitions, Inc. and FiberLight, LLC: Fiber BidCo LLC, FiberLight of Virginia, LLC, Thermo Acquisitions, Inc. and FiberLight, LLC - Joint Petition for approval of the transfer of control of FiberLight of Virginia, LLC
+  - C; opened 2022-07-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/143273
+- **PUR-2022-00108**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Central Virginia Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Central Virginia Electric Cooperative - For revision of service Territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-07-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/143275
+- **PUR-2022-00115**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of 2022 SAVE Rider Update
+  - C; opened 2022-08-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/143289
+- **PUR-2022-00116**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For limited waiver of tariff provisions and for expedited consideration
+  - C; opened 2022-07-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/143292
+- **PUR-2022-00119**, Comcast Business Communications of Virginia, LLC: Comcast Business Communications of Virginia, LLC - Application for approval to relinquish its certificate of public convenience & necessity to provide local exchange telecommunications services
+  - C; opened 2022-07-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/143307
+- **PUR-2022-00123**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Line #183 Partial Rebuild Project
+  - C; opened 2022-08-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/143313
+- **PUR-2022-00124**, Virginia Electric and Power Company d/b/a Dominion Energy: Virginia Electric and Power Company d/b/a Dominion Energy - For approval of its 2022 RPS Development Plan under 56-585.5 D 4 of the Code of Virginia and related requests
+  - C; opened 2022-08-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/143314
+- **PUR-2022-00125**, Roanoke Gas Company: Roanoke Gas Company - Application for approval of a certificate of public convenience and necessity to construct, own, and operate a digester gas conditioning system and for a rate adjustment clause designated Rider RNG and related tariff provisions
+  - C; opened 2022-08-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/143315
+- **PUR-2022-00126**, Columbia Gas of Virginia, Inc.: Columbia Gas of Virginia, Inc. - For approval implement a 2023 SAVE Plan Rider in accordance with Section 20 of its General Terms and Conditions
+  - C; opened 2022-08-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/143316
+- **PUR-2022-00130**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Authority to Amend a Credit Facility
+  - P; opened 2022-08-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/143357
+- **PUR-2022-00137**, Virginia Electric and Power Company and Dominion Energy South Carolina, Inc.: Virginia Electric and Power Company and Dominion Energy South Carolina, Inc. - Application for Approval to Enter into an Inventory Purchase and Sale Agreement under Chapter 4, Title 56 of the Code of Virginia.
+  - C; opened 2022-08-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/143385
+- **PUR-2022-00139**, Appalachian Power Company: Appalachian Power Company - For Fuel Factor
+  - A; opened 2022-09-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/143388
+- **PUR-2022-00142**, Appalachian Power Company and American Electric Power Service Corporation: Appalachian Power Company and American Electric Power Service Corporation - Application for approval of an affiliate transaction pursuant to Chapter 4 of Title 56 of the Code of Virginia.
+  - C; opened 2022-08-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/143408
+- **PUR-2022-00145**, Virginia Electric and Power Company and Dominion Voltage, Inc.: Virginia Electric and Power Company and Dominion Voltage, Inc. - For approval to enter into a Software License and Services Agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2022-09-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/143436
+- **PUR-2022-00149**, Community Electric Cooperative: Community Electric Cooperative - Application for Authority to Guaranty Long-Term indebtedness of an Affiliate Entity Pursuant to the Provisions of Chapter 3 and Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2022-09-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/143444
+- **PUR-2022-00154**, Keydet Solar Center, LLC: Keydet Solar Center, LLC - Application for certificates of PCN for a solar generating facility totaling up to 145 MWac and associated interconnection facilities to be located in Charles City County, Virginia
+  - C; opened 2022-09-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/143474
+- **PUR-2022-00155**, Virginia Electric and Power Company and Dominion Energy Services, Inc.: Virginia Electric and Power Company and Dominion Energy Services, Inc. - For approval of a revised support services agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2022-09-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/143475
+- **PUR-2022-00156**, Virginia Electric and Power Company: Virginia Electric and Power Company - Dominion Energy Nuclear Connecticut, Inc., Dominion Products and Services, Inc. and Dominion Energy Technical Solutions, Inc. - For approval of a revised affiliate support services agreements and future exemptions
+  - C; opened 2022-09-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/143476
+- **PUR-2022-00158**, Washington Gas Light Company: Washington Gas Light Company - Application for authority to borrow funds on a short-term basis from its affiliate WGL Holdings, Inc.
+  - C; opened 2022-09-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/143483
+- **PUR-2022-00159**, Virginia Electric and Power Company and Dominion Energy Services, Inc.: Virginia Electric and Power Company and Dominion Energy Services, Inc. - For approval to enter into a Bill of Sale Agreement pursuant to Chapter 4, Title 56 of the Code of Virginia
+  - C; opened 2022-09-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/143488
+- **PUR-2022-00160**, Rappahannock Electric Cooperative: Rappahannock Electric Cooperative - For streamlined General Rate Proceeding
+  - C; opened 2022-09-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/143489
+- **PUR-2022-00161**, Washington Gas Light Company: Washington Gas Light Company - Application for approval of the SAVE Rider of Calendar Year 2023
+  - C; opened 2022-09-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/143490
+- **PUR-2022-00163**, Appalachian Power Company: Appalachian Power Company - Reusens-Roanoke 138-kV Rebuild (PJM No. s-2469)
+  - C; opened 2022-11-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/143496
+- **PUR-2022-00164**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of adjustment clause: Rider US-2, Scott, Whitehouse, and Woodland Solar Power Stations, for the rate years Commencing Sept. 1, 2023 to Sept. 1, 2024
+  - C; opened 2022-10-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/143497
+- **PUR-2022-00165**, Virginia Electric and Power Company d/b/a Dominion Energy & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lies under the Utility Facilities Act
+  - C; opened 2022-09-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/143498
+- **PUR-2022-00166**, Appalachian Power Company: Appalachian Power Company - Filing for consideration of the appropriate framework for cost recovery, the allocation of costs net of benefits pursuant to Code sec. 56-585.5 F and class and jurisdictional cost allocation
+  - C; opened 2022-09-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/143500
+- **PUR-2022-00167**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities:500-230 kV Unity Switching Station,230 kV Tunstall-Unity Lines #2259, #2262,230-36.5 kV Tunstall, Evans Creek, Raines Substations and 230 kV, et al.
+  - C; opened 2022-10-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/143507
+- **PUR-2022-00168**, Prince George Electric Cooperative and PGEC Enterprises, LLC: Prince George Electric Cooperative and PGEC Enterprises, LLC - For approval of an affiliate arrangement
+  - C; opened 2022-10-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/143508
+- **PUR-2022-00169**, EarthGrid PBC Corporation: EarthGrid PBC Corporation - Application for Certificates of Public Convenience and Necessity to Provide Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2022-10-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/143511
+- **PUR-2022-00170**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Verified Application for Approval of 2023 Services Agreement and Cost Allocation Manual.
+  - C; opened 2022-10-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/143578
+- **PUR-2022-00173**, Washington Gas Light Company: Washington Gas Light Company - Application for Authority to Receive Cash Capital Contributions from an Affiliate Pursuant to secs. 56-76, et al., seq. of the Code of Virginia
+  - C; opened 2022-10-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/143585
+- **PUR-2022-00174**, Virginia Natural Gas, Inc. and AGL Services Company: Virginia Natural Gas, Inc. and AGL Services Company - Notification of Virginia Natural Gas, Inc. to the Commission of intent to engage Georgia Power Company to assist AGL Services Company in the provision of certain administrative, management, et al.
+  - C; opened 2022-10-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/143592
+- **PUR-2022-00175**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Butler Farm to Clover 230 kV Line, Butler Farm to Finneywood 230 kV Line
+  - C; opened 2022-10-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/143624
+- **PUR-2022-00177**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - Petition for a Temporary Waiver of Tariff Provisions (WNA) and Request for Expedited Consideration.
+  - C; opened 2022-10-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/143626
+- **PUR-2022-00179**, Chester Solar Technology Park, LLC: Chester Solar Technology Park, LLC - For certificates of PCN for solar generating facility and associated interconnection facilities
+  - P; opened 2026-03-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/143629
+  - Full-text search hits for: wolf hills
+- **PUR-2022-00181**, Virginia Electric and Power Company & Solar Affiliates: Virginia Electric and Power Company & Solar Affiliates - Application for approval to enter into an Inventory Purchase & Sale Agreement pursuant to Title 56, Chapter 4 of the Code of Virginia
+  - C; opened 2022-10-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/143631
+- **PUR-2022-00183**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 500-230 kV Wishing Star Substation, 500 kV and 230 kV Mars-Wishing Star Lines, 500-230 KV Mars Substation and Mars 230 kV loop
+  - C; opened 2022-11-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/143634
+- **PUR-2022-00186**, Columbia Gas of Virginia, Inc.: Columbia Gas of Virginia, Inc. - Application for authority to issue long-term debt and to participate in an intrasystem Money Pool arrangement with an affiliate
+  - P; opened 2022-10-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/143647
+- **PUR-2022-00187**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause: Rider OSW, Coastal Virginia Offshore Wind Commercial Project, for the Rate Year commencing September 1, 2023.
+  - C; opened 2022-11-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/143648
+- **PUR-2022-00188**, Virginia Electric and Power Company and Dominion Energy, Inc.: Virginia Electric and Power Company and Dominion Energy, Inc. - Application for approval of authority to modify and continue an Inter-Company Credit Agreement under Chapters 3 and 4, Title 56 of the Code of Virginia
+  - P; opened 2022-11-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/143649
+- **PUR-2022-00189**, Virginia Electric and Power Company and Virginia Power Services, LLC: Virginia Electric and Power Company and Virginia Power Services, LLC - Application for approval of an amendment to revised affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2022-11-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/143650
+- **PUR-2022-00194**, Virginia Electric and Power Company d/b/a Dominion Energy and Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy and Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines
+  - C; opened 2022-11-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/143673
+- **PUR-2022-00197**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 23- kV Altair Loop and Altair Switching Station
+  - C; opened 2022-11-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/143682
+- **PUR-2022-00198**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Cirrus - Keyser 230 kV Loop and Related Projects
+  - C; opened 2022-11-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/143685
+- **PUR-2022-00201**, Fusion Communications, LLC: Fusion Communications, LLC - Application to Cancel Certificate of Public Convenience and Necessity.
+  - C; opened 2022-11-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/143694
+- **PUR-2022-00203**, MASSANUTTEN PUBLIC SERVICE CO: Massanutten CII, Corix Infrastructure (US) Inc. ("Corix US"), IIF Subway Investment LP ("IIF Subway"), SW Merger Acquisition Corp. ("SWMAC"), and Southwest Water Company ("Southwest") - For approval of the proposed transfer of Massanutten
+  - C; opened 2022-11-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/143698
+- **PUR-2022-00204**, COLCHESTER UTILITIES, INC.: Colchester Utilities, Inc., Corix Infrastructure, Inc., Corix Infrastructure (US) Inc., IIF Subway Investment LP, SW Merger Acquisition Corp., and Southwest Water Company - For approval of change in control
+  - C; opened 2022-12-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/143699
+- **PUR-2022-00208**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause, Rider RPS, under VA Code section 56-585.1 A 5 D for rate year commencing September 1, 2023
+  - C; opened 2022-12-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/143704
+- **PUR-2022-00209**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2022-12-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/143705
+- **PUR-2022-00210**, Virginia Electric and Power Company: Virginia Electric and Power Company - for approval of its 2022 DSM Update pursuant to VA Code section 56-585.1 A 5
+  - C; opened 2022-12-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/143710
+- **PUR-2022-00212**, Appalachian Power Company: Appalachian Power Company - Application for approval to modify Rider WWS and Rider REC
+  - C; opened 2022-12-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/143717
+- **PUR-2022-00213**, Virginia Electric and Power Company and Dominion Privatization Virginia, LLC: Virginia Electric and Power Company and Dominion Privatization Virginia, LLC - For approval to enter into a Inventory Purchase and Sale Agreement under Chapter 4, Title 56 of the Code of Virginia
+  - C; opened 2022-12-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/143775
+- **PUR-2022-00219**, Appalachian Power Company & AEP West Virginia Transmission Company, Inc.: Appalachian Power Company & AEP West Virginia Transmission Company, Inc. - Application for approval of an affiliate transaction pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2022-12-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/143788
+- **PUR-2022-00220**, Brightspeed Broadband, LLC: Brightspeed Broadband, LLC - Application for amended and reissued certificates of public convenience and necessity to reflect company name change
+  - C; opened 2022-12-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/143789
+- **PUR-2023-00001**, Appalachian Power Company: Appalachian Power Company - Application for approval of 2023 RPS Plan and related requests
+  - C; opened 2023-03-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/143795
+- **PUR-2023-00002**, Appalachian Power Company: Appalachian Power Company - For triennial rate review
+  - C; opened 2023-02-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/143796
+- **PUR-2023-00003**, Rocky Ford Solar Energy LLC: Rocky Ford Solar Energy LLC - For CPCN for a solar generating facility and associated interconnection facilities
+  - C; opened 2023-01-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/143797
+- **PUR-2023-00012**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-02-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/143828
+- **PUR-2023-00015**, Columbia Gas of Virginia, Inc.,: Columbia Gas of Virginia, Inc., - For Reauthorization of Gas Supply and Other Supply Related Agreements with Affiliates
+  - C; opened 2023-02-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/143831
+- **PUR-2023-00020**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Application to Revise Fuel Factor
+  - P; opened 2023-02-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/143907
+- **PUR-2023-00021**, Virginia Electric and Power Company d/b/a Dominion Energy and Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy and Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-02-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/143909
+- **PUR-2023-00023**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Lines #2019 and #2007 Rebuild Project
+  - C; opened 2023-02-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/143913
+- **PUR-2023-00024**, Appalachian Power Company: Appalachian Power Company - Stuart Area Transmission Improvements Project
+  - C; opened 2023-07-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/143918
+- **PUR-2023-00025**, Rappahannock Electric Cooperative & Rappahannock Electric Communications, Inc.: Rappahannock Electric Cooperative & Rappahannock Electric Communications, Inc. - Application for approval of an affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2023-02-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/143919
+- **PUR-2023-00027**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of it 2023 annual update to Rate Schedule PT-1
+  - C; opened 2023-03-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/143924
+- **PUR-2023-00028**, Appalachian Power Company: Appalachian Power Company - Petition for approval of middle-mile broadband capacity projects pursuant to sec. 56-585.1:9 of the Code of Virginia
+  - C; opened 2023-03-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/143926
+- **PUR-2023-00029**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Possum Point 2nd Transformer and New 230 kV Tie Line #2216
+  - C; opened 2023-03-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/143928
+  - Leads named: Possum Point
+- **PUR-2023-00030**, Appalachian Power Company: Appalachian Power Company - For approval of an affiliate agreement
+  - C; opened 2023-03-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/143933
+- **PUR-2023-00032**, Virginia Natural Gas Inc.: Virginia Natural Gas Inc. - For AIF for 2022
+  - C; opened 2023-03-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/143935
+- **PUR-2023-00033**, Voxbeam Telecommunications, Inc.: Voxbeam Telecommunications, Inc. - Petition for Discontinuance of Certificate of Public Convenience and Necessity
+  - C; opened 2023-03-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/143936
+- **PUR-2023-00034**, Virginia Natural Gas, Inc. and the Southern Company: Virginia Natural Gas, Inc. and the Southern Company - For approval to enter into a tax allocation agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2023-03-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/143937
+- **PUR-2023-00036**, 1650 Cumberland Solar 1, LLC: 1650 Cumberland Solar 1, LLC - Application for a License as a Non-exempt Subscriber Organization in the Shared Solar Program
+  - P; opened 2023-03-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/143945
+- **PUR-2023-00039**, 1671 Cumberland Solar 1, LLC: 1671 Cumberland Solar 1, LLC - Application for a License as a Non-exempt Subscriber Organization in the Shared Solar Program
+  - P; opened 2023-03-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/143950
+- **PUR-2023-00048**, Virginia Electric and Power Company and Dominion Prioritization Holdings, Inc.: Virginia Electric and Power Company and Dominion Prioritization Holdings, Inc. - For approval to enter into a Services Agreement
+  - C; opened 2023-04-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/143974
+- **PUR-2023-00049**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Line #2011 230 kV Partial Rebuild Project
+  - C; opened 2023-04-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/143975
+- **PUR-2023-00051**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a plan for electric distribution grid transformation projects pursuant to VA Code section 56-585.1 A 6
+  - P; opened 2023-04-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/143978
+- **PUR-2023-00052**, Rappahannock Electric Cooperative: Rappahannock Electric Cooperative - For submission of the A/C switch program Triennial Report
+  - A; opened 2023-04-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/143979
+- **PUR-2023-00054**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company for Approval and Certification of Electric Transmission Facilities: Chesterfield-Hopewell Lines #211 and #228 Partial Rebuild Project
+  - C; opened 2023-04-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/143984
+- **PUR-2023-00055**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Verified Application for Authority to Engage in Affiliate Transaction
+  - C; opened 2023-04-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/143985
+- **PUR-2023-00059**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a disposition of utility assets pursuant to Chapter 5 of Title 56 of the Code of Virginia
+  - C; opened 2023-04-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/143991
+- **PUR-2023-00061**, Appalachian Power Company: Appalachian Power Company - For approval of 2023 T-RAC
+  - C; opened 2023-05-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/144063
+- **PUR-2023-00067**, Virginia Electric and Power Company: Virginia Electric and Power Company - To revise its fuel factor pursuant to VA Code section 56-249.6
+  - P; opened 2023-05-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/144079
+- **PUR-2023-00068**, Appalachian Natural Gas Distribution: Appalachian Natural Gas Distribution - Application for Approval to Implement SAVE Rates for Each Customer Class for Year 5 of its SAVE Plan
+  - C; opened 2023-04-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/144083
+- **PUR-2023-00069**, REGS GOV SM ELEC GEN: Ex Parte: In the matter of revising the Commission's Regulations Governing Interconnection of Small Electrical Generators
+  - P; opened 2023-05-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/144084
+- **PUR-2023-00070**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - Annual Informational Filing for the year ended 12/31/22
+  - C; opened 2023-04-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/144085
+- **PUR-2023-00072**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - 2022 Annual Informational Filing
+  - C; opened 2023-05-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/144087
+- **PUR-2023-00076**, Appalachian Power Company: Appalachian Power Company - Petition for approval to transfer utility assets pursuant to Chapter 5 of Title 56 of the Code of Virginia
+  - C; opened 2023-05-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/144092
+- **PUR-2023-00077**, Shenandoah Telephone Company & Shenandoah Cable Television, LLC: Shenandoah Telephone Company & Shenandoah Cable Television, LLC - for approval of an affiliate arrangement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2023-05-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/144096
+- **PUR-2023-00087**, Virginia Everywhere, LLC and APB VA Networks I, LLC: Virginia Everywhere, LLC and APB VA Networks I, LLC - Joint Petition For Authority for a Pro Forma Transfer of Control of All Points Northern Neck, LLC.
+  - C; opened 2023-05-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/144111
+  - Leads named: Northern Neck
+- **PUR-2023-00088**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 230 kV Finneywood-Jeffress Lines and Jeffress Switching Station
+  - C; opened 2023-05-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/144113
+- **PUR-2023-00090**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Authority to Issue $13.625 Billion in Debt and Preferred Securities Pursuant to Chapter 3 and Chapter 4 of Title 56 of the Code of Virginia of 1950, as amended
+  - P; opened 2023-05-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/144115
+- **PUR-2023-00091**, Atmos Energy Corporation: Atmos Energy Corporation - Application for approval of a 2023 SAVE Rider Projected Factor and True-Up Factor and to amend the SAVE Plan
+  - C; opened 2023-06-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/144116
+- **PUR-2023-00095**, Roanoke Gas Company: Roanoke Gas Company - Application for approval to implement an updated Rider RNG and file the annual report required by VA Code section 56-265 E and Enactment Clause 3
+  - C; opened 2023-06-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/144122
+- **PUR-2023-00096**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Application for Implementation of a Demand-Side Management Program and Cost-Recovery Adjustment Clause
+  - C; opened 2023-06-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/144126
+- **PUR-2023-00097**, Virginia Distributed Solar Alliance: Virginia Distributed Solar Alliance - Petition for Injunctive Relief against Virginia Electric and Power Company
+  - C; opened 2023-06-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/144127
+- **PUR-2023-00099**, Pittsylvania CSG LLC: Pittsylvania CSG LLC - Application for a License as a Non-exempt Subscriber Organization in the Shared Solar Program
+  - P; opened 2023-06-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/144134
+- **PUR-2023-00101**, Virginia Electric and Power Company: Virginia Electric and Power Company - For a 2023 biennial review of the rates, terms and conditions for the provision of generation, distribution and transmission services pursuant to VA Code section 56-585
+  - C; opened 2023-06-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/144136
+- **PUR-2023-00102**, Appalachian Power Company: Appalachian Power Company - For approval of a rate adjustment clause pursuant to Va. Code sections 56-585.1 A 6 and 56-585.1:9 B to recover costs associated with the Broadband Access Program
+  - C; opened 2023-08-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/144144
+- **PUR-2023-00105**, Virginia Electric and Power Company: Virginia Electric and Power Company - 2023 Percentage of Income Payment Program Update
+  - C; opened 2023-07-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/144188
+- **PUR-2023-00108**, Appalachian Power Company and Ohio Valley Electric Corp.: Appalachian Power Company and Ohio Valley Electric Corp. - Application for an affiliate transacttion
+  - C; opened 2023-06-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/144192
+- **PUR-2023-00110**, Virginia Electric and Power Co: Virginia Electric and Power Co - Approval and certification of electric transmission facilities: 230 kV Elmont-White Oak Line #2075, 230 kV Chickahominy-White Oak Line #2294, and White Oak Substation Expansion
+  - C; opened 2023-06-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/144199
+- **PUR-2023-00111**, Virginia Electric and Power Company d/b/a Dominion Energy Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-06-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/144200
+- **PUR-2023-00112**, Virginia Electric and Power Company: Virginia Electric and Power Company - For a financing order authorizing the issuance of deferred fuel cost bonds
+  - C; opened 2023-07-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/144207
+  - Full-text search hits for: chesterfield energy reliability center
+- **PUR-2023-00113**, A & N Electric Cooperative & A & N Innovative Solutions, Inc.: A & N Electric Cooperative & A & N Innovative Solutions, Inc. - Joint Application for approval of affiliate arrangements
+  - C; opened 2023-06-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/144210
+- **PUR-2023-00114**, Virginia Electric and Power Co and Dominion Energy, Inc.: Virginia Electric and Power Co and Dominion Energy, Inc. - For Approval of Authority to Issue Up to $3.25 Billion in Common Stock to Parent Under Chapters 3 and 4 of Title 56 of the Code of Virginia
+  - P; opened 2023-07-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/144211
+- **PUR-2023-00116**, Fiber Roads, LLC: Fiber Roads, LLC - Application for an Amended and Reissued Certificate of Public Convenience and Necessity to Reflect its Current Name
+  - C; opened 2023-07-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/144215
+- **PUR-2023-00119**, Columbia Gas of Virginia: Columbia Gas of Virginia - For authorization to amend and extend its SAVE Plan and approval of a SAVE Rider for calendar year 2024
+  - C; opened 2023-08-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/144218
+- **PUR-2023-00124**, Aqua Virginia, Inc. and Essential Utilities, Inc.: Aqua Virginia, Inc. and Essential Utilities, Inc. - For approval of an affiliate agreement
+  - C; opened 2023-07-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/144224
+- **PUR-2023-00126**, Sycamore Cross Solar, LLC: Sycamore Cross Solar, LLC - Application for Certificates of Public Convenience and Necessity for a solar generating facility totaling up to 240 MW in Isle of Wight and Surry Counties, Virginia
+  - C; opened 2023-07-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/144227
+  - Full-text search hits for: spruance
+- **PUR-2023-00129**, Virginia Electric and Power Company d/b/a Dominion Energy and BARC Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy and BARC Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-07-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/144313
+- **PUR-2023-00135**, GetGo Communications Virginia LLC d/b/a Citrix Communications Virginia: GetGo Communications Virginia LLC d/b/a Citrix Communications Virginia - Request to Surrender Certificate of Public Convenience and Necessity, and to Withdraw Tariffs
+  - C; opened 2023-07-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/144322
+- **PUR-2023-00137**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause, Rider US-3 Colonial Trail West and Spring Grove 1 Solar Facilities, for the rate year commencing June 1, 2023
+  - C; opened 2023-08-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/144324
+- **PUR-2023-00138**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause, Rider US-4, Sadler Solar Facility, for the rate year commencing June 1, 2024
+  - C; opened 2023-08-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/144325
+- **PUR-2023-00140**, Appalachian Power Company: Appalachian Power Company - For approval of transfer of assets under VA Code section 56-88
+  - C; opened 2023-07-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/144330
+- **PUR-2023-00141**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Line #235 230 kV Rebuild from Clover Substation to Structure #235/310
+  - C; opened 2023-08-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/144338
+- **PUR-2023-00142**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its 2023 RPS Development Plan under VA Code section 56-585.5 D 4
+  - C; opened 2023-08-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/144424
+- **PUR-2023-00147**, Virginia Electric and Power Company, Bellflower Holdings, LLC and Chicory Holdings, LLC: Virginia Electric and Power Company, Bellflower Holdings, LLC and Chicory Holdings, LLC - For approval to enter into Bills of Sale and Assignment Agreements pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2023-08-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/144431
+- **PUR-2023-00148**, Virginia Electric and Power Company and Dominion Energy Services, Inc.: Virginia Electric and Power Company and Dominion Energy Services, Inc. - For approval of a Revised Services Agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2023-08-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/144432
+- **PUR-2023-00156**, Appalachian Power Company: Appalachian Power Company - To decrease its fuel factor pursuant to Va Code section 56-249.6
+  - P; opened 2023-09-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/144442
+- **PUR-2023-00158**, Virginia-American Water Company and American Water Works Company, Inc.: Virginia-American Water Company and American Water Works Company, Inc. - Application for Authority to receive capital contributions from an affiliate pursuant to Va. Code section 56-76 et seq.
+  - C; opened 2023-08-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/144451
+- **PUR-2023-00160**, Cavalier Solar A, LLC and Cavalier Solar A2, LLC: Cavalier Solar A, LLC and Cavalier Solar A2, LLC - Appl. to amend certificates of p-c-n previously granted to Cavalier Solar A, LLC for solar generating facilities totaling up to 240 megawatts in Surry County and Isle of Wight County, Virginia
+  - C; opened 2023-09-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/144461
+- **PUR-2023-00162**, Virginia Electric and Power Company: Virginia Electric and Power Company - To participate in a pilot program for electric power storage batteries and for certification of a proposed battery energy storage system
+  - P; opened 2023-09-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/144466
+- **PUR-2023-00165**, Piedmont Broadband Corporation: Piedmont Broadband Corporation - Application for Certificates of Public Convenience and Necessity to Provide Competitive Local Exchange and Interexchange Service in the Commonwealth of Virginia
+  - C; opened 2023-09-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/144475
+- **PUR-2023-00167**, Washington Gas Light Company: Washington Gas Light Company - Application for Approval of the SAVE Rider for Calendar Year 2024
+  - C; opened 2023-09-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/144482
+- **PUR-2023-00168**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Carson-Locks 230 kV Line #249 Partial Rebuild Project
+  - C; opened 2023-09-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/144483
+- **PUR-2023-00170**, Boldyn Networks US LLC: Boldyn Networks US LLC - Application for an Amended and Reissued Certificate of Public Convenience and Necessity to Reflect its Current Name
+  - C; opened 2023-09-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/144486
+- **PUR-2023-00172**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of a rate adjustment clause: Rider U, new underground distribution facilities,for the Rate Year Commencing August 1, 2024
+  - C; opened 2023-10-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/144489
+- **PUR-2023-00174**, Northern Virginia Electric Cooperative: Northern Virginia Electric Cooperative - Application for Authority to Provide Parent Loan Guarantee to Affiliates Pursuant to Virginia Code Title 56, Chapters 3 and 4
+  - C; opened 2023-09-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/144491
+- **PUR-2023-00175**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Northern Neck Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Northern Neck Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-09-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/144492
+  - Leads named: Northern Neck
+- **PUR-2023-00176**, Virginia Electric and Power Company and Dominion Energy Technical Solutions, Inc.: Virginia Electric and Power Company and Dominion Energy Technical Solutions, Inc. - For approval of a Revised Affiliate Services Agreement and future exemptions from the filing and prior approval requirements
+  - C; opened 2023-10-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/144493
+- **PUR-2023-00180**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of its 2023 SAVE Rider update
+  - C; opened 2023-10-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/144497
+- **PUR-2023-00184**, Virginia Electric and Power Co: Virginia Electric and Power Co - For approval of new broadband capacity projects pursuant to Va Code section 56-585.1:9 and for revision of rate adjustment clause: Rider RBB for the Rate Year Commencing May 1, 2024
+  - C; opened 2023-10-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/144509
+- **PUR-2023-00190**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-10-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/144524
+- **PUR-2023-00192**, Sprague Operating Resources LLC: Sprague Operating Resources LLC - Application to amend its licensure as a Competitive Service Provider for natural gas
+  - C; opened 2023-10-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/144526
+- **PUR-2023-00193**, Central Virginia Electric Cooperative and Central Virginia Services, Inc.: Central Virginia Electric Cooperative and Central Virginia Services, Inc. - Motion for interim authority to continue operating under approved affiliate agreements and for expedited consideration
+  - C; opened 2023-10-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/144533
+- **PUR-2023-00195**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause; Rider OSW, Coastal Virginia Offshore Wind Commercial Project, for the Rate Year commencing September 1, 2024
+  - C; opened 2023-11-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/144643
+- **PUR-2023-00197**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-11-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/144648
+- **PUR-2023-00199**, Priority Power Management, LLC: Priority Power Management, LLC - Application for Electricity and Natural Gas Aggregator (Broker) License
+  - P; opened 2023-11-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/144653
+- **PUR-2023-00203**, Virginia Electric and Power Company: Virginia Electric and Power Company - Application for Approval and Certification of Electric Transmission Facilities: Suffolk - Structure #246/94 230 kV Line #246 Virginia Rebuild Project
+  - C; opened 2023-11-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/144657
+- **PUR-2023-00205**, Virginia Natural Gas, Inc. and Southern Company Gas, AGL Services Company and Southern Company Gas Capital Corporation: Virginia Natural Gas, Inc. and Southern Company Gas, AGL Services Company and Southern Company Gas Capital Corporation - For Authority to Issue Short-Term Debt, Long-Term Debt and Common Stock to an Affiliate under Chapters 3 and 4, Title 56
+  - C; opened 2023-11-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/144662
+- **PUR-2023-00206**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 230 kV Germanna Lines and Germanna Substation
+  - C; opened 2023-11-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/144663
+- **PUR-2023-00212**, Appalachian Power Company: Appalachian Power Company - For prudency review with respect to purchase by Appalachian of the energy, capacity & environmental attributes from solar facilities owned by others than Appalachian
+  - C; opened 2023-11-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/144681
+- **PUR-2023-00215**, Ecom-Energy of California, Inc.: Ecom-Energy of California, Inc. - Application for a License to Conduct Business as a Competitive Service Provider (Natural Gas)
+  - C; opened 2023-11-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/144735
+- **PUR-2023-00216**, Virginia Electric and Power Company and Align Magnolia, LLC: Virginia Electric and Power Company and Align Magnolia, LLC - For approval to enter into Amended Renewable Energy Certificate Purchase and Sale Agreement No. 1
+  - C; opened 2023-11-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/144736
+- **PUR-2023-00217**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its 2023 DSM Update VA Code section 56-585.1 A 5
+  - C; opened 2023-12-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/144737
+- **PUR-2023-00219**, Appalachian Natural Gas Company, et al.: Appalachian Natural Gas Company, et al. - Joint Petition for Approval of Change of Control Under Chapter 5 of Title 56 of the Code of Virginia
+  - C; opened 2023-12-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/144741
+- **PUR-2023-00220**, Washington Gas Light Company: Washington Gas Light Company - Application for approval of a biogas supply investment plan and for a rate adjustment clause designated RNG Rider and related tariff provision pursuant to Chapters 10.1 and 30 of Title 56 of the Code of Virginia
+  - C; opened 2023-12-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/144743
+- **PUR-2023-00221**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of a rate adjustment clause, designated Rider RPS, under VA Code section 56-585.1 A 5 d for the Rate Year commencing Sept 1, 2024
+  - C; opened 2023-12-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/144744
+- **PUR-2023-00223**, APB Partners Henrico, LLC: APB Partners Henrico, LLC - Application for a Certificate of Public Convenience and Necessity to Provide Local Exchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2023-12-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/144746
+- **PUR-2023-00225**, Kentucky Utility Company d/b/a/ Old Dominion Power Company: Kentucky Utility Company d/b/a/ Old Dominion Power Company - Application for an Order Authorizing the Issuance of Indebtedness
+  - P; opened 2023-12-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/144828
+- **PUR-2023-00226**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Northern Neck Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Northern Neck Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-12-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/144829
+  - Leads named: Northern Neck
+- **PUR-2023-00227**, VIRGINIA ELECTRIC AND POWER: In the matter of establishing energy efficiency savings targets for Virginia Electric and Power Company pursuant to VA Code sections 56-596.2 B 3, et al.
+  - C; opened 2024-01-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/144830
+- **PUR-2023-00228**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Application for Authority to Engage in Affiliate Transactions
+  - C; opened 2023-12-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/144831
+- **PUR-2023-00230**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2023-12-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/144833
+- **PUR-2023-00231**, VA Fiber 1 PropCo, LLC: VA Fiber 1 PropCo, LLC - Application for Certificates of Public Convenience and Necessity to Provide Facilities-Based and Resold Local Exchange and Interexchange Services in the Commonwealth of Virginia
+  - C; opened 2023-12-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/144838
+- **PUR-2024-00001**, Appalachian Power Company: Appalachian Power Company - For CPCN Glade-Whitetop Battery Energy Storage System as part of compliance with the Virginia Clean Economy Act (VCEA)
+  - C; opened 2024-01-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/144842
+  - Full-text search hits for: tallmadge
+- **PUR-2024-00004**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-01-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/144847
+- **PUR-2024-00008**, Appalachian Power Company: Appalachian Power Company - For approval of utility financing
+  - P; opened 2024-01-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/144852
+- **PUR-2024-00010**, Appalachian Power Company and Virginia Electric and Power Company: Appalachian Power Company and Virginia Electric and Power Company - For determination regarding the treatment of renewable energy customers' renewable energy certificates for purpose of each utility's RPS Program compliance
+  - U; opened 2024-01-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/144861
+- **PUR-2024-00019**, Gregory Francis Andrade: Gregory Francis Andrade - Formal Complaint against Virginia Electric and Power Co.
+  - C; opened 2024-01-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/144883
+- **PUR-2024-00020**, Appalachian Power Company: Appalachian Power Company - For filing of their 2024 Renewable Energy Portfolio Standard Program Plan (RPS Plan) and related requests under VA Code section 56-585.5 of the Code of Virginia
+  - C; opened 2024-04-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/144885
+- **PUR-2024-00021**, Virginia Electric and Power Co: Virginia Electric and Power Co - For approval and certification of electric transmission facilities: Daves Store 230 kV Line Extension
+  - C; opened 2024-02-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/144886
+- **PUR-2024-00022**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval to amend its SAVE Plan and Rider as provided by VA Code section 56-603 et seq.
+  - C; opened 2024-02-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/144937
+- **PUR-2024-00024**, Appalachian Power Company: Appalachian Power Company - Biennial rate case
+  - C; opened 2024-02-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/144961
+- **PUR-2024-00026**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - To its Revise Fuel Factor
+  - A; opened 2024-02-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/144967
+- **PUR-2024-00031**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of its 2024 annual update to Rate Schedule PT-1
+  - C; opened 2024-03-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/144977
+- **PUR-2024-00032**, Virginia Electric & Power Company: Virginia Electric & Power Company - For approval & certification electric transmission facilities: 500-230 kV Aspen Substation, 500 kV Aspen-Goose Creek Line #5002, 500 kV & 230 kV Aspen-Golden Lines #5001, et al.
+  - C; opened 2024-03-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/144984
+- **PUR-2024-00033**, Unite Private Networks, LLC: Unite Private Networks, LLC - For an Amended and Reissued Certificate of Public Convenience and Necessity to Reflect its Trade Name
+  - C; opened 2024-03-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/144985
+- **PUR-2024-00034**, Augusta Solar LLC: Augusta Solar LLC - For CPCN for a solar generating facility totaling up to 150 MWac in Augusta County, VA
+  - C; opened 2024-03-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/144987
+- **PUR-2024-00035**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Fredericksburg-Aquia Harbour Lines #29, #2104, and #2157 Partial Rebuild
+  - C; opened 2024-03-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/144988
+- **PUR-2024-00036**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-03-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/144989
+- **PUR-2024-00037**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Northern Virginia Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Northern Virginia Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-03-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/144990
+- **PUR-2024-00039**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Authority to Amend a Credit Facility Under Chapters 3 and 4, Title 56 of the Code of Virginia, as amended
+  - P; opened 2024-03-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/145006
+- **PUR-2024-00040**, Virginia Electric and Power Company and Dominion Generation, Inc.: Virginia Electric and Power Company and Dominion Generation, Inc. - For approval of a Third Amended and Restated Parts Reimbursement Agreement pursuant to Chapter 4, Title 56 of the VA Code
+  - C; opened 2024-03-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/145007
+- **PUR-2024-00041**, Virginia Electric and Power Company and Dominion Generation, Inc.: Virginia Electric and Power Company and Dominion Generation, Inc. - For approval to reinstate and amend the Rotor Purchase and Sale Agreement
+  - C; opened 2024-03-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/145008
+- **PUR-2024-00042**, Gas South, LLC: Gas South, LLC - For license to do business as a Natural Gas Competitive Service Provider
+  - P; opened 2024-03-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/145010
+- **PUR-2024-00044**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of certification of electric transmission facilities: 230 kV Apollo-Twin Creeks Lines and Twin Creeks, Sycolin Creek, Starlight, Lunar, and Apollo Substations
+  - C; opened 2024-03-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/145031
+- **PUR-2024-00045**, Virginia Electric & Power Company and OSW Project LLC: Virginia Electric & Power Company and OSW Project LLC - For approval and authority to transfer utility assets, amend certificate, & assign certain permits, leases, contracts, and real estate interests, under Chapters 5 and 10.1 of Title 56 of Code of VA
+  - C; opened 2024-03-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145033
+- **PUR-2024-00047**, APPALACHIAN POWER COMPANY: In Re: Future net energy metering proceedings of Appalachian Power Company and Virginia Electric and Power Company pursuant to Code § 56-594
+  - C; opened 2024-05-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/145038
+- **PUR-2024-00048**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For general rate increase and for authority to revise the terms and conditions applicable to natural gas service
+  - C; opened 2024-03-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/145039
+- **PUR-2024-00050**, Virginia Electric and Power Company & Dominion Energy Generation, et al.: Virginia Electric and Power Company & Dominion Energy Generation, et al. - For approval of affiliate support services agreement
+  - C; opened 2024-04-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/145045
+- **PUR-2024-00052**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - For an Adjustment of Electric Base Rates
+  - C; opened 2024-05-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/145047
+- **PUR-2024-00053**, Virginia Electric and Power Company and OSW Project LLC: Virginia Electric and Power Company and OSW Project LLC - For approval and authority to enter into affiliate agreements and issue securities under Chapters 3 and 4 of Title 56 of the Code of Virginia
+  - P; opened 2024-04-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/145051
+- **PUR-2024-00058**, Vista Energy Marketing L.P.: Vista Energy Marketing L.P. - For License as a Natural Gas Competitive Service Provider
+  - P; opened 2024-04-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/145118
+- **PUR-2024-00060**, Appalachian Natural Gas Distribution Company and Cardinal Natural Gas Company: Appalachian Natural Gas Distribution Company and Cardinal Natural Gas Company - For Approval of Affiliate Agreements to Provide and Receive Corporate and Operational Services under Chapter 4, Title 56 of the Code of Virginia
+  - C; opened 2024-04-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/145130
+- **PUR-2024-00061**, Virginia Electric and Power Company and Dominion Energy South Carolina, Inc.: Virginia Electric and Power Company and Dominion Energy South Carolina, Inc. - For approval of a Revised Services Agreement
+  - C; opened 2024-04-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/145132
+- **PUR-2024-00064**, Virginia Electric and Power Company and Dominion Energy Nuclear Connecticut, Inc.: Virginia Electric and Power Company and Dominion Energy Nuclear Connecticut, Inc. - For approval of emergency siren equipment transfer under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2024-04-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/145136
+- **PUR-2024-00067**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - For Approval to Implement SAVE Rates for Each Customer Class for Year 6 of Its SAVE Plan
+  - C; opened 2024-04-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/145142
+- **PUR-2024-00069**, Shenandoah Telephone, Shentel Broadband Operations LLC, and Shenandoah Cable Television, LLC: Shenandoah Telephone, Shentel Broadband Operations LLC, and Shenandoah Cable Television, LLC - For approval of affiliate transactions
+  - C; opened 2024-04-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/145144
+- **PUR-2024-00073**, Virginia Electric and Power Company and Central Electric Distribution Design: Virginia Electric and Power Company and Central Electric Distribution Design - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-05-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/145156
+- **PUR-2024-00074**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Dooms-Harrisonburg 230 kV Lines #260 and #272 Rebuild Project
+  - C; opened 2024-05-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/145157
+- **PUR-2024-00075**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - Annual Informational Filing
+  - C; opened 2024-04-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/145162
+- **PUR-2024-00076**, Firefly Energy LLC: Firefly Energy LLC - For CPCN for Solar Generating and Associated Facilities in Pittsylvania County, Virginia
+  - C; opened 2024-04-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145163
+- **PUR-2024-00078**, Virginia Electric and Power Company: Virginia Electric and Power Company - To revise its Fuel Factor pursuant to VA Code section 56-249.6
+  - P; opened 2024-05-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/145165
+- **PUR-2024-00081**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a proposed update to the rates, terms, and conditions of a universal service fee to be paid by retail customers to fund the PIPP
+  - A; opened 2024-05-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/145169
+- **PUR-2024-00084**, Appalachian Power Company, et al.: Appalachian Power Company, et al. - For Approval of Affiliate Transactions pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2024-05-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/145177
+- **PUR-2024-00088**, Virginia Electric and Power Company: Virginia Electric and Power Company - For authority to reset its rate adjustment clause, designated Rider RGGI
+  - C; opened 2024-05-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/145185
+- **PUR-2024-00089**, Smart Communication Systems, LLC: Smart Communication Systems, LLC - For Certificates of Public Convenience and Necessity to Provide Competitive Local Exchange and Interexchange Service in the Commonwealth of Virginia
+  - C; opened 2024-05-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/145186
+- **PUR-2024-00091**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company, d/b/a Dominion Energy Virginia, Redbud Run Solar LLC, and Rappahannock Electric Cooperative, - For limited waiver to accommodate interconnection requirements
+  - C; opened 2024-05-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/145190
+- **PUR-2024-00092**, CPV County Line Solar, LLC: CPV County Line Solar, LLC - For Certificates of Public Convenience and Necessity for a solar generating facility totaling up to 150 MWac in Charlotte County, Virginia
+  - C; opened 2024-05-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/145192
+- **PUR-2024-00096**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval to amend CPCN for the Brunswick and Greensville County Power Stations to construct and operate an LNG Storage Facility pursuant to VA Code section 56-580 D
+  - C; opened 2024-06-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/145200
+- **PUR-2024-00098**, Roanoke Gas Company: Roanoke Gas Company - For approval to implement an update Rider RNG and file the annual report required by Virginia Code section 56-625 E and Enactment Clause 3
+  - C; opened 2024-06-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/145203
+- **PUR-2024-00099**, Virginia Electric and Power Company d/b/a Dominion Energy Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-06-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/145204
+- **PUR-2024-00103**, Columbia Gas of Virginia, Inc.: Columbia Gas of Virginia, Inc. - For approval to implement a 2025 SAVE Rider in accordance with Section 20 of its General Terms and Conditions
+  - C; opened 2024-08-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/145266
+- **PUR-2024-00105**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Fentress-Yadkin 500 kV Line #588 Rebuild and New 500 kV Fentress-Yadkin Line #5005
+  - C; opened 2024-06-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/145268
+- **PUR-2024-00114**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval to establish a voluntary, experimental companion tariff to support carbon-free and renewable energy generation, designated Schedule CFG
+  - A; opened 2024-08-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/145286
+- **PUR-2024-00117**, Virginia Natural Gas, Inc. & AGL Services Company: Virginia Natural Gas, Inc. & AGL Services Company - For approval of affiliate agreement
+  - C; opened 2024-07-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/145301
+- **PUR-2024-00119**, Virginia Electric and Power Company d/b/a Dominion Energy Northern Virginia Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Northern Virginia Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-06-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/145303
+- **PUR-2024-00123**, Virginia Electric and Power Company: Virginia Electric and Power Company - For an update of the 100 percent renewable energy tariff, designated Rider TRG
+  - C; opened 2024-07-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/145308
+- **PUR-2024-00127**, Central Virginia Electric Cooperative and Central Virginia Services, Inc.: Central Virginia Electric Cooperative and Central Virginia Services, Inc. - For approval of affiliate transactions and utility financing
+  - C; opened 2024-07-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/145314
+- **PUR-2024-00131**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities; 230 kV Rebuild, Reconductoring, and New Line Projects to Network Takeoff Substation
+  - C; opened 2024-07-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/145318
+- **PUR-2024-00132**, Rappahannock Electric Cooperative: Rappahannock Electric Cooperative - For approval of a Streamlined Rate Application
+  - C; opened 2024-08-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/145319
+- **PUR-2024-00135**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 230 kV Lines #210 and #243 Extension and 230-34.5 kV Edsall Substation
+  - C; opened 2024-07-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/145356
+- **PUR-2024-00139**, APPALACHIAN NATURAL GAS ET AL.: Appalachian Natural Gas Distribution Company, ANGD, LLC, Utility Pipeline Holding Company, LLC, and Utility Pipeline, Ltd. - For Expedited Consideration for approval of affiliate transactions and utility financing
+  - C; opened 2024-08-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/145419
+- **PUR-2024-00141**, BARC Electric Cooperative and BARConnects, LLC: BARC Electric Cooperative and BARConnects, LLC - For approval of affiliate transactions and utility financing
+  - C; opened 2024-08-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/145422
+- **PUR-2024-00142**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Aquia Harbour - Possum Point Lines #29, #252, #2083, and #568 Rebuild
+  - C; opened 2024-08-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/145424
+  - Leads named: Possum Point
+  - Full-text search hits for: spruance
+- **PUR-2024-00143**, Dominion Energy and Central Virginia Electric Cooperative: Dominion Energy and Central Virginia Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-08-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/145479
+- **PUR-2024-00146**, Washington Gas Light Company: Washington Gas Light Company - For Approval of the SAVE Rider for Calendar Year 2025
+  - C; opened 2024-08-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/145482
+- **PUR-2024-00147**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its 2024 RPS Development Plan under VA Code section 56-585.5 D 4 and related requests
+  - C; opened 2024-08-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/145489
+- **PUR-2024-00148**, Virginia Electric and Power Company and Blue Ocean Energy Marine, LLC: Virginia Electric and Power Company and Blue Ocean Energy Marine, LLC - For approval to amend an Affiliate Agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2024-08-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/145490
+- **PUR-2024-00149**, Appalachian Power Company, et al.: Appalachian Power Company, et al. - For approval of an affiliate transaction pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2024-08-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/145491
+- **PUR-2024-00150**, Virginia Distributed Solar Alliance: Virginia Distributed Solar Alliance - For injunctive relief against Virginia Electric and Power Company, for commencement of Staff investigation, and for expedited consideration
+  - C; opened 2024-08-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/145492
+- **PUR-2024-00153**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company, Dominion Energy Services, Inc., Virginia Power Services Energy Corp., Inc. & Dominion Energy Fuel Services, Inc. - For approval of revised affiliate fuel agreements pursuant to Chapter 4 of Title 56 of the Code of VA
+  - C; opened 2024-08-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/145500
+- **PUR-2024-00157**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval to establish a new experimental electric vehicle tariff designated as Schedule GS-3 EV Public Charging, pursuant to VA Code section 56-234 B
+  - C; opened 2024-08-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145508
+- **PUR-2024-00158**, Virginia Electric and Power Co: Virginia Electric and Power Co - For approval to establish rate schedule, designated Rate Schedule MBR, pursuant to VA Code section 56-234 A
+  - C; opened 2024-08-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145509
+- **PUR-2024-00159**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company: For approval and certification of electric transmission facilities: Partial Rebuildof Lines #256 and #2090/2355 and New230 kV Lines #2372 (Ladysmith - New Post)and #2378 (Lee's Hill - New Post)
+  - C; opened 2024-08-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145510
+- **PUR-2024-00161**, Appalachian Power Company: Appalachian Power Company - For approval to revise its net metering program pursuant to section 56-594 of the Code of Virginia
+  - C; opened 2024-09-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/145515
+  - Full-text search hits for: chesterfield energy reliability center
+- **PUR-2024-00163**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - SAVE Rider E and request for waiver to accept notice of intent
+  - C; opened 2024-09-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/145517
+- **PUR-2024-00165**, Virginia-American Water Company: Virginia-American Water Company - For Authority to Adjust its Service Territory Boundary and to Amend its Certificate of Public Convenience and Necessity Pursuant to the Utility Facilities Act, Va. Code sec. 56-265.3
+  - C; opened 2024-09-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/145519
+- **PUR-2024-00166**, Virginia Electric and Power Company & Central Virginia Electric Company: Virginia Electric and Power Company & Central Virginia Electric Company - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-09-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/145521
+- **PUR-2024-00169**, Appalachian Power Company: Appalachian Power Company - For approval of Abingdon 138-kV Substation Transmission Project
+  - C; opened 2024-10-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145530
+  - Full-text search hits for: wolf hills
+- **PUR-2024-00170**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 230 kV Centreport Loop and Centreport Substation
+  - C; opened 2024-09-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/145532
+- **PUR-2024-00178**, Virginia Electric and Power Company and Dominion Energy, Inc.: Virginia Electric and Power Company and Dominion Energy, Inc. - For approval of authority to modify and continue an Inter-Company Credit Agreement under Chapters 3 and 4, Title 56 of the Code of Virginia
+  - P; opened 2024-09-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/145543
+- **PUR-2024-00179**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Meadowville 230 kV Electric Transmission Project
+  - C; opened 2024-10-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/145544
+- **PUR-2024-00180**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of new broadband capacity projects pursuant to § 56-585.1:9 of the Code of Virginia and for revision of rate adjustment clause: Rider RBB for the Rate Year commencing May 1, 2025
+  - C; opened 2024-10-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/145546
+- **PUR-2024-00181**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: 230 kV Line #2090 Extension and Tributary Switching Station
+  - C; opened 2024-10-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/145555
+- **PUR-2024-00189**, Virginia Electric and Power Company and Virginia Power Services, LLC: Virginia Electric and Power Company and Virginia Power Services, LLC - For approval to extend an affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2024-10-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/145610
+- **PUR-2024-00190**, Rappahannock Electric Cooperative: Rappahannock Electric Cooperative - For Approval of FFB W8 Loan Package
+  - C; opened 2024-10-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/145611
+- **PUR-2024-00192**, Shenandoah Valley Electric Cooperative and Rappahannock Electric Cooperative: Shenandoah Valley Electric Cooperative and Rappahannock Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-10-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/145613
+- **PUR-2024-00193**, Virginia Electric and Power Company: Virginia Electric and Power Company - For authority to defer incremental electric generation capacity expenses, under Chapter 10 of Title 56 of the Code of Virginia
+  - C; opened 2024-10-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/145618
+- **PUR-2024-00194**, Virginia Electric and Power Company: Virginia Electric and Power Company - Application of Annual Qualifying Facility Monitoring Program Report.
+  - C; opened 2024-10-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/145620
+- **PUR-2024-00195**, Appalachian Power Company: Appalachian Power Company - Request to continue its current fuel factor
+  - A; opened 2024-10-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/145621
+- **PUR-2024-00199**, Concord Engineering Group, Inc.: Concord Engineering Group, Inc. - Application for a License to Conduct Business as a Competitive Service Provider Aggregator-Electric & Natural Gas
+  - P; opened 2024-10-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/145633
+- **PUR-2024-00204**, Columbia Gas of Virginia Inc.: Columbia Gas of Virginia Inc. - For Authority to issue long-term debt and to participate in an intrasystem Money Pool arrangement with an affiliate
+  - P; opened 2024-10-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/145641
+- **PUR-2024-00206**, Virginia Electric and Power Company & OSW Project LLC: Virginia Electric and Power Company & OSW Project LLC - For revision of rate adjustment clause: Rider OSW, Coastal Virginia Offshore Wind Commercial Project, for the Rate Year commencing September 1, 2025
+  - C; opened 2024-11-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/145643
+- **PUR-2024-00208**, Virginia-American Water Company and American Water Capital Corp.: Virginia-American Water Company and American Water Capital Corp. - Joint Request for continued participation in a Financial Services Agreement pursuant to the Affiliates Act, Va. Code section 56-76 et seq.
+  - C; opened 2024-11-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/145710
+- **PUR-2024-00211**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval of Revised Terms and Conditions Applicable to Interconnection Customers and Net Metering Customers
+  - C; opened 2024-11-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/145716
+- **PUR-2024-00215**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of a rate adjustment clause, designated Rider RPS, under VA Code section 56-585.1 A 5 d for Rate Year commencing September 1, 2025
+  - C; opened 2024-12-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/145732
+- **PUR-2024-00216**, Virginia-American Water Company and American Water Works Company, Inc.: Virginia-American Water Company and American Water Works Company, Inc. - For Authority to Receive Capital Contributions from an Affiliate Pursuant to Va. Code § 56-76 et seq.
+  - C; opened 2024-11-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/145733
+- **PUR-2024-00219**, Virginia Electric and Power Company and Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company and Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2024-12-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/145739
+- **PUR-2024-00220**, Ecom-Energy of California, Inc.: Ecom-Energy of California, Inc. - Application for a License to Conduct Business as an electric and natural gas aggregator
+  - P; opened 2024-12-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/145745
+- **PUR-2024-00221**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Carmel Church and Ruther Glen 230 kV Transmission Line Projects
+  - C; opened 2024-12-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/145749
+- **PUR-2024-00222**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its 2024 DSM Update pursuant to § 56-585.1 A 5 of the Code of Virginia
+  - C; opened 2024-12-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/145762
+  - Full-text search hits for: chesterfield energy reliability center
+- **PUR-2024-00223**, Ubiquity Virginia, LLC: Ubiquity Virginia, LLC - Application for a Certificate of Public Convenience and Necessity to Operate as a Facilities-Based and Resale Competitive Local and Interexchange Carrier of Telecommunications of Telecommunications Services with the CW of VA
+  - C; opened 2024-12-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/145815
+- **PUR-2024-00224**, Monarch Solar, LLC.: Monarch Solar, LLC. - Application for certificates of public convenience and necessity for a solar generating facility and associated interconnection facilities in Brunswick and Greensville Counties
+  - C; opened 2024-12-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/145816
+- **PUR-2024-00225**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric facilities: Line #2183 230 kV Evergreen Mills Loop
+  - C; opened 2024-12-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/145818
+- **PUR-2024-00229**, Usource, L.L.C.: Usource, L.L.C. - Competitive Service Provider License Application for Electricity Aggregator & Natural Gas Aggregator
+  - P; opened 2024-12-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/145822
+- **PUR-2024-00230**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-01-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/145823
+- **PUR-2025-00002**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For a declaratory judgment and injunctive relief
+  - C; opened 2025-01-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/145831
+- **PUR-2025-00006**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Authority to Establish a Credit Facility Under Chapters 3 & 4, Title 56 of the Code of Virginia as amended
+  - P; opened 2025-01-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/145839
+- **PUR-2025-00007**, Appalachian Power Company and AEP Credit, Inc.: Appalachian Power Company and AEP Credit, Inc. - For approval of an affiliate transaction pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-01-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/145840
+- **PUR-2025-00009**, Virginia-American Water Company and American Water Military Services, LLC: Virginia-American Water Company and American Water Military Services, LLC - For Approval of Affiliate Transactions and for Authority to Transfer Utility Assets Pursuant to Chapters 4 and 5 of Title 56 of the Code of Virginia
+  - C; opened 2025-01-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/145847
+- **PUR-2025-00014**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 230 kV Nebula-Raines Line #2399, 230 kV Nebula Switching Station, and 230 kV Cloud-Nebula Line Project
+  - C; opened 2025-01-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/145853
+- **PUR-2025-00015**, Virginia Natural Gas, Inc & Northern Illinois Gas Company: Virginia Natural Gas, Inc & Northern Illinois Gas Company - For approval of an affiliate transaction under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-01-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/145854
+- **PUR-2025-00018**, Stratus Networks CLEC, LLC: Stratus Networks CLEC, LLC - For a Certificate of Public Convenience and Necessity to Provide Local Exchange Telecommunications Service in the Commonwealth of Virginia
+  - P; opened 2025-09-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/145860
+- **PUR-2025-00019**, Appalachian Power Company and American Electric Power Service Corporation: Appalachian Power Company and American Electric Power Service Corporation - For approval of an affiliate transaction pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-01-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/145877
+- **PUR-2025-00020**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of an amendment to its conservation and ratemaking efficiency plan
+  - C; opened 2025-02-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/145878
+- **PUR-2025-00021**, Virginia Natural Gas Inc: Virginia Natural Gas Inc - For approval and certification of natural gas facilities: The Chesapeake Compressor Project
+  - C; opened 2025-03-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/145879
+- **PUR-2025-00022**, VIRGINIA ELECTRIC AND POWER CO: Commonwealth of Virginia, ex rel. State Corporation Commission In re: Virginia Electric and Power Company's Transportation Electrification Plan
+  - C; opened 2025-02-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/145880
+- **PUR-2025-00024**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Northern Neck Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Northern Neck Electric Cooperative - For revision of service territory boundary lines under the Utility Act
+  - C; opened 2025-02-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/145884
+  - Leads named: Northern Neck
+- **PUR-2025-00028**, Appalachian Power Company: Appalachian Power Company - For approval of future minimum bill, tariffs, and agreements to implement a shared solar program, pursuant to section 56-594.4 of the Code of Virginia
+  - C; opened 2025-02-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/145893
+- **PUR-2025-00029**, Infinity Power Partners, LLC: Infinity Power Partners, LLC - For licensure as a broker of natural gas in the state of Virginia
+  - C; opened 2025-02-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/145895
+- **PUR-2025-00030**, Virginia Electric & Power Co. & Dominion Energy Generation Marketing, Eastern Shore Solar, Summit Farms Solar, Scott: Virginia Electric & Power Co. & Dominion Energy Generation Marketing, Eastern Shore Solar, Summit Farms Solar, Scott - II Solar, Southhampton Solar, Wilkinson Solar, Greensville County Solar, et al. - For approval of amended affiliate agreement
+  - C; opened 2025-02-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/145898
+- **PUR-2025-00031**, EX PARTE: COMMONWEALTH OF VIRG: Ex Parte: Commonwealth of Virginia, ex rel. State Corporation Commission, Ex Parte: n the matter of future minimum bill proceedings for Virginia Electric and Power Company pursuant to Code § 56-594.3
+  - C; opened 2025-02-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/145899
+  - Full-text search hits for: chesterfield energy reliability center
+- **PUR-2025-00032**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Culpeper Technology Zone 230 kV Loop and Lines #2 and #1065 Conversion Project
+  - C; opened 2025-02-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/145902
+- **PUR-2025-00034**, Kentucky Utilities Company dba Old Dominion Power Company: Kentucky Utilities Company dba Old Dominion Power Company - To Revise its Fuel Factor
+  - P; opened 2025-02-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/145911
+- **PUR-2025-00039**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of its 2025 annual update to Rate Schedule PT-1
+  - C; opened 2025-03-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/145921
+- **PUR-2025-00040**, Roanoke Gas Company, Inc.: Roanoke Gas Company, Inc. - For approval of an affiliate agreement
+  - C; opened 2025-03-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/145922
+- **PUR-2025-00042**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 230 kV Technology Boulevard Lines, Bunker Substation, and Saltwood Switching Station
+  - C; opened 2025-03-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/145925
+- **PUR-2025-00044**, Virginia Electric and Power Company & Central Virginia Electric Company: Virginia Electric and Power Company & Central Virginia Electric Company - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-03-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/145995
+- **PUR-2025-00045**, Appalachian Power Company and American Electric Power Company, Inc.: Appalachian Power Company and American Electric Power Company, Inc. - For approval of an affiliate transaction pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-03-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/145996
+- **PUR-2025-00046**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: Hornbaker 230 kV Line Loop and Hornbaker Switching Station
+  - C; opened 2025-03-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146001
+- **PUR-2025-00048**, Rappahannock Electric Cooperative: Rappahannock Electric Cooperative - For approval to implement a new Large Power Dedicated Facilities Rate Schedule
+  - C; opened 2025-03-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/146004
+- **PUR-2025-00049**, Appalachian Power Company: Appalachian Power Company - For approval of its 2025 RPS Plan under VA Code section 56-585.5 and related requests
+  - C; opened 2025-04-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/146005
+- **PUR-2025-00050**, AuctionURenergy LLC: AuctionURenergy LLC - For license as an electric and natural gas aggregator
+  - P; opened 2025-03-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/146006
+- **PUR-2025-00051**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a plan for electric distribution grid transformation projects pursuant to VA Code section 56-585.1 A 6
+  - P; opened 2025-03-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/146007
+- **PUR-2025-00052**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - Annual Informational Filing for 2024
+  - A; opened 2025-03-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146011
+- **PUR-2025-00056**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 500 kV and 230 kV Golden-Mars Lines, Lockridge 230 kV Loop, Sojourner 230 and Related Projects (Route 3A)
+  - U; opened 2025-03-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/146021
+- **PUR-2025-00057**, Appalachian Power Company: Appalachian Power Company - For approval of Revisions to the Terms and Conditions of Rate Schedules L.P.S.
+  - C; opened 2025-03-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/146024
+- **PUR-2025-00058**, Virginia Electric and Power Company: Virginia Electric and Power Company - For a 2025 biennial review of the rates, terms and conditions for the provision of generation, distribution and transmission services pursuant to VA Code section 56-585.1
+  - U; opened 2025-08-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/146025
+- **PUR-2025-00059**, Virginia Electric and Power Co: Virginia Electric and Power Co - To revise its fuel factor pursuant to VA Code section 56-249.6
+  - P; opened 2025-04-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/146026
+- **PUR-2025-00060**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of a certificate of public convenience and necessity to construct, own, and operate a renewable natural gas project, a biogas supply investment plan, a rate adjustment clause, Rider BG
+  - C; opened 2025-05-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/146027
+- **PUR-2025-00062**, Dominion and Northern Virginia Electric Cooperative: Dominion and Northern Virginia Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-04-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/146050
+- **PUR-2025-00065**, Harbor Light Energy LLC: Harbor Light Energy LLC - For Electricity and Natural Gas Aggregator
+  - P; opened 2025-04-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/146075
+- **PUR-2025-00066**, Virginia Electric and Power Company & Central Virginia Electric Company: Virginia Electric and Power Company & Central Virginia Electric Company - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-04-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146078
+- **PUR-2025-00067**, PB Virginia Asset Entity, LLC: PB Virginia Asset Entity, LLC - For Certificates of Public Convenience and Necessity to Provide Facilities-Based and Resold Competitive Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2025-04-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146088
+- **PUR-2025-00068**, Appalachian Power Company & Southside Electric Cooperative: Appalachian Power Company & Southside Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-04-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/146091
+- **PUR-2025-00070**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - 2024 Annual Informational Filing
+  - C; opened 2025-04-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/146096
+- **PUR-2025-00072**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For a limited waiver of emergency call center restrictions
+  - C; opened 2025-04-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/146098
+- **PUR-2025-00073**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities 230 kV Duval-Midlothian Lines and Duval Substation
+  - C; opened 2025-04-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/146101
+  - Full-text search hits for: spruance
+- **PUR-2025-00075**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a proposed update to the rates, terms, and conditions of a universal service fee to be paid by retail customers to fund the PIPP
+  - C; opened 2025-05-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/146105
+- **PUR-2025-00077**, Virginia Electric and Power Company: Virginia Electric and Power Company - Approval and Certification of Electric Transmission Facilities: Chickahominy-Elmont Line #557 Rebuild and New Future 230 kV Lines
+  - C; opened 2025-05-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/146108
+- **PUR-2025-00078**, Virginia Electric and Power Company & Dominion Energy, Inc.: Virginia Electric and Power Company & Dominion Energy, Inc. - For approval of Authority to Issue Up to $3.5 Billion in Common Stock to Parent Under Chapters 3 and 4 of Title 56 of the VA Code
+  - P; opened 2025-04-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/146109
+- **PUR-2025-00079**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval to revise its net metering program pursuant to VA Code section 56-594
+  - C; opened 2025-05-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/146113
+- **PUR-2025-00081**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - Annual Informational Filing
+  - C; opened 2025-05-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/146117
+- **PUR-2025-00084**, Atmos Energy Corporation: Atmos Energy Corporation - For approval of a 2025 SAVE Rider Projected Factor and True-Up Factor
+  - C; opened 2025-06-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/146124
+- **PUR-2025-00085**, APPALACHIAN POWER COMPANY: Appalachian Power Company -- For permission to incur early project development costs for a small modular nuclear reactor
+  - C; opened 2025-05-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/146125
+- **PUR-2025-00086**, Virginia Electric and Power Company d/b/a Dominion Energy and Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy and Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-06-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/146126
+- **PUR-2025-00088**, Fiber SubCo Inc. f/k/a Thermo Acquisitions, Inc. and Metro Fiber Networks, Inc.: Fiber SubCo Inc. f/k/a Thermo Acquisitions, Inc. and Metro Fiber Networks, Inc. - For Approval of the Transfer of Control of Metro Fiber Networks, Inc.
+  - C; opened 2025-05-09; link https://www.scc.virginia.gov/docketsearch#caseDetails/146131
+- **PUR-2025-00097**, Columbia Gas of Virginia Inc. and NiSource Development Company, Inc.: Columbia Gas of Virginia Inc. and NiSource Development Company, Inc. - For approval of an affiliate arrangement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-05-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/146143
+- **PUR-2025-00098**, Appalachian Power Company: Appalachian Power Company - For approval of a plan for grid transformation pursuant to VA Code section 56-585.1 A 6
+  - P; opened 2025-06-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/146145
+- **PUR-2025-00100**, Virginia Electric and Power Company d/b/a Dominion Energy & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-06-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/146151
+- **PUR-2025-00102**, Virginia Electric and Power Company & Central Virginia Electric Cooperative: Virginia Electric and Power Company & Central Virginia Electric Cooperative - For authority to transfer utility assets pursuant to the Utility Transfers Act, Va. Code sections 56-88 et seq.
+  - C; opened 2025-06-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/146158
+- **PUR-2025-00103**, Roanoke Gas Company: Roanoke Gas Company - For approval to implement an updated Rider RNG and file the annual reports required by Virginia Code section 56-625 E and Enactment Clause 3 and Virginia Code section 56-248.1 A
+  - C; opened 2025-05-30; link https://www.scc.virginia.gov/docketsearch#caseDetails/146159
+- **PUR-2025-00104**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 500 kV Septa-Yadkin Line #579 Rebuild and 230 kV Suffolk-Thrasher Line #2110 Partial Rebuild
+  - C; opened 2025-06-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/146160
+- **PUR-2025-00105**, VIRGINIA-AMERICAN WATER CO: Virginia-American Water Company, American Water Works Company, Inc., Nexus Regulated Utilities, LLC, and Colchester Utilities, Inc. - For approval of affiliate transaction and changes of control
+  - C; opened 2025-06-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/146240
+- **PUR-2025-00106**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-07-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/146241
+- **PUR-2025-00107**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Harrisonburg Electric Commission: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Harrisonburg Electric Commission - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-07-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/146242
+- **PUR-2025-00108**, Zayo Network Services, LLC: Zayo Network Services, LLC - For Amended and Reissued Certificates of Public Convenience and Necessity to Reflect a Legal Name Change
+  - C; opened 2025-06-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/146244
+- **PUR-2025-00109**, Virginia Electric and Power Company d/b/a Dominion Energy Northern Virginia Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Northern Virginia Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-07-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/146247
+- **PUR-2025-00110**, Fiber AssetCo LLC: Fiber AssetCo LLC - For Certificates of Public Convenience & Necessity to Provide Facilities-Based & Resold Competitive Local Exchange & Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2025-06-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/146248
+- **PUR-2025-00112**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company, Dominion Energy Services, Inc., Virginia Power Services Energy Corp.Inc., and Dominion Energy Fuel Services, Inc. - For approval of an affiliate agreement
+  - A; opened 2025-06-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/146252
+- **PUR-2025-00113**, Horizon Power and Light, LLC: Horizon Power and Light, LLC - For Competitive Service Provider License Natural Gas Supply Service and Electricity Supply Service
+  - P; opened 2025-06-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146253
+- **PUR-2025-00114**, Uniti Fiber GulfCo LLC: Uniti Fiber GulfCo LLC - For a certificate of public convenience and necessity to provide competitive local exchange telecommunications service
+  - C; opened 2025-06-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/146254
+- **PUR-2025-00115**, Virginia Natural Gas, Inc. and AGL Services Company: Virginia Natural Gas, Inc. and AGL Services Company - For approval of an amendment to a services agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-06-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/146256
+- **PUR-2025-00116**, Appalachian Power Company: Appalachian Power Company - For a financing order authorizing the issuance of securitized asset cost bonds pursuant to § 56-249.8 of the Code of Virginia
+  - C; opened 2025-07-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146259
+- **PUR-2025-00118**, Roanoke Gas Company: Roanoke Gas Company - For approval to update its Projected Factor and True-Up Factor under its approved SAVE Rider
+  - C; opened 2025-07-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/146262
+- **PUR-2025-00125**, Nova Bright Energy LLC: Nova Bright Energy LLC - For a license as a CSP of natural gas in Virginia
+  - P; opened 2025-07-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/146312
+- **PUR-2025-00127**, Shentel Asset Entity I LLC: Shentel Asset Entity I LLC - For Certificates of Public Convenience and Necessity to Provide Facilities-Based and Resold Competitive Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2025-07-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/146319
+- **PUR-2025-00128**, Prince George Electric Cooperative and PGEC Enterprises, LLC: Prince George Electric Cooperative and PGEC Enterprises, LLC - For approval of an affiliate arrangement
+  - C; opened 2025-07-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/146324
+- **PUR-2025-00132**, Eligo Energy VA, LLC: Eligo Energy VA, LLC - For Natural Gas Competitive Service Provider License under 20VAC5-312-40
+  - P; opened 2025-07-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/146329
+- **PUR-2025-00141**, FiberLight, LLC: FiberLight, LLC - For Certificates of Public Convenience and Necessity to Provide Facilities-Based and Resold Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2025-08-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/146397
+- **PUR-2025-00144**, Virginia Electric and Power Company & Central Virginia Electric Company: Virginia Electric and Power Company & Central Virginia Electric Company - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-08-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/146403
+- **PUR-2025-00145**, Cassius Blue Solar LLC: Cassius Blue Solar LLC - For Certificates of Public Convenience and Necessity for a solar generating facility and associated interconnection facilities
+  - C; opened 2025-08-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/146404
+  - Full-text search hits for: spruance
+- **PUR-2025-00147**, Appalachian Power Company: Appalachian Power Company - To decrease its fuel factor pursuant to VA. Code section 56-249.6
+  - P; opened 2025-09-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/146406
+- **PUR-2025-00148**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its 2025 RPS Development Plan under VA Code section 56-585.5 D 4 and related requests
+  - U; opened 2025-08-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146407
+- **PUR-2025-00149**, BLUEFIELD VALLEY WATER WORKS,: Bluefield Valley Water Works Company, West Virginia-American Water Company, The Sanitary Board of Bluefield, Inc., and The Bluefield Sanitary Board - For approval of affiliates transactions
+  - P; opened 2025-08-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/146408
+- **PUR-2025-00150**, Monarch Solar, LLC: Monarch Solar, LLC - For Certificates of Public Convenience and Necessity for a solar generating facility, a battery energy storage system, and associated interconnection facilities in Brunswick and Greensville Counties
+  - C; opened 2025-08-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/146409
+  - Full-text search hits for: spruance
+- **PUR-2025-00153**, Shenandoah Valley Electric Cooperative (SVEC) and Rappahannock Electric Cooperative (REC): Shenandoah Valley Electric Cooperative (SVEC) and Rappahannock Electric Cooperative (REC) - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-08-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/146474
+- **PUR-2025-00154**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Chesterfield-Lanexa Corridor Lines #92, #I92, #217, #287, and #2129 Partial Rebuild
+  - C; opened 2025-09-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146475
+- **PUR-2025-00156**, Washington Gas Light Company: Washington Gas Light Company - For Authority to Receive Cash Capital Contributions from an Affiliate
+  - C; opened 2025-08-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/146477
+- **PUR-2025-00157**, Washington Gas Light Company: Washington Gas Light Company - For authority for short term borrowings from an affiliate
+  - P; opened 2025-08-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/146478
+- **PUR-2025-00159**, APPALACHIAN POWER COMPANY: Commonwealth of Virginia, ex rel. State Corporation Commission In re: Appalachian Power Company's Transportation Electrification Plan
+  - P; opened 2025-09-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/146480
+- **PUR-2025-00161**, CTP Chester Fiber Holdings LLC: CTP Chester Fiber Holdings LLC - For a Certificate of Public Convenience and Necessity to Provide Facilities-Based Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2025-08-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/146483
+- **PUR-2025-00163**, C4S, LLC: C4S, LLC - For a Certificate of Public Convenience and Necessity to Provide Facilities-Based and Resold Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia.
+  - C; opened 2025-09-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/146486
+- **PUR-2025-00166**, Grasshopper Group, LLC: Grasshopper Group, LLC - Application for a Certificate of Public Convenience and Necessity to Provide Interexchange Telecommunications Service in the Commonwealth of Virginia
+  - C; opened 2025-09-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146504
+- **PUR-2025-00167**, Shenandoah Telephone Company; Shentel Broadband Operations LLC; Shentel Asset Entity I LLC, et al.: Shenandoah Telephone Company; Shentel Broadband Operations LLC; Shentel Asset Entity I LLC, et al. - Application for approval of affiliate arrangements pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-09-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/146505
+- **PUR-2025-00168**, BLUEFIELD VALLEY WATER WORKS: Bluefield Valley Water Works Company, West Virginia-American Water Company, The Sanitary Board of Bluefield, Inc., and The Bluefield Sanitary Board - For approval to transfer utility assets and for certificates of public convenience and necessity
+  - C; opened 2025-09-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/146506
+- **PUR-2025-00170**, United Commercial Telecom LLC: United Commercial Telecom LLC - Application for a Certificate of Public Convenience and Necessity to Provide Facilities-Based and Access Telecommunication services in the Commonwealth of Virginia
+  - C; opened 2025-09-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/146508
+- **PUR-2025-00171**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2025-09-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/146511
+- **PUR-2025-00173**, Appalachian Power Company: Appalachian Power Company - For authority to issue up to $1.65 billion in secured and unsecured notes under Chapter 3 of Title 56 of the Code of Virginia
+  - P; opened 2025-09-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/146514
+- **PUR-2025-00174**, SPARQ GLOBAL, LLC dba SPARQ Network Communications: SPARQ GLOBAL, LLC dba SPARQ Network Communications - For Certificate of Public Convenience and Necessity to provide Competitive Local Exchange and Interexchange Telecommuting Services in the Commonwealth
+  - C; opened 2025-09-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/146518
+- **PUR-2025-00175**, APPALACHIAN POWER CO: Ex Parte: In the matter of recalculating the minimum bill of Appalachian Power Company pursuant to Virginia Code § 56-594.4
+  - A; opened 2025-09-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/146525
+- **PUR-2025-00179**, Virginia Electric and Power Company: Virginia Electric and Power Company - For authority to transfer utility assets to Virginia Electric and Power Company pursuant to the Utility Transfers Act, VA. Code sections 56-88 et seq.
+  - C; opened 2025-09-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/146530
+- **PUR-2025-00180**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For approval of 2025 SAVE Rider update
+  - C; opened 2025-10-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/146531
+- **PUR-2025-00186**, Dimension Energy LLC: Dimension Energy LLC - Petition to Modify Virginia Electric and Power Company Rate Schedule SS - Shared Solar
+  - C; opened 2025-10-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/146553
+- **PUR-2025-00189**, Virginia Electric and Power Company: Virginia Electric and Power Company - For an approval and certification of electric transmission facilities: Charlottesville-Dooms Lines 233 and 291 rebuild
+  - C; opened 2025-10-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/146558
+- **PUR-2025-00195**, Virginia Electric and Power Company and OSW Project LLC: Virginia Electric and Power Company and OSW Project LLC - For revision of rate adjustment clause: Rider OSW, Coastal Virginia Offshore Wind Commercial Project, for the Rate Year commencing September 1, 2026
+  - C; opened 2025-11-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/146574
+- **PUR-2025-00204**, Prince George Electric Cooperative's and PGEC Enterprise, LLC: Prince George Electric Cooperative's and PGEC Enterprise, LLC - Joint Petition For Approval of Affiliate Arrangements to Renew Authority to Operate Under the Master Services Agreement and Lease Agreement
+  - C; opened 2025-11-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/146589
+- **PUR-2025-00205**, Prince George Electric Cooperative and PGEC Enterprises, LLC: Prince George Electric Cooperative and PGEC Enterprises, LLC - Joint Petition For Approval of Affiliate Arrangements to Renew the Authority to Operate Under the Business Services Agreement
+  - C; opened 2025-11-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/146590
+- **PUR-2025-00206**, AMP Transmission, LLC: AMP Transmission, LLC - For approval to acquire utility assets pursuant to the Utility Transfers Act, Virginia Code sections 56-88 et seq. and the Utility Facilities Act, Virginia Code sections 56-265.1 et seq.
+  - C; opened 2025-11-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/146591
+- **PUR-2025-00210**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its 2025 DSM Update pursuant to VA Code section 56-585.1 A 5
+  - C; opened 2025-12-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/146608
+- **PUR-2025-00215**, GW Operating, LLC: GW Operating, LLC - Application for Certificates of Public Convenience and Necessity to Provide Facilities-Based and Resold Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2025-11-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/146615
+- **PUR-2025-00220**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Company, Dominion High Voltage Midatlantic, Inc. and Valley Link Transmission Virginia Development, Inc. - For approval and authority to enter into affiliate agreements under Chapter 4 of Title 56 of the Code of VA
+  - C; opened 2025-12-03; link https://www.scc.virginia.gov/docketsearch#caseDetails/146629
+- **PUR-2025-00221**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision of rate adjustment clause, designated clause Rider RPS for the Rate Year commencing September 1, 2026
+  - C; opened 2025-12-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146630
+- **PUR-2025-00222**, Appalachian Power Company: Appalachian Power Company - For Approval of a Proposed Update to the Rates, Terms, and Conditions of a Universal Service Fee to be Paid by Retail Customers to Fund the PIPP
+  - C; opened 2025-12-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/146678
+- **PUR-2025-00223**, Mecklenburg Electric Cooperative: Mecklenburg Electric Cooperative - Application for Authority to Guarantee Long-Term Indebtedness of Affiliate
+  - C; opened 2025-12-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/146680
+- **PUR-2025-00224**, Virginia Fiber Express Networks LLC: Virginia Fiber Express Networks LLC - for a Certificate of Public Convenience and Necessity to Provide Resold and Facilities-Based Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2025-12-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/146685
+- **PUR-2025-00225**, Global Crossing Telemanagement VA, LLC: Global Crossing Telemanagement VA, LLC - Petition for Authority to Discontinue the Provision of Local Exchange Service in Virginia and Cancellation of Certificate of Public Convenience and Necessity
+  - C; opened 2025-12-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/146687
+- **PUR-2025-00226**, Appalachian Power Company: Appalachian Power Company - Application for Approval of an Affiliate Transaction Pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-12-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146688
+- **PUR-2025-00227**, Appalachian Power Company: Appalachian Power Company - For approval of an affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2025-12-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146689
+- **PUR-2026-00001**, Laurel Creek Energy Storage, LLC: Laurel Creek Energy Storage, LLC - For a Certificate of Public Convenience and Necessity
+  - A; opened 2026-02-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/146698
+  - Full-text search hits for: wolf hills
+- **PUR-2026-00004**, Appalachian Power Company and Southside Electric Cooperative: Appalachian Power Company and Southside Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2026-01-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/146708
+- **PUR-2026-00005**, Appalachian Power Company: Appalachian Power Company - For prudency review pursuant to VA Code section 56-585.1:4 H
+  - C; opened 2026-02-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146719
+- **PUR-2026-00007**, Appalachian Power Company: Appalachian Power Company - For approval of closure plan for the Glen Lyn Plant pursuant to VA Code section 10.1-1402.04
+  - C; opened 2026-02-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146722
+- **PUR-2026-00009**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 230 kV West Creek Loop and Substation
+  - U; opened 2026-01-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/146726
+- **PUR-2026-00010**, Appalachian Power Company: Appalachian Power Company - For Approval of a Broadband Rate Adjustment Clause
+  - C; opened 2026-02-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/146727
+- **PUR-2026-00011**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its large-load connection queue process
+  - P; opened 2026-02-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/146728
+- **PUR-2026-00012**, Appalachian Power Company: Appalachian Power Company - For Altavista to Leesville Transmission Improvement Project
+  - A; opened 2026-04-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146729
+- **PUR-2026-00015**, Virginia Electric and Power Company and Dominion Energy Innovations, Inc.: Virginia Electric and Power Company and Dominion Energy Innovations, Inc. - For approval of an affiliate support services agreement
+  - C; opened 2026-02-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/146785
+- **PUR-2026-00020**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - To Revise Its Fuel Factor
+  - P; opened 2026-02-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146790
+- **PUR-2026-00021**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval & certification of electric transmission facilities: 500 kV Morrisville-Wishing Star Line #5008, 230 kV Anderson Branch-Morrisville Line #2464, Expanded Corridor Optimization & Related Projects
+  - A; opened 2026-02-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/146795
+- **PUR-2026-00023**, Virginia Natural Gas, Inc: Virginia Natural Gas, Inc - For approval of its 2026 annual update to Rate Schedule PT-1
+  - C; opened 2026-03-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/146799
+- **PUR-2026-00024**, Virginia Electric and Power Company and Dominion Energy, Inc.: Virginia Electric and Power Company and Dominion Energy, Inc. - For approval of an affiliate purchase and sale agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2026-03-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/146800
+- **PUR-2026-00025**, Velocity IG Operations, LLC: Velocity IG Operations, LLC - For Certificates of Public Convenience and Necessity to Provide Facilities-Based and Resold Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - C; opened 2026-02-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/146803
+- **PUR-2026-00026**, Lovetta L. Washington: Lovetta L. Washington - Formal Complaint Against Virginia Electric and Power Company
+  - A; opened 2026-02-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/146806
+- **PUR-2026-00027**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2026-03-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146807
+- **PUR-2026-00028**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2026-03-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146808
+- **PUR-2026-00029**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Authority to Issue $18.0 Billion in Debt and Preferred Securities Pursuant to Chapter 3 and Chapter 4 of Title 56 of the Code of Virginia of 1950, as amended
+  - P; opened 2026-03-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/146809
+- **PUR-2026-00030**, Virginia Electric and Power Company & Dominion Energy, Inc.: Virginia Electric and Power Company & Dominion Energy, Inc. - For Approval of Authority to Issue Up to $5.1 Billion in Common Stock to Parent Under Chapters 3 and 4 of Title 56 of the Code of Virginia
+  - P; opened 2026-03-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/146810
+- **PUR-2026-00031**, Appalachian Power Company: Appalachian Power Company - For approval to continue a rate adjustment clause, the EE-RAC, and for approval of new energy efficiency programs pursuant to VA Code sections 56-585.1 A 5 c and 56-596.2
+  - P; opened 2026-03-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/146811
+- **PUR-2026-00034**, Aqua Virginia, Inc., American Water Works Service Company, Inc., American Water Capital Corp., and AWI Insurance LLC: Aqua Virginia, Inc., American Water Works Service Company, Inc., American Water Capital Corp., and AWI Insurance LLC - For approval of affiliate arrangements pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2026-03-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/146815
+- **PUR-2026-00036**, Virginia Natural Gas, Inc.: Virginia Natural Gas, Inc. - For a General Rate Increase, For Authority to Revise the Terms and Conditions Applicable to Natural Gas Service
+  - A; opened 2026-03-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/146832
+- **PUR-2026-00037**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - For Expedited Approval and Interim Authority to Implement a Special Rate and Contract Pursuant to Section 56-235.2 of the Code of Virginia
+  - C; opened 2026-03-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/146833
+- **PUR-2026-00039**, Virginia Electric and Power Company & Rappahonnock Electirc Cooperative: Virginia Electric and Power Company & Rappahonnock Electirc Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2026-03-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/146837
+- **PUR-2026-00041**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a plan for electric distribution grid transformation projects pursuant to VA Code section 56-585.1 A 6
+  - P; opened 2026-04-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/146847
+- **PUR-2026-00044**, Appalachian Power Company: Appalachian Power Company - For a 2026 biennial review of its base rates, terms and conditions pursuant to § 56-585.8 of the Code of Virginia
+  - A; opened 2026-04-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/146851
+- **PUR-2026-00045**, Mecklenburg Electric Cooperative, EMPOWER Broadband, Inc., and EMPOWER Telecom, Inc.: Mecklenburg Electric Cooperative, EMPOWER Broadband, Inc., and EMPOWER Telecom, Inc. - For approval of affiliate arrangements pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2026-04-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/146854
+- **PUR-2026-00047**, Appalachian Power Company: Appalachian Power Company - For Transmission Line Improvements Abert - Reusens
+  - A; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146859
+- **PUR-2026-00050**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Charlottesville-Gordonsville 230 kV Rebuild Project
+  - A; opened 2026-04-24; link https://www.scc.virginia.gov/docketsearch#caseDetails/146896
+  - Leads named: Gordonsville
+- **PUR-2026-00051**, Kentucky Utilities Company d/b/a Old Dominion Power Company: Kentucky Utilities Company d/b/a Old Dominion Power Company - For an adjustment of electric base rates
+  - A; opened 2026-05-14; link https://www.scc.virginia.gov/docketsearch#caseDetails/146897
+- **PUR-2026-00052**, Kentucky Utilities Company d/b/a Old Dominion Power Company & Louisville Gas & Electric Company: Kentucky Utilities Company d/b/a Old Dominion Power Company & Louisville Gas & Electric Company - For Transfer of Certificate, Approval of Merger, & Declaratory Order
+  - C; opened 2026-04-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/146906
+- **PUR-2026-00054**, Shenandoah Valley Electric Cooperative and Virginia Electric and Power Company: Shenandoah Valley Electric Cooperative and Virginia Electric and Power Company - For revision of service territory boundary lines unde the Utility Facilities Act
+  - C; opened 2026-05-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/146914
+- **PUR-2026-00055**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - Annual Informational Filing for 2025
+  - C; opened 2026-04-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/146916
+- **PUR-2026-00057**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of a proposed update to the rates, terms, and conditions of a universal service fee to be paid by retail customers to fund the PIPP
+  - C; opened 2026-05-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/146918
+- **PUR-2026-00058**, Virginia Electric and Power Company: Virginia Electric and Power Company - To revise its fuel factor pursuant to VA Code section 56-249.6
+  - P; opened 2026-05-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/146919
+- **PUR-2026-00062**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 230 kV Firehouse Lines and Substation
+  - A; opened 2026-05-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/146926
+- **PUR-2026-00063**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Remington CT-Marsh Run CT Lines Line #299 Rebuild Project.
+  - A; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146927
+  - Leads named: Marsh Run, Remington
+- **PUR-2026-00064**, Craig-Botetourt Electric Cooperative and Craig Botetourt Energy and Home Services, LLC D/B/A Bee Online Advantage: Craig-Botetourt Electric Cooperative and Craig Botetourt Energy and Home Services, LLC D/B/A Bee Online Advantage - For approval of affiliate arrangements
+  - C; opened 2026-05-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/146930
+- **PUR-2026-00065**, Appalachian Power Company: Appalachian Power Company - For approval of one or more rate adjustment clauses pursuant to Va. Code § 56-585.1 - Renewable Portfolio Standard Program, et al.
+  - C; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146931
+- **PUR-2026-00068**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Allman Station 230kV Transmission Project
+  - A; opened 2026-05-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/146936
+- **PUR-2026-00070**, 1671 Cumberland Solar 1, LLC: 1671 Cumberland Solar 1, LLC - For limited waiver and extention of the shared solar facility substantial complettion deadline in Rule 20 VAC 5-340-40 E of the Commission's Rules Governing Shared Solor Program
+  - C; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146939
+- **PUR-2026-00071**, Roanoke Gas Company: Roanoke Gas Company - For Approval of an Affiliate Agreement with RGC Midstream, LLC., pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2026-05-12; link https://www.scc.virginia.gov/docketsearch#caseDetails/146940
+- **PUR-2026-00073**, Atmos Energy Corporation: Atmos Energy Corporation - For approval of a 2026 SAVE Rider Projected Factor and True-Up Factor and for Approval to amend (SAVE) Plan
+  - C; opened 2026-05-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/146948
+- **PUR-2026-00074**, Rappahannock Electric Cooperative: Rappahannock Electric Cooperative - For submission of the A/C Switch Program Triennial Report
+  - A; opened 2026-05-15; link https://www.scc.virginia.gov/docketsearch#caseDetails/146949
+- **PUR-2026-00075**, Washington Gas Light Company: Washington Gas Light Company - For approval of Affiliate Agreement
+  - C; opened 2026-05-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/146951
+- **PUR-2026-00076**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval and certification of electric transmission facilities: 500 kV Doubs-Goose Creek Line #514 Rebuild, 500 kV Aspen-Doubs Line #5015, 500 kVGoose Creek-Woodside Line #5004, Corridor Optimization, et al.
+  - A; opened 2026-05-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/146952
+- **PUR-2026-00078**, Virginia Electric and Power Company: Virginia Electric and Power Company - For a financing order authorizing the issuance of deferred fuel cost bonds pursuant to Va. Code section 56-249.6:2
+  - C; opened 2026-06-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/146963
+- **PUR-2026-00079**, Roanoke Gas Company: Roanoke Gas Company - For approval to implement an updated Rider RNG and file the annual reports required by Virginia Code section 56-625 E and Enactment Clause 3
+  - C; opened 2026-06-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/146967
+- **PUR-2026-00081**, Accenture LLP: Accenture LLP - For License as a Natural Gas Aggregator
+  - C; opened 2026-06-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/146969
+- **PUR-2026-00082**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: 230 kV Elmont-Ladysmith Line #2490
+  - A; opened 2026-06-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/146972
+- **PUR-2026-00084**, Virginia Electric and Power Company & Shenandoah Valley Electric Cooperative: Virginia Electric and Power Company & Shenandoah Valley Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2026-06-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/146974
+- **PUR-2026-00085**, Virginia Electric and Power Company: Virginia Electric and Power Company - For revision and reinstatement of rate adjustment clause: Rider RGGI, pursuant to VA Code section 56-585.1 A 5 e
+  - A; opened 2026-06-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/146975
+- **PUR-2026-00088**, Columbia Gas of Virginia, Inc: Columbia Gas of Virginia, Inc - For approval to implement a 2027 SAVE Rider in accordance with Section 20 of its General Terms and Conditions
+  - C; opened 2026-08-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/146982
+- **PUR-2026-00093**, Washington Gas Light Company: Washington Gas Light Company - For authority to engage in short-term borrowings contributions from affiliated entities
+  - P; opened 2026-06-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/146993
+- **PUR-2026-00097**, Virginia-American Water Company: Virginia-American Water Company - For approval of affiliate agreement
+  - C; opened 2026-06-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/147002
+- **PUR-2026-00098**, Roanoke Gas Company: Roanoke Gas Company - For SAVE Rider 2026
+  - C; opened 2026-07-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/147003
+- **PUR-2026-00101**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Revision of its Renewable Energy Tariff, Rider G
+  - A; opened 2026-06-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/147006
+- **PUR-2026-00103**, Virginia Electric and Power Company and Dominion Energy Service, Inc.: Virginia Electric and Power Company and Dominion Energy Service, Inc. - For approval of a Revised Services Agreement under Chapter 4 of Title 56
+  - C; opened 2026-07-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/147009
+- **PUR-2026-00104**, Virginia Electric and Power Company and Dominion Energy Technical Solutions, Inc: Virginia Electric and Power Company and Dominion Energy Technical Solutions, Inc - For approval of a Revised Affiliate Services
+  - C; opened 2026-07-01; link https://www.scc.virginia.gov/docketsearch#caseDetails/147010
+- **PUR-2026-00106**, Northern Neck Electric Cooperative: Northern Neck Electric Cooperative - For Streamlined Rate Request
+  - C; opened 2026-09-08; link https://www.scc.virginia.gov/docketsearch#caseDetails/147059
+  - Leads named: Northern Neck
+- **PUR-2026-00109**, Virginia Electric and Power Company: Virginia Electric and Power Company - For authority to transfer utility assests pursuant to Utility Transfers Act, VA Code sections 56-88 et seq.
+  - C; opened 2026-07-27; link https://www.scc.virginia.gov/docketsearch#caseDetails/147062
+- **PUR-2026-00110**, EX PARTE: IN THE MATTER OF RE: Ex Parte: In the matter of recalculating the minimum bill of Virginia Electric and Power Company pursuant to Virginia Code section 56-594.3
+  - A; opened 2026-07-28; link https://www.scc.virginia.gov/docketsearch#caseDetails/147063
+- **PUR-2026-00111**, Stonepeak Associates IV LLC, Radiate Holdings, L.P., Starpower Communications, LLC and Astound Networks Virginia, LLC,: Stonepeak Associates IV LLC, Radiate Holdings, L.P., Starpower Communications, LLC and Astound Networks Virginia, LLC, - For Approval to Acquire 25% or Greater Indirect interest in Licensees
+  - C; opened 2026-07-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/147077
+- **PUR-2026-00116**, Virginia Electric and Power Company and BARC Electric Cooperative: Virginia Electric and Power Company and BARC Electric Cooperative - For revision of service territory boundary lines under Utility Facilities Act
+  - C; opened 2026-07-22; link https://www.scc.virginia.gov/docketsearch#caseDetails/147084
+- **PUR-2026-00123**, Level 3 Communications of Virginia, Inc.: Level 3 Communications of Virginia, Inc. - For Authority to Discontinue Service and Cancel Certificates of Public Convenience and Necessity
+  - C; opened 2026-07-31; link https://www.scc.virginia.gov/docketsearch#caseDetails/147095
+- **PUR-2026-00128**, Broadvox-CLEC, LLC: Broadvox-CLEC, LLC - To voluntarily cancel the Certificates of Public Convenience and Necessity
+  - C; opened 2026-08-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/147113
+- **PUR-2026-00129**, Virginia Electric and Power Company and Northern Virginia Electric Cooperativer: Virginia Electric and Power Company and Northern Virginia Electric Cooperativer - For revision of service territory boundary lines under the Utility Facilities Act
+  - C; opened 2026-08-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/147125
+- **PUR-2026-00130**, Application of Washington Gas Light Company: Application of Washington Gas Light Company - For Approval of its SAVE Rider for 2027
+  - A; opened 2026-09-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/147126
+- **PUR-2026-00131**, Ex Parte: In Re: Allocating transmission costs to large-load customers: Ex Parte: In Re: Allocating transmission costs to large-load customers
+  - A; opened 2026-08-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/147127
+- **PUR-2026-00132**, Appalachian Power Company: Appalachian Power Company - Daleville Area Transmission Improvements Project
+  - A; opened 2026-09-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/147168
+- **PUR-2026-00134**, Arium Networks F/K/A Crown Castle: Arium Networks F/K/A Crown Castle - For Amended and Reissued Certificates of Public Convenience and Necessity to Reflect a Legal Name Change to Arium Networks LLC
+  - A; opened 2026-08-20; link https://www.scc.virginia.gov/docketsearch#caseDetails/147171
+- **PUR-2026-00137**, EAH Energy LLC: EAH Energy LLC - For licensure as an electricity and natural gas aggregator
+  - A; opened 2026-08-21; link https://www.scc.virginia.gov/docketsearch#caseDetails/147175
+- **PUR-2026-00138**, Bridge Energy Services, LLC: Bridge Energy Services, LLC - For a License as an Aggregator of Competitive Energy Services Electricity and Natural Gas
+  - A; opened 2026-08-25; link https://www.scc.virginia.gov/docketsearch#caseDetails/147176
+- **PUR-2026-00145**, Joint Petiton of Virginia Electric and Power Company, d/b/a Dominion Energy Virginia and Bealeton Solar, LLC ,: Joint Petiton of Virginia Electric and Power Company, d/b/a Dominion Energy Virginia and Bealeton Solar, LLC , - For Limited Waiver to Accommodate Interconnection Requirements
+  - A; opened 2026-09-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/147193
+- **PUR-2026-00149**, 1650 Cumberland Solar 1, LLC: 1650 Cumberland Solar 1, LLC - For a Limited Waiver and Extension of the Shared Solar Facility Substantial Completion Deadline in Rule 20VAC5-340-0 E of the Commission’s Rules Governing Shared Solar Program Solar Program
+  - C; opened 2026-09-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/147200
+- **PUR-2026-00150**, 812 Fiber and Infrastructure LLC,: 812 Fiber and Infrastructure LLC, - For Certificates of Public Convenience and Necessity to Provide Competitive Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - A; opened 2026-09-11; link https://www.scc.virginia.gov/docketsearch#caseDetails/147201
+- **PUR-2026-00152**, Point To Point Communications, Inc.: Point To Point Communications, Inc. - For Certificates of Public Convenience and Necessity to Provide Facilities-Based and Resold Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - A; opened 2026-09-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/147204
+- **PUR-2026-00153**, Appalachian Natural Gas Distribution Company: Appalachian Natural Gas Distribution Company - For approval of an Affiliate Agreement with Utility Pipeline, LTD, pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - C; opened 2026-09-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/147205
+- **PUR-2026-00155**, Virginia Electric and Power Company and OSW Project LLC: Virginia Electric and Power Company and OSW Project LLC - For revision of rate adjustment clause: Rider OSW, Coastal Virginia Offshore Wind Commercial Project for the Rate Year commencing September 1, 2027
+  - A; opened 2026-10-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/147268
+- **PUR-2026-00157**, Virginia Natural Gas Inc.: Virginia Natural Gas Inc. - For approval of its 2026 SAVE Rider Update
+  - A; opened 2026-10-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/147273
+- **PUR-2026-00159**, Appalachian Power Company and AEP Appalachian Transmission Company, Inc.: Appalachian Power Company and AEP Appalachian Transmission Company, Inc. - For approval of an affiliate agreement
+  - A; opened 2026-10-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/147275
+- **PUR-2026-00161**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of its 2026 RPS Development Plan
+  - P; opened 2026-10-07; link https://www.scc.virginia.gov/docketsearch#caseDetails/147278
+- **PUR-2026-00164**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Grid Utilization Metrics Report
+  - A; opened 2026-10-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/147282
+- **PUR-2026-00166**, Appalachian Power Company: Appalachian Power Company - For Grid Utilization Metrics Report
+  - A; opened 2026-10-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/147301
+- **PUR-2026-00169**, Appalachian Power Company: Appalachian Power Company - For approval of 138 kV transmission line rebuild from Claytor to Floyd
+  - A; opened 2026-10-29; link https://www.scc.virginia.gov/docketsearch#caseDetails/147355
+- **PUR-2026-00171**, Network Infrastructure, LLC: Network Infrastructure, LLC - Application for a Certificate of Public Convenience & Necessity to Provide Facilities-Based and Resold Local Exchange and Interexchange Telecommunications Services in the Commonwealth of Virginia
+  - A; opened 2026-10-19; link https://www.scc.virginia.gov/docketsearch#caseDetails/147357
+- **PUR-2026-00172**, Virginia Electric and Power Company & Dominion Energy, Inc.: Virginia Electric and Power Company & Dominion Energy, Inc. - For approval of an affiliate purchase and sale agreement under Chapter 4 of Title 56 of the Code of Virginia
+  - A; opened 2026-10-23; link https://www.scc.virginia.gov/docketsearch#caseDetails/147358
+- **PUR-2026-00176**, Columbia Gas of Virginia, Inc.: Columbia Gas of Virginia, Inc. - For Authority to Issue Long-Term Debt and to Participate in an Intrasystem Money Pool Arrangement with an Affiliate
+  - A; opened 2026-10-26; link https://www.scc.virginia.gov/docketsearch#caseDetails/147362
+- **PUR-2026-00178**, Potomac Edison Co.: Potomac Edison Co. - for approval and certification of electric transmission facilities: Gore-Stonewall-Millville-Doubs 500 kV and 138kV transmission line upgrade
+  - A; opened 2026-11-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/147368
+- **PUR-2026-00179**, VIRGINIA ELECTRIC AND POWER CO: Virginia Electric and Power Co.- For Approval and Certification of Electric Transmission Facilities: Chickahominy to Bermuda Hundred to Darbytown Corridors 230 kV Lines #2050, #2091, and #286 Partial Rebuild
+  - A; opened 2026-11-13; link https://www.scc.virginia.gov/docketsearch#caseDetails/147369
+- **PUR-2026-00184**, Virginia Electric & Power Co.: Virginia Electric & Power Co. - For approval & certification electric transmission facilities: 500-230 kV North Anna - Thornburg Line #5010, et al. & Valley Link Transmission Virginia Inc. - For approval & certification electric transmission facilities
+  - A; opened 2026-11-05; link https://www.scc.virginia.gov/docketsearch#caseDetails/147379
+- **PUR-2026-00185**, Virginia American Water Company: Virginia American Water Company - For approval of an EIRE Plan and Rider as provided by Chapter 31 of Title 56 of the Code of Virginia
+  - A; opened 2026-11-04; link https://www.scc.virginia.gov/docketsearch#caseDetails/147380
+- **PUR-2026-00191**, Appalachian Power Company and Transource West Virginia, LLC: Appalachian Power Company and Transource West Virginia, LLC - For approval of an affiliate agreement pursuant to Chapter 4 of Title 56 of the Code of Virginia
+  - A; opened 2026-11-02; link https://www.scc.virginia.gov/docketsearch#caseDetails/147386
+- **PUR-2026-00192**, Virginia Electric and Power Company: Virginia Electric and Power Company - For approval of revised Terms and Conditions applicable to interconnection customers and net metering customers
+  - A; opened 2026-11-06; link https://www.scc.virginia.gov/docketsearch#caseDetails/147387
+- **PUR-2026-00194**, Virginia Electric and Power Company: Virginia Electric and Power Company - For Approval and Certification of Electric Transmission Facilities: Elmont - Fredericksburg Rebuild Project
+  - A; opened 2026-11-10; link https://www.scc.virginia.gov/docketsearch#caseDetails/147389
+- **PUR-2026-00196**, Blackwater Solar LLC: Blackwater Solar LLC - Application for a CPCN for a solar generating facility, battery energy storage facility, and associated interconnection facilities in Sussex County, Virginia
+  - A; opened 2026-11-16; link https://www.scc.virginia.gov/docketsearch#caseDetails/147397
+- **PUR-2026-00197**, Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Northern Neck Electric Cooperative: Virginia Electric and Power Company d/b/a Dominion Energy Virginia and Northern Neck Electric Cooperative - For revision of service territory boundary lines under the Utility Facilities Act
+  - A; opened 2026-11-17; link https://www.scc.virginia.gov/docketsearch#caseDetails/147398
+  - Leads named: Northern Neck
+- **PUR-2026-00200**, PB VIRGINIA ASSET ENTITY, LLC: PB Virginia Asset Entity, LLC, Point Broadband Acquisition, LLC, Clearwave DevCo HoldCo, LLC and Clearwave DevCo Parent HoldCo, LLC - Joint petition for approval of a Pro Forma change in indirect ownership pursuant to VA Code § 56-88 et seq.
+  - C; opened 2026-11-18; link https://www.scc.virginia.gov/docketsearch#caseDetails/147458
+
+## Full-text search
+
+- bear garden: 3243 documents in all years; 0 hits in PUR cases from 2021 (none)
+- brunswick county: 2840 documents in all years; 0 hits in PUR cases from 2021 (none)
+- c4gt power station: 3 documents in all years; 0 hits in PUR cases from 2021 (none)
+- chesterfield energy reliability center: 472 documents in all years; 94 hits in PUR cases from 2021 (PUR-2021-00151 x12, PUR-2023-00112 x2, PUR-2024-00152 x1, PUR-2024-00161 x1, PUR-2024-00184 x6, PUR-2024-00222 x2, PUR-2025-00031 x1, PUR-2025-00037 x69)
+- chesterfield: 6730 documents in all years; 0 hits in PUR cases from 2021 (none)
+- chickahominy: 1301 documents in all years; 0 hits in PUR cases from 2021 (none)
+- clinch river: 1194 documents in all years; 0 hits in PUR cases from 2021 (none)
+- cloud hq mcc: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- cloudhq mdc: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- commonwealth chesapeake: 72 documents in all years; 6 hits in PUR cases from 2021 (PUR-2022-00070 x2, PUR-2023-00066 x1, PUR-2025-00053 x3)
+- cumberland: 1576 documents in all years; 0 hits in PUR cases from 2021 (none)
+- darbytown: 405 documents in all years; 0 hits in PUR cases from 2021 (none)
+- doswell: 605 documents in all years; 0 hits in PUR cases from 2021 (none)
+- elizabeth river: 532 documents in all years; 0 hits in PUR cases from 2021 (none)
+- expedition: 584 documents in all years; 0 hits in PUR cases from 2021 (none)
+- gordonsville: 1499 documents in all years; 0 hits in PUR cases from 2021 (none)
+- gravel neck: 295 documents in all years; 0 hits in PUR cases from 2021 (none)
+- greensville county: 2144 documents in all years; 0 hits in PUR cases from 2021 (none)
+- hopewell: 5031 documents in all years; 0 hits in PUR cases from 2021 (none)
+- ladysmith: 1597 documents in all years; 0 hits in PUR cases from 2021 (none)
+- louisa: 2313 documents in all years; 0 hits in PUR cases from 2021 (none)
+- marsh run: 227 documents in all years; 0 hits in PUR cases from 2021 (none)
+- nrg data center power station 3: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- nrg data center power station 4: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- pittsylvania: 2004 documents in all years; 0 hits in PUR cases from 2021 (none)
+- possum point: 1690 documents in all years; 0 hits in PUR cases from 2021 (none)
+- potomac: 6309 documents in all years; 0 hits in PUR cases from 2021 (none)
+- remington: 2298 documents in all years; 0 hits in PUR cases from 2021 (none)
+- spruance: 105 documents in all years; 12 hits in PUR cases from 2021 (PUR-2023-00126 x1, PUR-2024-00142 x1, PUR-2025-00037 x1, PUR-2025-00073 x5, PUR-2025-00145 x3, PUR-2025-00150 x1)
+- tenaska virginia: 180 documents in all years; 0 hits in PUR cases from 2021 (none)
+- vantage asburn i: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- vantage ashburn ii: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- vantage ashburn iii: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- vantage fredericksburg: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- vantage sterling data center va16: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- warren county: 3619 documents in all years; 0 hits in PUR cases from 2021 (none)
+- wise innovation hub: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- wolf hills: 68 documents in all years; 11 hits in PUR cases from 2021 (PUR-2022-00179 x2, PUR-2024-00169 x7, PUR-2026-00001 x2)
+- yorktown: 2560 documents in all years; 0 hits in PUR cases from 2021 (none)
+- cumberland energy center: 3 documents in all years; 3 hits in PUR cases from 2021 (PUR-2026-00112 x3)
+- excursion: 139 documents in all years; 8 hits in PUR cases from 2021 (PUR-2021-00042 x1, PUR-2021-00058 x1, PUR-2021-00171 x4, PUR-2022-00054 x2)
+- tallmadge: 19 documents in all years; 16 hits in PUR cases from 2021 (PUR-2024-00001 x2, PUR-2026-00151 x14)
+- stack danville: 0 documents in all years; 0 hits in PUR cases from 2021 (none)
+- hyperscale generation: 12 documents in all years; 12 hits in PUR cases from 2021 (PUR-2026-00091 x6, PUR-2026-00112 x1, PUR-2026-00119 x5)
+- buchanan generation: 53 documents in all years; 37 hits in PUR cases from 2021 (PUR-2021-00281 x1, PUR-2022-00049 x34, PUR-2023-00066 x2)
+- low moor: 197 documents in all years; 0 hits in PUR cases from 2021 (none)
+- northern neck: 2793 documents in all years; 0 hits in PUR cases from 2021 (none)
+- takanock: 5 documents in all years; 5 hits in PUR cases from 2021 (PUR-2026-00151 x5)

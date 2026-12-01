@@ -1,0 +1,368 @@
+[
+  {
+    "id": "pjm-queue",
+    "name": "PJM interconnection queue, the planning queues XML (serial rows, every status)",
+    "url": "https://www.pjm.com/planning/service-requests/interconnection-queues",
+    "what": "Use batches/us-va/harvest/queues.json from pull_queues.py --state VA, which reads PlanningQueues.xml (anonymous; 1,505 Virginia rows on 2026-11-25, 142 gas or oil) and lists every gas, oil or fuel-blank request that is live, at 50 MW or of unknown size, and not an in-service request already matched to a GEM plant. Answer every one under queues: a new plant at announced on the queue row alone (the add threshold is one source), an uprate at an existing plant, a withdrawn request, or a match.",
+    "proof": {
+      "sample": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+      "kind": "html",
+      "expect": "ProjectNumber"
+    }
+  },
+  {
+    "id": "pjm-cycle",
+    "name": "PJM transition cycle and cycle projects list (the AF, AH and C01 rows)",
+    "url": "https://www.pjm.com/planning/service-requests/interconnection-queues",
+    "what": "Read the cycle list (a POST with no body to GenerateXMLTransitionProjectsAll; 489 Virginia rows, 45 gas, on 2026-11-25) for Chesterfield (AF1-128, AF1-129), Expedition (AH1-712, AH1-723, C01-2122, C01-2123), Excursion (C01-2124, C01-2125, Bremo 230 kV), Cumberland (C01-1111, C01-1112, Cunningham to Elmont 500 kV), Tallmadge (C01-1401), Stack Danville (C01-1931, Axton 765 kV), Doswell (C01-1760), Possum Point 6 (AH1-696), Louisa (C01-1167), Marsh Run (C01-1238) and the small uprate rows. The queue page is cited as the lead.",
+    "proof": {
+      "sample": "https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll",
+      "method": "POST",
+      "kind": "html",
+      "expect": "ProjectNumber"
+    }
+  },
+  {
+    "id": "scc-case-list",
+    "name": "Virginia State Corporation Commission docket search, case list (Breeze API behind the docket search page)",
+    "url": "https://www.scc.virginia.gov/docketsearch",
+    "what": "Use batches/us-va/harvest/psc_dockets.json from scopes/us-va/harvest_psc.py, which lists every PUR case since 2021 whose caption names a generating facility, a certificate, a retirement, a plant rate adjustment clause, a resource plan, a data center tariff, a large load or an acquisition, and every case whose caption names a GEM plant, a lead or an owner (GetCasesEstDate with an OData $filter, plain GET, no session).",
+    "proof": {
+      "sample": "https://www.scc.virginia.gov/DocketSearchAPI/breeze/CASES_ESTABDATE/GetCasesEstDate?$filter=Case_Number%20eq%20%27PUR-2026-00151%27",
+      "kind": "json",
+      "expect": "PUR-2026-00151"
+    }
+  },
+  {
+    "id": "scc-case-documents",
+    "name": "SCC case documents list (every filing in a case)",
+    "url": "https://www.scc.virginia.gov/docketsearch",
+    "what": "For each kept case the harvester lists the documents (CaseDetails/GetDocuments with MATTER_NO and the required $select) and downloads the application, the testimony that describes a plant, the hearing examiner's report, the final order and the data request answers that name a unit, into scopes/us-va/work/psc/<case>/.",
+    "proof": {
+      "sample": "https://www.scc.virginia.gov/DocketSearchAPI/breeze/CaseDetails/GetDocuments?$filter=MATTER_NO%20eq%20147281&$select=Document_Name,Date_Filed,DocID,FileName",
+      "kind": "json",
+      "expect": "FileName"
+    }
+  },
+  {
+    "id": "scc-filing-pdf",
+    "name": "SCC filed document PDFs",
+    "url": "https://www.scc.virginia.gov/docketsearch",
+    "what": "Filed documents download at /docketsearch/DOCS/<FileName> with each ! written as %21; they carry a text layer. Cite the document address.",
+    "proof": {
+      "sample": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+      "kind": "pdf",
+      "expect": "Integrated Resource Plan"
+    }
+  },
+  {
+    "id": "scc-fulltext",
+    "name": "SCC full-text search across filed documents",
+    "url": "https://www.scc.virginia.gov/docketsearch",
+    "what": "The harvester runs the full-text search (FilterPdfSearch) for every GEM plant and lead name, which finds a plant named only inside a filing of a case whose caption does not name it (a resource plan, a rate case, a data center contract).",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "scc-business-entities",
+    "name": "SCC Clerk's Information System, business entity search (the project companies behind queue rows and merchant plants)",
+    "url": "https://cis.scc.virginia.gov/",
+    "what": "Look up every project company named in a queue row, an SCC case or a DEQ permit (the Expedition and Excursion companies, Tallmadge Power, Stack Danville Gen Power 4, Hyperscale Generation Services, each data center entity) for its registered name, formation date and principal office, which ties a project company to its parent for the owner field. OpenCorporates and the names in SCC and DEQ filings are the fallback. OpenCorporates refuses automated reads (403 through the whole ladder on 2026-11-25), so it is opened by a person too.",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "The search form needs a reCAPTCHA token that no script passes; Baird looks up the listed companies by hand in a browser from the list in batches/us-va/drafts_for_baird.md. No script signs in or solves the check."
+  },
+  {
+    "id": "deq-dc-permits",
+    "role": "permit_record",
+    "name": "DEQ Issued Air Permits for Data Centers (every data center engine permit, about 195 rows, with permit PDFs)",
+    "url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-air-permits-for-data-centers",
+    "what": "Use scopes/us-va/work/permits/ from scopes/us-va/harvest_permits.py, which reads the table (site, registration or application number, issuance date, program, locality, regional office, permit PDF link) through the browser-fingerprint route, downloads every permit PDF and extracts engine counts, kW ratings, make, model and fuel. Searched by name for every GEM plant and lead; every row is kept for the us-va-dc census.",
+    "proof": {
+      "kind": "table",
+      "expect": "Data Center",
+      "min_rows": 50
+    }
+  },
+  {
+    "id": "deq-title-v",
+    "role": "permit_record",
+    "name": "DEQ Issued Title V Permits (231 rows, with permit PDFs)",
+    "url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-title-v-permits",
+    "what": "Use scopes/us-va/work/permits/<plant_id>.md from harvest_permits.py, which reads the Title V table and downloads the permit for every GEM plant, owner and lead (unit lists, turbine models, fuel and limits). Searched by name for every GEM plant and lead.",
+    "proof": {
+      "kind": "table",
+      "expect": "Title V",
+      "min_rows": 50
+    }
+  },
+  {
+    "id": "deq-active-applications",
+    "role": "permit_record",
+    "name": "DEQ Active Air Permit Applications, the weekly spreadsheet (every pending application statewide)",
+    "url": "https://www.deq.virginia.gov/permits/air",
+    "what": "harvest_permits.py reads the current spreadsheet link from the air permits page (the address changes each week) and keeps every row for a GEM plant, an owner, a lead, a utility, a generation or energy name, or SIC 7374 (199 rows on 2026-11-23, 32 data centers). Searched by name for every GEM plant and lead.",
+    "proof": {
+      "kind": "html",
+      "expect": "Active Air Permit Applications"
+    }
+  },
+  {
+    "id": "deq-project-pages",
+    "role": "permit_record",
+    "name": "DEQ project pages for contested permits (Chesterfield Energy Reliability Center, Expedition Generating Station, the controversial permits list)",
+    "url": "https://www.deq.virginia.gov/news-info/shortcuts/topics-of-interest/expedition-generating-station",
+    "what": "harvest_permits.py reads each project page and downloads the application, draft permit, engineering analysis, hearing record and final permit it links.",
+    "proof": {
+      "kind": "html",
+      "expect": "Expedition"
+    }
+  },
+  {
+    "id": "deq-permit-pdf",
+    "name": "DEQ published permit documents",
+    "url": "https://www.deq.virginia.gov/home/showpublisheddocument/40327/639307671416699939",
+    "what": "Permit PDFs at /home/showpublisheddocument/<id>/<ticks> through the browser-fingerprint route. When the server answers with an HTML page, the harvester falls back to a Wayback copy. Cite the document address.",
+    "proof": {
+      "sample": "https://www.deq.virginia.gov/home/showpublisheddocument/40327/639307671416699939",
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "deq-public-notices",
+    "role": "permit_notices",
+    "name": "DEQ air permit public notices",
+    "url": "https://www.deq.virginia.gov/permits/public-notices/air",
+    "what": "harvest_permits.py reads the notices list and keeps every notice for a power plant, an engine fleet or a data center. The notice event pages sit behind an Akamai check; the harvester tries the full Chrome page load.",
+    "proof": {
+      "kind": "html",
+      "expect": "Public Notice"
+    }
+  },
+  {
+    "id": "deq-geohub",
+    "name": "DEQ GeoHub (map layers, including permitted facilities)",
+    "url": "https://geohub-vadeq.hub.arcgis.com/",
+    "what": "Check for an air permit or registered facility layer with registration numbers and coordinates; use it for the location step and to tie a permit to a site.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "va-permit-transparency",
+    "name": "Virginia Permit Transparency (open DEQ air applications and permits closed in the last 30 days)",
+    "url": "https://permits.virginia.gov/Permit/Search",
+    "what": "harvest_permits.py searches it by name for every GEM plant, owner and lead and by data center terms (POST /Permit/SearchDatatable after a GET of the search page for the cookie; plain curl, because the host's certificate chain is incomplete). It is a cross-check on the weekly list, not the record.",
+    "proof": {
+      "warm": "https://permits.virginia.gov/Permit/Search",
+      "kind": "html",
+      "expect": "Permit",
+      "insecure": true
+    }
+  },
+  {
+    "id": "epa-echo",
+    "name": "EPA Enforcement and Compliance History Online (ECHO) facility search and detailed facility reports",
+    "url": "https://echo.epa.gov/facilities/facility-search",
+    "what": "harvest_permits.py reads the facility list for Virginia (get_facilities with p_st=VA, p_act=Y, filtered locally to SIC 4911, 4931 and 7374, 159 power facilities on 2026-11-24) and the detailed facility report for each GEM plant and lead: the Clean Air Act programs, permit numbers and registry id. Cite the report address.",
+    "proof": {
+      "sample": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=110000378733",
+      "kind": "json",
+      "expect": "Success"
+    }
+  },
+  {
+    "id": "epa-rblc",
+    "name": "EPA RACT/BACT/LAER Clearinghouse (RBLC), Virginia determinations",
+    "url": "https://cdxoarapps.epa.gov/oar-rblc/",
+    "what": "harvest_permits.py searches the RBLC's JSON service for Virginia permits for turbines, engines and boilers (Chesterfield, Expedition, the data center engine fleets), which give unit models and ratings.",
+    "proof": {
+      "kind": "html",
+      "expect": "RBLC"
+    }
+  },
+  {
+    "id": "epa-campd",
+    "name": "EPA Clean Air Markets Program Data (CAMPD) unit-level emissions and operating data",
+    "url": "https://campd.epa.gov/",
+    "what": "Read apportioned annual emissions for Virginia for every unit at every GEM plant: operating hours show whether a mothballed unit ran (Commonwealth Chesapeake, Elizabeth River, Possum Point 3 and 4, Bremo). A unit with no operation for two years is a mothballed candidate, raised as a question, never staged from this alone.",
+    "proof": {
+      "sample": "https://api.epa.gov/easey/streaming-services/emissions/apportioned/annual?api_key=DEMO_KEY&year=2024&stateCode=VA",
+      "kind": "json",
+      "expect": "stateCode"
+    },
+    "human_wall": "The DEMO_KEY route is rate limited; a full pull needs a free API key from https://www.epa.gov/power-sector/cam-api-portal, which Baird registers by hand and stores outside the repo. No script registers or signs in for him."
+  },
+  {
+    "id": "dominion-irp",
+    "name": "Dominion Energy Virginia integrated resource plans (2026 update, 2025 update, 2024 plan)",
+    "url": "https://www.dominionenergy.com/about/our-company/irp",
+    "what": "Use scopes/us-va/irp_plans.json and irp_plans.py. Read the 2026 update in full, every alternative portfolio and the request for proposals section, and list every gas resource by year and MW against GEM's plants and placeholders. The SCC copy (PUR-2026-00163) is the same filing.",
+    "proof": {
+      "kind": "html",
+      "expect": "Integrated Resource Plan"
+    }
+  },
+  {
+    "id": "dominion-investors",
+    "name": "Dominion Energy investor materials (earnings slides, 10-K and 10-Q)",
+    "url": "https://investors.dominionenergy.com/",
+    "what": "Read the Q3 2026 earnings slides and the newest 10-K and 10-Q for the generation project list (Chesterfield, Cumberland, Possum Point 6, any new combustion turbines) with capacity, cost and in-service year.",
+    "proof": {
+      "sample": "https://s2.q4cdn.com/510812146/files/content_files/2026-10-30-DE-IR-3Q-2026-earnings-call-slides-vTC.pdf",
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "appalachian-power",
+    "name": "Appalachian Power resource plans and news (Clinch River, any new gas)",
+    "url": "https://www.appalachianpower.com/community/projects/irp/powering-our-future",
+    "what": "Read the newest Virginia plan (PUR-2022-00051 or newer) and the newest West Virginia or AEP-wide plan for Clinch River's 2030 retirement and any Virginia gas addition.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "odec",
+    "name": "Old Dominion Electric Cooperative (Louisa, Marsh Run, Rock Springs, Wildcat Point)",
+    "url": "https://www.odec.com/",
+    "what": "Read ODEC's generation pages, its integrated resource plan and news for Louisa and Marsh Run uprates, Marsh Run unit 4 and any new gas.",
+    "proof": {
+      "kind": "html",
+      "expect": "ODEC"
+    }
+  },
+  {
+    "id": "cooperatives-municipals",
+    "name": "Virginia distribution cooperatives and municipal electric utilities (plans and generation filings)",
+    "url": "https://www.vmdaec.com/",
+    "what": "Use scopes/us-va/irp_plans.json: every cooperative (Rappahannock with PUR-2026-00091 and Hyperscale Generation Services, NOVEC, Shenandoah Valley, A&N, Mecklenburg, Southside, Central Virginia and the others) and every municipal utility (Danville, Martinsville, Bedford, Front Royal, Manassas, Salem, Harrisonburg, Radford and the others) is answered with its plan or what was searched.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "tenaska",
+    "name": "Tenaska news and project pages (Tenaska Virginia, Expedition, Excursion)",
+    "url": "https://www.tenaska.com/news/",
+    "what": "Read Tenaska's releases for the JERA Americas transfer (Tenaska Virginia), Expedition and any Excursion project; cite the release.",
+    "proof": {
+      "kind": "html",
+      "expect": "Tenaska"
+    }
+  },
+  {
+    "id": "ferc-elibrary",
+    "name": "FERC eLibrary (ownership filings, section 203 applications, market-based rate notices)",
+    "url": "https://elibrary.ferc.gov/eLibrary/search",
+    "what": "Search for Tenaska Virginia Partners, Doswell, Hopewell Cogeneration, Wolf Hills and Potomac Energy Center filings that name the immediate owner after a sale.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "nrg",
+    "name": "NRG Energy investor filings (Doswell after the LS Power sale, the NRG data center projects)",
+    "url": "https://www.nrg.com/",
+    "what": "Read NRG's 10-K and 10-Q plant tables and releases for Doswell and the NRG Data Center 3 and 4 projects; the SEC filing address is the citation.",
+    "proof": {
+      "kind": "html",
+      "expect": "NRG"
+    }
+  },
+  {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR full-text search (Dominion, AEP, NRG, Blackstone and data center developers)",
+    "url": "https://efts.sec.gov/LATEST/search-index?q=%22Chesterfield%20Energy%20Reliability%20Center%22&forms=10-K,10-Q,8-K",
+    "what": "Search filings (through fetch.py or url_verifier.py, which send SEC's declared identity) for Chesterfield Energy Reliability Center, Cumberland, Possum Point, Doswell, Wolf Hills and each data center developer for capacity, cost and in-service year.",
+    "proof": {
+      "kind": "json"
+    }
+  },
+  {
+    "id": "eia-860m",
+    "name": "EIA-860M newest monthly generator file",
+    "url": "https://www.eia.gov/electricity/data/eia860m/",
+    "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Virginia in the October 2026 file (work/eia/october_generator2026.xlsx) and account for every gas or oil plant GEM lacks (Low Moor 3799, Northern Neck 3800, Buchanan Generation 55738, in work/ids_us-virginia.md), every planned unit and every retirement since 2020.",
+    "proof": {
+      "kind": "html",
+      "expect": "860M"
+    }
+  },
+  {
+    "id": "eia-860",
+    "name": "EIA-860 annual survey, ownership and plant tables",
+    "url": "https://www.eia.gov/electricity/data/eia860/",
+    "what": "Read the newest annual Ownership, Plant and Generator tables for Virginia to confirm owners, shares and nameplates (Bear Garden 559 against 642.8 MW, Louisa 5, Remington 2) and the Proposed Generator table.",
+    "proof": {
+      "kind": "html",
+      "expect": "860"
+    }
+  },
+  {
+    "id": "eip-oil-gas-watch",
+    "name": "Environmental Integrity Project Oil and Gas Watch, Virginia power plant projects",
+    "url": "https://oilandgaswatch.org/",
+    "what": "Use work/ids_us-virginia.md from match_ids.py and the public facility pages for every Virginia power project EIP lists, and chase each to the permit it cites (Gordonsville proposed, Remington Technology Park proposed).",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "possible-updates-sheet",
+    "name": "Possible updates sheet, Virginia rows",
+    "url": "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs",
+    "what": "Read the gas and oil plants tab through the work profile for every Virginia row and answer each in a record or a coverage note."
+  },
+  {
+    "id": "captive-lng-sheet",
+    "name": "Captive LNG sheet, Virginia rows",
+    "url": "https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3",
+    "what": "Use work/captive_us-virginia.json from captive_lng.py. Virginia has no captive LNG rows (zero on 2026-11-25); record that."
+  },
+  {
+    "id": "data-centers",
+    "name": "Data center gas generation in Virginia",
+    "url": "https://www.datacenterdynamics.com/en/search/?q=Virginia%20gas%20turbines",
+    "what": "Use scopes/us-va/work/permits/_data_centers.md from data_center_fleets.py --state Virginia, then search trade press, the DEQ data center table and weekly list, the SCC large load and data center cases, and county records for on-site gas generation and backup fleets (Loudoun, Prince William, Fauquier, Culpeper, Stafford, Louisa, Caroline, Chesterfield, Henrico, Charles City, Goochland, Shenandoah, Pittsylvania, Wise). A gas-fired data center plant at 50 MW is an add, and a backup fleet at 50 MW summed nameplate is an add with Backup Power yes; capacity unknown means add with capacity blank. Every site at or above the threshold is answered under data_centers.",
+    "proof": {
+      "kind": "html",
+      "expect": "Virginia"
+    }
+  },
+  {
+    "id": "state-news",
+    "name": "Virginia news for power plant announcements (Cardinal News, Virginia Mercury, Richmond Times-Dispatch, Daily Progress, Danville Register and Bee, InsideNoVa, Loudoun Times-Mirror, Prince William Times, Loudoun Now, Fauquier Now, WTOP, VPM, WHRO, SWVA Today, Virginia Business, Utility Dive, RTO Insider, Data Center Dynamics)",
+    "url": "https://cardinalnews.org/?s=gas+plant",
+    "what": "Search each outlet for gas plant, power plant, combined cycle, peaker, turbines, generators, data center and each utility and developer name since 2024-01-01, and chase every story to the primary document. A story is the second publisher on a status change, never the only source for a capacity. Routes (2026-11-24): Cardinal News, Utility Dive, RTO Insider, the Lee papers (/search/?f=rss&t=article&l=25), WTOP and VPM plain; Virginia Mercury pages browser-fingerprint, its /feed/ plain; Virginia Business and Data Center Dynamics through fetch.py; the Washington Post through Wayback copies; Loudoun Now, Fauquier Now, WHRO and SWVA Today by site search.",
+    "proof": {
+      "kind": "html",
+      "expect": "gas"
+    }
+  },
+  {
+    "id": "local-planning-records",
+    "role": "local_records",
+    "name": "County, city and town planning records (agendas, packets, minutes, conditional and special use permits, rezonings, site plans, tax abatements)",
+    "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter",
+    "what": "Use batches/us-va/harvest/local_records.md from scopes/us-va/harvest_local.py, which reads every agenda, packet and minutes file since 2024-01-01 from the CivicPlus AgendaCenter bodies (Cumberland, Louisa, Hanover, Caroline, Wise, Mecklenburg, Chesapeake, Powhatan, Goochland, Dinwiddie, Russell, King George, Charles City, Botetourt), CivicClerk (Chesterfield, Stafford, Surry, Orange), Granicus (Prince William, Fauquier, Frederick, Leesburg, Manassas, old Loudoun), eSCRIBE (Loudoun since July 2026), BoardDocs (Accomack, Culpeper County), static pages (Fluvanna, Henrico, Brunswick, Greensville, Town of Remington) and Legistar (Richmond), and searches each for every GEM plant and lead name and the power and data center terms. Opened for every lead and every in-development plant.",
+    "proof": {
+      "kind": "html",
+      "expect": "Agenda"
+    },
+    "human_wall": "Bodies that post nothing online are listed under not_posted in local_records.json with the clerk's public contact; Baird or the reviewer emails each clerk for the records that name the plant, from the drafts in batches/us-va/drafts_for_baird.md. No script signs in."
+  },
+  {
+    "id": "local-land-use-portals",
+    "role": "local_records",
+    "name": "County land use and permit portals (Tyler EnerGov, Accela Citizen Access, eTRAKiT)",
+    "url": "https://loudouncountyvaeg.tylerhost.net/prod/selfservice",
+    "what": "harvest_local.py searches each portal anonymously for every GEM plant and lead name and for data center, generator and power plant: EnerGov (Loudoun LandMARC, Manassas, Accomack, Goochland, Dinwiddie, Fauquier), Accela (Chesterfield, Chesapeake) and Hanover's eTRAKiT. Site plans, conditional use cases and building permits name generator fleets before an air permit exists (Loudoun Energy Center peaker site plan STPL-2001-0064, Goochland CU-2026-00014).",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "Prince William County's land use portal answered every search with a server error and its eService site blocks automated browsers; Baird runs the Digital Gateway and data center searches there in a browser if the harvester still fails, from the list in drafts_for_baird.md. No script signs in."
+  }
+]

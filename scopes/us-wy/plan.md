@@ -12,6 +12,8 @@ Settled by the request (Baird 2026-11-24):
 - Data center engine fleets and gas plants at the summed 50 MW threshold are adds.
 - Models per step follow `docs/workflows.md`. Harvesters and the per-plant sweep run on Sonnet. The scope-wide agent, the resource plan reading and the location review run on Opus. Gates and merge calls stay in the main loop.
 
+Answered by Baird 2026-11-25 (these settle the list below): project calls, including Shute Creek, Prometheus and Evanston and the conversion timepoints, are the run's to make and go on the review page as staged suggestions under the usual rules, nothing waits for Baird; PacifiCorp's plan is read in full here and again in the Utah run, as often as each state needs; the order is Virginia, Wyoming, Utah, Arizona, Georgia, then North Carolina.
+
 For Baird to confirm:
 
 - **Nobody is working Wyoming right now.** No row carries an "ALQ42026" note. Andrew Mkali edited the in-development rows in spring 2026 and holds the one open comment thread (see below). Confirm Amalia has not started, and treat those edits as the baseline.
@@ -124,7 +126,7 @@ Probed with `python scripts/fetch.py <url> --head 2000`. Worked with plain curl 
 
 Same stages as Wisconsin.
 
-- **A. Start and build.** Confirm the pull is current, build the harvest files and tests above, write `coverage.json`, `queues.json` and `irp_plans.json`, run `access_check.py --scope us-wy`, and stop at the access checkpoint for Baird.
+- **A. Start and build.** Confirm the pull is current, build the harvest files and tests above, write `coverage.json`, `queues.json` and `irp_plans.json`, run `access_check.py --scope us-wy`, and go straight on; there is no checkpoint (changed 2026-12-01, `notes/autonomous_run_plan_2026-12-01.md`).
 - **B. Harvest.** The three harvesters, `pull_queues.py --state WY`, `check_existing_links.py`, `data_center_fleets.py --state Wyoming`, `irp_plans.py`, `captive_lng.py`, `validation_report.py`, `location_candidates.py`, `match_ids.py`, `assigned_comments.py`.
 - **C. Briefs and sweep.** `build_state_brief.py` with every flag, `build_sweep_args.py`, one Sonnet agent per plant or plant group, one Opus scope-wide agent and one Opus agent for the resource plans.
 - **D. Location.** The ladder on the four approximate plants and every add.

@@ -146,3 +146,68 @@ def test_writes_only_under_work(tmp_path):
         assert "outside work" in str(e)
     else:
         raise AssertionError("expected refusal")
+
+
+# ---------------------------------------------------------------- Virginia DEQ equipment tables (ekW)
+
+VA = Path(__file__).parent / "fixtures" / "data_center_fleets_va"
+
+
+def va(name):
+    return (VA / name).read_text()
+
+
+def test_ekw_is_an_electrical_rating():
+    u = one(dcf.parse_generator_lines("Four (4) Cummins 900DQFAD 900 ekW diesel emergency generators."))
+    assert u["count"] == 4 and u["mw_each"] == 0.9 and u["kw_each"] == 900
+    # a space after the thousands comma is read as one number
+    u = one(dcf.parse_generator_lines("Six (6) emergency diesel generators, 2, 000 ekW each."))
+    assert u["count"] == 6 and u["mw_each"] == 2.0
+
+
+def test_va_table_counts_phrase_and_adds_both_tables():
+    units = dcf.parse_va_equipment_table(va("74232_table.txt"))
+    assert sorted((u["count"], u["kw_each"]) for u in units) == [(1, 1500.0), (1, 1588.0), (62, 2250.0)]
+    assert round(dcf.sum_fleet(units), 3) == 142.588     # the bhp column is never used
+    assert not any(u.get("uncertain") for u in units)
+
+
+def test_va_table_units_tags_and_reference_ranges():
+    units = dcf.parse_va_equipment_table(va("74085_table.txt"))
+    assert sorted((u["count"], u["kw_each"]) for u in units) == [
+        (1, 600.0), (1, 750.0), (1, 1600.0), (1, 2000.0), (6, 2500.0), (90, 2500.0)]
+    assert round(dcf.sum_fleet(units), 2) == 244.95
+
+
+def test_va_table_bare_parenthesis_counts():
+    units = dcf.parse_va_equipment_table(va("74342_table.txt"))
+    assert sorted((u["count"], u["kw_each"]) for u in units) == [
+        (1, 400.0), (1, 600.0), (1, 750.0), (2, 750.0), (2, 2000.0), (44, 2800.0), (52, 2750.0)]
+    assert round(dcf.sum_fleet(units), 2) == 273.45
+
+
+def test_va_table_one_engine_per_row_with_ekw_on_its_own_line():
+    units = dcf.parse_va_equipment_table(va("73643_rows.txt"))
+    assert units and all(u["count"] == 1 and u["kw_each"] == 2500.0 for u in units)
+
+
+def test_va_table_word_counts_and_wrapped_references():
+    units = dcf.parse_va_equipment_table(va("74086_table.txt"))
+    assert sorted((u["count"], u["kw_each"]) for u in units) == [(1, 750.0), (10, 2250.0), (28, 2250.0)]
+
+
+def test_va_table_spaced_thousands_and_prefixed_ranges():
+    units = dcf.parse_va_equipment_table(va("72367_range.txt"))
+    u = one(units)
+    assert u["count"] == 7 and u["kw_each"] == 2000.0
+
+
+def test_va_table_wins_in_extract_fleet_and_names_its_basis():
+    fleet = dcf.extract_fleet(va("74232_table.txt"))
+    assert fleet["method"] == "equipment table"
+    assert round(dcf.sum_fleet(fleet["units"]), 3) == 142.588
+    assert dcf.classify(dcf.sum_fleet(fleet["units"]), 50, True) == "at_threshold"
+
+
+def test_va_table_ignores_text_without_a_table():
+    assert dcf.parse_va_equipment_table("Each engine shall operate at 300 ekW (electrical kilowatt) output.") == []

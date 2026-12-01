@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+
+
+<!--[if lt IE 7]>
+<html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>
+<html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>
+<html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en">
+<!--<![endif]-->
+
+<head>
+<title>Air Quality Permitting Notices - Utah Department of Environmental Quality</title>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;family=Source+Code+Pro:wght@400;600&amp;display=swap" rel="stylesheet" />
+    <!-- Google ANalytics -->
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        let f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&amp;l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-54M499X');</script>
+
+    <!-- BEGIN CUSTOM DTS HEADER JQuery/etc loads -->
+    
+    <script src="/js/jquery/jquery-1.11.1.min.js"></script>
+    <script src="/js/jquery/jquery-ui.min.js"></script>
+    <script src="/js/third-party/datatables/js/jquery.dataTables.js"></script>
+    <script src="/js/third-party/tabletools/js/dataTables.tableTools.js"></script>
+    <script src="/js/jquery/json2.js"></script>
+    <script src="/js/jquery/plugins/jquery.cookie.js"></script>
+    <link rel="stylesheet" type="text/css" href="/js/jquery/jquery-ui.min.css" />
+    
+    
+    <script src="/js/utahaq.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="/js/third-party/datatables/css/jquery.dataTables.css" />
+    <link rel="stylesheet" type="text/css" href="/js/third-party/tabletools/css/dataTables.tableTools.css" />
+    <link rel="stylesheet" type="text/css" href="/css/style-aq-noi-app.css" />
+    <!-- END CUSTOM DTS HEADER JQuery/etc loads -->
+
+    <!-- BEGIN SHARED DEQ HEADER -->
+    <!-- ~~~~~~~~~~ META TAGS ~~~~~~~~~~ -->
+    
+    <meta name="URL" content="http://www.deq.utah.gov" />
+    <meta name="Description" content="Utah DEQ: Division of Air Quality: Public Notices" />
+    <meta name="contactOrganization" content="Utah Department of Environmental Quality" />
+    <meta name="contactStreetAddress1" content="P.O. Box 144810" />
+    <meta name="contactState" content="UT" />
+    <meta name="contactZipcode" content="84114" />
+    <meta name="contactPhoneNumber" content="1-800-458-0145" />
+    <meta name="medium" content="Web page" />
+    <meta name="accessConstraints" content="none" />
+    <meta name="agencyProgram" content="Environmental Quality" />
+    <meta name="docType" content="homepage" />
+    <meta name="govType" content="state" />
+    <meta name="medium" content="HTML" />
+    <meta name="language" content="en-us" />
+    <meta name="robots" content="all" />
+    <meta name="revisit-after" content="7 days" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="mask-icon" href="safari-pinned-tab.svg" color="#1ab7da" />
+    <meta name="msapplication-TileColor" content="#1ab7da" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link href="css/style.css" rel="stylesheet" type="text/css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Utah Design System footer styles (primary CDN, JS fallback will swap if needed) -->
+    <link id="utahds-footer-css" rel="stylesheet" href="https://unpkg.com/@utahdts/utah-design-system-header@v5/dist/style.css" />
+
+    
+
+
+    </head>
+<body class="onecolumn legacy" id="air-quality">
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-54M499X" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+
+<main id="main-content" tabindex="-1">
+    <div id="content-wrapper" class="site clearfix">
+        <div class="content">
+
+            <table id="secMenu">
+                <tr>
+                    <th style="font-size: 18px;">NSR</th>
+                    <th style="font-size: 18px;">Title V</th>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="menu-secondary">
+                            <!--<a class="button aq-v dark medium" href="NOI_Pub_C">NOIs Recd Last 10 Days</a>-->
+                            <a class="button button--solid button--primary-color" href="NOI_Pub_H">List Current Applications (NOI)</a>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="menu-secondary">
+                            <a class="button button--solid button--primary-color aq-v dark medium" href="OPS_OutForCmt">Draft Permit/Public Comment</a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="menu-secondary">
+                            <a class="button button--solid button--primary-color aq-v dark medium" href="AOsOutForCmt">Draft Permits (ITA)</a>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="menu-secondary">
+                            <a class="button button--solid button--primary-color aq-v dark medium" href="OPS_OutForEPA">Proposed Permit/EPA Comment</a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="menu-secondary">
+                            <a class="button button--solid button--primary-color aq-v dark medium" href="AOsIssuedAll">Permits (AO) Issued</a>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="menu-secondary">
+                            <a class="button button--solid button--primary-color aq-v dark medium" href="OPS_Issued">Permits Issued</a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="menu-secondary">
+                            <a class="button button--solid button--primary-color aq-v dark medium" href="PBRRegistration">PBR Registration</a>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="menu-secondary">
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- end #menu-secondary -->
+
+            <h1 class="center">NSR - Permits (AO) Issued </h1>
+            
+            
+                <div id="filter">
+                    
+                    <div id="showAll" class="leftnavtitle">
+                        Currently showing Issued since July 1, 2008. &nbsp; <a class="Menu1_1 Menu1_3" href="AOsIssued">Show
+                        Issued within the last 30 days.</a>
+                    </div>
+                    <br />
+                </div>
+            
+            
+            <div>
+            <input type="hidden" id="reportType" value="aosissued" />
+            <input type="hidden" id="startDate" value="&quot;07/01/1900&quot;" />
+            <input type="hidden" id="endDate" value="" />
+            <div style="width: 100%;">
+            <table id="report" class="display" cellspacing="0">
+                <thead style="background-color:#D5E1ED;font-weight:bold;">
+                <tr></tr>
+                </thead>
+
+                <tfoot>
+                <tr></tr>
+                </tfoot>
+            </table>
+            </div>
+            <form method="post" action="/"><input type="hidden" name="_csrf" value="51447e05-a2fe-42c1-a549-bfc7060f469b" /></form>
+        </div>
+
+            <p><em>The information on this site is intended to comply with the Utah Administrative Code, Rules R307-401-7
+                and R307-415-7i. The draft permits listed above under "Draft Permits (ITA)" and "Draft Permit/Public
+                Comment" are available for public review and comment. To submit comments, obtain the administrative record,
+                or request a public hearing, please click on the email address of the contact person for the respective
+                draft permit.</em></p>
+        </div><!-- end #content -->
+    </div><!-- end #content-wrapper -->
+</main>
+
+<div id="footer-wrapper">
+    <footer id="footer" aria-label="Department of Environmental Quality footer">
+        <div id="footermenu-wrapper">
+            <div class="deq-footer-social-row">
+                <p class="deq-footer-heading">Follow us online</p>
+                <ul id="menu-socialmedia" class="menu">
+                    <li class="menu-item"><a href="https://www.facebook.com/utahdeq/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-square-facebook fa-xl"></i><span class="text">Facebook</span></a></li>
+                    <li class="menu-item"><a href="https://x.com/UtahDEQ" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fa-brands fa-square-x-twitter fa-xl"></i><span class="text">X (Twitter)</span></a></li>
+                    <li class="menu-item"><a href="https://youtube.com/user/UtahDEQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-sharp fa-solid fa-circle-play fa-xl"></i><span class="text">YouTube</span></a></li>
+                    <li class="menu-item"><a href="https://deq.utah.gov/general/contact" target="_blank" rel="noopener noreferrer" aria-label="Contact DEQ"><i class="fa-solid fa-envelope fa-xl"></i><span class="text">Contact DEQ</span></a></li>
+                </ul>
+            </div>
+
+            <div class="deq-footer-main-row">
+                <div class="deq-footer-logo-column">
+                    <a href="https://deq.utah.gov/" class="deq-footer-logo-link" aria-label="Utah Department of Environmental Quality home">
+                        <img src="img/branding/DEQ%20logo%20large%20white.png" alt="Logo for the Utah Department of Environmental Quality" class="deq-footer-logo" />
+                    </a>
+                </div>
+
+                <div class="deq-footer-contact-column">
+                    <address class="deq-footer-address">
+                        195 North 1950 West<br />
+                        Salt Lake City, Utah 84116<br /><br />
+                        Office: <a href="tel:8015364000">(801) 536-4000</a><br />
+                        Environmental Incidents: <a href="tel:8015364123">(801) 536-4123</a><br /><br />
+                        <h2 class="deq-footer-heading">Hours</h2>Monday-Friday<br /> 8:00 a.m. to 5:00 p.m.
+                    </address>
+                </div>
+
+                <nav class="deq-footer-menu" aria-label="Footer menu">
+                    <h2 class="deq-footer-heading">Menu</h2>
+                    <ul id="menu-footermenu" class="menu vertical-menu vertical-menu--inline">
+                        <li class="menu-item"><a href="https://deq.utah.gov/">Home</a></li>
+
+                        <li class="menu-item vertical-menu__item">
+                            <span class="vertical-menu__title">
+                                <button aria-controls="footer-menu-divisions" aria-expanded="false" aria-haspopup="menu" class="menu-item__button-title" id="footer-menu-divisions-btn" type="button">
+                                    <span class="vertical-menu__link-text">Divisions</span>
+                                </button>
+                                <span class="menu-chiclet"></span>
+                            </span>
+                            <ul id="footer-menu-divisions" class="menu-item__sub-menu vertical-menu" hidden="hidden">
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/division-air-quality">Air Quality</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/division-drinking-water">Drinking Water</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/division-environmental-response-remediation">Environmental Response and Remediation</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/division-waste-management-radiation-control">Waste Management and Radiation Control</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/division-water-quality">Water Quality</a><span class="menu-chiclet"></span></span></li>
+                            </ul>
+                        </li>
+
+                        <li class="menu-item vertical-menu__item">
+                            <span class="vertical-menu__title">
+                                <button aria-controls="footer-menu-incidents" aria-expanded="false" aria-haspopup="menu" class="menu-item__button-title" id="footer-menu-incidents-btn" type="button">
+                                    <span class="vertical-menu__link-text">Incidents and Records</span>
+                                </button>
+                                <span class="menu-chiclet"></span>
+                            </span>
+                            <ul id="footer-menu-incidents" class="menu-item__sub-menu vertical-menu" hidden="hidden">
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/report-an-incident">Report an Incident</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/records-request">Records Request (GRAMA)</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/administrative-proceedings">Legal Proceedings</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://enviro.deq.utah.gov/">Search the Interactive Map</a><span class="menu-chiclet"></span></span></li>
+                            </ul>
+                        </li>
+
+                        <li class="menu-item vertical-menu__item">
+                            <span class="vertical-menu__title">
+                                <button aria-controls="footer-menu-permits" aria-expanded="false" aria-haspopup="menu" class="menu-item__button-title" id="footer-menu-permits-btn" type="button">
+                                    <span class="vertical-menu__link-text">Permits and Businesses</span>
+                                </button>
+                                <span class="menu-chiclet"></span>
+                            </span>
+                            <ul id="footer-menu-permits" class="menu-item__sub-menu vertical-menu" hidden="hidden">
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/find-a-permit">Find a Permit</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/payment-portal">Payment Portal</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/certification">Certification</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/sbeap">Small Business Assistance (SBEAP)</a><span class="menu-chiclet"></span></span></li>
+                            </ul>
+                        </li>
+
+                        <li class="menu-item vertical-menu__item">
+                            <span class="vertical-menu__title">
+                                <button aria-controls="footer-menu-participate" aria-expanded="false" aria-haspopup="menu" class="menu-item__button-title" id="footer-menu-participate-btn" type="button">
+                                    <span class="vertical-menu__link-text">Participate</span>
+                                </button>
+                                <span class="menu-chiclet"></span>
+                            </span>
+                            <ul id="footer-menu-participate" class="menu-item__sub-menu vertical-menu" hidden="hidden">
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/public-notices">Public Notices</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/effective-comments">Making a Public Comment</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/boards">Board Meetings</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/email">Subscribe to Email</a><span class="menu-chiclet"></span></span></li>
+                            </ul>
+                        </li>
+
+                        <li class="menu-item vertical-menu__item">
+                            <span class="vertical-menu__title">
+                                <button aria-controls="footer-menu-about" aria-expanded="false" aria-haspopup="menu" class="menu-item__button-title" id="footer-menu-about-btn" type="button">
+                                    <span class="vertical-menu__link-text">About</span>
+                                </button>
+                                <span class="menu-chiclet"></span>
+                            </span>
+                            <ul id="footer-menu-about" class="menu-item__sub-menu vertical-menu" hidden="hidden">
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/about">About DEQ</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/leadership">DEQ Leadership</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/boards">Boards</a><span class="menu-chiclet"></span></span></li>
+                                <li class="vertical-menu__item"><span class="vertical-menu__title"><a class="vertical-menu__link-title" href="https://deq.utah.gov/general/accessibility-statement">Accessibility</a><span class="menu-chiclet"></span></span></li>
+                            </ul>
+                        </li>
+
+                        <li class="menu-item"><a href="https://deq.utah.gov/general/contact">Contact DEQ</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div><!-- end #footermenu-wrapper -->
+    </footer><!-- end #footer -->
+</div><!-- end #footer-wrapper -->
+
+<div class="utds-footer utah-design-system" style="display: none;" aria-hidden="true">
+    <div class="utds-footer__horizontal-divider">
+        <hr />
+    </div>
+    <div class="utds-footer__utah-logo-wrapper">
+        <div class="utah-logo-svg" id="utah-logo-svg__footer">
+            <svg viewBox="0 0 155 40" role="presentation">
+                <g>
+                    <path d="M45.233 24.1476V11.3603C45.233 10.2609 44.7708 9.72113 43.479 9.72113H42.1873V7.27185H54.9868V9.72113H53.695C52.3834 9.72113 51.94 10.2609 51.94 11.3603V24.0891C51.94 27.8111 54.2345 29.2967 57.7424 29.2967C61.2504 29.2967 63.7942 27.8122 63.7942 24.0891V11.3603C63.7942 10.2609 63.3508 9.72113 62.0017 9.72113H59.3795V7.27185H69.7302V9.72113H68.4197C67.1091 9.72113 66.6657 10.2609 66.6657 11.3603V24.1476C66.6657 30.2614 62.5213 33.1732 56.1022 33.1732C49.6831 33.1732 45.2309 30.2614 45.2309 24.1476H45.233Z"></path>
+                    <path d="M77.6977 30.28H79.0469C80.3376 30.28 80.781 29.7402 80.781 28.6408V9.72093H79.1815C76.695 9.72093 75.4805 10.434 74.9222 13.1924L74.3442 15.8933H72.1082V7.27161H96.164V15.8932H93.9468L93.3687 13.1923C92.7907 10.3953 91.5949 9.72088 89.1085 9.72088H87.5089V28.6408C87.5089 29.7402 87.9325 30.1254 89.2441 30.1254H90.5734V32.7292H77.6977L77.6977 30.28Z"></path>
+                    <path d="M110.855 30.28H112.648C113.824 30.28 114.21 29.7403 113.747 28.5052L112.204 24.4167H103.531L101.988 28.5052C101.526 29.7392 101.911 30.28 103.087 30.28H105.014V32.7293H95.1843V30.28H95.9742C97.3619 30.28 97.9786 29.7591 98.5765 28.1972L106.575 7.27161H112.57L120.57 28.1972C121.167 29.7591 121.784 30.28 123.172 30.28H123.807V32.7293H110.854V30.28H110.855ZM111.163 21.6396L107.887 12.8645L104.572 21.6396H111.164H111.163Z"></path>
+                    <path d="M142.202 30.28H143.493C144.804 30.28 145.247 29.7402 145.247 28.6408V21.0413H135.59V28.6408C135.59 29.7402 136.034 30.28 137.344 30.28H138.636V32.7292H125.838V30.28H127.129C128.421 30.28 128.883 29.7402 128.883 28.6408V11.36C128.883 10.2607 128.421 9.72088 127.129 9.72088H125.838V7.27161H138.636V9.72088H137.344C136.034 9.72088 135.59 10.2606 135.59 11.36V18.2642H145.247V11.36C145.247 10.2607 144.804 9.72088 143.493 9.72088H142.202V7.27161H155V9.72088H153.708C152.417 9.72088 151.954 10.2606 151.954 11.36V28.6408C151.954 29.7402 152.417 30.28 153.708 30.28H155V32.7292H142.202V30.28Z"></path>
+                    <path d="M17.3196 17.6045C15.1806 17.6045 13.1814 17.4709 11.6904 17.2276C10.9224 17.1023 10.0929 16.9248 9.49504 16.6158C9.15908 17.3749 8.89197 18.1642 8.6958 18.9722C9.28115 19.3794 12.2538 19.9317 17.3123 19.9317C22.3708 19.9317 25.3361 19.3815 25.9267 18.9743C25.7305 18.1684 25.4645 17.3811 25.1306 16.6242C24.5338 16.9291 23.7115 17.1044 22.9499 17.2287C21.4588 17.472 19.4596 17.6056 17.3207 17.6056L17.3196 17.6045Z"></path>
+                    <path d="M17.3103 24.9377H17.3082C14.6965 24.9377 12.258 24.7874 10.4414 24.516C9.14447 24.3218 8.22838 24.0806 7.64403 23.7664L7.26006 25.5255C7.19222 25.8366 7.27258 26.1676 7.49483 26.3983C8.3525 27.292 11.0299 27.8475 14.1549 28.0677C15.0272 28.0656 15.5855 27.4706 15.7347 26.7575C15.8787 26.0705 16.4442 25.4472 17.3186 25.4472C18.193 25.4472 18.7585 26.0695 18.9025 26.7575C19.0517 27.4664 19.6057 28.0594 20.4707 28.0667C23.5926 27.8464 26.2669 27.291 27.1245 26.3983C27.3468 26.1666 27.4271 25.8366 27.3593 25.5255L26.9753 23.7664C26.39 24.0806 25.4738 24.3218 24.1769 24.516C22.3603 24.7885 19.9208 24.9377 17.3092 24.9377H17.3103Z"></path>
+                    <path d="M17.3197 14.0338C15.7848 14.0338 14.3501 13.9524 13.2796 13.8041C12.6201 13.7133 11.9878 13.5901 11.5475 13.3615C11.4098 13.5212 11.2773 13.682 11.15 13.8448C10.7389 14.371 10.3716 14.9265 10.0492 15.5048C10.7629 15.8859 13.2608 16.3526 17.3197 16.3526C21.3786 16.3526 23.8442 15.8922 24.5767 15.5121C24.2522 14.9306 23.8849 14.3731 23.4717 13.8448C23.3465 13.6851 23.2161 13.5264 23.0804 13.3688C22.6401 13.5933 22.0141 13.7143 21.3609 13.8052C20.2903 13.9534 18.8557 14.0349 17.3208 14.0349L17.3197 14.0338Z"></path>
+                    <path d="M12.5001 12.3875C13.2503 12.5838 14.8927 12.78 17.3197 12.78C19.7467 12.78 21.3692 12.5859 22.1246 12.3906C20.8746 11.2683 19.2771 10.4164 17.3103 10.4164C15.3435 10.4164 13.7501 11.2672 12.5001 12.3875Z"></path>
+                    <path d="M17.3112 21.1834C14.855 21.1834 12.5616 21.0497 10.8525 20.8055C9.90505 20.6708 9.15589 20.5037 8.62587 20.3095C8.57264 20.2897 8.49859 20.2625 8.41508 20.2281L7.93823 22.4153C7.93823 22.4153 8.05719 22.5437 8.04883 22.5323C8.06345 22.5511 8.4307 22.9948 11.0841 23.3414C12.7849 23.5638 14.9948 23.6859 17.3091 23.6859C19.6234 23.6859 21.8333 23.5638 23.5341 23.3414C26.1875 22.9948 26.5548 22.5511 26.5694 22.5323C26.561 22.5427 26.6789 22.4112 26.6789 22.4112L26.2021 20.225C25.5478 20.5121 24.6537 20.6802 23.7688 20.8055C22.0597 21.0487 19.7663 21.1834 17.3101 21.1834H17.3112Z"></path>
+                    <path d="M17.3102 0L0 9.99975V30.0003L17.3102 40L34.6204 30.0003V9.99975L17.3102 0ZM32.1163 28.5532L17.3103 37.107L2.5042 28.5532V11.4468L17.3102 2.89299L32.1162 11.4467L32.1163 28.5532Z"></path>
+                </g>
+            </svg>
+        </div>
+        <div class="utds-footer__vertical-divider" role="separator" aria-orientation="vertical"></div>
+        <div class="utds-footer__official-site-wrapper">
+            <div class="utds-footer__official-site">An official website of the <span class="whitespace-no-wrap">state of Utah</span></div>
+            <div class="utds-footer__copyright">©<span class="utds-footer__copyright-year"></span> state of Utah</div>
+        </div>
+    </div>
+    <div class="utds-footer__links">
+        <ul>
+            <li><a href="https://www.utah.gov/index.html" target="_blank" rel="noreferrer">Utah.gov Home</a></li>
+            <li><a href="https://www.utah.gov/support/disclaimer.html" target="_blank" rel="noreferrer" id="utds-footer-terms-link">Terms of Use</a></li>
+            <li><a href="https://www.utah.gov/support/privacypolicy.html" target="_blank" rel="noreferrer" id="utds-footer-privacy-link">Privacy Policy</a></li>
+            <li><a href="https://www.utah.gov/support/accessibility.html" target="_blank" rel="noreferrer">Accessibility</a></li>
+            <li><a href="https://www.utah.gov/support/translate.html" target="_blank" rel="noreferrer">Translate</a></li>
+        </ul>
+    </div>
+</div>
+
+<!-- Utah Design System required/footer legal bar target -->
+<div class="utah-design-system" id="utahds-footer-container">
+    <footer id="utahds-footer-target" aria-label="Utah Design System Footer"></footer>
+</div>
+
+
+
+
+<script>
+    /*<![CDATA[*/
+    const appRootUrl = '/';
+
+    $(function () {
+        let configuration = {
+            rootUrl: '/'
+        };
+        utahaq.init(configuration);
+    });
+
+    let ownerSelected = false;
+    const downloadingMessageElement = document.getElementById("downloadingMessage");
+    if (downloadingMessageElement) {
+        downloadingMessageElement.style.display = "none";
+    }
+
+    function toggleDropdown() {
+        let dropdown = document.getElementById("myDropdown");
+        if (dropdown.style.display === "block") {
+            dropdown.style.display = "none";
+        } else {
+            dropdown.style.display = "block";
+        }
+    }
+
+    function filterDropdown() {
+        let input, filter, ul, li, i, txtValue;
+        input = document.getElementById("filterInput");
+        filter = input.value.toUpperCase();
+        ul = document.getElementById("dropdownList");
+        li = ul.getElementsByTagName("li");
+        for (i = 0; i < li.length; i++) {
+            txtValue = li[i].textContent || li[i].innerText;
+            if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                li[i].style.display = "";
+            } else {
+                li[i].style.display = "none";
+            }
+        }
+    }
+
+    function sendSelectedValueToJavaResetPoint(selectedValue) {
+        // Define the URL with the selected value as a query parameter
+        let url = appRootUrl + "workbook/downloadEIWorkbook?companyId=" + selectedValue;
+        ownerSelected = true;
+
+        if(ownerSelected){
+            document.getElementById("downloadingMessage").style.display = "block";
+            document.getElementById("filterDropdownButton").disabled = true;
+        }
+
+        fetch(url)
+            .then(response => {
+                if (!response.ok) {
+                    document.getElementById("downloadingMessage").style.display = "none";
+                    document.getElementById("filterDropdownButton").disabled = false;
+                    throw new Error("Network response was not ok");
+                }
+                // Handle the response (e.g., initiate download, update UI)
+                return response;
+            })
+            .then(response => response.blob())
+            .then(blob => {
+                // Assuming the response is a Blob, you can use it as needed
+                // For example, you can create a download link and trigger a click event
+                let downloadLink = document.createElement("a");
+                downloadLink.href = URL.createObjectURL(blob);
+                downloadLink.download = `${selectedValue}_workbook.xlsx`;
+                downloadLink.click();
+
+                // Hide the downloading message after successful download
+                document.getElementById("downloadingMessage").style.display = "none";
+                document.getElementById("filterDropdownButton").disabled = false;
+            })
+            .catch(error => {
+                document.getElementById("downloadingMessage").style.display = "none";
+                console.error('There was a problem with the fetch operation:', error);
+            });
+    }
+
+    // Add event listeners
+    const filterInputElement = document.getElementById("filterInput");
+    if (filterInputElement) {
+        filterInputElement.addEventListener("keyup", filterDropdown);
+    }
+
+    // Footer collapsible menu sections
+    function setFooterSectionCollapsedState(toggleButton, sectionMenu, collapsed) {
+        if (toggleButton) {
+            toggleButton.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+        }
+
+        if (!sectionMenu) {
+            return;
+        }
+
+        sectionMenu.hidden = collapsed;
+        if (collapsed) {
+            sectionMenu.setAttribute('hidden', 'hidden');
+            sectionMenu.style.display = 'none';
+        } else {
+            sectionMenu.removeAttribute('hidden');
+            sectionMenu.style.display = 'block';
+        }
+    }
+
+    const footerSectionIdsToCollapse = [
+        'footer-menu-divisions',
+        'footer-menu-incidents',
+        'footer-menu-permits',
+        'footer-menu-participate',
+        'footer-menu-about'
+    ];
+
+    for (let i = 0; i < footerSectionIdsToCollapse.length; i++) {
+        const sectionId = footerSectionIdsToCollapse[i];
+        const sectionMenu = document.getElementById(sectionId);
+        const sectionToggle = document.querySelector('.deq-footer-menu button[aria-controls="' + sectionId + '"]');
+
+        setFooterSectionCollapsedState(sectionToggle, sectionMenu, true);
+    }
+
+    const footerMenuToggleButtons = document.querySelectorAll('.deq-footer-menu button[aria-controls]');
+    for (let i = 0; i < footerMenuToggleButtons.length; i++) {
+        const toggleButton = footerMenuToggleButtons[i];
+        const controlledId = toggleButton.getAttribute('aria-controls');
+        const controlledMenu = controlledId ? document.getElementById(controlledId) : null;
+        if (!controlledMenu) {
+            continue;
+        }
+
+        // Default collapsed
+        setFooterSectionCollapsedState(toggleButton, controlledMenu, true);
+
+        toggleButton.addEventListener('click', function () {
+            const expanded = toggleButton.getAttribute('aria-expanded') === 'true';
+            setFooterSectionCollapsedState(toggleButton, controlledMenu, expanded);
+        });
+    }
+
+    let items = document.querySelectorAll("#dropdownList li");
+    for (let i = 0; i < items.length; i++) {
+        items[i].addEventListener("click", function () {
+            let selectedValue = this.getAttribute("value");
+            console.log("VALUE: ", selectedValue);
+            // Handle item selection (e.g., updating the button text)
+            document.getElementById("filterDropdownButton").textContent = this.textContent;
+
+            // Show the download link
+            document.getElementById("downloadLink").style.display = "block";
+
+            // Call a JavaScript function to send the selected value to your Java reset point
+            sendSelectedValueToJavaResetPoint(selectedValue);
+
+            // Hide the dropdown
+            document.getElementById("myDropdown").style.display = "none";
+        });
+    }
+    /*]]>*/
+</script>
+
+<!-- Utah Design System footer script loader + fallback + init -->
+<script>
+    (function () {
+        var primaryScript = 'https://unpkg.com/@utahdts/utah-design-system-header@v5/dist/utah-design-system-header.umd.js';
+        var fallbackScript = 'https://cdn.utah.gov/dts-ds-custom-header-plugin/header-dist/v5/utah-design-system-header.umd.js';
+        var fallbackCss = 'https://cdn.utah.gov/dts-ds-custom-header-plugin/header-dist/v5/style.css';
+
+        function useFallbackCss() {
+            var cssLink = document.getElementById('utahds-footer-css');
+            if (cssLink) {
+                cssLink.setAttribute('href', fallbackCss);
+            }
+        }
+
+        function initUtahFooter() {
+            var dsHeader = window['@utahdts/utah-design-system-header'];
+            if (!dsHeader || !dsHeader.setUtahFooterSettings) {
+                return;
+            }
+
+            if (dsHeader.setUtahHeaderSettings) {
+                dsHeader.setUtahHeaderSettings({
+                    size: 'LARGE',
+                    title: 'NSR Approval Order, Title V Permits, and Oil \u0026 Gas Registrations',
+                    logo: {
+                        htmlString: '<a href="https://airquality.utah.gov" aria-label="Division of Air Quality home"><img src="img/branding/DAQ%20logo%20standard%20blue.png" alt="Division of Air Quality" /></a>'
+                    }
+                });
+            }
+
+            dsHeader.setUtahFooterSettings({
+                domLocationTarget: {
+                    cssSelector: '#utahds-footer-target'
+                },
+                showHorizontalRule: true,
+                copyrightYear: String(new Date().getFullYear()),
+                linkTermsOfUse: 'https://www.utah.gov/support/disclaimer.html',
+                linkPrivacyPolicy: 'https://www.utah.gov/support/privacypolicy.html'
+            });
+        }
+
+        function loadScript(src, onError) {
+            var script = document.createElement('script');
+            script.src = src;
+            script.async = true;
+            script.onload = initUtahFooter;
+            script.onerror = onError;
+            document.head.appendChild(script);
+        }
+
+        loadScript(primaryScript, function () {
+            useFallbackCss();
+            loadScript(fallbackScript, function () {
+                console.error('Unable to load Utah Design System footer script from primary and fallback CDNs.');
+            });
+        });
+    })();
+</script>
+
+
+
+            <script>
+                var cols='[{\"data\":\"siteNameAndAddress\",\"title\":\"Site Name And Address\",\"orderable\":true,\"searchable\":true,\"visible\":true,\"width\":\"50%\",\"type\":\"string\",\"columnType\":\"aString\"},{\"data\":\"dateInfo\",\"title\":\"Date Issued\",\"orderable\":true,\"searchable\":true,\"visible\":true,\"width\":\"20%\",\"type\":\"string\",\"columnType\":\"aString\"},{\"data\":\"pdfInfo\",\"title\":\"Document Links\",\"orderable\":true,\"searchable\":true,\"visible\":true,\"width\":\"30%\",\"type\":\"string\",\"columnType\":\"aString\"}]';
+                $(
+                        function(){
+                            utahaq.datatable.init(cols);
+                        }
+                );
+            </script>
+        
+
+</body>
+</html>

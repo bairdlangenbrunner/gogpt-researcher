@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "plant_id": "L100000104246",
+  "plant_name": "Yorktown power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:36:12-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409448",
+   "unit_name": "3",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://wydaily.com/story/2022/01/05/yorktown-power-station-tentatively-scheduled-for-shutdown-in-2023/"
+     ],
+     "verifications": [
+      {
+       "url": "https://wydaily.com/story/2022/01/05/yorktown-power-station-tentatively-scheduled-for-shutdown-in-2023/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the WYDaily article from January 5, 2022 at https://wydaily.com/story/2022/01/05/yorktown-power-station-tentatively-scheduled-for-shutdown-in-2023/. The paragraph that starts 'Unit 3, the 790-megawatt oil-fired generator' says it 'continues to be used to contribute power during peak demand, such as the hottest and coldest days of the year.' That describes a utility plant that supplies the grid at peak times, not backup power for one site. The article does not use the words backup power, so this supports the current value of no by implication. The article gives 790 MW while GEM shows 882 MW, which was not reopened here."
+    }
+   },
+   "not_found": [],
+   "notes": "Backup Power stays no. The capacity difference between the article and GEM is noted but is outside this task."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://wydaily.com/story/2022/01/05/yorktown-power-station-tentatively-scheduled-for-shutdown-in-2023/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; names Yorktown and peak demand use."
+  },
+  {
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2023/5/dominion-shuts-down-nearly-2-000-mw-of-coal-oil-capacity-in-virginia-75993976",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Loaded through a browser render and confirms the May 2023 shutdown, but says nothing on backup use, so not cited."
+  }
+ ]
+}

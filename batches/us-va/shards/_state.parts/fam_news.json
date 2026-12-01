@@ -1,0 +1,303 @@
+{
+ "meta": {
+  "task": "fam_news",
+  "model": "sonnet",
+  "generated": "2026-12-01T00:00:00",
+  "done": true,
+  "urls_attempted": 19,
+  "urls_verified": 16,
+  "searched": [
+   "Ran web searches for Virginia data center gas turbines, new gas plants and peakers, Charles City, Strasburg, Wise, Hanover, Prince William, Vantage VA2, NRG and LS Power, Rappahannock Electric, Expedition and Stack Danville.",
+   "Read the Virginia Mercury July 2026 story, the Cardinal News Wise story, the Data Center Dynamics Doswell story, Richmond BizSense on Hanover, Charles City County minutes and the PointOne trackers.",
+   "Ran each outlet's own site search through fetch.py for gas plant, turbines, peaker, data center generators and power plant retirement: Cardinal News, Virginia Mercury, InsideNoVa, Prince William Times, Loudoun Now, Fauquier Now, Danville Register and Bee, SWVA Today, Virginia Business and Data Center Dynamics (50 searches). Mercury, Virginia Business, Prince William Times and the Danville paper returned story lists; the Chesterfield peaker, Possum Point, Altavista mothball and data center generator stories were already known. Cardinal, InsideNoVa, Fauquier Now, Loudoun Now, SWVA Today and DCD search pages load their results by script, so only the page shell came back and nothing new could be read there; those were covered by web search by topic instead.",
+   "PointOne: searched the DEQ weekly active applications list (no PointOne or Roxbury row), the Virginia Permit Transparency search by POST (PointOne, Pointe One, Roxbury: 0 rows; Charles City: one unrelated Waste Management landfill permit), and the Charles City County board records (turbines are described but no application date, count or capacity). The DEQ document for PointOne was not found, so the record keeps capacity and turbine count blank."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "PointOne Charles City Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Charles City",
+    "City": "Charles City",
+    "Other Name(s)": "Pointe One data center; PointOne Richmond Data Center Campus",
+    "Latitude": "37.4516",
+    "Longitude": "-77.1579",
+    "Location accuracy": "approximate",
+    "Owner(s)": "PointOne [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+     "https://www.datacenters.com/pointone-richmond-campus"
+    ],
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=37.45157,-77.15787"
+    ],
+    "Owners Data Source": [
+     "https://www.datacenters.com/pointone-richmond-campus",
+     "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/"
+    ],
+    "links": [
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+     "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Virginia Mercury story of July 20, 2026. Says: DEQ officials said the agency has received one other application from a data center project for operating their own gas turbines, in Charles City."
+    },
+    {
+     "url": "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Charles City County Board of Supervisors minutes of June 2, 2026. Citizens section: a resident said the proposed Pointe One Data Center includes gas-powered turbines, diesel generators, an electrical substation and groundwater withdrawal."
+    },
+    {
+     "url": "https://nkccnews.com/local-news/2026/04/29/charles-city-citizens-express-concerns-over-data-center-project-property-reassessments/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "New Kent Charles City Chronicle story of April 29, 2026. Says the Pointe One project is zoned M-1 and M-2 and could build by right, and residents say gas turbines and a power plant substation are not by-right uses."
+    },
+    {
+     "url": "https://www.datacenters.com/pointone-richmond-campus",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Operator listing for PointOne Richmond Data Center Campus at 2840 Roxbury Rd, Charles City, VA. It is a directory page, used only for the street address and operator name."
+    },
+    {
+     "url": "https://insidethedatacenter.com/articles/virginia-data-centers/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page, a lead only. Table row: Charles City Co. (Roxbury Road), 178 acres, 35 gas turbines, by-right, no approved site plan. The 424 MW in that row is data center load, not generation, so no capacity is taken from it."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-07-20",
+     "source": "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/"
+    }
+   ],
+   "not_found": [
+    "Capacity (MW): no source gives generation nameplate. The 424 MW seen on a tracker is data center load. Searched the Charles City minutes since 2024, Virginia Mercury, DEQ's data center permit list and the state permit transparency search, none shows the turbine count or size.",
+    "Start year: no source gives one.",
+    "Exact point: the coordinate is a street-address geocode of 2840 Roxbury Road, not seen in imagery.",
+    "DEQ application number, application date, turbine count and capacity: not found in the DEQ weekly active applications list, the Virginia Permit Transparency search (POST SearchDatatable for PointOne, Pointe One, Roxbury) or the Charles City County records on 2026-12-01."
+   ],
+   "researcher_notes": "A data center campus on Roxbury Road in Charles City County is described by residents at county board meetings as including gas-powered turbines, diesel generators and a substation (county minutes of June 2, 2026). A Virginia Mercury story of July 20, 2026 quotes the state air agency that it has received an application from a data center in Charles City to run its own gas turbines. The only other approved or pending turbine campus named in that story is Vantage VA2, so this is the Charles City one. The county said in its July and October 2026 board items that no site plan is approved and there is no change in status. A tracker lists 35 turbines for the site, but that is a lead only. The state's own application record (PointOne Richmond LLC, listed as planned on December 19, 2025 on a permit tracker that copies the state layer) was not opened as a document; the Opus agent should check the state air permit portal for the application and the turbine count. Owner is the developer named on the operator page. An entity named PointOne already exists; the applicant name is PointOne Richmond LLC.",
+   "action": "Create the plant with one unit row for the gas turbines, capacity blank, status pre-construction, and add the owner PointOne.",
+   "units": [
+    {
+     "unit_name": "Gas turbines (count not published)",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/"
+      ],
+      "Status Data Source": [
+       "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/"
+      ],
+      "Technology Data Source": [
+       "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:pointone-charles-city-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100000401853",
+   "plant_name": "Doswell energy center",
+   "concern_type": "owner",
+   "question": "Should the owner of Doswell energy center change from Doswell LP to NRG Energy?",
+   "finding": "NRG Energy closed its purchase of 18 gas plants from LS Power on January 30, 2026. A Data Center Dynamics story of March 13, 2026 says the Doswell site was one of the acquired facilities, and a Richmond BizSense story of June 26, 2026 says LS Power sold Doswell to NRG earlier this year. NRG's own release does not list plants by name.",
+   "recommendation": "Find the NRG deal plant list or a FERC filing that names Doswell, and if it does, add NRG Energy as owner at 100 percent on the Doswell units. Do not change the owner on news reports alone.",
+   "researcher_notes": "NRG release of January 29, 2026 on Business Wire gives 18 gas plants and 13 GW but no plant names. The two news stories name Doswell. The Sierra Club list also flags an owner change, but it is never cited.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/behind-the-meter-data-center-proposed-outside-richmond-virginia/",
+    "https://richmondbizsense.com/2026/06/26/one-data-center-project-pulled-and-another-delayed-in-hanover-as-supervisors-reinstitute-equipment-tax/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/behind-the-meter-data-center-proposed-outside-richmond-virginia/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Data Center Dynamics, March 13, 2026. Sentence: The Doswell site was one of the acquired facilities."
+    },
+    {
+     "url": "https://richmondbizsense.com/2026/06/26/one-data-center-project-pulled-and-another-delayed-in-hanover-as-supervisors-reinstitute-equipment-tax/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Richmond BizSense, June 26, 2026. Says LS Power sold the Doswell plant to NRG Energy earlier this year."
+    }
+   ]
+  }
+ ],
+ "dc_leads": [
+  {
+   "site": "Takanock Tallmadge LLC (Project Tallmadge, Strasburg, Shenandoah County)",
+   "in_file": "takanock-tallmadge-llc-takanock-tallmadg",
+   "story": "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/",
+   "says": "Virginia Mercury, July 20, 2026: a Strasburg project with two data centers and gas turbine generation said to be in front of the meter, meaning sold to the grid. Residents oppose it. No size given in the story. The PJM queue row C01-1401 and the SCC case PUR-2026-00151 are the primary records."
+  },
+  {
+   "site": "Vantage Data Centers VA2 (Sterling, Loudoun County)",
+   "in_file": "vantage-data-centers-va2-vantage-data-ce",
+   "story": "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/",
+   "says": "The DEQ technical document (https://www.deq.virginia.gov/home/showpublisheddocument/35701/639128956440930000) and the DEQ permit (https://deq.virginia.gov/home/showpublisheddocument/25986/638633875365530000, registration 74242, issued September 15, 2023) both list eight Solar SMT-130 simple cycle natural gas turbines of 16.5 MWe each, about 132 MW, plus 40 emergency and two black start Caterpillar 3516E diesel sets of 2,750 ekW. The technical document says construction of the turbines began November 3, 2023, they started normal operation on April 1, 2024, and they are the primary power source. The data center file row shows only 5.5 MW of diesel (the two black start sets) and GEM has Vantage Ashburn II at 142.8 MW diesel with Backup Power yes. Neither shows the turbines. The agent for this file should add the eight turbines as an operating gas unit of about 132 MW."
+  },
+  {
+   "site": "Remington Technology Park (Fauquier County)",
+   "in_file": "remington-technology-par-remington-techn",
+   "story": "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/",
+   "says": "Mercury, July 20, 2026: developers changed the Remington plan to fuel cell power. Fuel cells are out of scope. GEM has a 503.1 MW diesel backup record under construction, the file lists 59.64 MW of natural gas engines."
+  },
+  {
+   "site": "Wise Innovation Hub (Wise County)",
+   "in_file": "red-post-energy-group-in-wise",
+   "story": "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+   "says": "Cardinal News, February 25, 2026: first 100 MW or so of gas generation in about three years, scaling to 500 or 600 MW, nine buildings of about 50 MW each. GEM has 100 MW announced, which matches the first phase."
+  },
+  {
+   "site": "LS Power Old Ridge Road data center (Hanover County, next to Doswell)",
+   "in_file": "",
+   "story": "https://www.datacenterdynamics.com/en/news/behind-the-meter-data-center-proposed-outside-richmond-virginia/",
+   "says": "Data Center Dynamics, March 13, 2026: site plans show a GE LM6000 gas turbine and a possible behind-the-meter link to Doswell. Richmond BizSense, June 26, 2026: LS Power withdrew its zoning request. Decision: nothing to add."
+  },
+  {
+   "site": "Dulles South Innovation Center (Prince William County)",
+   "in_file": "",
+   "story": "https://wtop.com/?p=29413326",
+   "says": "Board denied the plan in July 2026. Mercury says a Prince William proposal with gas turbines was rejected. No turbine count found; nothing to add."
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "state-news": {
+    "status": "searched",
+    "how": "Topic web searches by outlet and subject, then fetch.py on the stories found, then url_verifier on each cited address.",
+    "found": "One add (PointOne Charles City), one owner question (Doswell to NRG), six data center leads. Chesterfield Energy Reliability Center approval (944 MW per news, GEM has 4 x 250 MW) and Cumberland Energy Center (3 GW per VPM against 1,466 MW x2 in GEM) are already in GEM; the capacity gap on Chesterfield should be checked against the State Corporation Commission order by the utility agent.",
+    "read": [
+     "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/",
+     "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+     "https://www.datacenterdynamics.com/en/news/behind-the-meter-data-center-proposed-outside-richmond-virginia/",
+     "https://richmondbizsense.com/2026/06/26/one-data-center-project-pulled-and-another-delayed-in-hanover-as-supervisors-reinstitute-equipment-tax/",
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+     "https://nkccnews.com/local-news/2026/04/29/charles-city-citizens-express-concerns-over-data-center-project-property-reassessments/",
+     "https://insidethedatacenter.com/articles/virginia-data-centers/",
+     "https://www.vpm.org/news/2026-05-11/dominion-energy-gas-plant-cumberland-energy-center-scc-cerc-hamlet",
+     "https://virginiamercury.com/2025/12/25/state-regulators-clear-controversial-chesterfield-peaker-plant/",
+     "https://cardinalnews.org/?s=turbines",
+     "https://virginiamercury.com/?s=gas+plant",
+     "https://www.insidenova.com/search/?q=turbines",
+     "https://www.princewilliamtimes.com/search/?q=gas+plant",
+     "https://www.loudounnow.com/?s=gas+plant",
+     "https://www.fauquiernow.com/search/?q=turbines",
+     "https://godanriver.com/search/?q=gas+plant",
+     "https://swvatoday.com/?s=gas+plant",
+     "https://virginiabusiness.com/?s=gas+plant",
+     "https://www.datacenterdynamics.com/en/search/?q=turbines",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35701/639128956440930000",
+     "https://deq.virginia.gov/home/showpublisheddocument/25986/638633875365530000",
+     "https://permits.virginia.gov/Permit/SearchDatatable"
+    ],
+    "date": "2026-12-01"
+   },
+   "data-centers": {
+    "status": "searched",
+    "how": "Trade press and local news on data centers with on-site gas generation, compared against the data center file.",
+    "found": "Only Charles City PointOne is a gas data center plant missing from GEM and the file. Takanock Tallmadge, Vantage VA2, Remington and Wise are already covered elsewhere. Vantage VA2 turbines (about 132 MW, operating since April 2024) are in the DEQ permit but not in the file row or GEM.",
+    "read": [
+     "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/",
+     "https://www.datacenterdynamics.com/en/news/behind-the-meter-data-center-proposed-outside-richmond-virginia/",
+     "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+     "https://insidethedatacenter.com/articles/virginia-data-centers/",
+     "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35701/639128956440930000",
+     "https://deq.virginia.gov/home/showpublisheddocument/25986/638633875365530000",
+     "https://permits.virginia.gov/Permit/SearchDatatable"
+    ],
+    "date": "2026-12-01"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://virginiamercury.com/2026/07/20/data-centers-want-to-build-their-own-gas-turbines-would-that-skirt-state-renewable-energy-laws/",
+   "used_for": [
+    "PointOne",
+    "dc_leads"
+   ],
+   "outcome": "verified",
+   "note": "fetched through browser fingerprint route"
+  },
+  {
+   "url": "https://www.charlescityva.us/AgendaCenter/ViewFile/Minutes/_06022026-632",
+   "used_for": [
+    "PointOne"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/behind-the-meter-data-center-proposed-outside-richmond-virginia/",
+   "used_for": [
+    "Doswell",
+    "Hanover"
+   ],
+   "outcome": "verified",
+   "note": "clearance route"
+  },
+  {
+   "url": "https://richmondbizsense.com/2026/06/26/one-data-center-project-pulled-and-another-delayed-in-hanover-as-supervisors-reinstitute-equipment-tax/",
+   "used_for": [
+    "Doswell",
+    "Hanover"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260129354070/en/NRG-Energy-Completes-Acquisition-of-13-GW-of-Power-Generation-and-CI-VPP-Portfolio-from-LS-Power/",
+   "used_for": [
+    "Doswell"
+   ],
+   "outcome": "failed",
+   "note": "loads but does not name Doswell"
+  }
+ ]
+}
