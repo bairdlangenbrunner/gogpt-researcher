@@ -38,3 +38,4 @@ These bodies post no 2024 or later agendas or minutes online, or their archive c
 - Three resource plan options from Dominion and two from Appalachian Power are watch items because no site or developer is named.
 - 18 values on new plants rest only on Cleanview or interconnection.fyi. They show as needing a second source. Microsoft Boydton (three campuses), Stack Danville and Excursion are the plants affected.
 - The county records harvest with the repaired readers for Strasburg, Warrenton, Greensville, Chesapeake and Hanover was still running when the packet was built. Anything it finds goes into a follow-on batch.
+- Six data center adds have engine totals the repaired permit reader does not reproduce: CyrusOne Kincora, Gainesville Crossing, Amazon IAD-55, Digital Realty Digital L, Equinix McLean and QTS Richmond V. Equinix McLean may fall under 50 MW. The list with both figures is in `scopes/us-va/plan.md` under Engine totals to recheck.

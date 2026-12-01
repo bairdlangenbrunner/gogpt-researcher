@@ -257,6 +257,19 @@ G. **Drafts for a person** in `batches/us-va/drafts_for_baird.md`.
 
 The backup fleet census reuses the DEQ harvest. Its own plan is written when this batch reaches Stage F: every data center permit in the DEQ table and the weekly list, summed engine nameplate per campus, the 50 MW threshold, Backup Power yes, owner, and the county record for each site. Expect well over a hundred campuses, mostly in Loudoun, Prince William, Fauquier, Culpeper and Stafford, so it runs as its own sweep with its own review page dirs entry.
 
+### Engine totals to recheck (parser rerun of 2026-12-01)
+
+The repaired permit table reader was run again on every Virginia data center permit after the batch was built. Where its total differs from the batch, the follow-up batch reopens the permit and settles the number. The batch figure is listed first.
+
+- QTS Richmond V, GEM plant L100001089971: GEM has 247 engines and 617.5 MW. Permit 53259-1 of April 22, 2026 also lists eight 1,250 kW house generators, HGEN001 to HGEN008, for 255 engines and 627.5 MW. Stage a capacity update.
+- CyrusOne Kincora, permit 74114-3: batch 102 engines and 229 MW, reader 138 and 309.44 MW.
+- Gainesville Crossing, permit 74241-4: batch 65 engines and 146.25 MW, reader 229 and 567.05 MW.
+- Amazon IAD-55, permit 74052-9: batch 93 engines and 211.85 MW, reader 136 and 284.35 MW.
+- Digital Realty Digital L, permit 74126-4: batch 245 engines and 715.85 MW, reader 224 and 647.95 MW.
+- Equinix McLean, permit 73233-8: batch 41 engines and 94.65 MW, reader 18 and 45.05 MW. If the reader is right the site is under 50 MW and the add is rejected.
+- Small gaps of one to three engines: Amazon IAD-130, IAD-12, IAD-7 and IAD-264, NTT Global Data Centers permit 74120-7, Equinix CU 1-4, Digital Western Lands, Stack Infrastructure permit 74269-2 and Microsoft Gainesville.
+- CyrusOne Northern Virginia, permit 74164-3: the batch's 49.1 MW, under 50 MW, stands. The house set is 1,500 ekW de-rated to 1,125 ekW, so the total is 49.5 MW at nameplate, still under 50 MW.
+
 ## What done looks like
 
 - Every plant in the scoped export has a record, a question or a re-verified blue cell, each with a verified source.
