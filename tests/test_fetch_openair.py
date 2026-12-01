@@ -24,3 +24,14 @@ def test_route_used_and_curl_skipped(monkeypatch):
     assert "openair_session" in p.notes
     assert not calls
     assert "Wartsila" in p.text
+
+
+def test_stale_cached_disclaimer_ignored(monkeypatch):
+    """A disclaimer page cached before the session route existed is fetched again."""
+    monkeypatch.setattr(fetch, "_cache_get", lambda u: ("text/html", u, b"<html>disclaimer</html>"))
+    monkeypatch.setattr(fetch, "_openair_file", lambda u, t: ("200", "application/pdf", u, b"%PDF-1.4 fake"))
+    monkeypatch.setattr(fetch, "_curl_attempts", lambda *a, **k: ("200", "text/html", "x", b"<html>disclaimer</html>"))
+    monkeypatch.setattr(fetch, "_extract", lambda url, tmp, ct, raw, notes: ("Caterpillar C175-16", True))
+    p = fetch.fetch_page(URL)
+    assert "openair_session" in p.notes
+    assert "C175-16" in p.text

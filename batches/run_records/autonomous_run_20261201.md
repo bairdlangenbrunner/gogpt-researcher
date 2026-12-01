@@ -45,3 +45,24 @@ Plan: `notes/autonomous_run_plan_2026-12-01.md`. Sections 1 to 7 are written at 
 - 2026-12-01 14:45 ET. Watch item ids in the Arizona coverage file were remapped to the ids the assembler gives statewide watch items, so the resource plan answers point at real records. The same step will be needed for later states until the merge script writes the final ids itself.
 - 2026-12-01 15:00 ET. Apache GT5 and GT6 kept as adds: EIA lists them operating since 2025 and they are a different pair from GEM's GT7/8. EIA now lists GT7 and GT8 as Canceled or Postponed, so a question on GT7/8 asks whether the status should change. It stays a question because a status change needs two sources. To reverse: if the cooperative confirms GT7/8 are going ahead, reject the question.
 - 2026-12-01 15:15 ET. Arizona gate clean after three fix rounds (record shapes, saved copy cited for the TEP Sundt release, commission-wide cases listed as other cases, plan sheet names matched to the IRP tab, resource plan owners that do not plan listed as not planners, queue decision words, chase wording). QC zero errors. Packet `gogpt_batch_20261201_1514_ET_us-az_update` built; Amalia's page republished (versions 201 and 202, the second after local paths were removed from the staged files) and marked published.
+
+### 15:22 ET, Wyoming stage C
+
+- Contract written from the Arizona one, with a section of lessons from the Arizona and Utah gates.
+- Plant sweep started on Sonnet: 11 plants in 7 groups. Evanston and Prometheus share a group so one agent answers the open comment on whether they are the same project.
+- Four statewide agents started on Opus: resource plans, data center permits read by hand (the permit table parser found no engine counts), state and local record systems, and queues with federal sources. The Berkeley Lab queue file turned three Cheyenne Light request numbers into dates; the queue agent reads the Black Hills queue directly for the real numbers.
+
+### 15:36 ET, Wyoming plant results
+
+- All 11 plant agents finished. Four said the link checker could not open Wyoming air permit files, which answer only after the site's disclaimer is accepted. fetch.py now opens that disclaimer first for these files (578c122, with a test and a site_access row), and the checker passes on a Cheyenne Prairie permit.
+- A Sonnet follow-up agent is re-checking the 14 permit links in five plant files and opening the leads two agents left unopened (Dave Johnston's Windstar queue lead and Deer Creek agenda; Naughton's two 48 MW queue rows and the Oil and Gas Watch page).
+- Plant agents also raised: Prometheus withdrew its Casper project on October 28, 2026; a January 2026 filing shows a dual fuel burner project placed in service at Neil Simpson, which conflicts with its cancelled status (a question for the reviewer).
+- Harvest quotes no longer carry email addresses (0617eb1); Kentucky, Wisconsin and Virginia harvest files cleaned (7515ead, 4d5bd55).
+
+### 16:40 ET, Wyoming finished
+
+- fetch.py's disk cache held the Open Air disclaimer page for one permit file from before the session route existed, so the checker kept failing on it. A cached Open Air file that is not a PDF is now ignored and fetched again. To reverse: drop the two lines after `cached = _cache_get(url)` in `scripts/fetch.py`.
+- The Microsoft main campus diesel sets (61 engines) stage with capacity blank and a not-found sentence, because the permits give horsepower for most engines and no electrical rating. The Microsoft unit names were changed to 1 to 5 as the manual does.
+- Cheyenne Prairie 02A (40 MW, EIA plant 57703, operating since October 2014) was written as a watch item by its agent because of its record shape; it was reshaped and stages as a new unit.
+- The Wayback copy of the Black Hills docket page and the FERC agreement listing were opened; neither holds values, so both are recorded as not relevant, and the FERC files are listed for a person.
+- Wyoming gate clean after two fix rounds (Microsoft data sources, unit names and milestones, saved copies, queue keys, data center totals, duplicate answers, local record notes, question lengths, the Neil Simpson validation item). Packet `gogpt_batch_20261201_1636_ET_us-wy_update` built: 108 edits, 55 questions, 6 new plants, 1 new unit, 4 watch items, 6 entity records. Amalia's page republished (version 203) and marked published.

@@ -77,7 +77,7 @@
   "role": "local_records",
   "name": "Laramie County commissioners and planning (Legistar API)",
   "url": "https://webapi.legistar.com/v1/laramiecounty/Events?$top=1",
-  "what": "Use batches/us-wy/harvest/local_records.md from scopes/us-wy/harvest_local.py. Reads every event since 2024, the agenda and minutes files, and the files attached to every power, zoning or land use agenda item. The county's own sites (laramiecounty.com, laramiecountywy.gov) did not answer.",
+  "what": "Use batches/us-wy/harvest/local_records.md from scopes/us-wy/harvest_local.py. Reads every event since 2024, the agenda and minutes files, and the files attached to every power, zoning or land use agenda item. The county's own sites (laramiecounty.com, laramiecountywy.gov) did not answer. These records are opened for every lead and every in-development plant.",
   "proof": {
    "kind": "json",
    "expect": "EventId"
@@ -88,7 +88,7 @@
   "role": "local_records",
   "name": "City of Cheyenne council, committees and planning (Granicus agendas and minutes)",
   "url": "https://cheyenne.granicus.com/ViewPublisherRSS.php?view_id=5&mode=agendas",
-  "what": "harvest_local.py reads the agenda and minutes feeds for view 5 and every document they link. The city site (cheyennecity.org) answers only through the browser-impersonation route.",
+  "what": "harvest_local.py reads the agenda and minutes feeds for view 5 and every document they link. The city site (cheyennecity.org) answers only through the browser-impersonation route. These records are opened for every lead and every in-development plant.",
   "proof": {
    "kind": "html",
    "expect": "Cheyenne"
@@ -99,7 +99,7 @@
   "role": "local_records",
   "name": "Converse County commissioners and planning (AgendaCenter)",
   "url": "https://www.conversecountywy.gov/AgendaCenter",
-  "what": "Dave Johnston and the Windstar queue request are in this county. harvest_local.py searches the agenda center by date range and reads every file.",
+  "what": "Dave Johnston and the Windstar queue request are in this county. harvest_local.py searches the agenda center by date range and reads every file. These records are opened for every lead and every in-development plant.",
   "proof": {
    "kind": "html",
    "expect": "Agenda"
@@ -110,7 +110,7 @@
   "role": "local_records",
   "name": "Campbell County commissioners and planning (AgendaCenter)",
   "url": "https://www.campbellcountywy.gov/AgendaCenter",
-  "what": "Neil Simpson, Wygen, Dry Fork and Gillette are in this county.",
+  "what": "Neil Simpson, Wygen, Dry Fork and Gillette are in this county. These records are opened for every lead and every in-development plant.",
   "proof": {
    "kind": "html",
    "expect": "Agenda"
@@ -121,7 +121,7 @@
   "role": "local_records",
   "name": "Counties and cities with no readable agenda list (Sweetwater, Natrona, Lincoln, Carbon, Uinta, Albany, Sublette, Casper, Gillette, Rock Springs, Evanston, Kemmerer)",
   "url": "https://www.carboncountywy.gov/AgendaCenter",
-  "what": "Listed in NOT_POSTED in harvest_local.py with what was tried for each. Carbon County's agenda center lists no files. Natrona County refused every route (403). Evanston, Sweetwater (Bridger), Natrona (Prometheus Hyperscale near Casper) and Carbon (Seminoe) hold GEM leads, so a person opens each body's page or asks its clerk.",
+  "what": "Listed in NOT_POSTED in harvest_local.py with what was tried for each. Carbon County's agenda center lists no files. Natrona County refused every route (403). Evanston, Sweetwater (Bridger), Natrona (Prometheus Hyperscale near Casper) and Carbon (Seminoe) hold GEM leads, so a person opens each body's page or asks its clerk. These records are opened for every lead and every in-development plant.",
   "proof": {
    "kind": "html",
    "expect": "Agenda"

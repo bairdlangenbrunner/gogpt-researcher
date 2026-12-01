@@ -1004,6 +1004,13 @@ def load_harvest(folder):
         sys.exit(f"ERROR: neither psc_dockets.json nor queues.json is in {folder}; run the "
                  "scope's harvesters first (scopes/<tag>/harvest_psc.py, scripts/pull_queues.py)")
     psc = json.loads(psc_p.read_text(encoding="utf-8")) if psc_p.exists() else {}
+    for d in psc.get("dockets") or []:
+        # Wyoming's docket system lists the number, company and date per company row
+        comp = (d.get("companies") or [{}])[0]
+        d.setdefault("docket", comp.get("docket_number") or d.get("record") or "number not shown")
+        d.setdefault("utility", d.get("company_list") or comp.get("company"))
+        d.setdefault("filed", comp.get("filed"))
+        d.setdefault("title", d.get("caption"))
     queues = json.loads(q_p.read_text(encoding="utf-8")) if q_p.exists() else {}
     lines = {}
     for d in psc.get("dockets") or []:

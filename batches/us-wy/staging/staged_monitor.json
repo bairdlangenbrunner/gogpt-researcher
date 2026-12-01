@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "lane": "monitor",
+    "scope": {
+      "country": "United States",
+      "state": "Wyoming",
+      "postal": "wy",
+      "kind": "state",
+      "slug": "wyoming",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-01T16:28:01-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 4
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001028285",
+      "monitor_kind": "existing_plant",
+      "monitor_reason": "Two 48 MW PacifiCorp gas queue rows at the Naughton substation are each under the 50 MW add threshold, so they are watched and not added.",
+      "recheck_by": "2027-01",
+      "watch_case": "under_threshold",
+      "capacity_mw": 48,
+      "refs": {
+        "links": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The Berkeley Lab queue file, sheet '03. Complete Queue Data', lists C2-48 as PacifiCorp gas, 48 MW, active, in Lincoln County, queued May 3, 2022, in service date April 16, 2031, point of interconnection 'Naughton substation', 'LGIA executed 9/25/2025'. It lists PIS005 as PacifiCorp gas, 48 MW, operational, queued May 12, 2022, in service date July 3, 2023, same substation, 'PLGIA signed 5/3/2023'. Neither row names a plant or technology. The 48 MW size is less than half of one of the converted units, so they are not the coal to gas conversion. Recheck for a source that names the unit and its size.",
+      "record_id": "L100000104285:G100001028285:monitor-1"
+    },
+    {
+      "plant_name": "Jupiter Star Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Jupiter Star Holding, LLC",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://webapi.legistar.com/v1/laramiecounty/Matters/19025/Attachments/18395/File",
+          "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://webapi.legistar.com/v1/laramiecounty/Matters/19025/Attachments/18395/File",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Laramie County Planning Commission staff report for September 10, 2026 on the Project Tembo HUB-1 office. The applicant is Jupiter Star Holding, LLC. Verifier passed on Jupiter Star and Tembo."
+        },
+        {
+          "url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cowboy State Daily article of July 8, 2026 reporting that Google is the owner behind the Jupiter Star data center project south of Cheyenne, renamed Project Tembo. Verifier passed on Jupiter Star and Google."
+        }
+      ],
+      "researcher_notes": "Jupiter Star Holding, a Google company, is building the Project Tembo data center south of Cheyenne, once called Project Jade. A Laramie County staff report for September 10, 2026, https://webapi.legistar.com/v1/laramiecounty/Matters/19025/Attachments/18395/File, covers its first office building. A Cowboy State Daily article of July 8, 2026 names Google as the owner. The state air permit system has a facility for Jupiter Star Data Center with two applications, A0020371 and A0020495, for permit P0041642, but no documents are posted yet, so no generator count or size is known. Its main power is the BFC Power and Cheyenne Power Hub plant already in GEM. Recheck when the permit documents appear.",
+      "source_task": "wy-datacenters",
+      "record_id": "us-wy:plant:monitor-1",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Jupiter Star Holding, a Google company, is building the Project Tembo data center south of Cheyenne, once called Project Jade."
+    },
+    {
+      "plant_name": "City of Gillette CT2 combustion turbine",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "City of Gillette",
+      "capacity_mw": "40",
+      "refs": {
+        "links": [
+          "https://www.gillettewy.gov/files/assets/public/v/1/utilities/electrical-services/documents/2025-integrated-resource-plan-irp-draft.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.gillettewy.gov/files/assets/public/v/1/utilities/electrical-services/documents/2025-integrated-resource-plan-irp-draft.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "City of Gillette 2025 integrated resource plan draft for the Western Area Power Administration, 25 PDF pages. The verifier found CT2 and Wyodak. Page 9 says the city bought the 40 MW simple cycle gas turbine CT2 in 2014 and that it sits at the Wyodak Energy Complex."
+        }
+      ],
+      "researcher_notes": "The City of Gillette 2025 plan draft says on page 9 that the city bought a 40 MW simple cycle gas turbine called CT2 in 2014. It says CT2 began operating in 2009 and sits at the Wyodak Energy Complex near Gillette. Page 11 lists it as Combustion Turbine 2, 40 MW, natural gas. GEM has no unit with this name. At 40 MW it is under the 50 MW threshold on its own. Black Hills Power is said to own a similar 40 MW turbine at the same complex, but no plan read here names it. If the two are treated as one site they would pass 50 MW. That is a call for the reviewer of the Neil Simpson and Wyodak plants. The Campbell County Board of Commissioners agendas and packets (43 files, read December 1, 2026) name no Wyodak turbine and no new gas unit.",
+      "source_task": "wy-plans",
+      "record_id": "us-wy:plant:monitor-2",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The City of Gillette 2025 plan draft says on page 9 that the city bought a 40 MW simple cycle gas turbine called CT2 in 2014."
+    },
+    {
+      "plant_name": "PacifiCorp 2025 IRP Update proxy gas turbines",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-04",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "PacifiCorp",
+      "capacity_mw": "2223",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PacifiCorp final 2025 plan update of March 31, 2026, 273 PDF pages. The verifier found the phrases ceased coal operations and proxy combined cycle. Action plan item 1c on PDF page 167 says Naughton Units 1 and 2 ceased coal operations on December 31, 2025. Page 16 gives 1,370 MW of proxy combined cycle and 853 MW of proxy frame gas turbines."
+        }
+      ],
+      "researcher_notes": "The PacifiCorp final 2025 plan update of March 31, 2026 adds proxy gas from 2035. Table 7.3 on PDF page 99 lists 1,370 MW of combined cycle and 853 MW of peaking gas for Utah, Idaho, Wyoming and California together. Page 16 calls them proxy combined cycle and proxy frame gas turbines. Table 5.1 on PDF page 66 lists Wyoming East as one possible location among others, and no gas at Goshen. No table names a site. Recheck when the 2027 plan is filed.",
+      "source_task": "wy-plans",
+      "record_id": "us-wy:plant:monitor-3",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The PacifiCorp final 2025 plan update of March 31, 2026 adds proxy gas from 2035."
+    }
+  ]
+}

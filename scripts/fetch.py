@@ -1006,6 +1006,8 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
     occ = bool(_OCC_DOCVIEW.match(url))     # an imaged OCC order; read through the viewer's text service
     openair = bool(_OPENAIR_FILE.match(url))  # a Wyoming permit file behind the site's disclaimer session
     cached = _cache_get(url) if not headers and not (ferc or iepa or occ) else None
+    if openair and cached and not cached[2][:5].startswith(b"%PDF"):
+        cached = None                      # a disclaimer page saved before the session route existed
     learned = "" if sec else _route_for(host)
     if learned == "cf_impersonate":
         _IMPERSONATE_HOSTS.add(host)

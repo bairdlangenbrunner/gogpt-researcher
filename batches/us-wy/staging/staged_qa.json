@@ -1,0 +1,1584 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Wyoming",
+      "postal": "wy",
+      "kind": "state",
+      "slug": "wyoming",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-01T16:28:01-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 55
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001090924",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the two units stay at 1,350 MW each when the air permit lists less combined cycle?",
+      "finding": "The signed air permit P0040709 lists two combined cycle blocks of up to 664 MW each. It also lists permanent and temporary aeroderivative simple cycle turbines. GEM holds 2,700 MW over two unit rows.",
+      "recommendation": "Ask the project manager whether the aeroderivative turbines should be added as separate simple cycle units. Leave the two combined cycle units as they are until then.",
+      "refs": {
+        "links": [
+          "https://openair.wyo.gov/filestore/Facilities/F032395/Permits/39697/770811.pdf",
+          "https://openair.wyo.gov/filestore/Facilities/F032395/Permits/40283/789540.pdf",
+          "https://openair.wyo.gov/filestore/Facilities/F032395/Permits/39697/779365.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001080937",
+      "plant_name": "BFC Power and Cheyenne Power Hub",
+      "country": "United States",
+      "unit_name": "Unit 1",
+      "fields": {},
+      "researcher_notes": "Permit details:\n- Open the permit analysis at https://openair.wyo.gov/filestore/Facilities/F032395/Permits/39697/770811.pdf and read the equipment list in section 1.0. It names two MHI M501JAC blocks of up to 664 MW, three up to 51.1 MW permanent aeroderivative turbines, thirteen up to 34.5 MW permanent turbines and twenty-four up to 34.5 MW temporary turbines.\n- The permit amendment at https://openair.wyo.gov/filestore/Facilities/F032395/Permits/40283/789540.pdf (page 1) replaces these with sixteen up to 16.9 MW Baker Hughes Nova LT16 turbines for the permanent set and twenty-four up to 31.0 MW MHI FT8 temporary turbines.\n- The sums are about 1,328 MW for the combined cycle blocks, about 507 MW for the 30 permanent turbines and about 744 MW for the temporary ones. This is the stated total of 2.7 GW only if everything is counted.\n-",
+      "record_id": "L100001080937:G100001090924:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090924",
+      "concern_type": "Owner(s)",
+      "question": "Is Crusoe still a 50% owner after pausing its development work?",
+      "finding": "A Cowboy State Daily article from June 11, 2026 says Crusoe quietly stepped back from Project Jade, while Tallgrass says the project is going ahead. The air permit applicant is Cheyenne Power Hub, LLC.",
+      "recommendation": "Leave the owners as they are until a source reports a closed ownership change. Check again in a few months.",
+      "refs": {
+        "links": [
+          "https://cowboystatedaily.com/2026/06/11/partner-pulling-out-doesnt-slow-huge-2-7gw-cheyenne-project-jade-data-center/"
+        ]
+      },
+      "gem_plant_id": "L100001080937",
+      "plant_name": "BFC Power and Cheyenne Power Hub",
+      "country": "United States",
+      "unit_name": "Unit 1",
+      "fields": {},
+      "researcher_notes": "Open https://cowboystatedaily.com/2026/06/11/partner-pulling-out-doesnt-slow-huge-2-7gw-cheyenne-project-jade-data-center/ and read the first paragraphs about Crusoe stepping back. It also reports dirt work at the site. No dated, closed ownership transaction was found.",
+      "record_id": "L100001080937:G100001090924:qa-owner-s-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "concern_type": "validation",
+      "gem_unit_id": "G100001090924",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document stating the Backup Power value for these units?",
+      "finding": "I read the air permit analysis, signed permit and amendment for facility F032395. They list five diesel emergency engines for the power plant itself, not engines that back up a data center.",
+      "recommendation": "Leave Backup Power as no. I looked in the three permit documents and the press coverage and found no document that states it.",
+      "refs": {
+        "links": [
+          "https://openair.wyo.gov/filestore/Facilities/F032395/Permits/39697/770811.pdf",
+          "https://openair.wyo.gov/filestore/Facilities/F032395/Permits/39697/779365.pdf",
+          "https://openair.wyo.gov/filestore/Facilities/F032395/Permits/40283/789540.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001080937",
+      "plant_name": "BFC Power and Cheyenne Power Hub",
+      "country": "United States",
+      "unit_name": "Unit 1",
+      "fields": {},
+      "researcher_notes": "Looked at https://openair.wyo.gov/filestore/Facilities/F032395/Permits/39697/770811.pdf and https://openair.wyo.gov/filestore/Facilities/F032395/Permits/39697/779365.pdf and https://openair.wyo.gov/filestore/Facilities/F032395/Permits/40283/789540.pdf. The two data center permits named in the brief (facilities F032118 and F031218) name no generator or engine, so no fleet size, phase or engine count could be compared.",
+      "record_id": "L100001080937:G100001090924:qa-validation-3"
+    },
+    {
+      "concern_type": "validation",
+      "gem_unit_id": "G100001090955",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document stating the Backup Power value for Unit 2?",
+      "finding": "The same permit documents apply to both units and none states Backup Power.",
+      "recommendation": "Leave Backup Power as no. I looked at the permit documents and found nothing that states it.",
+      "refs": {
+        "links": [
+          "https://openair.wyo.gov/filestore/Facilities/F032395/Permits/39697/770811.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001080937",
+      "plant_name": "BFC Power and Cheyenne Power Hub",
+      "country": "United States",
+      "unit_name": "Unit 2",
+      "fields": {},
+      "researcher_notes": "See the matching question for Unit 1 for the documents opened.",
+      "record_id": "L100001080937:G100001090955:qa-validation-4"
+    },
+    {
+      "gem_unit_id": "G100000402048",
+      "concern_type": "identity",
+      "question": "Should the 40 MW simple-cycle turbine 02A be added as its own unit?",
+      "finding": "The EIA-860M table for October 2026 lists generator 02A at plant 57703 as a 40.0 MW operating gas turbine since October 2014. GEM has no unit for it, and PB1 uses the three combined-cycle generators only.",
+      "recommendation": "Add the unit as an operating gas turbine of 40 MW, and keep PB1 at 100 MW.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "40"
+      },
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie generating station",
+      "country": "United States",
+      "unit_name": "PB1",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 57703, row for generator 02A, nameplate 40.0 MW, prime mover GT, operating month October and year 2014. The Wyoming air permit also lists CT02A as a simple-cycle turbine.",
+      "record_id": "L100000401690:G100000402048:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100000402048",
+      "concern_type": "Status",
+      "question": "Is the Energy Innovation Oil and Gas Watch entry for this plant wrong to say proposed?",
+      "finding": "The plant has operated since October 2014 according to the EIA-860M table for October 2026. The Oil and Gas Watch entry most likely reflects the planned expansion.",
+      "recommendation": "Leave the status as operating.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://content.govdelivery.com/accounts/WYDEQ/bulletins/4208f2f"
+        ]
+      },
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie generating station",
+      "country": "United States",
+      "unit_name": "PB1",
+      "fields": {},
+      "researcher_notes": "The EIA table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. The expansion is described at https://content.govdelivery.com/accounts/WYDEQ/bulletins/4208f2f.",
+      "record_id": "L100000401690:G100000402048:qa-status-2",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094125",
+      "concern_type": "Equipment Manufacturer/Model",
+      "question": "Can the Wartsila 18V50SG model be cited for blocks 1 to 4?",
+      "finding": "Yes. The Wyoming air permit analysis dated June 24, 2026 says the expansion has twenty-four 25,234 horsepower Wartsila 18V50SG engines. That matches the model in GEM.",
+      "recommendation": "Cite the air permit analysis as the equipment source for blocks 1 to 4.",
+      "refs": {
+        "links": [
+          "https://openair.wyo.gov/filestore/Facilities/F024912/Permits/39684/777191.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie generating station",
+      "country": "United States",
+      "unit_name": "Block 1",
+      "fields": {},
+      "researcher_notes": "Open https://openair.wyo.gov/filestore/Facilities/F024912/Permits/39684/777191.pdf and read section 1.0, Purpose of Application, which lists 'twenty-four (24) 25,234 hp Wartsila 18V50SG reciprocating internal combustion engines (EGU011-EGU034)'. Section 3.3 describes the same engines. Section 1.0 also lists three GE LM6000 PF turbines, which is the model for the CC unit.\n\nThe verifier loaded the file and found 'Wartsila 18V50SG' and 'Cheyenne Prairie'.",
+      "record_id": "L100000401690:G100001094125:qa-equipment-manufacturer-model-3",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094125",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the 564 MW in the news match the 552 MW in the state notice?",
+      "finding": "The Wyoming notice says the expansion adds 552 MW, from 140 MW to 692 MW. A Power Engineering article says 564 MW. GEM has four blocks of 108 MW plus a 120 MW turbine unit, which is 552 MW.",
+      "recommendation": "Leave the capacities as they are.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/WYDEQ/bulletins/4208f2f",
+          "https://www.power-eng.com/onsite-power/microgrids/google-wyoming-data-center-black-hills-natural-gas/"
+        ]
+      },
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie generating station",
+      "country": "United States",
+      "unit_name": "Block 1",
+      "fields": {},
+      "researcher_notes": "The notice is at https://content.govdelivery.com/accounts/WYDEQ/bulletins/4208f2f and the article is at https://www.power-eng.com/onsite-power/microgrids/google-wyoming-data-center-black-hills-natural-gas/. The article's figure may include a different count of equipment.",
+      "record_id": "L100000401690:G100001094125:qa-capacity-mw-4",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094125",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner be split by unit group, since the expansion and PB1 have different owners?",
+      "finding": "The expansion is owned by Black Hills Electric Generation, LLC. The existing plant is owned by Black Hills Power and Cheyenne Light, Fuel and Power Company. Owner is a plant-level field in the plant research format, so I reported it on each unit.",
+      "recommendation": "Apply the owner values unit by unit as reported and do not copy one owner across the plant.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/WYDEQ/bulletins/4208f2f",
+          "https://www.sec.gov/Archives/edgar/data/12400/000001240019000003/bhp10k122018.htm"
+        ]
+      },
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie generating station",
+      "country": "United States",
+      "unit_name": "Block 1",
+      "fields": {},
+      "researcher_notes": "Sources are listed in the owner findings.",
+      "record_id": "L100000401690:G100001094125:qa-owner-s-5",
+      "checks": [
+        7,
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094124",
+      "concern_type": "Captive industry use",
+      "question": "Should the expansion units be marked captive for the Google data center?",
+      "finding": "The Power Engineering article says the new gas units would serve a planned Google data center in Cheyenne through a Black Hills microgrid.",
+      "recommendation": "Ask the project manager whether to fill the captive fields, since the plant also serves the grid.",
+      "refs": {
+        "links": [
+          "https://www.power-eng.com/onsite-power/microgrids/google-wyoming-data-center-black-hills-natural-gas/"
+        ]
+      },
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie generating station",
+      "country": "United States",
+      "unit_name": "CC",
+      "fields": {},
+      "researcher_notes": "Article at https://www.power-eng.com/onsite-power/microgrids/google-wyoming-data-center-black-hills-natural-gas/.",
+      "record_id": "L100000401690:G100001094124:qa-captive-industry-use-6"
+    },
+    {
+      "gem_unit_id": "G100001052244",
+      "concern_type": "Status",
+      "question": "Should the EIA coal rows for units 1, 2 and 4 change the announced status of the gas conversion units?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 4158, lists generators 1, 2 and 4 as operating coal units from 1959, 1961 and 1972. GEM holds those coal units as separate records and the units in this batch as the planned gas conversions.",
+      "recommendation": "Leave the three conversion units as announced. No change is needed.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104281",
+      "plant_name": "Dave Johnston Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The 2025 plan update at https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf page 16 still selects Units 1 and 2 for gas conversion in 2029. The Sierra Club list flagged an owner change on units 1 and 2. I found no public source for an owner change, and PacifiCorp is still the owner in the EIA table.",
+      "record_id": "L100000104281:G100001052244:qa-status-1",
+      "checks": [
+        10,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001052244",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that gives a Backup Power value for the Dave Johnston conversion units?",
+      "finding": "I searched the 2025 plan update, the WyoFile article of April 4, 2025 and the EIA table. None of them says anything about backup power.",
+      "recommendation": "Leave Backup Power as no. Nothing was found that states it.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf",
+          "https://wyofile.com/pacificorp-throws-lifeline-to-one-wyoming-power-plant-confirms-end-of-coal-at-another/",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104281",
+      "plant_name": "Dave Johnston Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Sources opened: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf, https://wyofile.com/pacificorp-throws-lifeline-to-one-wyoming-power-plant-confirms-end-of-coal-at-another/ and https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.",
+      "record_id": "L100000104281:G100001052244:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001052252",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the 2029 and 2030 conversions of units 1, 2 and 4 keep the coal unit capacities?",
+      "finding": "GEM carries 113.6, 113.6 and 360 MW, the EIA nameplate of the coal units. The plan documents I read do not give a separate capacity for the converted units.",
+      "recommendation": "Leave the capacities as they are.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf",
+          "https://wyofile.com/pacificorp-throws-lifeline-to-one-wyoming-power-plant-confirms-end-of-coal-at-another/"
+        ]
+      },
+      "gem_plant_id": "L100000104281",
+      "plant_name": "Dave Johnston Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 4, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Read the plan update at https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf page 16 and the WyoFile article at https://wyofile.com/pacificorp-throws-lifeline-to-one-wyoming-power-plant-confirms-end-of-coal-at-another/. Neither states a converted capacity.",
+      "record_id": "L100000104281:G100001052252:qa-capacity-mw-3",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001052244",
+      "concern_type": "other",
+      "question": "Is PacifiCorp queue request T2-017 at the Windstar substation a gas project that GEM should add?",
+      "finding": "The Berkeley Lab queue file, sheet '03. Complete Queue Data', lists T2-017 as PacifiCorp gas generation in Converse County, 599.7 MW, active, queued August 29, 2025, in service date June 1, 2029, service type ERIS, point of interconnection 'Windstar substation', cluster 'Transition Cluster 2'. It names no developer other than PacifiCorp and no plant name.",
+      "recommendation": "Add one announced gas plant for this request in Converse County with 599.7 MW, owner left blank until a source names a company. Check it against the Deer Creek question, since no document links the two.",
+      "refs": {
+        "links": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104281",
+      "plant_name": "Dave Johnston Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Queue file: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx, sheet '03. Complete Queue Data', row with q_id T2-017. The verifier found 'T2-017' and 'Windstar substation' in the file.\n\nA withdrawn 300 MW gas request, queue entry 222, used the same substation in 2008.",
+      "record_id": "L100000104281:G100001052244:qa-other-4"
+    },
+    {
+      "gem_unit_id": "G100001052244",
+      "concern_type": "other",
+      "question": "Should the Deer Creek Natural Gas Facility in Converse County be added as an announced gas plant?",
+      "finding": "The Converse County commissioners packet for August 18, 2026, page 7 of 11, says BrightNight asked to release 409 acres from its permitted 499 MW Dutchman Solar project for 'the Deer Creek Natural Gas Facility', which would be permitted through the state Industrial Siting Commission and online by 2029. The November 17, 2026 minutes say the Industrial Siting Division approved the amendment on September 2, 2026, the technology is not yet chosen, no data center is planned, and BrightNight plans to apply to build the plant in December 2026 with construction starting in the third quarter of 2027. The same minutes say the agreement with Black Hills Energy has been executed.",
+      "recommendation": "Add Deer Creek as an announced gas plant in Converse County with owner BrightNight and capacity blank, and recheck after the December 2026 application. Look into whether it is the same project as queue request T2-017 before putting 599.7 MW on it.",
+      "refs": {
+        "links": [
+          "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Agenda/_08182026-961?packet=true",
+          "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_11172026-975"
+        ]
+      },
+      "gem_plant_id": "L100000104281",
+      "plant_name": "Dave Johnston Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open https://www.conversecountywy.gov/AgendaCenter/ViewFile/Agenda/_08182026-961?packet=true and read page 7 of 11, the paragraph that starts 'Mr. Donal Millar, BrightNight Solar project'. Open https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_11172026-975 and read the paragraph that starts 'Mr. Donald Millar, Senior Director, Development, BrightNight Power'. The verifier found 'Deer Creek Natural Gas Facility' and 'BrightNight' in the packet, and 'Deer Creek Power Plant' and 'BrightNight' in the minutes. Neither document says where on the Dutchman site the plant sits or whether it is connected to Dave Johnston.\n\nNo capacity is stated.",
+      "record_id": "L100000104281:G100001052244:qa-other-5"
+    },
+    {
+      "gem_unit_id": "G100001054278",
+      "concern_type": "identity",
+      "question": "Is the Evanston plant the same project as Prometheus Hyperscale at Casper?",
+      "finding": "They are two sites. Evanston is in Uinta County, 506 acres east of Evanston, called the flagship campus. Casper was a separate 940-acre campus in Natrona and Converse counties.",
+      "recommendation": "Keep both records. The Casper record is now cancelled and the Evanston record stays pre-construction.",
+      "refs": {
+        "links": [
+          "https://cowboystatedaily.com/2026/06/17/uinta-county-oks-massive-prometheus-data-center-as-residents-remain-split/"
+        ]
+      },
+      "gem_plant_id": "L100001047646",
+      "plant_name": "Evanston power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the Cowboy State Daily article from October 28, 2026 at https://cowboystatedaily.com/2026/10/28/prometheus-abruptly-drops-natrona-data-center-project-eyes-new-wyoming-locations/. It says Prometheus is 'not moving forward with plans in Natrona or Converse counties' while it is 'still moving forward with its plans for a $32 billion campus in Uinta County'. The Uinta County approval is in https://cowboystatedaily.com/2026/06/17/uinta-county-oks-massive-prometheus-data-center-as-residents-remain-split/. I did not find a Uinta County record that mentions Casper.",
+      "record_id": "L100001047646:G100001054278:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100001054278",
+      "concern_type": "Start year",
+      "question": "Should the 2026 start year be moved later?",
+      "finding": "GEM shows a start year of 2026. The company says construction starts within six months of final permitting and takes four to five years.",
+      "recommendation": "Ask the project manager to replace the 2026 start year with a later year. No source gives a firm operating year.",
+      "refs": {
+        "links": [
+          "https://www.kpcw.org/state-regional/2026-06-19/1-25gw-data-center-approved-on-ranchland-near-evanston-wyoming"
+        ]
+      },
+      "gem_plant_id": "L100001047646",
+      "plant_name": "Evanston power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the KPCW story at https://www.kpcw.org/state-regional/2026-06-19/1-25gw-data-center-approved-on-ranchland-near-evanston-wyoming. It says 'construction will begin within six months of final permitting and take four to five years'. The state air permit application was filed September 24, 2026, so permitting is not final. A new scheduled event would carry the report year 2026.",
+      "record_id": "L100001047646:G100001054278:qa-start-year-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054278",
+      "concern_type": "Owner(s)",
+      "question": "Is the owner Prometheus Wyoming I, LLC rather than Prometheus Hyperscale Corp?",
+      "finding": "The state air permit record for the Atlas Data Center in Evanston lists Prometheus Wyoming I, LLC as the company. GEM shows Prometheus Hyperscale Corp.",
+      "recommendation": "Leave the owner as is. Check whether Prometheus Wyoming I, LLC is a subsidiary of Prometheus Hyperscale before changing it.",
+      "refs": {},
+      "gem_plant_id": "L100001047646",
+      "plant_name": "Evanston power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open Air facility F032921 at https://openair.wyo.gov, owner or company field. I found no document that states the ownership link between the two names.",
+      "record_id": "L100001047646:G100001054278:qa-owner-s-3",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054278",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the 1,200 MW capacity match the 1.25 gigawatt campus size?",
+      "finding": "Recent reports give 1.25 gigawatts for the campus. GEM has 1,200 MW from a May 2025 article. Neither report separates electrical generation from the data center load.",
+      "recommendation": "Leave 1,200 MW until the air permit lists the engines and turbines and their megawatt ratings.",
+      "refs": {
+        "links": [
+          "https://www.kpcw.org/state-regional/2026-06-19/1-25gw-data-center-approved-on-ranchland-near-evanston-wyoming",
+          "https://www.datacenterdynamics.com/en/news/prometheus-hyperscale-to-power-wyoming-data-center-with-natural-gas-will-offset-through-carbon-capture/"
+        ]
+      },
+      "gem_plant_id": "L100001047646",
+      "plant_name": "Evanston power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "See https://www.kpcw.org/state-regional/2026-06-19/1-25gw-data-center-approved-on-ranchland-near-evanston-wyoming and https://www.datacenterdynamics.com/en/news/prometheus-hyperscale-to-power-wyoming-data-center-with-natural-gas-will-offset-through-carbon-capture/. The air permit application A0020166 in Open Air showed no documents when I looked.",
+      "record_id": "L100001047646:G100001054278:qa-capacity-mw-4",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054256",
+      "concern_type": "location",
+      "question": "Is GEM's approximate point for the Frontier data center plant near the real Wyoming site?",
+      "finding": "No document I opened gives a street address or parcel for the Wyoming turbines. The Baker Hughes release at https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier says only 'Wyoming and Texas'. Frontier's carbon storage hub is described as near Granger in Sweetwater County, but GEM's point is farther west.",
+      "recommendation": "Leave the point and keep accuracy approximate. Search Sweetwater County and Industrial Siting Council records for a Frontier data center filing.",
+      "refs": {
+        "links": [
+          "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier",
+          "https://baxtel.com/news/frontier-infrastructure-buys-natural-gas-turbines-for-us-data-centers"
+        ]
+      },
+      "gem_plant_id": "L100001047633",
+      "plant_name": "Frontier Carbon power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched: the Baker Hughes release, a Baxtel article at https://baxtel.com/news/frontier-infrastructure-buys-natural-gas-turbines-for-us-data-centers and a web search for Frontier Infrastructure Wyoming. No satellite check was done because there is no site to confirm. The Open Air harvest found no facility under the Frontier name.",
+      "record_id": "L100001047633:G100001054256:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001054256",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated pre-construction step for the Frontier Carbon power station?",
+      "finding": "I looked in the Baker Hughes release, the Baxtel article and the Open Air harvest. No permit application, siting filing or other dated step was found. The turbine order was announced May 29, 2025.",
+      "recommendation": "Leave the step undated until a permit application is found. Do not date it from the turbine order.",
+      "refs": {
+        "links": [
+          "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier",
+          "https://baxtel.com/news/frontier-infrastructure-buys-natural-gas-turbines-for-us-data-centers"
+        ]
+      },
+      "gem_plant_id": "L100001047633",
+      "plant_name": "Frontier Carbon power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources opened: https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier and https://baxtel.com/news/frontier-infrastructure-buys-natural-gas-turbines-for-us-data-centers. The Open Air harvest listed no matching facility.",
+      "record_id": "L100001047633:G100001054256:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001054256",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that gives a Backup Power value for the Frontier Carbon power station?",
+      "finding": "The Baker Hughes release and the Baxtel article say nothing about backup power. The gas turbines are described as the data center's power source.",
+      "recommendation": "Leave Backup Power as no. Nothing was found that states it.",
+      "refs": {
+        "links": [
+          "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier",
+          "https://baxtel.com/news/frontier-infrastructure-buys-natural-gas-turbines-for-us-data-centers"
+        ]
+      },
+      "gem_plant_id": "L100001047633",
+      "plant_name": "Frontier Carbon power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources opened: https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier and https://baxtel.com/news/frontier-infrastructure-buys-natural-gas-turbines-for-us-data-centers.",
+      "record_id": "L100001047633:G100001054256:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100001054256",
+      "concern_type": "location",
+      "question": "What city should the Frontier Carbon power station carry?",
+      "finding": "No source I opened places the Wyoming project in a named city or county.",
+      "recommendation": "Leave City blank until a county or siting filing names the site.",
+      "refs": {
+        "links": [
+          "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier",
+          "https://baxtel.com/news/frontier-infrastructure-buys-natural-gas-turbines-for-us-data-centers"
+        ]
+      },
+      "gem_plant_id": "L100001047633",
+      "plant_name": "Frontier Carbon power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched the Baker Hughes release and the Baxtel article. Neither gives a place name inside Wyoming.",
+      "record_id": "L100001047633:G100001054256:qa-location-4",
+      "concern_type_raw": "Location"
+    },
+    {
+      "gem_unit_id": "G100001054256",
+      "concern_type": "other",
+      "question": "Should the note on this plant say the capacity is half of a combined 270 MW total?",
+      "finding": "The old Status Detail text already says the 135 MW is assumed from a 270 MW Wyoming and Texas total.",
+      "recommendation": "Leave the existing note as it is.",
+      "refs": {
+        "links": [
+          "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier"
+        ]
+      },
+      "gem_plant_id": "L100001047633",
+      "plant_name": "Frontier Carbon power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Press release: https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-supply-novalttm-gas-turbines-frontier.",
+      "record_id": "L100001047633:G100001054256:qa-other-5"
+    },
+    {
+      "gem_unit_id": "G100001054327",
+      "concern_type": "scope",
+      "question": "Should the other Microsoft Cheyenne engine fleets be added as their own plants?",
+      "finding": "GEM's Microsoft power station is only the new CYS43 to CYS46 fleet (facility F032074, 128 engines, 384 MW). The permit harvest matched it to the older Microsoft Cheyenne campuses, which are separate facilities with their own permits.",
+      "recommendation": "Keep this plant as it is. Add the older campuses in the scope-wide data center step if they are not already in GEM.",
+      "refs": {},
+      "gem_plant_id": "L100001047687",
+      "plant_name": "Microsoft power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The state's facility description for the Microsoft Cheyenne Data Center (F025213) lists 133 engines and about 400 MW, including 20 Kawasaki gas turbines of 3.0 MW and 50 Jenbacher gas engines of 3.2 MW. Facility F030296 (CYS13 and CYS14) has 42 diesel engines. Facility F030348 (CYS17 to CYS22) has up to 152 Caterpillar engines. These descriptions are in the permit record list for this plant in scopes/us-wy/work/permits/L100001047687.md. The recommendation above leaves the question of whether GEM already holds them to the data center step.",
+      "record_id": "L100001047687:G100001054327:qa-scope-1"
+    },
+    {
+      "gem_unit_id": "G100001054327",
+      "concern_type": "location",
+      "question": "Should the plant point move about 700 meters to the permit's point?",
+      "finding": "The state's analysis document gives the site at latitude 41.12181 and longitude -104.72914. GEM has 41.12314 and -104.73762.",
+      "recommendation": "Leave the point as it is unless a person wants to match the permit. The plant is already exact and the move is under 1 kilometer.",
+      "refs": {
+        "links": [
+          "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/693546.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047687",
+      "plant_name": "Microsoft power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the analysis at https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/693546.pdf and look for the line 'Lat: 41.12181° Long: -104.72914°'. Section 1, T13N, R66W, matches the final permit letter at https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf.",
+      "record_id": "L100001047687:G100001054327:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001028285",
+      "concern_type": "Start year",
+      "question": "Is spring 2026 still the right start year for units 1 and 2?",
+      "finding": "PacifiCorp expected gas operation in spring 2026. The EIA table for October 2026 still lists both units as coal, and I found no report that gas operation began.",
+      "recommendation": "If no confirmation turns up, add a scheduled event with Event Year 2027 and Source Year 2026 under the December rule. Do not change the existing 2026 event.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2027"
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Plan update at https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf page 107: 'Natural gas operations are anticipated to commence spring of 2026'. EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 4162, generators 1 and 2: technology 'Conventional Steam Coal', status OP.",
+      "record_id": "L100000104285:G100001028285:qa-start-year-1",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001028285",
+      "concern_type": "Capacity (MW)",
+      "question": "Should units 1 and 2 be 163.2 and 217.6 MW, not 192 and 256 MW?",
+      "finding": "The EIA table for October 2026 gives 163.2 MW and 217.6 MW nameplate for generators 1 and 2. GEM has 192 MW and 256 MW.",
+      "recommendation": "Change capacity to the EIA figures once the units are confirmed running on gas, or ask the project manager if GEM's larger figures come from a utility filing.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "163.2"
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 4162, column 'Nameplate Capacity (MW)', generators 1 and 2. The rows still describe coal operation, so the numbers may change after conversion.",
+      "record_id": "L100000104285:G100001028285:qa-capacity-mw-2",
+      "checks": [
+        10,
+        37,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028285",
+      "concern_type": "Planned retire",
+      "question": "Does the 2036 planned retirement of unit 1 still hold?",
+      "finding": "The January 2026 plan update models Naughton 1 as a gas unit that runs until it is selected for retirement at the beginning of 2040. The earlier 2025 plan had it running until 2043.",
+      "recommendation": "Leave 2036 as is for now. A model year is not a firm date.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf page 17, note 7: 'Naughton 1 starts the modeling horizon as a gas-converted unit and continues to operate until it is selected for retirement at the beginning of 2040.' I did not find a retirement year for unit 2 in the plan.\n\nAsk the project manager whether to add a scheduled retirement event for 2040.",
+      "record_id": "L100000104285:G100001028285:qa-planned-retire-3",
+      "checks": [
+        21,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001017953",
+      "concern_type": "Planned retire",
+      "question": "Does the 2029 planned retirement of unit 3 still hold?",
+      "finding": "The plan update names Naughton 3 only as a gas unit that currently operates. I found no retirement year for it, and the EIA table shows none.",
+      "recommendation": "Leave 2029 as it is and ask the project manager to check the source for it.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Searched https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf for Naughton on pages 17, 30, 87 and 107 and the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Neither gives a retirement year for unit 3.",
+      "record_id": "L100000104285:G100001017953:qa-planned-retire-4",
+      "checks": [
+        21,
+        37,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001017953",
+      "concern_type": "Status",
+      "question": "Why does Oil and Gas Watch list Naughton as proposed?",
+      "finding": "The Oil and Gas Watch record for the Naughton Power Plant is named 'Naughton Power Plant - Conversion', with status Proposed, 448 MW, technology Steam Turbine and expected operating year 2026. 448 MW is the sum of GEM's units 1 and 2 (192 MW and 256 MW), so the record describes the coal to gas conversion of units 1 and 2 and not unit 3. Unit 3 is operating on gas per the EIA table and PacifiCorp's plan update.",
+      "recommendation": "Leave unit 3 as operating. No change.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The Oil and Gas Watch page at https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1flg is a page that builds its text in the browser, so the verifier sees none of it, so it is not cited. I read the same record in the Oil and Gas Watch data table published by the Environmental Integrity Project at https://oilandgaswatch.org, fields facility name, project name, operating status, generating capacity and expected operating year. EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx plant 4162 generator 3 is OP. Plan update at https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf page 30 says unit 3 operates on gas.",
+      "record_id": "L100000104285:G100001017953:qa-status-5",
+      "checks": [
+        37,
+        38,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001017953",
+      "concern_type": "Owner(s)",
+      "question": "What owner change does the Sierra Club list flag at Naughton?",
+      "finding": "I found no public report of a sale or owner change. PacifiCorp's plan update and 2025 news still treat Naughton as PacifiCorp's.",
+      "recommendation": "Leave the owner as PacifiCorp [100%]. Ask the project manager if the Sierra Club flag points to a specific filing.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf",
+          "https://wyofile.com/kemmerer-power-plants-coal-to-natural-gas-conversion-highlights-uncertainty-for-wyoming-communities/"
+        ]
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Searched WyoFile (https://wyofile.com/kemmerer-power-plants-coal-to-natural-gas-conversion-highlights-uncertainty-for-wyoming-communities/), the plan update (https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf) and web search for a sale. Nothing found.",
+      "record_id": "L100000104285:G100001017953:qa-owner-s-6",
+      "checks": [
+        7,
+        38,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001017953",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that shows the carbon capture and backup power values for Naughton?",
+      "finding": "I searched the January 2026 plan update and two WyoFile stories. They discuss carbon capture only for Jim Bridger units 3 and 4 and say nothing about carbon capture or backup power at Naughton.",
+      "recommendation": "Leave CCS attachment as no and Backup Power as no. Nothing was found that states either value, so the missing sources stay open.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf",
+          "https://wyofile.com/kemmerer-power-plants-coal-to-natural-gas-conversion-highlights-uncertainty-for-wyoming-communities/",
+          "https://wyofile.com/pacificorp-throws-lifeline-to-one-wyoming-power-plant-confirms-end-of-coal-at-another/"
+        ]
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Opened https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP-UPDATE-DRAFT_2026-01-30.pdf (carbon capture appears only for Jim Bridger), https://wyofile.com/kemmerer-power-plants-coal-to-natural-gas-conversion-highlights-uncertainty-for-wyoming-communities/ and https://wyofile.com/pacificorp-throws-lifeline-to-one-wyoming-power-plant-confirms-end-of-coal-at-another/ (carbon capture named only for Bridger). The same search applies to units 1, 2 and 3.",
+      "record_id": "L100000104285:G100001017953:qa-validation-7",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001017953",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states the Naughton location for the missing Location source?",
+      "finding": "Yes. The state air permit analysis A0002447 dated September 21, 2016 gives the facility location on page 1 as 'Sections 32 and 33, T21N, R116W, Lincoln County, Wyoming' and says the plant is about four miles southwest of Kemmerer. The Open Air facility record places the plant at 41.75765, -110.59684 in Section 32, about 140 meters from GEM's point.",
+      "recommendation": "Keep the exact point and add the permit analysis as the Location source.",
+      "refs": {
+        "links": [
+          "https://openair.wyo.gov/filestore/Facilities/F000647/Permits/20493/112502.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open https://openair.wyo.gov/filestore/Facilities/F000647/Permits/20493/112502.pdf and read the first page, lines 'NAME OF FACILITY: Naughton Power Plant' and 'FACILITY LOCATION: Sections 32 and 33, T21N, R116W'. The verifier found 'Sections 32 and 33, T21N, R116W' and 'Naughton Power Plant' in the file. The point 41.75765, -110.59684 is on the Open Air facility record for F000647, which is a database entry and not a file.\n\nThe permit analysis has no coordinates.",
+      "record_id": "L100000104285:G100001017953:qa-validation-8"
+    },
+    {
+      "gem_unit_id": "G100001090925",
+      "concern_type": "duplicate",
+      "question": "Is Prometheus Hyperscale at Casper the same project as the Evanston power station?",
+      "finding": "No. They are two separate campuses in different counties. Casper is in Natrona and Converse counties.",
+      "recommendation": "Keep both records. Casper is now cancelled.",
+      "refs": {
+        "links": [
+          "https://cowboystatedaily.com/2026/10/28/prometheus-abruptly-drops-natrona-data-center-project-eyes-new-wyoming-locations/",
+          "https://cowboystatedaily.com/2026/06/17/uinta-county-oks-massive-prometheus-data-center-as-residents-remain-split/",
+          "https://wyofile.com/natural-gas-leads-race-to-fuel-wyomings-spiking-data-center-driven-electrical-demand/",
+          "https://openair.wyo.gov/filestore/Facilities/F032921/Applications/20039/794540.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001080938",
+      "plant_name": "Prometheus Hyperscale power station",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "Open https://cowboystatedaily.com/2026/10/28/prometheus-abruptly-drops-natrona-data-center-project-eyes-new-wyoming-locations/. It says the company dropped Natrona and Converse counties and is 'still moving forward with its plans for a $32 billion campus in Uinta County'. The Evanston approval is in https://cowboystatedaily.com/2026/06/17/uinta-county-oks-massive-prometheus-data-center-as-residents-remain-split/. The Open Air state air permit record for Evanston is facility F032921 at https://openair.wyo.gov. No Open Air record was found for Casper, and the county had no application. Evanston is in Uinta County, about 300 kilometers west. Evanston stays pre-construction. A second check of the plan found: Yes, they are two separate campuses. WyoFile describes a Prometheus Hyperscale campus under study in Natrona County and another one planned in Uinta County, together asking for 2,500 megawatts. The Uinta County site is the Atlas Data Center at 8936 County Road 180 in Evanston, filed with the Wyoming Air Quality Division by Prometheus Wyoming I, LLC. Keep both plants. Add a line at the top of each plant's Notes saying it is one of two Prometheus Hyperscale campuses in Wyoming and naming the other, and change the Evanston power station's county from Evanston to Uinta.",
+      "record_id": "L100001080938:G100001090925:qa-duplicate-1",
+      "verifications": [
+        {
+          "url": "https://wyofile.com/natural-gas-leads-race-to-fuel-wyomings-spiking-data-center-driven-electrical-demand/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The WyoFile article on gas for data centers says Prometheus Hyperscale is calling for a combined 2,500 megawatts for its campus under study in Natrona County and another one planned in Uinta County. The verifier passed on Prometheus, Natrona County and Uinta County."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F032921/Applications/20039/794540.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "An air permit application on Wyoming Open Air for the Atlas Data Center, facility F032921, filed by Prometheus Wyoming I, LLC at 8936 County Road 180, Evanston, in Uinta County. It covers four emergency engines and a fire pump. The verifier passed on Atlas and Prometheus."
+        }
+      ],
+      "merged_from": "us-wy:plant:qa-duplicate-9"
+    },
+    {
+      "gem_unit_id": "G100001090925",
+      "concern_type": "location",
+      "question": "Should the Casper point move off the city center?",
+      "finding": "GEM's point of 42.85, -106.32 is the city of Casper. The site was 940 acres about 10 miles east of Casper, south of Interstate 25.",
+      "recommendation": "Leave the point as is. The project is cancelled and no parcel or address was published.",
+      "refs": {
+        "links": [
+          "https://baxtel.com/news/prometheus-hyperscale-exits-1-25gw-casper-data-center-campus"
+        ]
+      },
+      "gem_plant_id": "L100001080938",
+      "plant_name": "Prometheus Hyperscale power station",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "I searched for the Falls Ranch address and the county line site and the geocoder found nothing. The Baxtel article at https://baxtel.com/news/prometheus-hyperscale-exits-1-25gw-casper-data-center-campus gives only the distance and road.",
+      "record_id": "L100001080938:G100001090925:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001090925",
+      "concern_type": "existence",
+      "question": "Will a new developer's project on the Falls Ranch site need a new record?",
+      "finding": "The landowner says the data center will continue under a new developer. The developer is not named and public meetings are planned for 2027.",
+      "recommendation": "Watch the Natrona County records in 2027. Add a new plant only when a source names the developer and the gas generation.",
+      "refs": {
+        "links": [
+          "https://datacenterdynamics.com/en/news/prometheus-hyperscale-pulls-out-of-gigawatt-scale-data-center-project-in-casper-wyoming"
+        ]
+      },
+      "gem_plant_id": "L100001080938",
+      "plant_name": "Prometheus Hyperscale power station",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "See https://datacenterdynamics.com/en/news/prometheus-hyperscale-pulls-out-of-gigawatt-scale-data-center-project-in-casper-wyoming, paragraph beginning 'Falls Ranch, a limited partnership'.",
+      "record_id": "L100001080938:G100001090925:qa-existence-3"
+    },
+    {
+      "gem_unit_id": "G100001054277",
+      "concern_type": "location",
+      "question": "Is GEM's approximate point for the Seminoe Power Project in the right place?",
+      "finding": "The company page says the plant is on private land south of the Town of Sinclair. The state notice says southeast of Rawlins, reached by Carbon County Road 407 and North Road. GEM's point at 41.63899, -106.84539 is about 27 km southeast of Sinclair.",
+      "recommendation": "Leave the point as is and keep it approximate until a siting application map or an air permit gives the parcel. Then move it.",
+      "refs": {
+        "links": [
+          "https://www.powercompanyofwyoming.com/gas-generation/index.shtml",
+          "https://content.govdelivery.com/accounts/WYDEQ/bulletins/42c5b12",
+          "https://drive.usercontent.google.com/download?id=1D48sPYTOyEGPbYI7IqswuTRRJITUAbu7&export=download&confirm=t",
+          "https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/2/query?where=FRSTDIVLAB%3D%2731%27%20AND%20PLSSID%3D%27WY060210N0860W0%27&outFields=FRSTDIVLAB,PLSSID&returnGeometry=true&outSR=4326&f=json",
+          "https://www.google.com/maps?q=41.74419,-107.14340"
+        ]
+      },
+      "gem_plant_id": "L100001047645",
+      "plant_name": "Seminoe Power Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I searched the company page https://www.powercompanyofwyoming.com/gas-generation/index.shtml, the state notice https://content.govdelivery.com/accounts/WYDEQ/bulletins/42c5b12 and the Open Air permit harvest. No address or coordinates were published, and no air permit was found. A June 2026 news story at https://bigfoot99.com/bigfoot99-news/two-public-meetings-planned-to-discuss-proposed-natural-gas-power-plant/ says about 70 acres of private land owned by Overland Trail Ranch near the Chokecherry Sierra Madre wind farm. A second check of the plan found: The Industrial Siting application, docket 26-03, by Seminoe Power Company LLC calls the plant the Miller Generating Station, about 2,000 megawatts, in the SE quarter of Section 31, Township 21 North, Range 86 West near Sinclair. The center of that quarter section is 41.74419, -107.14340, about 27 kilometers west-northwest of GEM's point at 41.63899, -106.84539. Move the plant point to 41.74419, -107.14340 with accuracy approximate, add Miller Generating Station to Other Name(s), and add the Industrial Siting application link to the Location and Status Data Sources. Add this line at the top of Status Detail: Seminoe Power Company filed an Industrial Siting permit application, docket 26-03, for the Miller Generating Station of about 2,000 megawatts near Sinclair.",
+      "record_id": "L100001047645:G100001054277:qa-location-1",
+      "verifications": [
+        {
+          "url": "https://drive.usercontent.google.com/download?id=1D48sPYTOyEGPbYI7IqswuTRRJITUAbu7&export=download&confirm=t",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Miller Generating Station Industrial Siting permit application, docket 26-03, filed by Seminoe Power Company LLC. It describes a plant of about 2,000 megawatts with twelve simple-cycle turbines and three combined-cycle blocks, and says the plant is in the SE quarter of Section 31, Township 21 North, Range 86 West on private land, across Interstate 80 from the Town of Sinclair. The verifier passed on 2,000, Miller, Seminoe Power Company and Section 31."
+        },
+        {
+          "url": "https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/2/query?where=FRSTDIVLAB%3D%2731%27%20AND%20PLSSID%3D%27WY060210N0860W0%27&outFields=FRSTDIVLAB,PLSSID&returnGeometry=true&outSR=4326&f=json",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "The Bureau of Land Management survey section layer for Section 31, Township 21 North, Range 86 West in Wyoming. The section runs from about longitude -107.158 to -107.139 and latitude 41.741 to 41.755. The verifier passed on the section code WY060210N0860W0 and -107.14."
+        },
+        {
+          "url": "https://www.google.com/maps?q=41.74419,-107.14340",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Google Maps pin at 41.74419, -107.14340, the center of the SE quarter of Section 31, Township 21 North, Range 86 West, worked out from the survey section layer."
+        }
+      ],
+      "merged_from": "us-wy:plant:qa-location-10"
+    },
+    {
+      "gem_unit_id": "G100001054277",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner be Seminoe Power Company, LLC instead of Anschutz Corp?",
+      "finding": "The state notice at https://content.govdelivery.com/accounts/WYDEQ/bulletins/42c5b12 names Seminoe Power Company, LLC as applicant. The company page at https://www.powercompanyofwyoming.com/gas-generation/index.shtml says it is an affiliate of Power Company of Wyoming, under the Anschutz Corporation.",
+      "recommendation": "Change the owner to Seminoe Power Company, LLC at 100% if the entity exists in the owner list, and leave Anschutz Corp as the parent.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/WYDEQ/bulletins/42c5b12",
+          "https://www.powercompanyofwyoming.com/gas-generation/index.shtml"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Seminoe Power Company, LLC [100%]"
+      },
+      "gem_plant_id": "L100001047645",
+      "plant_name": "Seminoe Power Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Owner is not changed here because a pending project is a proposal, and the rules want the entity that holds the plant. I did not run an entity lookup for this name.",
+      "record_id": "L100001047645:G100001054277:qa-owner-s-2",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054277",
+      "concern_type": "scope",
+      "question": "Should this unit be split into simple-cycle and combined-cycle units?",
+      "finding": "The notice at %s and a company technical manager both describe simple-cycle turbines plus combined-cycle blocks. GEM has one 2,000 MW combined cycle unit.",
+      "recommendation": "Keep one unit for now and split when a permit gives the capacity of each part.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/WYDEQ/bulletins/42c5b12"
+        ]
+      },
+      "gem_plant_id": "L100001047645",
+      "plant_name": "Seminoe Power Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "No document found gives separate capacities.",
+      "record_id": "L100001047645:G100001054277:qa-scope-3"
+    },
+    {
+      "gem_unit_id": "G100001054277",
+      "concern_type": "existence",
+      "question": "Does the Seminoe Power Project have an air permit in Open Air?",
+      "finding": "The permit harvest matched this project only to unrelated Seminoe mines and a compressor station. I could not tie facility F028832 named in the brief to the plant.",
+      "recommendation": "Check Open Air again after the Industrial Siting hearing in January 2027 for a Seminoe Power Company or Miller Generating Station facility.",
+      "refs": {},
+      "gem_plant_id": "L100001047645",
+      "plant_name": "Seminoe Power Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I read the harvested permit index and ran web searches. I did not find an air permit application for this plant.",
+      "record_id": "L100001047645:G100001054277:qa-existence-4"
+    },
+    {
+      "gem_unit_id": "G100001017972",
+      "concern_type": "Planned retire",
+      "question": "Should the 2037 planned retirement of Bridger units 1 and 2 be removed?",
+      "finding": "A Cowboy State Daily story from January 8, 2025 at https://cowboystatedaily.com/2025/01/08/rocky-mountain-power-to-cancel-planned-retirements-of-its-wyoming-coal-plants says units 1 and 2 'had been scheduled to shut down in 2037. Now, they have no retirement date.' PacifiCorp's 2025 plan keeps the existing gas units running.",
+      "recommendation": "Clear Planned retire on units 1 and 2 and add a Status Detail note citing the story. Keep the old scheduled event as history.",
+      "refs": {
+        "links": [
+          "https://cowboystatedaily.com/2025/01/08/rocky-mountain-power-to-cancel-planned-retirements-of-its-wyoming-coal-plants"
+        ]
+      },
+      "proposed_value": {
+        "Planned retire": ""
+      },
+      "gem_plant_id": "L100000104283",
+      "plant_name": "Jim Bridger Steam Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "I did not change it myself because a timeline entry that looks wrong goes to the project manager. Find the wording in the paragraph that begins 'Jim Bridger Units 1 and 2 made a conversion to natural gas in 2024'.",
+      "record_id": "L100000104283:G100001017972:qa-planned-retire-1",
+      "checks": [
+        21,
+        37,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017854",
+      "concern_type": "Fuel",
+      "question": "Should Bridger units 3 and 4 stay listed with natural gas as fuel?",
+      "finding": "Idaho Power's 2025 plan at https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf, PDF page 63, says units 3 and 4 'continue to operate on coal'. GEM lists them as a shelved coal to gas conversion with fuel natural gas.",
+      "recommendation": "Leave as is, since GEM records a shelved conversion with its planned fuel. Check that units 3 and 4 remain listed in the coal tracker.",
+      "refs": {
+        "links": [
+          "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104283",
+      "plant_name": "Jim Bridger Steam Plant",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "EIA lists both as conventional steam coal, subbituminous, in the October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.",
+      "record_id": "L100000104283:G100001017854:qa-fuel-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001017972",
+      "concern_type": "Start year",
+      "question": "Should EIA's 1974 and 1975 operating years replace GEM's 2024 start year?",
+      "finding": "EIA shows operating years 1974 and 1975 for units 1 and 2 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Those are the original coal start dates. GEM's 2024 is the gas conversion year.",
+      "recommendation": "Leave the 2024 start year as is. It follows the rule for conversion units.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104283",
+      "plant_name": "Jim Bridger Steam Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open the Operating sheet and find plant 8066, generators 1 and 2.",
+      "record_id": "L100000104283:G100001017972:qa-start-year-3",
+      "checks": [
+        37,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001017896",
+      "concern_type": "Status",
+      "question": "Is the full gas conversion of Neil Simpson II really cancelled, given the dual fuel project?",
+      "finding": "A January 2026 Black Hills filing says 12 dual fuel burners were installed on the 90 MW coal unit and placed in service after 2025. EIA still lists the unit as coal only.",
+      "recommendation": "Keep the status for now and ask the project manager whether this unit should be a coal unit with gas co-firing instead of a cancelled gas conversion. Look for a Black Hills Power commission filing that dates the in-service month.",
+      "refs": {
+        "links": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/Vol2Section6/Exh1MLux.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104286",
+      "plant_name": "Neil Simpson Power Plants",
+      "country": "United States",
+      "unit_name": "Plant II, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The cancelled status on this unit may be wrong.\n\nWhat the sources show:\n- A Black Hills Power exhibit filed with the South Dakota Public Utilities Commission in January 2026 is at https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/Vol2Section6/Exh1MLux.pdf. Page 2 says the Neil Simpson Unit II dual fuel project 'is a modification to the existing 90-megawatt coal-fired Neil Simpson Unit II' and installed 12 new dual fuel burners and new gas piping. Page 3 says 'Post 2025, when the dual fuel conversion was placed in service'.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists generator 2 at plant 7504 as operating with energy source SUB (subbituminous coal), 90.0 MW, steam turbine, operating since September 1995. It does not show gas.\n\nWhat I could not find: a Black Hills document that says the planned full gas conversion was cancelled, or a date for it. The Wyoming Public Service Commission document system was not reachable.",
+      "record_id": "L100000104286:G100001017896:qa-status-1"
+    },
+    {
+      "gem_unit_id": "G100001017896",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a source that dates the cancellation of the Neil Simpson II gas conversion?",
+      "finding": "The validation report says the cancelled step on this unit has no date. No source found for this batch gives a date for a cancellation.",
+      "recommendation": "Leave the cancellation year blank. The status itself is asked in the separate status question on this unit.",
+      "gem_plant_id": "L100000104286",
+      "plant_name": "Neil Simpson Power Plants",
+      "country": "United States",
+      "unit_name": "Plant II, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Places searched, all on December 1, 2026:\n- The Black Hills Power exhibit filed with the South Dakota Public Utilities Commission in January 2026, https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/Vol2Section6/Exh1MLux.pdf. Page 3 says the dual fuel burners were placed in service after 2025. It does not mention a cancelled conversion.\n- The EIA-860M October 2026 generator file, sheet Operating, plant 7504 generator 2, which lists the unit as coal and operating.\n- The Black Hills ten-year plans filed with the South Dakota commission in 2024 and 2026.\n- The Wyoming Public Service Commission docket list read for this batch, which names Neil Simpson II Coal/Natural Gas but no cancellation.\nNone gives a date for a cancelled conversion.",
+      "record_id": "L100000104286:G100001017896:qa-validation-2"
+    },
+    {
+      "gem_plant_id": "L100001047687",
+      "plant_name": "Microsoft power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Microsoft power station carry 132 diesel generators totaling 386 megawatts, with Backup Power set to yes?",
+      "finding": "The air permit analysis for Microsoft buildings CYS43 to CYS46 lists 128 Caterpillar C175-16 diesel generators at 3 MW and four Caterpillar C18 generators at 500 kW. Final permit P0039454 was issued July 2, 2025. GEM shows one unit of 384 MW with Backup Power no.",
+      "recommendation": "Set the unit to 132 engines and 386 MW, fuel diesel, technology internal combustion, Backup Power yes, and add CYS43-CYS46 as an other name, citing both permit links.",
+      "researcher_notes": "The analysis, https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/693546.pdf, lists the generators in its modeling section. It calls the four C18 sets diesel fire generators that support administrative needs, so they are backup power and are counted. Without them the total is 384 MW, which matches GEM now. The final permit P0039454 of July 2, 2025, http://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf, describes a 417 megawatt engine total, which likely counts horsepower-based ratings; the analysis kilowatt figures are used instead. The https version of the permit address returns a saved copy of the site disclaimer page, so the http version is cited. Status stays with the plant review.",
+      "refs": {
+        "links": [
+          "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/693546.pdf",
+          "http://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/693546.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality analysis for Microsoft CYS43 to CYS46. Its modeling section lists 128 Caterpillar C175-16 diesel generators rated 3 MW and four Caterpillar C18 generators rated 500 kW, which it calls diesel fire generators to support administrative needs. Verifier passed on CYS43, CAT C175-16 3-MW and 500-kW."
+        },
+        {
+          "url": "http://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Final permit P0039454 for CYS43 to CYS46, issued July 2, 2025, describing a 417-megawatt engine total. The https version of this address fails because a saved copy of the site's disclaimer page is cached for it; the http version loads the PDF. Verifier passed on P0039454, 417-megawatt and July 2, 2025."
+        }
+      ],
+      "source_task": "wy-datacenters",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-capacity-1",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie generating station",
+      "concern_type": "other",
+      "question": "Do the Cheyenne Light queue requests and siting application confirm the expansion's capacity and owner?",
+      "finding": "A Wyoming Industrial Siting notice says Black Hills Electric Generation, LLC applied to grow the station from 140 to 692 megawatts with three simple cycle turbines and 24 engines, adding 552 megawatts. Black Hills' October 2026 announcement gives 564 MW nameplate, built from 2027 to 2029 by a non-regulated affiliate to serve Google. Twelve active Cheyenne Light gas requests between 40 and 119 MW, totaling 1,280 MW, sit at this substation or on the nearby Ready Wyoming line.",
+      "recommendation": "Keep Blocks 1 to 4 and CC as the expansion units and do not add rows for the extra queue positions. Name Black Hills Electric Generation, LLC as owner of the expansion rows, and use the siting notice and the announcement as their status sources.",
+      "researcher_notes": "The siting notice is a Wyoming Department of Environmental Quality bulletin for case DEQ/ISC 25-05. It says the expansion adds 552 megawatts. It says construction starts in the fourth quarter of 2026, with a peak workforce from July 2028 to November 2028. GEM's four engine blocks at 108 MW and the 120 MW turbine row add up to the same 552 MW. Black Hills Corporation's press release of October 6, 2026, filed with the Securities and Exchange Commission as exhibit 99.1 to an 8-K filing, says the company will build 564 MW nameplate of new natural gas generation at its existing Cheyenne Prairie Generating Station location. The 12 MW gap between 552 and 564 is not explained in either document. The queue requests are G22 at 80 MW and G30 at 115 MW by Black Hills Electric Generation; G31, 3-1-11 and 3-1-12 at 115 MW each and 3-1-6 at 40 MW by Cheyenne Light; and 3-2-6 and 3-2-7 at 112 MW and 3-2-12 to 3-2-15 at 119 MW by Black Hills Electric Generation. Each interconnection.fyi page shows the size, company, substation and dates in its project details table. These positions add up to more than the expansion. Utilities often hold extra positions while they study options. The Federal Energy Regulatory Commission's online library lists executed generator interconnection agreements between Cheyenne Light and Black Hills Electric Generation, filed February 23, 2026 under ER26-1475 and July 6, 2026 under ER26-3102. It also lists one between Cheyenne Light and itself, filed August 10, 2026 under ER26-3467. The agreement files themselves would not download, so they are not cited.",
+      "refs": {
+        "links": [
+          "https://www.interconnection.fyi/project/black-hills-clpt-clpt-g22",
+          "https://www.interconnection.fyi/project/black-hills-clpt-clpt-g30",
+          "https://www.interconnection.fyi/project/black-hills-clpt-clpt-g31",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-1-6",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-1-11",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-1-12",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-6",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-7",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-12",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-13",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-14",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-15",
+          "https://content.govdelivery.com/accounts/WYDEQ/bulletins/4208f2f",
+          "https://www.sec.gov/Archives/edgar/data/1130464/000119312526415597/bkh-ex99_1.htm"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-clpt-g22",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request G22. The project details table gives 80 MW, Gas, Active and Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-clpt-g30",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request G30. The project details table gives 115 MW, Gas, Active and Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-clpt-g31",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request G31. The project details table gives 115 MW, Gas, Active and Cheyenne Light, Fuel & Power."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-1-6",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-1-6. The project details table gives 40 MW, Gas, Active and Cheyenne Light, Fuel and Power Company."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-1-11",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-1-11. The project details table gives 115 MW, Gas, Active and Cheyenne Light, Fuel and Power Company."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-1-12",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-1-12. The project details table gives 115 MW, Gas, Active and Cheyenne Light, Fuel and Power Company."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-6",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-6. The project details table gives 112 MW, Gas, Active and Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-7",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-7. The project details table gives 112 MW, Gas, Active and Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-12",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-12. The project details table gives 119 MW, Gas, Active and Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-13",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-13. The project details table gives 119 MW, Gas, Active and Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-14",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-14. The project details table gives 119 MW, Gas, Active and Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-15",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-15. The project details table gives 119 MW, Gas, Active and Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/WYDEQ/bulletins/4208f2f",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Wyoming Department of Environmental Quality bulletin. The first paragraph reads: increase capacity from 140 megawatts to 692 megawatts, three simple-cycle combustion turbine generators and 24 reciprocating internal combustion engines, applicant Black Hills Electric Generation, LLC."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1130464/000119312526415597/bkh-ex99_1.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Black Hills Corporation press release of October 6, 2026, exhibit 99.1 to an 8-K filing. The section on earning on generation investments says 564 MW nameplate at Cheyenne Prairie Generating Station."
+        }
+      ],
+      "source_task": "wy-federal",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-queue-2",
+      "concern_type_raw": "queue"
+    },
+    {
+      "gem_plant_id": "L100001080937",
+      "plant_name": "BFC Power and Cheyenne Power Hub",
+      "concern_type": "other",
+      "question": "Are the six large unnamed gas requests in the Cheyenne Light queue this plant's interconnection positions?",
+      "finding": "Six active Cheyenne Light requests in Laramie County name no company: 3-1-2 at 600 MW of battery, fuel cell and gas, 3-2-8, 3-2-10 and 3-2-11 at 600 MW each, and 3-2-16 and 3-2-17 at 810 MW each. Black Hills says it will manage about 2.1 GW of third-party resources for Google's Cheyenne data center. Google says those include gas generators run by Tallgrass, and Tallgrass's plant is this one.",
+      "recommendation": "Treat these six requests as this plant's positions and add no new plant for them. Keep the two 1,350 MW units unchanged until a filing names the developer of a request.",
+      "researcher_notes": "The interconnection.fyi page for each request gives size, fuel, status, substation and dates in its project details table. None names a company. Request 3-1-2 taps the West Cheyenne to Sweetgrass 230 kV line. Requests 3-2-8, 3-2-10 and 3-2-11 connect at the West Cheyenne 230 kV substation. Requests 3-2-16 and 3-2-17 connect to the Ready Wyoming 230 kV line. Black Hills Corporation's press release of October 6, 2026, filed with the Securities and Exchange Commission, says it will manage \"approximately 2.1 GW of Wyoming-based, third-party contracted resources through a privately managed microgrid.\" Google's blog post announcing the data center says: \"We are also sourcing power from gas generators operated by Tallgrass Energy and Black Hills Energy.\" A Data Center Frontier article says Tallgrass picked two Mitsubishi M501JAC turbines, about 1,150 MW, for the Cheyenne Power Hub's first phase. The same article says AEP is building a 702 MW Bloom fuel cell plant for Google. Fuel cells do not burn gas, so this tracker does not record them. The six requests add up to 4,020 MW. That is more than this plant's 2,700 MW, so some are likely alternative positions. No other gas project in Laramie County at this scale was found in the news, the county records or the air permit list.",
+      "refs": {
+        "links": [
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-1-2",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-8",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-10",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-11",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-16",
+          "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-17",
+          "https://www.sec.gov/Archives/edgar/data/1130464/000119312526415597/bkh-ex99_1.htm",
+          "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+          "https://www.datacenterfrontier.com/energy/article/55413102/aep-google-advance-4-billion-fuel-cell-project-to-power-cheyenne-data-centers",
+          "https://www.power-eng.com/onsite-power/microgrids/google-wyoming-data-center-black-hills-natural-gas/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-1-2",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-1-2. The project details table gives 600 MW, battery, fuel cell and gas, Active, at a tap on the West Cheyenne to Sweetgrass 230 kV line, and no interconnecting company."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-8",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-8. The project details table gives 600 MW, gas, Active, at the West Cheyenne 230 kV substation, and no interconnecting company."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-10",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-10. The project details table gives 600 MW, gas, Active, at the West Cheyenne 230 kV substation, and no interconnecting company."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-11",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-11. The project details table gives 600 MW, gas, Active, at the West Cheyenne 230 kV substation, and no interconnecting company."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-16",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-16. The project details table gives 810 MW, gas, Active, at the Ready Wyoming 230 kV line, and no interconnecting company."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/black-hills-clpt-cluster-3-2-17",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for Cheyenne Light request 3-2-17. The project details table gives 810 MW, gas, Active, at the Ready Wyoming 230 kV line, and no interconnecting company."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1130464/000119312526415597/bkh-ex99_1.htm",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Black Hills Corporation press release of October 6, 2026, exhibit 99.1 to an 8-K filing. The opening section says it will manage the output of approximately 2.1 GW of third-party contracted resources."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google blog post announcing its first Wyoming data center. The paragraph on carbon capture says Google is sourcing power from gas generators operated by Tallgrass Energy and Black Hills Energy."
+        },
+        {
+          "url": "https://www.datacenterfrontier.com/energy/article/55413102/aep-google-advance-4-billion-fuel-cell-project-to-power-cheyenne-data-centers",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Data Center Frontier article on AEP and Google. The section on the larger Cheyenne power buildout gives 702 MW of fuel cells and two M501JAC turbines of about 1,150 MW for the Cheyenne Power Hub."
+        },
+        {
+          "url": "https://www.power-eng.com/onsite-power/microgrids/google-wyoming-data-center-black-hills-natural-gas/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Power Engineering article of October 9, 2026. The second paragraph gives 564 MW of new gas and about 2.1 GW of third-party resources."
+        }
+      ],
+      "source_task": "wy-federal",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-queue-3",
+      "concern_type_raw": "queue"
+    },
+    {
+      "gem_plant_id": "L100000104281",
+      "plant_name": "Dave Johnston Power Plant",
+      "concern_type": "other",
+      "question": "Which Dave Johnston gas units do the four active gas requests at Windstar substation belong to?",
+      "finding": "PacifiCorp holds two 599.7 MW gas requests at Windstar substation: T2-017, queued August 2025 for June 2029, and PIS121, queued October 2026 for December 2030. Two surplus interconnection gas requests use the plant's connection: S0003 at 241 MW for January 2027 by PacifiCorp and S0040 at 200 MW for November 2027 with no company named.",
+      "recommendation": "Use T2-017 and PIS121 as queue evidence for the gas conversion of Units 1, 2 and 4. Match S0003 and S0040 to a gas unit named in PacifiCorp's plan or permits, and add a unit only if one of those documents names it.",
+      "researcher_notes": "Each interconnection.fyi page shows size, fuel, company, substation, queue date and proposed date in its project details table. GEM's three gas conversion units add up to 587.2 MW, close to the 599.7 MW requests. PacifiCorp's 2025 plan update selects gas conversion of Units 1 and 2 in 2029, but its Dave Johnston sensitivity keeps the plant on coal. A surplus interconnection request adds new generation behind an existing connection. No plan, permit or news item found here names a 241 MW or 200 MW gas unit at the site. None of these four requests appear in the Berkeley Lab file except T2-017.",
+      "refs": {
+        "links": [
+          "https://www.interconnection.fyi/project/pacificorp-t2-017",
+          "https://www.interconnection.fyi/project/pacificorp-pis121",
+          "https://www.interconnection.fyi/project/pacificorp-s0003",
+          "https://www.interconnection.fyi/project/pacificorp-s0040"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pacificorp-t2-017",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for PacifiCorp request T2-017. The project details table gives 599.7 MW, Gas, Active and Windstar substation."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pacificorp-pis121",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for PacifiCorp request PIS121. The project details table gives 599.7 MW, Gas, Active, Windstar substation and a queue date of 2026-10-12."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pacificorp-s0003",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for PacifiCorp request S0003. The project details table gives 241 MW, Gas, project type Surplus and Windstar substation."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pacificorp-s0040",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for PacifiCorp request S0040. The project details table gives 200 MW, Gas, project type Surplus and Windstar substation."
+        }
+      ],
+      "source_task": "wy-federal",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-queue-4",
+      "concern_type_raw": "queue"
+    },
+    {
+      "gem_plant_id": "L100000104283",
+      "plant_name": "Jim Bridger Steam Plant",
+      "concern_type": "other",
+      "question": "Do the withdrawn gas requests at Anticline substation change anything for the Jim Bridger gas units?",
+      "finding": "PacifiCorp's two 600 MW gas requests at Anticline substation, T2-033 and T2-034, are now withdrawn. The queue page was updated on August 17, 2026. The Berkeley Lab file still lists them as active.",
+      "recommendation": "Make no change to the Jim Bridger units on the strength of these requests. Use the withdrawals only as background when checking the shelved status of Units 3 and 4.",
+      "researcher_notes": "Each interconnection.fyi page shows 600 MW, Gas, Withdrawn, Anticline substation, Sweetwater County, a queue date of 2025-09-05 and a proposed date of 2030-12-31 in its project details table. The pages do not give a withdrawal date or reason. A third request at Anticline, T2-036, is wind and battery and also withdrawn.",
+      "refs": {
+        "links": [
+          "https://www.interconnection.fyi/project/pacificorp-t2-033",
+          "https://www.interconnection.fyi/project/pacificorp-t2-034"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pacificorp-t2-033",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for PacifiCorp request T2-033. The project details table gives 600 MW, Gas, Withdrawn and Anticline substation."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pacificorp-t2-034",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "interconnection.fyi project page for PacifiCorp request T2-034. The project details table gives 600 MW, Gas, Withdrawn and Anticline substation."
+        }
+      ],
+      "source_task": "wy-federal",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-queue-5",
+      "concern_type_raw": "queue"
+    },
+    {
+      "gem_plant_id": "L100000104281",
+      "plant_name": "Dave Johnston Power Plant",
+      "concern_type": "Status",
+      "irp": true,
+      "question": "Should Dave Johnston Unit 4's 360 MW gas conversion stay in GEM when no PacifiCorp plan converts it?",
+      "finding": "The PacifiCorp final 2025 plan update of March 31, 2026 converts only Units 1 and 2 to gas, in 2029, action plan item 1j on PDF page 169. Table 1.3 on PDF page 22 keeps Unit 4 on coal to 2045 or later. Table 5.1 on PDF page 66 lists only carbon capture as a Unit 4 option.",
+      "recommendation": "Look for the source behind the Unit 4 gas row. If none supports it, change the Unit 4 gas unit to shelved with a note citing Table 1.3, and change the Unit 4 coal planned retirement from 2030 to blank.",
+      "researcher_notes": "Volume 1 of the 2025 plan, pages 18 and 29 to 30, also converts only Units 1 and 2. The Dave Johnston coal sensitivity on PDF pages 135 to 136 and 160 to 161 of the update keeps Units 1 to 3 on coal. No plan document mentions gas at Unit 4.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf",
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PacifiCorp final 2025 plan update of March 31, 2026, 273 PDF pages. The verifier found the phrases ceased coal operations and proxy combined cycle. Action plan item 1c on PDF page 167 says Naughton Units 1 and 2 ceased coal operations on December 31, 2025. Page 16 gives 1,370 MW of proxy combined cycle and 853 MW of proxy frame gas turbines."
+        },
+        {
+          "url": "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PacifiCorp 2025 Integrated Resource Plan, Volume 1, 335 PDF pages. The verifier found Naughton. Pages 25 and 26 give 562 MW of coal units converted to gas and carbon capture for Jim Bridger 3 and 4 in 2030."
+        }
+      ],
+      "source_task": "wy-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-status-6",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "concern_type": "Status",
+      "irp": true,
+      "question": "Have Naughton Units 1 and 2 started running on gas, so that their gas units move from pre-construction to operating?",
+      "finding": "The PacifiCorp final 2025 plan update, action plan item 1c on PDF page 167, says Naughton Units 1 and 2 ceased coal operations on December 31, 2025. It says gas operations are anticipated to commence spring of 2026. Table 1.3 on PDF page 22 retires Naughton 1 in 2040 and keeps Naughton 2 to 2045 or later.",
+      "recommendation": "Find a 2026 source that shows the units running on gas and set both gas units to operating with start year 2026. Change the planned retirement on the Unit 1 gas row from 2036 to 2040 and on the Unit 2 gas row from 2036 to blank, citing Table 1.3.",
+      "researcher_notes": "GEM shows both gas units pre-construction with start 2026 and planned retirement 2036. The plan is a forecast made in March 2026, so it cannot show the start itself. The plant task should look for an operating source such as a Wyoming air permit notice or company news.",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PacifiCorp final 2025 plan update of March 31, 2026, 273 PDF pages. The verifier found the phrases ceased coal operations and proxy combined cycle. Action plan item 1c on PDF page 167 says Naughton Units 1 and 2 ceased coal operations on December 31, 2025. Page 16 gives 1,370 MW of proxy combined cycle and 853 MW of proxy frame gas turbines."
+        }
+      ],
+      "source_task": "wy-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-status-7",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100000104283",
+      "plant_name": "Jim Bridger Steam Plant",
+      "concern_type": "Status",
+      "irp": true,
+      "question": "Should the shelved Jim Bridger 3 and 4 gas rows note Idaho Power's planned 2030 gas conversion?",
+      "finding": "The Idaho Power 2025 plan, Table 11.1 on PDF page 138, converts its 350 MW share of Units 3 and 4 to gas in 2030. The PacifiCorp final 2025 plan update, PDF pages 22 and 23, adds carbon capture to both units in 2031 and keeps them on coal to 2045 or later.",
+      "recommendation": "Keep both gas units shelved, since the operator has not chosen gas. Add a Status Detail line at the top saying the owners disagree, citing both plans.",
+      "researcher_notes": "Idaho Power page 21 says it will coordinate with PacifiCorp on the future of Bridger units 3 & 4. The Idaho commission acknowledged the plan in Order No. 36937 on February 17, 2026. The PacifiCorp final update also keeps Units 1 and 2 to 2045 or later in Table 1.3, while GEM shows a 2037 planned retirement on the Unit 1 and 2 gas rows.",
+      "refs": {
+        "links": [
+          "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf",
+          "https://puc.idaho.gov/Fileroom/PublicFiles/ELEC/IPC/IPCE2523/OrdNotc/20260217Final_Order_No_36937.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Idaho Power 2025 Integrated Resource Plan, final. The verifier found Bridger. Table 11.1 on PDF page 138 lists 350 MW of Bridger 3 and 4 gas conversion in 2030."
+        },
+        {
+          "url": "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PacifiCorp final 2025 plan update of March 31, 2026, 273 PDF pages. The verifier found the phrases ceased coal operations and proxy combined cycle. Action plan item 1c on PDF page 167 says Naughton Units 1 and 2 ceased coal operations on December 31, 2025. Page 16 gives 1,370 MW of proxy combined cycle and 853 MW of proxy frame gas turbines."
+        },
+        {
+          "url": "https://puc.idaho.gov/Fileroom/PublicFiles/ELEC/IPC/IPCE2523/OrdNotc/20260217Final_Order_No_36937.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Idaho Public Utilities Commission Order No. 36937 of February 17, 2026 in case IPC-E-25-23, acknowledging the Idaho Power 2025 plan. The verifier found 36937."
+        }
+      ],
+      "source_task": "wy-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-status-8",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie Generating Station",
+      "concern_type": "Status",
+      "question": "Should the Cheyenne Prairie expansion units move from announced to pre-construction on the siting application?",
+      "finding": "Black Hills Energy filed the Cheyenne Prairie Generating Station Expansion Industrial Siting application, docket 25-05, with a final version of July 13, 2026. It adds about 552 megawatts from three GE LM6000 PF turbines and 24 Wartsila 18V50SG engines, with construction from Q4 2026 and commercial operation in Q4 2029.",
+      "recommendation": "Change the expansion units now listed as announced to pre-construction, citing the Industrial Siting application, and add this line at the top of Status Detail: Black Hills Energy filed an Industrial Siting permit application, docket 25-05, final July 13, 2026, for a 552 megawatt expansion with commercial operation planned for Q4 2029.",
+      "researcher_notes": "In the export, Blocks 1 to 4 and the CC unit at this plant are announced. The application's project overview gives the 552 megawatts and the equipment, and its schedule gives construction from Q4 2026 and commercial operation in Q4 2029. The Laramie County commissioners' meeting records show an impact assistance agreement for the expansion approved November 17, 2026. Wyoming Open Air lists the Prairie West Energy Center, facility F032681, for Cheyenne Light, Fuel and Power at 1720 Horse Creek Road, with no equipment installed and no permits yet; this is likely the expansion site. The size and owner questions are covered by the federal records task, so this record is only about status. A status change normally needs two independent sources for full confidence; this rests on one, the application itself.",
+      "refs": {
+        "links": [
+          "https://drive.usercontent.google.com/download?id=1FXCL_dM-MwTlX_ohAIwXChjIOro6T-ui&export=download&confirm=t"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://drive.usercontent.google.com/download?id=1FXCL_dM-MwTlX_ohAIwXChjIOro6T-ui&export=download&confirm=t",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Cheyenne Prairie Generating Station Expansion Industrial Siting permit application by Black Hills Energy, docket 25-05, final version of July 13, 2026. It adds about 552 megawatts: three GE LM6000 PF turbines and 24 Wartsila 18V50SG engines of about 18 megawatts each, with construction from Q4 2026 and commercial operation in Q4 2029. The verifier passed on 552, Cheyenne Prairie and Q4 2029."
+        }
+      ],
+      "source_task": "wy-records",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:qa-status-11",
+      "concern_type_raw": "status"
+    }
+  ]
+}
