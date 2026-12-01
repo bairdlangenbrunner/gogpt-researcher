@@ -1,4 +1,4 @@
-# Virginia local planning and commission records (2026-11-30)
+# Virginia local planning and commission records (2026-12-01)
 
 Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-va/work/local/ and are not committed.
 
@@ -38,21 +38,21 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Fluvanna County (Fluvanna County, pages): 25 documents listed since 2024-01-01, 25 read
 - Henrico County (Henrico County, pages): 274 documents listed since 2024-01-01, 274 read (2 by OCR)
 - Brunswick County (Brunswick County, pages): 1 documents listed since 2024-01-01, 1 read
-- Greensville County (Greensville County, pages): 0 documents listed since 2024-01-01, 0 read; no dated documents found on the index, check the address
+- Greensville County (Greensville County, pages): 151 documents listed since 2024-01-01, 150 read (90 by OCR)
 - Town of Remington (Fauquier County, pages): 47 documents listed since 2024-01-01, 47 read (14 by OCR)
 - Alleghany County (Alleghany County, pages): 2 documents listed since 2024-01-01, 2 read
-- Town of Warrenton (Fauquier County, pages): 0 documents listed since 2024-01-01, 0 read; no dated documents found on the index, check the address
-- Town of Strasburg (Shenandoah County, pages): 0 documents listed since 2024-01-01, 0 read; no dated documents found on the index, check the address
+- Town of Warrenton (Fauquier County, municode): 278 documents listed since 2024-01-01, 278 read (31 by OCR)
+- Town of Strasburg (Shenandoah County, pages): 323 documents listed since 2024-01-01, 323 read
 - Pittsylvania County (board notices) (Pittsylvania County, pages): 175 documents listed since 2024-01-01, 175 read (4 by OCR)
-- Loudoun County LandMARC (Loudoun County, energov): 881 records listed since 2024-01-01, 881 read; module 2 HTTP 500 (search call refused)
-- City of Manassas land use (Manassas County, energov): 122 records listed since 2024-01-01, 122 read; module 2 HTTP 500 (search call refused)
-- Accomack County land use (Accomack County, energov): 69 records listed since 2024-01-01, 69 read; module 2 HTTP 500 (search call refused)
-- Goochland County land use (Goochland County, energov): 170 records listed since 2024-01-01, 170 read; module 2 HTTP 500 (search call refused)
-- Dinwiddie County land use (Dinwiddie County, energov): 64 records listed since 2024-01-01, 64 read; module 2 HTTP 500 (search call refused)
-- Fauquier County land use (Fauquier County, energov): 432 records listed since 2024-01-01, 432 read; module 2 HTTP 500 (search call refused)
+- Loudoun County LandMARC (Loudoun County, energov): 881 records listed since 2024-01-01, 881 read
+- City of Manassas land use (Manassas County, energov): 125 records listed since 2024-01-01, 125 read
+- Accomack County land use (Accomack County, energov): 69 records listed since 2024-01-01, 69 read
+- Goochland County land use (Goochland County, energov): 170 records listed since 2024-01-01, 170 read
+- Dinwiddie County land use (Dinwiddie County, energov): 64 records listed since 2024-01-01, 64 read
+- Fauquier County land use (Fauquier County, energov): 432 records listed since 2024-01-01, 432 read
 - Chesterfield County land use (Accela) (Chesterfield County, accela): 7 records listed since 2024-01-01, 7 read
-- City of Chesapeake land use (Accela) (Chesapeake County, accela): the listing did not load (logged for access_audit.py --retry)
-- Hanover County land use (eTRAKiT) (Hanover County, etrakit): 71 records listed since 2024-01-01, 71 read; first page of 20 rows only for: Doswell, Chickahominy, Chickahominy, Doswell
+- City of Chesapeake land use (Accela) (Chesapeake County, accela): 123 records listed since 2024-01-01, 123 read
+- Hanover County land use (eTRAKiT) (Hanover County, etrakit): 147 records listed since 2024-01-01, 147 read
 
 ## Records that name a GEM plant
 
@@ -169,7 +169,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Courtney Bernhardt expressed concerns relative to the Chesterfield Energy Reliability Center and the types and amounts of emissions from the plant."
   - "Christian Martinez Lemus expressed concerns relative to the Dominion Energy plant, potential increases in electric bills, high risk from pollution, and how the project contradicts Virginia's clean energy laws. 09/25/2024 Page 18 of 63 Mr."
   - "Danny Castillo expressed concerns relative to energy spikes, AI (artificial intelligence) queries, data centers, and big tech. 16."
-  - "Brankley hollandj@chesterfield.gov Dear Supervisor Holland, The residents of Chesterfield County deserve a hearing and a vote on Dominion Energy’s dirty gas power plant."
+  - "Brankley [email removed] Dear Supervisor Holland, The residents of Chesterfield County deserve a hearing and a vote on Dominion Energy’s dirty gas power plant."
 - Chesterfield County, 2024-08-28, minutes: Board of Supervisors Meeting 8/28/2024 Minutes - Approved, https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1931,plainText=false)
   - Leads named: Chesterfield Energy Reliability Center, Dominion Energy generation
   - "Recipient of the 1989 Humanitarian Award from the Richmond Redevelopment and Housing Authority; chaplain of the Richmond Juvenile Detention Home (10 years); past Moderator of the Shiloh Baptist Association of Virginia; past President of the Virginia Fellowship of the Progressive National Baptist Con"
@@ -232,7 +232,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Chesterfield County, 2026-07-22, packet: Board of Supervisors Meeting - July 22, 2026 7/22/2026 Agenda Packet., https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5186,plainText=false)
   - "The project is primarily funded by Dominion Energy in conjunction with mitigation required by the General Assembly at the existing coal ash storage ponds near the Chesterfield Power Station; local funds are also included."
   - "At a future meeting, I intend to address another technology issue that will affect Chesterfield County for decades: the proposed Project Peanut AI data centers at Bermuda Hundred."
-  - "Respectfully submitted, Tyler Moody Chesterfield County Resident Cybersecurity Professional WireGhostX@Gmail.com Page 191 of 452 • data center speech Cop\/ for i30s p!e.a~e p4t t'1~-s ('"'eco 0(\ ,...J Hi my my name is crew mcelderry. i just finished 5th grade at old hundred elementary school. i hav"
+  - "Respectfully submitted, Tyler Moody Chesterfield County Resident Cybersecurity Professional [email removed] Page 191 of 452 • data center speech Cop\/ for i30s p!e.a~e p4t t'1~-s ('"'eco 0(\ ,...J Hi my my name is crew mcelderry. i just finished 5th grade at old hundred elementary school. i hav"
   - "Tonight, I have three issues I wanted to address to the board of Chesterfield county ... first -data centers ... and due to my 3 minute time limit, thats all ill get to, this time ...... so lets jump in."
   - "DATA CENTERS the data centers are big problems to every living organism. i learned in science class that as a virginia resident i have the responsibility to protect my enviroment."
 - Chesterfield County, 2025-08-27, packet: Board of Supervisors Meeting - August 27, 2025 8/27/2025 Agenda Packet, https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3632,plainText=false)
@@ -622,6 +622,25 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Leads named: Doswell
   - Also mentions: site plan
   - "00-30000024 | DOSWELL LIMITED PARTNERSHIP ... | SITE PLAN | 7882-73-6614 | 10098 OLD RIDGE ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 16-30000004 DOSWELL LIMITED PARTNERSHIP, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - Also mentions: site plan
+  - "16-30000004 | DOSWELL LIMITED PARTNERSHIP | SITE PLAN | 7882-73-6614 | 10098 OLD RIDGE ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 16-70000013 DOSWELL LIMITED PARTNERSHIP, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "16-70000013 | DOSWELL LIMITED PARTNERSHIP | SPECIAL EXCEPTION | 7882-73-6614 | 10098 OLD RIDGE ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 17-30000011 DOSWELL LIMITED PARTNERSHIP AM..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - Also mentions: site plan
+  - "17-30000011 | DOSWELL LIMITED PARTNERSHIP AM... | SITE PLAN | 7882-73-6614 | 10098 OLD RIDGE ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 19-30000013 DOSWELL LIMITED PARTNERSHIP - ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - Also mentions: site plan
+  - "19-30000013 | DOSWELL LIMITED PARTNERSHIP - ... | SITE PLAN | 7882-73-6614 | 10098 OLD RIDGE ROAD"
 
 ### Gordonsville Energy power station (L100000402355), Louisa County
 
@@ -755,6 +774,30 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Finally, various technology applications, including the bill requires the Department to develop the establishment of virtual power plants, by guidance to implement the provisions of the December 1, 2025."
   - "The bill requires any funds special utility tax rates for commercial and collected by localities to be spent within five industrial consumer electricity consumed per years of the collection date. month (i) in excess of 2,500 kilowatt hours but not in excess of 50,000 kilowatt hours and (ii) HB 2644 "
   - "McPike) Amends §§ 56-576 and 56-585.5 of the Code HB 1601 / SB 1449 Siting of data centers; of Virginia to provide that geothermal electric site assessment; high energy use facility. generating resources, as defined in the bill, (Chief Patrons:"
+- Town of Warrenton, 2025-07-08, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-73e566fe460742968a7624b26f0b3cf0.pdf
+  - Leads named: Appalachian Power, ODEC and NOVEC, Data center developers, Digital Gateway, Dominion Energy generation, Rappahannock and Hyperscale
+  - Also mentions: rezon, scc, site plan, special use, sup, tax incentive
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District Requested Action:"
+  - "BACKGROUND On August 10, 2021, Town Council adopted an Ordinance to add Data Centers as a Permissible Use within the Industrial District with the approval of a Special Use Permit by Town Council."
+  - "This text amendment added Data Centers as an allowable use under Section 3-4.12.3 Permissible Uses, as defined in Article 12 Definitions, and subject to the standards listed in Section 9-26 Data Centers."
+- Town of Warrenton, 2025-06-10, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-8c9635096b384a0cb36a5db5cfc3ace4.pdf
+  - Leads named: Appalachian Power, ODEC and NOVEC, Data center developers, Digital Gateway, Dominion Energy generation, Rappahannock and Hyperscale
+  - Also mentions: rezon, scc, site plan, special use, sup, tax incentive
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "Denise Harris, Planning Manager EXECUTIVE SUMMARY On May 20, 2025, the Planning Commission held a public hearing on ZOTA 25-01, the Town Council initiated zoning text amendment to remove data centers from the Zoning Ordinance."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "Ali Zarabi – 344 Richards Drive, Warrenton Ken Alm – 194 Culpeper Street, Warrenton David Gibson – 5485 Foxview Drive, Calverton John McAuliffe – Chilton House, Culpeper Street, Warrenton Denise Schaffer – 6080 Whipperwill Drive, Warrenton Cindy Burbank – Barn Owl Court, Warrenton Chair Stewart clos"
+- Town of Warrenton, 2025-05-20, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-54a6121496d34a42bcefe3626614b58f.pdf
+  - Leads named: Appalachian Power, ODEC and NOVEC, Data center developers, Digital Gateway, Dominion Energy generation, Rappahannock and Hyperscale
+  - Also mentions: comprehensive plan amendment, rezon, scc, site plan, special use, sup, tax incentive
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "Commissioner Lawrence inquired about the language in the initiation resolution passed by the Town Council and if this is as simple as undoing the previous 2021 ordinance that added the data center use."
+  - "Article 3 would remove data center as a use from the Industrial district, Article 12 definition for data center would be removed, and Article 9-26 data center special use regulations would be removed."
+  - "Maybe a data center needs a different process or criteria for the proposed use."
 
 ### Ladysmith power station (L100000402358), Caroline County
 
@@ -908,6 +951,20 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 
 ### Marsh Run generation facility (L100000402169), Fauquier County
 
+- Town of Warrenton, 2026-07-14, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-ca9e885b8e0e448da99adbe5057d1dcf.pdf
+  - Leads named: Data center developers, Marsh Run and Louisa
+  - "Regional Hazard Mitigation Plan (2025 Update) and Resilience Plan Chapter 4 – Hazard Identification and Analysis The FEMA National Climatic Data Center Storm Events Database collates recordings of drought events, with several events since 1997 where at least one RRRC locality experienced drought con"
+  - "The NOAA National Climatic Data Center Storm Events Database notes that there were 14 days between 2018 and May 2024 where sustained temperatures in the region were higher than 105 degrees."
+  - "The following table describes significant events from the FEMA National Climatic Data Center Storm Events Database for RRRC Region localities."
+  - "Past Occurrences The table below from the NOAA National Climatic Data Center Storm Events Database shows significant lightning events in the RRRC Region that resulted in death or significant property damage."
+  - "Thunderstorm Past Occurrences Table B.6 located in Appendix B contains significant thunderstorm (strong wind, lightning, and hail) events which occurred in each locality according to the National Climatic Data Center Storm Events Database."
+- Town of Warrenton, 2024-07-09, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-fe53b24e4d3c4714a369fcc17d50b75f.pdf
+  - Leads named: Data center developers, Marsh Run and Louisa
+  - "Other programs planned for the new building include electrical, HVAC, plumbing and heavy equipment operator. ▪ Catlett Data Center Park."
+  - "This is a proposal to construct two data centers of 1.4 million square feet at Route 28 and Gaskins Lane. ▪ Royal Farms."
+  - "The facility, which is currently under review, is proposed for 90 apartment units. ▪ Amazon Web Services announced in June 2022 that it would build a 220,200± square foot data center in Warrenton, at the intersection of Blackwell Road and Lee Highway."
+  - "In addition are several million square feet within multiple data centers that are planned and under construction in this part of the county that will generate new, highpaid jobs."
+  - "If a public hearing is begun but the agenda not completed, thereby requiring the meeting to be recessed, no additional notice is required as long as the dates for completion of the public hearing agenda is announced at the hearing which has been recessed. 11-3.2.7 Speakers at Public Hearings."
 - Fauquier County land use, 2020-01-31, portal record: ADMP-20-013389 Minor Home Occupation, https://commdevpay.fauquiercounty.gov/Energov_Prod/SelfService/#/permit/ddd68f25-2639-47d0-b98f-88312ba20a32
   - Agenda item: search: Marsh Run
   - Leads named: Marsh Run and Louisa
@@ -1231,7 +1288,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Leads named: Tenaska
   - "COMMON THEMES FROM THE FACILITATOR’S INTERVIEWS WITH BOARD MEMBERS ➢ Aftermath from the Tenaska decision and ongoing issues. ➢ Valley Link – inability to control it. ➢ Economic development:"
 
-### Vantage Asburn I Data Center power station (L100001083421), Loudoun County
+### Vantage Ashburn I Data Center power station (L100001083421), Loudoun County
 
 - Stafford County, 2026-09-23, packet: September 23, 2026 Planning Commission Meeting September 23, 2026 Planning Commission Agenda Packet, https://staffordcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6317,plainText=false)
   - Leads named: Dominion Energy generation
@@ -1615,9 +1672,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Leads named: Doswell
   - Also mentions: certificate of public convenience, scc, special use
   - "Review of Special Exception SPEX-07-2021 Muskie Solar, LLC 4.9 MW minor solar project approved June 14, 2022."
-  - "Box130 , Doswell, VA 23047 Phone#: 804-994-2800 --------� Email Address: [ mjolliffe@meadoweventpark.corp Event Property Information Property Address: 13191 Dawn Blvd, Doswell, VA 23047 Tax Map ID: 100 - A-lA & 100-A-1A2 Voting District: f-1 _R_ e_ed--'y'-C_ h_u_r_c____ h _____----1 Parcel Size: 6 +"
+  - "Box130 , Doswell, VA 23047 Phone#: 804-994-2800 --------� Email Address: [ [email removed] Event Property Information Property Address: 13191 Dawn Blvd, Doswell, VA 23047 Tax Map ID: 100 - A-lA & 100-A-1A2 Voting District: f-1 _R_ e_ed--'y'-C_ h_u_r_c____ h _____----1 Parcel Size: 6 +"
   - "I, I) What will be collected for recycling 2) Number of recycling bins 3) Number of dumpsters 4) Collection frequency 5) Contact information for recycling collector For any "YES" response above, attach additional sheets as necessary to explain fully. 6 April 2026 Funkmotor Entertainment LLC/Smoke & "
-  - "Box 130 Doswell, VA 23047 804.994.2800 mjolliffe@meadoweventpark.com SPONSOR/ORGANIZER OF THE FESTIVAL Funkmotor Entertainment LLC 800 Warwick Village Drive Richmond, Va 23224 Promoter:"
+  - "Box 130 Doswell, VA 23047 804.994.2800 [email removed] SPONSOR/ORGANIZER OF THE FESTIVAL Funkmotor Entertainment LLC 800 Warwick Village Drive Richmond, Va 23224 Promoter:"
   - "May 13, 2026 Signed� 8�>t,, >I 1,01 1 r 10·1 5 LOT F CAROLINE COUNTY, VA LOT G 1 LOT J LOT H LOT M TO R LOT L T. 30 1 3 GATE 2 GATE 1 LOT K 2 GATE 3 LOT A R T. 3 0 / D A W N B O U L E V A R D T O I- 9 5 & RT. 1 LOT E MEAD OW FARM ROAD 4 LOT B2 LOT B1 GATE 4 GATE 5 LOT A LOT B3 LOT D LOT E GATE 6 GAT"
 - Caroline County, 2026-04-14, packet: Board of Supervisors Regular Meeting Agenda packet, https://www.co.caroline.va.us/AgendaCenter/ViewFile/Agenda/_04142026-546?packet=true
   - Leads named: Data center developers
@@ -2132,7 +2189,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Lee asked whether policies could be established to restrict the facility’s footprint, cap resource usage, and prevent additional data centers from locating in the county."
   - "Oral comments made during the Citizen Comment period are limited to three minutes per speaker."
   - "Agenda Item / Topic Plans / Permits for the Google Data Center Position Con First Name Melissa Last Name Smith Magisterial District Amsterdam If other, please list the Daleville county or city you live in."
-  - "Email Address fisherwomanmel@gmail.com Phone Number 5408551967 Your Comments In my opinion the Board of Supervisors has failed to protect the resources, best interests, and healthy well being of all their constituents by setting the deal to sell property to Google for the construction of a data cent"
+  - "Email Address [email removed] Phone Number 5408551967 Your Comments In my opinion the Board of Supervisors has failed to protect the resources, best interests, and healthy well being of all their constituents by setting the deal to sell property to Google for the construction of a data cent"
 - Botetourt County, 2026-03-24, minutes: Board of Supervisors Regular Meeting minutes, https://www.botetourtva.gov/AgendaCenter/ViewFile/Minutes/_03242026-707
   - Leads named: Data center developers
   - "CITIZEN COMMENT PERIOD – Agenda Items Chair Scothorn reviewed the procedures for the citizen comment period, noting that speakers should begin by stating their name and the district in which they reside."
@@ -2162,7 +2219,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Lee asked whether policies could be established to restrict the facility’s footprint, cap resource usage, and prevent additional data centers from locating in the county."
   - "Oral comments made during the Citizen Comment period are limited to three minutes per speaker."
   - "Agenda Item / Topic Plans / Permits for the Google Data Center Position Con First Name Melissa Last Name Smith Magisterial District Amsterdam If other, please list the Daleville county or city you live in."
-  - "Email Address fisherwomanmel@gmail.com Phone Number 5408551967 Your Comments In my opinion the Board of Supervisors has failed to protect the resources, best interests, and healthy well being of all their constituents by setting the deal to sell property to Google for the construction of a data cent"
+  - "Email Address [email removed] Phone Number 5408551967 Your Comments In my opinion the Board of Supervisors has failed to protect the resources, best interests, and healthy well being of all their constituents by setting the deal to sell property to Google for the construction of a data cent"
 - Botetourt County, 2026-01-27, agenda: Board of Supervisors Regular Meeting agenda, https://www.botetourtva.gov/AgendaCenter/ViewFile/Agenda/_01272026-683
   - Leads named: Data center developers
   - "Cumulative or repetitive testimony is not generally encouraged on any matter, and persons of the same position as a previous speaker should, rather than restating previously stated positions, state their names and the position with which they agree."
@@ -2345,7 +2402,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Chesterfield County, 2024-09-25, document: Board of Supervisors Meeting Board of Supervisors Public Comments 9.25.2024, https://chesterfieldcova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4029,plainText=false)
   - Leads named: Dominion Energy generation
   - Also mentions: conditional use
-  - "Brankley hollandj@chesterfield.gov Dear Supervisor Holland, The residents of Chesterfield County deserve a hearing and a vote on Dominion Energy’s dirty gas power plant."
+  - "Brankley [email removed] Dear Supervisor Holland, The residents of Chesterfield County deserve a hearing and a vote on Dominion Energy’s dirty gas power plant."
   - "Unscheduled The residents of Chesterfield Melinda Midlothian matter County deserve a hearing and Lewis a vote on Dominion Energy’s dirty gas power plant."
   - "On September 25th, I expect the board to announce that it will schedule a hearing and a vote on Dominion’s dirty gas plant. 9/25/2024 Page 1 of 11 Comment Type Comment Name District Unscheduled I respectfully urge the Board Rebekah Clover Hill matter to have a hearing and a vote Kusterbeck on the pr"
   - "As many residents of Chesterfield have pointed out repeatedly at hearings, citizens deserve a hearing and a vote on Dominion Energy’s dirty gas power plant."
@@ -3098,24 +3155,24 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: 4.02 Old Dominion Electric Cooperative - VMRC 2022-0409
   - Leads named: Appalachian Power, ODEC and NOVEC
   - Also mentions: scc
-  - "DPhaup@odec.com;"
-  - "KLindenmuth@odec.com; brian.c.denson@usace.army.mil;"
+  - "[email removed];"
+  - "[email removed]; [email removed];"
   - "(Stantec) has been retained by Old Dominion Electric Cooperative (ODEC) to submit this Joint Permit Application (JPA) and pre-construction notification (PCN) in support of the proposed Wallops Flight Facility (WFF) Underground Transmission Line Project located in Accomack County, Virginia (Location "
   - "A small stretch of the existing line is in close proximity to the National Aeronautics and Space Administration (NASA) WFF Runway #35, preventing ODEC from replacing the structures in their current right of way (ROW) due to current Federal Aviation Administration (FAA) airspace obstruction limits."
   - "Project Description As part of an ongoing effort to improve electric reliability to customers on Chincoteague Island, ODEC is proposing to replace an existing double-circuit 69 kV transmission line, Lines #6745 and #6746, adjacent to Chincoteague Road (State Hwy 175)."
 - Accomack County, 2025-03-27, packet: Wetlands Board Meeting 10:00 a.m. ACOE E-mail.pdf (259 KB), https://go.boarddocs.com/va/coa/Board.nsf/pfiles/DERMBW5A8164/$file/ACOE%20E-mail.pdf
   - Agenda item: 4.02 Old Dominion Electric Cooperative - VMRC 2022-0409
   - Leads named: Appalachian Power, ODEC and NOVEC
-  - "KLindenmuth@odec.com;"
+  - "[email removed];"
   - "The Corps lifted the time of year restriction for the Black Rail so that work can be conducted in May and June of 2025 which is when ODEC intends to complete the project."
-  - "KLindenmuth@odec.com Subject:"
+  - "[email removed] Subject:"
   - "ODEC is approved to remove the lines within the months of May/ June."
 - Accomack County, 2024-03-28, packet: Wetlands Board Meeting 10:00 am VMRC#2022-0409 Application.pdf (23,293 KB), https://go.boarddocs.com/va/coa/Board.nsf/pfiles/D3PK6R505C9D/$file/VMRC%232022-0409%20Application.pdf
   - Agenda item: 6.01 JPA 2022-0409 Old Dominion Electric Cooperative Extension Request
   - Leads named: Appalachian Power, ODEC and NOVEC
   - Also mentions: scc
-  - "DPhaup@odec.com;"
-  - "KLindenmuth@odec.com; brian.c.denson@usace.army.mil;"
+  - "[email removed];"
+  - "[email removed]; [email removed];"
   - "(Stantec) has been retained by Old Dominion Electric Cooperative (ODEC) to submit this Joint Permit Application (JPA) and pre-construction notification (PCN) in support of the proposed Wallops Flight Facility (WFF) Underground Transmission Line Project located in Accomack County, Virginia (Location "
   - "A small stretch of the existing line is in close proximity to the National Aeronautics and Space Administration (NASA) WFF Runway #35, preventing ODEC from replacing the structures in their current right of way (ROW) due to current Federal Aviation Administration (FAA) airspace obstruction limits."
   - "Project Description As part of an ongoing effort to improve electric reliability to customers on Chincoteague Island, ODEC is proposing to replace an existing double-circuit 69 kV transmission line, Lines #6745 and #6746, adjacent to Chincoteague Road (State Hwy 175)."
@@ -3366,6 +3423,326 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Nelson noted it might not be all datacenters."
   - "Whiteheað askeð if there were any health issues inherent to data centers."
   - "Whiteheað asked about artificial inteffigence datacenter usage and if it was higher than typical datacenters."
+- Town of Warrenton, 2026-10-13, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-8440fd5a85d641a798587f4cdae0d3c6.pdf
+  - Leads named: Data center developers
+  - "The use of any drum, loudspeaker or other instrument or device for the purpose of attracting attention to any performance or event, show, sale or the display or advertisement of merchandise by the creation of noise;"
+  - "(13) Loudspeakers or amplifiers."
+  - "The use of any mechanical loudspeaker or amplifier, except by special permission of the town manager when the public will not be unreasonably disturbed thereby."
+  - "An amplified noise permit shall be issued by the town manager prior to the use of any loudspeaker or sound amplifier."
+  - "State law reference(s)—Power of town to regulate noise from motorcycle mufflers, Code of Virginia, § 15.1-29.12; power of town to regulate or prohibit the use of explosive devices to repel birds, Code of Virginia, § 15.1-29- 13; loudspeakers prohibited near polling places, Code of Virginia, § 24.1-9"
+- Town of Warrenton, 2026-09-08, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-bcc38a552688441db32f628328799daa.pdf
+  - Leads named: Data center developers
+  - "The use of any drum, loudspeaker or other instrument or device for the purpose of attracting attention to any performance or event, show, sale or the display or advertisement of merchandise by the creation of noise;"
+  - "(13) Loudspeakers or amplifiers."
+  - "The use of any mechanical loudspeaker or amplifier, except by special permission of the town manager when the public will not be unreasonably disturbed thereby."
+  - "An amplified noise permit shall be issued by the town manager prior to the use of any loudspeaker or sound amplifier."
+  - "State law reference(s)—Power of town to regulate noise from motorcycle mufflers, Code of Virginia, § 15.1-29.12; power of town to regulate or prohibit the use of explosive devices to repel birds, Code of Virginia, § 15.1-29- 13; loudspeakers prohibited near polling places, Code of Virginia, § 24.1-9"
+- Town of Warrenton, 2026-08-11, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-c809b625c7de47a989a67cd61a59258e.pdf
+  - Leads named: Data center developers
+  - Also mentions: site plan, special use
+  - "Town Council Application submitted on May 22, 2026 Planning Commission held Work Session on June 16, 2026 Planning Commission held Public Hearing on July 21, 2026 -no speakers present Planning Commission recommended Approval – unanimous vote, all members present."
+  - "She stated that the Planning Commission held a public hearing on the Town Council-initiated zoning text amendment to remove data centers from the zoning ordinance as a permissible use in the Industrial District."
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the ft purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "She explained that the proposed amendment would essentially return the zoning ordinance to its ra status prior to the 2021 data center amendment."
+- Town of Warrenton, 2026-05-05, packet: Board of Zoning Appeals Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-7100b1e660a143b4945982a02ee7a8c3.pdf
+  - Leads named: Data center developers
+  - Also mentions: site plan, special use, sup
+  - "BZA-25-3- Appeal of a Zoning Administrator’s Determination Application for an Appeal pursuant Article 11-3.12 of the Town of Warrenton 2006 Zoning Ordinance, of a Zoning Determination made by the Zoning Administrator rendered on October 24, 2025, as to any alleged vested rights obtained under SUP-22"
+  - "Crist about speakers’ time limits."
+  - "Crist indicated his thoughts that the appellant is trying to progress the process towards the data center."
+  - "Todd responded, confirming that the appellants’ actions are in pursuit of the data center and providing the reasons that the determination does not violate the consent order."
+  - "Given the imminence of trial, the existing stay of approvals relating to the data center, and Amazon’s earlier assertion of vested rights in the Amazon SUP Case, the BZA should defer proceeding on Amazon’s BZA Appeal at this time."
+- Town of Warrenton, 2026-04-14, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-481832e8f668472093e1b5fd314a5cd6.pdf
+  - Leads named: Data center developers
+  - Also mentions: annex, sup
+  - "BACKGROUND The Commission was originally established on January 14, 2025, to enhance public awareness of development applications and review specific projects, including the Amazon Web Services data center (SUP 22-03), the Warrenton Village project, and the Arrington Voluntary Settlement Agreement."
+  - "Town of Warrenton (Data Center Case) _Amazon Data Services Inc."
+  - "This text amendment is for (12) months of the effective date of the annexation or the purpose of removing Data Centers as a Permissible boundary line adjustment."
+  - "Some parcels in this boundary Use within the Industrial District and therefore making line adjustment are subject to a court ordered zoning Data Centers an impermissible Use within the Town of classification WORK SESSION Warrenton PUBLIC HEARING Training Budget Discussion WORK SESSION MAY OCTOBER Zo"
+  - "Cassidy reviewed the items for the evening’s regular meeting, which include a recognition of the Youth Arts Commission, Ordinance 25-01 finalizing Snow Emergency Routes, the ordinance repealing the execution of the Voluntary Settlement Agreement, and a Consent Agenda featuring ZOTA 25-1 (removing da"
+- Town of Warrenton, 2026-03-10, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-08e41a4ff43c4b388ca4caf3400aeb85.pdf
+  - Leads named: Data center developers
+  - Also mentions: sup
+  - "BACKGROUND The Commission was originally established on January 14, 2025, to enhance public awareness of development applications and review specific projects, including the Amazon Web Services data center (SUP 22-03), the Warrenton Village project, and the Arrington Voluntary Settlement Agreement."
+  - "Section Decision BZA-25-1 579 Pineview Court 2-19.1 Approved BZA-25-2 130-134 Haiti Street 3-4.3.4 Approved Scheduled for BZA-25-3 719 Blackwell Road 11-3.12 hearing February 3, 2026 As noted above, the Board also received an appeal application, BZA-25-3, an appeal of a determination made by the Zon"
+- Town of Warrenton, 2026-03-05, packet: Commission on Open and Transparent Government packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-41cd47c29f67430a87e92c7adcbb92df.pdf
+  - Leads named: Data center developers
+  - "Robinson described his research into data center projects in Prince William County."
+  - "Robinson described his research into data center projects in Prince William County, and indicated he found overlap between personnel and procedures between this jurisdiction and Warrenton."
+  - "ATTACHMENT A I, ____________________________________, hereby acknowledge that I will receive confidential information provided to me in connection with the Town of Warrenton, VA Transparency Commission in its official investigation into the Amazon data center project, Warrenton Village, and the Arri"
+- Town of Warrenton, 2026-02-03, packet: Board of Zoning Appeals Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-f6462a15a41642e0a3568c0ad292af15.pdf
+  - Leads named: Data center developers
+  - Also mentions: rezon, site plan, special use, sup
+  - "BZA-25-3- Application for an Appeal pursuant Article 11-3.12 of the Town of Warrenton 2006 Zoning Ordinance, of a Zoning Determination made by the Zoning Administrator rendered on October 24, 2025, as to any alleged vested rights obtained under SUP-22-3 and approved SDP-23-6 related to the construct"
+  - "Determination for the Amazon Data Center that will be heard in February."
+  - "Executive Summary The Town of Warrenton (“Warrenton”) gave Amazon unequivocal permission and assurances that Amazon could build a data center on its property in Warrenton: the Warrenton Town Council (the “Council”) revised its zoning ordinance to allow data centers to be built on industrial district"
+  - "Relying on these actions, Amazon moved with its development: it engaged contractors; began testing and preparing the land for future construction; coordinated with utility, security, and other land management companies; and performed many other activities and incurred other obligations oriented towa"
+  - "While the Council further amended the Town’s zoning laws to no longer permit data centers in such industrial zones, Amazon’s previously approved and started project is unaffected."
+- Town of Warrenton, 2025-10-06, packet: Commission on Open and Transparent Government packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-6f2e6ce1543a43a68db34b88242bac0a.pdf
+  - Leads named: Data center developers
+  - "Robinson described his research into data center projects in Prince William County, and indicated he found overlap between personnel and procedures between this jurisdiction and Warrenton."
+  - "Robinson described his research into data center projects in Prince William County."
+  - "ATTACHMENT A I, ____________________________________, hereby acknowledge that I will receive confidential information provided to me in connection with the Town of Warrenton, VA Transparency Commission in its official investigation into the Amazon data center project, Warrenton Village, and the Arri"
+- Town of Warrenton, 2025-09-09, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-f904ecfb2fdc43a5b2f36c27a9aad5e8.pdf
+  - Leads named: Data center developers
+  - "The Town of Warrenton's Radiological Emergency Response Plan addresses potential ingestion exposure pathways related to the North Anna Nuclear Power Plant.  Ingestion Exposure:"
+  - "The risk of significant radiological contamination from the North Anna Nuclear Power Plant is considered low."
+  - "WARRENTON VILLAGE / NEW CASTLE DEVELOPMENT “NO” FOR SO MANY REASONS DENSITY & HEIGHT Warrenton Village’s non-conforming height and over-concentrated density is in the wrong place…amid a 1-story setting, crammed onto a fraction of Amazon’s data center acreage."
+  - "There were no speakers."
+  - "Cross Case (Amazon Data Center):"
+- Town of Warrenton, 2025-08-12, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-d0da4fe5cfc74e89b5dd198d9e42fc84.pdf
+  - Leads named: Rappahannock and Hyperscale
+  - "Retrieved from https://www.medicare.gov/basics/costs/medicare-costs Food Data Centers Sources for Medicare (Stability & Medicaid Budget) Services data."
+  - "Despite having the largest concentration of hyperscale datacenters in the world, the Commonwealth has not yet achieved universal broadband coverage for all Virginians."
+- Town of Warrenton, 2025-06-23, packet: Commission on Open and Transparent Government packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-26d637f5afd842daa2608946749b90c4.pdf
+  - Leads named: Data center developers
+  - "Chairman Semple stated that the justification for the selection of the three land-use applications (Amazon Data Center, Warrenton Village Center, and Arrington VSA) was based on their scale, impact, and currency (recency), but that other applications might be reviewed in the future."
+  - "ATTACHMENT A I, ____________________________________, hereby acknowledge that I will receive confidential information provided to me in connection with the Town of Warrenton, VA Transparency Commission in its official investigation into the Amazon data center project, Warrenton Village, and the Arri"
+- Town of Warrenton, 2025-05-13, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-2de3eca9e4bf44e19b01fbd669239058.pdf
+  - Leads named: Data center developers
+  - Also mentions: special use
+  - "PC held a work session on April 22, 2025 on ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "Denise Harris, Planning Manager EXECUTIVE SUMMARY On Tuesday, April 22nd the Planning Commission held a work session on the Town Council initiated zoning text amendment to remove data centers from the Zoning Ordinance."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "Commissioner Lawrence inquired about the language in the initiation resolution passed by the Town Council and if this is as simple as undoing the previous 2021 ordinance that added the data center use."
+- Town of Warrenton, 2025-03-27, minutes: Commission on Open and Transparent Government minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-6a2ebbe7d3934ac8b79221d5cf3f4f9b.pdf
+  - Leads named: Data center developers
+  - "Chairman Semple stated that the justification for the selection of the three land-use applications (Amazon Data Center, Warrenton Village Center, and Arrington VSA) was based on their scale, impact, and currency (recency), but that other applications might be reviewed in the future."
+- Town of Warrenton, 2025-03-11, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-1aa10b4f8dee4e3c8976bb65337ab4a2.pdf
+  - Leads named: Data center developers
+  - Also mentions: annex, rezon, special use, sup
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 - Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "Town Council 19.00 Planning Commission 3.50 Code Enforcement 22.00 Land Records 6.50 Annexation 24.50 Amazon Case (Data Center Rezoning) 0.75 FOIA Case (appeal VA SCT) 42.25 FOIA Issues 28.00 Total hours to date 978.95 Total billings to date 277,988.24 Average monthly bill $ 34,748.53 122 Item D."
+  - "Protective Actions Take appropriate steps to reduce your vulnerability:  Close blinds Emergency Procedures Guide 6 833 Item h.  Blow windows  Turn off radios, speakers, and computer monitors  Silence cell phones and other electronic devices  Remain calm and quiet – encourage others to do the sa"
+  - "Speaker Edward Erfurt."
+- Town of Warrenton, 2025-03-04, packet: Board of Zoning Appeals Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-bb007112bf5546c29a82864f8b781e08.pdf
+  - Leads named: Data center developers
+  - "Jenkins advised the report includes the appeal that was received for the site development plan approval for the Amazon data center."
+  - "If a public hearing is begun but the agenda not completed, thereby requiring the meeting to be recessed, no additional notice is required as long as the dates for completion of the public hearing agenda is announced at the hearing which has been recessed. 11-3.2.7 Speakers at Public Hearings."
+  - "All witnesses and speakers presenting facts, evidence or opinion at any public hearing shall provide their name, address and affiliation, if any, for the record. 11 - 8 Updated April 2022 44 Item 4."
+  - "Witnesses or speakers may be required to give oath or affirmation regarding the truth of their statements."
+  - "At the discretion of the person presiding over the hearing, speakers may be limited as to the time they are allowed to speak. 11-3.3 Land Disturbance Permit 11-3.3.1 Permit Required No person shall engage in any kind of land disturbing activity, as defined in Article 11, within the Town of Warrenton"
+- Town of Warrenton, 2025-02-04, minutes: Board of Zoning Appeals Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-461a4ecab7494f2cbda1cb0c5ef0ef79.pdf
+  - Leads named: Data center developers
+  - "Jenkins advised the report includes the appeal that was received for the site development plan approval for the Amazon data center."
+- Town of Warrenton, 2025-01-14, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-f3e240446b9d4df78b4376e531e1ca28.pdf
+  - Leads named: Data center developers
+  - "He offered congratulations to new and 19 of 67 returning council members and expressed CFFC's readiness to assist with complex challenges, citing past work with the county on issues like ag tourism, solar fields, and data center proliferation."
+  - "He stated a major public policy reason for immediate approval was to reflect widespread citizen opposition to the data center project."
+  - "Councilman [speaker] desired more time for information on “second and third order consequences"."
+  - "Councilman Gagnon noted the inextricable link between the Amazon data center and email withholding, which created mistrust."
+- Town of Warrenton, 2024-11-12, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-69af8344f5a340769746ac22da9c6e92.pdf
+  - Leads named: Data center developers
+  - Also mentions: site plan, sup
+  - "They shall refrain from interrupting other speakers; making personal comments not germane to the business of the body, or otherwise interfering with the orderly conduct of meetings. 5."
+  - "Outdoor Speakers 622 Item c."
+  - "Outdoor speakers shall not be permitted."
+  - "The volume of any indoor speakers shall not be such that the sound is disturbing to adjacent property owners. 10."
+  - "Motion put forth by Councilmember Gagnon was to amend the agenda to introduce two motions D under New Business related to Amazon’s redactions to their site development plan as follows: the first resolution is A resolution relating to Amazon redactions, and the second resolution is Resolution #2 rela"
+- Town of Warrenton, 2024-11-12, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-69af8344f5a340769746ac22da9c6e92.pdf
+  - Leads named: Data center developers
+  - "No speakers were signed up or wished to address the Council."
+  - "Crim provided updates on ongoing litigation: 。 Cross (Amazon Data Center):"
+- Town of Warrenton, 2024-10-08, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-4f792b2bea6a47ee8bbc164cc71577df.pdf
+  - Leads named: Data center developers
+  - "There were no speakers."
+  - "Cross Case (Amazon Data Center):"
+- Town of Warrenton, 2024-08-13, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-b626b3060afa44ea8970b5066b8549fa.pdf
+  - Leads named: Data center developers
+  - "Signed by Speaker 03/01/24 Senate:"
+  - "There were no speakers during the public hearing and the Planning Commission recommended approval to the Town Council 4-0-1 (Barbour absent)."
+  - "Other programs planned for the new building include electrical, HVAC, plumbing and heavy equipment operator. ▪ Catlett Data Center Park."
+  - "This is a proposal to construct two data centers of 1.4 million square feet at Route 28 and Gaskins Lane. ▪ Royal Farms."
+  - "The facility, which is currently under review, is proposed for 90 apartment units. ▪ Amazon Web Services announced in June 2022 that it would build a 220,200± square foot data center in Warrenton, at the intersection of Blackwell Road and Lee Highway."
+- Town of Warrenton, 2024-08-13, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-b626b3060afa44ea8970b5066b8549fa.pdf
+  - Leads named: Data center developers
+  - "She said that there were no speakers at the public hearing and the Planning Commission recommended approval to the Town Council 4-0-1 with Commissioner Barbour absent."
+  - "Waldo Ward expressed concerns about the Amazon data center and the perception of the Town Council by the citizens."
+  - "Whitmore showed a citizen proposal for the Amazon Data center site that was presented to the council."
+- Town of Warrenton, 2024-07-09, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-fe53b24e4d3c4714a369fcc17d50b75f.pdf
+  - Leads named: Data center developers
+  - "That is a deplorably inept tradeoff for an out-of-scale 4-story colossus which would cram 400 apartments, townhouses, and a 4-story concrete parking garage all onto a fraction of Amazon’s data center acreage."
+  - "Warrenton Village’s colossal structures and Amazon's forebodingly-massive data center would be only .4 of a mile apart!"
+- Town of Warrenton, 2024-06-11, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-23a0ddd808d646f799283d7bc19a6e5f.pdf
+  - Leads named: Data center developers
+  - "He suggested also setting a separate rate for data centers according to enabling legislation in state code."
+  - "Councilmember Mooney noted that the data center would provide revenues to the Town in the D future."
+  - "Dean Banish spoke regarding the Amazon data center in Warrenton."
+  - "Expressed his objection to a comment made by a public speaker that compared their actions to putting them in the back of the bus."
+  - "Expressed his objection to a comment made by a public speaker that they were finally putting a stop to the t group."
+- Town of Warrenton, 2024-05-14, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-52bab6d710b448eab498fcf9e9109324.pdf
+  - Leads named: Data center developers
+  - Also mentions: sup
+  - "Percy Dunnigan spoke regarding the Amazon data center."
+  - "Town of Warrenton, the challenge of the issuance of the SUP to the Amazon Data Center, Judge Sincavage set a pre-trial conference for February 10, 2025 at 9:00 a.m. and a seven-day trial for March 3-7 and March 10-11, 2025."
+  - "Thanked everyone for coming to the meeting, especially the speaker who mentioned the out-of-Town service rates."
+- Town of Warrenton, 2024-04-24, packet: Town Council Special Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-52082386fdb340779a522cc8b2e0a9e8.pdf
+  - Leads named: Data center developers
+  - "RESOLUTION #1, RELATING TO REDACTIONS OF NOISE INFORMATION FROM THE AMAZON DATA CENTER SITE DEVELOPMENT PLAN WHEREAS, the Town Council acknowledges and supports the spirit and intent of the Virginia Freedom of Information Act (FOIA);"
+  - "WHEREAS, FOIA law does not mandate exclusions (even for safety and security purposes) but instead expressly permits the local government, in its discretion, to release information and WHEREAS, noise from generators and air chillers was a major public concern during the hearing process for the Amazon"
+  - "WHEREAS, citizens have provided invaluable information during the Amazon data center permit process, including exposing the invalidity of Amazon’s first noise study, which Amazon withdrew as a result of citizen testimony;"
+  - "A RESOLUTION #2, RELATING TO INFORMATION ON POWER SUPPLY FOR THE AMAZON DATA CENTER WHEREAS, Amazon Web Services (“Amazon") has submitted a Site Development Plan (SDP) for a data center on Blackwell Road;"
+  - "WHEREAS, the SDP contains no information on how power lines will be brought to the site or where a new substation will be built for the Amazon data center;"
+- Town of Warrenton, 2024-04-24, minutes: Town Council Special Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-52082386fdb340779a522cc8b2e0a9e8.pdf
+  - Leads named: Data center developers
+  - Also mentions: sup
+  - "Councilmember Gagnon said that the discussion would be illustrative of citizen concerns related to data centers. 1] The vote was as follows on the motion to amend the agenda:"
+  - "He noted that the cost for these upgrades did not fall on the rate payers. 2) Page Councilmember Mooney asked when the data center would require the new distribution lines."
+  - "He said that the bridging option could bring the data center online in 12 months."
+  - "Rob Walton, Director of Community Development, clarified the noise requirements for the Amazon data center SUP."
+  - "Councilmember Gagnon expressed concerns that there would be no way to address noise issues once the data center was built."
+- Town of Warrenton, 2024-04-09, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-ac3c451dc81c417f990728c2e506e090.pdf
+  - Leads named: Data center developers
+  - "No more data centers 7."
+  - "Data centers dept. 1."
+  - "Data centers – hardline Warrenton bult we need to needs and wants will be 3."
+  - "Speakers, other than the applicant, shall have three (3) minutes 25 each for their presentation."
+  - "A speaker may not yield time to another speaker."
+- Town of Warrenton, 2024-04-09, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-ac3c451dc81c417f990728c2e506e090.pdf
+  - Leads named: Data center developers
+  - Also mentions: site plan
+  - "The next question was “What is your opinion on the Amazon data center in Warrenton?” and over 67% of respondents said they were against it and that it should not be built."
+  - "The next question was “Should the Town staff force Amazon to remove its redactions to its site plan and disclose information on its data center to the public?” and 70% of the respondents said yes."
+- Town of Warrenton, 2024-03-12, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-a93c9c6061fc4af6aaf7d7236c93ea1a.pdf
+  - Leads named: Data center developers
+  - "No more data centers 7."
+  - "Data centers dept. 1."
+  - "Data centers – hardline Warrenton bult we need to needs and wants will be 3."
+  - "RESOLUTION #1, RELATING TO REDACTIONS OF NOISE INFORMATION FROM THE AMAZON DATA CENTER SITE DEVELOPMENT PLAN WHEREAS, the Town Council acknowledges and supports the spirit and intent of the Virginia Freedom of Information Act (FOIA);"
+  - "WHEREAS, FOIA law does not mandate exclusions (even for safety and security purposes) but instead expressly permits the local government, in its discretion, to release information and WHEREAS, noise from generators and air chillers was a major public concern during the hearing process for the Amazon"
+- Town of Warrenton, 2024-03-12, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-a93c9c6061fc4af6aaf7d7236c93ea1a.pdf
+  - Leads named: Data center developers
+  - "Mayor Nevil stated that Supervisor Ike Broaddus had requested an update about the transmission line to the Amazon data center and that the Town has been informed there are no new transmission lines coming for this project and that all lines in Town would be buried at the cost of the applicant."
+  - "One was related to FOIA redactions to the noise-emitting equipment in the Amazon site development plan and the other was related to disclosure of the power supply for the Amazon data center facility."
+  - "March 12, 2024 [Name | Adress Cs Topic 가 Molly Newman 131 Moser Road Heroes Bridge housing project Cindy Burbank Barnell Court Amazon data center project Percy Dunnigan 160 Beach Street Transparency on Council Joe Figarelli 102 Winchester Street March 12, 2024 Town Council work session Molly Newman "
+  - "Cindy Burbank spoke regarding the Amazon data center project."
+  - "Councilmember Gagnon stated that these resolutions were necessary due to the size and scope of the Amazon data center project and its potential impacts on the public health and safety of the community."
+- Town of Warrenton, 2024-02-13, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-4d87dc2c64144042b0d3efdcaefdc8b9.pdf
+  - Leads named: Data center developers
+  - Also mentions: sup
+  - "Example, when the Amazon data center SUP shifted the majority of the council’s focus away from other initiatives. 122 Item E. • Access would be achieved by providing the community – private citizens, non-profits and businesses one focal point for housing initiatives and issues."
+- Town of Warrenton, 2024-02-13, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-4d87dc2c64144042b0d3efdcaefdc8b9.pdf
+  - Leads named: Data center developers
+  - "Motion put forth by Councilmember Gagnon was to amend the agenda to introduce two motions under New Business related to Amazon’s redactions to their site development plan as follows: the first resolution is Aresolution relating to Amazon redactions, and the second resolution is Resolution #2 relatin"
+  - "There were no speakers."
+- Town of Strasburg, 2026-11-10, document: 25701, https://strasburgva.com/media/25701
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - Also mentions: moratorium
+  - "Being no other speakers, the Public Hearing closed at 7:02 p.m. • Discussion/Recommendation Council Member Lowder:"
+  - "Referenced an upcoming Shenandoah County Board of Supervisors agenda item concerning the memorandum of understanding related to the Holzman property and expressed concerns regarding the possibility of future data center development."
+  - "Bishop urged Council to consider prohibiting data centers within the Town or establishing a moratorium until additional information regarding potential impacts is available."
+  - "Spoke regarding data center development and expressed concerns about electrical infrastructure, future power generation, and impacts associated with data centers."
+  - "Expressed concerns regarding potential impacts of data centers on water resources, energy consumption, air quality, tourism, and other environmental factors."
+- Town of Strasburg, 2026-10-13, document: 25551, https://strasburgva.com/media/25551
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - Also mentions: annex, moratorium, site plan, special use, sup
+  - "She also expressed concern regarding the use of vinyl siding and urged both bodies to prioritize historic preservation Being no other speakers, the Public Hearing closed at 7:14 p.m. • Discussion/Recommendation Michael Marchterre, ARB Member:"
+  - "Turning to the topic of data centers, Ms."
+  - "Bishop stated that she does not believe Special Use Permits are an appropriate tool for regulating future data center development."
+  - "She stated, “We do not need Special Use Permits for data centers."
+  - "Data centers should not be allowed in our town or county.” Ms."
+- Town of Strasburg, 2026-09-22, document: 25376, https://strasburgva.com/media/25376
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - Also mentions: moratorium, special use
+  - "I know that we're not discussing the data centers tonight, but they will."
+  - "The town has not received any special use permits applications for a date center, it's the only one that's on the screens is the Takanock/Tallmadge, so I just want you to understand that we're not talking about a new data center that you didn't already hear about."
+  - "You can get on the town's website and look at the projects if you're going to get on Strasbergva.com/projects, and it's gonna delineate the projects that are on the screen for the town if you click on Tacknonck or Tallmadge, you'll see what information is there and I understand the Town, it's doing "
+  - "Chairman yes, the Mayor just wanted me to share tonight that a data center public forum has been scheduled for Monday, June 15th at 7 PM, the location is to be determined that likely won't be here."
+  - "Also, she didn't say this, but at the June work session, June, first council will hold a public hearing and discussion on potential updates Strasburg Planning Commission Meeting Minutes Tuesday, May 26, 2026 Page 6 of 15 to the industrial design standards and that is to include data centers, so that"
+- Town of Strasburg, 2026-09-08, document: 25781, https://strasburgva.com/media/25781
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - "A backup generator has been ordered and is expected to be delivered and installed in February 2027."
+  - "Project Tallmadge:"
+  - "Asked whether water associated with the worst-case turbine cooling scenario for Project Tallmadge would be consumed or returned to the system."
+  - "Bishop also spoke regarding the ongoing discussion surrounding data center development and encouraged Council to consider concerns raised by citizens who oppose such projects."
+  - "Bishop stated “I would like to address a comment the mayor made during one of the meetings about businesses in town being afraid to come out publicly to support data centers."
+- Town of Strasburg, 2026-08-11, document: 25186, https://strasburgva.com/media/25186
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - Also mentions: moratorium, special use, tax incentive
+  - "Being no other speakers, the Public Hearing closed at 7:02 p.m. • Discussion/Recommendation Council had no further questions."
+  - "Otis further advised that staff have recently met with representatives of the Bernstein Group regarding the Dunmore property and anticipates a proposal for a data center to be submitted in the coming weeks."
+  - "Recognizing that many citizens were present to comment on a data center topic, she stated that Council would document citizen questions and concerns for consideration during future public discussions, public hearings, or public forums related to the project, as it is not on the agenda for this eveni"
+  - "Mayor Boies emphasized that Council has not made any decisions on a data center, has not had a vote, and continues to gather information."
+  - "However, she stated that she explained during her Facebook post for the staff review that “Planning Commission is currently rewriting Strasburg’s guidelines for the industrial park, which does include data centers and Council would like to put tight guard rails and make sure that we are doing that r"
+- Town of Strasburg, 2026-08-11, document: 25601, https://strasburgva.com/media/25601
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - Also mentions: special use
+  - "She reminded speakers to state their name and address for the record and limit comments to three minutes."
+  - "Spoke regarding future data center development and stated that she does not believe Special Use Permits provide sufficient protection against future data centers."
+  - "She thanked Council Member Price for requesting consensus to begin the process of removing data centers from the Town's zoning ordinance and thanked Council Members Carter and McCoryn for supporting that discussion."
+  - "Bishop stated that while some may believe future councils will be able to deny a data center Special Use Strasburg Town Council Minutes August 11, 2026 Page 3 of 24 Permit simply because they do not want a project near a neighborhood, she does not believe that will be possible if an applicant agrees"
+  - "She stated that future applicants could challenge denials and argued that prohibiting data centers altogether would provide greater protection than relying on the Special Use Permit process."
+- Town of Strasburg, 2026-08-03, document: 25596, https://strasburgva.com/media/25596
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - Also mentions: annex, moratorium, site plan, special use, sup
+  - "She also expressed concern regarding the use of vinyl siding and urged both bodies to prioritize historic preservation Being no other speakers, the Public Hearing closed at 7:14 p.m. • Discussion/Recommendation Michael Marchterre, ARB Member:"
+  - "Turning to the topic of data centers, Ms."
+  - "Bishop stated that she does not believe Special Use Permits are an appropriate tool for regulating future data center development."
+  - "She stated, “We do not need Special Use Permits for data centers."
+  - "Data centers should not be allowed in our town or county.” Ms."
+- Town of Strasburg, 2026-07-14, document: 25346, https://strasburgva.com/media/25346
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - Also mentions: special use
+  - "I want to take a few moments tonight to address the issue that has been at the center of public discussion in recent months: data centers."
+  - "Residents have access to meeting recordings, project updates, answers to submitted questions, and a wealth of information related to Project Tallmadge Strasburg Town Council Minutes July 14, 2026 Page 2 of 14 and data centers in general."
+  - "As a result, Project Tallmadge did not require Town Council approval or a Special Use Permit."
+  - "As concerns about data centers emerged, this Council acted."
+  - "Effective July 1, 2025, all future data center proposals became subject to a Special Use Permit process."
+- Town of Strasburg, 2026-07-06, document: 25341, https://strasburgva.com/media/25341
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - "You all keep saying that it was biright to put a data center in a commercially zoned area, and I'm saying as a council person who worked on the use matrix in 2016 and 2017, it was not."
+  - "For one thing, data processing in 2017 was not hyperscale data centers, and the LBCS code 4240 is clear that it's for when a parcel's primary function is commercial in nature for general sales or service."
+  - "And our comprehensive plan is clear that the industrial park was not meant for a power plant, which is what this hyperscale data center is."
+  - "Have any of you looked at the actual definitions of the old UDO and the actual steps and determinations that should have been made to accept this data center?"
+  - "I've not heard any of you speak on the record about how a hyperscale data center has a similar impact to other uses as needed in UDO Section 3.6.2."
+- Town of Strasburg, 2026-06-09, document: 25336, https://strasburgva.com/media/25336
+  - Leads named: Tallmadge Power
+  - Also mentions: moratorium, special use
+  - "Mayor Boies reminded the public of the Data Center Public Forum scheduled for Monday, June 15, 2026, at 7:00 p.m. at Strasburg High School."
+  - "So, I come tonight with questions about the data center projects in Strasburg because of information from that report."
+  - "According to an April 30th NVD article, Cary Stately requested a moratorium on future data centers."
+  - "Has any action been taken to seek legal counsel about preventing data centers in the Town?"
+  - "Virginia Beach recently, just this week, voted to prevent all data centers from being built in the Town."
+- Town of Strasburg, 2026-05-26, document: 25446, https://strasburgva.com/media/25446
+  - Leads named: Rappahannock and Hyperscale, Tallmadge Power
+  - Also mentions: moratorium, special use
+  - "I know that we're not discussing the data centers tonight, but they will."
+  - "The town has not received any special use permits applications for a date center, it's the only one that's on the screens is the Takanock/Tallmadge, so I just want you to understand that we're not talking about a new data center that you didn't already hear about."
+  - "You can get on the town's website and look at the projects if you're going to get on Strasbergva.com/projects, and it's gonna delineate the projects that are on the screen for the town if you click on Tacknonck or Tallmadge, you'll see what information is there and I understand the Town is doing the"
+  - "Chairman yes, the Mayor just wanted me to share tonight that a data center public forum has been scheduled for Monday, June 15th at 7 PM, the location is to be determined that likely won't be here."
+  - "Also, she didn't say this, but at the June work session, June, first council will hold a public hearing and discussion on potential updates Strasburg Planning Commission Meeting Minutes Tuesday, May 26, 2026 Page 6 of 15 to the industrial design standards and that is to include data centers, so that"
+- Town of Strasburg, 2026-05-12, document: 25326, https://strasburgva.com/media/25326
+  - Leads named: Tallmadge Power
+  - Also mentions: special use, tax incentive
+  - "Recognizing that many citizens were present to comment on a data center topic, she stated that Council would document citizen questions and concerns for consideration during future public discussions, public hearings, or public forums related to the project, as it is not on the agenda for this eveni"
+  - "Mayor Boies emphasized that Council has not made any decisions on a data center, has not had a vote, and continues to gather information."
+  - "However, she stated that she explained during her Facebook post for the staff review that “Planning Commission is currently rewriting Strasburg’s guidelines for the industrial park, which does include data centers and Council would like to put tight guard rails and make sure that we are doing that r"
+  - "Mayor Boies further clarified that “a data center company purchased that property a year ago, there is a data center going out there”."
+  - "Asked for clarification regarding Project Tallmadge and where the project currently stands within the approval and permitting process."
+- Town of Strasburg, 2026-03-24, document: 24346, https://strasburgva.com/media/24346
+  - Leads named: Rappahannock and Hyperscale
+  - Also mentions: conditional use, site plan, special use
+  - "Discussion Items: • Review of Draft Annual Report • Data Center Analysis • Data Center Design Standards New Business None Old Business None Commissioner Comments:"
+  - "TOWN OF STRASBURG PLANNING AND ZONING DEPARTMENT February 1, 2026 Staff Analysis Data Center Regulation Page 1 of 11 February 1, 2026 Introduction Data centers are facilities that “host computer systems and their associated components to store, process, manage, and distribute large amounts of data.”"
+  - "The purpose of this document is to examine larger-scale data center facilities that may have the potential to impact surrounding communities, rather than small or accessory data centers that typically have minimal land use impacts."
+  - "The Commonwealth of Virginia has become a national hub for data center development due to its proximity to major fiber infrastructure, reliable utilities, and access to transportation networks."
+  - "While most data center development in Virginia has occurred in large metropolitan and suburban counties, interest in expanding this industry has raised questions for smaller localities, including the Town of Strasburg, regarding appropriate land use controls, infrastructure capacity, and community c"
+- Town of Strasburg, 2026-02-24, document: 24271, https://strasburgva.com/media/24271
+  - Leads named: Rappahannock and Hyperscale
+  - Also mentions: conditional use, site plan, special use
+  - "Discussion Items: • Data Center Analysis • Data Center Design Standards • Review of Draft Annual Report New Business None Old Business None Commissioner Comments:"
+  - "Commissioner Foster asked Where is the data center going to go?"
+  - "STAFF ANALYSIS Data Center Regulation REVIEW OF CURRENT REGULATIONS AND PROPOSED ZONING ORDINANCE UPDATES TOWN OF STRASBURG PLANNING COMMISSION February 24, 2026 TOWN OF STRASBURG TOWN COUNCIL March 2, 2026 Prepared by:"
+  - "TOWN OF STRASBURG PLANNING AND ZONING DEPARTMENT February 1, 2026 Staff Analysis Data Center Regulation Page 1 of 11 February 1, 2026 Introduction Data centers are facilities that “host computer systems and their associated components to store, process, manage, and distribute large amounts of data.”"
+  - "The purpose of this document is to examine larger-scale data center facilities that may have the potential to impact surrounding communities, rather than small or accessory data centers that typically have minimal land use impacts."
+- Town of Strasburg, 2025-01-14, document: 22406, https://strasburgva.com/media/22406
+  - Leads named: Tallmadge Power
+  - Also mentions: site plan
+  - "Construction is set to begin in March 2025. • Met with representatives of Project Tallmadge on the 77-acre site that is situated between the railroad and I-81 in the Industrial Park. • Interstate 81 Strasburg Southbound Widening Project – From Mile Marker 300.2 to Mile Marker 294.8."
+  - "Sales begin in the coming weeks. • Project Tallmadge – Site Plan, QC review completed with comments provided to the engineer, 1st review should be submitted next week. • Ordinance Rewrite – Planning Commission recommended approval with a minor amendment to the APM."
 - Loudoun County LandMARC, 2026-07-22, portal record: ZONC-2026-036469 Zoning (Commercial) - Miscellaneous Structure, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/30a10ead-9ce2-4e77-ad66-33d4923e832e
   - Agenda item: search: Digital Dulles
   - Leads named: Digital Dulles
@@ -3554,6 +3931,10 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Leads named: Doswell
   - "Address 20270 DOSWELL PL ASHBURN VA 20147."
 - Loudoun County LandMARC, 2019-03-21, portal record: P90233260101 Plumbing (Residential) - Alteration, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/EEEE85B1-6D04-4FFB-837E-C889964568D7
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "Address 20270 DOSWELL PL ASHBURN VA 20147."
+- Loudoun County LandMARC, 2019-03-21, portal record: E90233260101 Electrical (Residential) - Alteration, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/F5E791CD-B87A-46A2-8BCF-8B36B72B2CFF
   - Agenda item: search: Doswell
   - Leads named: Doswell
   - "Address 20270 DOSWELL PL ASHBURN VA 20147."
@@ -3818,6 +4199,81 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Leads named: Doswell
   - Also mentions: site plan
   - "08-30000035 | BRANSCOME DOSWELL - ASPHALT PL... | SITE PLAN | 7884-30-0957 | 10360 VERDON ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 13-70000013 DOSWELL BARK PRODUCTS, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "13-70000013 | DOSWELL BARK PRODUCTS | SPECIAL EXCEPTION | 7883-37-4140 | 0 *UNASSIGNED"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 14-27500011 DOSWELLTRUCK, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "14-27500011 | DOSWELLTRUCK | TEMPORARY SIGN PEMIT OR REFACE | 7883-54-9229 | 10222 KINGS DOMINION BOULEVARD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 14-80000013 DOSWELL SOUTH, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "14-80000013 | DOSWELL SOUTH | FINAL SUBDIVISION PLAT | 7883-15-7758 | 16297 WASHINGTON HIGHWAY"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 15-27500014 DOSWELL TRUCK, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "15-27500014 | DOSWELL TRUCK | TEMPORARY SIGN PEMIT OR REFACE | 7883-54-9229 | 10222 KINGS DOMINION BOULEVARD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 15-27500022 DOSWELL MARKET, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "15-27500022 | DOSWELL MARKET | TEMPORARY SIGN PEMIT OR REFACE | 7872-92-1902 | 15145 WASHINGTON HIGHWAY"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 16-27500007 DOSWELL EXXON, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "16-27500007 | DOSWELL EXXON | TEMPORARY SIGN PEMIT OR REFACE | 7883-64-9030 | 10162 KINGS DOMINION BOULEVARD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 16-95000028 DOSWELL VENTURES, LLC, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "16-95000028 | DOSWELL VENTURES, LLC | ZONING COMPLIANCE LETTER | 7796-91-8715 | 9159 CHAMBERLAYNE ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: 17-27500023 DOSWELL TRUCKSTOP, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "17-27500023 | DOSWELL TRUCKSTOP | TEMPORARY SIGN PEMIT OR REFACE | 7883-54-9229 | 10222 KINGS DOMINION BOULEVARD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2022-00050 Doswell WWTP Upgrades, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "NEW2022-00050 | Doswell WWTP Upgrades | NEW PROJECT | 7882-96-4321 | 15468 THEME PARK WAY"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2025-00039 Doswell Wtr Trtmt Plant Raw Wt..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "NEW2025-00039 | Doswell Wtr Trtmt Plant Raw Wt... | NEW PROJECT | 7893-08-2029 | 10076 Kings Dominion BLVD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: REZ2020-00038 DOSWELL VENTURES, L.L.C., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - Also mentions: rezon
+  - "REZ2020-00038 | DOSWELL VENTURES, L.L.C. | REZONING COMM IND DISTRICTS | 7796-91-8715 | 9159 CHAMBERLAYNE RD | ATLEE CRESCENT"
+- Hanover County land use (eTRAKiT), date not shown, portal record: ZRC2025-00001 Doswell Property LLC, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "ZRC2025-00001 | Doswell Property LLC | ZONING RECONSIDERATION | 7883-15-8315 | 16269 Washington HWY"
+- Hanover County land use (eTRAKiT), date not shown, portal record: APP2025-00101 Doswell Truck Stop Driver Trai..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "APP2025-00101 | Doswell Truck Stop Driver Trai... | APPLICANT INQUIRIES | 7883-54-9229 | 10230 Kings Dominion BLVD | All American Plazas"
+- Hanover County land use (eTRAKiT), date not shown, portal record: SPR2025-00010 Doswell Water Treatment Plant ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - Also mentions: site plan
+  - "SPR2025-00010 | Doswell Water Treatment Plant ... | SITE PLAN | 7893-08-2029 | 10076 Kings Dominion BLVD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: APP2022-00018 Doswell WWTP, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "APP2022-00018 | Doswell WWTP | APPLICANT INQUIRIES | 7882-96-4321 | 15468 THEME PARK WAY"
+- Hanover County land use (eTRAKiT), date not shown, portal record: SPR2022-00013 Doswell WWTP Upgrades, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - Also mentions: site plan
+  - "SPR2022-00013 | Doswell WWTP Upgrades | SITE PLAN | 7882-96-4321 | 15468 THEME PARK WAY"
+- Hanover County land use (eTRAKiT), date not shown, portal record: APP2022-00044 Doswell Commercial, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "APP2022-00044 | Doswell Commercial | APPLICANT INQUIRIES | 7883-63-8902 | 10170 KINGS DOMINION BLVD | All American Plazas"
+- Hanover County land use (eTRAKiT), date not shown, portal record: APP2025-00070 Doswell Truck Stop - Accessory..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Doswell
+  - Leads named: Doswell
+  - "APP2025-00070 | Doswell Truck Stop - Accessory... | APPLICANT INQUIRIES | 7883-54-9229 | 10230 Kings Dominion BLVD | All American Plazas"
 - Hanover County land use (eTRAKiT), date not shown, portal record: SE2025-00023 VALCO HANOVER COUNTY FOUR L.L...., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
   - Agenda item: search: VALCO
   - Leads named: Goochland VALCO2
@@ -4452,7 +4908,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Surry County, 2026-07-02, packet: Board of Supervisors Meeting - 07/02/2026 Surry County Board of Supervisors Meeting Agenda Packet - July 2,2026, https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1252,plainText=false)
   - "Workforce Development Program Achievements – Surry Nuclear Power Station Internship Partnering Program Linda Gholston, Workforce Coordinator, reported that the Surry Nuclear Power Station Internship Partnering Program had grown significantly since its inception three years ago."
   - "Tourism Update Melissa Rollins, County Administrator, recognized Supervisor Cameran Drew for his graduation from Virginia Peninsula Community College with an Associate's Degree in Business Administration, his speech as keynote speaker, his acceptance to Virginia State University (VSU) and his accept"
-  - "Brigulio has been a guest lecturer on North Carolina Public Finance and mbrigulio@investdavenport.com the Capital Markets at UNC Charlotte and has been a guest speaker at Government Finance Officer, Local Government Budget and Local Government Investment Associations conferences."
+  - "Brigulio has been a guest lecturer on North Carolina Public Finance and [email removed] the Capital Markets at UNC Charlotte and has been a guest speaker at Government Finance Officer, Local Government Budget and Local Government Investment Associations conferences."
   - GEM plants in the same county: Gravel Neck power station
 - Surry County, 2026-06-04, agenda: Surry County Board of Supervisors Meeting Surry County Board of Supervisors Meeting Agenda - June 4, 2026, https://surrycova.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1239,plainText=false)
   - "South Central Transportation Authority Update Workforce Development Program Achievements — Surry Nuclear Power Station Intership 3."
@@ -4838,7 +5294,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-10-19, packet: Chesapeake Integrated Behavioral Healthcare Board of Directors Meeting packet, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_10192026-906?packet=true
   - "Speakers may not donate their time to other speakers. 4."
-  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | CIBHinfo@cityofchesapeake.net 224 Great Bridge Blvd, Chesapeake, Virginia 23320 AGENCY REPORT OCTOBER 19, 2026 "
+  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | [email removed] 224 Great Bridge Blvd, Chesapeake, Virginia 23320 AGENCY REPORT OCTOBER 19, 2026 "
   - "Board member Steven Francisci was the keynote speaker for this event."
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-10-15, agenda: South Norfolk Revitalization Commission Meeting Agenda (pdf) agenda, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_10152026-922
@@ -4888,7 +5344,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-08-10, packet: Chesapeake Integrated Behavioral Healthcare packet, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_08102026-874?packet=true
   - "Speakers may not donate their time to other speakers. 4."
-  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | CIBHinfo@cityofchesapeake.net 224 Great Bridge Blvd, Chesapeake, Virginia 23320 Emergency Services Advancing Vi"
+  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | [email removed] 224 Great Bridge Blvd, Chesapeake, Virginia 23320 Emergency Services Advancing Vi"
   - "Instruction for the summer will include presentations by guest speakers with a focus on, among other subjects, preparing for higher education and vocational careers."
   - "While I would not mind-it's nice to not need to pay or slect choices ahead of event!" "It helps you to get to know people in the department that you do not know." "The game was better this year-actually promoting conversation." "The i2 Team did an excellent job this year with making it more fun and "
   - GEM plants in the same county: Elizabeth River power station
@@ -4901,7 +5357,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-07-13, packet: Chesapeake Integrated Behavioral Healthcare Board of Directors Meeting packet, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_07132026-869?packet=true
   - "Speakers may not donate their time to other speakers. 4."
-  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | CIBHinfo@cityofchesapeake.net 224 Great Bridge Blvd, Chesapeake, Virginia 23320 AGENCY REPORT JULY 2026 FY27 GO"
+  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | [email removed] 224 Great Bridge Blvd, Chesapeake, Virginia 23320 AGENCY REPORT JULY 2026 FY27 GO"
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-06-08, packet: Chesapeake Integrated Behavioral Healthcare Board of Directors Meeting packet, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_06082026-852?packet=true
   - "Speakers may not donate their time to other speakers. 4."
@@ -4965,7 +5421,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-03-09, packet: Board of Directors Meeting Agenda packet, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_03092026-817?packet=true
   - "Speakers may not donate their time to other speakers. 4."
-  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | information@chesapeakeibh.net 224 Great Bridge Blvd, Chesapeake, Virginia 23320 AGENCY REPORT MARCH 2026 DEPUTY"
+  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | [email removed] 224 Great Bridge Blvd, Chesapeake, Virginia 23320 AGENCY REPORT MARCH 2026 DEPUTY"
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-03-05, minutes: Parks, Recreation and Tourism Advisory Board Regular Meeting (PDF) minutes, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_03052026-877
   - "Benjamin Franklin Interpretation on March 26 from 6:45 – 8:30 p.m.  Chesapeake Conference Center o Hampton Roads Chamber of Commerce Women’s Division honoring Patricia King as Women of the Year – March 7 o 2026 Chesapeake Abilities Pageant – March 8 o Chesapeake Sports Club 13th Annual Jamboree wit"
@@ -4976,7 +5432,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-02-09, packet: Chesapeake Integrated Behavioral Healthcare Board of Directors Meeting packet, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_02092026-796?packet=true
   - "Speakers may not donate their time to other speakers. 4."
-  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | information@chesapeakeibh.net 224 Great Bridge Blvd, Chesapeake, Virginia 23320 AGENCY REPORT FEBRUARY 2026 STA"
+  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | [email removed] 224 Great Bridge Blvd, Chesapeake, Virginia 23320 AGENCY REPORT FEBRUARY 2026 STA"
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2026-02-05, minutes: Parks, Recreation and Tourism Advisory Board Regular Meeting (PDF) minutes, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_02052026-876
   - "Brenda Boone Smith Productions Presents Black History Concert – February 22 o Hampton Roads Chamber of Commerce Women’s Division honoring Patricia King – March 7 o Chesapeake Sports Club 13th Annual Jamboree with Keynote Speaker Darrell Green – March 12 o Engage Wedding Expo is coming March 22. b."
@@ -5010,7 +5466,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2024-10-21, packet: Board of Directors Meeting packet, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_10212024-595?packet=true
   - "Speakers may not donate their time to other speakers. 4."
-  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | information@chesapeakeibh.net 224 Great Bridge Blvd, Chesapeake, Virginia 23320 ARTICLE V – OFFICERS OF THE BOA"
+  - "Speakers must refrain from making personal verbal attacks on members of the Board or other citizens, as well as using vulgar language during remarks (757) 547-9334 | CityOfChesapeake.net | [email removed] 224 Great Bridge Blvd, Chesapeake, Virginia 23320 ARTICLE V – OFFICERS OF THE BOA"
   - GEM plants in the same county: Elizabeth River power station
 - City of Chesapeake, 2024-09-25, agenda: Chesapeake Environmental Improvement Council Regular Meeting- Minutes Only (PDF) agenda, https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_09252024-649
   - "HRPDC, HRCC, HR Alliance, HRT – group wants to get data center business as economic driver for the region, but there are concerns about lots of power, water, and space usage."
@@ -6585,7 +7041,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "He outlined opportunities tied to a proposed museum enclave district and mixed-use development, including potential data center and business expansion at Fort Lee."
   - "TENANT agrees not to use any advertising media in the premises or the common areas that shall be deemed objectionable to the LANDLORD or other tenants such as loudspeakers, radio broadcasts or recorded music which can be heard outside the leased premises."
 - Dinwiddie County, 2026-03-11, packet: Planning Commission Regular Meeting packet, https://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_03112026-832?packet=true
-  - "E-1 \\WorldTower\World Tower\Engineering25-\Bid Runs\2025\07 - July\C2507-007 dominion 420 sst\Revision 2 (Loading Change)\C2507-007 R2.eri POINT TO POINT LAND SURVEYORS, INC. 100 Governor’s Trace, Suite 103 Peachtree City, GA 30269 (p) 678.565.4440 (f) 678.565.4497 info@pointtopointsurvey.com www.P"
+  - "E-1 \\WorldTower\World Tower\Engineering25-\Bid Runs\2025\07 - July\C2507-007 dominion 420 sst\Revision 2 (Loading Change)\C2507-007 R2.eri POINT TO POINT LAND SURVEYORS, INC. 100 Governor’s Trace, Suite 103 Peachtree City, GA 30269 (p) 678.565.4440 (f) 678.565.4497 [email removed] www.P"
   - "Prediction Models used in this study may be found in Appendix 6, MPE Standards Methodology. 4 RF Design and Services 326 Tryon Road Raleigh, North Carolina 27603 (815) 721-6954 WWW.TEPGROUP.NET All data used in this study was collected from one or more of the following sources: • DE furnished data a"
 - Dinwiddie County, 2026-03-03, packet: Board of Supervisors Special Meeting packet, https://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_03032026-824?packet=true
   - "Virtualization also allows data centers to cluster servers for failover, high availability, and resource optimization, ensuring ongoing operations with minimal or no downtime."
@@ -10472,7 +10928,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Klein) Submitted to rezone approximately +/- 34.26-acres of a 71.85+/- acre parcel from the RA (Rural Areas) District to the M1 (Light Industrial) District with proffers to develop warehousing, distribution or data center uses."
 - Town of Leesburg, 2026-08-25, agenda: Town Council Meeting - Aug 25, 2026 agenda, https://leesburgva.granicus.com/AgendaViewer.php?view_id=2&clip_id=2973
   - "Fiscal Year 2026 Data Center Computer Equipment Tax Revenue h."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - City of Manassas, 2026-11-16, agenda: City Council - Nov 16, 2026 agenda, https://manassascity.granicus.com/AgendaViewer.php?view_id=1&clip_id=2226
   - "VRE Update 1.2 Parking District Discussion ATTH01 DIVISION 9 PARKING DISTRICTS ATTH02 Zone 1 Parking Changes 06-23-25 City Council Approval ATTH03 Map for Zone 2 Cloverhill Ct.pdf ATTH04 TC Meeting Minutes 04-21-25 ATTH05 Petition 1.3 Consideration of Constitutional Officer Salaries Proposed Resolut"
 - City of Manassas, 2026-10-21, agenda: Planning Commission Zoning Ordinance Review Committee - Oct 21, 2026 agenda, https://manassascity.granicus.com/AgendaViewer.php?view_id=1&clip_id=2208
@@ -10485,89 +10941,89 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County (before July 2026), 2026-10-27, agenda: Planning Commission Public Hearing - Oct 27, 2026 agenda, https://loudoun.granicus.com/AgendaViewer.php?view_id=92&clip_id=8277
   - "LEGI-2025-0032, Berwick Energy Center, LLC:"
   - "Brianna Smith Item 3 LEGI-2025-0032, Berwick Energy Center Item 3 LEGI-2025-0032, Berwick Energy Center-Applicant Presentation Item 3 LEGI-2025-0032, Berwick Energy Center, LLC-Staff Presentation 4."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (before July 2026), 2026-09-17, agenda: Planning Commission Work Session - Sep 17, 2026 agenda, https://loudoun.granicus.com/AgendaViewer.php?view_id=92&clip_id=8247
   - "Data Center Open Houses VIII."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (before July 2026), 2026-07-21, agenda: Reconvened July 21, 2026, Board of Supervisors Business Meeting - Jul 22, 2026 agenda, https://loudoun.granicus.com/AgendaViewer.php?view_id=92&clip_id=8216
   - "Operational Regulations on Existing Data Center Backup Generators (Countywide) Staff Contact(s):"
   - "Christi Maple, Supervisor Saines’ Office Item 14 BMI-Operational Regulations on Existing Data Center Backup Generators 15. *Board Member Initiative:"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (before July 2026), 2026-07-21, agenda: Board of Supervisors Business Meeting - Jul 21, 2026 agenda, https://loudoun.granicus.com/AgendaViewer.php?view_id=92&clip_id=8214
   - "Operational Regulations on Existing Data Center Backup Generators (Countywide) Staff Contact(s):"
   - "Christi Maple, Supervisor Saines’ Office Item 14 BMI-Operational Regulations on Existing Data Center Backup Generators 15. *Board Member Initiative:"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (before July 2026), 2026-06-30, agenda: Joint Board of Supervisors/Planning Commission Special Business Meeting - Jun 30, 2026 agenda, https://loudoun.granicus.com/AgendaViewer.php?view_id=92&clip_id=8207
   - "CPAM-2024-0001 & ZOAM-2024-0001, Data Centers Standards and Locations Phase 2 2a."
   - "Electrical Infrastructure Working Group Update Memorandum - Electrical Infrastructure Working Group Update 06-30-26 Data Center Standards & Locations Ph 2 3."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (before July 2026), 2026-01-06, agenda: Board of Supervisors Business Meeting - Jan 06, 2026 agenda, https://loudoun.granicus.com/AgendaViewer.php?view_id=92&clip_id=8085
   - "Data Center Informational Fact Sheet (Countywide) Staff Contact(s):"
   - "Christi Maple, Supervisor Saines’ Office Item 05 BMI-Data Center Informational Fact Sheet VII."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (before July 2026), 2025-09-16, agenda: Board of Supervisors Business Meeting - Sep 16, 2025 agenda, https://loudoun.granicus.com/AgendaViewer.php?view_id=92&clip_id=8024
   - "Transportation and Land Use Committee (TLUC) Report: 2a. *CPAM-2025-0001 & ZOAM-2025-0001, Data Center Standards and Locations, Phase 2 (Countywide) Staff Contacts:"
   - "Abdul Jaffari & Daniel Galindo, Planning and Zoning Item 02a TLUC Report-Data Center Standards and Locations Item 02a TLUC Report-Data Center Standards and Locations-Staff Presentation 2b. *Environmental Commission Fiscal Year 2025 Annual Report (Countywide) Staff Contacts:"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-11-19, document: Planning Commission Public Hearing Addendum Full Package (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2682
   - "Urban Loudoun County Planning Commission Public Hearing Thursday, November 19, 2026 N o v e m b e r 1 9 , 2 0 2 6 , P l a n n i n g C o m m i s s i o n M e eItemt i9.bn g Deimos Substation Purpose ► Distribution Substation is needed to serve local data center load."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-11-17, agenda: Board of Supervisors Business Meeting Agenda (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2474
   - "Specifically, CPAM-2026-0003, Electrical Infrastructure Phase 2, will consider amendments to the County’s Electrical Infrastructure Map, adopted February 18, 2026, to identify potential areas, zones, and/or routes that could accommodate new high-voltage transmission corridors, as well as possible up"
   - "To respond to the Board Member Initiative (BMI) for a request to develop a data center informational fact sheet and data dashboard for data centers in Loudoun County. 11."
   - "This item provides the Board of Supervisors (Board) with findings from a Board Member Initiative (BMI) directed feasibility study on establishing a food waste composting program for County facilities and schools where meals are prepared/served, and creating up to nine additional permanent food waste"
   - "To provide a Resolution for the Board of Supervisors (Board) to pause Board consideration of legislative applications for data centers and substations for a period not to exceed 12 months from the date on which the application was first submitted to the Planning Commission (Commission)."
   - "The purpose of such pause will be for the Board to apply Phase 2 of the Data Centers Standards and Locations ZOAM and CPAM to the application."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-11-17, agenda: Board of Supervisors Business Meeting Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=84e92081-0b3f-47be-bd67-8c11aa49730c&Agenda=Agenda&lang=English
   - "Specifically, CPAM-2026-0003, Electrical Infrastructure Phase 2, will consider amendments to the County’s Electrical Infrastructure Map, adopted February 18, 2026, to identify potential areas, zones, and/or routes that could accommodate new high-voltage transmission corridors, as well as possible up"
   - "Response to BMI - Data Center Information Fact Sheet.pdf 2."
   - "To respond to the Board Member Initiative (BMI) for a request to develop a data center informational fact sheet and data dashboard for data centers in Loudoun County. 11."
   - "This item provides the Board of Supervisors (Board) with findings from a Board Member Initiative (BMI) directed feasibility study on establishing a food waste composting program for County facilities and schools where meals are prepared/served, and creating up to nine additional permanent food waste"
   - "Resolution to Pause Board of Supervisors Consideration of Legislative Applications for Data Centers and Substations-111726.pdf 2."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-11-17, minutes: Board of Supervisors Business Meeting Action Report 11-17-26 Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2683
   - "Glen Barbour, Public Affairs and Communications Glen Barbour and Danny Davis, with the Office of the County Administrator, Dominique Ong and Daniel Galindo, with DPZ, presented the data center informational fact sheet and data dashboard for data centers in Loudoun County."
   - "Supervisor Umstattd requested that staff collaborate with the Department of Economic Development on the Data Center Informational Fact Sheet and dashboard to potentially include information on how many data centers use closed-loop cooling systems and treated wastewater."
   - "Supervisor Kershner requested that staff include the following in the Data Center Informational Fact Sheet or dashboard where appropriate: • Add a Questions and Answers section that addresses legal and land use aspects regarding data centers specific to Loudoun County and Virginia; and • Provide inf"
   - "Chair Randall requested that the dashboard distinguish between the date a data center was built versus the legislative approval date."
   - "Renae Vanderveldt & Christopher Quintyne, County Administration Supervisor TeKrony moved that the Board of Supervisors support legislation authorizing localities to fine data centers that fail to notify them of diesel generator use during emergencies."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-11-12, agenda: Board of Supervisors Public Hearing Agenda (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2156
   - Also mentions: rezon
   - "To consider a zoning conversion within the Route 28 Tax District to rezone 37.24 acres from the Planned Development – Industrial Park (PD-IP) Zoning District under the 1972 Loudoun County Zoning Ordinance (1972 Zoning Ordinance) to the Industrial Park (IP) Zoning District under the Loudoun County Zo"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-11-12, agenda: Board of Supervisors Public Hearing Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=91057f16-68ae-4bb1-9ecb-3dcc04467555&Agenda=Agenda&lang=English
   - Also mentions: rezon
   - "To consider a zoning conversion within the Route 28 Tax District to rezone 37.24 acres from the Planned Development – Industrial Park (PD-IP) Zoning District under the 1972 Loudoun County Zoning Ordinance (1972 Zoning Ordinance) to the Industrial Park (IP) Zoning District under the Loudoun County Zo"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-11-05, minutes: Board of Supervisors Business Meeting Action Report 11-05-26 Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2446
   - "Franklin Huff, Ombudsman Director for the Virginia Chapter of the Employer Support of the Guard and Reserve, presented County Administrator, Tim Hemstreet, with the Patriot Award for his ongoing support of employees serving in America’s National Guard and Reserve Forces. 10.b Permissiveness of Gas T"
   - "Teresa Miller & Daniel Galindo, Planning and Zoning Teresa Miller with the Department of Planning and Zoning provided the Board with an overview of permissiveness of natural gas turbines countywide and information on the review process for the natural gas turbines at the Vantage VA2 site and the cur"
   - "Support legislation removing electric utilities’ legal obligation to deliver power to High Energy Use Facility customers (over 100 megawatts) that have been approved administratively or legislatively in Planning District 8 if the jurisdiction’s local power grid is constrained, no viable high voltage"
   - "Action Report November 5, 2026, Board of Supervisors Business Meeting Page 10 • Virginia Department of Transportation Traffic Calming guidelines include communication between paving crews and signalization crews regarding bike lanes; • The Legislative Committee to review the Governor’s data center f"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-20, agenda: Board of Supervisors Business Meeting Agenda (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1945
   - "To consider a Zoning Concept Plan Amendment (ZCPA) to amend the approved Concept Development Plan (CDP) and Proffer Statement (Proffers) associated with ZMAP-1998-0003, WorldCom/Northern Virginia Campus, and ZCPA-2017-0009, Quantum Park, to expand the building envelope in which already approved floo"
   - "SPEX-2025-0032, SPEX-2025-0033, and SPEX- 2025-0137 from the December 1, 2026, Board Business Meeting to the November 5, 2026, Board Business Meeting. 14.p Resolution to Pause Board of Supervisors Consideration of Legislative Applications for Data Centers and Substations 9 of 11 Board of Supervisors"
   - "To provide a Resolution for the Board of Supervisors to pause Board consideration of legislative applications for data centers and substations for a period not to exceed 12 months from the date on which the application was first submitted to the Planning Commission."
   - "The purpose of such pause will be for the Board to apply Phase 2 of the Data Centers Standards and Locations ZOAM and CPAM to the application."
   - "The order of and the number of speakers will be determined on first call in/register, first speak basis."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-20, agenda: Board of Supervisors Business Meeting Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=22e65f92-8862-46da-afba-f594bd09768a&Agenda=Agenda&lang=English
   - "To consider a Zoning Concept Plan Amendment (ZCPA) to amend the approved Concept Development Plan (CDP) and Proffer Statement (Proffers) associated with ZMAP-1998-0003, WorldCom/Northern Virginia Campus, and ZCPA-2017-0009, Quantum Park, to expand the building envelope in which already approved floo"
   - "SPEX-2025-0032, SPEX-2025-0033, and SPEX-2025-0137 from the December 1, 2026, Board Business Meeting to the November 5, 2026, Board Business Meeting. 14.p Resolution to Pause Board of Supervisors Consideration of Legislative Applications for Data Centers and Substations Attachments | Public Comments"
   - "Resolution to Pause Board of Supervisors Consideration of Legislative Applications for Data Centers and Substations_new.pdf 2."
   - "To provide a Resolution for the Board of Supervisors to pause Board consideration of legislative applications for data centers and substations for a period not to exceed 12 months from the date on which the application was first submitted to the Planning Commission."
   - "The purpose of such pause will be for the Board to apply Phase 2 of the Data Centers Standards and Locations ZOAM and CPAM to the application."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-20, agenda: Board of Supervisors Business Meeting Revised Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=22e65f92-8862-46da-afba-f594bd09768a&Agenda=Merged&lang=English
   - "To consider a Zoning Concept Plan Amendment (ZCPA) to amend the approved Concept Development Plan (CDP) and Proffer Statement (Proffers) associated with ZMAP-1998-0003, WorldCom/Northern Virginia Campus, and ZCPA-2017-0009, Quantum Park, to expand the building envelope in which already approved floo"
   - "SPEX-2025-0032, SPEX-2025-0033, and SPEX-2025-0137 from the December 1, 2026, Board Business Meeting to the November 5, 2026, Board Business Meeting. 14.p Resolution to Pause Board of Supervisors Consideration of Legislative Applications for Data Centers and Substations Attachments | Public Comments"
   - "Resolution to Pause Board of Supervisors Consideration of Legislative Applications for Data Centers and Substations_new.pdf 2."
   - "To provide a Resolution for the Board of Supervisors to pause Board consideration of legislative applications for data centers and substations for a period not to exceed 12 months from the date on which the application was first submitted to the Planning Commission."
   - "The purpose of such pause will be for the Board to apply Phase 2 of the Data Centers Standards and Locations ZOAM and CPAM to the application."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-20, document: Board of Supervisors Business Meeting Copy Teste(s)-10-20-26- Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2603
   - Also mentions: comprehensive plan amendment, rezon
   - "Allowable conference costs paid by the non-Federal entity as a sponsor or host of the conference may include rental of facilities, speakers' fees, costs of meals and refreshments, local transportation, and other items incidental to such conferences unless further restricted by the terms and conditio"
@@ -10575,7 +11031,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "The views expressed in written materials or by conference speakers and moderators do not necessarily reflect the official policies of the U.S."
   - "Chair Randall moved that the Board of Supervisors direct the County Administrator to expeditiously process a rezoning application to include residential development and no data centers which would include a dedication of the 25 acres as a proffered contribution."
   - "Supervisor TeKrony moved that the Board of Supervisors direct staff to amend Section 4.07.09 Electrical Substations of the proposed draft amendment of the Zoning Ordinance within the Data Center Standards and Locations Phase 2 Zoning Ordinance Amendment (ZOAM-2025-0002) to require that Gas-Insulated"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-20, minutes: Board of Supervisors Business Meeting Action Report 10-20-26 Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2151
   - Also mentions: comprehensive plan amendment, rezon
   - "Requests for Additions/Deletions to the Agenda Chair Randall announced that the following item had been deferred to a future business meeting: • Item 14p, Resolution to Pause Board of Supervisors Consideration of Legislative Applications for Data Centers and Substations was deferred to the November "
@@ -10583,11 +11039,11 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "The motion passed 9- 0.) Supervisor TeKrony moved that the Board of Supervisors direct staff to amend Section 4.07.09 Electrical Substations of the proposed draft amendment of the Zoning Ordinance within the Data Center Standards and Locations Phase 2 Zoning Ordinance Amendment (ZOAM-2025-0002) to r"
   - "Supervisor TeKrony further moved that the Board of Supervisors direct staff to include policy within the General Plan expressing the County has a strong preference for substations to be co-located on data center sites for direct connection to the power grid as part of the Data Center Standards and L"
   - "The proposed utility substation use and expanded data center use would require additional proffers to mitigate its impacts, but the existing use is consistent with the surrounding development, on a scale more compatible with the location, and does not require additional proffers to mitigate its impa"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-14, agenda: Board of Supervisors Public Hearing Agenda (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1696
   - Also mentions: rezon, zoning map amendment
   - "To consider a Zoning Map Amendment (ZMAP), two Special Exceptions (SPEXs), and three Minor SPEXs to rezone approximately 325.15 acres from the Transitional Residential – 10 (TR-10) Zoning District to the Industrial Park (IP) Zoning District to permit up to 3.25 million square feet (SF) of data cente"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-14, agenda: Board of Supervisors Public Hearing Agenda Full Package (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1699
   - Also mentions: rezon, zoning map amendment
   - "To consider a Zoning Map Amendment (ZMAP), two Special Exceptions (SPEXs), and three Minor SPEXs to rezone approximately 325.15 acres from the Transitional Residential – 10 (TR-10) Zoning District to the Industrial Park (IP) Zoning District to permit up to 3.25 million square feet (SF) of data cente"
@@ -10595,29 +11051,29 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "There were no public speakers."
   - "The Property is adjacent to a data center to the west and autooriented commercial uses to the north, east, and south."
   - "Adjacent uses include a data center to the west; commercial uses to the north (car dealerships), retail and commercial/industrial uses to the east, a convenience store with a gas station to the southeast, and vacant land to the southwest."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-14, agenda: Board of Supervisors Public Hearing Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=7960f118-c668-45ef-a975-2362de95de1c&Agenda=Agenda&lang=English
   - Also mentions: rezon, zoning map amendment
   - "To consider a Zoning Map Amendment (ZMAP), two Special Exceptions (SPEXs), and three Minor SPEXs to rezone approximately 325.15 acres from the Transitional Residential – 10 (TR-10) Zoning District to the Industrial Park (IP) Zoning District to permit up to 3.25 million square feet (SF) of data cente"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-06, agenda: Board of Supervisors Business Meeting Agenda (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1718
   - "Information Items 10.a Response to Board Member Initiative- Amendment to the 2025 Data Center Grandfathering Resolution Election District(s):"
   - "Amendment to Resolution of the Board of Supervisors of Loudoun County, Virginia, Adopting Grandfathering Rules for ZOAM-2024-0001 Data Center Standards and Locations Phase I (Resolution) presented at the September 1, 2026, Board of Supervisors (Board) Business Meeting."
   - "Microgrid White Paper Election District(s):"
   - "To present the findings of a white paper summarizing the function and land use considerations of microgrids to the Board of Supervisors (Board)."
   - "The presentation covers an overview of microgrids, with particular emphasis on their application for data centers in Loudoun County, including considerations related to location and siting, screening and design techniques, safety, and environmental impacts. 10.c Response to Board Member Initiative:"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-06, agenda: Board of Supervisors Business Meeting Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=3a6eea40-36a8-49b2-9488-cedd456be4d9&Agenda=Agenda&lang=English
   - "Information Items Public Comments: 10.a Response to Board Member Initiative- Amendment to the 2025 Data Center Grandfathering Resolution Attachments | Public Comments 1."
   - "Response to Board Member Initiative - Amendment to the 2025 Data Center Grandfathering Resolution.pdf 2."
   - "Amendment to Resolution of the Board of Supervisors of Loudoun County, Virginia, Adopting Grandfathering Rules for ZOAM-2024-0001 Data Center Standards and Locations Phase I (Resolution) presented at the September 1, 2026, Board of Supervisors (Board) Business Meeting."
   - "Microgrid White Paper Attachments | Public Comments 1."
   - "Response to Board Member Initiative-Microgrid White Paper.pdf 2."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-06, document: Board of Supervisors Business Meeting Copy Teste(s)-10-06-26- Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2602
   - "Response to Board Member Initiative – Amendment to the 2025 Data Center Grandfathering Resolution (Agenda #10a) 12."
   - "A Copy Teste: __________________________________ Deputy Clerk to the Loudoun County Board of Supervisors Item 10a, Response to Board Member Initiative - Amendment to the 2025 Data Center Grandfathering Resolution Loudoun County, Virginia www.loudoun.gov Office of the County Administrator 1 Harrison "
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-10-06, minutes: Board of Supervisors Business Meeting Action Report 10-06-26 Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1915
   - Also mentions: site plan
   - "Information Items 10.a Response to Board Member Initiative- Amendment to the 2025 Data Center Grandfathering Resolution Election District(s):"
@@ -10625,7 +11081,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Supervisor Glass requested that staff review STPL-2023-0007, Telos Data Center and determine if it should be included in the list provided in Attachment 2."
   - "Microgrid White Paper Election District(s):"
   - "Abdul Jaffari & Daniel Galindo, Planning and Zoning Adbul Jaffari and Daniel Galindo, with Department of Planning and Zoning (DPZ), provided the Board with an overview of microgrids, with particular emphasis on their application for data centers in Loudoun County, including considerations related to"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-15, agenda: Board of Supervisors Business Meeting Agenda (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1544
   - Also mentions: moratorium
   - "To consider a Special Exception (SPEX) to permit a 130,000-square-foot (SF) government building with office space and warehouse facilities. 14.l Response to Board Motion to Cease Processing Data Center Applications Election District(s):"
@@ -10633,7 +11089,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "The order of and the number of speakers will be determined on first call in/register, first speak basis."
   - "Speakers will be given up to two (2) minutes each to speak."
   - "Modifications to speaker order and public input time may be made at the discretion of the Chair. 13 of 13"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-15, agenda: Board of Supervisors Business Meeting Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=79595442-81c5-4c63-add5-9a91a8d6300b&Agenda=Agenda&lang=English
   - Also mentions: moratorium
   - "To consider a Special Exception (SPEX) to permit a 130,000-square-foot (SF) government building with office space and warehouse facilities. 14.l Response to Board Motion to Cease Processing Data Center Applications Attachments | Public Comments 1."
@@ -10641,27 +11097,27 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "To provide the Board of Supervisors with the County Attorney‘s response to the proposed moratorium on data center applications. 14.m Board Member Initiative:"
   - "The order of and the number of speakers will be determined on first call in/register, first speak basis."
   - "Speakers will be given up to two (2) minutes each to speak."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-15, document: Board of Supervisors Business Meeting Copy Teste(s)-09-15-26- Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1846
   - "Response to Board Motion to Cease Processing Data Center Applications (Agenda Item #14l) 35."
   - "Data Center; and 2."
   - "Response to Board Motion to Cease Processing Data Center Applications Supervisor Briskman moved that the Board of Supervisors waive attorney-client privilege for the confidential legal memorandum prepared by the County Attorney concerning Item 14l, Response to Board Motion to Cease Processing Data C"
   - "Supervisor Briskman moved that the Board of Supervisors direct staff to prepare a resolution to pause consideration of legislative applications for data centers and substations while the Board is considering the Phase 2 Data Centers Standards and Locations ZOAM and CPAM."
   - "Vice Chair Turner moved a Substitute Motion that the Board of Supervisors direct staff to prepare a resolution to pause Board of Supervisors consideration of legislative applications for data centers and substations for a period not to exceed 12 months from the date on which the application was firs"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-15, minutes: Board of Supervisors Business Meeting Action Report-REVISED-09-15-26 Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1693
   - "Tess Lynch & Daniel Galindo, Planning and Zoning This item was deferred to the October 6, 2026, Board of Supervisors Business Meeting. 14.l Response to Board Motion to Cease Processing Data Center Applications Election District(s):"
   - "Dan Galindo, Planning and Zoning Supervisor Briskman moved that the Board of Supervisors waive attorney- client privilege for the confidential legal memorandum prepared by the County Attorney concerning Item 14l, Response to Board Motion to Cease Processing Data Center Applications on the September "
   - "The motion passed 9-0.) Supervisor Briskman moved that the Board of Supervisors direct staff to prepare a resolution to pause consideration of legislative applications for data centers and substations while the Board is considering the Phase 2 Data Centers Standards and Locations ZOAM and CPAM."
   - "(Seconded by Supervisor TeKrony.) Vice Chair Turner moved a Substitute Motion that the Board of Supervisors direct staff to prepare a resolution to pause Board of Supervisors consideration of legislative applications for data centers and substations for a period not to exceed 12 months from the date"
   - "The purpose of such pause will be for the Board of Supervisors to apply Phase 2 of the Data Centers Standards and Locations ZOAM and CPAM to the application."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-01, agenda: Board of Supervisors Business Meeting Agenda (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=695
   - "Amendment to the 2025 Data Center Grandfathering Resolution Election District(s):"
   - "The order of and the number of 6 of 7 Board of Supervisors Business Meeting Tuesday, September 01, 2026 speakers will be determined on first call in/register, first speak basis."
   - "Speakers will be given up to two (2) minutes each to speak."
   - "Modifications to speaker order and public input time may be made at the discretion of the Chair. 7 of 7"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-01, agenda: Board of Supervisors Business Meeting Agenda Full Package (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=701
   - Also mentions: conditional use, moratorium, rezon, site plan, special use
   - "Amendment to the 2025 Data Center Page 336 Grandfathering Resolution Election District(s):"
@@ -10669,14 +11125,14 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Speakers will be given up to two (2) minutes each to speak."
   - "Modifications to speaker order and public input time may be made at the discretion of the Chair. 7 of 338 Board of Supervisors Business Meeting Tuesday, September 01, 2026 Item 7.a Board of Supervisors Business Meeting Board Member Initiative September 1, 2026 Subject:"
   - "She is now a vocal advocate for the voiceless and marginalized and is a public speaker on the issues in the cross section of theology and mental health/illness."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-01, agenda: Board of Supervisors Business Meeting Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=929244b6-a7bd-4399-b2dc-47491ce17657&Agenda=Agenda&lang=English
   - "Amendment to the 2025 Data Center Grandfathering Resolution Attachments | Public Comments 1."
   - "Board Member Initiative-Amendment to the 2025 Data Center Grandfathering Resolution.pdf Election District(s):"
   - "The order of and the number of speakers will be determined on first call in/register, first speak basis."
   - "Speakers will be given up to two (2) minutes each to speak."
   - "Modifications to speaker order and public input time may be made at the discretion of the Chair."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-01, agenda: Board of Supervisors Business Meeting Revised Agenda Full Package (PDF), https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=860
   - Also mentions: conditional use, moratorium, rezon, site plan, special use
   - "Amendment to the 2025 Data Center Page 340 Grandfathering Resolution Election District(s):"
@@ -10684,27 +11140,27 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Speakers will be given up to two (2) minutes each to speak."
   - "Modifications to speaker order and public input time may be made at the discretion of the Chair. 7 of 342 Board of Supervisors Business Meeting Tuesday, September 01, 2026 Item 7.a Board of Supervisors Business Meeting Board Member Initiative September 1, 2026 Subject:"
   - "She is now a vocal advocate for the voiceless and marginalized and is a public speaker on the issues in the cross section of theology and mental health/illness."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-01, agenda: Board of Supervisors Business Meeting Revised Agenda Full Package (HTML), https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=929244b6-a7bd-4399-b2dc-47491ce17657&Agenda=Merged&lang=English
   - "Amendment to the 2025 Data Center Grandfathering Resolution Attachments | Public Comments 1."
   - "Board Member Initiative-Amendment to the 2025 Data Center Grandfathering Resolution.pdf Election District(s):"
   - "The order of and the number of speakers will be determined on first call in/register, first speak basis."
   - "Speakers will be given up to two (2) minutes each to speak."
   - "Modifications to speaker order and public input time may be made at the discretion of the Chair."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-01, minutes: Board of Supervisors Business Meeting Action Report-09-01-26 Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1681
   - "Amendment to the 2025 Data Center Grandfathering Resolution Election District(s):"
   - "Valerie Suzdak, Supervisor TeKrony’s Office Supervisor TeKrony moved that the Board of Supervisors direct staff to prepare an item and accompanying resolution for the October 6, 2026, Board of Supervisors Business Meeting that amends the Resolution of the Board of Supervisors of Loudoun County, Virg"
   - "There was no objection to the motion.) Chair Randall moved a Substitute Motion that the Board of Supervisors direct the County Attorney to prepare a memorandum for the October 6, 2026, Board of Supervisors Business Meeting that provides a legal opinion on amendments to the Resolution of the Board of"
   - "(Seconded by Vice Chair Turner.) Chair Randall did not accept Supervisor Briskman’s Friendly Amendment to direct staff to come back with an accompanying resolution that amends the Resolution of the Board of Supervisors of Loudoun County, Virginia, Adopting Grandfathering Rules for ZOAM-2024-0001, Da"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County (since July 2026), 2026-09-01, document: Board of Supervisors Business Meeting Copy Teste(s)-09-01-26 Business Meeting, https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=1682
   - "Amendment to the 2025 Data Center Grandfathering Resolution (Agenda #14h) 6."
   - "Amendment to the 2025 Data Center Grandfathering Resolution Supervisor TeKrony moved that the Board of Supervisors direct staff to prepare an item and accompanying resolution for the October 6, 2026, Board of Supervisors Business Meeting that amends the Resolution of the Board of Supervisors of Loud"
   - "Chair Randall moved a Substitute Motion that the Board of Supervisors direct the County Attorney to prepare a memorandum for the October 6, 2026, Board of Supervisors Business Meeting that provides a legal opinion on amendments to the Resolution of the Board of Supervisors of Loudoun County, Virgini"
   - "Amendment to the 2025 Data Center Grandfathering Resolution Item 14h, Board Member Initiative:"
   - "Amendment to the 2025 Data Center Grandfathering Resolution - Copy Teste Board of Supervisors Business Meeting September 1, 2026 Page 2 Chair Randall did not accept Supervisor Briskman’s Friendly Amendment to direct staff to come back with an accompanying resolution that amends the Resolution of the"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Accomack County, 2026-11-18, packet: Board of Supervisors Regular Meeting 5:30 p.m. 7B Solar Amendment for PC 2026-10-14.pdf (570 KB), https://go.boarddocs.com/va/coa/Board.nsf/pfiles/DZSL3F5493E9/$file/7B%20Solar%20Amendment%20for%20PC%202026-10-14.pdf
   - Agenda item: 5.1 Receive the Planning Commission's Recommendation on Amendments to Chapter 106 Zoning to Comply with New State Laws Requiring Localities Accommodate Certain Solar Uses and Schedule Related Public H
   - "Power plant means a complex of structures, machinery, and associated electrical generating equipment powered by energy sources such as, but not limited to, coal, oil, diesel, gas, wind, or nuclear energy."
@@ -13184,7 +13640,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "Such facility may also include air handlers, power generators, water cooling and storage facilities, utility substations, security booths, and other associated utility infrastructure, security infrastructure, accessory structures, storage areas and ancillary uses that support development of and oper"
   - GEM plants in the same county: Pittsylvania power station
 - Pittsylvania County (board notices), 2025-09-16, packet: 09-16-2025 Public Hearing Notice - Comprehensive Plan Citizen Input - with attachments PDF, https://www.pittsylvaniacountyva.gov/DocumentCenter/View/1712/09-16-2025-Public-Hearing-Notice---Comprehensive-Plan-Citizen-Input---with-attachments
-  - "Community Engagement. 22902 dhyer@line-grade.com Prince William County (VA) Data Center Zoning Ordinance Updates – Zoning Ordinance Updates, Design and Construction Standards Updates, Advisory Committee Facilitation, 434-962-2430 Community Engagement, Zoning graphics development, Presentations to lo"
+  - "Community Engagement. 22902 [email removed] Prince William County (VA) Data Center Zoning Ordinance Updates – Zoning Ordinance Updates, Design and Construction Standards Updates, Advisory Committee Facilitation, 434-962-2430 Community Engagement, Zoning graphics development, Presentations to lo"
   - "Like Pittsylvania County, Mecklenburg County is seeing increased interest in data center development and part of RURAL AREA AND ENVIRONMENTAL PROTECTION. the planning process was focused on setting the County Rapid industrial growth related to data center prolifup to make intentional and strategic d"
   - "Data center Plan is clear, concise, easy to follow, and concludes with mega-facilities are not only large industrial buildings, a set of implementation actions that are attainable, time but they are served by substantial utility infrastructure bound and organized by five vision themes."
   - GEM plants in the same county: Pittsylvania power station
@@ -13217,6 +13673,1072 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - "SIMPSON ENERGY CENTER, LLC By:"
   - "Page 13 of 14 EXHIBIT B - Schedule of Payments Annual payments are shown in a per MW and assumed 60MW interconnection."
   - GEM plants in the same county: Pittsylvania power station
+- Chesterfield County land use (Accela), date not shown, portal record: Date Record Number Record Type Project Name Status Action, https://aca-prod.accela.com/CHESTERFIELD/Cap/CapHome.aspx?module=Planning
+  - Agenda item: search: Chesterfield Energy Reliability Center
+  - "Date Record Number Record Type Project Name Status Action"
+- Chesterfield County land use (Accela), date not shown, portal record: Accela Citizen Access Accela Citizen Access Login | Register for an Account | Announcements ( ) | Mark as Read more more, https://aca-prod.accela.com/CHESTERFIELD/Cap/CapHome.aspx?module=Planning
+  - Agenda item: search: Cumberland Energy Center
+  - "Accela Citizen Access Accela Citizen Access Login | Register for an Account | Announcements ( ) | Mark as Read more more Message Bar Sorry, your browser does not support iframes; try a browser that supports W3 standards. Create a New Collection * Name: Description: spell check Add Cancel Search for "
+- Greensville County, 2026-11-02, agenda: November 2, 2026, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Agenda%20-%2011022026.pdf?t=202610291556560
+  - "The protocol is as follows: 1, Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. ， 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public 3 hearing. | 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, 1.6., | the three-minute opportunity to speak cannot be transferred from one speaker to | another. | 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-10-05, agenda: October 5, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Agenda/Board%20of%20Supervisors%20Agenda%20-%2010052026.pdf?t=202610060835490
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-09-09, agenda: September 9, 2026, https://www.greensvillecountyva.gov/Planning%20Commission%20Agenda%20-%2009092026.pdf?t=202609011403260
+  - "Pope stated that the primary objective of this map amendment is to position the large-scale property for ; future high-tech, industrial, or infrastructure development—specifically data center projects—by modifying the : underlying development frameworks via overlay controls."
+  - "He stated that data centers were a good marketing point for the County and a revenue source for his family."
+  - "He stated that he has not been contacted by a data center."
+  - "He also stated that if this request is recommended and approved, his family may be interested in using their property for a data center."
+  - "She stated that she is concerned with the wells in the Skippers area and how data centers would affect water usage and making families wells run dry."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-09-08, agenda: September 8, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Agenda/Board%20of%20Supervisors%20Agenda%20-%2009082026.pdf?t=202609280927120
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-08-11, minutes: August 11, 2026, https://www.greensvillecountyva.gov/Planning%20Commission%20Minutes%20-%2008112026.pdf?t=202609210825410
+  - "Pope stated that the primary objective of this map amendment is to position the large-scale property for future high-tech, industrial, or infrastructure development—specifically data center projects—by modifying the underlying development frameworks via overlay controls. | Mr."
+  - "He stated that data centers were a good marketing point for the County and a revenue source for his family."
+  - "He stated that he has not been contacted by a data center."
+  - "He also stated that if this request is recommended and approved, his family may be interested in using their property for a data center."
+  - "Adria Rice addressed the Commission, She stated that she is concerned with the wells in the Skippers area and how data centers would affect water usage and making families wells run dry."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-08-03, agenda: August 3, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Agenda/Board%20of%20Supervisors%20Agenda%20-%2008032026.pdf?t=202609280943000
+  - "PUBLIC HEARING Public Hearing Ad — See Attachment - D 用 Public Hearing Notice of Intent to Propose Ordinance for Adoption — Taxation of Computer Equipment and Peripherals used in a Data Center — See Attachment — E RETURN TO REGULAR SESSION ACTION RESULTING FROM PUBLIC HEARING Resolution 27-8, Adopti"
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-07-14, agenda: July 14, 2026, https://www.greensvillecountyva.gov/PC%20Agenda%207-14-2026.pdf?t=202607201109550
+  - "Shuford stated that they allotted 18 acres for a 50 MW system including a substation and switchyard."
+  - "He asked how the BESS on solar sites was related to proposed data centers in the County."
+  - "He stated that most of the calls he has received have been from proposed data centers."
+  - "Pope stated that June 8, 2026, it was brought to his attention that PJM Proposal 275, a Dominion-submitted 3,000 MW HVDC transmission project selected by PJM to move massive amounts of power from southside Virginia (Greensville and Brunswick counties) to northern Virginia (Loudon Co.) to serve explo"
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-07-06, agenda: July 6, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Agenda/Board%20of%20Supervisors%20Agenda%20-%2007062026.pdf?t=202609280945190
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-06-24, agenda: June 24, 2026, Special Meeting, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Special%20Meeting%20Agenda%20-%2006242026.pdf?t=202607201041360
+  - "The record shall include (i) the reason for any adverse decision, (ii) any finding | of nonconformity with the local comprehensive plan, and (iii) the date of the last revision to the | comprehensive plan, | e That the provisions of this bill are effective on any ground-mounted solar facility with a"
+  - "Unless a local ordinance provides otherwise, ㅣ a ground-mounted solar energy generation facility to be located on property zoned residential shall be ' permitted, provided that such installation is (a) in compliance with any height and setback requirements in the zoning district where such property "
+  - "Uniess 6 feeat erdinanee prevides othesvise; ' @ A ground-mounted solar energy generation facility to be located on properly zoned commercial, industrial, | or institutional shall be permitted, provided that such installation is (a) in compliance with any height and | setback requirements in the zon"
+  - "(iii) for projects not greater than 25 megawatts, 50 feet from the edge, and for projects i greater than 25 megawatts, 100 feet from the edge, of tidal wetlands or nontidal wetlands, as defined in : 9VAC25-830, or from the top of bank of perennial streams, as defined in § 62.1-44.122;"
+  - "That the provisions of this act shall apply to any ground-mounted solar facility with a generating | capacity of one megawatt or more for which an application for local approval is filed on or after July 1, ; 2026, and any such project shall not be governed by any local ordinances inconsistent with "
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-06-09, minutes: June 9, 2026, https://www.greensvillecountyva.gov/Planning%20Minutes%2006092026.pdf?t=202607201111360
+  - "Shuford stated that they allotted 18 acres for a 50 MW system including a substation and switchyard."
+  - "He asked how the BESS on solar sites was related to proposed data centers in the County."
+  - "He stated that most of the calls he has received have been from proposed data centers."
+  - "Pope stated that June 8, 2026, it was brought to his attention that PJM Proposal 275, a Dominion-submitted 3,000 MW HVDC transmission project selected by PJM to move massive amounts of power from southside Virginia (Greensville and Brunswick counties) to northern Virginia (Loudon Co.) to serve explo"
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-06-01, minutes: June 1, 2026, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2006012026.pdf?t=202610210841510
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-05-21, minutes: May 21, 2026, Budget Meeting, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2005212026.pdf?t=202610210841190
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-05-04, minutes: May 4, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2005042026.pdf?t=202610210836480
+  - "During Citizens Comments, supervisors do not engage in dialogue with speakers and do not respond to questions from speakers."
+  - "There is a 3-minute time limit for each speaker, and the timeline will be strictly enforced."
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-04-07, agenda: April 7, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Agenda/Board%20of%20Supervisors%20Agenda%20-%2004072026.pdf?t=202609280944190
+  - "Resolution 26-50, Opposing Utility-Scale Battery Energy Storage Systems (Bess) (House Bill 891/Senate Bill 443) — See Attachment -下 C， Resolution 26-51, Opposing Ground-Mounted Solar Energy Generation Facility (House Bill 71 1/Senate Bill 347) - See Attachment - G 2."
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-04-07, minutes: April 7, 2026, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2004072026.pdf?t=202610210821260
+  - "During Citizens Comments, supervisors do not engage in dialogue with speakers and do not respond to questions from speakers."
+  - "There is a 3-minute time limit for each speaker, and the timeline will be strictly enforced."
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-03-02, agenda: March 2, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Agenda/Board%20of%20Supervisors%20Agenda%20-%2003022026.pdf?t=202609280943380
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "The time limit will be strictly enforced. 2, Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-03-02, minutes: March 2, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2003022026.pdf?t=202609281025430
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-02-03, minutes: February 3, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2002032026.pdf?t=202609281024390
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-01-13, document: January 13, 2026, https://www.greensvillecountyva.gov/Planning%20Commission%20-%20Tuesday,%20January%2013,%202026.pdf?t=202512171537560
+  - Also mentions: special use
+  - "She stated the applicant was requesting a special use permit to construct up to twelve (12) data center buildings, associated electric and supporting structures in the Technology Overlay District on two (2) parcels totaling 466 acres of which 186.1 acres would be used for the data center."
+  - "All TIA required road improvements shall be completed in phases as specified by the TIA to serve data center campus development and as determined | by VDOT and the County."
+  - "The Applicant will secure the necessary permits for wetland impacts. 9, The Applicant shall confirm the plan for cooling the data center facilities at the i time of building permit submission."
+  - "Gillis stated that the project site will include data center buildings, substations, access roads, stormwater management facilities and other related utilities as accessory permitted uses."
+  - "Gillis stated that the economic benefits of this data center to Greensville County would bring millions of dollars in construction spending, supporting local trades and contractors. | It will provide approximately 50 permanent skilled jobs per building."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-01-05, agenda: January 5, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Agenda/Board%20of%20Supervisors%20Agenda%20-%2001052026.pdf?t=202609280920410
+  - Also mentions: special use, sup
+  - "The protocol is as follows: 1, Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4 ' 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2026-01-05, minutes: January 5, 2026, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-12-01, agenda: December 1, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2012012025.pdf?t=202609281019200
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5, Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot"
+  - "Speakers should face the Board of Supervisors and address their comments to the Board of Supervisors, and not to others who are present at the meeting."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-12-01, minutes: December 1, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590
+  - Also mentions: special use, sup
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-11-12, agenda: November 12, 2025, https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250
+  - Also mentions: special use, sup
+  - "Pope stated that by including the subject parcel in the Technology Overlay District, it : would enhance the applicants Special Use Permit application for the construction of a data center | project, therefore, staff recommends approval of the applicant’s request."
+  - "He stated that, after updated site assessments, it was realized that this property should also be included in the TOD in order to make the data center project boundaries more cohesive and prevent the data center project from being closer to the residents on Allen Road. | ."
+  - "Jamie Craig he realized that including Parcel 11-24B into the TOD would prevent the data center project from pushing any i closer to the residents on Allen Road."
+  - "Commissioner Thompson stated that he felt the applicant had shown their due diligence in trying to keep the data center project from encroaching on adjacent properties. | In Re:"
+  - "She stated the applicant was requesting a special use permit to construct up to eight (8) data center buildings, associated electric and supporting structures in the Technology Overlay District on nine (9) parcels totaling 495.76 acres of which 186.1 acres would be used for the data center."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-11-12, document: November 12, 2025, https://www.greensvillecountyva.gov/Planning%20Commission%20-%20Wednesday,%20November%2012,%202025.pdf?t=202601201412570
+  - Also mentions: special use
+  - "She stated the applicant was requesting a special use permit to construct up to twelve (12) data center buildings, associated electric and supporting structures in the Technology Overlay District on two (2) parcels totaling 466 acres of which 186.1 acres would be used for the data center. | Ms."
+  - "All TIA required road improvements shall be completed in phases as i specified by the TIA to serve data center campus development and as determined | by VDOT and the County."
+  - "The Applicant shall confirm the plan for cooling the data center facilities at the : time of building permit submission."
+  - "Gillis stated that the project site will include data center buildings, substations, access roads, stormwater management facilities and other related utilities as accessory permitted uses."
+  - "Gillis stated that the economic benefits of this data center to Greensville County | would bring millions of dollars in construction spending, supporting local trades and contractors. | It will provide approximately 50 permanent skilled jobs per building."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-11-03, agenda: November 3, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2011032025.pdf?t=202609281019560
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-10-14, agenda: October 14, 2025, https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2010142025.pdf?t=202510140946000
+  - Also mentions: special use, sup
+  - "The Future Land Use designation is Rural Area; however, the TOD was applied to the adjacent properties specifically to accommodate large-scale technology and data center projects consistent with County economic development goals."
+  - "In preparation for potential data center development in Greensville County it is important to adopt regulations that will mitigate any possible nuisances to surrounding properties."
+  - "Once construction is complete, data centers do not produce a large volume of traffic."
+  - "By including the subject parcel in the Technology Overlay District, it would enhance the applicants Special Use Permit application for the construction of a data center project, therefore, staff recommends approval of the applicant’s request."
+  - "Box 186 > < 入 | | Emporia, VA 23847 3% 7 ny || 11-24B 4 ‘ st F | | Parcel RECNO (Ex. 5275, 7 ell at, < (3 GPIN (Ex. 7462-54-56821) oo 제우 , 나오시 [5 eee Physical Address (Ex. 4583 上 : 7 25 ee . 1 「 4 > : x a pe Submit Reset 四 | é / 9s | | HelpforSearch Advanced Query, | é =| | 4 ~ i a 人 ~ 고 0022 ; 내 dg"
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-10-14, minutes: October 14, 2025, https://www.greensvillecountyva.gov/Planning%20Minutes%2010-14-2025.pdf?t=202601201412050
+  - Also mentions: special use
+  - "Pope stated that by including the subject parcel in the Technology Overlay District, it would enhance the applicants Special Use Permit application for the construction of a data center project, therefore, staff recommends approval of the applicant’s request."
+  - "He stated that, after updated site assessments, it was realized that this property should also be included in the TOD in order to make the data center project boundaries more cohesive and prevent the data center project from being closer to the residents on Allen Road."
+  - "Jamie Craig he realized that including Parcel 11-24B into the TOD would prevent the data center project from pushing any closer to the residents on Allen Road."
+  - "Commissioner Thompson stated that he felt the applicant had shown their due diligence in trying to keep the data center project from encroaching on adjacent properties."
+  - "She stated the applicant was requesting a special use permit to construct up to eight (8) data center buildings, associated electric and supporting structures in the Technology Overlay District on nine (9) parcels totaling 495.76 acres of which 186.1 acres would be used for the data center."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-10-06, minutes: October 6, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2010062025.pdf?t=202601201416320
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-09-02, agenda: September 2, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2009022025.pdf?t=202609281005490
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 3 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, 1.6., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-09-02, minutes: September 2, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2009022025.pdf?t=202510291051050
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-08-04, agenda: August 4, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2008042025.pdf?t=202609281005180
+  - "The protocol is as follows: 1, Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4, After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, 1.6., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - "Speakers should face the Board of Supervisors and address their comments to the Board of Supervisors, and not to others who are present at the meeting."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-08-04, minutes: August 4, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2008042025.pdf?t=202510291050340
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 3 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-07-07, agenda: July 7, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2007072025.pdf?t=202609281004460
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-07-07, minutes: July 7, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2007072025.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 4 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-06-02, agenda: June 2, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2006022025.pdf?t=202609281003240
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, 1.6., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-06-02, minutes: June 2, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2006022025.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-05-05, agenda: May 5, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2005052025.pdf?t=202609281002490
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-05-05, minutes: May 5, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2005052025.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-04-08, agenda: April 8, 2025, https://www.greensvillecountyva.gov/Planning%20Commission%20Agenda%20-%2004082025.pdf?t=202510061105410
+  - Also mentions: special use, zoning map amendment
+  - "SP-11-2024 MAMaC RIFA Data Center Ms."
+  - "She stated that the applicant is seeking approval of a Special Use Permit to construct and operate a data center facility campus using 12 parcels or portions of same in a proposed area of 950 acres located in M-1 District in the Technology Overlay District situated four miles north of Emporia at the"
+  - "The Applicant shall confirm the plan for cooling the data center facilities at the time of building permit submission."
+  - "The Applicant shall have six (6) years from the date of approval of this special use permit i to establish a data center use on the Property. :"
+  - "David Green with ARUP gave a presentation for the MAMac RIFA Data Center."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-04-07, agenda: April 7, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2004072025.pdf?t=202609281002220
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 5 : 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-04-07, minutes: April 7, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2004072025.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-03-03, agenda: March 3, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2003032025.pdf?t=202510061105280
+  - "The protocol is as follows: 1, Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3, Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, 1.6., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - "Speakers should face the Board of Supervisors and address their comments to the Board of Supervisors, and not to others who are present at the meeting."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-03-03, minutes: March 3, 2025, https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%20-%2003032025.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 5 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-02-03, agenda: February 3, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2002032025.pdf?t=202510061105280
+  - Also mentions: special use
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 4 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-02-03, minutes: February 3, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Minutes/Board%20of%20Supervisors%20Minutes%20-%2002032025.pdf?t=202609281034200
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-01-07, agenda: January 7, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Agenda/Board%20of%20Supervisors%20Agenda%20-%2001072025.pdf?t=202510061105280
+  - Also mentions: special use
+  - "PUBLIC HEARING SP-11-2024 – Mid-Atlantic Advanced Manufacturing Center Regional Industrial Facilities Authority (MAMaC), Data Center See Attachment - I RETURN TO REGULAR SESSION ACTION RESULTING FROM PUBLIC HEARING Resolution 25-56, Approval of Action on Special Use Permit Application of Mid-Atlanti"
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2025-01-07, minutes: January 7, 2025, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2025/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001072025.pdf?t=202510061105290
+  - Also mentions: site plan, special use
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 4 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-12-10, agenda: December 10, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Agenda/Planning%20Commission%20Agenda%20-%2012102024.pdf?t=202510061105410
+  - Also mentions: special use
+  - "PUBLIC HEARING A， SP-11-2024 -MAMaC RIFA Data Center - See Attachment — B."
+  - "REGULAR SESSION | A， SP-11-2024 - MAMaC RIFA Data Center | B."
+  - "Walter Robinson, Chairman = = _— | ATTACHMENT B MID-ATLANTIC ADVANCED MANUFACTURING CENTER REGIONAL INDUSTRIAL FACILITIES AUTHORITY DATA CENTER a ee ) b 3 CONTENTS {."
+  - "Current Zoning/Proffers Existing Use Proposed Use 1, See attachment. / 0” / 2. / / YOQU MUST ATTACH A SURVEY PLAT OF PROPERTY WHICH INCLUDES A SCHEMATIC DRAWING OF THE PROPOSAL SHOWING BUILDING HEIGHT AND PLACEMENT, PARKING AREA(S), STORAGE AREA(S), UTILITIES, ETC. | Detail Description of Request (A"
+  - "Please see the attachment Narrative, I 90222 2 ~ COMPREHENSIVE PLAN (Compatibility), Pease see the attachment Narrative. _ eee Narrative MAMacC Data Center Application for Special Use Permit for Proposed Data Center Reference: 303405-00 | November 4, 2024 This report takes into account the particula"
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-12-10, minutes: December 10, 2024, https://www.greensvillecountyva.gov/Planning%20Commission%20Minutes%2012102024.pdf?t=202510061105410
+  - Also mentions: special use
+  - "SP-11-2024 MAMaC RIFA Data Center Ms."
+  - "She stated that the applicant is seeking approval of a Special Use Permit to construct and operate a data center facility campus using 12 parcels or portions of same in a proposed area of 950 acres located in M-1 District in the Technology Overlay District situated four miles north of Emporia at the"
+  - "The Applicant shall confirm the plan for cooling the data center facilities at the time of building permit submission."
+  - "The Applicant shall have six (6) years from the date of approval of this special use permit to establish a data center use on the Property."
+  - "David Green with ARUP gave a presentation for the MAMac RIFA Data Center."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-12-02, agenda: December 2, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%20-%2012022024%20(REVISED).pdf?t=202510061105290
+  - "The protocol is as follows: 1, Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 5 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-12-02, minutes: December 2, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Minutes%20-%2012022024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-11-04, agenda: November 4, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%20-%2011042024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-11-04, minutes: November 4, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Minutes%20-%2011042024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-10-07, packet: October 7, 2024, Attachment 1, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%20-%2010072024%20(1).pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Hach speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4, After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 4 6."
+  - "Speakers should face the Board of Supervisors and address their comments to the Board of Supervisors, and not to others who are present at the meeting."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-10-07, minutes: October 7, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Minutes%20-%2010072024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-09-03, agenda: September 3, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%20-%2009032024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-09-03, minutes: September 3, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Minutes%20-%2009032024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 4 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-08-13, document: August 13, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Agenda/Planning%20Commission%20Meeting%20-%2008132024.pdf?t=202510061105410
+  - "As noted, the Project is intended to support a 350 MW solar facility that would include adjacent land under control by the Applicant in the northeast corner of Brunswick County. ‘ Linds stated that the Applicant proposes to preserve existing trees and vegetation on the perimeter of the site to mitig"
+  - "Evenson stated that they would use the LSO Gasifier that takes everyday waste and low-grade plastics, heats it to 1200 Celsius in the self-contained system that sends the produced gas into the filtration process that prepares the gas for power generating equipment that can produce 1.5 to 4.5 MW of c"
+  - "He also stated that Pilot Site — Phase 1 would have one gasifier generating 1.75 — 3.5 MW of continuous power."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-08-05, agenda: August 5, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%2008052024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, 1.6., the three-minute opportunity to speak cannot be transferred from one speaker to another. 2 [| | 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-08-05, document: August 5, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Meeting%20-%2008052024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-07-09, agenda: July 9, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Agenda/Planning%20Commission%20Agenda%20-%2007092024.pdf?t=202510061105410
+  - "Pope stated that now the action to renew the motion of May 14, 2024 was passed, it | was time to take a new vote. if ㅣ Chairman Robinson entertained a motion for 2232-1-2024, 上 | Commissioner Thompson made a motion that the Emporia Solar Land, LLC’s proposed | 100 megawatt, photovoltaic energy facil"
+  - "Chairman Robinson entertained a motion for 2232-2-2024, Commissioner Thompson made a motion that. the Purdy Solar’s proposed 65 megawatt, photovoltaic energy facility as described in the 2232 Review application 2232-2-2024, is not in ： substantial accord with the Greensville County Comprehensive Pla"
+  - "As noted, the Project is intended to support a 350 MW solar facility that would include adjacent land under control by the Applicant in the northeast corner of Brunswick County."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-07-01, agenda: July 1, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%20-%2007012024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 2 4 | | | 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-07-01, document: July 1, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Meeting%20-%2007012024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 2 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-06-11, agenda: June 11, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Agenda/Planning%20Commission%20Agenda%20-%2006112024.pdf?t=202510061105410
+  - Also mentions: sup
+  - "Linds Edwards stated that the applicant proposes to construct a 100 MWac photovoltaic solar energy generation facility on six parcels consisting of approximately 863 acres with 373 acres disturbed."
+  - "Linds stated that the Applicant proposes to construct a 65MWac photovoltaic solar energy generation facility on eight (8) parcels, or portions thereof, consisting of a total of | approximately 527 acres (the acreage to be covered by solar panels and associated equipment is | 311 acres based upon rec"
+  - "He stated that Virginia hosts the largest data center market in the world and is home to 35% (almost 150) of all known data centers worldwide."
+  - "Data centers prefer to locate in Virginia due to the available fiber backbone, as well as an economical cost environment due to competitive tax rates, affordable and abundant electricity, and a competitive construction market."
+  - "Pope stated that Virginia offers an exemption from retail sales and use tax for qualifying computer equipment purchased by data centers that meet statutory investment and employment requirements."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-06-11, minutes: June 11, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Minutes/Planning%20Minutes%2006112024.pdf?t=202510061105410
+  - "Commissioner Thompson made a motion that the Emporia Solar Land, LLC’s proposed 100 megawatt, photovoltaic energy facility as described in the 2232 Review application 2232-1- 2024, is not in substantial accord with the Greensville County Comprehensive Plan or parts thereof for the following reasons:"
+  - "Chairman Robinson entertained a motion for 2232-2-2024, Commissioner Thompson made a motion that the Purdy Solar’s proposed 65 megawatt, photovoltaic energy facility as described in the 2232 Review application 2232-2-2024, is not in substantial accord with the Greensville County Comprehensive Plan o"
+  - "Attachment B ea na 1 \ Greensville 2040 Solar With the electricity infrastructure installed in the county to support the new Dominion natural gas-fueled power plant, along with relatively flat terrain and an abundance of open land, Greensville County is generating significant interest from the solar"
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-06-03, packet: June 3, 2024, Attachment 2, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%20-%2006032024%20PT%202.pdf?t=202510061105290
+  - "SOLAR With the electricity infrastructure installed in the County to support the new Dominion Virginia Power natural gas-fueled power plant, along with relatively flat terrain and an abundance of open land, Greensville County is generating significant interest from the solar industry as a prime loca"
+  - "Permits have been issued for 5 solar facility sites (see Map 6.3), which are in various stages of completion in Greensville County, as follows: e Pumpkinseed Solar (formerly Meherrin Solar) - 60-megawatt photovoltaic solar energy facility. e Greensville Solar - 80-megawatt photovoltaic solar energy "
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-06-03, packet: June 3, 2024, Attachment 1, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%20-%2006032024%20PT%201.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. | 3."
+  - "Each speaker will be advised when three minutes have elapsed. | 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant | will be afforded three minutes to respond to comments made during the public hearing, | 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-06-03, minutes: June 3, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Minutes%20-%2006032024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 2 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-05-14, agenda: May 14, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Agenda/Planning%20Commission%20Agenda%205-14-2024.pdf?t=202510061105410
+  - Also mentions: special use
+  - "Walter Robinson, Chairman SP-1-2023 COUNTY LINE SOLAR 40 CONDITIONS ADDED TO APRIL 9, 2024 ATTACHMENT B MINUTES . ~ County Line Solar Staff Recommended Conditions 4/29/2024 Version | DOM Revisions Option 1 - Recommend Approval with Conditions I move to recommend to the Board of Supervisor’s that Vir"
+  - "The capacity of the Project located within Greensville County shall be limited to a maximum of 86 MW AC. 3."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-05-14, minutes: May 14, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Minutes/Planning%20Minutes%2005142024.pdf?t=202510061105410
+  - "Linds Edwards stated that the applicant proposes to construct a 100 MWac photovoltaic solar energy generation facility on six parcels consisting of approximately 863 acres with 373 acres disturbed."
+  - "Linds stated that the Applicant proposes to construct a 65MWac photovoltaic solar energy generation facility on eight (8) parcels, or portions thereof, consisting of a total of approximately 527 acres (the acreage to be covered by solar panels and associated equipment is 311 acres based upon recent "
+  - "He stated that Virginia hosts the largest data center market in the world and is home to 35% (almost 150) of all known data centers worldwide."
+  - "Data centers prefer to locate in Virginia due to the available fiber backbone, as well as an economical cost environment due to competitive tax rates, affordable and abundant electricity, and a competitive construction market."
+  - "Pope stated that Virginia offers an exemption from retail sales and use tax for qualifying computer equipment purchased by data centers that meet statutory investment and employment requirements."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-05-06, minutes: May 6, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Minutes%20-%2005062024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-04-09, minutes: April 9, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Minutes/Planning%20Minutes%2004092024.pdf?t=202510061105410
+  - "The capacity of the Project located within Greensville County shall be limited to a | maximum of 86 MW AC. 3."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-04-08, agenda: April 8, 2024 - Special Meeting, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20-%20Agenda%20Meeting%20-%2004082024.pdf?t=202510061105280
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once; i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-04-08, minutes: April 8, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Minutes%20-%2004082024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 4 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-03-04, agenda: March 4, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%2003042024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, 1.6., the three-minute opportunity to speak cannot be transferred from one speaker to another. 5 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-03-04, document: March 4, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/BOS%20Meeting%20-%2003042024.pdf?t=202510061105300
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once; i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-02-13, agenda: February 13, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Agenda/Planning%20Commission%20Agenda.pdf?t=202510061105410
+  - "She also stated that the Siting Agreement would provide a proposed financial compensation of $25,000 per MWac (up to 86 MW). i Ms."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-02-05, agenda: February 5, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/February%205%202024%20Board%20of%20Supervisors%20Agenda.pdf?t=202510061105330
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed, 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once; i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-02-05, minutes: February 5, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/Board%20of%20Supervisors%20Minutes%20-%2002052024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once, i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 5 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-01-09, agenda: January 9, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Planning%20Commission/2024/Agenda/GC%20Planning%20Commission%20Agenda%20-%2001092024.pdf?t=202510061105340
+  - Also mentions: special use
+  - "She also stated that the Siting Agreement would provide a proposed financial compensation of $25,000 per MWac (up to 86 MW)."
+  - "County Line Solar Staff Recommended Conditions | 1/2/24 Revised Markup of 12/7/23 Revised Markup of 9/21/23 Version Option 1 — Recommend Approval with Conditions I move to recommend to the Board of Supervisor’s that County Line Solar, LLC’s Special Use Permit for a proposed 86-megawatt solar energy "
+  - "The capacity of the Project located within Brunswick County shall be limited to a maximum of 86 MW AC. 3."
+  - "Applicant’s request for a Special Use Permit for an 86 megawatt (MW) solar energy facility in the A-1 zoning district Application Submitted:"
+  - "Solar With the electricity infrastructure installed in the county to support the new Dominion natural gasfueled power plant, along with relatively flat terrain and an abundance of open land, Greensville County is generating significant interest from the solar industry as a prime location for the con"
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-01-02, agenda: January 2, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Agenda/Board%20of%20Supervisors%20Agenda%2001022024.pdf?t=202510061105290
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once; 1.6., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Greensville County, 2024-01-02, minutes: January 2, 2024, https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2024/Minutes/BOS%20January%202%202024%20Revised%20Minutes.pdf?t=202510061105300
+  - "Each speaker will be given three minutes to address the Board of Supervisors."
+  - "Each speaker will be advised when two minutes have elapsed. 3."
+  - "Each speaker will be advised when three minutes have elapsed. 4."
+  - "After all comments have been made by speakers at the public hearing, the applicant will be afforded three minutes to respond to comments made during the public hearing. 5."
+  - "Each speaker will be permitted to address the Board of Supervisors only once; i.e., the three-minute opportunity to speak cannot be transferred from one speaker to another. 6."
+  - GEM plants in the same county: Greensville County power station
+- Town of Warrenton, 2026-11-17, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-acb850d21fc24fb8af490c8ac068c15a.pdf
+  - "ADOPTION OF MINUTES Commissioner Ebrahim moved to approve the July 21, 2026 meeting minutes with an edit to specify the public speaker’s comments contain additional detail to state exactly what each speaker was in favor of."
+  - "Chair Barbour opened the public hearing at 7:06pm Chair Barbour closed the public hearing at 7:07pm with no speakers signed up or present."
+  - "Chair Barbour closed the public hearing at 7:12pm with no speakers signed up or present."
+  - "Chair Barbour closed the public hearing at 7:17pm with no speakers signed up or present."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2026-11-10, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-422ca3b8defd4a40aadcaee6c6e4d56c.pdf
+  - "D Chief Carter noted that the Town's noise ordinance covers amplified music and loudspeakers, but general yelling is permitted as long as the actions are not disorderly or violating other laws."
+  - "Brian Snook commended the Council's original regulations on the data center but criticized their recent reversal due to political pressure."
+  - "There being no speakers, Mayor Nevill closed the public hearing at 7:58 PM."
+  - "Town Attorney Chap Petersen provided an update regarding Amazon's request for a determination of vested rights associated with its data center use classification, pursuant to 243 26 Item a."
+  - "He emphasized the significance of the case to land use law, local authority, and data center development. ft Mr."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2026-09-24, packet: Architectural Review Board Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-d95cd7bf75fe4d0587b346f32e9d9023.pdf
+  - "Burgess informed the Board that 33 Culpeper Street has addressed the enforcement issues for inappropriately installed signage. 159 High Street – Work Session for minimal façade alterations to make it more visually interesting while maintaining its Minimal Traditional architectural style. 25 North Si"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2026-08-18, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-2867e7419c154f4baec27a819830f359.pdf
+  - "DeHaven stated there are no speakers signed up at this time."
+  - "No outdoor speakers or amplified sound systems are proposed, and no adverse impact on adjacent tenants or nearby properties is anticipated."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2026-07-21, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-e569ea84751c4c8db428f602831bfb93.pdf
+  - "ADOPTION OF MINUTES Commissioner Ebrahim moved to approve the May 19, 2026 meeting minutes with an edit to specify the public speaker comments contain additional detail to state exactly what each speaker was in favor of."
+  - "No outdoor speakers or amplified sound systems are proposed, and no adverse impact on adjacent tenants or nearby properties is anticipated."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2026-06-09, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-c474d36552de4a85bf67c1550b938d7a.pdf
+  - "PC held a work session on April 22, 2025 on ZOTA-25-1 D – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District. 3."
+  - "Denise Harris, Planning Manager, reported that the Planning Commission held a work session on April 22, 2025, regarding the zoning text amendment to remove data centers as a permissible use in the Industrial District."
+  - "With no citizens signed up to speak, the public hearing was promptly closed The public hearing was opened at 6:58 PM and, with no speakers coming forward, was closed at 6:58 PM."
+  - "The public hearing was opened at 7:01 PM and, with no speakers coming forward, was closed at 7:01 PM."
+  - "They shall refrain from interrupting other speakers; making personal comments not germane to the business of the body; or otherwise interfering with the orderly conduct of meetings. 5."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2026-02-10, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-86460455bf2744bab038c3c4ab55b3a9.pdf
+  - "Issued Jan 22 to mobilize resources and expedite procurement. • Infrastructure Safeguards: • Secured rental emergency generator. • Equipped all snow fleet with ice chains. • Transferred 25 tons of salt to Fauquier County (Mutual Aid) • Snow Emergency Routes:"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2026-02-03, agenda: Board of Zoning Appeals Meeting agenda, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Agenda-f6462a15a41642e0a3568c0ad292af15.pdf
+  - Also mentions: sup
+  - "BZA-25-3- Application for an Appeal pursuant Article 11-3.12 of the Town of Warrenton 2006 Zoning Ordinance, of a Zoning Determination made by the Zoning Administrator rendered on October 24, 2025, as to any alleged vested rights obtained under SUP-22-3 and approved SDP-23-6 related to the construct"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2026-01-13, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-fcb15c6ca8b9467392249b545605af21.pdf
+  - "The monthly average rainfall was computed using daily rainfall data from the National Climate Data Center (NCDC) station for Warrenton, Virginia for the period of record from 1980-1995."
+  - "Amplified Sound Number of Speakers and their sizes:"
+  - "A map (3” x 3”) giving the general vicinity of the subject property. ✔ Where applicable, seating capacity, usable outdoor recreation area, emergency access, bicycle parking, fencing, limits of clearing, ✔ landscaping and screening, outside lighting, loud speaker, required and/or proposed improvement"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-12-09, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-fd9d29a699b046999b054291d0d8536c.pdf
+  - "Dominion also has generation facilities in Indiana, Illinois, Connecticut, and Rhode Island. 21 Main Street Warrenton, Virginia 20186 • 540-347-1101| www.warrentonva.gov 201 Item D."
+  - "Dominion also has generation facilities in Indiana, Illinois, Connecticut, and Rhode Island. 21 Main Street Warrenton, Virginia 20186 • 540-347-1101| www.warrentonva.gov 430 Item b."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-11-12, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-b42a71226a5443ce83b6dd88e8fd5f7f.pdf
+  - "Dominion also has generation facilities in Indiana, Illinois, Connecticut, and Rhode Island. 21 Main Street Warrenton, Virginia 20186 • 540-347-1101| www.warrentonva.gov 7 Item C."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-08-19, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-189d3208d7564d2ab36fb741219f9fe8.pdf
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "Ali Zarabi – 344 Richards Drive, Warrenton Ken Alm – 194 Culpeper Street, Warrenton David Gibson – 7548 Foxview Drive, Warrenton John McAuliffe – Chilton House, Culpeper Street, Warrenton Denise Schaffer – 6080 Whipperwill Drive, Warrenton Cindy Burbank – Barn Owl Court, Warrenton Chair Stewart clos"
+  - "Data centers were not part of that discussion."
+  - "Since its adoption in 2021, the community has been vocal about removing data centers as an approved use in Town."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-07-08, agenda: Town Council Regular Meeting agenda, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Agenda-73e566fe460742968a7624b26f0b3cf0.pdf
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-06-10, agenda: Town Council Regular Meeting agenda, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Agenda-8c9635096b384a0cb36a5db5cfc3ace4.pdf
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-05-20, agenda: Planning Commission Regular Meeting agenda, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Agenda-54a6121496d34a42bcefe3626614b58f.pdf
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-05-13, agenda: Town Council Regular Meeting agenda, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Agenda-2de3eca9e4bf44e19b01fbd669239058.pdf
+  - "PC held a work session on April 22, 2025 on ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-04-22, agenda: Planning Commission Work Session Meeting agenda, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Agenda-83e9c739b36c4e32a4c7e11ffba0c0ee.pdf
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-04-22, packet: Planning Commission Work Session Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-83e9c739b36c4e32a4c7e11ffba0c0ee.pdf
+  - Also mentions: special use, sup
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - "ZOTA-25-1 – A Text Amendment to Remove Data Centers as a Permissible Use within the Industrial District Requested Action:"
+  - "BACKGROUND On August 10, 2021 Town Council adopted an Ordinance to add Data Centers as a Permissible Use within the Industrial District with the approval of a Special Use Permit by Town Council."
+  - "This text amendment added Data Centers as an allowable use under Section 3-4.12.3 Permissible Uses, as defined in Article 12 Definitions, and subject to the standards listed in Section 9-26 Data Centers."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-03-11, agenda: Town Council Regular Meeting agenda, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Agenda-1aa10b4f8dee4e3c8976bb65337ab4a2.pdf
+  - "Zoning Ordinance Text Amendment - ZOTA-25-1 - Remove Data Centers as a Permissible Use within the Industrial District."
+  - "This text amendment is for the purpose of removing Data Centers as a Permissible Use within the Industrial District, and therefore make Data Centers an impermissible Use within the Town of Warrenton."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-02-11, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-8a9301f21fdf4666b7b74e9d9ab45033.pdf
+  - "The Town of Warrenton's Radiological Emergency Response Plan addresses potential ingestion exposure pathways related to the North Anna Nuclear Power Plant.  Ingestion Exposure:"
+  - "The risk of significant radiological contamination from the North Anna Nuclear Power Plant is considered low."
+  - "Speaker Edward Erfurt."
+  - "Protective Actions Take appropriate steps to reduce your vulnerability:  Close blinds Emergency Procedures Guide 6 166 Item h.  Blow windows  Turn off radios, speakers, and computer monitors  Silence cell phones and other electronic devices  Remain calm and quiet – encourage others to do the sa"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-02-11, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-8a9301f21fdf4666b7b74e9d9ab45033.pdf
+  - "The new Business item proposed was to initiate a Zoning Ordinance Text Amendment to remove Data Centers as an acceptable use."
+  - "Councilmen Semple argued that some new business is a continuation of prior discussions, highlighting the data center issue as an example of correcting past oversights in public participation."
+  - "Cassidy reiterated that no data center applications are currently in the pipeline and that the process for such developments takes years."
+  - "Councilmember Francis made a motion to direct staff and the Town Attorney to take all necessary actions to remove all references to data centers from all relevant sections of the Town Zoning Ordinance, prepare an appropriate text amendment, and take steps to publish requisite notices and schedule pu"
+  - "Motion put forth by Councilmember Francis was to direct staff and the Town Attorney to take all necessary actions to remove all references to data centers from all relevant sections of the Town Zoning Ordinance, prepare an appropriate text amendment, and take steps to publish requisite notices and s"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-01-21, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-5de9f695dc11408a82e9d4c4d097aff2.pdf
+  - "Speaker Edward Erfurt."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2025-01-14, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-f3e240446b9d4df78b4376e531e1ca28.pdf
+  - Also mentions: special use
+  - "The effigy has been used to disperse vulture roosts from trees, tow- Effigies have been used with mixed success to discourage ers, refinery plants, and power plants. vulture use of houses and other facilities during the day."
+  - "Swersky in the Fauquier Circuit Court, the Town Attorney proffered that the Confidential Documents were about the steps for Amazon to gain approval for the proposed datacenter, the special-use permit that was required, and the tax revenue generated by the project;"
+  - "Carlos Ivan Lemus Bojórquez own and reside at a single-family home nearby and to the northwest of the Amazon property that is commonly known as 23 Pepper Tree Court, Warrenton, Virginia 20186 (the “Bojórquez-Sandoval González Home”), just across Blackwell Road from the Property, an area that will be"
+  - "WHEREAS on June 7, 2023, CFFC filed an amended petition, which states that when the Council initiated a text amendment on April 13, 2021, to include data centers as a Special Use Pemit, (“The Data Center Resolution”), the resolution failed to state a public purpose as mandated by VA."
+  - "WHEREAS on August 10, 2021, the Town Council adopted the Data Center Zoning Amendment pursuant to the Data Center Resolution;"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-12-10, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-f640f3d3035d4c27adc89600d1b7feaf.pdf
+  - "They shall refrain from interrupting other speakers; making personal comments not germane to the business of the body, or otherwise interfering with the orderly conduct of meetings. 5."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-12-10, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-f640f3d3035d4c27adc89600d1b7feaf.pdf
+  - "Pe Winston Watt, 1588 Winchester Street, echoed previous speakers, stating the amendment should be the "exception, not the rule"."
+  - "No other speakers signed up or wished to address the issue."
+  - "No speakers were present or wished to address the issue."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-10-15, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-522c617b7d63433baac929fa51a35555.pdf
+  - "Twenty-eight speakers spoke to the application."
+  - "The following citizens spoke to the application (not all speakers signed in, please refer to the video for all twenty eight)."
+  - "Ed Benson – 7314 Hazelwood Court (Support) At the conclusion of the speakers, the Planning Commission emphasized that not one Commissioner has said a negative comment about veterans and that this is a land use decision."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-10-08, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-4f792b2bea6a47ee8bbc164cc71577df.pdf
+  - "During the public hearing there were 28 speakers, of which 22 were in support and 6 spoke against."
+  - "Twenty-eight speakers spoke to the application."
+  - "The following citizens spoke to the application (not all speakers signed in, please refer to the video for all twenty eight)."
+  - "Ed Benson – 7314 Hazelwood Court (Support) At the conclusion of the speakers, the Planning Commission emphasized that not one Commissioner has said a negative comment about veterans and that this is a land use decision."
+  - "Outdoor Speakers a."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-09-17, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-50d922f007424a26b6ef04deeb1f1c2b.pdf
+  - "Outdoor Speakers a."
+  - "Outdoor speakers shall not be permitted."
+  - "The volume of any indoor speakers shall not be such that the sound is disturbing to adjacent property owners. 10."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-09-10, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-620c0dceb7d9415e80f086f498c10b9f.pdf
+  - "Denise Harris, Planning Manager EXECUTIVE SUMMARY The Town of Warrenton is hosting Strong Towns speaker Edward Erfurt to talk about traditional town planning principles and development patterns enriching the tapestry of placemaking."
+  - "On Monday, September 9, 2024, the Town will host a community event with speaker Edward Erfurt."
+  - "Signed by Speaker 03/01/24 Senate:"
+  - "They shall refrain from interrupting other speakers; making personal comments not germane to the business of the body, or otherwise interfering with the orderly conduct of meetings. 5."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-09-03, packet: Board of Zoning Appeals Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-376f075f6ac344d98ece6dbe35cc4afb.pdf
+  - "If a public hearing is begun but the agenda not completed, thereby requiring the meeting to be recessed, no additional notice is required as long as the dates for completion of the public hearing agenda is announced at the hearing which has been recessed. 11-3.2.7 Speakers at Public Hearings."
+  - "All witnesses and speakers presenting facts, evidence or opinion at any public hearing shall provide their name, address and affiliation, if any, for the record. 11 - 8 Updated April 2022 96 Item 3."
+  - "Witnesses or speakers may be required to give oath or affirmation regarding the truth of their statements."
+  - "At the discretion of the person presiding over the hearing, speakers may be limited as to the time they are allowed to speak. 11-3.3 Land Disturbance Permit 11-3.3.1 Permit Required No person shall engage in any kind of land disturbing activity, as defined in Article 11, within the Town of Warrenton"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-08-06, packet: Board of Zoning Appeals Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-a065fae2fcd7400780af140e8fa6d2c4.pdf
+  - Also mentions: site plan
+  - "Kovalik moved the discussion to a series of appeals to the Warrenton Data Center site plan, providing a brief overview of their status, seeking to have the Board add the appeal to the agenda."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-07-16, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-0867f2bb52654be8ac100c63b780a6fe.pdf
+  - "If a public hearing is begun but the agenda not completed, thereby requiring the meeting to be recessed, no additional notice is required as long as the dates for completion of the public hearing agenda is announced at the hearing which has been recessed. 11-3.2.7 Speakers at Public Hearings."
+  - "All witnesses and speakers presenting facts, evidence or opinion at any public hearing shall provide their name, address and affiliation, if any, for the record. 11 - 8 Updated April 2022 XXXX 2024 214 Item 2."
+  - "Witnesses or speakers may be required to give oath or affirmation regarding the truth of their statements."
+  - "At the discretion of the person presiding over the hearing, speakers may be limited as to the time they are allowed to speak. 11-3.3 Land Disturbance Permit 11-3.3.1 Permit Required No person shall engage in any kind of land disturbing activity, as defined in Article 11, within the Town of Warrenton"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-07-02, minutes: Board of Zoning Appeals Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-3753a5fb2bb3432d992a19fdcc4d3fb3.pdf
+  - Also mentions: site plan
+  - "Kovalik moved the discussion to a series of appeals to the Warrenton Data Center site plan, providing a brief overview of their status, seeking to have the Board add the appeal to an agenda."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-06-18, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-9d46c3dce3d744d5ad7703bf6090f082.pdf
+  - "Chairman Stewart stated the Planning Commission would like one additional meeting after the Public Hearing in case the Public Hearing needs to be kept open for additional work or speakers."
+  - "Other programs planned for the new building include electrical, HVAC, plumbing and heavy equipment operator. ▪ Catlett Data Center Park."
+  - "This is a proposal to construct two data centers of 1.4 million square feet at Route 28 and Gaskins Lane. ▪ Royal Farms."
+  - "The facility, which is currently under review, is proposed for 90 apartment units. ▪ Amazon Web Services announced in June 2022 that it would build a 220,200± square foot data center in Warrenton, at the intersection of Blackwell Road and Lee Highway."
+  - "In addition are several million square feet within multiple data centers that are planned and under construction in this part of the county that will generate new, highpaid jobs."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-06-11, minutes: Town Council Regular Meeting minutes, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Minutes-23a0ddd808d646f799283d7bc19a6e5f.pdf
+  - Also mentions: sup
+  - "Asked if they could get another data center or substation through an SUP or by right."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-04-25, packet: Architectural Review Board Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-7fb595747ac84f9fb7cf706ea6ae91ff.pdf
+  - "Screen a service area with a wall, 3.47 The emergency generator is screened with a 6’ wooden fence, or planting privacy fence."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-04-23, packet: Planning Commission Work Session Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-a88891bcf7874e40964a18029c6eb298.pdf
+  - "Other programs planned for the new building include electrical, HVAC, plumbing and heavy equipment operator. ▪ Catlett Data Center Park."
+  - "This is a proposal to construct two data centers of 1.4 million square feet at Route 28 and Gaskins Lane. ▪ Royal Farms."
+  - "The facility, which is currently under review, is proposed for 90 apartment units. ▪ Amazon Web Services announced in June 2022 that it would build a 220,200± square foot data center in Warrenton, at the intersection of Blackwell Road and Lee Highway."
+  - "In addition are several million square feet within multiple data centers that are planned and under construction in this part of the county that will generate new, highpaid jobs."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-04-16, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-c44ab17c19b341a6bc9781a4ff0445c3.pdf
+  - "Other programs planned for the new building include electrical, HVAC, plumbing and heavy equipment operator. ▪ Catlett Data Center Park."
+  - "This is a proposal to construct two data centers of 1.4 million square feet at Route 28 and Gaskins Lane. ▪ Royal Farms."
+  - "The facility, which is currently under review, is proposed for 90 apartment units. ▪ Amazon Web Services announced in June 2022 that it would build a 220,200± square foot data center in Warrenton, at the intersection of Blackwell Road and Lee Highway."
+  - "In addition are several million square feet within multiple data centers that are planned and under construction in this part of the county that will generate new, highpaid jobs."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-03-19, packet: Planning Commission Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-91428aa30ef54bbeaa067ce30978d6a5.pdf
+  - "Other programs planned for the new building include electrical, HVAC, plumbing and heavy equipment operator. ▪ Catlett Data Center Park."
+  - "This is a proposal to construct two data centers of 1.4 million square feet at Route 28 and Gaskins Lane. ▪ Royal Farms."
+  - "The facility, which is currently under review, is proposed for 90 apartment units. ▪ Amazon Web Services announced in June 2022 that it would build a 220,200± square foot data center in Warrenton, at the intersection of Blackwell Road and Lee Highway."
+  - "In addition are several million square feet within multiple data centers that are planned and under construction in this part of the county that will generate new, highpaid jobs."
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Warrenton, 2024-01-09, packet: Town Council Regular Meeting packet, https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-226dc29b3ce54cb4ba93d396da50d258.pdf
+  - "Data Center Clinics, medical or dental photographic processing; blueprinting;"
+  - "Data Center Broadcasting studios and offices photographic processing; blueprinting; photocopying; and Farm equipment, motorcycle, boat and sport trailer sales and Banks and savings and loan offices similar uses service Business and office supply establishments Rug and carpet cleaning and storage wit"
+  - GEM plants in the same county: Marsh Run generation facility, Remington power station, Remington Data Center power station
+- Town of Strasburg, 2026-11-30, document: 25786, https://strasburgva.com/media/25786
+  - "Council may designate a later edition by formal action. 1.2 Presiding officer and supporting roles The Mayor shall preside, recognize speakers, state motions, facilitate fair debate, rule on procedure, maintain order, and announce voting results."
+  - "The Mayor shall continue to preside, recognize speakers, and maintain order."
+  - "The announced format shall apply equally to all speakers; no second appearance on the same item is permitted unless Council reopens comment on equal terms."
+  - "Time may not be transferred between speakers."
+  - "A speaker may address the same agenda item a second time only if Council reopens comment on that item on equal terms. 4.2 Registration identification and accessibility Speakers shall register with the Clerk before the meeting begins, providing full name, residential address, Town-resident status, an"
+- Town of Strasburg, 2026-10-19, document: 25591, https://strasburgva.com/media/25591
+  - "This section applies to fuel-fired equipment such as but is not limited to combustion turbines, 437 internal combustion engines (generators), and boilers and process heaters. 438 i."
+  - "Natural Gas-Fired Combustion Turbines Created: 2025-11-11 13:01:56 [EST] (Supp."
+  - "Internal Combustion Engines (Generators) 457 i."
+  - "Shall meet NOx ≤ 9 ppmvd for natural gas-fired units where feasible. 463 3."
+- Town of Strasburg, 2026-10-05, document: 25461, https://strasburgva.com/media/25461
+  - "Additionally, near the end of FY2026, the Town was notified that it would receive a SERCAP grant to assist with the cost of the generator at the Public Works facility."
+- Town of Strasburg, 2026-09-24, document: 25401, https://strasburgva.com/media/25401
+  - "She also expressed concern regarding the use of vinyl siding and urged both bodies to prioritize historic preservation Being no other speakers, the Public Hearing closed at 7:14 p.m. • Discussion/Recommendation Joint Work Session Strasburg Town Council & Architecture Review Board Minutes August 3, 2"
+- Town of Strasburg, 2026-09-21, document: 25371, https://strasburgva.com/media/25371
+  - "This section applies to fuel-fired equipment such as but is not limited to combustion turbines, 428 internal combustion engines (generators), and boilers and process heaters. 429 i."
+  - "Natural Gas-Fired Combustion Turbines 443 i."
+  - "Internal Combustion Engines (Generators) 448 i."
+  - "Shall meet NOx ≤ 9 ppmvd for natural gas-fired units where feasible. 454 3."
+- Town of Strasburg, 2026-09-08, document: 25301, https://strasburgva.com/media/25301
+  - "The Council may set time limits on speakers and other rules and procedures for the conduct of this public hearing."
+- Town of Strasburg, 2026-08-31, document: 25276, https://strasburgva.com/media/25276
+  - "The Council may set time limits on speakers and other rules and procedures for the conduct of this public hearing."
+- Town of Strasburg, 2026-08-31, document: 25776, https://strasburgva.com/media/25776
+  - Also mentions: moratorium
+  - "Being no other speakers, the Public Hearing closed at 7:02 p.m. • Discussion/Recommendation Council Member Lowder:"
+  - "Referenced an upcoming Shenandoah County Board of Supervisors agenda item concerning the memorandum of understanding related to the Holzman property and expressed concerns regarding the possibility of future data center development."
+  - "Bishop urged Council to consider prohibiting data centers within the Town or establishing a moratorium until additional information regarding potential impacts is available."
+  - "Spoke regarding data center development and expressed concerns about electrical infrastructure, future power generation, and impacts associated with data centers."
+  - "Expressed concerns regarding potential impacts of data centers on water resources, energy consumption, air quality, tourism, and other environmental factors."
+- Town of Strasburg, 2026-08-17, document: 25191, https://strasburgva.com/media/25191
+  - "This section applies to fuel-fired equipment such as but is not limited to combustion turbines, 425 internal combustion engines (generators), and boilers and process heaters. 426 i."
+  - "Natural Gas-Fired Combustion Turbines 440 i."
+  - "Internal Combustion Engines (Generators) 445 i."
+  - "Shall meet NOx ≤ 9 ppmvd for natural gas-fired units where feasible. 452 3."
+- Town of Strasburg, 2026-06-01, document: 24926, https://strasburgva.com/media/24926
+  - "This section applies to fuel-fired equipment such as but is not limited to combustion turbines, 425 internal combustion engines (generators), and boilers and process heaters. 426 i."
+  - "Natural Gas-Fired Combustion Turbines 440 i."
+  - "Internal Combustion Engines (Generators) 445 i."
+- Town of Strasburg, 2026-06-01, document: 25331, https://strasburgva.com/media/25331
+  - "Otis stated that staff recommended denial, citing consistency with regional zoning practices, potential conflicts with the Town's downtown commercial objectives, and the proposed use's incompatibility with the purpose of the Historic Business District. • Public hearing Public hearing opened at 7:04p"
+  - "Being no other speakers, the Public Hearing closed at 7:36 p.m. • Council Discussion No questions or objections were raised by Council."
+  - "Presented an overview of the proposed Industrial Use Design Standards, explaining that the amendments would establish new design, operational, and environmental standards applicable to all industrial uses, not solely data centers."
+  - "During that process, staff determined that many industrial uses—including data centers, cold storage facilities, bottling operations, and other industrial uses—share similar operational characteristics, making it appropriate to develop standards applicable to all industrial development rather than a"
+  - "It's hard to talk about industry because data center and industry just feel so different."
+- Town of Strasburg, 2026-05-26, document: 24821, https://strasburgva.com/media/24821
+  - Also mentions: moratorium, special use
+  - "Chairman Poling closed the public hearing at 7:17, hearing no further speakers."
+  - "Commissioner McCoryn said I just want to mention the benefit of the public that the changes originally were being discussed were just for data centers, exclusively, and then we changed them to the industrial."
+  - "I just know there are some people here that are expecting us to say the word data center, and we may not, so they might be confused, so I wanted to do that clarification."
+  - "Commissioner Polk stated, I had sent a couple of notes to staff over the weekend, and one of the things that I think with dealing with gas turbines, I think that we should look at treating those as a separate principal use and requiring that by a special use permit on the site, as you look at a lot "
+  - "A lot of noise complaints are generated from those gas turbines that Strasburg Planning Commission Meeting Minutes Tuesday, April 28, 2026 Page 6 of 8 are on-site generating power for some of these industrial uses, and that would be another recommendation that I have, in addition to this, is that at"
+- Town of Strasburg, 2026-05-12, document: 24696, https://strasburgva.com/media/24696
+  - Also mentions: special use
+  - "The citizen comment process was reviewed, stating that speakers must come to the podium, provide name and address, and are limited to three minutes."
+  - "Council meetings are recorded and livestreamed, and speakers were asked to use microphones so remarks can be clearly heard."
+  - "President of the Northern Shenandoah Train Club, provided an update on efforts to preserve the historic 1870 B&O freight station located on property recently purchased for a data center."
+  - "Being no other speakers, the Public Hearing closed at 7:19 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Based on these considerations, the speaker expressed his support for moving forward with the current memorandum of understanding and stated his intent to vote in favor unless a significant issue related to water capacity arises."
+- Town of Strasburg, 2026-05-04, document: 25321, https://strasburgva.com/media/25321
+  - "Being no other speakers, the Public Hearing closed at 7:02 p.m. • Discussion/Recommendation Council had no further questions."
+  - "Otis further advised that staff have recently met with representatives of the Bernstein Group regarding the Dunmore property and anticipates a proposal for a data center to be submitted in the coming weeks."
+- Town of Strasburg, 2026-04-28, document: 24561, https://strasburgva.com/media/24561
+  - "DP&I Otis presented the staff report for the Data Center Analysis."
+  - "Commissioner Foster said, okay so because of the number of trips being smaller than a residential area, or a shopping center, that the data center would be okay for V-dot, but that would put an entrance right along I-81, almost."
+  - "DP&I Otis continued to present the Data Center analysis staff report."
+  - "DP&I Otis presented the Staff report for the Data Center Design Standards."
+  - "Commissioner Foster said, the paper today, the Daily had an article about data centers, and it’s ups and butts, you know."
+- Town of Strasburg, 2026-04-28, document: 25026, https://strasburgva.com/media/25026
+  - Also mentions: moratorium, special use
+  - "Chairman Poling closed the public hearing at 7:17, hearing no further speakers."
+  - "Commissioner McCoryn said I just want to mention the benefit of the public that the changes originally were being discussed were just for data centers, exclusively, and then we changed them to the industrial."
+  - "I just know there are some people here that are expecting us to say the word data center, and we may not, so they might be confused, so I wanted to do that clarification."
+  - "Commissioner Polk stated, I had sent a couple of notes to staff over the weekend, and one of the things that I think with dealing with gas turbines, I think that we should look at treating those as a separate principal use and requiring that by a special use permit on the site, as you look at a lot "
+  - "A lot of noise complaints are generated from those gas turbines that Strasburg Planning Commission Meeting Minutes Tuesday, April 28, 2026 Page 6 of 8 are on-site generating power for some of these industrial uses, and that would be another recommendation that I have, in addition to this, is that at"
+- Town of Strasburg, 2026-04-14, document: 24761, https://strasburgva.com/media/24761
+  - "Reported that the Planning Commission is reviewing Data Center standards and anticipates bringing a recommendation to Council following public hearings."
+- Town of Strasburg, 2026-04-06, document: 24756, https://strasburgva.com/media/24756
+  - "Being no other speakers, the Public Hearing closed at 7:15 p.m. • Discussion/Recommendation Council had no further questions."
+- Town of Strasburg, 2026-03-24, document: 24341, https://strasburgva.com/media/24341
+  - "Discussion Items: • Review of Draft Annual Report • Data Center Analysis • Data Center Design Standards New Business None Old Business None Commissioner Comments:"
+- Town of Strasburg, 2026-03-24, document: 24806, https://strasburgva.com/media/24806
+  - "Chairperson Poling said, no comments, moving to Data Center Analysis. 2.) Data Center Analysis DP&I Otis presented the Data Center Analysis Staff Report."
+  - "DP& I Otis continued to review the Data Center Analysis Staff Report."
+  - "During the Data Center Analysis presentation, DP&I Otis had a slide showing an aerial of the Data Center located in Middletown, VA."
+  - "Commissioner Foster asked, have we compared the utility requirement to the Data Center against what Mr."
+  - "Commissioner Foster said, the Data Centers utility requirements for us compared to what Bill Holtzman is going to want when he builds his shopping center across on I81."
+- Town of Strasburg, 2026-03-16, document: 24751, https://strasburgva.com/media/24751
+  - "Being no other speakers, the Public Hearing closed at 7:02 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Being no other speakers, the Public Hearing closed at 7:03 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Being no other speakers, the Public Hearing closed at 7:05 p.m. • Discussion/Recommendation Mayor Boies:"
+- Town of Strasburg, 2026-03-10, document: 24321, https://strasburgva.com/media/24321
+  - "There being no other speakers, the Public Hearing closed at 7:11 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "He adds that the town already has hundreds of approved dwellings and a data center coming, all of which will require town water, further reinforcing his opposition."
+  - "Cedar Springs • All bonds have been released for the residential project has completely been332 Capon St roof replacement – different material Upcoming Planning Commission meeting • Discussion – The Planning Commission will begin their detailed review of the Staff Analysis on Data Centers and the Dr"
+- Town of Strasburg, 2026-02-24, document: 24266, https://strasburgva.com/media/24266
+  - "Discussion Items: • Data Center Analysis • Data Center Design Standards • Review of Draft Annual Report New Business None Old Business None Commissioner Comments:"
+- Town of Strasburg, 2026-02-24, document: 24801, https://strasburgva.com/media/24801
+  - "DP&I Otis presented the staff report for the Data Center Analysis."
+  - "Commissioner Foster said, okay so because of the number of trips being smaller than a residential area, or a shopping center, that the data center would be okay for V-dot, but that would put an entrance right along I-81, almost."
+  - "DP&I Otis continued to present the Data Center analysis staff report."
+  - "DP&I Otis presented the Staff report for the Data Center Design Standards."
+  - "Commissioner Foster said, the paper today, the Daily had an article about data centers, and it’s ups and butts, you know."
+- Town of Strasburg, 2026-02-10, document: 24256, https://strasburgva.com/media/24256
+  - "Upcoming ARB Cases • 332 Capon St roof replacement – different material Upcoming Planning Commission meeting • Discussion – Presentation of Staff Analysis on Data Centers to begin the conversation on creating design standards."
+- Town of Strasburg, 2026-02-10, document: 24736, https://strasburgva.com/media/24736
+  - Also mentions: special use
+  - "Council Member Monahan further expressed concern about the potential scale of water usage associated with future development, including data center operations, and reiterated her belief that development should remain focused within existing Town boundaries and industrial areas."
+  - "An analysis of the impacts of data centers on communities is being finalized, with the intent to begin discussions on potential design standards."
+  - "It was noted that data centers are currently a by-right use within the applicable zoning district and that no data center project has been approved by Town Council."
+  - "Council discussion included questions regarding expertise related to data center development, zoning tools such as overlays or special use permits, and the feasibility of limiting such uses to specific parcels."
+- Town of Strasburg, 2026-02-02, document: 24186, https://strasburgva.com/media/24186
+  - "Keep in mind of the already approved projects like a gas station/commercial space and data center at the same exit (296) recently."
+- Town of Strasburg, 2026-02-02, document: 24731, https://strasburgva.com/media/24731
+  - "The citizen comment process was reviewed, stating that speakers must come to the podium, provide name and address, and are limited to three minutes."
+  - "Council meetings are recorded and livestreamed, and speakers were asked to use microphones so remarks can be clearly heard."
+  - "President of the Northern Shenandoah Train Club, provided an update on efforts to preserve the historic 1870 B&O freight station located on property recently purchased for a data center."
+  - "Being no other speakers, the Public Hearing closed at 7:19 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Based on these considerations, the speaker expressed his support for moving forward with the current memorandum of understanding and stated his intent to vote in favor unless a significant issue related to water capacity arises."
+- Town of Strasburg, 2026-01-13, document: 24461, https://strasburgva.com/media/24461
+  - "He adds that the town already has hundreds of approved dwellings and a data center coming, all of which will require town water, further reinforcing his opposition."
+- Town of Strasburg, 2026-01-06, document: 24041, https://strasburgva.com/media/24041
+  - "Opened at 6:08 and with no speakers, it closed immediately. 1."
+  - "Data center. 7."
+- Town of Strasburg, 2026-01-05, document: 24456, https://strasburgva.com/media/24456
+  - "There being no other speakers, the Public Hearing closed at 7:11 p.m. • Discussion/Recommendation Mayor Boies:"
+- Town of Strasburg, 2025-12-11, document: 24386, https://strasburgva.com/media/24386
+  - "Commissioner Foster asked Where is the data center going to go?"
+- Town of Strasburg, 2025-12-09, document: 24006, https://strasburgva.com/media/24006
+  - "Loudspeakers, amplified music, and public address systems shall be permitted only bullets or numbering, Tab stops: 1.25", Left + Not at as a component of a town-sanctioned event and approved by the town council."
+  - "Left: 0.5", No bullets or numbering Amplified sound generated from amplification equipment, such as portable speakers, radios, musical instruments, public address systems, sound systems, or other similar devices designed to project sound, Formatted:"
+- Town of Strasburg, 2025-12-01, document: 23951, https://strasburgva.com/media/23951
+  - "Loudspeakers, amplified music, and public address systems shall be permitted only bullets or numbering, Tab stops: 1.25", Left + Not at as a component of a town-sanctioned event and approved by the town council."
+  - "Left: 0.5", No bullets or numbering Amplified sound generated from amplification equipment, such as portable speakers, radios, musical instruments, public address systems, sound systems, or other similar devices designed to project sound, Formatted:"
+- Town of Strasburg, 2025-11-12, document: 23866, https://strasburgva.com/media/23866
+  - "There being no other speakers, the Public Hearing closed at 7:07 p.m."
+  - "There being no other speakers, the Public Hearing closed at 7:10 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "(c) Notwithstanding any other provisions of this section or ordinance, it shall be unlawful for any person to play or operate, or permit the playing, use or operation of, any radio, tape player, compact disc player, loudspeaker or other electronic device used for the amplification of sound, which is"
+- Town of Strasburg, 2025-11-03, document: 23861, https://strasburgva.com/media/23861
+  - "(c) Notwithstanding any other provisions of this section or ordinance, it shall be unlawful for any person to play or operate, or permit the playing, use or operation of, any radio, tape player, compact disc player, loudspeaker or other electronic device used for the amplification of sound, which is"
+- Town of Strasburg, 2025-10-28, document: 23816, https://strasburgva.com/media/23816
+  - "So, if they commit to buying that power and the Data Center doesn’t come, they go bankrupt."
+  - "They want to do natural gas turbines, and there is natural gas there, and their initial supplier can't get them the equipment in the time frame they need to so they are looking to another supplier."
+  - "Commissioner Nicholson asked what about the Data Center?"
+- Town of Strasburg, 2025-10-14, document: 23781, https://strasburgva.com/media/23781
+  - "She mentioned the upcoming chamber event related to data center information and asked Council to confirm interest in the breakfast so she can register participants the next morning."
+  - "(c) Notwithstanding any other provisions of this section or ordinance, it shall be unlawful for any person to play or operate, or permit the playing, use or operation of, any radio, tape player, compact disc player, loudspeaker or other electronic device used for the amplification of sound, which is"
+- Town of Strasburg, 2025-10-06, document: 23771, https://strasburgva.com/media/23771
+  - "(c) Notwithstanding any other provisions of this section or ordinance, it shall be unlawful for any person to play or operate, or permit the playing, use or operation of, any radio, tape player, compact disc player, loudspeaker or other electronic device used for the amplification of sound, which is"
+- Town of Strasburg, 2025-10-06, document: 23921, https://strasburgva.com/media/23921
+  - "There being no other speakers, the Public Hearing closed at 7:07 p.m."
+  - "There being no other speakers, the Public Hearing closed at 7:10 p.m. • Discussion/Recommendation Mayor Boies:"
+- Town of Strasburg, 2025-09-23, document: 23736, https://strasburgva.com/media/23736
+  - "Public Hearing – opened at 7:07 Hearing no speakers, the Public Hearing is closed at 7:07 Chairman Poling said next on the agenda is no presentations."
+- Town of Strasburg, 2025-09-23, document: 23841, https://strasburgva.com/media/23841
+  - "So, if they commit to buying that power and the Data Center doesn’t come, they go bankrupt."
+  - "They want to do natural gas turbines, and there is natural gas there, and their initial supplier can't get them the equipment in the time frame they need to so they are looking to another supplier."
+  - "Commissioner Nicholson asked what about the Data Center?"
+- Town of Strasburg, 2025-09-09, document: 23591, https://strasburgva.com/media/23591
+  - "Being no other speakers, the Public Hearing closed at 7:08 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Being no other speakers, the Public Hearing closed at 7:19 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "(c) Notwithstanding any other provisions of this section or ordinance, it shall be unlawful for any person to play or operate, or permit the playing, use or operation of, any radio, tape player, compact disc player, loudspeaker or other electronic device used for the amplification of sound, which is"
+- Town of Strasburg, 2025-09-09, document: 23801, https://strasburgva.com/media/23801
+  - "She mentioned the upcoming chamber event related to data center information and asked Council to confirm interest in the breakfast so she can register participants the next morning."
+- Town of Strasburg, 2025-08-12, document: 23446, https://strasburgva.com/media/23446
+  - "Being there were no speakers, the Public Hearing closed at 7:16 p.m. • Discussion/Recommendation Mayor Boies:"
+- Town of Strasburg, 2025-07-08, document: 23396, https://strasburgva.com/media/23396
+  - "Being no other speakers, the Public Hearing closed at 7:14 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Questions if we get the data center at Interstate 81, would we be able to handle this in addition to the water and sewer to the data center."
+  - "Granted, this is hypothetical, because we don’t have an actual data center company yet."
+  - "Strasburg Town Council Work Session Minutes May 5, 2025 Page 15 of 20 Prior to the meeting, he calculated the current average of 834 dwellings, the proposed Holtzman Property, and the proposed data center and came up with 1.01 million gallons which is 40% of the capacity we are allowed to withdraw."
+  - "We would get a small amount of money from the water but nothing from sales taxes or equipment tax, unlike the data center, which hopefully will be tax revenue."
+- Town of Strasburg, 2025-06-30, document: 23746, https://strasburgva.com/media/23746
+  - "Being no other speakers, the Public Hearing closed at 7:08 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Being no other speakers, the Public Hearing closed at 7:19 p.m. • Discussion/Recommendation Mayor Boies:"
+- Town of Strasburg, 2025-06-02, document: 23461, https://strasburgva.com/media/23461
+  - "Being no speakers, the Public Hearing closed at 7:16 p.m. • Discussion/Recommendation Mayor Boies:"
+- Town of Strasburg, 2025-05-27, document: 24526, https://strasburgva.com/media/24526
+  - "Public Hearing – opened at 7:07 Hearing no speakers, the Public Hearing is closed at 7:07 Chairman Poling said next on the agenda is no presentations."
+- Town of Strasburg, 2025-05-13, document: 23051, https://strasburgva.com/media/23051
+  - "He states he is here concerning the old freight station on the proposed Data Center parcel going in on Route 55."
+  - "Now that the Michigan company is coming in and proposing site development of a potential Data Center at that particular lot, his train club; and he hopes other citizens as well, are interested in doing everything they can to preserve the station as a historical asset to Strasburg."
+  - "He states he has been in touch with Takanock, the company working on the data center."
+- Town of Strasburg, 2025-05-05, document: 23451, https://strasburgva.com/media/23451
+  - "Being no other speakers, the Public Hearing closed at 7:14 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Questions if we get the data center at Interstate 81, would we be able to handle this in addition to the water and sewer to the data center."
+  - "Granted, this is hypothetical, because we don’t have an actual data center company yet."
+  - "Strasburg Town Council Work Session Minutes May 5, 2025 Page 15 of 20 Prior to the meeting, he calculated the current average of 834 dwellings, the proposed Holtzman Property, and the proposed data center and came up with 1.01 million gallons which is 40% of the capacity we are allowed to withdraw."
+  - "We would get a small amount of money from the water but nothing from sales taxes or equipment tax, unlike the data center, which hopefully will be tax revenue."
+- Town of Strasburg, 2025-04-22, document: 22861, https://strasburgva.com/media/22861
+  - "Hearing no other speakers, the Public Hearing is closed at 7:09 Chairperson Poling asked for any discussion from the Planning Chairperson Poling said he understands right now, one lot on three acres, one house, and I understand V-Dot's position one driveway unless he comes up with some kind of a pla"
+  - "Hearing no other speakers, the Public Hearing is closed at 7:43 Chairperson Poling asked for any discussion from the Planning Commission."
+- Town of Strasburg, 2025-04-08, document: 22731, https://strasburgva.com/media/22731
+  - "With no speakers, the Public Hearing closed immediately at 7:16 p.m. • Discussion/Recommendation Town Manager Coggsdale:"
+  - "Sincerely, Matthew and Heather Hiserman With no speakers, the Public Hearing closed immediately at 7:26 p.m. • Discussion/Recommendation Council Members and Staff discussed the email received and current water pressure of the residents located on Thompson Street and Lee Street."
+  - "With no speakers, the Public Hearing closed immediately at 8:06 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "With no speakers, the Public Hearing closed immediately at 8:46 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "With no speakers, the Public Hearing closed immediately at 7:23 p.m."
+- Town of Strasburg, 2025-04-08, document: 23326, https://strasburgva.com/media/23326
+  - "He states he is here concerning the old freight station on the proposed Data Center parcel going in on Route 55."
+  - "Now that the Michigan company is coming in and proposing site development of a potential Data Center at that particular lot, his train club; and he hopes other citizens as well, are interested in doing everything they can to preserve the station as a historical asset to Strasburg."
+  - "He states he has been in touch with Takanock, the company working on the data center."
+- Town of Strasburg, 2025-03-25, document: 22666, https://strasburgva.com/media/22666
+  - "Hearing no other speakers, the Public Hearing is closed at 7:17 Chairperson Poling asked for any discussion from the Planning Commissioners and stated they would try to address that issue with staff as this process comes forward."
+- Town of Strasburg, 2025-03-25, document: 23316, https://strasburgva.com/media/23316
+  - "Hearing no other speakers, the Public Hearing is closed at 7:09 Chairperson Poling asked for any discussion from the Planning Chairperson Poling said he understands right now, one lot on three acres, one house, and I understand V-Dot's position one driveway unless he comes up with some kind of a pla"
+  - "Hearing no other speakers, the Public Hearing is closed at 7:43 Chairperson Poling asked for any discussion from the Planning Commission."
+- Town of Strasburg, 2025-03-11, document: 22616, https://strasburgva.com/media/22616
+  - "Being no other speakers, the Public Hearing closed at 7:26 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "Washington Street) Meal served at 5:30 p.m.; meal prep to begin between 4:00 – 4:30 p.m. 3) Takanock “Community Open House” on Monday, March 17th from 5:00 p.m. to 6:45 p.m. regarding the proposed Data Center in the Industrial/Business Park. 4) Town Council will meet on Monday, March 17th at 7:00 p."
+- Town of Strasburg, 2025-03-11, document: 22906, https://strasburgva.com/media/22906
+  - "Being no other speakers, the Public Hearing closed at 7:05 p.m. • Discussion/Recommendation On a motion of Council Member McCoryn, seconded by Council Member Woodson, the following was proposed:"
+  - "Takanock will be here to answer questions and give a presentation for informational purposes regarding the proposed Data Center in the Industrial Park."
+  - "He also reminded Council of the Community Open House by Takanock at 5:00pm to discuss the proposed Data Center."
+- Town of Strasburg, 2025-03-03, document: 22901, https://strasburgva.com/media/22901
+  - "With no speakers, the Public Hearing closed immediately at 7:23 p.m."
+- Town of Strasburg, 2025-02-25, document: 22531, https://strasburgva.com/media/22531
+  - "Chairperson Poling asked if anyone in the audience would like to come forward, hearing none Public Hearing – opened at 8:15 and hearing no speakers the public hearing closed at 8:15."
+- Town of Strasburg, 2025-02-25, document: 22691, https://strasburgva.com/media/22691
+  - "Hearing no other speakers, the Public Hearing is closed at 7:17 Chairperson Poling asked for any discussion from the Planning Commissioners and stated they would try to address that issue with staff as this process comes forward."
+- Town of Strasburg, 2025-02-18, document: 22896, https://strasburgva.com/media/22896
+  - "With no speakers, the Public Hearing closed immediately at 7:16 p.m. • Discussion/Recommendation Town Manager Coggsdale:"
+  - "Sincerely, Matthew and Heather Hiserman With no speakers, the Public Hearing closed immediately at 7:26 p.m. • Discussion/Recommendation Council Members and Staff discussed the email received and current water pressure of the residents located on Thompson Street and Lee Street."
+  - "With no speakers, the Public Hearing closed immediately at 8:06 p.m. • Discussion/Recommendation Mayor Boies:"
+  - "With no speakers, the Public Hearing closed immediately at 8:46 p.m. • Discussion/Recommendation Mayor Boies:"
+- Town of Strasburg, 2025-01-28, document: 22596, https://strasburgva.com/media/22596
+  - "Chairperson Poling asked if anyone in the audience would like to come forward, hearing none Public Hearing – opened at 8:15 and hearing no speakers the public hearing closed at 8:15."
+- Town of Strasburg, 2025-01-14, document: 25011, https://strasburgva.com/media/25011
+  - "Being no other speakers, the Public Hearing closed at 7:26 p.m. • Discussion/Recommendation Mayor Boies:"
+- Town of Strasburg, 2024-11-14, document: 22231, https://strasburgva.com/media/22231
+  - "With no speakers, the public hearing closed at 7:01 p.m."
+- Town of Strasburg, 2024-11-14, document: 22541, https://strasburgva.com/media/22541
+  - "With no speakers, the public hearing closed at 7:05 p.m."
+- Town of Strasburg, 2024-11-04, document: 22151, https://strasburgva.com/media/22151
+  - "Loudspeakers, amplified music and public address systems shall be permitted only as a component of a town sanctioned event and approval by the town council."
+- Town of Strasburg, 2024-10-22, document: 21996, https://strasburgva.com/media/21996
+  - Also mentions: sup
+  - "Being no other speakers, the Public Hearing closed at 7:06 p.m. o Discussion/Recommendation Chairperson Poling said staff had recommended approval for this SUP."
+  - "Being no other speakers, the Public Hearing closed at 7:17 p.m."
+  - "Mayor Boies said a speaker asked about sending out the notice of the meetings."
+- Town of Strasburg, 2024-10-22, document: 22346, https://strasburgva.com/media/22346
+  - "With no speakers, the public hearing closed at 7:01 p.m."
+- Town of Strasburg, 2024-10-08, document: 21961, https://strasburgva.com/media/21961
+  - "This ADU will allow her family members to save money so they can eventually purchase a house. • Public Hearing The Public Hearing opened at 7:08 p.m. ; with no speakers, the Public Hearing closed immediately. • Discussion/Action Vice Mayor McCoryn said she worked on revising this section in the UDO "
+  - "Being no other speakers, the Public Hearing closed at 7:17 p.m."
+  - "Mayor Boies said a speaker asked about sending out the notice of the meetings."
+- Town of Strasburg, 2024-09-16, document: 22141, https://strasburgva.com/media/22141
+  - "Being no other speakers, the Public Hearing closed at 7:17 p.m."
+  - "Mayor Boies said a speaker asked about sending out the notice of the meetings."
+- Town of Strasburg, 2024-09-10, document: 21851, https://strasburgva.com/media/21851
+  - Also mentions: annex
+  - "With no speakers, the Public Hearing closed immediately at 7:08 p.m. • Discussion/Recommendation Vice Mayor McCoryn moved to adopt the Annexation Ordinance for Tax Map 16-A-92A as presented, with an effective date of annexation being midnight December 31, 2024; second by Council Member Hooser."
+  - "Gas stations can be loud with engines running, horns honking, loudspeaker announcements, and inconveniences to the residents."
+  - "Being no other speakers, the Public Hearing closed at 7:55 p.m. • Discussion/Recommendation Mayor Boies said we have the potential to make a decision on this."
+- Town of Strasburg, 2024-09-10, document: 25286, https://strasburgva.com/media/25286
+  - "This ADU will allow her family members to save money so they can eventually purchase a house. • Public Hearing The Public Hearing opened at 7:08 p.m. ; with no speakers, the Public Hearing closed immediately. • Discussion/Action Vice Mayor McCoryn said she worked on revising this section in the UDO "
+- Town of Strasburg, 2024-09-03, document: 21831, https://strasburgva.com/media/21831
+  - "Loudspeakers, amplified music, and public address systems shall be permitted only as a component of a town-sanctioned event and/or approved by the Town Council."
+- Town of Strasburg, 2024-08-27, document: 22136, https://strasburgva.com/media/22136
+  - Also mentions: sup
+  - "Being no other speakers, the Public Hearing closed at 7:06 p.m. o Discussion/Recommendation Chairperson Poling said staff had recommended approval for this SUP."
+- Town of Strasburg, 2024-08-13, document: 21871, https://strasburgva.com/media/21871
+  - Also mentions: annex
+  - "With no speakers, the Public Hearing closed immediately at 7:08 p.m. • Discussion/Recommendation Vice Mayor McCoryn moved to adopt the Annexation Ordinance for Tax Map 16-A-92A as presented, with an effective date of annexation being midnight December 31, 2024; second by Council Member Hooser."
+  - "Gas stations can be loud with engines running, horns honking, loudspeaker announcements, and inconveniences to the residents."
+  - "Being no other speakers, the Public Hearing closed at 7:55 p.m. • Discussion/Recommendation Mayor Boies said we have the potential to make a decision on this."
+- Town of Strasburg, 2024-07-09, document: 21441, https://strasburgva.com/media/21441
+  - "Being no other speakers, the public hearing closed at 7:08 p.m. • Discussion/Recommendation Council Member Carter asked about having a sidewalk along the property and DPandPS Otis said this will be required per the UDO."
+- Town of Strasburg, 2024-06-25, document: 21411, https://strasburgva.com/media/21411
+  - "With no speakers, the public hearing closed at 7:06 p.m. • Discussion/Recommendation Chairperson Poling asked how the property was zoned to the west, and it is the Dunmore property."
+  - "Strasburg Planning Commission Meeting Minutes Tuesday, July 25, 2023 Page 7 of 10 Being no other speakers, the Public Hearing closed at 7:51 p.m."
+- Town of Strasburg, 2024-06-11, document: 21381, https://strasburgva.com/media/21381
+  - "Being no other speakers, the Public Hearing closed at 7:14 p.m."
+- Town of Strasburg, 2024-06-11, document: 21501, https://strasburgva.com/media/21501
+  - "Being no other speakers, the public hearing closed at 7:08 p.m. • Discussion/Recommendation Council Member Carter asked about having a sidewalk along the property and DPandPS Otis said this will be required per the UDO."
+- Town of Strasburg, 2024-05-28, document: 21416, https://strasburgva.com/media/21416
+  - "With no speakers, the public hearing closed at 7:06 p.m. • Discussion/Recommendation Chairperson Poling asked how the property was zoned to the west, and it is the Dunmore property."
+  - "Strasburg Planning Commission Meeting Minutes Tuesday, July 25, 2023 Page 7 of 10 Being no other speakers, the Public Hearing closed at 7:51 p.m."
+- Town of Strasburg, 2024-05-06, document: 21376, https://strasburgva.com/media/21376
+  - "Being no other speakers, the Public Hearing closed at 7:14 p.m."
+- Town of Strasburg, 2024-03-14, document: 21046, https://strasburgva.com/media/21046
+  - "Data center. 6."
+- Town of Strasburg, 2024-01-23, document: 8856, https://strasburgva.com/media/8856
+  - "Virginia Power and NOVEC have available lists of trees suitable for planting under or near overhead utility lines. 6."
+  - "Being no other speakers, the Public Hearing closed at 7:05 p.m. • Discussion/Recommendation:"
+  - "The Public Hearing opened at 7:13 and with no speakers, closed immediately. • Discussion/Recommendation:"
+  - "The Public Hearing opened at 7:23 and closed immediately with no speakers. • Discussion/Recommendation:"
+- Town of Strasburg, 2024-01-23, document: 21286, https://strasburgva.com/media/21286
+  - "Being no other speakers, the Public Hearing closed at 7:36 p.m. • Discussion/Recommendation Chairperson Poling asked about lots H – Q that were shown on the slide; he couldn’t locate these."
 - Loudoun County LandMARC, 2026-11-23, portal record: BLDR-2026-055927 Building Residential - Addition, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/27f163eb-da49-4a1b-92ca-510566729e96
   - Agenda item: search: Chesterfield
   - "BLDR-2026-055927. Building Residential - Addition. Submitted - Online. Remove and replace open 17'9"x11' upper deck and a covered 17'9"x15' lower porch with sunspace windows, and an open 4'x4' landing with stairs and beadboard deck skirting. Address 114 CHESTERFIELD PL SW LEESBURG VA 20175. Applied "
@@ -13232,9 +14754,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2026-08-18, portal record: GASR-2026-040843 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/920a2f9f-ad56-40e2-abae-c1e4d08b9941
   - Agenda item: search: natural gas
   - "GASR-2026-040843. Gas (Residential) - Replacement. Cancelled. Replace natural gas water heater with new natural gas tankless water heater. Address 44110 ASHBURN SHOPPING PLZ ASHBURN VA 20147. Applied 2026-08-18"
-- Loudoun County LandMARC, 2026-08-14, portal record: GASR-2026-040465 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/52a09d4c-be26-49dd-8d97-6166d20282d0
-  - Agenda item: search: natural gas
-  - "GASR-2026-040465. Gas (Residential) - Replacement. Finaled. Replace 100 Gallon Natural Gas Heater.. Address 35801 MILLVILLE RD MIDDLEBURG VA 20117. Applied 2026-08-14"
 - Loudoun County LandMARC, 2026-07-29, portal record: BLDC-2026-037614 Building Commercial - Alteration, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/b3b23295-330d-4291-a05e-6de4cb2d3b2b
   - Agenda item: search: turbine
   - "BLDC-2026-037614. Building Commercial - Alteration. In Review. Below is a brief description of the changes being made to the RTE 643 Booster Pump Station. Location: 301 Sycolin Rd SE, Leesburg, VA 20175 Station changes: HVAC Exhaust fan 1 will be moved to in front of the man-door on the south wall, "
@@ -13253,9 +14772,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2026-06-08, portal record: GASR-2026-027414 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/799aac77-ad26-41e5-a41e-8d3c0f933014
   - Agenda item: search: natural gas
   - "GASR-2026-027414. Gas (Residential) - Replacement. Issued. REPLACE 75GAL NATURAL GAS WATER HEATER. Address 42039 ZIRCON DR ALDIE VA 20105. Applied 2026-06-08"
-- Loudoun County LandMARC, 2026-05-29, portal record: GASR-2026-025980 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/b0aa8747-086b-4a36-9cee-e5ada811d0ad
-  - Agenda item: search: natural gas
-  - "GASR-2026-025980. Gas (Residential) - Replacement. Issued. Replacement of natural gas water heater. Address 41669 BRANDENSTEIN DR ALDIE VA 20105. Applied 2026-05-29"
 - Loudoun County LandMARC, 2026-05-19, portal record: GASR-2026-024292 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/2eb49efb-88bb-42ec-834e-1f33a4db9ceb
   - Agenda item: search: natural gas
   - "GASR-2026-024292. Gas (Residential) - Replacement. Issued. natural gas water heater replacement. Address 21954 GREENTREE TER STERLING VA 20164. Applied 2026-05-19"
@@ -13308,7 +14824,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: search: energy center
   - Also mentions: site plan
   - "Request for signature to confirmation that Evergreen Energy Center's site plan conforms with all local ordinances as needed for State DEQ Permit By Rule review.."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2025-09-23, portal record: BLDR-2025-043883 Building Residential - County Typical Deck, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/da36c3eb-ce3e-4c78-954c-03a731bcabe0
   - Agenda item: search: Chesterfield
   - "BLDR-2025-043883. Building Residential - County Typical Deck. Finaled. Build new 21' x 3' Open Deck extension onto existing open deck - County Typical.. Address 133 CHESTERFIELD PL SW LEESBURG VA 20175. Applied 2025-09-23"
@@ -13321,7 +14837,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2025-08-07, portal record: LEGI-2025-0032 Legislative Land Development Application, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3a86375a-34bf-419e-a5af-1f77fc444bcd
   - Agenda item: search: energy center
   - "Berwick Energy Center, LLC:"
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2025-07-31, portal record: GASR-2025-035849 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3a655bb3-8851-40e7-9439-33add62c58fc
   - Agenda item: search: natural gas
   - "GASR-2025-035849. Gas (Residential) - Replacement. Finaled. 50 Gallon Gas Natural Gas. Address 215 ASHTON DR SW LEESBURG VA 20175. Applied 2025-07-31"
@@ -13364,6 +14880,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2024-11-25, portal record: GASR-2024-060347 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/ba99e29f-eac5-4205-a04a-561c9c5c6116
   - Agenda item: search: natural gas
   - "GASR-2024-060347. Gas (Residential) - Replacement. Finaled. Gas Water heater replacement. Natural gas. Address 120 BALCH SPRINGS CIR SE LEESBURG VA 20175. Applied 2024-11-25"
+- Loudoun County LandMARC, 2024-11-25, portal record: GASR-2024-060532 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/0258a390-782a-4c95-b1fd-4778f6c827d4
+  - Agenda item: search: natural gas
+  - "GASR-2024-060532. Gas (Residential) - Replacement. On Hold. gas furnace replacement 80% 80,000 BTU- natural gas. Address 21808 KINGS CROSSING TER ASHBURN VA 20147. Applied 2024-11-25"
 - Loudoun County LandMARC, 2024-11-10, portal record: GASR-2024-059556 Gas (Residential) - Alteration, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/e63214b0-da24-4d6b-8859-4ce488985231
   - Agenda item: search: natural gas
   - "GASR-2024-059556. Gas (Residential) - Alteration. Finaled. Install 40 gallon natural gas, natural draft water heater replacing existing natural gas, natural draft water heater in same location.. Address 47711 SANDBANK SQ STERLING VA 20165. Applied 2024-11-10"
@@ -13373,6 +14892,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2024-10-29, portal record: PLAT-2024-0307 Plat - Tier 1 - Easements (ESMT), or Dedication Plats (DEDI), https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/f3945825-6b12-48cc-b46a-0edc1e541e40
   - Agenda item: search: Vantage
   - "PLAT-2024-0307. Plat - Tier 1 - Easements (ESMT), or Dedication Plats (DEDI). Approved. FAST TRACK - ESMT - Vantage-VA3 associated with EPLAN-2024-0004. Address 43240 DATA DR ASHBURN VA 20147. Applied 2024-10-29"
+- Loudoun County LandMARC, 2024-10-23, portal record: GASR-2024-054543 Gas (Residential) - Alteration, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/785abfb6-73fd-4252-8455-9a0d50ef352c
+  - Agenda item: search: natural gas
+  - "GASR-2024-054543. Gas (Residential) - Alteration. Finaled. Relocate Existing natural gas Range and Gas supply.. Address 812 CANDLERIDGE CT PURCELLVILLE VA 20132. Applied 2024-10-23"
 - Loudoun County LandMARC, 2024-10-18, portal record: GASR-2024-053863 Gas (Residential) - Replacement, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/56a26a8a-b991-4f38-a292-743e0fa29f3e
   - Agenda item: search: natural gas
   - "GASR-2024-053863. Gas (Residential) - Replacement. Finaled. REPLACE- NATURAL GAS 50GAL HWH. Address 22566 PARKLAND FARMS TER ASHBURN VA 20148. Applied 2024-10-18"
@@ -13433,10 +14955,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2024-01-22, portal record: EPLAN-2024-0004 Engineering Plan Revision, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/705e6b60-3d29-4c4a-a416-0334e8a8e7ef
   - Agenda item: search: Vantage
   - "EPLAN-2024-0004. Engineering Plan Revision. Approved. VANTAGE - VA3 SPAM: Engineering Plan revision (SPAM) proposing revised stormwater management vaults, truck rejection and entry, revised sanitary sewer, revised retaining wall and associated infrstructure.. Address 43240 DATA DR ASHBURN VA 20147. "
-- Loudoun County LandMARC, 2024-01-08, portal record: ELECC-2024-001037 Electrical (Commercial) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/e881cb41-aeb7-404b-8ce9-e24fde77ac40
-  - Agenda item: search: data center
-  - "Electrical Construction for new Data Center.."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
 - Loudoun County LandMARC, 2024-01-08, portal record: GASR-2024-001084 Gas (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/16f623f1-80fe-46fb-9e52-3ffeaa223314
   - Agenda item: search: natural gas
   - "GASR-2024-001084. Gas (Residential) - New Construction. Finaled. INSTALL NATURAL GAS PIPE.. Address 43196 GREELEY SQ ASHBURN VA 20148. Applied 2024-01-08"
@@ -13446,11 +14964,11 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2024-01-03, portal record: PLUMC-2024-000261 Plumbing (Commercial) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/0c238cb6-4da9-41ea-8c31-50e74342ba08
   - Agenda item: search: data center
   - "Commercial Plumbing for new Data Center.."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2024-01-03, portal record: MECHC-2024-000263 Mechanical (Commercial) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/233d3ab1-473e-4dd8-91e1-677469e485dd
   - Agenda item: search: data center
   - "Mechanical Construction for new Data Center.."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2023-12-01, portal record: ELEVM-2023-018426 Elevator Maintenance - Elevator Maintenance, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/be659260-660b-40f1-a737-b4b0f0b95d28
   - Agenda item: search: data center
   - "ELEVM-2023-018426. Elevator Maintenance - Elevator Maintenance. Issued. DATA CENTER. Address 44740 PERFORMANCE CIR ASHBURN VA 20147. Applied 2023-12-01"
@@ -13466,7 +14984,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2023-10-27, portal record: MECHC-2023-012390 Mechanical (Commercial) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/42df56bf-21e4-421c-bb08-17ffadf44dbd
   - Agenda item: search: data center
   - "NEW DATA CENTER."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2023-10-26, portal record: FMOMH-2023-012216 Fire Marshal's Office - Hazardous Material, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/344f3832-b28d-4da4-bab2-97aedaa26823
   - Agenda item: search: data center
   - "FMOMH-2023-012216. Fire Marshal's Office - Hazardous Material. Finaled. Data Center. Address 22125 BRODERICK DR STERLING VA 20166. Applied 2023-10-26"
@@ -13525,7 +15043,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: search: data center
   - Also mentions: site plan
   - "REQUEST APPROVAL OF A SITE PLAN (STPL) FOR THE CONSTRUCTION OF A DATA CENTER BUILDING AND ASSOCIATED DRIVE AISLES, PARKING AND UTILITY INFRASTRUCTURE, IN THE PLANNED DEVELOPMENT- RESEARCH AND DEVELOPMENT PARK (PDRDP) ZONING DISTRICT."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2022-08-16, portal record: Z20602230101 Zoning (Residential) - Pool, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/AF357E7B-D69C-49B9-BA8C-B3F14339656A
   - Agenda item: search: Expedition
   - "Z20602230101. Zoning (Residential) - Pool. Cancelled. SWIMMING POOL. Address 23146 EXPEDITION DR ASHBURN VA 20148. Applied 2022-08-16"
@@ -13566,7 +15084,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: search: data center
   - Also mentions: site plan
   - "REQUEST APPROVAL OF A MODIFIED PROCESS SITE PLAN (STMP) FOR DATA CENTER AND SUPPORT FACILITIES, IN THE PLANNED DEVELOPMENT- INDUSTRIAL PARK (PDIP) ZONING DISTRICT."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2020-09-10, portal record: Z00361760101 Zoning (Residential) - Addition, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/00F372E9-BB2D-485D-BDEB-1B37776C3688
   - Agenda item: search: Expedition
   - "Z00361760101. Zoning (Residential) - Addition. Issued. OPEN PORCH W/ STORAGE UNDER & OPEN DECK. Address 23123 EXPEDITION DR ASHBURN VA 20148. Applied 2020-09-10"
@@ -13577,7 +15095,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: search: data center
   - Also mentions: site plan
   - "REQUEST APPROVAL OF A SITE PLAN AMENDMENT (SPAM) TO SPAM-2018-0111 FORA DATA CENTER, IN THE PLANNED DEVELOPMENT-INDUSTRIAL PARK (PDIP) ZONING DISTRICT."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2020-04-08, portal record: APPL-2020-0002 Appeal - Appeal, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3F46403A-3DBD-430E-AB15-249BDFF740C2
   - Agenda item: search: Brunswick
   - "APPL-2020-0002. Appeal - Appeal. Withdrawn. CARPORT NOV : Kim La, is requesting an Appeal on 1804 N. Brunswick Street, Sterling VA, PIN # 020-10-8190 regarding a carport that was built in 2015.. Address 1804 BRUNSWICK ST N STERLING VA 20164. Applied 2020-04-08"
@@ -13590,7 +15108,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2019-10-02, portal record: O80240720101 ARCOLA CENTER PROJECT, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/7884BF2F-DD94-4CAE-A350-5DC311F2A712
   - Agenda item: search: data center
   - "DATA CENTER W/FULL FIT UP."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2019-09-27, portal record: AGDT-2019-0311 Agricultural District - Application, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/EBFC48C8-B4EA-48D8-B4B1-6C92B2D5E82C
   - Agenda item: search: Remington
   - "AGDT-2019-0311. Agricultural District - Application. Approved. REMINGTON, JONATHAN R & LAURIE A : 2019 REVIEW/RENEWAL NCS. Address 15724 TRAPSHIRE CT WATERFORD VA 20197. Applied 2019-09-27"
@@ -13618,6 +15136,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2019-07-30, portal record: Z90327470101 Zoning (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/A66E371D-C6EA-4563-AB96-B567A520D570
   - Agenda item: search: Louisa
   - "Z90327470101. Zoning (Residential) - New Construction. Finaled. TH/B60 LOUISA/ELE J/DECK/LOFT. Address 45400 DAVENO SQ STERLING VA 20164. Applied 2019-07-30"
+- Loudoun County LandMARC, 2019-07-26, portal record: B90325230100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/7EC0C684-F7D1-4212-8018-04637A4765C3
+  - Agenda item: search: Louisa
+  - "B90325230100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELE H/DECK #1. Address 45399 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
 - Loudoun County LandMARC, 2019-07-26, portal record: B90325280100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/F9964C96-1BAD-412E-AA54-6C8FCB01599B
   - Agenda item: search: Louisa
   - "B90325280100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELE H/DECK #1. Address 45391 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
@@ -13627,18 +15148,15 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2019-07-26, portal record: B90325240100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/07EC4BFE-31FA-4199-8992-0A877DE1E7A6
   - Agenda item: search: Louisa
   - "B90325240100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELE L/DECK #1. Address 45395 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
-- Loudoun County LandMARC, 2019-07-26, portal record: B90325230100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/7EC0C684-F7D1-4212-8018-04637A4765C3
+- Loudoun County LandMARC, 2019-07-26, portal record: B90325210100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/BAFA21BD-C481-4A1F-B303-6FC1FE052B78
   - Agenda item: search: Louisa
-  - "B90325230100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELE H/DECK #1. Address 45399 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
+  - "B90325210100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELE J/DECK#1/LOFT. Address 45397 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
 - Loudoun County LandMARC, 2019-07-26, portal record: B90325270100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/6BBC997B-08F7-489A-8CB9-7A21A5F18841
   - Agenda item: search: Louisa
   - "B90325270100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELE J/DECK#1/LOFT. Address 45393 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
 - Loudoun County LandMARC, 2019-07-26, portal record: B90325220100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5ECBA3C4-9655-400F-8538-D31F6F44FFF1
   - Agenda item: search: Louisa
   - "B90325220100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELE L/DECK#1/LOFT. Address 45401 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
-- Loudoun County LandMARC, 2019-07-26, portal record: B90325210100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/BAFA21BD-C481-4A1F-B303-6FC1FE052B78
-  - Agenda item: search: Louisa
-  - "B90325210100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELE J/DECK#1/LOFT. Address 45397 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
 - Loudoun County LandMARC, 2019-07-26, portal record: Z90325240101 Zoning (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/189B6428-F9EA-49C2-8128-AFA98B31AD41
   - Agenda item: search: Louisa
   - "Z90325240101. Zoning (Residential) - New Construction. Finaled. TH/B60 LOUISA/ELE L/DECK #1. Address 45395 DAVENO SQ STERLING VA 20164. Applied 2019-07-26"
@@ -13729,15 +15247,18 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2019-03-26, portal record: Z90237500101 ONE LOUDOUN PROJECT, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/576DFABF-78C3-4D6B-A1E7-E11BB7F5299E
   - Agenda item: search: Potomac
   - "Z90237500101. Zoning (Residential) - New Construction. Finaled. ONE LOUDOUN PROJECT. POTOMAC. Address 44815 AUDUBON SQ Unit: 422 ASHBURN VA 20147. Applied 2019-03-26"
+- Loudoun County LandMARC, 2019-03-12, portal record: B90226890100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/E42E2D43-3F5B-4F5B-919F-DE3F0543B48F
+  - Agenda item: search: Louisa
+  - "B90226890100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ ELEV K/ DECK #1/. Address 45367 DAVENO SQ STERLING VA 20164. Applied 2019-03-12"
 - Loudoun County LandMARC, 2019-03-12, portal record: B90226910100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/167799A6-4CA5-4367-A383-E6F0F6315F02
   - Agenda item: search: Louisa
   - "B90226910100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ ELEV J/ DECK #1. Address 45363 DAVENO SQ STERLING VA 20164. Applied 2019-03-12"
 - Loudoun County LandMARC, 2019-03-12, portal record: B90227010100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/9E433D57-9601-4DB2-923B-B2589282A877
   - Agenda item: search: Louisa
   - "B90227010100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ ELEV H/ DECK #1. Address 45357 DAVENO SQ STERLING VA 20164. Applied 2019-03-12"
-- Loudoun County LandMARC, 2019-03-12, portal record: B90226890100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/E42E2D43-3F5B-4F5B-919F-DE3F0543B48F
+- Loudoun County LandMARC, 2019-03-12, portal record: B90226870100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/D6E2F9AE-B39A-4EFD-B267-87F1B127FF4C
   - Agenda item: search: Louisa
-  - "B90226890100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ ELEV K/ DECK #1/. Address 45367 DAVENO SQ STERLING VA 20164. Applied 2019-03-12"
+  - "B90226870100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ ELEV J/ DECK #1/ LOFT. Address 45369 DAVENO SQ STERLING VA 20164. Applied 2019-03-12"
 - Loudoun County LandMARC, 2019-03-12, portal record: B90226920100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/31DA2701-7CE1-428B-83CA-1CF5A54556C1
   - Agenda item: search: Louisa
   - "B90226920100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ ELEV L/ DECK #1/ LOFT. Address 45361 DAVENO SQ STERLING VA 20164. Applied 2019-03-12"
@@ -13750,9 +15271,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2019-03-12, portal record: B90227020100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/917E3953-CA36-4045-B3C9-A941ADAE7DF5
   - Agenda item: search: Louisa
   - "B90227020100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ ELEV L/ DECK #1/ LOFT. Address 45355 DAVENO SQ STERLING VA 20164. Applied 2019-03-12"
-- Loudoun County LandMARC, 2019-03-12, portal record: B90226870100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/D6E2F9AE-B39A-4EFD-B267-87F1B127FF4C
-  - Agenda item: search: Louisa
-  - "B90226870100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ ELEV J/ DECK #1/ LOFT. Address 45369 DAVENO SQ STERLING VA 20164. Applied 2019-03-12"
 - Loudoun County LandMARC, 2019-03-05, portal record: P90211140101 Plumbing (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/CD8FED4C-4FB5-49A9-B788-EFA9E3058670
   - Agenda item: search: Louisa
   - "P90211140101. Plumbing (Residential) - New Construction. Finaled. TH/B60 LOUISA/ELEVH/ DECK 1. Address 45354 DAVENO SQ STERLING VA 20164. Applied 2019-03-05"
@@ -13765,15 +15283,18 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2019-02-14, portal record: B90211140100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/0D0752C9-947A-4407-8A69-F36F5DB97DCE
   - Agenda item: search: Louisa
   - "B90211140100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEVH/ DECK 1. Address 45354 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
-- Loudoun County LandMARC, 2019-02-14, portal record: B90211180100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/1D7900EC-0A89-4D05-B8B6-8521033F7A81
-  - Agenda item: search: Louisa
-  - "B90211180100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEV H/ DECK 1. Address 45360 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
 - Loudoun County LandMARC, 2019-02-14, portal record: B90211210100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/7B66B6D4-1D5A-455F-B523-E27A6E4BCA54
   - Agenda item: search: Louisa
   - "B90211210100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEV J/ DECK 1/. Address 45366 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
+- Loudoun County LandMARC, 2019-02-14, portal record: B90211180100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/1D7900EC-0A89-4D05-B8B6-8521033F7A81
+  - Agenda item: search: Louisa
+  - "B90211180100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEV H/ DECK 1. Address 45360 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
 - Loudoun County LandMARC, 2019-02-14, portal record: B90211200100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/40A428D9-D178-4E8E-A429-BE5A936EFA8C
   - Agenda item: search: Louisa
   - "B90211200100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEV L/ DECK 1/ LOFT. Address 45364 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
+- Loudoun County LandMARC, 2019-02-14, portal record: B90211170100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/CB35A113-1A4A-4A7D-B2D4-66614C2ED695
+  - Agenda item: search: Louisa
+  - "B90211170100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEV J/ DECK 1/ LOFT/BEDRM. Address 45358 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
 - Loudoun County LandMARC, 2019-02-14, portal record: B90211190100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/02E19CD3-584C-48FD-820F-B4CDA8FB04FD
   - Agenda item: search: Louisa
   - "B90211190100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEV K/ DECK 1/ LOFT/BEDRM. Address 45362 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
@@ -13783,9 +15304,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2019-02-14, portal record: B90211130100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/AF11733F-F332-4D7C-A2B4-47E756ED1DC7
   - Agenda item: search: Louisa
   - "B90211130100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEV J/ DECK 1/ LOFT/BEDRM. Address 45352 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
-- Loudoun County LandMARC, 2019-02-14, portal record: B90211170100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/CB35A113-1A4A-4A7D-B2D4-66614C2ED695
-  - Agenda item: search: Louisa
-  - "B90211170100. Building Residential - New Construction. Finaled. TH/B60 LOUISA/ELEV J/ DECK 1/ LOFT/BEDRM. Address 45358 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
 - Loudoun County LandMARC, 2019-02-14, portal record: Z90211140101 Zoning (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/8A41D858-11F8-4A20-855A-BDDAB22ED31D
   - Agenda item: search: Louisa
   - "Z90211140101. Zoning (Residential) - New Construction. Finaled. TH/B60 LOUISA/ELEVH/ DECK 1. Address 45354 DAVENO SQ STERLING VA 20164. Applied 2019-02-14"
@@ -13846,11 +15364,11 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2018-02-09, portal record: Z80240720101 ARCOLA CENTER PROJECT, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3CA62F3A-A0B8-4793-9AA8-24E9373BCE4E
   - Agenda item: search: data center
   - "DATA CENTER W/FULL FIT UP."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2018-02-09, portal record: B80240720100 ARCOLA CENTER PROJECT, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/B28C1FE0-890E-49C9-A100-30FFD87AD827
   - Agenda item: search: data center
   - "DATA CENTER W/FULL FIT UP."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2018-02-06, portal record: Z80238330101 Zoning (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/642B152A-B9D6-46C8-8564-69BB0CD01167
   - Agenda item: search: Hopewell
   - "Z80238330101. Zoning (Residential) - New Construction. Finaled. SFD/HOPEWELL WOPTIONS. Address 41348 LAVENDER BREEZE CIR ALDIE VA 20105. Applied 2018-02-06"
@@ -13878,9 +15396,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2017-10-17, portal record: E70407920103 Electrical (Commercial) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/33D60BDF-C958-4331-9DDD-445C69DA017B
   - Agenda item: search: Potomac
   - "E70407920103. Electrical (Commercial) - New Construction. Finaled. POTOMAC. Address 44860 AUDUBON SQ Unit: 225 ASHBURN VA 20147. Applied 2017-10-17"
-- Loudoun County LandMARC, 2017-10-13, portal record: E70407890102 Electrical (Commercial) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/E220F73F-D3F9-4688-AD20-83F48BD9AE37
-  - Agenda item: search: Potomac
-  - "E70407890102. Electrical (Commercial) - New Construction. Finaled. POTOMAC. Address 44860 AUDUBON SQ Unit: 525 ASHBURN VA 20147. Applied 2017-10-13"
 - Loudoun County LandMARC, 2017-10-11, portal record: E70407920102 Electrical (Commercial) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/1C565B64-6948-4B57-88B1-C0CA6B6F21E9
   - Agenda item: search: Potomac
   - "E70407920102. Electrical (Commercial) - New Construction. Finaled. POTOMAC. Address 44860 AUDUBON SQ Unit: 225 ASHBURN VA 20147. Applied 2017-10-11"
@@ -13920,7 +15435,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2016-11-29, portal record: X20162930001 Land Disturbance - Infrastructure/Commercial, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/21FE9FF7-710A-477D-BD4F-7033F7556F1E
   - Agenda item: search: data center
   - "DATA CENTER, BONDED GRADING,."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2016-11-07, portal record: O50456410101 Certificate of Occupancy - Residential, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/5A88A2D5-2A61-4203-B1C4-F35E0B16C97E
   - Agenda item: search: Rappahannock
   - "O50456410101. Certificate of Occupancy - Residential. Issued Certificate of Occupancy. SFD/RAPPAHANNOCK/ELEV F/2 CAR FRONT LOAD. Address 35683 KEDLESTON CT ROUND HILL VA 20141. Applied 2016-11-07"
@@ -14116,7 +15631,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2015-02-19, portal record: E50311090001 Electrical (Commercial) Permit, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/CFC1104F-D8F4-4E86-B03F-3BF2867A46BF
   - Agenda item: search: power plant
   - "POWER FOR WELL PUMP-POWER PLANT."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2015-01-06, portal record: E50288840001 Electrical (Residential) Permit, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/78956E85-A23E-4A9F-A717-EDFF8F793F18
   - Agenda item: search: generator
   - "E50288840001. Electrical (Residential) Permit. Expired. GENERATOR. Address 12855 TAYLORS VALLEY LN LOVETTSVILLE VA 20180. Applied 2015-01-06"
@@ -14132,7 +15647,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2014-10-09, portal record: X20142560001 Land Disturbance - Infrastructure/Commercial, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/45C8F2A8-205A-46D4-94A9-4DD11EA6DF78
   - Agenda item: search: power plant
   - "POWER PLANT, BONDED GRADING, E RT 705/S RT 620."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2014-10-06, portal record: Z40417420101 Zoning (Residential) - County Typical Deck, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/12122EF0-B781-4F95-AF16-8ABEE1538FA0
   - Agenda item: search: Expedition
   - "Z40417420101. Zoning (Residential) - County Typical Deck. Finaled. STEPS AND LANDING CO/TYPICAL. Address 23115 EXPEDITION DR ASHBURN VA 20148. Applied 2014-10-06"
@@ -14403,6 +15918,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2011-08-11, portal record: E10174880101 Electrical (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/2E93C159-283A-4EE3-975D-F6DBCBAA594A
   - Agenda item: search: Warren
   - "E10174880101. Electrical (Residential) - New Construction. Finaled. TH/WARREN/DECK. Address 42670 OREFIELD TER ASHBURN VA 20148. Applied 2011-08-11"
+- Loudoun County LandMARC, 2011-06-22, portal record: ZCOR-2011-0128 Zoning Correspondence - Determinations & Verifications (ZCOR), https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/61AEE888-ED54-4C4E-A7B6-3189FD901FB0
+  - Agenda item: search: Remington
+  - "ZCOR-2011-0128. Zoning Correspondence - Determinations & Verifications (ZCOR). Completed. PLANNING VERIFICATION REMINGTON APTS R16 : Kathleen Mitchell of The Planning and Zoning Resource Corporation requests a zoning verification letter for the parcel identified as 21000 Stanford Square, Dulles, VA,"
 - Loudoun County LandMARC, 2011-06-20, portal record: Z10174890101 Zoning (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/2C0F434B-C5FD-43FF-8D36-0E218ACA6624
   - Agenda item: search: Warren
   - "Z10174890101. Zoning (Residential) - New Construction. Finaled. TH/WARREN/DECK. Address 42678 OREFIELD TER ASHBURN VA 20148. Applied 2011-06-20"
@@ -14512,7 +16030,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: search: data center
   - Also mentions: site plan
   - "REQUEST APPROVAL OF A SITE PLAN REVISION TO PREVIOUSLY APPROVED PLANS (STPR 2007-0032) FOR CONSTRUCTION OF GENERAL OFFICE AND DATA CENTER IN THE PLANNED DEVELOPMENT INDUSTRIAL PARK (PDIP) ZONING DISTRICT. er."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2008-04-29, portal record: E60236710001 Electrical (Residential) - Alteration, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/57C5412A-05DE-42A4-AA8C-F30B129D3809
   - Agenda item: search: generator
   - "E60236710001. Electrical (Residential) - Alteration. Expired. GENERATOR. Address 19410 EBENEZER CHURCH RD ROUND HILL VA 20141. Applied 2008-04-29"
@@ -14535,7 +16053,10 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: search: data center
   - Also mentions: site plan
   - "REQUEST APPROVAL OF SITE PLAN REVISION TO STPL-2006-0075 FOR CONSTRUCTION OF 238,000 SQUARE FEET OF GENERAL OFFICE AND 358,540 SQUARE FEET OF DATA CENTER IN THE PLANNED DEVELOPMENT INDUSTRIAL PARK (PDIP) ZONING DISTRICT."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
+- Loudoun County LandMARC, 2007-05-31, portal record: ZCOR-2007-0174 Zoning Correspondence - Determinations & Verifications (ZCOR), https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/FC01C0D4-F5A8-4144-92FB-82383300C98F
+  - Agenda item: search: Potomac
+  - "ZCOR-2007-0174. Zoning Correspondence - Determinations & Verifications (ZCOR). Completed. CASCADES POTOMAC TERRACE ENTRANCE 3 : Martha Kaczmarskyj of the Cascades Community Association requests a determination as to the permissibility of permanently closing the east entrance to River Meadows Terrace"
 - Loudoun County LandMARC, 2007-05-01, portal record: Z70126130101 COMMONWEALTH CENTER PROJECT, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/627EE0D9-EFDE-42C5-8E2B-2A272E0B4DD4
   - Agenda item: search: data center
   - "Z70126130101. Zoning (Commercial) - New Construction. Finaled. COMMONWEALTH CENTER PROJECT. DATA CENTER. Address 45005 RUSSELL BRANCH PKWY ASHBURN VA 20147. Applied 2007-05-01"
@@ -14567,7 +16088,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: search: data center
   - Also mentions: site plan
   - "REQUEST APPROVAL OF A SITE PLAN FOR 238,000 SQUARE FEET OFFICE BUILDING AND 356,400 SQUARE DATA CENTER WITH PARKING LOTS, UTILITIES AND STORM DRAINAGE. er."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2006-10-24, portal record: G60137920102 Gas (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/72B34387-ED09-41AC-94FF-7008A25617AE
   - Agenda item: search: Brunswick
   - "G60137920102. Gas (Residential) - New Construction. Finaled. SFD/BRUNSWICK. Address 41779 BRISTOW MANOR DR ASHBURN VA 20148. Applied 2006-10-24"
@@ -14967,11 +16488,11 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2003-01-28, portal record: Z30061720101 UNIVERSITY CENTER PROJECT, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/B9F20F32-EE0C-48B3-A9AC-46C108ECDD09
   - Agenda item: search: data center
   - "INTERIOR RENOVATION TO DATA CENTER."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2003-01-28, portal record: B30061720100 UNIVERSITY CENTER PROJECT, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/66102C71-C924-4900-B9A3-449BCE5C898B
   - Agenda item: search: data center
   - "INTERIOR RENOVATION TO DATA CENTER."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2002-12-23, portal record: B20265360100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/99676DCC-8CB9-4683-B7BA-C3D263560C66
   - Agenda item: search: Remington
   - "B20265360100. Building Residential - New Construction. Finaled. SFD/REMINGTON. Address 43880 PARAMOUNT PL CHANTILLY VA 20152. Applied 2002-12-23"
@@ -14987,9 +16508,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 2002-12-23, portal record: B20265350100 Building Residential - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/EDC0AE9B-FD61-4C43-ACDD-EEABE301492F
   - Agenda item: search: Remington
   - "B20265350100. Building Residential - New Construction. Finaled. SFD/REMINGTON. Address 43876 PARAMOUNT PL CHANTILLY VA 20152. Applied 2002-12-23"
-- Loudoun County LandMARC, 2002-12-23, portal record: G20265360101 Gas (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/617A02A5-C992-4AEA-8434-64AE57234635
-  - Agenda item: search: Remington
-  - "G20265360101. Gas (Residential) - New Construction. Finaled. SFD/REMINGTON. Address 43880 PARAMOUNT PL CHANTILLY VA 20152. Applied 2002-12-23"
 - Loudoun County LandMARC, 2002-11-22, portal record: G20081050102 Gas (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/05B918BB-E680-4394-9AB1-210C3D32161A
   - Agenda item: search: Yorktown
   - "G20081050102. Gas (Residential) - New Construction. Finaled. SFD/YORKTOWN. Address 37175 RIVERMILL WAY PURCELLVILLE VA 20132. Applied 2002-11-22"
@@ -15169,12 +16687,12 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Also mentions: site plan
   - "UNIVERSITY CENTER - PSINET-DATA CENTER :"
   - "Final site plan approval proposing 337,566 square foot data center, underground parking facility and associated improvements.."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2000-03-19, portal record: ZCOR-2000-0095 Zoning Correspondence - Determinations & Verifications (ZCOR), https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/D81B1CB2-93B4-4D13-A8EC-9B5E62C5D819
   - Agenda item: search: data center
   - "PSINET'S DATA CENTER :"
   - "Request for Zoning Administrator's Opinion regarding PSINet's Data Center at "University Center" in Loudoun County, Virginia."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 2000-03-14, portal record: P00039290101 Plumbing (Residential) - New Construction, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/3B1707F1-5E97-45FF-9AA9-C8D6232157B7
   - Agenda item: search: Cumberland
   - "P00039290101. Plumbing (Residential) - New Construction. Cancelled. SFD/CUMBERLAND. Address 19862 MELLON CIR ASHBURN VA 20147. Applied 2000-03-14"
@@ -15352,7 +16870,7 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Loudoun County LandMARC, 1991-11-14, portal record: CPAP-1991-0540 Engineering Plan, https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/EB31B4F2-ADEA-4853-94A9-4A5357FCC300
   - Agenda item: search: power plant
   - "APPROVAL OF CONSTRUCTION PLANS AND PROFILES FOR CONSTRUCTION OF PRIVATE ACCESS ROADWAY FROM RT 653 TO PATOWMACK POWER PLANT SITE."
-  - GEM plants in the same county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station
+  - GEM plants in the same county: Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station, Amazon IAD-120/121/122 Data Center power station
 - Loudoun County LandMARC, 1990-10-30, portal record: SBPR-1990-0026 Plat - Tier 3 - Preliminary/Record Plat (SBPR) or Record Plat (SBRD), https://loudouncountyvaeg.tylerhost.net/prod/selfservice/#/permit/08CB543B-D894-47F3-BE5F-451FF6A29157
   - Agenda item: search: Warren
   - "SBPR-1990-0026. Plat - Tier 3 - Preliminary/Record Plat (SBPR) or Record Plat (SBRD). Approved. WARREN : PRELIMINARY/RECORD PLAT APPROVAL FOR 2 A3 LOTS. Applied 1990-10-30"
@@ -15404,6 +16922,18 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Manassas land use, 4202-10-08, portal record: BLDC-2027-0050 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/8015f913-3f54-4977-afcf-321f31f6918d
   - Agenda item: search: data center
   - "Zumot Data Center."
+- City of Manassas land use, 2026-12-01, portal record: BLDC-2027-0094 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/2e81c316-3a57-4e01-8741-ba4a84b2ee9d
+  - Agenda item: search: data center
+  - "Zumot Data Center."
+  - "DATA CENTER - BLDG "B" (IAD 317 TI) TENANT ALTER ROMP #7."
+- City of Manassas land use, 2026-12-01, portal record: BLDC-2027-0093 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/d1b46067-2930-4537-86c9-ee6404a890f3
+  - Agenda item: search: data center
+  - "Zumot Data Center."
+  - "DATA CENTER - BLDG "B" (IAD 317 TI) TENANT ALTER ROMP #6."
+- City of Manassas land use, 2026-12-01, portal record: BLDC-2027-0095 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/60e76951-588d-4cef-b5e0-7cdaab3141c6
+  - Agenda item: search: data center
+  - "Zumot Data Center."
+  - "DATA CENTER - BLDG "B" (IAD 317 TI) TENANT ALTER ROMP #8."
 - City of Manassas land use, 2026-11-29, portal record: ELEC-2027-0094 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/acaf7d68-cdae-4aff-a7e4-c83cfddf1bc6
   - Agenda item: search: data center
   - "Zumot Data Center."
@@ -15461,16 +16991,16 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0024 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/dc082bd7-08b9-4133-8f50-1a5ebb77028d
   - Agenda item: search: data center
   - "Zumot Data Center."
-- City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0019 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/a7eea448-5dc8-4c3d-b088-b83b3a6a5346
+- City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0023 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/e4aa6ea2-7672-4b12-adba-0f3c06acb3a2
+  - Agenda item: search: data center
+  - "Zumot Data Center."
+- City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0022 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/b8595f27-b704-4128-b4e3-11bed53996cd
   - Agenda item: search: data center
   - "Zumot Data Center."
 - City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0020 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/9517e4a8-f92e-41df-8275-40f4573199be
   - Agenda item: search: data center
   - "Zumot Data Center."
-- City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0023 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/e4aa6ea2-7672-4b12-adba-0f3c06acb3a2
-  - Agenda item: search: data center
-  - "Zumot Data Center."
-- City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0022 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/b8595f27-b704-4128-b4e3-11bed53996cd
+- City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0019 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/a7eea448-5dc8-4c3d-b088-b83b3a6a5346
   - Agenda item: search: data center
   - "Zumot Data Center."
 - City of Manassas land use, 2026-08-17, portal record: ELEC-2027-0018 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/27d8f7d8-8072-40b3-8b7b-dd586ee64ecd
@@ -15542,6 +17072,14 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Manassas land use, 2025-02-28, portal record: FPP-2025-0045 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/c9fa69c1-9b3d-46ec-ba0a-5f099e0d2055
   - Agenda item: search: data center
   - "Zumot Data Center."
+- City of Manassas land use, 2025-02-27, portal record: 2025-0001-C IAD319 Wakeman Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/d2bb52f8-4b5f-429b-92b0-b942c1c79cbf
+  - Agenda item: search: data center
+  - "IAD319 Wakeman Data Center."
+  - "NEW DATA CENTER."
+- City of Manassas land use, 2025-02-27, portal record: 2025-0001-C IAD319 Wakeman Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/project/d2bb52f8-4b5f-429b-92b0-b942c1c79cbf
+  - Agenda item: search: data center
+  - "IAD319 Wakeman Data Center."
+  - "NEW DATA CENTER."
 - City of Manassas land use, 2025-02-11, portal record: ELEC-2025-0078 Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/f64e73c1-ba53-4730-abd9-c5583b1b1b43
   - Agenda item: search: data center
   - "Zumot Data Center."
@@ -15585,9 +17123,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Manassas land use, 2024-06-24, portal record: GAS-2024-0224 Gas - Residential, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/d45f9bb9-97aa-46af-868b-8ad969172528
   - Agenda item: search: generator
   - "GAS-2024-0224. Gas - Residential. Finaled. NEW GENERATOR. Address 9504 TUDOR OAKS DR MANASSAS VA 20110. Applied 2024-06-24"
-- City of Manassas land use, 2024-06-04, portal record: ELEV-2024-0090 Project Gold Manassas, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/6742b7dc-30fe-4193-8fd1-eca4fcd39871
-  - Agenda item: search: data center
-  - "DATA CENTER- SITE | SHELL BUILDING ELEVATOR #1."
 - City of Manassas land use, 2024-04-11, portal record: GAS-2024-0189 Gas - Residential, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/bea8b1ca-cd5e-401f-a3b1-58273b22f3a5
   - Agenda item: search: natural gas
   - "GAS-2024-0189. Gas - Residential. Finaled. Exact replacment of a 50 gallon natural gas water heater 40,000 BTU. Address 9335 AMARYLLIS AVE Manassas VA 20110. Applied 2024-04-11"
@@ -15617,12 +17152,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
   - Agenda item: search: data center
   - "Zumot Data Center."
   - "Zumot Data Center - Dean Drive Improvement."
-- City of Manassas land use, 2023-07-31, portal record: BLDE-2024-0001 Project Gold Manassas, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/73457c21-bdc8-41d8-9c73-3bae69c20d12
-  - Agenda item: search: data center
-  - "DATA CENTER- SITE | SHELL BUILDING ELEVATOR #1."
-- City of Manassas land use, 2023-07-31, portal record: BLDE-2024-0003 Project Gold Manassas, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/DFC9CC2D-EC97-40D3-A139-A20CBA21105C
-  - Agenda item: search: data center
-  - "DATA CENTER- SITE | SHELL BUILDING ELEVATOR #3."
 - City of Manassas land use, 2023-06-15, portal record: BLDC-2023-0214 New Structure - Building (Non-Residential), https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/fa6a2ce2-740d-4035-b1a1-9112ef2d8a20
   - Agenda item: search: generator
   - "BLDC-2023-0214. New Structure - Building (Non-Residential). Finaled. INSTALL PAD FOR NEW GENERATOR. Address 9205 PRINCE WILLIAM ST MANASSAS VA 20110. Applied 2023-06-15"
@@ -15776,10 +17305,12 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - City of Manassas land use, 1986-04-23, portal record: 1986-30000005 Variance - Board of Zoning Appeals, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/78371200-734F-4783-9D22-7D20DBFF8561
   - Agenda item: search: Warren
   - "1986-30000005. Variance - Board of Zoning Appeals. Approved. S. WARREN AND MARY LOU POLEN. Applied 1986-04-23"
-- City of Manassas land use, date not shown, portal record: 2025-0001-C IAD319 Wakeman Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/permit/d2bb52f8-4b5f-429b-92b0-b942c1c79cbf
+- City of Manassas land use, date not shown, portal record: 2023-0008-C D2 Tech Park, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/project/b49e68ce-5256-41cf-bbe3-cef264834629
   - Agenda item: search: data center
-  - "IAD319 Wakeman Data Center."
-  - "NEW DATA CENTER."
+  - "Construction of 2 Data Centers."
+- City of Manassas land use, date not shown, portal record: 2023-0003-C Zumot Data Center, https://energovcss24.manassasva.gov/energov_prod/selfservice/#/project/f8e6ccda-cae7-4744-a55c-d5107c666731
+  - Agenda item: search: data center
+  - "Zumot Data Center."
 - Accomack County land use, 2026-10-20, portal record: ELER-001451-2026 Electrical (Residential), https://accomackcountyva-energovpub.tylerhost.net/Apps/SelfService/#/permit/144af733-6aae-4b55-8b50-c05ee6d87a73
   - Agenda item: search: generator
   - "ELER-001451-2026. Electrical (Residential). Issued. 28KW Generator/200 Amp ATS. Address 18412 Willowdale Drive Painter VA 23420. Applied 2026-10-20"
@@ -17127,6 +18658,9 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Fauquier County land use, 2009-10-21, portal record: S0926095 Mechanical (R) - Imported from Keystone Database, https://commdevpay.fauquiercounty.gov/Energov_Prod/SelfService/#/permit/9a764f93-a3e5-4991-84ee-9941214f6c74
   - Agenda item: search: Chesterfield
   - "S0926095. Mechanical (R) - Imported from Keystone Database. Issued. Address 7154 CHESTERFIELD DR Fauquier County VA. Applied 2009-10-21"
+- Fauquier County land use, 2009-08-27, portal record: 10099 Subdivision Potential - Subdivision Potential, https://commdevpay.fauquiercounty.gov/Energov_Prod/SelfService/#/permit/fc7be259-80af-40e3-9a99-97ece2b4afb5
+  - Agenda item: search: Hopewell
+  - "10099. Subdivision Potential - Subdivision Potential. Completed. Address 5554 Hopewell Road, The Plains. Applied 2009-08-27"
 - Fauquier County land use, 2009-08-19, portal record: S0925885 Residential Accessory - New, https://commdevpay.fauquiercounty.gov/Energov_Prod/SelfService/#/permit/d190eba7-c3e8-4eb1-b597-c2731d51a91e
   - Agenda item: search: Warren
   - "S0925885. Residential Accessory - New. CO Issued. Address 4264 WARREN ST Fauquier County VA. Applied 2009-08-19"
@@ -17163,9 +18697,6 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Fauquier County land use, 2008-06-04, portal record: Z0837104 Zoning Permit - Imported from Keystone Database, https://commdevpay.fauquiercounty.gov/Energov_Prod/SelfService/#/permit/bb84ee75-c150-48a8-9518-6503ea5a9f85
   - Agenda item: search: Hopewell
   - "Z0837104. Zoning Permit - Imported from Keystone Database. Issued. Address 4566 HOPEWELL RD Fauquier County VA. Applied 2008-06-04"
-- Fauquier County land use, 2008-05-29, portal record: Z0837045 Zoning Permit - Imported from Keystone Database, https://commdevpay.fauquiercounty.gov/Energov_Prod/SelfService/#/permit/9b076f7e-e3c7-4083-88bf-483d3a5c2d3e
-  - Agenda item: search: Hopewell
-  - "Z0837045. Zoning Permit - Imported from Keystone Database. Issued. Address 6239 HOPEWELL RD Fauquier County VA. Applied 2008-05-29"
 - Fauquier County land use, 2008-04-08, portal record: Z0836389 Zoning Permit - Imported from Keystone Database, https://commdevpay.fauquiercounty.gov/Energov_Prod/SelfService/#/permit/942cec9e-c321-46e0-844a-ce11b472d46b
   - Agenda item: search: Chesterfield
   - "Z0836389. Zoning Permit - Imported from Keystone Database. Issued. Address 7121 CHESTERFIELD DR Fauquier County VA. Applied 2008-04-08"
@@ -17835,12 +19366,378 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Fauquier County land use, date not shown, portal record: BLFN-26-178132 Building - Final, https://commdevpay.fauquiercounty.gov/Energov_Prod/SelfService/#/permit/e6c356c0-b92b-4ca9-a0e4-a1d80dd9d1f9
   - Agenda item: search: Warren
   - "BLFN-26-178132. Building - Final. Passed. Address 4284 WARREN ST MARSHALL VA 20115"
-- Chesterfield County land use (Accela), date not shown, portal record: Date Record Number Record Type Project Name Status Action, https://aca-prod.accela.com/CHESTERFIELD/Cap/CapHome.aspx?module=Planning
+- City of Chesapeake land use (Accela), 2026-11-06, portal record: 11/06/2026 BLD-ELE-RES-2026-02878 Residential Electrical Permit Generator Installation / (1) 61 - 100 , (1) 101 - 200 am, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/06/2026 BLD-ELE-RES-2026-02878 Residential Electrical Permit Generator Installation / (1) 61 - 100 , (1) 101 - 200 amp circuits 122 GOLDCREST DR CHESAPEAKE VA 23325 Permit Issued 0 122 GOLDCREST DR CHESAPEAKE VA 23325"
+- City of Chesapeake land use (Accela), 2026-11-06, portal record: 11/06/2026 BLD-ELE-RES-2026-02879 Residential Electrical Permit Generator Installation / (1) 61 - 100 amp circuit 2001 B, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/06/2026 BLD-ELE-RES-2026-02879 Residential Electrical Permit Generator Installation / (1) 61 - 100 amp circuit 2001 BARTON LN CHESAPEAKE VA 23322 Permit Issued 9 2001 BARTON LN CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-11-06, portal record: 11/06/2026 BLD-ELE-RES-2026-02881 Residential Electrical Permit Generator Installation / (1) 61 - 100 amp circuit 229 HI, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/06/2026 BLD-ELE-RES-2026-02881 Residential Electrical Permit Generator Installation / (1) 61 - 100 amp circuit 229 HICKORY RD E CHESAPEAKE VA 23322 Permit Issued 0 229 HICKORY RD E CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-10-23, portal record: 10/23/2026 BLD-GAS-RES-2026-00825 Residential Gas Permit GENERATOR / GAS LINE 1223 SPRUCE LN CHESAPEAKE VA 23320 Permit, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/23/2026 BLD-GAS-RES-2026-00825 Residential Gas Permit GENERATOR / GAS LINE 1223 SPRUCE LN CHESAPEAKE VA 23320 Permit Issued 1 1223 SPRUCE LN CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2026-10-12, portal record: 10/12/2026 BLD-GAS-RES-2026-00781 Residential Gas Permit generator Michael Cantrell 3006 FALMOUTH DR CHESAPEAKE VA 23321, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/12/2026 BLD-GAS-RES-2026-00781 Residential Gas Permit generator Michael Cantrell 3006 FALMOUTH DR CHESAPEAKE VA 23321 Closed 0 3006 FALMOUTH DR CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2026-10-12, portal record: 10/12/2026 BLD-GAS-RES-2026-00779 Residential Gas Permit generator Melvin Spence 2419 MANDOLIN CT CHESAPEAKE VA 23321 Cl, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/12/2026 BLD-GAS-RES-2026-00779 Residential Gas Permit generator Melvin Spence 2419 MANDOLIN CT CHESAPEAKE VA 23321 Closed 0 2419 MANDOLIN CT CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2026-10-12, portal record: 10/12/2026 BLD-GAS-RES-2026-00780 Residential Gas Permit generator Lawrence Walker 304 RIVIARA PL CHESAPEAKE VA 23322 Cl, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/12/2026 BLD-GAS-RES-2026-00780 Residential Gas Permit generator Lawrence Walker 304 RIVIARA PL CHESAPEAKE VA 23322 Closed 0 304 RIVIARA PL CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-09-24, portal record: 09/24/2026 BLD-ELE-RES-2026-02450 Residential Electrical Permit generator - (2) 101-200 Amps Circuits 200 amp transfer s, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/24/2026 BLD-ELE-RES-2026-02450 Residential Electrical Permit generator - (2) 101-200 Amps Circuits 200 amp transfer switch 3904 SAVANNAH DR CHESAPEAKE VA 23322 Closed 1 3904 SAVANNAH DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-09-23, portal record: 09/23/2026 BLD-GAS-RES-2026-00721 Residential Gas Permit GENERATOR 1810 ZEPHYR WAY CHESAPEAKE VA 23323 Permit Issued 1 1, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/23/2026 BLD-GAS-RES-2026-00721 Residential Gas Permit GENERATOR 1810 ZEPHYR WAY CHESAPEAKE VA 23323 Permit Issued 1 1810 ZEPHYR WAY CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2026-09-23, portal record: 09/23/2026 BLD-MEC-RES-2026-02626 Residential Mechanical Permit GENERATOR 1810 ZEPHYR WAY CHESAPEAKE VA 23323 Withdrawn, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/23/2026 BLD-MEC-RES-2026-02626 Residential Mechanical Permit GENERATOR 1810 ZEPHYR WAY CHESAPEAKE VA 23323 Withdrawn 0 1810 ZEPHYR WAY CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2026-09-23, portal record: 09/23/2026 BLD-ELE-RES-2026-02444 Residential Electrical Permit GENERATOR / (1) 61-100 Amps Circuits 1810 ZEPHYR WAY CHE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/23/2026 BLD-ELE-RES-2026-02444 Residential Electrical Permit GENERATOR / (1) 61-100 Amps Circuits 1810 ZEPHYR WAY CHESAPEAKE VA 23323 Permit Issued 1 1810 ZEPHYR WAY CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2026-09-10, portal record: 09/10/2026 BLD-ELE-RES-2026-02353 Residential Electrical Permit Generator Install 2100 SAINT BRIDES RD W CHESAPEAKE VA 2, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/10/2026 BLD-ELE-RES-2026-02353 Residential Electrical Permit Generator Install 2100 SAINT BRIDES RD W CHESAPEAKE VA 23322 Closed 0 2100 SAINT BRIDES RD W CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-07-28, portal record: 07/28/2026 BLD-ELE-RES-2026-01941 Residential Electrical Permit Generator installation - install 24 kW generator and 200, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/28/2026 BLD-ELE-RES-2026-01941 Residential Electrical Permit Generator installation - install 24 kW generator and 200 amp service 932 THATCHER WAY CHESAPEAKE VA 23320 Closed 0 932 THATCHER WAY CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2026-07-07, portal record: 07/07/2026 BLD-GAS-RES-2026-00515 Residential Gas Permit generator Wynn - (1) Outlet 2612 NUMBER TEN LN CHESAPEAKE VA 23, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/07/2026 BLD-GAS-RES-2026-00515 Residential Gas Permit generator Wynn - (1) Outlet 2612 NUMBER TEN LN CHESAPEAKE VA 23323 Closed 1 2612 NUMBER TEN LN CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2026-07-02, portal record: 07/02/2026 BLD-MEC-RES-2026-01752 Residential Mechanical Permit natural gas water heater replacement like for like 3224, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: natural gas
+  - "07/02/2026 BLD-MEC-RES-2026-01752 Residential Mechanical Permit natural gas water heater replacement like for like 3224 EIGHT STAR WAY CHESAPEAKE VA 23323 Closed 0 3224 EIGHT STAR WAY CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2026-06-30, portal record: 06/30/2026 BLD-ELE-RES-2026-01678 Residential Electrical Permit GENERATOR - (1) 61-100 AMPS CIRCUITS / (1) 101-200 AMPS, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "06/30/2026 BLD-ELE-RES-2026-01678 Residential Electrical Permit GENERATOR - (1) 61-100 AMPS CIRCUITS / (1) 101-200 AMPS CIRCUITS 4116 CEDAR GROVE CRES CHESAPEAKE VA 23321 Closed 1 4116 CEDAR GROVE CRES CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2026-06-15, portal record: 06/15/2026 PLN-COMP-2026-002 Comprehensive Plan Amendment Data Centers In Review, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Planning
+  - Agenda item: search: data center
+  - Also mentions: comprehensive plan amendment
+  - "06/15/2026 PLN-COMP-2026-002 Comprehensive Plan Amendment Data Centers In Review"
+  - GEM plants in the same county: Elizabeth River power station
+- City of Chesapeake land use (Accela), 2026-05-15, portal record: 05/15/2026 BLD-GAS-RES-2026-00386 Residential Gas Permit generator 1601 TAFT RD CHESAPEAKE VA 23322 Permit Issued 0 1601, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/15/2026 BLD-GAS-RES-2026-00386 Residential Gas Permit generator 1601 TAFT RD CHESAPEAKE VA 23322 Permit Issued 0 1601 TAFT RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-05-04, portal record: 05/04/2026 BLD-ELE-RES-2026-01153 Residential Electrical Permit generator - (1) 61-100 Amps Circuits 935 ARTISAN AVE CHE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/04/2026 BLD-ELE-RES-2026-01153 Residential Electrical Permit generator - (1) 61-100 Amps Circuits 935 ARTISAN AVE CHESAPEAKE VA 23323 Closed 1 935 ARTISAN AVE CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2026-05-01, portal record: 05/01/2026 BLD-ELE-COM-2026-00425 Commercial Electrical Permit Generator @ Walmart 3644 / Over 200 Amps Circuits 201 HIL, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/01/2026 BLD-ELE-COM-2026-00425 Commercial Electrical Permit Generator @ Walmart 3644 / Over 200 Amps Circuits 201 HILLCREST PKWY CHESAPEAKE VA 23322 Expired 1 201 HILLCREST PKWY CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-05-01, portal record: 05/01/2026 BLD-FIRE-COM-2026-00113 Commercial Fire Permit Generator @ Walmart 3644 - (1) Generator with Tank 201 HILLCRE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/01/2026 BLD-FIRE-COM-2026-00113 Commercial Fire Permit Generator @ Walmart 3644 - (1) Generator with Tank 201 HILLCREST PKWY CHESAPEAKE VA 23322 Expired 1 201 HILLCREST PKWY CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-04-30, portal record: 04/30/2026 BLD-FIRE-COM-2026-00111 Commercial Fire Permit Generator @ Walmart 3299 - (1) Generator with Tank 475 KEMPSVI, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/30/2026 BLD-FIRE-COM-2026-00111 Commercial Fire Permit Generator @ Walmart 3299 - (1) Generator with Tank 475 KEMPSVILLE RD CHESAPEAKE VA 23320 Expired 1 475 KEMPSVILLE RD CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2026-04-30, portal record: 04/30/2026 BLD-FIRE-COM-2026-00110 Commercial Fire Permit Generator @ Walmart 1841 - (1) Generator with Tank 1521 SAMS C, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/30/2026 BLD-FIRE-COM-2026-00110 Commercial Fire Permit Generator @ Walmart 1841 - (1) Generator with Tank 1521 SAMS CIR CHESAPEAKE VA 23320 Permit Issued 1 1521 SAMS CIR CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2026-04-30, portal record: 04/30/2026 BLD-FIRE-COM-2026-00112 Commercial Fire Permit Generator @ Walmart 1682 - (1) Generator with Belly Tank 2448, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/30/2026 BLD-FIRE-COM-2026-00112 Commercial Fire Permit Generator @ Walmart 1682 - (1) Generator with Belly Tank 2448 CHESAPEAKE SQUARE RING RD CHESAPEAKE VA 23321 Permit Issued 0 2448 CHESAPEAKE SQUARE RING RD CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2026-04-30, portal record: 04/30/2026 BLD-ELE-COM-2026-00421 Commercial Electrical Permit Generator @ Walmart 1682 (1) OVER 200 AMPS CIRCUITS 2448, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/30/2026 BLD-ELE-COM-2026-00421 Commercial Electrical Permit Generator @ Walmart 1682 (1) OVER 200 AMPS CIRCUITS 2448 CHESAPEAKE SQUARE RING RD CHESAPEAKE VA 23321 Permit Issued 0 2448 CHESAPEAKE SQUARE RING RD CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2026-04-30, portal record: 04/30/2026 BLD-ELE-COM-2026-00418 Commercial Electrical Permit Generator (1) Over 200 Amps Circuits @ Walmart 1841 1521, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/30/2026 BLD-ELE-COM-2026-00418 Commercial Electrical Permit Generator (1) Over 200 Amps Circuits @ Walmart 1841 1521 SAMS CIR CHESAPEAKE VA 23320 Permit Issued 1 1521 SAMS CIR CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2026-04-30, portal record: 04/30/2026 BLD-ELE-COM-2026-00420 Commercial Electrical Permit Generator (1) Over 200 Amps Circuits @ Walmart 3299 475 K, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/30/2026 BLD-ELE-COM-2026-00420 Commercial Electrical Permit Generator (1) Over 200 Amps Circuits @ Walmart 3299 475 KEMPSVILLE RD CHESAPEAKE VA 23320 Expired 1 475 KEMPSVILLE RD CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2026-04-22, portal record: 04/22/2026 BLD-ELEVC-2026-00157 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 I, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Elizabeth River
+  - "04/22/2026 BLD-ELEVC-2026-00157 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 Issued 0 601 SPARROW RD CHESAPEAKE VA 23325"
+- City of Chesapeake land use (Accela), 2026-04-17, portal record: 04/17/2026 BLD-MEC-RES-2026-00967 Residential Mechanical Permit natural gas water heater replacement like for like 900 N, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: natural gas
+  - "04/17/2026 BLD-MEC-RES-2026-00967 Residential Mechanical Permit natural gas water heater replacement like for like 900 NEW MILL DR CHESAPEAKE VA 23322 Closed 0 900 NEW MILL DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2026-04-06, portal record: 04/06/2026 BLD-MEC-RES-2026-00830 Residential Mechanical Permit natural gas water heater replacement like for like 106 G, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: natural gas
+  - "04/06/2026 BLD-MEC-RES-2026-00830 Residential Mechanical Permit natural gas water heater replacement like for like 106 GREGG ST CHESAPEAKE VA 23320 Closed 0 106 GREGG ST CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2026-02-04, portal record: 02/04/2026 PLN-TXT-2026-001 Text Amendment Data Centers Closed, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Planning
+  - Agenda item: search: data center
+  - "02/04/2026 PLN-TXT-2026-001 Text Amendment Data Centers Closed"
+  - GEM plants in the same county: Elizabeth River power station
+- City of Chesapeake land use (Accela), 2026-01-20, portal record: 01/20/2026 BLD-MEC-RES-2026-00139 Residential Mechanical Permit natural gas water heater replacement 601 GREYSTONE LN CH, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: natural gas
+  - "01/20/2026 BLD-MEC-RES-2026-00139 Residential Mechanical Permit natural gas water heater replacement 601 GREYSTONE LN CHESAPEAKE VA 23320 Closed 0 601 GREYSTONE LN CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2026-01-05, portal record: 01/05/2026 BLD-GAS-RES-2026-00003 Residential Gas Permit Generator 3109 TAYLOR RD CHESAPEAKE VA 23321 Expired 0 3109 TAY, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "01/05/2026 BLD-GAS-RES-2026-00003 Residential Gas Permit Generator 3109 TAYLOR RD CHESAPEAKE VA 23321 Expired 0 3109 TAYLOR RD CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2025-12-16, portal record: 12/16/2025 BLD-ELE-RES-2025-02784 Residential Electrical Permit GENERATOR WITH AUTO TRANSFER SWITCH / (1) 101-200 Amps C, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "12/16/2025 BLD-ELE-RES-2025-02784 Residential Electrical Permit GENERATOR WITH AUTO TRANSFER SWITCH / (1) 101-200 Amps Circuits 5012 CLIFTON ST CHESAPEAKE VA 23321 Closed 1 5012 CLIFTON ST CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2025-12-03, portal record: 12/03/2025 BLD-ELE-RES-2025-02690 Residential Electrical Permit Generator w. 20 Amp ATS 3109 TAYLOR RD CHESAPEAKE VA 233, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "12/03/2025 BLD-ELE-RES-2025-02690 Residential Electrical Permit Generator w. 20 Amp ATS 3109 TAYLOR RD CHESAPEAKE VA 23321 Closed 0 3109 TAYLOR RD CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2025-12-02, portal record: 12/02/2025 BLD-MEC-RES-2025-02970 Residential Mechanical Permit natural gas water heater replacement like for like 801 O, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: natural gas
+  - "12/02/2025 BLD-MEC-RES-2025-02970 Residential Mechanical Permit natural gas water heater replacement like for like 801 OLD GEORGE WASHINGTON HWY N CHESAPEAKE VA 23323 Closed 0 801 OLD GEORGE WASHINGTON HWY N CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2025-12-01, portal record: 12/01/2025 BLD-ELE-RES-2025-02647 Residential Electrical Permit Generator Install, conduit 2736 BUNCH WALNUTS RD CHESAPE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "12/01/2025 BLD-ELE-RES-2025-02647 Residential Electrical Permit Generator Install, conduit 2736 BUNCH WALNUTS RD CHESAPEAKE VA 23322 Expired 0 2736 BUNCH WALNUTS RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2025-11-13, portal record: 11/13/2025 BLD-GAS-RES-2025-00811 Residential Gas Permit Generator 920 WATERFORD DR CHESAPEAKE VA 23322 Closed 2 920 WAT, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/13/2025 BLD-GAS-RES-2025-00811 Residential Gas Permit Generator 920 WATERFORD DR CHESAPEAKE VA 23322 Closed 2 920 WATERFORD DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2025-11-13, portal record: 11/13/2025 BLD-MEC-RES-2025-02825 Residential Mechanical Permit Natural gas water heater replacement 3140 BISCAYNE DR CH, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: natural gas
+  - "11/13/2025 BLD-MEC-RES-2025-02825 Residential Mechanical Permit Natural gas water heater replacement 3140 BISCAYNE DR CHESAPEAKE VA 23321 Closed 0 3140 BISCAYNE DR CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2025-11-07, portal record: 11/07/2025 BLD-ELE-RES-2025-02481 Residential Electrical Permit Generator W. 200 ATS 3520 RIVERSTONE WAY CHESAPEAKE VA 2, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/07/2025 BLD-ELE-RES-2025-02481 Residential Electrical Permit Generator W. 200 ATS 3520 RIVERSTONE WAY CHESAPEAKE VA 23325 Closed 0 3520 RIVERSTONE WAY CHESAPEAKE VA 23325"
+- City of Chesapeake land use (Accela), 2025-10-30, portal record: 10/30/2025 BLD-GAS-RES-2025-00774 Residential Gas Permit generator Will Shackelford 3900 NORTH RD CHESAPEAKE VA 23321 Cl, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/30/2025 BLD-GAS-RES-2025-00774 Residential Gas Permit generator Will Shackelford 3900 NORTH RD CHESAPEAKE VA 23321 Closed 1 3900 NORTH RD CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2025-10-27, portal record: 10/27/2025 BLD-GAS-RES-2025-00759 Residential Gas Permit Generator gas line 517 ROYAL GRANT DR CHESAPEAKE VA 23322 Close, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/27/2025 BLD-GAS-RES-2025-00759 Residential Gas Permit Generator gas line 517 ROYAL GRANT DR CHESAPEAKE VA 23322 Closed 0 517 ROYAL GRANT DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2025-10-14, portal record: 10/14/2025 BLD-ELE-RES-2025-02279 Residential Electrical Permit Generator--Install 50 amp generator receptacle 1118 ELDE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/14/2025 BLD-ELE-RES-2025-02279 Residential Electrical Permit Generator--Install 50 amp generator receptacle 1118 ELDER AVE CHESAPEAKE VA 23325 Closed 0 1118 ELDER AVE CHESAPEAKE VA 23325"
+- City of Chesapeake land use (Accela), 2025-09-05, portal record: 09/05/2025 BLD-ELE-RES-2025-01928 Residential Electrical Permit Generator w/ ATS /// (1) 61-100 Amps Circuits (1) 101-20, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/05/2025 BLD-ELE-RES-2025-01928 Residential Electrical Permit Generator w/ ATS /// (1) 61-100 Amps Circuits (1) 101-200 Amps Circuits 4600 HUNTERSBOW CT CHESAPEAKE VA 23321 Closed 0 4600 HUNTERSBOW CT CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2025-08-05, portal record: 08/05/2025 BLD-GAS-RES-2025-00504 Residential Gas Permit Generator 199 HESSIAN LOOP CHESAPEAKE VA 23322 Closed 0 199 HES, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "08/05/2025 BLD-GAS-RES-2025-00504 Residential Gas Permit Generator 199 HESSIAN LOOP CHESAPEAKE VA 23322 Closed 0 199 HESSIAN LOOP CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2025-06-05, portal record: 06/05/2025 BLD-MEC-RES-2025-01255 Residential Mechanical Permit Generator 513 PEACEFUL RD CHESAPEAKE VA 23322 Withdrawn, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "06/05/2025 BLD-MEC-RES-2025-01255 Residential Mechanical Permit Generator 513 PEACEFUL RD CHESAPEAKE VA 23322 Withdrawn 1 513 PEACEFUL RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2025-06-05, portal record: 06/05/2025 BLD-GAS-RES-2025-00330 Residential Gas Permit Generator - (1) Outlet 513 PEACEFUL RD CHESAPEAKE VA 23322 With, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "06/05/2025 BLD-GAS-RES-2025-00330 Residential Gas Permit Generator - (1) Outlet 513 PEACEFUL RD CHESAPEAKE VA 23322 Withdrawn 2 513 PEACEFUL RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2025-05-28, portal record: 05/28/2025 BLD-ELE-RES-2025-01040 Residential Electrical Permit Generator install / (1) 61-100 amps / (1) 101-200 amps 4, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/28/2025 BLD-ELE-RES-2025-01040 Residential Electrical Permit Generator install / (1) 61-100 amps / (1) 101-200 amps 432 WILLOW BEND DR CHESAPEAKE VA 23323 Expired 0 432 WILLOW BEND DR CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2025-05-12, portal record: 05/12/2025 BLD-GAS-RES-2025-00294 Residential Gas Permit Generator - Howard Jordan - (1) Outlet 3609 SUMNER XING CHESAPE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/12/2025 BLD-GAS-RES-2025-00294 Residential Gas Permit Generator - Howard Jordan - (1) Outlet 3609 SUMNER XING CHESAPEAKE VA 23321 Closed 0 3609 SUMNER XING CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2025-05-02, portal record: 05/02/2025 BLD-ELEVC-2025-00182 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 I, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Elizabeth River
+  - "05/02/2025 BLD-ELEVC-2025-00182 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 Issued 0 601 SPARROW RD CHESAPEAKE VA 23325"
+- City of Chesapeake land use (Accela), 2025-04-30, portal record: 04/30/2025 BLD-GAS-RES-2025-00277 Residential Gas Permit generator install 2145 HICKORY FOREST DR CHESAPEAKE VA 23322 Cl, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/30/2025 BLD-GAS-RES-2025-00277 Residential Gas Permit generator install 2145 HICKORY FOREST DR CHESAPEAKE VA 23322 Closed 0 2145 HICKORY FOREST DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2025-01-27, portal record: 01/27/2025 BLD-GAS-RES-2025-00049 Residential Gas Permit generator gas line 1417 FLORA CT CHESAPEAKE VA 23322 Closed 0 1, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "01/27/2025 BLD-GAS-RES-2025-00049 Residential Gas Permit generator gas line 1417 FLORA CT CHESAPEAKE VA 23322 Closed 0 1417 FLORA CT CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-10-10, portal record: 10/10/2024 BLD-GAS-RES-2024-00801 Residential Gas Permit Generator 3036 STRATFORD DR CHESAPEAKE VA 23321 Closed 0 3036 S, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/10/2024 BLD-GAS-RES-2024-00801 Residential Gas Permit Generator 3036 STRATFORD DR CHESAPEAKE VA 23321 Closed 0 3036 STRATFORD DR CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2024-10-06, portal record: 10/06/2024 BLD-GAS-RES-2024-00776 Residential Gas Permit Generator Gas Line 917 HARVEST TRL CHESAPEAKE VA 23322 Closed 0, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/06/2024 BLD-GAS-RES-2024-00776 Residential Gas Permit Generator Gas Line 917 HARVEST TRL CHESAPEAKE VA 23322 Closed 0 917 HARVEST TRL CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-09-20, portal record: 09/20/2024 BLD-MEC-RES-2024-02193 Residential Mechanical Permit Warren 2717 BEAR CREEK LN CHESAPEAKE VA 23323 Permit Iss, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Warren
+  - "09/20/2024 BLD-MEC-RES-2024-02193 Residential Mechanical Permit Warren 2717 BEAR CREEK LN CHESAPEAKE VA 23323 Permit Issued 0 2717 BEAR CREEK LN CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2024-09-17, portal record: 09/17/2024 BLD-ELE-RES-2024-02070 Residential Electrical Permit Generator install/new panel - (1) 61-100 Amps Circuit, (, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/17/2024 BLD-ELE-RES-2024-02070 Residential Electrical Permit Generator install/new panel - (1) 61-100 Amps Circuit, (1) 101-200 Amps Circuit, (1) Generator 813 BEECH FOREST CT CHESAPEAKE VA 23322 Closed 1 813 BEECH FOREST CT CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-09-06, portal record: 09/06/2024 BLD-MEC-RES-2024-02067 Residential Mechanical Permit Generator 928 REDSTART AVE CHESAPEAKE VA 23324 Withdrawn, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/06/2024 BLD-MEC-RES-2024-02067 Residential Mechanical Permit Generator 928 REDSTART AVE CHESAPEAKE VA 23324 Withdrawn 0 928 REDSTART AVE CHESAPEAKE VA 23324"
+- City of Chesapeake land use (Accela), 2024-09-02, portal record: 09/02/2024 BLD-GAS-RES-2024-00657 Residential Gas Permit Generator Gas Line 1128 GEORGE OLAH DR CHESAPEAKE VA 23322 Clos, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/02/2024 BLD-GAS-RES-2024-00657 Residential Gas Permit Generator Gas Line 1128 GEORGE OLAH DR CHESAPEAKE VA 23322 Closed 0 1128 GEORGE OLAH DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-07-23, portal record: 07/23/2024 BLD-ELE-RES-2024-01641 Residential Electrical Permit Generator Install 1146 OLD VINTAGE RD CHESAPEAKE VA 2332, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/23/2024 BLD-ELE-RES-2024-01641 Residential Electrical Permit Generator Install 1146 OLD VINTAGE RD CHESAPEAKE VA 23322 Closed 0 1146 OLD VINTAGE RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-06-24, portal record: 06/24/2024 BLD-ELE-RES-2024-01403 Residential Electrical Permit GENERATOR W/ 200 AMP ATS 1205 KINGSBURY DR CHESAPEAKE VA, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "06/24/2024 BLD-ELE-RES-2024-01403 Residential Electrical Permit GENERATOR W/ 200 AMP ATS 1205 KINGSBURY DR CHESAPEAKE VA 23322 Closed 0 1205 KINGSBURY DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-06-03, portal record: 06/03/2024 BLD-ELE-RES-2024-01184 Residential Electrical Permit Generator Install - (1) 101-200 AMP, (1) 61-100 AMP 2241, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "06/03/2024 BLD-ELE-RES-2024-01184 Residential Electrical Permit Generator Install - (1) 101-200 AMP, (1) 61-100 AMP 2241 JOHNSTOWN RD CHESAPEAKE VA 23322 Closed 0 2241 JOHNSTOWN RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-05-10, portal record: 05/10/2024 BLD-MEC-RES-2024-01039 Residential Mechanical Permit GENERATOR 513 RUBY CT CHESAPEAKE VA 23320 Withdrawn 0 51, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/10/2024 BLD-MEC-RES-2024-01039 Residential Mechanical Permit GENERATOR 513 RUBY CT CHESAPEAKE VA 23320 Withdrawn 0 513 RUBY CT CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2024-05-06, portal record: 05/06/2024 BLD-ELEVC-2024-00197 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 I, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Elizabeth River
+  - "05/06/2024 BLD-ELEVC-2024-00197 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 Issued 0 601 SPARROW RD CHESAPEAKE VA 23325"
+- City of Chesapeake land use (Accela), 2024-05-01, portal record: 05/01/2024 BLD-GAS-RES-2024-00342 Residential Gas Permit Generator Negri - (1) Outlet 904 JODI LYNN TRL CHESAPEAKE VA 23, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/01/2024 BLD-GAS-RES-2024-00342 Residential Gas Permit Generator Negri - (1) Outlet 904 JODI LYNN TRL CHESAPEAKE VA 23322 Closed 1 904 JODI LYNN TRL CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-04-29, portal record: 04/29/2024 BLD-ELE-COM-2024-00146 Commercial Electrical Permit GENERATOR AND TRANSFER SWITCH FOR PUMP STATION # 202 231, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/29/2024 BLD-ELE-COM-2024-00146 Commercial Electrical Permit GENERATOR AND TRANSFER SWITCH FOR PUMP STATION # 202 231 SAINT LUKES CHURCH RD CHESAPEAKE VA 23320 Closed 0 231 SAINT LUKES CHURCH RD CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2024-04-29, portal record: 04/29/2024 BLD-ELE-COM-2024-00147 Commercial Electrical Permit GENERATOR AND TRANSFER SWITCH FOR PUMP STATION #223 703 L, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/29/2024 BLD-ELE-COM-2024-00147 Commercial Electrical Permit GENERATOR AND TRANSFER SWITCH FOR PUMP STATION #223 703 LURAY TER CHESAPEAKE VA 23322 Closed 0 703 LURAY TER CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-04-10, portal record: 04/10/2024 BLD-MEC-RES-2024-00789 Residential Mechanical Permit Warren Gas Water Heater 1128 CRYSTALWOOD CIR CHESAPEAKE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Warren
+  - "04/10/2024 BLD-MEC-RES-2024-00789 Residential Mechanical Permit Warren Gas Water Heater 1128 CRYSTALWOOD CIR CHESAPEAKE VA 23320 Closed 0 1128 CRYSTALWOOD CIR CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2024-04-08, portal record: 04/08/2024 BLD-GAS-RES-2024-00281 Residential Gas Permit Warren - (1) Outlet 3 HARBOR WATCH DR 601 CHESAPEAKE VA 23320 C, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Warren
+  - "04/08/2024 BLD-GAS-RES-2024-00281 Residential Gas Permit Warren - (1) Outlet 3 HARBOR WATCH DR 601 CHESAPEAKE VA 23320 Closed 0 3 HARBOR WATCH DR 601 CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2024-04-03, portal record: 04/03/2024 BLD-ELE-RES-2024-00699 Residential Electrical Permit GENERATOR WITH TRANSFER SWITCH 412 PEACEFUL RD CHESAPEAK, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "04/03/2024 BLD-ELE-RES-2024-00699 Residential Electrical Permit GENERATOR WITH TRANSFER SWITCH 412 PEACEFUL RD CHESAPEAKE VA 23322 Closed 0 412 PEACEFUL RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-03-21, portal record: 03/21/2024 BLD-MEC-RES-2024-00625 Residential Mechanical Permit Generator 4209 COFFMAN BLVD CHESAPEAKE VA 23321 Withdraw, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "03/21/2024 BLD-MEC-RES-2024-00625 Residential Mechanical Permit Generator 4209 COFFMAN BLVD CHESAPEAKE VA 23321 Withdrawn 0 4209 COFFMAN BLVD CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2024-03-21, portal record: 03/21/2024 BLD-ELE-RES-2024-00617 Residential Electrical Permit Generator & 200 Amp Transfer Switch 4209 COFFMAN BLVD CH, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "03/21/2024 BLD-ELE-RES-2024-00617 Residential Electrical Permit Generator & 200 Amp Transfer Switch 4209 COFFMAN BLVD CHESAPEAKE VA 23321 Closed 0 4209 COFFMAN BLVD CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2024-03-14, portal record: 03/14/2024 BLD-GAS-RES-2024-00224 Residential Gas Permit Generator 913 CROWELL AVE CHESAPEAKE VA 23324 Expired 0 913 CRO, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "03/14/2024 BLD-GAS-RES-2024-00224 Residential Gas Permit Generator 913 CROWELL AVE CHESAPEAKE VA 23324 Expired 0 913 CROWELL AVE CHESAPEAKE VA 23324"
+- City of Chesapeake land use (Accela), 2024-03-01, portal record: 03/01/2024 BLD-ELE-RES-2024-00482 Residential Electrical Permit Generator w/ 200 Amp ATS (1) 61-100 Amps Circuits (1) 10, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "03/01/2024 BLD-ELE-RES-2024-00482 Residential Electrical Permit Generator w/ 200 Amp ATS (1) 61-100 Amps Circuits (1) 101-200 Amps Circuits 804 ERVIN CT CHESAPEAKE VA 23322 Closed 1 804 ERVIN CT CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-02-22, portal record: 02/22/2024 BLD-ELE-RES-2024-00407 Residential Electrical Permit Generator Install - (1) 101-200 AMP, (1) 61-100 AMP 523, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "02/22/2024 BLD-ELE-RES-2024-00407 Residential Electrical Permit Generator Install - (1) 101-200 AMP, (1) 61-100 AMP 523 PARKER RD CHESAPEAKE VA 23322 Closed 0 523 PARKER RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2024-02-16, portal record: 02/16/2024 BLD-ELE-COM-2024-00049 Commercial Electrical Permit Elizabeth River Park - (1) 20 AMP Circuit 1400 ELIZABETH, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Elizabeth River
+  - "02/16/2024 BLD-ELE-COM-2024-00049 Commercial Electrical Permit Elizabeth River Park - (1) 20 AMP Circuit 1400 ELIZABETH RIVER WAY CHESAPEAKE VA 23324 Closed 0 1400 ELIZABETH RIVER WAY CHESAPEAKE VA 23324"
+- City of Chesapeake land use (Accela), 2024-02-06, portal record: 02/06/2024 BLD-GAS-RES-2024-00107 Residential Gas Permit Generator 612 APPALOOSA TRL CHESAPEAKE VA 23323 Expired 0 612 A, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "02/06/2024 BLD-GAS-RES-2024-00107 Residential Gas Permit Generator 612 APPALOOSA TRL CHESAPEAKE VA 23323 Expired 0 612 APPALOOSA TRL CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2024-01-12, portal record: 01/12/2024 BLD-ELE-RES-2024-00086 Residential Electrical Permit Generator replacement 1527 JOLLIFF RD CHESAPEAKE VA 2332, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "01/12/2024 BLD-ELE-RES-2024-00086 Residential Electrical Permit Generator replacement 1527 JOLLIFF RD CHESAPEAKE VA 23321 Closed 1 1527 JOLLIFF RD CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2023-11-22, portal record: 11/22/2023 BLD-ELE-RES-2023-02862 Residential Electrical Permit Generator Install 4105 OLD VIRGINIA RD CHESAPEAKE VA 233, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/22/2023 BLD-ELE-RES-2023-02862 Residential Electrical Permit Generator Install 4105 OLD VIRGINIA RD CHESAPEAKE VA 23323 Closed 1 4105 OLD VIRGINIA RD CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2023-11-16, portal record: 11/16/2023 BLD-GAS-RES-2023-00908 Residential Gas Permit GENERATOR FOR NEW HOUSE 516 MARGARET DR CHESAPEAKE VA 23322 Clo, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/16/2023 BLD-GAS-RES-2023-00908 Residential Gas Permit GENERATOR FOR NEW HOUSE 516 MARGARET DR CHESAPEAKE VA 23322 Closed 0 516 MARGARET DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2023-10-17, portal record: 10/17/2023 BLD-MEC-RES-2023-02311 Residential Mechanical Permit Generator Install 4512 RIDING PATH WAY CHESAPEAKE VA 233, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/17/2023 BLD-MEC-RES-2023-02311 Residential Mechanical Permit Generator Install 4512 RIDING PATH WAY CHESAPEAKE VA 23321 Withdrawn 0 4512 RIDING PATH WAY CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2023-09-10, portal record: 09/10/2023 BLD-ELE-RES-2023-02300 Residential Electrical Permit Generator / LOT Parcel B 4601 OLD WOODLAND DR CHESAPEAKE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/10/2023 BLD-ELE-RES-2023-02300 Residential Electrical Permit Generator / LOT Parcel B 4601 OLD WOODLAND DR CHESAPEAKE VA 23321 Closed 1 4601 OLD WOODLAND DR CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2023-09-10, portal record: 09/10/2023 BLD-GAS-RES-2023-00730 Residential Gas Permit Generator 4601 OLD WOODLAND DR CHESAPEAKE VA 23321 Closed 1 460, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/10/2023 BLD-GAS-RES-2023-00730 Residential Gas Permit Generator 4601 OLD WOODLAND DR CHESAPEAKE VA 23321 Closed 1 4601 OLD WOODLAND DR CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2023-09-08, portal record: 09/08/2023 BLD-GAS-RES-2023-00728 Residential Gas Permit GENERATOR GAS LINE 308 CREEKWOOD DR CHESAPEAKE VA 23323 Expired, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/08/2023 BLD-GAS-RES-2023-00728 Residential Gas Permit GENERATOR GAS LINE 308 CREEKWOOD DR CHESAPEAKE VA 23323 Expired 0 308 CREEKWOOD DR CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2023-09-08, portal record: 09/08/2023 BLD-ELE-RES-2023-02292 Residential Electrical Permit GENERATOR AND 150 AMP TRANSFER SWITCH 308 CREEKWOOD DR C, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/08/2023 BLD-ELE-RES-2023-02292 Residential Electrical Permit GENERATOR AND 150 AMP TRANSFER SWITCH 308 CREEKWOOD DR CHESAPEAKE VA 23323 Closed 0 308 CREEKWOOD DR CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2023-09-01, portal record: 09/01/2023 BLD-ELE-COM-2023-00367 Commercial Electrical Permit GENERATOR 2300 STEPPINGSTONE SQ 100 CHESAPEAKE VA 23320 E, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/01/2023 BLD-ELE-COM-2023-00367 Commercial Electrical Permit GENERATOR 2300 STEPPINGSTONE SQ 100 CHESAPEAKE VA 23320 Expired 0 2300 STEPPINGSTONE SQ 100 CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2023-08-30, portal record: 08/30/2023 BLD-ELE-RES-2023-02220 Residential Electrical Permit GENERATOR/ 2- 200 AMP ATS/ GEN CIRCUIT 2021 CAROLINA RD, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "08/30/2023 BLD-ELE-RES-2023-02220 Residential Electrical Permit GENERATOR/ 2- 200 AMP ATS/ GEN CIRCUIT 2021 CAROLINA RD CHESAPEAKE VA 23322 Closed 1 2021 CAROLINA RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2023-08-24, portal record: 08/24/2023 BLD-ELE-RES-2023-02171 Residential Electrical Permit GENERATOR -CHANGE CIRCUIT BREAKER PANEL 1216 MABRY MILL, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "08/24/2023 BLD-ELE-RES-2023-02171 Residential Electrical Permit GENERATOR -CHANGE CIRCUIT BREAKER PANEL 1216 MABRY MILL PL CHESAPEAKE VA 23320 Closed 0 1216 MABRY MILL PL CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2023-07-06, portal record: 07/06/2023 BLD-ELE-RES-2023-01738 Residential Electrical Permit GENERATOR/ 150 AMP TRANSFER SWITCH 2724 LAKE RIDGE CT CH, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/06/2023 BLD-ELE-RES-2023-01738 Residential Electrical Permit GENERATOR/ 150 AMP TRANSFER SWITCH 2724 LAKE RIDGE CT CHESAPEAKE VA 23323 Closed 0 2724 LAKE RIDGE CT CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2023-07-05, portal record: 07/05/2023 BLD-GAS-RES-2023-00540 Residential Gas Permit GENERATOR 1429 RIVERS EDGE TRCE CHESAPEAKE VA 23323 Closed 0 14, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/05/2023 BLD-GAS-RES-2023-00540 Residential Gas Permit GENERATOR 1429 RIVERS EDGE TRCE CHESAPEAKE VA 23323 Closed 0 1429 RIVERS EDGE TRCE CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2023-07-05, portal record: 07/05/2023 BLD-GAS-RES-2023-00542 Residential Gas Permit Generator 305 FLAX MILL WAY CHESAPEAKE VA 23322 Closed 0 305 FL, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/05/2023 BLD-GAS-RES-2023-00542 Residential Gas Permit Generator 305 FLAX MILL WAY CHESAPEAKE VA 23322 Closed 0 305 FLAX MILL WAY CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2023-07-05, portal record: 07/05/2023 BLD-ELE-RES-2023-01733 Residential Electrical Permit Generator (1) 200amp transfer switch. 305 FLAX MILL WAY, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/05/2023 BLD-ELE-RES-2023-01733 Residential Electrical Permit Generator (1) 200amp transfer switch. 305 FLAX MILL WAY CHESAPEAKE VA 23322 Closed 0 305 FLAX MILL WAY CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2023-06-29, portal record: 06/29/2023 BLD-GAS-RES-2023-00531 Residential Gas Permit GENERATOR/ (1) GAS OUTLET - Fox 2724 LAKE RIDGE CT CHESAPEAKE V, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "06/29/2023 BLD-GAS-RES-2023-00531 Residential Gas Permit GENERATOR/ (1) GAS OUTLET - Fox 2724 LAKE RIDGE CT CHESAPEAKE VA 23323 Closed 0 2724 LAKE RIDGE CT CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2023-06-12, portal record: 06/12/2023 BLD-ELEVC-2023-00207 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 I, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Elizabeth River
+  - "06/12/2023 BLD-ELEVC-2023-00207 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 Issued 0 601 SPARROW RD CHESAPEAKE VA 23325"
+- City of Chesapeake land use (Accela), 2023-05-30, portal record: 05/30/2023 BLD-ELE-RES-2023-01442 Residential Electrical Permit GENERATOR/ (1) 31-60 Amps Circuits 2408 AMIE DR CHESAPEA, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "05/30/2023 BLD-ELE-RES-2023-01442 Residential Electrical Permit GENERATOR/ (1) 31-60 Amps Circuits 2408 AMIE DR CHESAPEAKE VA 23322 Closed 0 2408 AMIE DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2023-02-13, portal record: 02/13/2023 BLD-GAS-RES-2023-00131 Residential Gas Permit GENERATOR 2632 TWIN CEDAR TRL CHESAPEAKE VA 23323 Expired 0 263, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "02/13/2023 BLD-GAS-RES-2023-00131 Residential Gas Permit GENERATOR 2632 TWIN CEDAR TRL CHESAPEAKE VA 23323 Expired 0 2632 TWIN CEDAR TRL CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2023-01-12, portal record: 01/12/2023 BLD-GAS-RES-2023-00039 Residential Gas Permit GENERATOR 2109 ARDMORE AVE CHESAPEAKE VA 23324 Closed 0 2109 AR, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "01/12/2023 BLD-GAS-RES-2023-00039 Residential Gas Permit GENERATOR 2109 ARDMORE AVE CHESAPEAKE VA 23324 Closed 0 2109 ARDMORE AVE CHESAPEAKE VA 23324"
+- City of Chesapeake land use (Accela), 2023-01-05, portal record: 01/05/2023 BLD-ELE-RES-2023-00046 Residential Electrical Permit GENERATOR/ 150 AMP TRANSFER SWITCH 422 CEDAR POINTE CT C, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "01/05/2023 BLD-ELE-RES-2023-00046 Residential Electrical Permit GENERATOR/ 150 AMP TRANSFER SWITCH 422 CEDAR POINTE CT CHESAPEAKE VA 23323 Closed 0 422 CEDAR POINTE CT CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2023-01-05, portal record: 01/05/2023 BLD-GAS-RES-2023-00006 Residential Gas Permit GENERATOR 360 SIGN PINE RD CHESAPEAKE VA 23322 Closed 0 360 SIG, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "01/05/2023 BLD-GAS-RES-2023-00006 Residential Gas Permit GENERATOR 360 SIGN PINE RD CHESAPEAKE VA 23322 Closed 0 360 SIGN PINE RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2023-01-05, portal record: 01/05/2023 BLD-GAS-RES-2023-00005 Residential Gas Permit GENERATOR 422 CEDAR POINTE CT CHESAPEAKE VA 23323 Closed 0 422, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "01/05/2023 BLD-GAS-RES-2023-00005 Residential Gas Permit GENERATOR 422 CEDAR POINTE CT CHESAPEAKE VA 23323 Closed 0 422 CEDAR POINTE CT CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2022-11-30, portal record: 11/30/2022 BLD-ELE-RES-2022-03865 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 2109 ARDMORE AVE CHES, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/30/2022 BLD-ELE-RES-2022-03865 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 2109 ARDMORE AVE CHESAPEAKE VA 23324 Closed 0 2109 ARDMORE AVE CHESAPEAKE VA 23324"
+- City of Chesapeake land use (Accela), 2022-11-18, portal record: 11/18/2022 BLD-ELE-RES-2022-03778 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 208 BALLAHACK RD CHES, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/18/2022 BLD-ELE-RES-2022-03778 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 208 BALLAHACK RD CHESAPEAKE VA 23322 Closed 0 208 BALLAHACK RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2022-11-09, portal record: 11/09/2022 BLD-ELE-RES-2022-03684 Residential Electrical Permit GENERATOR/ (2) 200 AMP TRANSFER SWITCHES 360 SIGN PINE R, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/09/2022 BLD-ELE-RES-2022-03684 Residential Electrical Permit GENERATOR/ (2) 200 AMP TRANSFER SWITCHES 360 SIGN PINE RD CHESAPEAKE VA 23322 Closed 0 360 SIGN PINE RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2022-11-03, portal record: 11/03/2022 BLD-GAS-RES-2022-01258 Residential Gas Permit GENERATOR 836 COUNTRY CLUB BLVD CHESAPEAKE VA 23322 Closed 0 83, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "11/03/2022 BLD-GAS-RES-2022-01258 Residential Gas Permit GENERATOR 836 COUNTRY CLUB BLVD CHESAPEAKE VA 23322 Closed 0 836 COUNTRY CLUB BLVD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2022-10-28, portal record: 10/28/2022 BLD-ELE-RES-2022-03563 Residential Electrical Permit Warren - (1) 31-60 AMP CIRCUIT FOR SOLAR INSTALL 1209 SH, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Warren
+  - "10/28/2022 BLD-ELE-RES-2022-03563 Residential Electrical Permit Warren - (1) 31-60 AMP CIRCUIT FOR SOLAR INSTALL 1209 SHELL RD CHESAPEAKE VA 23323 Closed 1 1209 SHELL RD CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2022-10-25, portal record: 10/25/2022 BLD-ELE-RES-2022-03529 Residential Electrical Permit GENERATOR INSTALLATION 1725 PEOPLES RD CHESAPEAKE VA 233, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/25/2022 BLD-ELE-RES-2022-03529 Residential Electrical Permit GENERATOR INSTALLATION 1725 PEOPLES RD CHESAPEAKE VA 23322 Closed 0 1725 PEOPLES RD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2022-10-19, portal record: 10/19/2022 BLD-ELE-RES-2022-03461 Residential Electrical Permit Generator installation 1403 ROTUNDA AVE CHESAPEAKE VA 23, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/19/2022 BLD-ELE-RES-2022-03461 Residential Electrical Permit Generator installation 1403 ROTUNDA AVE CHESAPEAKE VA 23323 Closed 0 1403 ROTUNDA AVE CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2022-10-11, portal record: 10/11/2022 BLD-ELE-RES-2022-03380 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 1808 ARROWHEAD CT CHE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "10/11/2022 BLD-ELE-RES-2022-03380 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 1808 ARROWHEAD CT CHESAPEAKE VA 23321 Expired 0 1808 ARROWHEAD CT CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2022-09-27, portal record: 09/27/2022 BLD-ELE-RES-2022-03205 Residential Electrical Permit GENERATOR 3212 HOLLY RIDGE CT CHESAPEAKE VA 23323 Closed, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/27/2022 BLD-ELE-RES-2022-03205 Residential Electrical Permit GENERATOR 3212 HOLLY RIDGE CT CHESAPEAKE VA 23323 Closed 0 3212 HOLLY RIDGE CT CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2022-09-13, portal record: 09/13/2022 BLD-ELE-RES-2022-03013 Residential Electrical Permit generator interlock 104 COUNTRY CLUB BLVD CHESAPEAKE VA, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "09/13/2022 BLD-ELE-RES-2022-03013 Residential Electrical Permit generator interlock 104 COUNTRY CLUB BLVD CHESAPEAKE VA 23322 Closed 0 104 COUNTRY CLUB BLVD CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2022-07-21, portal record: 07/21/2022 BLD-ELE-RES-2022-02373 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 2142 BRENNHAVEN TRL C, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/21/2022 BLD-ELE-RES-2022-02373 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 2142 BRENNHAVEN TRL CHESAPEAKE VA 23323 Closed 0 2142 BRENNHAVEN TRL CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2022-07-14, portal record: 07/14/2022 BLD-GAS-RES-2022-00740 Residential Gas Permit GENERATOR 237 CASTLEBERRY DR CHESAPEAKE VA 23322 Closed 0 237 C, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/14/2022 BLD-GAS-RES-2022-00740 Residential Gas Permit GENERATOR 237 CASTLEBERRY DR CHESAPEAKE VA 23322 Closed 0 237 CASTLEBERRY DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2022-07-14, portal record: 07/14/2022 BLD-ELE-RES-2022-02322 Residential Electrical Permit GENERATOR 237 CASTLEBERRY DR CHESAPEAKE VA 23322 Closed, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/14/2022 BLD-ELE-RES-2022-02322 Residential Electrical Permit GENERATOR 237 CASTLEBERRY DR CHESAPEAKE VA 23322 Closed 0 237 CASTLEBERRY DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), 2022-07-12, portal record: 07/12/2022 BLD-GAS-COM-2022-00086 Commercial Gas Permit Generator- Title Quest 828 GREENBRIER PKWY 100 CHESAPEAKE VA 233, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/12/2022 BLD-GAS-COM-2022-00086 Commercial Gas Permit Generator- Title Quest 828 GREENBRIER PKWY 100 CHESAPEAKE VA 23320 Closed 0 828 GREENBRIER PKWY 100 CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2022-07-08, portal record: 07/08/2022 BLD-ELE-COM-2022-00305 Commercial Electrical Permit Generator/ (2) 101-200 Amp Circuits/ Title Quest 828 GREE, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/08/2022 BLD-ELE-COM-2022-00305 Commercial Electrical Permit Generator/ (2) 101-200 Amp Circuits/ Title Quest 828 GREENBRIER PKWY 100 CHESAPEAKE VA 23320 Closed 0 828 GREENBRIER PKWY 100 CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2022-07-01, portal record: 07/01/2022 BLD-ELE-RES-2022-02171 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 3113 MERRIMAC CT CHES, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "07/01/2022 BLD-ELE-RES-2022-02171 Residential Electrical Permit GENERATOR/ 200 AMP TRANSFER SWITCH 3113 MERRIMAC CT CHESAPEAKE VA 23321 Closed 0 3113 MERRIMAC CT CHESAPEAKE VA 23321"
+- City of Chesapeake land use (Accela), 2022-06-29, portal record: 06/29/2022 BLD-GAS-RES-2022-00685 Residential Gas Permit generator 2128 SHIPYARD RD CHESAPEAKE VA 23323 Closed 0 2128 SH, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "06/29/2022 BLD-GAS-RES-2022-00685 Residential Gas Permit generator 2128 SHIPYARD RD CHESAPEAKE VA 23323 Closed 0 2128 SHIPYARD RD CHESAPEAKE VA 23323"
+- City of Chesapeake land use (Accela), 2022-06-09, portal record: 06/09/2022 BLD-GAS-RES-2022-00610 Residential Gas Permit GENERATOR 1221 CHANDON DR CHESAPEAKE VA 23320 Closed 0 1221 CHA, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: generator
+  - "06/09/2022 BLD-GAS-RES-2022-00610 Residential Gas Permit GENERATOR 1221 CHANDON DR CHESAPEAKE VA 23320 Closed 0 1221 CHANDON DR CHESAPEAKE VA 23320"
+- City of Chesapeake land use (Accela), 2022-05-23, portal record: 05/23/2022 BLD-ELEVC-2022-00209 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 I, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Elizabeth River
+  - "05/23/2022 BLD-ELEVC-2022-00209 Elevator Certificate Elizabeth River Baptist - #318 601 SPARROW RD CHESAPEAKE VA 23325 Issued 0 601 SPARROW RD CHESAPEAKE VA 23325"
+- City of Chesapeake land use (Accela), 2021-12-21, portal record: 12/21/2021 BLD-MEC-RES-2021-03614 Residential Mechanical Permit Warren-- REPLACE WTR HTR 244 DEEPWATER DR CHESAPEAKE VA, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Warren
+  - "12/21/2021 BLD-MEC-RES-2021-03614 Residential Mechanical Permit Warren-- REPLACE WTR HTR 244 DEEPWATER DR CHESAPEAKE VA 23322 Closed 0 244 DEEPWATER DR CHESAPEAKE VA 23322"
+- City of Chesapeake land use (Accela), date not shown, portal record: Accela Citizen Access Accela Citizen Access Log In | Register for an Account | Announcements ( ) | Mark as Read more mor, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Planning
   - Agenda item: search: Chesterfield Energy Reliability Center
-  - "Date Record Number Record Type Project Name Status Action"
-- Chesterfield County land use (Accela), date not shown, portal record: Accela Citizen Access Accela Citizen Access Login | Register for an Account | Announcements ( ) | Mark as Read more more, https://aca-prod.accela.com/CHESTERFIELD/Cap/CapHome.aspx?module=Planning
-  - Agenda item: search: Cumberland Energy Center
-  - "Accela Citizen Access Accela Citizen Access Login | Register for an Account | Announcements ( ) | Mark as Read more more Message Bar Sorry, your browser does not support iframes; try a browser that supports W3 standards. Create a New Collection * Name: Description: spell check Add Cancel Search for "
+  - "Accela Citizen Access Accela Citizen Access Log In | Register for an Account | Announcements ( ) | Mark as Read more more Message Bar Sorry, your browser does not support iframes; try a browser that supports W3 standards. Create a New Collection * Name: Description: Add Cancel Search for Records Ent"
+- City of Chesapeake land use (Accela), date not shown, portal record: Accela Citizen Access Accela Citizen Access Log In | Register for an Account | Announcements ( ) | Mark as Read more mor, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Zoning
+  - Agenda item: search: Chesterfield Energy Reliability Center
+  - "Accela Citizen Access Accela Citizen Access Log In | Register for an Account | Announcements ( ) | Mark as Read more more Message Bar Sorry, your browser does not support iframes; try a browser that supports W3 standards. Create a New Collection * Name: Description: Add Cancel Search for Records Ent"
+- City of Chesapeake land use (Accela), date not shown, portal record: Accela Citizen Access Accela Citizen Access Log In | Register for an Account | Announcements ( ) | Mark as Read more mor, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Development
+  - Agenda item: search: Chesterfield Energy Reliability Center
+  - "Accela Citizen Access Accela Citizen Access Log In | Register for an Account | Announcements ( ) | Mark as Read more more Message Bar Sorry, your browser does not support iframes; try a browser that supports W3 standards. Create a New Collection * Name: Description: Add Cancel Search for Records Ent"
+- City of Chesapeake land use (Accela), date not shown, portal record: Accela Citizen Access Accela Citizen Access Log In | Register for an Account | Announcements ( ) | Mark as Read more mor, https://aca-prod.accela.com/CHESAPEAKE/Cap/CapHome.aspx?module=Building
+  - Agenda item: search: Chesterfield Energy Reliability Center
+  - "Accela Citizen Access Accela Citizen Access Log In | Register for an Account | Announcements ( ) | Mark as Read more more Message Bar Sorry, your browser does not support iframes; try a browser that supports W3 standards. Create a New Collection * Name: Description: Add Cancel Search for Records Ent"
 - Hanover County land use (eTRAKiT), date not shown, portal record: 04-30000076 SPRINT SITE - WASHINGTON HWY. ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
   - Agenda item: search: Doswell
   - "04-30000076 | SPRINT SITE - WASHINGTON HWY. ... | SITE PLAN | 7884-27-0584 | 17324 WASHINGTON HIGHWAY"
@@ -17922,6 +19819,168 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 - Hanover County land use (eTRAKiT), date not shown, portal record: 18-16000005 CHICKAHOMINY FALLS SECTION 1 (..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
   - Agenda item: search: Chickahominy
   - "18-16000005 | CHICKAHOMINY FALLS SECTION 1 (... | BOND ADMINISTRATION | 7787-06-5756 | 10489 CHICKAHOMINY FALLS LANE"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2023-00188 Chickahominy Falls Section 10, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "NEW2023-00188 | Chickahominy Falls Section 10 | NEW PROJECT | 7787-15-4095 | 10357 Cedar LN"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2024-00131 Chickahominy Falls Section 11, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "NEW2024-00131 | Chickahominy Falls Section 11 | NEW PROJECT | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2024-00132 Chickahominy Falls Section 12, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "NEW2024-00132 | Chickahominy Falls Section 12 | NEW PROJECT | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2024-00195 Chickahominy Falls Sec 5 Corre..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "NEW2024-00195 | Chickahominy Falls Sec 5 Corre... | NEW PROJECT | 7787-15-4833 | 10416 Chickahominy Falls LN | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2025-00171 Chickahominy Falls Section 11 ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "NEW2025-00171 | Chickahominy Falls Section 11 ... | NEW PROJECT"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2026-00097 Chickahominy Falls Section 12 ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "NEW2026-00097 | Chickahominy Falls Section 12 ... | NEW PROJECT | 7777-87-2655 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2026-00211 Chickahominy Falls Section 12 ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "NEW2026-00211 | Chickahominy Falls Section 12 ... | NEW PROJECT | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: NEW2026-00231 Chickahominy Falls Sec. 11 Pla..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "NEW2026-00231 | Chickahominy Falls Sec. 11 Pla... | NEW PROJECT | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2020-00003 Chickahominy Falls Section 4, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2020-00003 | Chickahominy Falls Section 4 | BOND ADMINISTRATION | 7777-96-4624 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2020-00004 Chickahominy Falls Section 4 (..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2020-00004 | Chickahominy Falls Section 4 (... | BOND ADMINISTRATION | 7777-96-4624 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2020-00033 CHICKAHOMINY FALLS SECTION 6A, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2020-00033 | CHICKAHOMINY FALLS SECTION 6A | BOND ADMINISTRATION | 7787-05-0774 | 10360 HOLLY HILL RD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2020-00034 CHICKAHOMINY FALLS SECTION 6A ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2020-00034 | CHICKAHOMINY FALLS SECTION 6A ... | BOND ADMINISTRATION | 7787-05-0774 | 10360 HOLLY HILL RD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2020-00036 CHICKAHOMINY FALLS SECTION 3, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2020-00036 | CHICKAHOMINY FALLS SECTION 3 | BOND ADMINISTRATION | 7777-96-4624"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2020-00037 CHICKAHOMINY FALLS SECTION 3 (..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2020-00037 | CHICKAHOMINY FALLS SECTION 3 (... | BOND ADMINISTRATION | 7777-96-4624"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2021-00019 Chickahominy Falls Clubhouse a..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2021-00019 | Chickahominy Falls Clubhouse a... | BOND ADMINISTRATION | 7787-05-0774"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2021-00021 CHICKAHOMINY FALLS SECTION 6B, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2021-00021 | CHICKAHOMINY FALLS SECTION 6B | BOND ADMINISTRATION | 7787-05-0774 | 10360 HOLLY HILL ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2021-00022 Chickahominy Falls Section 7, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2021-00022 | Chickahominy Falls Section 7 | BOND ADMINISTRATION | 7777-86-8580"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2021-00023 Chickahominy Falls Section 7 (..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2021-00023 | Chickahominy Falls Section 7 (... | BOND ADMINISTRATION | 7777-86-8580"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2021-00020 Chickahominy Falls Section 6B ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2021-00020 | Chickahominy Falls Section 6B ... | BOND ADMINISTRATION | 7787-05-0774 | 10360 HOLLY HILL ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2022-00028 Chickahominy Falls Section 8, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2022-00028 | Chickahominy Falls Section 8 | BOND ADMINISTRATION | 7777-87-3089"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2022-00029 Chickahominy Falls Section 8 (..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2022-00029 | Chickahominy Falls Section 8 (... | BOND ADMINISTRATION | 7777-87-3089"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2023-00007 Chickahominy Falls Section 9, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2023-00007 | Chickahominy Falls Section 9 | BOND ADMINISTRATION | 7777-98-9007 | 10457 Holly Hill RD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2023-00008 Chickahominy Falls Section 9 (..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2023-00008 | Chickahominy Falls Section 9 (... | BOND ADMINISTRATION | 7777-98-9007 | 10457 Holly Hill RD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2024-00006 Chickahominy Falls Section 10, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2024-00006 | Chickahominy Falls Section 10 | BOND ADMINISTRATION | 7787-15-4095 | 10357 Cedar LN"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2024-00007 Chickahominy Falls Section 10 ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2024-00007 | Chickahominy Falls Section 10 ... | BOND ADMINISTRATION | 7787-15-4095 | 10357 Cedar LN"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2026-00004 Chickahominy Falls Section 11, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2026-00004 | Chickahominy Falls Section 11 | BOND ADMINISTRATION | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2026-00005 Chickahominy Falls Section 11 ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2026-00005 | Chickahominy Falls Section 11 ... | BOND ADMINISTRATION | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2026-00007 Chickahominy Falls Section 11 ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2026-00007 | Chickahominy Falls Section 11 ... | BOND ADMINISTRATION | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2019-00011 Chickahominy Falls Section 4, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2019-00011 | Chickahominy Falls Section 4 | FINAL SUBDIVISION PLAT | 7777-96-4624 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2022-00028 Chickahominy Falls Sec. 8 Corr..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2022-00028 | Chickahominy Falls Sec. 8 Corr... | FINAL SUBDIVISION PLAT | 7777-87-8224 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2023-00029 Chickahominy Falls Section 10, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2023-00029 | Chickahominy Falls Section 10 | FINAL SUBDIVISION PLAT | 7787-15-4095 | 10357 Cedar LN"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2024-00005 Chickahominy Falls Section 11, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2024-00005 | Chickahominy Falls Section 11 | CONSTRUCTION PLAN | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2024-00006 Chickahominy Falls Section 12, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2024-00006 | Chickahominy Falls Section 12 | CONSTRUCTION PLAN | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2025-00018 Chickahominy Falls Section 11, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2025-00018 | Chickahominy Falls Section 11 | FINAL SUBDIVISION PLAT | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2026-00008 Chickahominy Falls Section 12, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2026-00008 | Chickahominy Falls Section 12 | FINAL SUBDIVISION PLAT | 7777-87-2655 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2026-00004 Chickahominy Falls Section 12 ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2026-00004 | Chickahominy Falls Section 12 ... | CONSTRUCTION PLAN | 7777-88-6696 | Chickahominy Falls"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2020-00024 CHICKAHOMINY FALLS, SECTION 6a..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2020-00024 | CHICKAHOMINY FALLS, SECTION 6a... | FINAL SUBDIVISION PLAT | 7787-05-0774 | 10360 HOLLY HILL RD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2020-00025 CHICKAHOMINY FALLS, SECTION 3-..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2020-00025 | CHICKAHOMINY FALLS, SECTION 3-... | FINAL SUBDIVISION PLAT | 7777-96-4624"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2021-00001 CHICKAHOMINY FALLS, SECTION 6B..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2021-00001 | CHICKAHOMINY FALLS, SECTION 6B... | FINAL SUBDIVISION PLAT | 7787-05-0774 | 10360 HOLLY HILL ROAD"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2021-00011 Chickahominy Falls, Sec. 7 Fin..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2021-00011 | Chickahominy Falls, Sec. 7 Fin... | FINAL SUBDIVISION PLAT | 7777-86-8580"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2022-00011 Chickahominy Falls Section 10, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2022-00011 | Chickahominy Falls Section 10 | CONSTRUCTION PLAN | 7787-15-1275 | 10361 CEDAR LN"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2019-00016 Chickahominy Falls, Sec. 7, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2019-00016 | Chickahominy Falls, Sec. 7 | CONSTRUCTION PLAN | 7777-86-6160"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2020-00003 Chickahominy Falls Section 8, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2020-00003 | Chickahominy Falls Section 8 | CONSTRUCTION PLAN | 7777-86-8580"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2021-00003 Chickahominy Falls, Sec. 6B AM..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2021-00003 | Chickahominy Falls, Sec. 6B AM... | CONSTRUCTION PLAN | 7777-96-4624"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2021-00004 Chickahominy Falls, Sec. 7 AM, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2021-00004 | Chickahominy Falls, Sec. 7 AM | CONSTRUCTION PLAN | 7777-86-8580"
+- Hanover County land use (eTRAKiT), date not shown, portal record: SPR2021-00023 Chickahominy Falls, Sales Cent..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "SPR2021-00023 | Chickahominy Falls, Sales Cent... | SITE PLAN | 7787-06-9949 | 10455 CEDAR LN"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2021-00011 Chickahominy Falls, Sec. 9, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2021-00011 | Chickahominy Falls, Sec. 9 | CONSTRUCTION PLAN | 7777-97-2718"
+- Hanover County land use (eTRAKiT), date not shown, portal record: CON2022-00005 Chickahominy Falls Section 7 W..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "CON2022-00005 | Chickahominy Falls Section 7 W... | CONSTRUCTION PLAN | 7777-96-4624"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2022-00008 Chickahominy Falls Section 8 F..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2022-00008 | Chickahominy Falls Section 8 F... | FINAL SUBDIVISION PLAT | 7777-87-3089"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2019-00010 Chickahominy Falls Section 5, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2019-00010 | Chickahominy Falls Section 5 | BOND ADMINISTRATION | 7787-16-1009"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2019-00012 CHICKAHOMINY FALLS, SECTION 5 ..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2019-00012 | CHICKAHOMINY FALLS, SECTION 5 ... | BOND ADMINISTRATION | 7787-16-1009 | 10423 CEDAR LANE"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2019-00011 CHICKAHOMINY FALLS - CEDAR LAN..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2019-00011 | CHICKAHOMINY FALLS - CEDAR LAN... | BOND ADMINISTRATION | 7787-06-9949 | 10455 CEDAR LANE"
+- Hanover County land use (eTRAKiT), date not shown, portal record: BOA2019-00029 CHICKAHOMINY FALLS SALES CENTE..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "BOA2019-00029 | CHICKAHOMINY FALLS SALES CENTE... | BOND ADMINISTRATION | 7787-06-9949 | 10455 CEDAR LANE"
+- Hanover County land use (eTRAKiT), date not shown, portal record: FP2023-00001 Chickahominy Falls Section 9, https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
+  - Agenda item: search: Chickahominy
+  - "FP2023-00001 | Chickahominy Falls Section 9 | FINAL SUBDIVISION PLAT | 7777-98-9007 | 10457 Holly Hill RD"
 - Hanover County land use (eTRAKiT), date not shown, portal record: NEW2022-00138 Brunswick at Hope Farm Final P..., https://communitydevelopment.hanovercounty.gov/eTRAKiT/Search/project.aspx
   - Agenda item: search: Brunswick
   - "NEW2022-00138 | Brunswick at Hope Farm Final P... | NEW PROJECT | 8705-92-4426 | 8134 SHADY GROVE RD"
@@ -18003,11 +20062,11 @@ Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodie
 
 ## Bodies whose records are not posted or sit behind a portal a person opens
 
-- Prince William County land use portal (Tyler EnerGov, egcss.pwcgov.org/SelfService) (Prince William): the portal's criteria call works but every search call answers HTTP 500 (An error has occurred) for every module, with and without a keyword; eservice.pwcgov.org answers a Cloudflare 403 after clearance. A person runs the Digital Gateway, CloudHQ and data center searches in a browser. Board of County Supervisors agendas and minutes are read through Granicus. Who to ask: Prince William County Planning Office, www.pwcva.gov, listed on the county's contact page. GEM plants in the county: Cloud HQ MCC Campus power station, CloudHQ MDC Campus power station, Possum Point power station.
+- Prince William County land use portal (Tyler EnerGov, egcss.pwcgov.org/SelfService) (Prince William): the portal's criteria call works but every search call answers HTTP 500 (An error has occurred) for every module, with and without a keyword; eservice.pwcgov.org answers a Cloudflare 403 after clearance. A person runs the Digital Gateway, CloudHQ and data center searches in a browser. Board of County Supervisors agendas and minutes are read through Granicus. Who to ask: Prince William County Planning Office, www.pwcva.gov, listed on the county's contact page. GEM plants in the county: Cloud HQ MCC Campus power station, CloudHQ MDC Campus power station, Digital Carver Brickyard / Third Second Data Center power station, Iron Mountain Manassas Data Centers power station, Possum Point power station.
 - Pittsylvania County Board of Supervisors agendas and minutes (Pittsylvania): the AgendaCenter loads empty, the Agendas and Minutes page has no links, and the archive is a Laserfiche WebLink site (weblink.pittgov.net/WebLink) that sends every browse and search to a sign-in page; only the board meeting notices on the county site are read. Ask the clerk to the Board of Supervisors for 2024 onward minutes and the Planning Commission packets. Who to ask: Pittsylvania County Administration, 434-432-7700, www.pittsylvaniacountyva.gov. GEM plants in the county: Pittsylvania power station.
 - Spotsylvania County Board of Supervisors and Planning Commission (Spotsylvania): the AgendaCenter holds only 2019 files, the Accela meeting portal (spotsylvaniava.iqm2.com) answers an error page, and the county's agenda pages return 404; ask the clerk to the Board for the agenda packets and the Planning Commission staff reports since 2024. Who to ask: Spotsylvania County Board of Supervisors office, www.spotsylvania.va.us, listed on the county's contact page.
 - Buchanan County Board of Supervisors (Buchanan): no county site that answers was found (buchanancounty.virginia.gov, buchanancountyva.gov and four other guesses did not connect); ask the county administrator for the board minutes and any energy or data center agreements since 2024. Who to ask: no public contact page could be reached; ask through the Buchanan County Circuit Court clerk's office or the Virginia Association of Counties directory.
 - City of Danville Council and Planning Commission (Danville): the Agendas and Minutes page (danvilleva.gov/387) lists only a request form, and the archive that loads (Archive.aspx?AMID=60) holds public notices, not council packets; Stack Danville records need the clerk. Who to ask: Danville City Clerk, www.danvilleva.gov.
 - Surry County Board of Supervisors (Surry): the AgendaCenter is live but its newest file is from 2021, so no 2024 or later agenda or minutes are posted; ask the clerk for the Dominion Gravel Neck and Surry area records since 2024. Who to ask: Surry County Administration, www.surrycountyva.gov. GEM plants in the county: Gravel Neck power station.
 - Orange County Board of Supervisors (Orange): the AgendaCenter is live but its newest file is from 2021; ask the clerk for 2024 onward agendas and minutes. Who to ask: Orange County Administration, www.orangecountyva.gov.
-- Loudoun County Laserfiche archive (lfportal.loudoun.gov) (Loudoun): search sends a visitor to a sign-in page, so the older Board of Supervisors and Planning Commission records are read through the old Granicus site and the new eSCRIBE site only. Who to ask: Loudoun County Clerk to the Board of Supervisors, www.loudoun.gov. GEM plants in the county: Potomac Energy Center, Vantage Asburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station.
+- Loudoun County Laserfiche archive (lfportal.loudoun.gov) (Loudoun): search sends a visitor to a sign-in page, so the older Board of Supervisors and Planning Commission records are read through the old Granicus site and the new eSCRIBE site only. Who to ask: Loudoun County Clerk to the Board of Supervisors, www.loudoun.gov. GEM plants in the county: Amazon IAD-120/121/122 Data Center power station, Potomac Energy Center, Vantage Ashburn I Data Center power station, Vantage Ashburn II Data Center power station, Vantage Ashburn III Data Center power station, Vantage Sterling Data Center VA16 power station.
