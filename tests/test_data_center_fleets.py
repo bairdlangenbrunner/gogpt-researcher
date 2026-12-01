@@ -245,3 +245,25 @@ def test_va_table_rating_split_over_lines_and_mwe_turbines():
 def test_va_table_plain_kw_in_previously_permitted_table():
     # Amazon DCA-51: older rows are rated "2,000 kW (each unit)"
     assert _va_sum("74198_plain_kw.txt")[:2] == (17, 44.5)
+
+
+def test_va_table_count_goes_to_its_own_row():
+    # Microsoft AVC43: "Forty (40) ... 3,100 kWe, each" then "Two (2) ... 500 kWe, each"
+    assert _va_sum("53071_counts_by_row.txt")[:2] == (42, 125.0)
+
+
+def test_va_table_fire_pumps_never_take_a_count_or_rating():
+    # Microsoft Manassas: one 750 ekW gen-set, twenty 3,100 ekW, two 110 bhp fire pumps
+    assert _va_sum("74237_fire_pumps.txt")[:2] == (21, 62.75)
+
+
+def test_va_table_either_size_row_takes_the_larger_rating():
+    # QTS Richmond V: 247 sets at "2,500 kW each Or, 2,250 kW each", plus eight 1,250 kW house sets
+    assert _va_sum("53259_or_sizes.txt")[:2] == (255, 627.5)
+    # QTS Richmond: twelve rows; the 99-engine row allows 2,500 kW or 2,250 kW
+    assert _va_sum("51232_or_sizes_large.txt")[:2] == (544, 1331.15)
+
+
+def test_va_table_derated_figure_is_not_a_second_engine():
+    # CyrusOne Northern Virginia: "1,500 ekW (de-rated to 1,125 ekW)" is one set at nameplate
+    assert _va_sum("74164_derated.txt")[:2] == (21, 49.5)

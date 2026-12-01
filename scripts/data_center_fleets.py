@@ -499,9 +499,23 @@ def parse_va_equipment_table(text):
         v = num(m.group("kw"))
         return v * 1000.0 if v is not None and m.group("u").lower() == "mwe" else v
 
+    def derated(i, m):
+        """'1,500 ekW (de-rated to 1,125 ekW)': the second figure is not nameplate."""
+        if re.search(r"de-?rated\s+to\s*$", lines[i][:m.start()], re.I):
+            return True
+        for k in (1, 2):
+            if i - k < 0:
+                break
+            col = lines[i - k][max(0, m.start() - 8):m.end() + 8]
+            if re.search(r"de-?rated\s+to\s*$", col.strip(), re.I):
+                return True
+            if col.strip():
+                break
+        return False
+
     anchors, last_valid = [], None
     for i, ln in enumerate(lines):
-        ms = list(VA_EKW_RX.finditer(ln))
+        ms = [m for m in VA_EKW_RX.finditer(ln) if not derated(i, m)]
         if len(ms) != 1:
             continue
         ok = last_valid is not None and i - last_valid <= 16
@@ -515,6 +529,19 @@ def parse_va_equipment_table(text):
         return []
 
     # Alternative models: two ratings of one size within six lines with 'or' between them.
+    # Ratings of different sizes with a bare "Or" between them in the capacity column are one row
+    # that allows either engine; the larger rating is kept, as for a range.
+    def or_in_column(p, a):
+        m = VA_EKW_RX.search(lines[int(p[0])])
+        if not m:
+            return False
+        col = m.start()
+        for k in range(int(p[0]) + 1, int(a[0])):
+            toks = [m.group(0) for m in re.finditer(r"\S+", lines[k]) if col - 6 <= m.start() <= col + 25]
+            if toks and all(re.fullmatch(r"or,?", t, re.I) for t in toks):
+                return True
+        return False
+
     merged = []
     for a in anchors:
         if merged:
@@ -522,6 +549,9 @@ def parse_va_equipment_table(text):
             between = " ".join(lines[int(p[0]):int(a[0]) + 1])
             if a[1] == p[1] and a[0] - p[0] <= 6 and re.search(r"\band/or\b|\bor\b", between, re.I):
                 p[0] = (p[0] + a[0]) / 2.0
+                continue
+            if a[1] != p[1] and a[0] - p[0] <= 8 and or_in_column(p, a):
+                p[1] = max(p[1], a[1])    # the row stays where its first rating sits
                 continue
         merged.append(a)
     anchors = merged
@@ -547,12 +577,16 @@ def parse_va_equipment_table(text):
         for m in VA_UNITS_RX.finditer(ln):
             phrases.append((i, int(m.group("n")), "units"))
 
-    # Pair each rating with its nearest phrase, one each; on a tie the phrase goes to the rating
-    # below it. A "(90 units)" tag closes its row, so it pairs only with a rating above it.
+    # Pair each rating with a count, one each: a count goes first to the nearest rating at or below
+    # it, and only then to one above it. A "(90 units)" tag closes its row, so it pairs only with a rating above it.
     def gap(a, p):
         if p[2] == "units":
-            return (p[0] - a, 0) if 0 <= p[0] - a <= 8 else None
-        return (abs(a - p[0]), 0 if p[0] <= a else 1) if abs(a - p[0]) <= 6 else None
+            return (0, p[0] - a) if 0 <= p[0] - a <= 8 else None
+        if 0 <= a - p[0] <= 6:
+            return (0, a - p[0])      # the rating at or below the count, in the same row
+        if 0 < p[0] - a <= 6 and not any(a < b <= p[0] for b in idx):
+            return (1, p[0] - a)      # else the rating just above it, with no row between
+        return None
     pairs = sorted(g + (k, j) for k, a in enumerate(idx) for j, p in enumerate(phrases)
                    for g in [gap(a, p)] if g is not None)
     count_of, used = {}, set()
@@ -606,8 +640,10 @@ def parse_va_equipment_table(text):
         if j in used or kind != "phrase":
             continue
         tail = " ".join(lines[i:i + 3])
-        if not VA_ENGINE_WORDS_RX.search(tail):
+        if not VA_ENGINE_WORDS_RX.search(tail) or re.search(r"\bpumps?\b|cooling tower|boiler", tail, re.I):
             continue
+        if re.search(r"\d\s*(?:bhp|hp)\b", tail, re.I):
+            continue    # the row has its own rating, in horsepower only: not an electrical rating
         above = [k for k, a in enumerate(idx) if a <= i + 1]
         if not above:
             continue
