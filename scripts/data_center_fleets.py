@@ -436,13 +436,18 @@ def parse_eu_rows(text):
 
 # Virginia DEQ permits: an equipment list table (Reference No. | Equipment Description | Rated
 # Capacity | Delegated Federal Requirements | Original Permit Date). Cells wrap over several lines
-# in the layout text, ratings are in ekW (electrical kW) and sit next to the engine's bhp, which
-# is ignored. Each ekW rating is one table row; the row's lines are the lines nearest to it.
-VA_EKW_RX = re.compile(r"(?P<kw>\d{1,3}(?:,\s?\d{3})+(?:\.\d+)?|\d[\d,]*(?:\.\d+)?)\s*(?:ekW|kWe)\b", re.I)
-VA_PHRASE_RX = re.compile(r"(?:^|(?<=\s))(?:(?P<w>[A-Za-z]+(?:-[A-Za-z]+)?)[ \t]*)?\((?P<n>\d{1,4})\)(?=\s*[A-Za-z])")
+# in the layout text. Ratings are electrical: ekW, kWe, plain kW in the capacity column, or MWe for
+# a turbine; the engine's bhp beside them is ignored. Each rating is one table row. A count phrase
+# ("Forty (40)", "(48)") is paired with the nearest rating; a row with no rating of its own
+# ("Thirty-six (36) Cummins ... with SCR controls") takes the rating of the row above.
+VA_EKW_RX = re.compile(r"(?P<kw>\d{1,3}(?:,\s?\d{3})+(?:\.\d+)?|\d[\d,]*(?:\.\d+)?)\s*(?P<u>ekW|kWe|kW|MWe)\b", re.I)
+VA_PHRASE_RX = re.compile(r"(?:^|(?<=\s))(?:(?P<w>[A-Za-z]+(?:-\s?[A-Za-z]+)?)[ \t]*)?\((?P<n>\d{1,4})\)(?=\s*(?:[-\u2013]\s*)?[A-Za-z]|\s*[-\u2013]?\s*$)")
 VA_UNITS_RX = re.compile(r"\((?P<n>\d{1,4})\s+units?\)", re.I)
-VA_RANGE_RX = re.compile(r"\b(?P<a>[A-Z]{0,4}[- ]?\d+(?:-\d+)?)\s+(?:through|thru)\s+(?P<b>[A-Z]{0,4}[- ]?\d+(?:-\d+)?)\b", re.I)
+VA_RANGE_RX = re.compile(r"\b(?P<a>[A-Z]{0,4}(?:[- ][A-Z]{2,4})?[- ]?\d+(?:-\d+)?)\s+(?:through|thru)\s+(?P<b>[A-Z]{0,4}(?:[- ][A-Z]{2,4})?[- ]?\d+(?:-\d+)?)\b", re.I)
 VA_HEADER_RX = re.compile(r"\bCapacity\b", re.I)
+VA_SPLIT_NUM_RX = re.compile(r"(?<![\w,.])(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)(?=\s{2,}|\s*$)")
+VA_UNIT_WORD_RX = re.compile(r"(?<![\w])(ekW|kWe|kW|MWe)\b(?!\s*/\s*\d)")
+VA_ENGINE_WORDS_RX = re.compile(r"gen-?\s?sets?|generators?|engines?|turbines?", re.I)
 
 
 def _va_tail_int(ref):
@@ -454,14 +459,46 @@ def _va_left(line):
     return re.split(r"\s{3,}", line.strip())[0] if line.strip() else ""
 
 
+def _va_join_split_ratings(lines):
+    """A rating cell wrapped as '2,750' over 'ekW' (same column, next line) becomes '2,750 ekW'."""
+    lines = list(lines)
+    for i in range(len(lines) - 1):
+        if VA_EKW_RX.search(lines[i]):
+            continue
+        done = False
+        for m in VA_SPLIT_NUM_RX.finditer(lines[i]):
+            for off in (1, 2):
+                if i + off >= len(lines):
+                    break
+                if off == 2 and lines[i + 1][max(0, m.start() - 1):m.end() + 1].strip():
+                    break   # the line between has text in this column
+                nxt = lines[i + off]
+                u = next((u for u in VA_UNIT_WORD_RX.finditer(nxt)
+                          if abs(u.start() - m.start()) <= 4 and not re.search(r"\d\s*$", nxt[:u.start()])), None)
+                if u:
+                    lines[i] = lines[i][:m.end()] + " " + u.group(1) + lines[i][m.end():]
+                    lines[i + off] = nxt[:u.start()] + " " * len(u.group(1)) + nxt[u.end():]
+                    done = True
+                    break
+            if done:
+                break
+    return lines
+
+
 def parse_va_equipment_table(text):
-    """Rows of a Virginia DEQ equipment list rated in ekW -> units. Every table in the document
-    is read; the 'not previously permitted' and 'previously permitted' tables hold different
-    engines, so both count, and only a row repeated with the same references is dropped.
-    Horsepower (bhp) beside the ekW is ignored. A row whose count is a guess carries
-    uncertain=True, which keeps a short sum from reading as below the threshold."""
-    text = re.sub(r"(\d)[ \t]*\n\s*(ekW|kWe)\b", r"\1 \2", text or "")
-    lines = text.splitlines()
+    """Rows of a Virginia DEQ equipment list rated in electrical kW or MWe -> units. Every table
+    in the document is read; the 'to be constructed' and 'previously permitted' tables hold
+    different engines, so both count, and only a row repeated with the same references is
+    dropped. Two ratings of one size joined by 'or' are alternative models for one row, not two
+    rows. Horsepower (bhp) is ignored. A row whose count is a guess carries uncertain=True, which
+    keeps a short sum from reading as below the threshold."""
+    text = re.sub(r"(\d)[ \t]*\n\s*(ekW|kWe|MWe)\b", r"\1 \2", text or "")
+    lines = _va_join_split_ratings(text.splitlines())
+
+    def kw_of(m):
+        v = num(m.group("kw"))
+        return v * 1000.0 if v is not None and m.group("u").lower() == "mwe" else v
+
     anchors, last_valid = [], None
     for i, ln in enumerate(lines):
         ms = list(VA_EKW_RX.finditer(ln))
@@ -472,61 +509,76 @@ def parse_va_equipment_table(text):
             ok = any(VA_HEADER_RX.search(lines[k]) and not VA_EKW_RX.search(lines[k])
                      for k in range(max(0, i - 15), i))
         if ok:
-            anchors.append((i, num(ms[0].group("kw"))))
+            anchors.append([i, kw_of(ms[0])])
             last_valid = i
     if not anchors:
         return []
-    rows = {k: {"lines": [], "phrase": None, "units": None} for k in range(len(anchors))}
+
+    # Alternative models: two ratings of one size within six lines with 'or' between them.
+    merged = []
+    for a in anchors:
+        if merged:
+            p = merged[-1]
+            between = " ".join(lines[int(p[0]):int(a[0]) + 1])
+            if a[1] == p[1] and a[0] - p[0] <= 6 and re.search(r"\band/or\b|\bor\b", between, re.I):
+                p[0] = (p[0] + a[0]) / 2.0
+                continue
+        merged.append(a)
+    anchors = merged
     idx = [a[0] for a in anchors]
+    lo, hi = max(0, int(idx[0]) - 8), min(len(lines), int(idx[-1]) + 9)
 
-    def near(i, after=None):
-        if after is True:   # first anchor at or after the line, within 6 lines
-            c = [k for k, a in enumerate(idx) if 0 <= a - i <= 6]
-            return c[0] if c else None
-        if after is False:  # last anchor at or before the line, within 8 lines
-            c = [k for k, a in enumerate(idx) if 0 <= i - a <= 8]
-            return c[-1] if c else None
-        best = min(range(len(idx)), key=lambda k: (abs(idx[k] - i), k))
-        return best if abs(idx[best] - i) <= 6 else None
-
-    for i in range(max(0, idx[0] - 8), min(len(lines), idx[-1] + 9)):
+    # Count phrases in the table region.
+    phrases = []   # (line, count, kind)
+    for i in range(lo, hi):
         ln = lines[i]
-        if not ln.strip():
-            continue
         for m in VA_PHRASE_RX.finditer(ln):
             w = (m.group("w") or "").lower()
-            bare = not w and not ln[:m.start()].strip()
-            if int(m.group("n")) > 400 or int(m.group("n")) < 1:
+            n = int(m.group("n"))
+            if n > 400 or n < 1:
                 continue    # a year such as (2013), not an engine count
-            if bare or (w and (words_to_int(w) is not None or w in ("hundred", "thousand"))):
-                k = near(i, True)
-                if k is None:
-                    k = near(i, False)
-                if k is not None and rows[k]["phrase"] is None:
-                    rows[k]["phrase"] = int(m.group("n"))
+            bare = not w and not ln[:m.start()].strip()
+            spelled = w and (words_to_int(w) is not None or w in ("hundred", "thousand"))
+            after = ln[m.end():].strip()
+            if not after and not spelled:
+                continue
+            if bare or spelled:
+                phrases.append((i, n, "phrase"))
         for m in VA_UNITS_RX.finditer(ln):
-            k = near(i, False)
-            if k is None:
-                k = near(i, True)
-            if k is not None and rows[k]["units"] is None:
-                rows[k]["units"] = int(m.group("n"))
-        k = near(i)
-        if k is not None:
-            rows[k]["lines"].append(ln)
+            phrases.append((i, int(m.group("n")), "units"))
+
+    # Pair each rating with its nearest phrase, one each; on a tie the phrase goes to the rating
+    # below it. A "(90 units)" tag closes its row, so it pairs only with a rating above it.
+    def gap(a, p):
+        if p[2] == "units":
+            return (p[0] - a, 0) if 0 <= p[0] - a <= 8 else None
+        return (abs(a - p[0]), 0 if p[0] <= a else 1) if abs(a - p[0]) <= 6 else None
+    pairs = sorted(g + (k, j) for k, a in enumerate(idx) for j, p in enumerate(phrases)
+                   for g in [gap(a, p)] if g is not None)
+    count_of, used = {}, set()
+    for _, _, k, j in pairs:
+        if k in count_of or j in used:
+            continue
+        count_of[k], used = phrases[j][1], used | {j}
+
+    rows = {k: [] for k in range(len(anchors))}
+    for i in range(lo, hi):
+        if not lines[i].strip():
+            continue
+        best = min(range(len(idx)), key=lambda k: (abs(idx[k] - i), k))
+        if abs(idx[best] - i) <= 6:
+            rows[best].append(lines[i])
 
     units, seen = [], set()
     for k, (i, kw) in enumerate(anchors):
         if not kw or kw <= 0:
             continue
-        r = rows[k]
-        joined = "\n".join(r["lines"])
+        joined = "\n".join(rows[k])
         uncertain = False
-        if r["phrase"]:
-            count = r["phrase"]
-        elif r["units"]:
-            count = r["units"]
+        if k in count_of:
+            count = count_of[k]
         else:
-            left = collapse(" ".join(_va_left(x) for x in r["lines"]))
+            left = collapse(" ".join(_va_left(x) for x in rows[k]))
             total = 0
             for m in VA_RANGE_RX.finditer(left):
                 a, b = _va_tail_int(m.group("a")), _va_tail_int(m.group("b"))
@@ -537,7 +589,7 @@ def parse_va_equipment_table(text):
                 ids = set(re.findall(r"\b(?:Gen|EG|G)[ -]?\d+[A-Z]?\b", joined, re.I))
                 if len(ids) >= 2:
                     count, uncertain = len(ids), True   # a row listing several engines by id
-                elif re.search(r"\beach\b", joined, re.I):
+                elif re.search(r"\beach\b", joined, re.I) and not re.search(r"\(each(?: unit)?\)", joined, re.I):
                     uncertain = True
         label = re.sub(r"\s{3,}", " ", joined)
         key = (collapse(joined), kw, count)
@@ -547,6 +599,22 @@ def parse_va_equipment_table(text):
         u = _unit(count, kw, kw / 1000.0, fuel_of(joined), label, "equipment table")
         if uncertain:
             u["uncertain"] = True
+        units.append(u)
+
+    # A counted row with no rating of its own takes the rating of the row above it.
+    for j, (i, n, kind) in enumerate(phrases):
+        if j in used or kind != "phrase":
+            continue
+        tail = " ".join(lines[i:i + 3])
+        if not VA_ENGINE_WORDS_RX.search(tail):
+            continue
+        above = [k for k, a in enumerate(idx) if a <= i + 1]
+        if not above:
+            continue
+        kw = anchors[above[-1]][1]
+        u = _unit(n, kw, kw / 1000.0, fuel_of(tail), tail, "equipment table")
+        u["uncertain"] = True
+        u["note"] = f"one row of {n} engines gives no rating; the rating of the row above it ({kw:g} kW) was used"
         units.append(u)
     return units
 

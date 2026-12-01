@@ -211,3 +211,37 @@ def test_va_table_wins_in_extract_fleet_and_names_its_basis():
 
 def test_va_table_ignores_text_without_a_table():
     assert dcf.parse_va_equipment_table("Each engine shall operate at 300 ekW (electrical kilowatt) output.") == []
+
+
+def _va_sum(name):
+    units = dcf.parse_va_equipment_table(va(name))
+    return sum(u["count"] for u in units), round(dcf.sum_fleet(units), 2), units
+
+
+def test_va_table_alternative_models_are_one_row():
+    # Aligned IAD03: "(48) Caterpillar C175-16 and/or Caterpillar 3516E", two 3,000 ekW ratings for one row
+    assert _va_sum("74247_alternate_models.txt")[:2] == (50, 146.0)
+
+
+def test_va_table_row_without_rating_takes_the_row_above():
+    # Scout: "Thirty-six (36) Cummins ... with SCR controls" has no rating cell of its own
+    n, mw, units = _va_sum("52629_inherited_row.txt")
+    assert (n, mw) == (92, 272.0)
+    assert [u["count"] for u in units if u.get("uncertain")] == [36]
+
+
+def test_va_table_spaced_hyphen_count_words():
+    # Vantage VA16: "Twenty- two (22)" over "EG-01 through EG-22"
+    assert _va_sum("74287_split_words.txt")[:2] == (22, 60.5)
+
+
+def test_va_table_rating_split_over_lines_and_mwe_turbines():
+    # Vantage VA2: "2,750" and "ekW" on separate lines; eight 16.5 MWe gas turbines
+    n, mw, units = _va_sum("74242_split_units_mwe.txt")
+    assert (n, mw) == (59, 272.25)
+    assert (8, 16500.0) in [(u["count"], u["kw_each"]) for u in units]
+
+
+def test_va_table_plain_kw_in_previously_permitted_table():
+    # Amazon DCA-51: older rows are rated "2,000 kW (each unit)"
+    assert _va_sum("74198_plain_kw.txt")[:2] == (17, 44.5)
