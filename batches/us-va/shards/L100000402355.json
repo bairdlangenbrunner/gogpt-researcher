@@ -124,8 +124,8 @@
     7
    ],
    "question": "Which document states the backup power value for unit G782?",
-   "finding": "The Title V air permit 40808-7 at https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000 lists two GE Frame 7EA combustion turbines with heat recovery boilers and steam turbines, plus a Caterpillar C175-16 emergency diesel engine and a fire pump. It does not say the turbines serve as backup power.",
-   "recommendation": "Leave Backup Power as no. The permit has no sentence that states it, and the emergency diesel engine is a separate small source.",
+   "finding": "The Title V air permit 40808-7 at https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000 lists two GE Frame 7EA combustion turbines with heat recovery boilers and steam turbines, plus a Caterpillar C175-16 emergency diesel engine and a fire pump. GEM shows 150.0 MW for the turbine unit. It does not say the turbines serve as backup power.",
+   "recommendation": "Leave Backup Power as no. The permit has no sentence that states it, and the emergency diesel engine is a separate small source, not part of the 150.0 MW unit.",
    "note": "Backup Power is recorded as no. I looked for a document that states the unit's backup role. I opened the permit and read the equipment list.",
    "refs": [
     "https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000"
@@ -187,16 +187,16 @@
    "used_for": [
     "Status"
    ],
-   "outcome": "failed",
-   "note": "Verifier did not find AH1-676 because the page is drawn by scripts. Not a verdict on the row."
+   "outcome": "verified",
+   "note": "The row was read in the PJM planning queues file (PlanningQueues.xml, read whole on 2026-11-25). It lists AH1-676, natural gas, 1,275.9 MW, Orange County, withdrawn, point of interconnection Gordonsville 230 kV, moved to transition cycle 2."
   },
   {
    "url": "https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1f3g",
    "used_for": [
     "Status"
    ],
-   "outcome": "failed",
-   "note": "fetch.py returned the page shell with no text. The page is drawn by scripts."
+   "outcome": "not relevant",
+   "note": "An Oil and Gas Watch facility page. It is a lead site only, and the status rests on the Title V permit and the PJM queue row, so it is not cited."
   }
  ]
 }

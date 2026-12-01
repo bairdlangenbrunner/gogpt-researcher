@@ -1,0 +1,2056 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Virginia",
+      "postal": "va",
+      "kind": "state",
+      "slug": "virginia",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-01T11:29:04-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 86
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001031275",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the four units stay at 250 MW each when the order says 944 MW total?",
+      "finding": "The air permit engineering analysis at https://www.deq.virginia.gov/home/showpublisheddocument/32682/639020172179100000 says 250 MW each. The Commission final order at https://www.scc.virginia.gov/docketsearch/DOCS/89g501%21.PDF says about 944 MW nominal for the plant. PJM queue rows AF1-128 and AF1-129 show 569 MW each.",
+      "recommendation": "Leave 250 MW per unit, which is the equipment nameplate in the air permit. Note the 944 MW nominal total in Notes.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/32682/639020172179100000",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/89g501%21.PDF"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "250.0"
+      },
+      "gem_plant_id": "L100001026043",
+      "plant_name": "Chesterfield Energy Reliability Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I did not find a document that states 236 MW per turbine. The 944 MW figure divided by four is only my arithmetic. Opening the Commission order and the permit confirmed the two figures.",
+      "record_id": "L100001026043:G100001031275:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001031275",
+      "concern_type": "other",
+      "question": "Do the Dominion resource plan documents change anything for this plant?",
+      "finding": "I did not read the 2024 or 2026 resource plans for this plant in this pass. The Commission final order at https://www.scc.virginia.gov/docketsearch/DOCS/89g501%21.PDF already confirms the plant and its 2029 date.",
+      "recommendation": "Have the scope-wide plan reader check the plan tables for the plant and tick the resource plan box if the plan names it.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/89g501%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001026043",
+      "plant_name": "Chesterfield Energy Reliability Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Budget was spent on the certificate order, the air permit and the rate filing.",
+      "record_id": "L100001026043:G100001031275:qa-other-2"
+    },
+    {
+      "gem_unit_id": "G100001102651",
+      "concern_type": "existence",
+      "question": "Should the 15 older backup engines at Chirisa Richmond be added?",
+      "finding": "The April 9, 2026 DEQ permit at https://www.deq.virginia.gov/home/showpublisheddocument/25658/639123668249470000 lists, on page 4, five Caterpillar C175-16 engines of 3,000 kW and one 3512C of 1,500 kW from October 2012, and nine Caterpillar 3516C engines of 2,500 kW from November 2023. GEM has none of them. That is 39 MW.",
+      "recommendation": "Add them as one or two units if they are built and running. I found no document saying whether they are operating, so the status was left for the project manager.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/25658/639123668249470000"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001089972",
+      "plant_name": "Chirisa Richmond Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Together with the new units proposed, the permit covers 157 engines and about 474.5 MW, against 111 engines and 357 MW in GEM.",
+      "record_id": "L100001089972:G100001102651:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001102338",
+      "concern_type": "identity",
+      "question": "Is EIA plant 7797 Dominion/Lo Mar a different site from this campus?",
+      "finding": "EIA plant 7797 holds small oil units from 1997 owned by Dominion. The air permit for this campus names Cashvad Ventures LLC and 195 new diesel engines at 10400 Harry J Parrish Blvd.",
+      "recommendation": "Record that plant 7797 is not this plant and leave the EIA plant code blank.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/36250/639292149356970000"
+        ]
+      },
+      "gem_plant_id": "L100001089783",
+      "plant_name": "CloudHQ MDC Campus power station",
+      "country": "United States",
+      "unit_name": "EG-GR-1-30",
+      "fields": {},
+      "researcher_notes": "Check:\n- The permit at https://www.deq.virginia.gov/home/showpublisheddocument/36250/639292149356970000 page 1 gives the address and owner. It lists no 1997 oil units.\n- The EIA table for October 2026 lists generators DOM1 to DOM3 and LOM1 to LOM3 at 1.8 MW to 12 MW, which are not Caterpillar engines of 3,000 or 4,000 kW.\n- Application 74107-7 received September 30, 2026 sits under a different DEQ registration, number 74107, filed by Cloud HQ for its other Manassas campus. It is not a change to this campus, whose registration is 74118. No separate 74107-7 document was read.\n- The permit also lists three 64 ekW diesel fire pump engines. They are tiny and GEM does not list them.",
+      "record_id": "L100001089783:G100001102338:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100001090000",
+      "concern_type": "Capacity (MW)",
+      "question": "Should units 1 and 2 stay at 1,466 MW each, or move toward the 1,619 MW queue rows?",
+      "finding": "Dominion says the plant makes nearly 3,000 MW from two 2-on-1 combined-cycle units. PJM queue rows C01-1111 and C01-1112 show 1,619 MW each at Cunningham to Elmont 500 kV. GEM holds 1,466 MW each, which is 2,932 MW in total.",
+      "recommendation": "Leave 1,466 MW as it is, because it comes from Dominion's 2025 plan update. Ask the project manager to revisit when a State Corporation Commission filing gives the nameplate.",
+      "refs": {
+        "links": [
+          "https://www.dominionenergy.com/about/making-energy/power-stations/cumberland-energy-center"
+        ]
+      },
+      "gem_plant_id": "L100001080156",
+      "plant_name": "Cumberland Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Detail:\n- Dominion page https://www.dominionenergy.com/about/making-energy/power-stations/cumberland-energy-center gives only the approximate 3,000 MW total.\n- The queue rows are on https://www.pjm.com/planning/m/cycle-service-request-status. A queue row is a lead and may include extra output beyond the equipment nameplate. Row C01-1112 shows an in-service date of June 18, 2026, which looks like a placeholder.\n- The 2025 plan update lists a 2x1 combined cycle at 1,466 MW in 2033 and 2034, so placeholders 1 and 2 are the same project as this plant, as the US IRPs tab note says.\n- The 2026 plan update (case PUR-2026-00163) does not name Cumberland. It carries generic gas units from 2034 only.\n- I did not find the State Corporation Commission certificate case or the turbine maker's announcement.",
+      "record_id": "L100001080156:G100001090000:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001089996",
+      "concern_type": "Start year",
+      "question": "Should this placeholder move from 882 MW in 2032 to the 2026 plan's generic gas units?",
+      "finding": "The 2025 update lists 882 MW of gas-fired combustion turbines in 2032. The 2026 update no longer has that line. Its generic gas units begin in 2034, as a 933 MW pair of advanced turbines or a 3,083 MW pair of combined cycles.",
+      "recommendation": "Keep the placeholder as announced for now. Change Start year to 2034 and Capacity to 933 only if the project manager accepts that the generic 2034 turbine pair is this unit.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2034",
+        "Capacity (MW)": "933"
+      },
+      "gem_plant_id": "L100001080154",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to look:\n- 2025 update at https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF: the Company Preferred Plan Summary table (Figure 5.1.1.3, printed page 39) shows 882 under Natural Gas-Fired CT in the 2032 row. The 2033 row shows 1,466, which is Cumberland.\n- 2026 update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF: Table 5-4, Build Limits for Company Preferred Plan, lists Two 2x1 CC at 3,083 MW and 2X Advanced CT at 933 MW, both available to the model in 2034. Table 5-6 gives 8,965 MW of gas over the 20 years. The year-by-year chart (Figure 5-1, printed page 58) is blurred in the text copy, so the exact 2034 selection could not be read.\n- Neither plan, nor the Dominion pages, ties this placeholder to a named site. Searches of the plan text for Possum Point, Chesterfield and Cumberland match other projects only. The plan's own numbers in the 2025 update table cover all of Dominion's system, so the 444 MW note on the unit comes from the North Carolina split, not a site.",
+      "record_id": "L100001080154:G100001089996:qa-start-year-1",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001089996",
+      "concern_type": "location",
+      "question": "Is this placeholder's point in Fairfax County only a stand-in for an unsited plant?",
+      "finding": "GEM's point is 38.84620, -77.33702, on a path in Oakton, Fairfax County. No filing in the plans names a site for this generic unit.",
+      "recommendation": "Leave the point and its approximate accuracy as they are, and leave City blank until a site is named.",
+      "refs": {
+        "links": [
+          "https://www.google.com/maps/search/?api=1&query=38.84620,-77.33702"
+        ]
+      },
+      "gem_plant_id": "L100001080154",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "I geocoded the point and looked at it in satellite imagery. Nominatim places it at Gravel-Grass Trail, Kiels Gardens, Oakton, Fairfax County. The plans carry no address, so no city could be sourced.",
+      "record_id": "L100001080154:G100001089996:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001090003",
+      "concern_type": "Status",
+      "question": "Should this placeholder be restated from Dominion's 2026 plan update?",
+      "finding": "GEM shows Capacity 882 MW and start year 2036 from the 2025 plan update. The 2026 plan update (filed October 15, 2026) no longer lists a unit of this size. Its Table 5-4 on page 59 of the file and its build table on page 104 of the file give generic units of 933 MW for the 2x Advanced CT in 2035, 2039 and 2041.",
+      "recommendation": "Leave the unit as is for now. Ask the project manager whether to restate the generic placeholders from the 2026 plan; if yes, the closest match is a start year of 2035. and a capacity of 933 MW.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "933",
+        "Start year": "2035"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001080159",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF and go to page 59 of the file, Table 5-4, rows 'Two 2x1 CC 2034 3,083', '2X Advanced CT 2034 933' and '4X CT (Aero) 2033 228'. The Company Preferred Plan expansion summary on page 104 of the file lists combined cycle additions of 3,083 MW in 2034 and 2036 and combustion turbine additions of 933 MW in 2035, 2039 and 2041. Open the 2025 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF and go to page 58, which lists the generic '2x1 CC 1466' and '2X Advanced Class CT 882' units that GEM used. The Cumberland Energy Center, announced in May 2026 at about 3,000 MW, matches the 2034 combined cycle block and is already on the GEM units that Amalia Llano combined. I searched the 2026 plan text for Cumberland and found no mention. No document I opened ties this placeholder to a named project or site.",
+      "record_id": "L100001080159:G100001090003:qa-status-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090003",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that names the turbine maker or model for this placeholder?",
+      "finding": "I found no document that names a turbine maker or model for this unit. The 2026 plan update only says the company is considering advanced-class gas turbines.",
+      "recommendation": "Leave Equipment Manufacturer/Model as not found. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF, page 43 of the file, section 4.5.6 Natural Gas Resources, which names no maker, and found nothing else.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001080159",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The unit is a generic modeling resource, so no equipment has been chosen.",
+      "record_id": "L100001080159:G100001090003:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001090003",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states the Backup Power value for this placeholder?",
+      "finding": "No document I opened says whether this unit has backup power. It is a generic plan resource with no site or design.",
+      "recommendation": "Leave Backup Power as it is. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF and found no statement about backup power for generic gas units.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001080159",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The plan text on pages 43 and 44 discusses combined cycle and advanced turbine design but not backup power.",
+      "record_id": "L100001080159:G100001090003:qa-validation-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001090003",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Where is the city for this placeholder?",
+      "finding": "No document places this generic unit at a city. Dominion's 2026 plan update gives no site for it.",
+      "recommendation": "Leave City and the coordinates blank and approximate. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF, the 2025 update at https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF and the Cumberland Energy Center announcements, and none names a site for this unit.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001080159",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The point in GEM is a placeholder location. Nothing was found that supports moving it.",
+      "record_id": "L100001080159:G100001090003:qa-validation-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001090005",
+      "concern_type": "Status",
+      "question": "Should this placeholder be restated from Dominion's 2026 plan update?",
+      "finding": "GEM shows Capacity 1,466 MW and start year 2038 from the 2025 plan update. The 2026 plan update (filed October 15, 2026) no longer lists a unit of this size. Its Table 5-4 on page 59 of the file and its build table on page 104 of the file give generic units of 3,083 MW for two 2x1 combined cycles, built in 2034 and 2036.",
+      "recommendation": "Leave the unit as is for now. Ask the project manager whether to restate the generic placeholders from the 2026 plan; if yes, the closest match is a start year of 2036. with the capacity left at 1,466 MW until Dominion names a project.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2036"
+      },
+      "irp": true,
+      "gem_plant_id": "L100001080161",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 7",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF and go to page 59 of the file, Table 5-4, rows 'Two 2x1 CC 2034 3,083', '2X Advanced CT 2034 933' and '4X CT (Aero) 2033 228'. The Company Preferred Plan expansion summary on page 104 of the file lists combined cycle additions of 3,083 MW in 2034 and 2036 and combustion turbine additions of 933 MW in 2035, 2039 and 2041. Open the 2025 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF and go to page 58, which lists the generic '2x1 CC 1466' and '2X Advanced Class CT 882' units that GEM used. The Cumberland Energy Center, announced in May 2026 at about 3,000 MW, matches the 2034 combined cycle block and is already on the GEM units that Amalia Llano combined. I searched the 2026 plan text for Cumberland and found no mention. No document I opened ties this placeholder to a named project or site.",
+      "record_id": "L100001080161:G100001090005:qa-status-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090005",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that names the turbine maker or model for this placeholder?",
+      "finding": "I found no document that names a turbine maker or model for this unit. The 2026 plan update only says the company is considering advanced-class gas turbines.",
+      "recommendation": "Leave Equipment Manufacturer/Model as not found. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF, page 43 of the file, section 4.5.6 Natural Gas Resources, which names no maker, and found nothing else.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001080161",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 7",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The unit is a generic modeling resource, so no equipment has been chosen.",
+      "record_id": "L100001080161:G100001090005:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001090005",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states the Backup Power value for this placeholder?",
+      "finding": "No document I opened says whether this unit has backup power. It is a generic plan resource with no site or design.",
+      "recommendation": "Leave Backup Power as it is. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF and found no statement about backup power for generic gas units.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001080161",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 7",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The plan text on pages 43 and 44 discusses combined cycle and advanced turbine design but not backup power.",
+      "record_id": "L100001080161:G100001090005:qa-validation-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001090005",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Where is the city for this placeholder?",
+      "finding": "No document places this generic unit at a city. Dominion's 2026 plan update gives no site for it.",
+      "recommendation": "Leave City and the coordinates blank and approximate. I searched the 2026 plan update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF, the 2025 update at https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF and the Cumberland Energy Center announcements, and none names a site for this unit.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001080161",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 7",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The point in GEM is a placeholder location. Nothing was found that supports moving it.",
+      "record_id": "L100001080161:G100001090005:qa-validation-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001074447",
+      "concern_type": "Capacity (MW)",
+      "question": "Should each Expedition unit stay at 776 MW when the state application says up to 1,540 MW in total?",
+      "finding": "GEM lists two units at 776 MW, which adds to 1,552 MW. The application to the State Corporation Commission says the project adds a nominal summer capacity of up to 1,540 MW. The PJM study for AH1-712 evaluates the plant at its maximum seasonal output of 776.0 MW, of which 611.0 MW counts as capacity.",
+      "recommendation": "Leave 776 MW on each unit, because it matches the PJM maximum plant output for each power island. The 1,540 MW in the state filing is a nominal summer figure, so do not change the units.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8dhd01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001064676",
+      "plant_name": "Expedition Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF and read page 1 and page 8, where the application says up to 1,540 MW. Open https://www.scc.virginia.gov/docketsearch/DOCS/8dhd01%21.PDF and read the Phase I study for AH1-712, where it says the request was evaluated as a 776.0 MW injection with 611.0 MW capacity. Both are from the same filing.",
+      "record_id": "L100001064676:G100001074447:qa-capacity-1",
+      "concern_type_raw": "capacity",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074447",
+      "concern_type": "other",
+      "question": "Are PJM rows C01-2122 and C01-2123 uprates of the two power islands or separate units?",
+      "finding": "The PJM study filing names four PJM requests for the project, AH1-712 at 611 MW, AH1-723 at 712 MW, C01-2122 at 108 MW and C01-2123 at 209 MW. It says system impact studies are done only for the first two. The text does not say what the two C01 rows add.",
+      "recommendation": "Leave capacity as it is and add no new unit. Recheck when PJM publishes studies for the two C01 rows, or when the state case record shows what they add.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8dhd01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001064676",
+      "plant_name": "Expedition Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.scc.virginia.gov/docketsearch/DOCS/8dhd01%21.PDF and search for C01-2122. The filing's opening pages list all four numbers together and give studies only for the AH1 rows. The same four rows have the same in-service date of May 30, 2031 in the PJM queue.",
+      "record_id": "L100001064676:G100001074447:qa-other-2"
+    },
+    {
+      "gem_unit_id": "G100001074447",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that says whether Expedition has backup power?",
+      "finding": "I found no document that says the plant has an emergency generator or other backup power for the site. The application mentions only a backup diesel engine driven fire water pump, which does not generate electricity for the grid.",
+      "recommendation": "Leave Backup Power as no and add no source. The fire pump mention is at https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF in the fire water section of the application.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001064676",
+      "plant_name": "Expedition Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I searched the full text of the state application for backup, emergency generator and black start and found only the auxiliary boiler for steam and the diesel fire pump.",
+      "record_id": "L100001064676:G100001074447:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100001074449",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that says whether Unit 2 has backup power?",
+      "finding": "I found no document that says Unit 2 has backup power. The result is the same as Unit 1.",
+      "recommendation": "Leave Backup Power as no and add no source.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001064676",
+      "plant_name": "Expedition Generating Station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "The state application at https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF mentions only a backup diesel engine driven fire water pump.",
+      "record_id": "L100001064676:G100001074449:qa-validation-4"
+    },
+    {
+      "gem_unit_id": "G100001074447",
+      "concern_type": "other",
+      "question": "Should the owner be split between Expedition Generating I, LLC and Expedition Generating II, LLC?",
+      "finding": "The application says the plant will be owned by two subsidiaries, Expedition Generating I, LLC and Expedition Generating II, LLC, both wholly owned by Expedition Generation Holdings, LLC. Tenaska Energy, Inc. and Tenaska Energy Holdings, LLC own the group equally. GEM shows Expedition Generation Holdings at 100 percent on both units.",
+      "recommendation": "Leave the owner as it is. The filing does not say which company owns which unit.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100001064676",
+      "plant_name": "Expedition Generating Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.scc.virginia.gov/docketsearch/DOCS/8dk%4001%21.PDF and read page 2, answer 2, which gives the ownership chain.",
+      "record_id": "L100001064676:G100001074447:qa-other-5"
+    },
+    {
+      "gem_unit_id": "G100001102648",
+      "concern_type": "Status",
+      "question": "Has Iron Mountain RCH-1 moved from pre-construction to construction?",
+      "finding": "Two trade sources say construction is under way at 6110 Technology Creek Drive, with the first capacity now targeted for 2028 instead of 2027. Neither is an independent report from the company or the county, and a status change needs two independent publishers for a high rating.",
+      "recommendation": "Leave the status as pre-construction. Look for a county building permit or an Iron Mountain news release before changing it, and revisit the 2027 start year at the same time.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/iron-mountain-starts-work-on-data-center-campus-near-richmond-virginia/",
+          "https://www.lowvoltagenation.com/posts/iron-mountain-richmond-rch1-data-center-construction-watch"
+        ]
+      },
+      "gem_plant_id": "L100001089955",
+      "plant_name": "Iron Mountain Henrico Data Center power station",
+      "country": "United States",
+      "unit_name": "EG1-EG126",
+      "fields": {},
+      "researcher_notes": "Open https://www.datacenterdynamics.com/en/news/iron-mountain-starts-work-on-data-center-campus-near-richmond-virginia/ for the report that Iron Mountain began work on the campus, and https://www.lowvoltagenation.com/posts/iron-mountain-richmond-rch1-data-center-construction-watch for the construction watch page that gives Clark Construction as general contractor and first delivery in the first quarter of 2028. The air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36251/639149773966430000 is dated May 7, 2026 and general condition 18 says construction must begin within 18 months of the permit date.",
+      "record_id": "L100001089955:G100001102648:qa-status-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001102648",
+      "concern_type": "other",
+      "question": "Should the four 1,500 kilowatt LS engines be added to this unit or left out?",
+      "finding": "Permit 53266-1 approves four Caterpillar 3512C emergency engines of 1,500 kilowatts each, 6 megawatts in all, on top of the 126 engines. GEM's notes already say they were left out as below the threshold.",
+      "recommendation": "Leave them out. They add 6 megawatts to a 378 megawatt fleet and the unit name and engine count stay clean.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/36251/639149773966430000"
+        ]
+      },
+      "gem_plant_id": "L100001089955",
+      "plant_name": "Iron Mountain Henrico Data Center power station",
+      "country": "United States",
+      "unit_name": "EG1-EG126",
+      "fields": {},
+      "researcher_notes": "Open https://www.deq.virginia.gov/home/showpublisheddocument/36251/639149773966430000 and read the equipment list on page 2, rows LS1 to LS4 and EG1 to EG126.",
+      "record_id": "L100001089955:G100001102648:qa-other-2"
+    },
+    {
+      "gem_unit_id": "G100001090119",
+      "concern_type": "existence",
+      "question": "Does this Virginia placeholder have any named site or document?",
+      "finding": "No source names a Virginia site for NRG's 5.4 GW gas program. Engineering News-Record at https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers says NRG declined to share locations and only said the plants would be in the Texas or PJM grid areas. A search of the State Corporation Commission cases, the PJM queue and the Department of Environmental Quality permit harvest found nothing for this plant.",
+      "recommendation": "Keep the entry as a placeholder with its status unchanged until NRG names a site. Ask Amalia Llano whether the point should stay, since no document supports it.",
+      "refs": {
+        "links": [
+          "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/",
+          "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers"
+        ]
+      },
+      "proposed_value": {
+        "Status": "announced"
+      },
+      "gem_plant_id": "L100001080255",
+      "plant_name": "NRG Data Center power station 3",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "What was searched:\n- The Utility Dive article at https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/ and the Engineering News-Record article at https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers.\n- The batch's PJM queue file, State Corporation Commission case list and air permit harvest, which all list no match for this plant.\n- Web searches for NRG with Virginia and the program's turbine and construction partners.\n\nCapacity:\n- GEM shows 1,500 MW. The articles give only 5.4 GW for four plants, so 1,500 MW is an estimate that no source states for this plant.\n\nStatus:\n- GEM shows pre-construction. The manual's ladder uses pre-construction for a permit application, land or financing. A report of development work only is announced. No such step was found for this plant.",
+      "record_id": "L100001080255:G100001090119:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001090119",
+      "concern_type": "location",
+      "question": "Is GEM's point of 38.83178, -78.64813 supported by any document?",
+      "finding": "No document gives an address, parcel or town for this plant, so the point could not be checked or improved. The ladder stopped at the first step, because there is no address to turn into a point.",
+      "recommendation": "Leave the point and the approximate accuracy as they are. Replace the point when NRG names a site.",
+      "refs": {
+        "links": [
+          "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers"
+        ]
+      },
+      "gem_plant_id": "L100001080255",
+      "plant_name": "NRG Data Center power station 3",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "City, county and the area fields stay blank because no source places the plant.",
+      "record_id": "L100001080255:G100001090119:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001090114",
+      "concern_type": "existence",
+      "question": "Does this Virginia placeholder have any named site or document?",
+      "finding": "No source names a Virginia site for NRG's 5.4 GW gas program. Engineering News-Record at https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers says NRG declined to share locations and only said the plants would be in the Texas or PJM grid areas. A search of the State Corporation Commission cases, the PJM queue and the Department of Environmental Quality permit harvest found nothing for this plant.",
+      "recommendation": "Keep the entry as a placeholder with its status unchanged until NRG names a site. Ask Amalia Llano whether the point should stay, since no document supports it.",
+      "refs": {
+        "links": [
+          "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/",
+          "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers"
+        ]
+      },
+      "proposed_value": {
+        "Status": "announced"
+      },
+      "gem_plant_id": "L100001080252",
+      "plant_name": "NRG Data Center power station 4",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "What was searched:\n- The Utility Dive article at https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/ and the Engineering News-Record article at https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers.\n- The batch's PJM queue file, State Corporation Commission case list and air permit harvest, which all list no match for this plant.\n- Web searches for NRG with Virginia and the program's turbine and construction partners.\n\nCapacity:\n- GEM shows 1,500 MW. The articles give only 5.4 GW for four plants, so 1,500 MW is an estimate that no source states for this plant.\n\nStatus:\n- GEM shows pre-construction. The manual's ladder uses pre-construction for a permit application, land or financing. A report of development work only is announced. No such step was found for this plant.",
+      "record_id": "L100001080252:G100001090114:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001090114",
+      "concern_type": "location",
+      "question": "Is GEM's point of 38.74036, -78.02822 supported by any document?",
+      "finding": "No document gives an address, parcel or town for this plant, so the point could not be checked or improved. The ladder stopped at the first step, because there is no address to turn into a point.",
+      "recommendation": "Leave the point and the approximate accuracy as they are. Replace the point when NRG names a site.",
+      "refs": {
+        "links": [
+          "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers"
+        ]
+      },
+      "gem_plant_id": "L100001080252",
+      "plant_name": "NRG Data Center power station 4",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "City, county and the area fields stay blank because no source places the plant.",
+      "record_id": "L100001080252:G100001090114:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001102650",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is the permit comparison for this data center complete?",
+      "finding": "The newest permit, number 53259 dated April 22, 2026, matches GEM on engine count, rating, fuel and backup use. It lists 247 diesel sets of 2,500 kW or 2,250 kW and eight house sets of 1,250 kW.",
+      "recommendation": "Leave capacity, fuel, engine count and Backup Power as they are. Change the status to pre-construction as in the status finding.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000"
+        ]
+      },
+      "gem_plant_id": "L100001089971",
+      "plant_name": "QTS Richmond V Data Center power station",
+      "country": "United States",
+      "unit_name": "GEN001-GEN247",
+      "fields": {},
+      "researcher_notes": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000. The 'Equipment to be constructed' table on page 3 gives the counts and ratings. Hours of use are capped by a fuel limit of 685,700 gallons a year for all generators combined in section 6 of the conditions.",
+      "record_id": "L100001089971:G100001102650:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001090122",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the capacity of this plant be changed from 503.1 MW to about 547.3 MW?",
+      "finding": "The December 2025 application lists 178 Caterpillar 3516E generators of 3,000 kW, two black start generators of 1,825 kW and twelve house generators of 800 kW. That sums to about 547.3 MW. GEM shows 503.1 MW.",
+      "recommendation": "Replace 503.1 MW with 534 MW, the sum of the 178 main generators, and leave out the house and black start sets. Add them only if the manual counts station sets in a backup fleet.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af",
+          "https://www.deq.virginia.gov/home/showpublisheddocument/25932/638633798982670000"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "547.3"
+      },
+      "gem_plant_id": "L100001080258",
+      "plant_name": "Remington Data Center power station",
+      "country": "United States",
+      "unit_name": "1 (backup)",
+      "fields": {},
+      "researcher_notes": "Open the application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af. The generator table in section 'BACK-UP GENERATORS DESCRIPTION' gives 24, 42, 28, 28, 28 and 28 sets in buildings 1 to 6, which is 178. The paragraph after it gives the twelve 800 kW house sets. The equipment list on the later pages gives the 1,825 kW black start sets and the 3,000 kW rating. The application also describes about nine gas turbines running as the main power. Those are not counted here and need a person to read the turbine pages. A second check of the plan found: A Virginia DEQ permit of December 6, 2022, registration 74172, authorizes 24 Caterpillar G3520H natural gas engine generator sets of 2,485 ekW each, 59.6 MW in all, at Remington Technology Park. GEM's plant holds only the 192 diesel generators of the 2025 application. Check the newest 74172 permit text for whether the gas sets are still authorized. If they are, add a unit row of 24 gas engines at 2.485 MW each, status pre-construction.",
+      "record_id": "L100001080258:G100001090122:qa-capacity-1",
+      "concern_type_raw": "capacity",
+      "checks": [
+        10,
+        39,
+        49
+      ],
+      "verifications": [
+        {
+          "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25932/638633798982670000",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "DEQ permit equipment list."
+        }
+      ],
+      "merged_from": "us-va:plant:qa-capacity-16"
+    },
+    {
+      "gem_unit_id": "G100001090122",
+      "concern_type": "Status",
+      "question": "Is construction under way here, or should the status be pre-construction?",
+      "finding": "Oil and Gas Watch shows the plant as proposed. The permit 74172-3 is older and the new application 74172-5 is still under review. No report says generator work has started.",
+      "recommendation": "Change the status to pre-construction, dated by the December 23, 2025 application, unless the reviewer finds a report of work on the generators.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af",
+          "https://www.pecva.org/region/fauquier/gas-plant-proposed-by-remington-tech-park-data-center-developers-to-be-reviewed-by-planning-commission-feb-19/",
+          "https://www.pointonecorp.com/news/pointone-receives-approval-for-remington-technology-park-fuel-cell-equipment-yard"
+        ]
+      },
+      "proposed_value": {
+        "Status": "pre-construction"
+      },
+      "gem_plant_id": "L100001080258",
+      "plant_name": "Remington Data Center power station",
+      "country": "United States",
+      "unit_name": "1 (backup)",
+      "fields": {},
+      "researcher_notes": "Open https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af for the application date. Open https://www.pecva.org/region/fauquier/gas-plant-proposed-by-remington-tech-park-data-center-developers-to-be-reviewed-by-planning-commission-feb-19/ for the February 2026 planning commission review of the gas plant. Open https://oilandgaswatch.org/facility/6692aae1-e6fa-4337-aad5-1141b91b0f68 for the proposed label. The PointOne release at https://www.pointonecorp.com/news/pointone-receives-approval-for-remington-technology-park-fuel-cell-equipment-yard says approval was for the fuel cell equipment yard, which is a different part of the site.",
+      "record_id": "L100001080258:G100001090122:qa-status-2",
+      "concern_type_raw": "status",
+      "checks": [
+        10,
+        38,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090122",
+      "concern_type": "location",
+      "question": "Is GEM's point of 38.53928, -77.78350 correct for this site?",
+      "finding": "The point sits about 3.5 km from the location marked in the saved satellite checks. No document gave an address or parcel that settles which is right.",
+      "recommendation": "Ask the reviewer to look at the two satellite images and the county rezoning agendas for the parcel, then set the point and the accuracy.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
+        ]
+      },
+      "gem_plant_id": "L100001080258",
+      "plant_name": "Remington Data Center power station",
+      "country": "United States",
+      "unit_name": "1 (backup)",
+      "fields": {},
+      "researcher_notes": "Satellite images are saved in the work folder under work/sweep_va/maps as L100001080258_1.png and L100001080258_2.png. The Fauquier County agendas in the brief name the rezoning REZN-25-025515 for Remington Technology Park but do not give coordinates.",
+      "record_id": "L100001080258:G100001090122:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100001090122",
+      "concern_type": "validation",
+      "question": "What is the state of the older permit 74172-3 and the newer application 74172-5?",
+      "finding": "The Department of Environmental Quality brief shows permit 74172-3 lists 24 gas engines of 2,485 kW each, and application 74172-5 was received in July 2026. The December 2025 application describes a different plan with gas turbines and diesel sets.",
+      "recommendation": "Have the reviewer pull the newest application and decide which plan GEM follows, then update the unit list.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
+        ]
+      },
+      "gem_plant_id": "L100001080258",
+      "plant_name": "Remington Data Center power station",
+      "country": "United States",
+      "unit_name": "1 (backup)",
+      "fields": {},
+      "researcher_notes": "Open https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af for the December 2025 plan. The July 2026 application was not downloaded in this pass.",
+      "record_id": "L100001080258:G100001090122:qa-validation-4"
+    },
+    {
+      "gem_unit_id": "G100001094306",
+      "concern_type": "other",
+      "question": "Does DEQ application 74284-3 add engines at Ashburn III?",
+      "finding": "DEQ received application 74284-3 for Vantage Data Center VA3 on June 24, 2026, and it is under review with a target date of December 5, 2026. The application document is not posted, so I could not read the units or capacity.",
+      "recommendation": "Leave the unit as it is. When DEQ issues the permit, read it and compare the engine count and ratings with the current 60 engines and 17 engines.",
+      "refs": {
+        "links": [
+          "https://permits.virginia.gov/Permit/Details/158313"
+        ]
+      },
+      "gem_plant_id": "L100001083423",
+      "plant_name": "Vantage Ashburn III Data Center power station",
+      "country": "United States",
+      "unit_name": "GEN1-60",
+      "fields": {},
+      "researcher_notes": "I opened https://permits.virginia.gov/Permit/Details/158313, which shows only the process timeline. DEQ's permit page for registration 74284 lists no document for 74284-3 yet. The Public Evidence Project record at https://publicevidence.org/records/vantage-data-center-va3-llc-air-permit-74284-2 covers only the January 2026 permit.",
+      "record_id": "L100001083423:G100001094306:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100001094309",
+      "concern_type": "Status",
+      "question": "Is construction really under way at Fredericksburg?",
+      "finding": "The Business Wire release of November 6, 2025 reports a groundbreaking celebration with the general contractor, and a trade site reports the campus as under construction. I found no owner statement of when site work began.",
+      "recommendation": "Leave the status as construction. If a reviewer wants a dated milestone, ask the project manager to find the first building permit date from Stafford County.",
+      "refs": {
+        "links": [
+          "https://www.businesswire.com/news/home/20251106187378/en/Vantage-Data-Centers-Invests-%242B-in-Fredericksburg-Virginia-Region-to-Deliver-Fourth-Campus-in-the-Commonwealth"
+        ]
+      },
+      "gem_plant_id": "L100001083425",
+      "plant_name": "Vantage Fredericksburg Data Center power station",
+      "country": "United States",
+      "unit_name": "EG01-48 (backup)",
+      "fields": {},
+      "researcher_notes": "The release is at https://www.businesswire.com/news/home/20251106187378/en/Vantage-Data-Centers-Invests-%242B-in-Fredericksburg-Virginia-Region-to-Deliver-Fourth-Campus-in-the-Commonwealth. A trade report seen only in a search summary is not cited.",
+      "record_id": "L100001083425:G100001094309:qa-status-1",
+      "checks": [
+        10,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094281",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Wise Innovation Hub show 600 MW across phases instead of 100 MW?",
+      "finding": "Sources agree the first phase is about 100 MW and the full plan is 500 to 600 MW. Only the 100 MW first phase has a unit-level description, and later phases have no unit sizes.",
+      "recommendation": "Leave Phase 1 at 100 MW. Add later phases as new units once a source gives a unit size or timing.",
+      "refs": {
+        "links": [
+          "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+          "https://www.prnewswire.com/news-releases/red-post-energy-and-wise-innovation-hub-venture-oasis-execute-letter-of-intent-to-advance-power-infrastructure-for-major-data-center-development-in-southwest-virginia-302645511.html",
+          "https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "100"
+      },
+      "gem_plant_id": "L100001083407",
+      "plant_name": "Wise Innovation Hub power station",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- The Cardinal News article at https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/ says 'first 100 megawatts or so of gas generation' and 'eventually scale up to 500 or 600 megawatts'. It also says nine buildings of about 50 megawatts each.\n- The Red Post Energy press release at https://www.prnewswire.com/news-releases/red-post-energy-and-wise-innovation-hub-venture-oasis-execute-letter-of-intent-to-advance-power-infrastructure-for-major-data-center-development-in-southwest-virginia-302645511.html calls the Maverick Project 'a planned 600-megawatt' gas facility.\n- The Virginia Business article of April 30, 2026 at https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/ says 'The goal is to generate about 600 megawatts'. It also says Red Post is studying hydrogen, with natural gas as Plan B, so the fuel is not settled.",
+      "record_id": "L100001083407:G100001094281:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094281",
+      "concern_type": "location",
+      "question": "Is GEM's point for the Wise site close enough to the real site?",
+      "finding": "GEM's point at 36.98570, -82.52642 is about 0.2 km from Lonesome Pine Airport. The Virginia Business article says the campus sits 'adjacent to the Lonesome Pine Airport' in the Lonesome Pine Regional Business and Technology Park.",
+      "recommendation": "Leave the point and keep it approximate. No parcel address or published coordinates exist yet.",
+      "refs": {
+        "links": [
+          "https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/",
+          "https://www.google.com/maps/search/?api=1&query=36.98791,-82.52632"
+        ]
+      },
+      "gem_plant_id": "L100001083407",
+      "plant_name": "Wise Innovation Hub power station",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "I geocoded the airport at 36.98791, -82.52632 with Nominatim. I did not run a satellite look, and no document gives a parcel or address for the power plant, so the point cannot be made exact. The article is at https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/.",
+      "record_id": "L100001083407:G100001094281:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001055746",
+      "concern_type": "Status",
+      "question": "Should the Gordonsville project stay shelved after the 2026 Dominion plan?",
+      "finding": "The PJM project AH1-676 (1,275.9 MW, Gordonsville 230 kV) is withdrawn in the PJM list. Dominion's 2026 resource plan update names only the existing Gordonsville 1 and 2 combined cycle units and no new unit at the site. I found no Virginia State Corporation Commission case, Orange County record or news story that revives it.",
+      "recommendation": "Leave the status as shelved and the Latest Activity date as it is. Check again when PJM's next queue cycle opens.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "proposed_value": {
+        "Status": "shelved"
+      },
+      "gem_plant_id": "L100000402355",
+      "plant_name": "Gordonsville Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Plan:\nOpen Dominion's 2026 integrated resource plan update, case PUR-2026-00163, at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF. In the table of existing generating units, the rows 'Gordonsville 1 ... Natural Gas 1994 90' and 'Gordonsville 2 ... 1994 97' list only the existing units. The plan's capital cost table lists 'Gordonsville $554' for the existing units. No new Gordonsville unit appears in the portfolio text I searched.\n\nQueue:\nThe PJM Reliability Resource Initiative document at https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf lists Gordonsville AH1-676 at 1,275.9 MW. The PJM queue page at https://www.pjm.com/planning/m/cycle-service-request-status is drawn by scripts, so the withdrawal row could not be checked in the page text. The pre-sweep harvest reports the row as withdrawn. The Virginia SCC filing in case PUR-2026-00102 lists AH 1-676 at Gordonsville 230 kV, Orange County, 2031.\n\nEnvironmental Integrity Project:\nThe EIP page https://oilandgaswatch.org/facility/rec_d4f1u5gq7easr8ra1f3g is drawn by scripts and showed no text, so I could not read its sources. A web search found nothing newer than the withdrawal.",
+      "record_id": "L100000402355:G100001055746:qa-status-1",
+      "checks": [
+        24,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001055746",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which document states the turbine design of the shelved Gordonsville project?",
+      "finding": "I searched the 2026 Dominion plan, the PJM Reliability Resource Initiative document, the Virginia SCC case PUR-2026-00102 filing and a web search. None says whether the 1,275.9 MW project is combined cycle or simple cycle, or names a turbine maker.",
+      "recommendation": "Leave Turbine/Engine Technology as unknown and Equipment Manufacturer/Model as not found. Nothing was found, so no source can be added.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402355",
+      "plant_name": "Gordonsville Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The brief also asks for a source for the Equipment Manufacturer/Model value. The existing Gordonsville permit at https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000 names GE Frame 7EA turbines but that is for the existing units 1 and 2, not the withdrawn project.",
+      "record_id": "L100000402355:G100001055746:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001055746",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which document states the backup power value for the shelved project?",
+      "finding": "I found no document about the withdrawn project that mentions backup power. It is a generating project, not a data center backup fleet.",
+      "recommendation": "Leave Backup Power as no. I looked in the 2026 plan, the PJM document and a web search and found nothing that states it.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "gem_plant_id": "L100000402355",
+      "plant_name": "Gordonsville Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Backup Power is recorded as no. I looked for a document that states the unit's backup role.",
+      "record_id": "L100000402355:G100001055746:qa-validation-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000401772",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which document states the backup power value for unit G782?",
+      "finding": "The Title V air permit 40808-7 at https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000 lists two GE Frame 7EA combustion turbines with heat recovery boilers and steam turbines, plus a Caterpillar C175-16 emergency diesel engine and a fire pump. GEM shows 150.0 MW for the turbine unit. It does not say the turbines serve as backup power.",
+      "recommendation": "Leave Backup Power as no. The permit has no sentence that states it, and the emergency diesel engine is a separate small source, not part of the 150.0 MW unit.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000"
+        ]
+      },
+      "gem_plant_id": "L100000402355",
+      "plant_name": "Gordonsville Energy power station",
+      "country": "United States",
+      "unit_name": "G782",
+      "fields": {},
+      "researcher_notes": "Backup Power is recorded as no. I looked for a document that states the unit's backup role. I opened the permit and read the equipment list.",
+      "record_id": "L100000402355:G100000401772:qa-validation-4"
+    },
+    {
+      "gem_unit_id": "G100000401773",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which document states the backup power value for unit G783?",
+      "finding": "The Title V air permit 40808-7 at https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000 lists the same equipment as for G782 and does not say the turbines serve as backup power.",
+      "recommendation": "Leave Backup Power as no. No document found states it.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/36773/639172951573970000"
+        ]
+      },
+      "gem_plant_id": "L100000402355",
+      "plant_name": "Gordonsville Energy power station",
+      "country": "United States",
+      "unit_name": "G783",
+      "fields": {},
+      "researcher_notes": "Backup Power is recorded as no. I looked for a document that states the unit's backup role. I opened the permit and read the equipment list.",
+      "record_id": "L100000402355:G100000401773:qa-validation-5"
+    },
+    {
+      "gem_unit_id": "G100001048425",
+      "concern_type": "Turbine/Engine Technology",
+      "question": "Is internal combustion the right technology for the 300 MW Mitsubishi mobile turbines?",
+      "finding": "Data Center Dynamics at https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/ says the first phase would use 'mobile gas turbines providing 300MW'. Power magazine at https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/ says the original filing named Mitsubishi FT8 Mobilepac units. The FT8 is an aeroderivative gas turbine, not an engine.",
+      "recommendation": "Change Turbine/Engine Technology to gas turbine, and fill Number Of Engines and Capacity Per Engine if the county filing gives them.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/",
+          "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/"
+        ]
+      },
+      "proposed_value": {
+        "Turbine/Engine Technology": "gas turbine"
+      },
+      "gem_plant_id": "L100001042994",
+      "plant_name": "Pittsylvania power station",
+      "country": "United States",
+      "unit_name": "IC",
+      "fields": {},
+      "researcher_notes": "Amalia Llano set internal combustion. I did not find the county filing, so the engine count is not found.",
+      "record_id": "L100001042994:G100001048425:qa-turbine-engine-technology-1"
+    },
+    {
+      "gem_unit_id": "G100001048425",
+      "concern_type": "location",
+      "question": "Can the Pittsylvania site point be made exact?",
+      "finding": "Articles at https://www.datacenterdynamics.com/en/news/plan-for-gas-powered-data-center-campus-in-pittsylvania-county-virginia-withdrawn-again/ say most of the land is next to Mill Creek Road near Chatham. No document I read gives a parcel number or coordinates. The geocoding tool failed with a network error, so I could not turn the road into a point.",
+      "recommendation": "Leave the point and the approximate accuracy as they are. A county rezoning staff report would give the parcel numbers.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/plan-for-gas-powered-data-center-campus-in-pittsylvania-county-virginia-withdrawn-again/"
+        ]
+      },
+      "gem_plant_id": "L100001042994",
+      "plant_name": "Pittsylvania power station",
+      "country": "United States",
+      "unit_name": "IC",
+      "fields": {},
+      "researcher_notes": "I did not run the satellite step because no new point was found. The Pittsylvania County rezoning packet was not located in the time available.",
+      "record_id": "L100001042994:G100001048425:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001048425",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does a DEQ permit exist for the Pittsylvania data center engines?",
+      "finding": "The permit harvest in scopes/us-va/work/permits/L100001042994.md matched no Department of Environmental Quality facility. The plant was never built and its rezoning was withdrawn, so no permit is expected.",
+      "recommendation": "Leave the fleet size, phases and Backup Power as they are. No newer permit was found to compare against.",
+      "refs": {},
+      "gem_plant_id": "L100001042994",
+      "plant_name": "Pittsylvania power station",
+      "country": "United States",
+      "unit_name": "IC",
+      "fields": {},
+      "researcher_notes": "I read the harvest file and found no match under the owner name Balico either.",
+      "record_id": "L100001042994:G100001048425:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100001048424",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which document states the backup power value for unit 1?",
+      "finding": "Neither Power magazine at https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/ nor Data Center Dynamics describes backup generators. The plant is a prime power plant for the data centers.",
+      "recommendation": "Leave Backup Power as no. No document found states it.",
+      "refs": {
+        "links": [
+          "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/"
+        ]
+      },
+      "gem_plant_id": "L100001042994",
+      "plant_name": "Pittsylvania power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Backup Power is recorded as no. I looked for a document that states the unit's backup role.",
+      "record_id": "L100001042994:G100001048424:qa-validation-4"
+    },
+    {
+      "gem_unit_id": "G100001048425",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Which document states the backup power value for unit IC?",
+      "finding": "Data Center Dynamics at https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/ says Balico would operate the power plant and the turbines would power the data centers. It does not mention backup generators.",
+      "recommendation": "Leave Backup Power as no. No document found states it.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/"
+        ]
+      },
+      "gem_plant_id": "L100001042994",
+      "plant_name": "Pittsylvania power station",
+      "country": "United States",
+      "unit_name": "IC",
+      "fields": {},
+      "researcher_notes": "Backup Power is recorded as no. I looked for a document that states the unit's backup role.",
+      "record_id": "L100001042994:G100001048425:qa-validation-5"
+    },
+    {
+      "gem_unit_id": "G100001017938",
+      "concern_type": "Start year",
+      "question": "Should the Clinch River start year stay 2016 or move to 2015?",
+      "finding": "The Title V permit says units 1 and 2 were converted from coal to natural gas in 2015. The EIA table gives 1958 as the original operating year. GEM's start year of 2016 may reflect the first full gas year or an earlier plan date of January and June 2016.",
+      "recommendation": "Leave 2016 as it is unless a document gives the first gas generation date. Ask the project manager whether the conversion year should be the 2015 date in the permit.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2015"
+      },
+      "gem_plant_id": "L100000104234",
+      "plant_name": "Clinch River Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000, Facility Description, first sentence of the second paragraph 'In 2015, Unit 3 was permanently shut down and Units 1 ... and 2 ... were converted from coal to natural gas combustion.' The page for the AEP retirees article cited on the units now redirects to a sign-in page, so I could not read it. I could not find a document that gives the first gas generation date. The EIA operating year of 1958 is the original coal start and is not the conversion year. The 2016 queue entries Y3-039 and Y3-040 in PJM are 20 MW additions at Clinch River and are not the conversion.",
+      "record_id": "L100000104234:G100001017938:qa-start-year-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001102853",
+      "concern_type": "scope",
+      "question": "Should the five extra engine sets in the June 2026 Amazon permit be added to this plant?",
+      "finding": "The June 16, 2026 permit lists 57 engines in all, 136.8 MW. GEM carries 52 engines and 130.0 MW. The other five are one 1,600 ekW engine, two 600 ekW engines and two 2,000 ekW engines marked T1 and T2.",
+      "recommendation": "Add a second unit for the five sets at 6.8 MW, or raise this unit to 136.8 MW with 57 engines, and keep the 52 engine group as it is. The first choice keeps unit names true.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "136.8",
+        "Number Of Engines": "57"
+      },
+      "gem_plant_id": "L100001090128",
+      "plant_name": "Amazon IAD-120/121/122 Data Center power station",
+      "country": "United States",
+      "unit_name": "1-52",
+      "fields": {},
+      "researcher_notes": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36911/639177380197900000 and go to the equipment table. Reference number 55 is 'One (1) Caterpillar 3512C' at 1,600 ekW. Reference numbers 53 and 54 are 'Two (2) Caterpillar C18' at 600 ekW each. T1 and T2 are 'Two (2) Caterpillar 3516C' at 2,000 ekW each. The sum is 130 plus 1.6 plus 1.2 plus 4.0, which is 136.8 MW. The permit covers IAD-120, IAD-121, IAD-122 and IAD-619. I did not read the PJM queue rows X4-039 or C01-1744, as neither is a data center row for this site.",
+      "record_id": "L100001090128:G100001102853:qa-scope-1"
+    },
+    {
+      "gem_unit_id": "G100000402032",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Bear Garden capacity change from 642.8 MW to the 559 MW nameplate?",
+      "finding": "EIA lists 559 MW nameplate for the three generators. GEM's note says 642.8 MW is the winter capacity, chosen because it was the highest figure.",
+      "recommendation": "Change Capacity to 559 and keep the winter and summer figures in the notes. Add the 51 MW uprate only when PJM project AH1-687 is built in 2029.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "559"
+      },
+      "gem_plant_id": "L100000402350",
+      "plant_name": "Bear Garden power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "EIA at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 56807, rows 1A 145.0, 1B 152.0, 1C 262.0. The earlier note by the first researcher calls 559 MW the nameplate and 642.8 MW the winter capacity. Our rule uses nameplate. The PJM list at https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf gives AH1-687 as a 51 MW uprate for 2029.",
+      "record_id": "L100000402350:G100000402032:qa-capacity-mw-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402062",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Brunswick County capacity of 1511.5 MW be checked against the 1472.2 MW nameplate?",
+      "finding": "EIA lists CT01, CT02 and CT03 at 297.5 MW each and ST01 at 579.7 MW, 1472.2 MW in all. GEM shows 1511.5 MW, which an earlier researcher set as a possible winter figure.",
+      "recommendation": "Ask the project manager whether to use the EIA nameplate of 1472.2 MW, as for Bear Garden. Leave the value alone until then.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "1472.2"
+      },
+      "gem_plant_id": "L100000402351",
+      "plant_name": "Brunswick County power station",
+      "country": "United States",
+      "unit_name": "BC01",
+      "fields": {},
+      "researcher_notes": "EIA at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 58260. The PJM queue rows AH1-678 for 34 MW at Heritage 500 kV are an uprate that PJM expected in September 2025. I did not find a document that says it was built, so it is not added. A second check of the plan found: Figure 4-15 on PDF pages 53 and 54 lists uprates such as Bear Garden 51 MW in 2029, Greensville 67 MW in 2025, Brunswick 34 MW in 2025, Possum Point 6 94 MW in 2030, and Ladysmith and Remington turbines of 18 to 26 MW each. These are accredited interconnection rights, not nameplate. Do not change nameplate capacity for these. Add one line to Notes on each plant saying the 2026 plan lists a reliability uprate with the year, and check the turbine upgrade filings if a nameplate change is wanted.",
+      "record_id": "L100000402351:G100000402062:qa-capacity-mw-1",
+      "verifications": [
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "expected": "8,965"
+        },
+        {
+          "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PJM open queue XML, row named in the note"
+        }
+      ],
+      "merged_from": "us-va:plant:qa-capacity-year-10",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094299",
+      "concern_type": "other",
+      "question": "Does pending DEQ application 74107-7 change the Cloud HQ engine fleet?",
+      "finding": "The newest issued permit, 74107-6 at https://www.deq.virginia.gov/home/showpublisheddocument/25823/638628737610070000, matches the export: 103 engines in total and 298.0 MW. The Virginia Permit Transparency record at https://permits.virginia.gov/Permit/Details/174741 shows a new minor permit application, 74107-7, received September 30, 2026.",
+      "recommendation": "Leave the units as they are now. Check the plant again when DEQ issues 74107-7 and its document is posted.",
+      "refs": {
+        "links": [
+          "https://permits.virginia.gov/Permit/Details/174741"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083417",
+      "plant_name": "Cloud HQ MCC Campus power station",
+      "country": "United States",
+      "unit_name": "66-103 (backup)",
+      "fields": {},
+      "researcher_notes": "The transparency record has no attached document, so I could not see what 74107-7 adds. Nothing in the weekly DEQ active applications list says either.",
+      "record_id": "L100001083417:G100001094299:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100000414131",
+      "concern_type": "Status",
+      "question": "Was the earlier mothballed status for this plant wrong?",
+      "finding": "The scope note and the brief's task text say GEM showed mothballed, but the export now shows operating for all seven units. EIA and the DEQ permit both say operating.",
+      "recommendation": "Leave all seven units as operating. If the database still shows mothballed in the web form, change it to operating.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.deq.virginia.gov/home/showpublisheddocument/5897/638223278504670000"
+        ]
+      },
+      "gem_plant_id": "L100000409245",
+      "plant_name": "Commonwealth Chesapeake power station",
+      "country": "United States",
+      "unit_name": "UNT7",
+      "fields": {},
+      "researcher_notes": "Sources: the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the DEQ permit at https://www.deq.virginia.gov/home/showpublisheddocument/5897/638223278504670000. I found no document that says the units were mothballed.",
+      "record_id": "L100000409245:G100000414131:qa-status-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001102854",
+      "concern_type": "scope",
+      "question": "Should the Brick Plant engines BPEG1 to BPEG22 be added to this plant?",
+      "finding": "The same permit lists 22 Caterpillar 3516E non-emergency diesel engines of 3,000 ekW each at the Brick Plant, 66 MW in all, plus four emergency engines. GEM only has the 120 Brick Yard engines.",
+      "recommendation": "Add the Brick Plant engines as a second unit if they are built. Ask the project manager for a site check, since the permit only allows them and does not say they run.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/37093/639185072674230000"
+        ]
+      },
+      "gem_plant_id": "L100001090129",
+      "plant_name": "Digital Carver Brickyard / Third Second Data Center power station",
+      "country": "United States",
+      "unit_name": "BYEG1-BYEG120",
+      "fields": {},
+      "researcher_notes": "Open https://www.deq.virginia.gov/home/showpublisheddocument/37093/639185072674230000 and go to page 4, the Equipment List. The rows read 'BPEG1 through BPEG22' for the Brick Plant, original permit date October 6, 2023. The emergency engines are BYPBB1 and BYPBB2 at 750 ekW each, BYPBB1MW at 1,000 ekW and BPPBB1 at 750 ekW. The harvest total of 863.2 MW counts the 120 Brick Yard engines twice, once for each permit date, so it is too high. The real total is about 429 MW.",
+      "record_id": "L100001090129:G100001102854:qa-scope-1"
+    },
+    {
+      "gem_unit_id": "G100001102854",
+      "concern_type": "other",
+      "question": "Is Backup Power yes right for engines the permit calls non-emergency?",
+      "finding": "The permit calls the BYEG engines, 360 MW in GEM, 'non-emergency diesel-fired engine gen-sets' and caps their fuel use in 365-day totals. It does not call them backup or prime power.",
+      "recommendation": "Leave Backup Power as yes, since the sources behind it are earlier and Amalia's baseline holds. Ask the project manager if the non-emergency label should change this.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/37093/639185072674230000"
+        ]
+      },
+      "gem_plant_id": "L100001090129",
+      "plant_name": "Digital Carver Brickyard / Third Second Data Center power station",
+      "country": "United States",
+      "unit_name": "BYEG1-BYEG120",
+      "fields": {},
+      "researcher_notes": "Open https://www.deq.virginia.gov/home/showpublisheddocument/37093/639185072674230000 and go to condition 17, Diesel Fuel Throughput Limit (Non-Emergency Units). The only emergency engines are the four named above.",
+      "record_id": "L100001090129:G100001102854:qa-backup-power-2",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001102854",
+      "concern_type": "location",
+      "question": "Can the plant be placed more exactly than GEM's point?",
+      "finding": "The permit gives the address 9905 Godwin Dr and 10050 and 10051 Brickyard Way, Manassas. Brickyard Way did not geocode. The Census match for 9905 Godwin Dr is 38.74068, -77.50677, about 300 m from GEM's point.",
+      "recommendation": "Leave the point as is and keep it approximate. A person should confirm the parcel on the county map.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/37093/639185072674230000",
+          "https://www.google.com/maps/search/?api=1&query=38.73827,-77.50827"
+        ]
+      },
+      "gem_plant_id": "L100001090129",
+      "plant_name": "Digital Carver Brickyard / Third Second Data Center power station",
+      "country": "United States",
+      "unit_name": "BYEG1-BYEG120",
+      "fields": {},
+      "researcher_notes": "The satellite picture at GEM's point 38.73827, -77.50827 shows a large data center building with cleared ground beside it, a construction site. The imagery date is unknown. The geocoded point falls on the road next to another building, so it was not used. Source: https://www.deq.virginia.gov/home/showpublisheddocument/37093/639185072674230000 first page.",
+      "record_id": "L100001090129:G100001102854:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100000402684",
+      "concern_type": "Owner(s)",
+      "question": "Should the Doswell owner change from Doswell LP to an NRG company?",
+      "finding": "NRG Energy completed its purchase of 18 gas plants from LS Power on January 30, 2026. The DEQ air permit 51018-37 issued July 30, 2026 names the permittee as Doswell, LLC and lists NRG Energy, Inc. as a contact.",
+      "recommendation": "Ask the project manager to confirm the owner with a FERC filing or an NRG list of acquired plants that names Doswell, then change the owner of all five units. Leave it as is until then.",
+      "refs": {
+        "links": [
+          "https://www.businesswire.com/news/home/20260129354070/en/NRG-Energy-Completes-Acquisition-of-13-GW-of-Power-Generation-and-CI-VPP-Portfolio-from-LS-Power/",
+          "https://www.deq.virginia.gov/home/showpublisheddocument/5965/639245610498330000"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Doswell LLC [100%]"
+      },
+      "gem_plant_id": "L100000401853",
+      "plant_name": "Doswell energy center",
+      "country": "United States",
+      "unit_name": "GEN8",
+      "fields": {},
+      "researcher_notes": "Owner:\n- NRG press release from January 2026 at https://www.businesswire.com/news/home/20260129354070/en/NRG-Energy-Completes-Acquisition-of-13-GW-of-Power-Generation-and-CI-VPP-Portfolio-from-LS-Power/ says the LS Power purchase closed. It does not name Doswell, so it does not prove this plant was in the deal.\n- Open the air permit at https://www.deq.virginia.gov/home/showpublisheddocument/5965/639245610498330000. The first page reads 'Permittee Name: Doswell, LLC' and the text names NRG Energy, Inc.\n- The existing owner sources are an LS Power launch release and EIA tables from 2018. I did not find a FERC filing or NRG plant list naming Doswell within the search budget.\n\nExpansions:\n- The PJM queue rows AH1-679 (20 MW, 2027) and C01-1760 (449.6 MW, 2031) at Four Rivers 230 kV are possible expansions. I found no document giving technology, so I propose no new unit.",
+      "record_id": "L100000401853:G100000402684:qa-owner-s-1",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403716",
+      "concern_type": "Status",
+      "question": "Is Elizabeth River still mothballed when EIA lists all three units as standby?",
+      "finding": "The EIA monthly generator table for October 2026 lists GEN1, GEN2 and GEN3 as status SB, standby or backup, available for service but not normally used. Dominion's 2026 resource plan update still counts them as existing peak capacity of 90 to 91 MW each.",
+      "recommendation": "Leave the status as mothballed for now. Ask the project manager whether GEM treats an EIA standby unit that a utility counts as peak capacity as mothballed or as operating, and apply that rule to all three units.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402354",
+      "plant_name": "Elizabeth River power station",
+      "country": "United States",
+      "unit_name": "GEN1",
+      "fields": {},
+      "researcher_notes": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant ID 52087, generators GEN1, GEN2 and GEN3 each read nameplate 129.6 MW, technology Natural Gas Fired Combustion Turbine, operating year 1992, status '(SB) Standby/Backup: available for service but not normally used'. Open the resource plan at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF and find the table of existing generation, where Elizabeth River 1, 2 and 3 are listed as 'Peak', 'Natural Gas', 1992, with summer capability 91, 91 and 90 MW. The plan's Appendix 4K-7 table of planned changes to existing units shows no retirement or uprate for these units, and no other plan or filing I read names a retirement date. A change to operating would need two independent publishers, and I found only these two. I did not find a document that says the units are mothballed.",
+      "record_id": "L100000402354:G100000403716:qa-status-1",
+      "checks": [
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000401599",
+      "concern_type": "Owner(s)",
+      "question": "Is Luminant Generation Company LLC still the right owner for Hopewell?",
+      "finding": "The EIA table for October 2026 names Luminant Generation Company LLC. The state air permit at https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000 names the permittee as Hopewell Power Generation LLC.",
+      "recommendation": "Leave the owner as it is. If a person wants to tidy it, ask the project manager whether Hopewell Power Generation LLC should be named as the holding company.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402476",
+      "plant_name": "Hopewell cogeneration power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "The brief asked only for a last check on the status. Ownership was checked against the permit only. The permit's first page gives the permittee name and 'Hopewell Power Generation Facility' as the facility name.",
+      "record_id": "L100000402476:G100000401599:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001102624",
+      "concern_type": "other",
+      "question": "Does the April 2026 permit change any of the three Manassas units?",
+      "finding": "The permit for registration 74112 lists 99 emergency diesel sets of 3,000 kilowatts, 297 MW in all. That is what GEM holds across the three units.",
+      "recommendation": "Leave all three units as they are. The 15 new Cummins sets under construction are below the threshold and are already in Amalia's notes.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/25827/639123668253970000",
+          "https://publicevidence.org/records/iron-mountain-information-management-llc-air-permit-74112-5"
+        ]
+      },
+      "gem_plant_id": "L100001089943",
+      "plant_name": "Iron Mountain Manassas Data Centers power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The fleet in GEM matches the newest permit, so no change is needed.\n\nFleet check:\n- Open the state air permit 74112, dated April 18, 2026, at https://www.deq.virginia.gov/home/showpublisheddocument/25827/639123668253970000 and go to the Equipment List on pages 5 to 7.\n- The previously permitted 3,000 kilowatt sets add up to 99 engines. They are 21 MTU 20V4000 sets (reference numbers 1 to 21) and 5 MTU 20V4000 sets (46 to 50), which are the 26 engines of unit 1. Then 44 Caterpillar C175-16 sets (22 to 45 and 51 to 70), which is unit 2. Then 29 sets listed as Caterpillar C175-16 or Cummins C3000 D6e (86 to 114), which is unit 3.\n- That is 99 engines at 3.0 MW each, or 297 MW, the same as GEM.\n- Every engine is described as an 'emergency diesel engine gen-set', so Backup Power yes and fuel diesel are correct.\n\nNot in the three units:\n- The same table lists 15 new Cummins C3000 D6e sets at 3,000 kilowatts (reference numbers 71 to 85, 45 MW) under 'Equipment to be Constructed', dated April 18, 2026. Amalia's note already records them as below the threshold and still to be built.\n- Smaller sets are 9 Caterpillar 3516C at 2,500 kilowatts and seven auxiliary sets, as her note says.\n\nStatus:\n- The Iron Mountain third quarter 2026 report at https://www.sec.gov/Archives/edgar/data/1020569/000102056926000081/q32026srpfinal.htm is already the status source. I found no sale, retirement or mothballing in a web search. The page did not pass the automatic text check for the word Manassas, so I rely on Amalia's reading of it and have not re-verified it myself.",
+      "record_id": "L100001089943:G100001102624:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100000403723",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power 'no' correct for the Ladysmith units?",
+      "finding": "I searched for a document that states whether the five Ladysmith units are backup power and found none. The Virginia air permit at https://www.deq.virginia.gov/home/showpublisheddocument/5909/638652104441900000 describes five natural gas combustion turbines with distillate fuel oil as backup fuel, which is a fuel statement and not a backup power statement.",
+      "recommendation": "Leave Backup Power as no for all five units. No source states otherwise.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.deq.virginia.gov/home/showpublisheddocument/5909/638652104441900000"
+        ]
+      },
+      "gem_plant_id": "L100000402358",
+      "plant_name": "Ladysmith power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked: the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (sector Electric Utility, no backup flag); the Department of Environmental Quality permit 40960-23 from June 2024 at https://www.deq.virginia.gov/home/showpublisheddocument/5909/638652104441900000, where the text reads 'Units 1, 2, 3, 4, and 5 are subject to NSPS Subpart KKKK'; and the harvested permit index for the plant. This applies to all five units.",
+      "record_id": "L100000402358:G100000403723:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403723",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Ladysmith unit capacity be 178.5 MW rather than 187 MW?",
+      "finding": "GEM shows 187.0 MW for each unit. The EIA-860M table for October 2026 gives nameplate 178.5 MW and net winter capacity 187 MW for every unit.",
+      "recommendation": "Change Capacity to 178.5 MW on all five units if the team confirms nameplate is the rule, since 187 MW is the winter net figure.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "178.5"
+      },
+      "gem_plant_id": "L100000402358",
+      "plant_name": "Ladysmith power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7839, generators 1 to 5. Column 'Nameplate Capacity (MW)' reads 178.5 and column 'Net Winter Capacity (MW)' reads 187. I did not find a second document for nameplate.",
+      "record_id": "L100000402358:G100000403723:qa-capacity-mw-2"
+    },
+    {
+      "gem_unit_id": "G100000403324",
+      "concern_type": "Capacity (MW)",
+      "question": "Should units 1 to 4 be 86.7 MW each instead of 85.0 MW?",
+      "finding": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, plant 7837, generators 1 to 4, gives Nameplate Capacity (MW) of 86.7 each. GEM shows 85.0 MW for each.",
+      "recommendation": "Change capacity on units 1 to 4 to 86.7 MW only after the project manager confirms it, since this task covered unit 5 only.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "86.7"
+      },
+      "gem_plant_id": "L100000402168",
+      "plant_name": "Louisa generation facility (VA)",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Net summer capacity in the same table is 76.5, 77, 77.3 and 77.2 MW. ODEC's page https://www.odec.com/generation-transmission/generation-transmission-overview/ gives 504 MW for the whole plant, which is a different measure from nameplate.",
+      "record_id": "L100000402168:G100000403324:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000403328",
+      "concern_type": "other",
+      "question": "Is PJM project C01-1167 an uprate of Louisa unit 5 or a new unit?",
+      "finding": "I downloaded the whole PJM queue file at https://www.pjm.com/pub/planning/downloads/xml/PlanningQueues.xml. It has no row numbered C01-1167, so the file may predate the April 2026 cycle that the harvest cites. Project AH1-229, Louisa 230kV, natural gas, 6 MW, queued September 8, 2021, projected in service April 1, 2025, shows status Active in that file, not Withdrawn.",
+      "recommendation": "Leave GEM as it is. Check the PJM cycle service request page at https://www.pjm.com/planning/m/cycle-service-request-status by hand for C01-1167 and add a unit only if a document names a new turbine.",
+      "refs": {
+        "links": [
+          "https://www.pjm.com/pub/planning/downloads/xml/PlanningQueues.xml"
+        ]
+      },
+      "gem_plant_id": "L100000402168",
+      "plant_name": "Louisa generation facility (VA)",
+      "country": "United States",
+      "unit_name": "5",
+      "fields": {},
+      "researcher_notes": "Both rows are small additions at the Louisa 230 kV substation. Neither gives a new nameplate for an existing unit, so no capacity change is proposed from them.",
+      "record_id": "L100000402168:G100000403328:qa-other-2"
+    },
+    {
+      "gem_unit_id": "G100000403324",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for the Louisa units?",
+      "finding": "No document I found uses the words backup power for this plant. ODEC's page calls it a peaking facility.",
+      "recommendation": "Leave Backup Power as no, with the ODEC page as the source.",
+      "refs": {
+        "links": [
+          "https://www.odec.com/generation-transmission/generation-transmission-overview/"
+        ]
+      },
+      "gem_plant_id": "L100000402168",
+      "plant_name": "Louisa generation facility (VA)",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I searched the ODEC generation page and the EIA-860M table. Neither has a backup power field.",
+      "record_id": "L100000402168:G100000403324:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000414245",
+      "concern_type": "Capacity (MW)",
+      "question": "Is PJM queue project C01-1238 at Marsh Run an uprate or a new unit?",
+      "finding": "PJM lists C01-1238 as an active natural gas project of 59.3 MW at Marsh Run 230 kV, queued April 2026, in service April 2028. No document names the project, its owner or its technology.",
+      "recommendation": "Leave the plant as is. Recheck when ODEC, an SCC case or a DEQ air permit application names the project.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100000402169",
+      "plant_name": "Marsh Run generation facility",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "The queue page https://www.pjm.com/planning/m/cycle-service-request-status is drawn by scripts and did not return the plant name to the verifier, so the row comes from the harvested queue file. I searched the web for an ODEC plan or news about a Marsh Run unit 4 or expansion and found nothing. The SCC case PUR-2026-00063 is a Dominion transmission line rebuild and is not about generation. The 2020 to 2026 Fauquier County portal records are home permits on Marsh Run Drive and do not concern this plant. Unit 4 stays cancelled with cancellation year 2026 as set by the earlier researcher. The two withdrawn queue rows X3-076 and AH1-228 need no change.",
+      "record_id": "L100000402169:G100000414245:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000403728",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit 1 capacity change from 190 MW to 178.5 MW?",
+      "finding": "The EIA-860M table for October 2026 (plant 7838, generator 1) gives nameplate 178.5 MW and net winter 190 MW. GEM's 190.0 MW matches the winter figure.",
+      "recommendation": "Change capacity to 178.5 MW if the project manager agrees nameplate is the rule here. Otherwise leave it as is.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "178.5"
+      },
+      "gem_plant_id": "L100000402360",
+      "plant_name": "Remington power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to sheet Operating, plant 7838, column Nameplate Capacity (MW). The air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 on page 5 rates each turbine at 187.10 MWe on natural gas, which is a third figure.",
+      "record_id": "L100000402360:G100000403728:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000403730",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit 3 capacity change from 190 MW to 178.5 MW?",
+      "finding": "The EIA-860M table for October 2026 (plant 7838, generator 3) gives nameplate 178.5 MW and net winter 190 MW. GEM's 190.0 MW matches the winter figure.",
+      "recommendation": "Change capacity to 178.5 MW if the project manager agrees nameplate is the rule here. Otherwise leave it as is.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "178.5"
+      },
+      "gem_plant_id": "L100000402360",
+      "plant_name": "Remington power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to sheet Operating, plant 7838, column Nameplate Capacity (MW). The air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 on page 5 rates each turbine at 187.10 MWe on natural gas, which is a third figure.",
+      "record_id": "L100000402360:G100000403730:qa-capacity-mw-2"
+    },
+    {
+      "gem_unit_id": "G100000403731",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit 4 capacity change from 190 MW to 178.5 MW?",
+      "finding": "The EIA-860M table for October 2026 (plant 7838, generator 4) gives nameplate 178.5 MW and net winter 190 MW. GEM's 190.0 MW matches the winter figure.",
+      "recommendation": "Change capacity to 178.5 MW if the project manager agrees nameplate is the rule here. Otherwise leave it as is.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "178.5"
+      },
+      "gem_plant_id": "L100000402360",
+      "plant_name": "Remington power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to sheet Operating, plant 7838, column Nameplate Capacity (MW). The air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 on page 5 rates each turbine at 187.10 MWe on natural gas, which is a third figure.",
+      "record_id": "L100000402360:G100000403731:qa-capacity-mw-3"
+    },
+    {
+      "gem_unit_id": "G100001017967",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that says Spruance units 3 and 4 have no backup power?",
+      "finding": "I opened the DEQ Title V permit 50397-63 for the DuPont Spruance plant. It lists diesel emergency generators of 235 to 1,095 horsepower that serve the DuPont plant, not the two steam turbine generators. No document states a Backup Power value for these units.",
+      "recommendation": "Leave Backup Power as no. Ask the project manager whether a permit listing no emergency generator for the units is enough to cite.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/36874/639173049524000000",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104236",
+      "plant_name": "Spruance power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Looked at the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36874/639173049524000000, section Emergency Generators/Engines, and the EIA-860M table for October 2026. Neither names a backup power setup for GEN3 or GEN4. The DuPont page on the coal to gas conversion did not load with the expected text.",
+      "record_id": "L100000104236:G100001017967:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001017967",
+      "concern_type": "Owner(s)",
+      "question": "Does Veolia North America own Spruance, not Spruance Operating Services LLC?",
+      "finding": "The EPA letter of July 11, 2019 says Veolia North America owns and operates the boilers. It is addressed to Spruance Operating Services, LLC. The EIA-860M table lists Veolia Energy Operating Service as the entity.",
+      "recommendation": "Keep the owner unless the project manager knows Spruance Operating Services LLC is not a Veolia company. If it is not, replace it with the owning entity from the entity system.",
+      "refs": {
+        "links": [
+          "https://19january2021snapshot.epa.gov/sites/static/files/2019-07/documents/spruance_petition_response_final_7-11-19.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Veolia North America [100%]"
+      },
+      "gem_plant_id": "L100000104236",
+      "plant_name": "Spruance power station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Source: https://19january2021snapshot.epa.gov/sites/static/files/2019-07/documents/spruance_petition_response_final_7-11-19.pdf, page 1, Background. The EIA-860M table for October 2026, plant 54081, shows entity name Veolia Energy Operating Service.",
+      "record_id": "L100000104236:G100001017967:qa-owner-s-2",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094307",
+      "concern_type": "Status",
+      "question": "Are the VA16 backup engines actually operating, as GEM's Status shows?",
+      "finding": "The only document found is the October 15, 2024 air permit to construct and operate. A data center listing from Baxtel says the VA16 building is planned with a 2027 target.",
+      "recommendation": "Keep the status as operating only if a source shows the engines were installed. Otherwise ask the project manager whether the status should be construction or pre-construction with a start year of 2027.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000",
+          "https://baxtel.com/data-center/vantage-va16"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083424",
+      "plant_name": "Vantage Sterling Data Center VA16 power station",
+      "country": "United States",
+      "unit_name": "EG01-22 (backup)",
+      "fields": {},
+      "researcher_notes": "Permit: https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000 (approved October 15, 2024, permit 74287-1).\nBaxtel page https://baxtel.com/data-center/vantage-va16 : the field 'Year Planned' reads 2027, and the page text says 'VA16 is the sixth and final planned building'. The Baxtel page is a lead, not proof.\nI did not find an annual emissions report or county occupancy record showing the engines running. Amalia Llano's earlier edit set the status, so I did not change it.",
+      "record_id": "L100001083424:G100001094307:qa-status-1",
+      "checks": [
+        39,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403169",
+      "concern_type": "Owner(s)",
+      "question": "Is there a closing document for AEP's August 2026 purchase of Wolf Hills?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists AEP Generation Resources Inc as owner of all five units. Two web searches found no press release or filing that dates the purchase.",
+      "recommendation": "Leave the owner as AEP Generation Resources Inc at 100 percent. Ask the project manager for the source of the August 2026 sale if a dated closing document is wanted.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "AEP Generation Resources Inc [100%]"
+      },
+      "gem_plant_id": "L100000402086",
+      "plant_name": "Wolf Hills Energy power station",
+      "country": "United States",
+      "unit_name": "WHG1",
+      "fields": {},
+      "researcher_notes": "Searched the web for AEP, Wolf Hills Energy and acquisition wording. Results covered only unrelated AEP deals. The PJM queue page did not load its content for the checker.",
+      "record_id": "L100000402086:G100000403169:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_plant_id": "L100000401853",
+      "plant_name": "Doswell energy center",
+      "concern_type": "Start year",
+      "question": "Should the start years of Doswell units GEN8 and GEN9 be 2001 rather than 2018?",
+      "finding": "GEM gives GEN8 and GEN9 a start year of 2018. The DEQ renewal Title V permit of July 30, 2026 lists all three simple cycle turbines (CT-1, CT-2, CT-3) as constructed in 2001, on pages 6 and 7 of the permit.",
+      "recommendation": "Check the source of the 2018 start years. If it is only an uprate or a rebuild, change the start years of GEN8 and GEN9 to 2001 and cite the permit; if it is a separate source for a new build, add a note that explains it.",
+      "researcher_notes": "The permit says 'Constructed: 2-2001' for CT-1 and 'Constructed: 2001' for CT-2 and CT-3. The same permit gives about 190 MW per turbine against GEM's 187. No DEQ record exists for a 449.6 MW Doswell expansion: Permit Transparency searches for Doswell, Doswell LP and Tyr Energy returned no rows, and the weekly applications list has no Doswell row.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/5965/639245610498330000"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5965/639245610498330000",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A DEQ renewal Title V permit of July 30, 2026 for Doswell Energy Center, equipment table page 6 to 7: simple cycle turbines CT-1 'Constructed: 2-2001', CT-2 and CT-3 'Constructed: 2001', each GE7FA at about 190 MW."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-start-year-1",
+      "concern_type_raw": "start_year"
+    },
+    {
+      "gem_plant_id": "L100000402476",
+      "plant_name": "Hopewell cogeneration power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the plant's capacity 356.5 MW as the DEQ permit says, rather than the 399 MW in GEM?",
+      "finding": "A DEQ Title V permit of September 14, 2021 calls the Hopewell Power Generation Facility a 356.5 MW combined cycle plant with three combustion turbines. GEM carries one unit of 399 MW. DEQ has two open applications from April 2025 (a significant PSD amendment and a Title V modification) and a renewal from January 2026 that could change the equipment.",
+      "recommendation": "Open the April 2025 application documents in Permit Transparency to see what changed, and keep 399 MW unless a document shows the nameplate is lower.",
+      "researcher_notes": "The 356.5 MW figure may be a net or permit figure, not nameplate. The application documents were not saved in the harvest, so what the amendment covers is not known.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A DEQ Title V permit of September 14, 2021 for Hopewell Power Generation Facility, facility description on page 2: a 356.5 MW combined cycle facility with three combustion turbines."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-capacity-2",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100001026043",
+      "plant_name": "Chesterfield Energy Reliability Center",
+      "concern_type": "Status",
+      "question": "Does the final DEQ permit of December 19, 2025 move the Chesterfield Energy Reliability Center from pre-construction?",
+      "finding": "DEQ issued the permit to construct four 250 MW dual fuel simple cycle turbines on December 19, 2025, matching GEM's four units of 250 MW. The permit asks Dominion to report the date construction starts, and no DEQ document or news report found says work has begun. Opponents have appealed the permit in Richmond Circuit Court.",
+      "recommendation": "Keep the status as pre-construction and add the December 19, 2025 permit to the Status Detail and the Status Data Source; change to construction only when a document reports a start of construction.",
+      "researcher_notes": "The final permit is page 1 of the DEQ document. Searches for Chesterfield in Permit Transparency returned no rows because the permit is already issued. Dominion has said it expects construction to begin in 2026 and operation in 2029.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/32681/639020172177500000"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.deq.virginia.gov/home/showpublisheddocument/32681/639020172177500000",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A DEQ letter and permit of December 19, 2025 to Virginia Electric and Power Company approving construction of the Chesterfield Energy Reliability Center; permit condition asks for the actual date construction commenced within 30 days of starting."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-status-3",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100000401626",
+      "plant_name": "Tenaska Virginia generating station",
+      "concern_type": "Owner(s)",
+      "question": "Should the parents of Tenaska Virginia drop Tokyo Electric Power and Chubu Electric?",
+      "finding": "A Tenaska release of September 19, 2025 says JERA Americas sold its indirect interest in Tenaska Virginia, closed September 15, 2025, to Tenaska and Tyr Energy. GEM still lists Tokyo Electric Power and Chubu Electric at 8.8 percent each.",
+      "recommendation": "Ask the ownership team to restate the parent shares from the release and the TC Generation structure, citing the release.",
+      "researcher_notes": "Release text: the transfer is of JERA's 50 percent interest in TC Generation LLC, shared with a Tyr Energy unit of ITOCHU. Share percentages were not published.",
+      "refs": {
+        "links": [
+          "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Tenaska press release of September 19, 2025, paragraph on the three plants including Tenaska Virginia and the transfer closing September 15, 2025."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-owner-4",
+      "concern_type_raw": "owner"
+    },
+    {
+      "gem_plant_id": "L100000409245",
+      "plant_name": "Commonwealth Chesapeake power station",
+      "concern_type": "Owner(s)",
+      "question": "Did the JERA Americas share transfer of September 2025 change ownership of Commonwealth Chesapeake?",
+      "finding": "The release names Tenaska Virginia, Kiamichi and Gateway only. No link to Commonwealth Chesapeake was found.",
+      "recommendation": "Leave the owner as it is unless a document names Commonwealth Chesapeake in a sale.",
+      "researcher_notes": "Searched news and the Tenaska release; none names this plant.",
+      "refs": {
+        "links": [
+          "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/"
+        ]
+      },
+      "verifications": [],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-owner-5",
+      "concern_type_raw": "owner"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Dominion Energy Inc",
+      "concern_type": "Owner(s)",
+      "question": "Should the pending NextEra purchase of Dominion be recorded?",
+      "finding": "NextEra agreed on May 18, 2026 to buy Dominion in an all-stock deal (possible-updates row 219). The deal has not closed.",
+      "recommendation": "Make no owner change until the deal closes; recheck at closing.",
+      "researcher_notes": "Row 219 of the possible-updates sheet.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8dgm01%21.PDF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8dgm01%21.PDF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Joint petition in case PUR-2026-00112 for NextEra Energy to acquire Dominion Energy at an exchange ratio of 0.8138."
+        }
+      ],
+      "merged_from": [
+        "fam_scc question 1: Dominion Energy Virginia plants"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-owner-6",
+      "concern_type_raw": "owner"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "CPV Smyth Generation (plant 58878)",
+      "concern_type": "Status",
+      "question": "Was the 1,017 MW CPV Smyth project cancelled before 2020?",
+      "finding": "The EIA 2026 monthly file lists CPV Smyth Generation, 1,017 MW combined cycle in Smyth County, as canceled or postponed. GEM does not have it.",
+      "recommendation": "Do not add a project cancelled before 2020. Check a news date and add it as cancelled only if it was cancelled in 2020 or later.",
+      "researcher_notes": "EIA-860M October 2026, Canceled or Postponed sheet.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-status-7",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Commonwealth Chesapeake, Tasley and Possum Point units 3 and 4",
+      "concern_type": "Status",
+      "question": "Are the very low operating hours at Commonwealth Chesapeake and Tasley a reason to change status?",
+      "finding": "Commonwealth Chesapeake CT-004 to CT-007 ran 47 to 167 hours a year in 2023 to 2025 and Tasley TA10 about 110 hours a year. Possum Point units 3 and 4 and Bremo have no records for those years.",
+      "recommendation": "Make no status change; these units run, though rarely. Leave Possum Point units 3 and 4 alone unless GEM lists them.",
+      "researcher_notes": "EPA CAMPD annual file, sumOpTime column. GEM has Bremo units 3 and 4 as retired in 2014.",
+      "refs": {},
+      "verifications": [],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-status-8",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100000401853",
+      "plant_name": "Doswell energy center",
+      "concern_type": "Capacity (MW)",
+      "question": "Is PJM row C01-1760 (449.6 MW, Doswell, LLC) a new block at the Doswell energy center?",
+      "finding": "C01-1760 lists 449.6 MW (447.4 MW energy), Four Rivers 230 kV, Hanover County, Active, queued April 27, 2026. Smaller rows AH1-679 (20 MW) and C01-1795 (8 MW) share the point and developer. A web search found only the earlier 340 MW peaker approved in 2017, not a new filing.",
+      "recommendation": "Search the State Corporation Commission and the DEQ air permit list for a Doswell expansion; add a unit only when a document gives its capacity.",
+      "researcher_notes": "Row read from the PJM cycle list.",
+      "refs": {
+        "links": [
+          "https://www.pjm.com/planning/m/cycle-service-request-status"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PJM open queue XML, row named in the note"
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-uprate-9",
+      "concern_type_raw": "uprate"
+    },
+    {
+      "gem_plant_id": "L100001080158",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 4",
+      "concern_type": "Capacity (MW)",
+      "question": "Should this 2025 plan placeholder (882 MW, 2035) be reshaped to the 2026 plan's gas units?",
+      "finding": "The 2026 plan replaces the 2025 gas schedule. Its Company Preferred Plan has two 3,083 MW combined-cycle units in 2034 and 2036 and three 933 MW combustion turbine units in 2035, 2039 and 2041, for 8,965 MW in all. This placeholder's size and year match none of them.",
+      "recommendation": "Edit the five 2025 placeholders to match the 2026 plan: 3,083 MW in 2034, 3,083 MW in 2036, 933 MW in 2035, 933 MW in 2039 and 933 MW in 2041, and rename them for the 2026 plan. Keep the IRP box ticked.",
+      "researcher_notes": "Source is Dominion's 2026 Integrated Resource Plan Update, filed with the Virginia State Corporation Commission in case PUR-2026-00163 on October 15, 2026, at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF. The Company Preferred Plan gas schedule is in Appendix 1 on PDF page 104. Table 5-3 on PDF page 58 gives 8,965 MW of gas. The 2025 placeholders in GEM total 8,510 MW. The plan says on PDF page 60 to 63 that the gas needs a reliability exception under the Virginia Clean Economy Act. It does not name sites, owners or coordinates. Dominion calls it a generic placeholder, so keep status announced and leave the location approximate.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "expected": "8,965"
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-capacity-year-11",
+      "concern_type_raw": "capacity_year",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100001080160",
+      "plant_name": "Dominion Energy VA and NC 2025 IRP power station 6",
+      "concern_type": "Capacity (MW)",
+      "question": "Should this 2025 plan placeholder (1466 MW, 2037) be reshaped to the 2026 plan's gas units?",
+      "finding": "The 2026 plan replaces the 2025 gas schedule. Its Company Preferred Plan has two 3,083 MW combined-cycle units in 2034 and 2036 and three 933 MW combustion turbine units in 2035, 2039 and 2041, for 8,965 MW in all. This placeholder's size and year match none of them.",
+      "recommendation": "Edit the five 2025 placeholders to match the 2026 plan: 3,083 MW in 2034, 3,083 MW in 2036, 933 MW in 2035, 933 MW in 2039 and 933 MW in 2041, and rename them for the 2026 plan. Keep the IRP box ticked.",
+      "researcher_notes": "Source is Dominion's 2026 Integrated Resource Plan Update, filed with the Virginia State Corporation Commission in case PUR-2026-00163 on October 15, 2026, at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF. The Company Preferred Plan gas schedule is in Appendix 1 on PDF page 104. Table 5-3 on PDF page 58 gives 8,965 MW of gas. The 2025 placeholders in GEM total 8,510 MW. The plan says on PDF page 60 to 63 that the gas needs a reliability exception under the Virginia Clean Economy Act. It does not name sites, owners or coordinates. Dominion calls it a generic placeholder, so keep status announced and leave the location approximate.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "expected": "8,965"
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-capacity-year-12",
+      "concern_type_raw": "capacity_year",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100001080156",
+      "plant_name": "Cumberland Energy Center",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the 2026 plan still support the Cumberland Energy Center as 2 x 1,466 MW in 2033 and 2034?",
+      "finding": "The 2026 plan never names Cumberland as a gas plant. The word appears only for Cumberland Solar of 100 MW in Appendix 4K-5, PDF page 353. The earliest generic combined-cycle in the 2026 plan is 2034 at 3,083 MW, and the plan says first availability is 2034 in Table 5-4 on PDF page 59.",
+      "recommendation": "Leave the plant as it is for now and add this note to its Notes box: the 2026 plan has no 2033 gas and does not name this site. Check Dominion's next dockets, such as a certificate case, before changing the dates.",
+      "researcher_notes": "Source is Dominion's 2026 Integrated Resource Plan Update, filed with the Virginia State Corporation Commission in case PUR-2026-00163 on October 15, 2026, at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF. The Company Preferred Plan gas schedule is in Appendix 1 on PDF page 104. Table 5-3 on PDF page 58 gives 8,965 MW of gas. The 2025 placeholders in GEM total 8,510 MW. This question is about whether the plan supports the placeholder, not about a new fact.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "expected": "8,965"
+        },
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "2025 update PDF page 61, preferred plan, 1,466 MW in 2033 and 2034"
+        }
+      ],
+      "merged_from": [
+        "plan_dominion_b question 8: Cumberland Energy Center"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-capacity-year-13",
+      "concern_type_raw": "capacity_year",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100000402355",
+      "plant_name": "Gordonsville",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the nameplate of Gordonsville units 1 and 2 about 150 MW, as in the 2025 plan, and does the 2026 plan list them?",
+      "finding": "The 2026 update lists Gordonsville 1 and 2 only in Appendix 4K-1 (page 342) at 90 and 97 MW summer rating, COD 1994, and leaves them out of the nameplate list in Appendix 4J. The 2025 update lists 150.2 MW nameplate each (page 127, Appendix 3A (iv-v)). GEM has 150 MW each, so there is no capacity difference.",
+      "recommendation": "Keep the 150 MW capacity and add the 2025 plan page 127 as a capacity source in the notes.",
+      "researcher_notes": "No change is needed to capacity or start year. The 1994 COD matches GEM.",
+      "refs": {
+        "links": [
+          "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PDF page 342, Appendix 4K-1, Gordonsville 1 and 2, 1994"
+        },
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/88_t01%21.PDF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "2025 update PDF page 127, Appendix 3A (iv-v), Gordonsville 150.2"
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-capacity-14",
+      "concern_type_raw": "capacity",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100000104234",
+      "plant_name": "Clinch River Plant",
+      "concern_type": "Planned retire",
+      "question": "Should the Clinch River gas units carry a planned retirement of May 2030 in their Status Detail?",
+      "finding": "The 2025 plan lists Clinch River 1-2 as 470 MW of gas in Virginia with an assumed retirement of 2030, and says May 2030 in its Reference portfolios (PDF pages 46, 66 and 117). In the Delayed Environmental portfolios the plant keeps running to the end of 2035. The 2022 plan had said Unit 1 could stop December 31, 2025 and Unit 2 May 31, 2026, with no final date announced (part 2, page 37), and that date has passed.",
+      "recommendation": "Add a dated Status Detail line on both operating units saying the 2025 Appalachian Power plan assumes retirement in May 2030 but is not a firm closure notice, and cite the West Virginia plan; leave the status as operating and do not enter a retired year.",
+      "researcher_notes": "The unit names in GEM, Unit 1, timepoint 2 and Unit 2, timepoint 2, are 237.5 MW each, 475 MW in all, matching the plan's 470 MW. Clinch River is a retirement assumption for planning, not an announced date. No Virginia filing newer than 2022 was found to confirm it.",
+      "refs": {
+        "links": [
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+          "https://www.scc.virginia.gov/docketsearch/DOCS/72l301%21.PDF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "The 2025 West Virginia plan, a 43 MB PDF. The verifier passed on the company name but did not complete on the long phrases, so the plan was read by hand from the saved text. Table 1 on PDF page 46 lists Clinch River 1-2, Virginia, gas, 1958, retirement 2030, 470 MW."
+        },
+        {
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/72l301%21.PDF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Part 2 of the public 2022 Virginia plan. Page 37 says in the Base Portfolio with natural gas, Clinch River Unit 1 ceases operation December 31, 2025 and Unit 2 May 31, 2026, and that no final retirement date has been announced."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-planned-retirement-15",
+      "concern_type_raw": "planned_retirement",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100001083423",
+      "plant_name": "Vantage Ashburn III Data Center power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the GEM unit count match the January 2026 VA3 permit?",
+      "finding": "The permit of January 5, 2026, registration 74284, lists 17 Kohler 3,010 ekW sets and 60 Volvo Penta sets of 625 ekW, 77 engines and 88.7 MW. GEM holds 77 engines and 93 MW.",
+      "recommendation": "Compare GEM's two unit rows with the two groups in the permit and correct the capacity if it differs from 51.2 MW and 37.5 MW.",
+      "researcher_notes": "Equipment list page 3 of the permit. The harvest counted 78 sets and 89.2 MW, which does not match the 77 on the page.",
+      "refs": {
+        "links": [
+          "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "DEQ permit equipment list."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-va:plant:qa-capacity-17",
+      "concern_type_raw": "capacity"
+    }
+  ]
+}

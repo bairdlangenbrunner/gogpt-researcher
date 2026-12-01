@@ -1,0 +1,34 @@
+# Virginia merge log, December 1, 2026
+
+- Buchanan Generation: kept the federal family add, retired 2025, two units of 44 MW, and added the air permit link from the state air family; the two records were the same plant.
+- Amazon Woodford IAD-457: staged by two data center groups (dc_group1, dc_group2); kept one record and merged the links.
+- Tallmadge: merged the commission case add, the PJM queue add and the Takanock Strasburg data center add into one plant, Tallmadge Power Station. They share the Strasburg site, the developer and the case number.
+- Tallmadge: used the point in the application text, 39.013223, -78.359150. The coordinate form gives a point about 200 meters away; both are noted.
+- Tallmadge: Backup Power stays no. The application calls the turbines both data center backup and a grid asset.
+- Takanock Strasburg data center add dropped as the same site as Tallmadge; its data center site answer now names the Tallmadge record.
+- PointOne Charles City: the local records family and the news family staged the same site; merged into one add owned by PointOne, the existing company, with both families' links.
+- Digital Dulles: kept as an add with capacity and owner blank. The county record link fails the link checker, so the location now cites a map pin, the fuel cites only the Piedmont Environmental Council article, and the note says where the dates were read. The status and milestone still cite the county record, which a person must open in a browser.
+- ADP Appomattox: fuel left blank with a not found line, since only one article was read and it names no fuel. The derived 3 MW per engine was removed.
+- Microsoft La Crosse AVC09 Data Center power station: capacity left blank. Permit 52973-2 gives horsepower only; the kWe size came from another permit, so it is named in the note, not staged.
+- Microsoft South Hill AVC01 Data Center power station: capacity left blank. Permit 52949-2 gives horsepower only; the kWe size came from another permit, so it is named in the note, not staged.
+- State table of issued data center permits: passed the link checker on December 1, 2026; recorded as a checked link on the 46 adds that list it.
+- Chesapeake: three operating oil turbines, 51.1 MW, staged as new units at GEM's Chesapeake Energy Center, which holds only the retired coal units. The plan's 2027 retirement is a potential one, so no retirement year.
+- Gravel Neck: units 1 and 2, 40.1 MW, staged as new units at GEM's Gravel Neck plant, which holds units 3 to 6.
+- Possum Point oil turbines: the per-plant sweep already stages them, so the two watch items for them were dropped.
+- Low Moor and Northern Neck: kept the federal family adds; the watch items from the state air family and the Dominion plan reader were dropped, since each plant is 82.8 MW and over the threshold.
+- Amazon IAD-175, IAD-310 and IAD-319, Skyward and Twin Creeks: kept as watch items. The state lists only an application type with no generator named, and the city or county records opened name none either; each note now says which records were opened.
+- Amazon IAD-557 Louisa: kept the add from data center group 1; the group 3 watch item was dropped and its site answer points to the add.
+- King George Technology Center: watch case changed from not committed to no generation named. Only a resident's remark in the county minutes mentions gas turbines; no county record names a plant.
+- Dominion plan reader B's watch item for third party and alternative gas was dropped as the same as plan reader A's three items.
+- Questions kept: 17. Dropped 27 part questions that repeat a per-plant sweep question or another part; folded the uprate questions into one Dominion uprate question, the Cumberland 2026 plan question into one, and the NextEra purchase into one owner question.
+- Dominion plan capacity questions for Bear Garden, Brunswick, Ladysmith, Remington and Chesterfield dropped: the plan tables give summer or net ratings and GEM records nameplate, and the per-plant sweep already checks capacity.
+- Remington gas engines: kept as a question, since the newest permit text was not checked for whether the 24 gas engines are still allowed.
+- Commission full text search: recorded as blocked with what fetch.py and the Wayback lookup showed, since every call returned zero records.
+- Clerk's entity search: recorded as blocked, with the sentence a person needs to act on.
+- Queue answers: 11 uprate requests at existing plants recorded as update with the plant ID, since uprate is not a queue decision the checker knows.
+- NRG Data Center 3 and 4: the two site entries are GEM's own placeholder records, so already in GEM stands; no permit ties them to a site.
+- Gainesville Crossing administrative amendment 74358-1 answered with the Gainesville Crossing add it belongs to.
+- Below threshold site answers: the summed nameplate from each note was put in the number field the checker reads.
+- Resource plans: five answers written from the plan readers, with the newer plan check taken from the harvested commission case list for Dominion and Appalachian Power.
+- Dedup: Meta Sandston shares the park point with QTS Richmond V and Amazon IAD-100 lies 0.4 km from two GEM data centers; different owners and permits, so neither is a duplicate.
+- Local land use harvest, process 34766: still running at merge time; noted in the searched list.

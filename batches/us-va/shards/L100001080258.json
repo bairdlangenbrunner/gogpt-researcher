@@ -87,7 +87,7 @@
    "concern_type": "capacity",
    "question": "Should the capacity of this plant be changed from 503.1 MW to about 547.3 MW?",
    "finding": "The December 2025 application lists 178 Caterpillar 3516E generators of 3,000 kW, two black start generators of 1,825 kW and twelve house generators of 800 kW. That sums to about 547.3 MW. GEM shows 503.1 MW.",
-   "recommendation": "Ask the reviewer to confirm whether the house and black start sets belong in the total. If only the 178 main generators count, the figure is 534 MW. Replace 503.1 with the figure the reviewer picks.",
+   "recommendation": "Replace 503.1 MW with 534 MW, the sum of the 178 main generators, and leave out the house and black start sets. Add them only if the manual counts station sets in a backup fleet.",
    "note": "Open the application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af. The generator table in section 'BACK-UP GENERATORS DESCRIPTION' gives 24, 42, 28, 28, 28 and 28 sets in buildings 1 to 6, which is 178. The paragraph after it gives the twelve 800 kW house sets. The equipment list on the later pages gives the 1,825 kW black start sets and the 3,000 kW rating. The application also describes about nine gas turbines running as the main power. Those are not counted here and need a person to read the turbine pages.",
    "refs": [
     "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
@@ -173,15 +173,23 @@
     "Capacity (MW)"
    ],
    "outcome": "dead",
-   "note": "The page returns a 404 error. Three saved copies, the newest from February 11, 2026, do not show the value."
+   "note": "The live page returns a 404 error. The saved copy of February 11, 2026 was read in full and is listed below."
   },
   {
    "url": "https://oilandgaswatch.org/facility/6692aae1-e6fa-4337-aad5-1141b91b0f68",
    "used_for": [
     "Status"
    ],
-   "outcome": "not opened",
-   "note": "Oil and Gas Watch page listed in the brief. It shows the plant as proposed."
+   "outcome": "not relevant",
+   "note": "An Oil and Gas Watch facility page listed in the brief. It shows the plant as proposed. It is a lead site only and the status rests on the DEQ permit, so it is not cited."
+  },
+  {
+   "url": "https://web.archive.org/web/20260211230057/https://www.pointonecorp.com/remington-data-center",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "A saved copy of the PointOne Remington campus page from February 11, 2026. The figures row reads '136 MW Powered by Natural Gas', and a heading reads 'Natural Gas Prime Power Solution'. The 136 MW is data center load, not generator nameplate, so it is not used for capacity."
   }
  ]
 }

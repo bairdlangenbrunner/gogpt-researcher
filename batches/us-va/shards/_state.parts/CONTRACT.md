@@ -1,4 +1,4 @@
-# Contract for the Virginia scope-wide agents (2026-12-01)
+# Contract for the scope-wide agents (2026-12-01; record shapes corrected after the Virginia gate)
 
 You are one of several Sonnet agents doing the scope-wide search for the Global Oil and Gas Plant Tracker (GOGPT) Virginia batch. The repo root is the folder that holds this repo's CLAUDE.md. Run every command from the repo root. An Opus merge agent reads your part file afterwards and makes the final calls, so record everything you found and every call you made, with evidence.
 
@@ -20,7 +20,7 @@ Watch items (monitor lane) only for seven cases, named in `watch_case`: `no_gene
 
 Every add researches the owner (the developer, data center company, utility or project company the documents name), runs `python scripts/entity_lookup.py --pg "<name>"` and uses an existing entity's exact name when one exists; `Owner(s)` is written `Name [100%]`. Leave it blank only when no source names a company.
 
-Every add also needs (web form checks): a unique plant name with no "phase" or "extension"; distinct unit names; State/Province, Local area (taluk, county), City when known; Latitude and Longitude with Location accuracy (`approximate` unless the point is seen in imagery or on a named parcel); Fuel and `Turbine/Engine Technology` on every unit (`internal combustion` for reciprocating engines; `combined cycle`, `gas turbine` and so on per the dropdown); a dated milestone in `milestones` (`[{"status": "pre-construction", "date": "2026-04-09", "source": "<url>"}]`); a Data Source link for every filled value. A blank required value is listed in `not_found` with what was searched.
+Every add also needs (web form checks): a unique plant name with no "phase" or "extension"; distinct unit names; State/Province, Local area (taluk, county), City when known; Latitude and Longitude with Location accuracy (`approximate` unless the point is seen in imagery or on a named parcel); Fuel and `Turbine/Engine Technology` on every unit (`internal combustion` for reciprocating engines; `combined cycle`, `gas turbine` and so on per the dropdown); a dated milestone in `milestones` on every unit, matching the unit's status (`[{"status": "pre-construction", "year": "2026", "period": "April", "sources": ["<url>"]}]`; `period` is a full month name, Q1 to Q4, H1 or H2, and when the source gives the year only use `"period_note"` saying what was searched for a month); a Data Source link for every filled value. A blank required value is named in `not_found`, a dict of field to one full sentence saying what was searched (`{"Start year": "Searched the DEQ permit, the county minutes and the developer's releases; none gives a start year."}`). Technology is `unknown` only when `not_found` has a `Turbine/Engine Technology` entry.
 
 ## Record shapes (exact export headers only)
 
@@ -28,25 +28,31 @@ newplants record:
 
 ```json
 {"plant_name": "<Operator> <Place> Data Center power station", "gem_plant_id": "", "country": "United States",
- "fields": {"State/Province": "Virginia", "Local area (taluk, county)": "Loudoun", "City": "Ashburn", "Other Name(s)": "...",
+ "fields": {"State/Province": "<State>", "Local area (taluk, county)": "Loudoun", "City": "Ashburn", "Other Name(s)": "...",
             "Latitude": "39.0", "Longitude": "-77.4", "Location accuracy": "approximate", "Owner(s)": "Amazon Data Services [100%]"},
- "refs": {"Other Name(s) Data Source": ["<url>"], "Location Data Source": ["<url>"], "Owners Data Source": ["<url>"], "links": ["<url for names>"]},
+ "refs": {"Location Data Source": ["<url>"], "Owners Data Source": ["<url>"], "links": ["<url for Plant name and Other Name(s)>"]},
  "verifications": [{"url": "<url>", "ok": true, "contains_value": true, "name_found": true, "note": "..."}],
  "tier": "high|medium|low", "checks": [39], "irp": false,
- "milestones": [{"status": "pre-construction", "date": "2026-04-09", "source": "<url>"}],
- "not_found": ["Start year: searched the permit and county records"],
+ "milestones": [{"status": "pre-construction", "year": "2026", "period": "April", "sources": ["<url>"]}],
+ "not_found": {"Start year": "Searched the permit and the county records; neither gives a start year."},
  "researcher_notes": "...", "action": "Create the ... with the unit rows below.",
- "units": [{"unit_name": "120 generators, 3,000 kWe",
+ "units": [{"unit_name": "1",
             "fields": {"Fuel": "fossil liquids: diesel", "Status": "pre-construction", "Turbine/Engine Technology": "internal combustion",
                        "Number Of Engines": "120", "Capacity Per Engine": "3.0", "Capacity (MW)": "360.0",
                        "Captive industry use": "power", "Captive industry type": "data center", "Captive non-industry use": "none", "Backup Power": "yes"},
-            "refs": {"Fuel Data Source": ["<url>"], "Status Data Source": ["<url>"], "Capacity Data Source": ["<url>"], "Technology Data Source": ["<url>"]}}],
- "record_id": "us-va:new:<slug of plant_name>"}
+            "refs": {"Fuel Data Source": ["<url>"], "Status Data Source": ["<url>"], "Capacity Data Source": ["<url>"],
+                     "Turbine/Engine Technology Data Source": ["<url>"], "Captive Data Source": ["<url>"], "Backup Power Data Source": ["<url>"]},
+            "verifications": [{"url": "<every url in this unit's refs and milestones>", "ok": true, "contains_value": true, "name_found": true, "note": "..."}],
+            "milestones": [{"status": "pre-construction", "year": "2026", "period": "April", "sources": ["<url>"]}],
+            "researcher_notes": "Where each unit value sits in the source."}],
+ "record_id": "us-<st>:new:<slug of plant_name>"}
 ```
+
+Unit rules the checker enforces: every unit carries its own `verifications` for every URL in its `refs` and `milestones`, its own `milestones` entry for its status, and `researcher_notes`. Unit names are short labels (`1`, `2`, `GT1`, `EG1-60`), never a description: no commas and no words such as generators, engines, turbines, units, MW, kWe, to or and. Put the source's description ("120 generators at 3,000 kWe") in the plant's `researcher_notes` ("Unit 1 is the group the permit describes as 120 generators at 3,000 kWe."). Data Source keys are the export's exact names: `Turbine/Engine Technology Data Source`, `Start Year Data Source`, `Retired Year Data Source`, `Owners Data Source`, `Captive Data Source` (all three Captive fields), `Backup Power Data Source` (unless the value is `no`), and `Capacity Data Source` also covers Number Of Engines and Capacity Per Engine; Equipment Manufacturer/Model pairs with `Turbine/Engine Equipment Data Source`. A Google Maps pin link is a fine Location Data Source, with a verification entry whose note gives the coordinates. A spreadsheet or eia.gov link needs `researcher_notes` naming the sheet and row. Links behind a portal the verifier cannot read are not cited; describe the record in the notes instead.
 
 For a non data center plant drop the Captive and Backup fields and use `checks` from the task (queue adds 44 is not needed; leave `checks: []` when no checklist row applies). A Data Source column is never a `fields` key. Identity columns (Plant name, Unit name, Other Name(s)) put their evidence under refs key `links`. Gas fuel is `fossil gas: natural gas`; diesel is `fossil liquids: diesel`.
 
-newunits record (a unit at a plant GEM already has): same shape with `gem_plant_id` set and `plant_name` the GEM name, and the unit fields.
+newunits record (a unit at a plant GEM already has): `{"gem_plant_id", "plant_name" (the GEM name), "unit_name", "fields": {...}, "refs": {...}, "verifications": [...], "milestones": [...], "not_found": {...}, "researcher_notes"}`, the unit keys nested under `fields`, never at the top level.
 
 monitor record: `{"plant_name", "gem_plant_id": "" or id, "watch_case", "recheck_by", "monitor_kind": "new_to_tracker", "irp": false, "owner", "capacity_mw", "refs": {"links": [...]}, "verifications": [...], "researcher_notes"}`.
 
@@ -67,7 +73,7 @@ qa record (four parts): `{"gem_plant_id", "plant_name", "concern_type", "questio
  "source_log": [{"url": "...", "used_for": ["..."], "outcome": "verified|failed|blocked|dead", "note": "..."}]}
 ```
 
-Fill only the coverage keys your task owns.
+Fill only the coverage keys your task owns. In coverage, an add's `record_id` is exactly `us-<st>:new:` plus the slug of the `plant_name` you wrote (lowercase, every run of other characters turned into one hyphen), so a renamed plant needs its coverage ids renamed too. A watch item is named in coverage by its `plant_name` under `watch_name`; the merge fills its `record_id`. Every add also gets a `dedup` answer (`{"decision": "not_a_duplicate", "evidence": "..."}`) naming the nearby GEM plants and same-county adds checked.
 
 ## Notes style (Baird 2026-10-02, 2026-11-06)
 
