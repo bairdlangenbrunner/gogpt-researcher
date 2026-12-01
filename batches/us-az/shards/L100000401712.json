@@ -1,0 +1,236 @@
+{
+ "meta": {
+  "plant_id": "L100000401712",
+  "plant_name": "Saguaro (AZ) power station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:50:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402440",
+   "unit_name": "GE1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This checks whether the unit is still running.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 118 Saguaro, generator GE1. It shows GE1, nameplate 78.3 MW, status operating, and no planned retirement year.\n- No retirement, mothballing or owner change was found. The April 2026 style notice list was not needed because the monthly table is current."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.pinal.gov/DocumentCenter/View/1836"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pinal.gov/DocumentCenter/View/1836",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The database has Backup Power as no but no source.\n\nBackup Power:\n- Open the Pinal County Title V Technical Support Document for permit V20692.R01 at https://www.pinal.gov/DocumentCenter/View/1836, section 2.2 Process Description. It says 'The source consists of 3 electrical generating units' and names the three simple cycle turbines, with no mention of backup or standby use. Only a separate 755 horsepower diesel emergency generator is described as emergency equipment.\n- The document does not say 'no backup' in words, so this is an inference."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE 7EA",
+     "refs": [
+      "https://www.pinal.gov/DocumentCenter/View/1836"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pinal.gov/DocumentCenter/View/1836",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The model was blank.\n\nModel:\n- Open https://www.pinal.gov/DocumentCenter/View/1836, section 2.2. It lists 'CT3, a GE 7EA simple cycle combustion turbine rated at 80 mW'.\n- The permit names units CT1, CT2 and CT3, not GE1, GT1 and GT2. I matched them by size and turbine type. The EIA table gives 78.3 MW for this unit, close to the permit rating."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power and turbine model filled from the Pinal County permit support document."
+  },
+  {
+   "gem_unit_id": "G100000402441",
+   "unit_name": "GT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This checks whether the unit is still running.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 118 Saguaro, generator GT1. It shows GT1, nameplate 53.1 MW, status operating, and no planned retirement year.\n- No retirement, mothballing or owner change was found. The April 2026 style notice list was not needed because the monthly table is current."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.pinal.gov/DocumentCenter/View/1836"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pinal.gov/DocumentCenter/View/1836",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The database has Backup Power as no but no source.\n\nBackup Power:\n- Open the Pinal County Title V Technical Support Document for permit V20692.R01 at https://www.pinal.gov/DocumentCenter/View/1836, section 2.2 Process Description. It says 'The source consists of 3 electrical generating units' and names the three simple cycle turbines, with no mention of backup or standby use. Only a separate 755 horsepower diesel emergency generator is described as emergency equipment.\n- The document does not say 'no backup' in words, so this is an inference."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Westinghouse W-501AA",
+     "refs": [
+      "https://www.pinal.gov/DocumentCenter/View/1836"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pinal.gov/DocumentCenter/View/1836",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The model was blank.\n\nModel:\n- Open https://www.pinal.gov/DocumentCenter/View/1836, section 2.2. It lists 'two 55 mW Westinghouse W-501AA simple cycle gas turbine generators (CT1 & CT2)'.\n- The permit names units CT1, CT2 and CT3, not GE1, GT1 and GT2. I matched them by size and turbine type. The EIA table gives 53.1 MW for this unit, close to the permit rating."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power and turbine model filled from the Pinal County permit support document."
+  },
+  {
+   "gem_unit_id": "G100000402442",
+   "unit_name": "GT2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This checks whether the unit is still running.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 118 Saguaro, generator GT2. It shows GT2, nameplate 53.1 MW, status operating, and no planned retirement year.\n- No retirement, mothballing or owner change was found. The April 2026 style notice list was not needed because the monthly table is current."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.pinal.gov/DocumentCenter/View/1836"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pinal.gov/DocumentCenter/View/1836",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The database has Backup Power as no but no source.\n\nBackup Power:\n- Open the Pinal County Title V Technical Support Document for permit V20692.R01 at https://www.pinal.gov/DocumentCenter/View/1836, section 2.2 Process Description. It says 'The source consists of 3 electrical generating units' and names the three simple cycle turbines, with no mention of backup or standby use. Only a separate 755 horsepower diesel emergency generator is described as emergency equipment.\n- The document does not say 'no backup' in words, so this is an inference."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Westinghouse W-501AA",
+     "refs": [
+      "https://www.pinal.gov/DocumentCenter/View/1836"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pinal.gov/DocumentCenter/View/1836",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The model was blank.\n\nModel:\n- Open https://www.pinal.gov/DocumentCenter/View/1836, section 2.2. It lists 'two 55 mW Westinghouse W-501AA simple cycle gas turbine generators (CT1 & CT2)'.\n- The permit names units CT1, CT2 and CT3, not GE1, GT1 and GT2. I matched them by size and turbine type. The EIA table gives 53.1 MW for this unit, close to the permit rating."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power and turbine model filled from the Pinal County permit support document."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Arizona Public Service Co",
+   "role": "owner",
+   "lookup_result": "Already the owner in the export. Bare entity_lookup found nothing locally and suggested a --pg check; not a new entity."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 118 rows in the Operating sheet."
+  },
+  {
+   "url": "https://www.pinal.gov/DocumentCenter/View/1836",
+   "used_for": [
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Needed fetch.py impersonation; plain curl returned an HTML bot page."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055265.pdf",
+   "used_for": [
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "469 page scanned PDF, read through OCR."
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The APS queue entries listed in the brief are withdrawn and not matched to Saguaro; not opened."
+  }
+ ]
+}

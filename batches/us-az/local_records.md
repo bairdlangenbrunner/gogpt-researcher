@@ -1,0 +1,4560 @@
+# Arizona local planning and commission records (2026-12-01)
+
+Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-az/work/local/ and are not committed.
+
+## Bodies read
+
+- Pinal County (Pinal County, agendacenter): 83 documents listed since 2024-01-01, 77 read
+- Maricopa County Board of Supervisors and Planning and Zoning Commission (Maricopa County, agendacenter): 121 documents listed since 2024-01-01, 120 read
+- Navajo County (Navajo County, agendacenter): 2 documents listed since 2024-01-01, 2 read (2 by OCR)
+- Cochise County (Cochise County, agendacenter): 38 documents listed since 2024-01-01, 38 read (6 by OCR)
+- Town of Gila Bend (Maricopa County, agendacenter): 120 documents listed since 2024-01-01, 120 read (74 by OCR)
+- City of Mesa (Maricopa County, legistar): 632 documents listed since 2024-01-01, 630 read (14 by OCR)
+- Pima County Board of Supervisors (Pima County, legistar): 251 documents listed since 2024-01-01, 251 read (12 by OCR)
+
+## Records that name a GEM plant
+
+### Agua Fria power station (L100000402258), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-18, packet: November 18, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11182026-3889?packet=true
+  - "Skyline Battery Energy Storage System (BESS) Case #:"
+  - "Development of the site shall be in substantial conformance with the Zoning Exhibit entitled “Z260039 – Skyline Battery Energy Storage System (BESS) – Zoning Exhibit“, consisting of 1 full-size sheet, dated September 21, 2026 except as modified by the following conditions."
+  - "The IUPD overlay is applied to restrict the use of the site for exclusively to solar power generation, battery energy storage systems (BESS) and ancillary uses."
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-10-21, packet: October 21, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_10212026-3866?packet=true
+  - Also mentions: site plan, special use, sup
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Commission Recommendation:"
+  - "Inc., South Meridian Road, Apache Junction, Arizona."
+  - "Solar panels, battery storage containers, or ancillary electric generation structures shall not contribute to lot coverage calculations. 3."
+  - "Minimum Loading & Unloading: 1 loading and unloading space for each 10,000 square feet of industrial floor area. 4. 1 loading and unloading space for each 250,000 square feet of data center floor area. 1 loading and unloading space for every 25,000 square feet of commercial floor area. 5."
+  - "Data Center: 1 space per 10,000 sf. 7."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-10, packet: September 10, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09102026-3844?packet=true
+  - Also mentions: site plan, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Recommendation:"
+  - "This site is in a very remote part of the County with the nearest Sherrif’s office, fire stations, schools, and hospitals in Gila Bend 40 miles to the west or in Casa Grande 30 miles east of the site."
+  - "Shadow Country Police Sniper Range Legal Description 7S-1E-15 Applicant Applicant Phone/Email 6028033778 Sara GilBride Case Address Parcel Primary: 300-34-018G SU250043 67605 S VEKOL VALLEY RD GILA BEND, AZ 85337 GILA BEND, AZ 85337 Generated August 12, 2026 10:12 AM Gross Acres: 40 approx."
+  - "He completed his third formal class in November 2025 at the Gila River Police training facility, instructing 19 students from 11 agencies due to the high regional demand for qualified SWAT snipers."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-02, packet: September 2, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09022026-3836?packet=true
+  - Also mentions: pad, rezon
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "Perimeter Setback to drive-through speaker/menu board: 200' adjacent to any rural or residential zone boundary. 8."
+  - "Warehouse/Data Center Uses: 1 space per 2,500 square feet 3."
+  - "Perimeter Setback to drive-through speaker/menu board: 100' adjacent to any rural or residential zone boundary. 8."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-08-06, minutes: August 6, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_08062026-3815
+  - "Warehouse/Data Center Uses: 1 space per 2,500 square feet 3."
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "He’s not speaking on behalf of the entire neighborhood."
+  - "Perimeter Setback to drive-through speaker/menu board: 100' adjacent to any rural or residential zone boundary. 8."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-08-06, packet: August 6, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_08062026-3815?packet=true
+  - Also mentions: pad, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "Minimum Lot Area 6,000 square feet 6,000 square feet Minimum Lot Width 60 feet 60 feet Maximum Lot Coverage 60% 60% As determined by use, per As determined by use, per Section Section 802 of the MCZO 802 of the MCZO Minimum Parking Warehouse Use: 1 space Warehouse/Data Center Uses: 1 per 1,000 squar"
+  - "Long-term employment will be created by the development of uses with highly skilled employment opportunities, such as warehouses, data centers, and power generation uses."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-23, minutes: July 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_07232026-3806
+  - Leads named: Mariposa, Project Baccara
+  - "Mariposa Energy Park Applicant:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Mariposa Energy Park”, consisting of 20 pages, dated April 28, 2026, except as modified by the following conditions. c."
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "He’s speaking in opposition on behalf of himself and several neighbors within 300 feet of the zoning request."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-23, packet: July 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07232026-3806?packet=true
+  - Leads named: Mariposa
+  - Also mentions: pad, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Mariposa Energy Park Applicant:"
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "The project has met all citizen notification, outreach, and reporting requirements as outlined in the zoning ordinance and citizen participation report. • Policy L1.5 Review development proposals along major streets and adjacent to existing and approved land uses to determine compatibility with thos"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-15, packet: July 15, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07152026-3792?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, sup
+  - "Any speakers will be directed away from occupied neighboring properties and angled towards the ground. i."
+  - "Min. setback of speaker box to rural or residential zoning districts: 50’ 3."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "Public safety is provided by the Maricopa County Sheriff Office District 4 – North Substation, located at 37622."
+  - "The parcel is located in the Sun City area and is surrounded by the Agua Fria River bottom on the south and west and with a drainage conveyance leading into the Agua Fria River on the east."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-11, packet: June 11, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06112026-3770?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "The parcel is located on the top of a raised ‘bluff’ that is the river terrace along the east side of the Agua Fria river."
+  - "To the west and south, the Site abuts Arizona State Land Department (ASLD) land that is undeveloped and constrained by the Agua Fria River and multiple 500 kV transmission lines."
+  - "Location Current Use Current Zoning Onsite Residence and Auto Repair RU-43 North Residence and ATV/Jet Ski Repair RU-43 East 107th Ave and Residential Subdivision R1-8 South Vacant, Arizona State Land (Peoria) PAD West Vacant, Agua Fria River, Transmission Lines RU-43 LOCATION AND ACCESSIBILITY The "
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-10, packet: June 10, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06102026-3753?packet=true
+  - Also mentions: rezon, site plan, special use
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Case #:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-20, packet: May 20, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05202026-3738?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The site is within Litchfield Park Elementary School District #79 and Agua Fria Union High School District #16."
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, packet: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05072026-3734?packet=true
+  - Also mentions: pad, rezon, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Saguaro Blossom Pet Spa Expansion Applicant:"
+  - "A concurrent application for a zone change from Rural-43 to IND-3 IUPD has been submitted without a precise plan of development to allow future development of the subject site for warehousing, manufacturing, energy production, and a data center. 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-23, packet: April 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04232026-3722?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+- Navajo County, 2026-04-28, agenda: Navajo County Sheriffs Local Board for the Arizona Public Safety Retirement System agenda for April 28th 2026 agenda, https://www.navajocountyaz.gov/AgendaCenter/ViewFile/Agenda/_04282026-1217
+  - "TX2Mo97D Phone +1 623-232-2568,,831634867# United States, Agua Fria Phone conference ID: 831 634 867# Pursuant to A.R.S. 38-431.02, notice is hereby given to the members of the Arizona Public Safety Retirement System Navajo County Sheriff’s Board and to the general public that the Retirement Board w"
+
+### Apache Generating Station (L100000103787), cochise County
+
+- Pinal County, 2025-01-09, agenda: AMENDED: Pinal County Workforce Development Board Executive Team Meeting agenda, https://www.pinal.gov/AgendaCenter/ViewFile/Agenda/_01092025-328
+  - "Overfield Rd., Coolidge, AZ 85128 (520) 494-5296 andrew.clegg@centralaz.edu Housing and Urban Development Employment and X Rolanda Cephas Training Programs Executive Director Pinal County Housing Department 970 Eleven Mile Corner Road Casa Grande, AZ 85194 (520) 866-7200 rolanda.cephas@pinal.gov Fre"
+  - "Coolidge, AZ 8518 B. 11518 E."
+  - "Apache Trail #110, Apache Junction, AZ 85120 C. 401 N."
+  - "Coolidge, AZ 85128 C."
+  - "Apache Junction, AZ 85119 E."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-05, packet: November 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11052026-3886?packet=true
+  - Leads named: Desert Sun
+  - Also mentions: air quality, annex, rezon, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Desert Sun Power Plant Applicant:"
+  - "Generally located at the NEC of Powerline Rd. and Painted Rock Dam Rd. in the Gila Bend area Recommendation:"
+  - "Painted Rock Energy Center Applicant:"
+  - "Generally located at the northwest corner of the Painted Rock Dam Rd. and Powerline Rd. in the Gila Bend area Recommendation:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-10-21, packet: October 21, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_10212026-3866?packet=true
+  - Also mentions: site plan, special use, sup
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Commission Recommendation:"
+  - "Inc., South Meridian Road, Apache Junction, Arizona."
+  - "Solar panels, battery storage containers, or ancillary electric generation structures shall not contribute to lot coverage calculations. 3."
+  - "Minimum Loading & Unloading: 1 loading and unloading space for each 10,000 square feet of industrial floor area. 4. 1 loading and unloading space for each 250,000 square feet of data center floor area. 1 loading and unloading space for every 25,000 square feet of commercial floor area. 5."
+  - "Data Center: 1 space per 10,000 sf. 7."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-10, minutes: September 10, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_09102026-3844
+  - Also mentions: special use
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Special Use Permit - SU260019 District 4 Project name:"
+  - "Inc., South Meridian Road, Apache Junction, Arizona."
+  - "Utility Treatment and Generating Plants IV."
+  - "Data Centers with or without compensatory power generation d."
+  - "He believes all music must go through speakers, which by definition is an amplification."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-10, packet: September 10, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09102026-3844?packet=true
+  - Also mentions: site plan, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Recommendation:"
+  - "This site is in a very remote part of the County with the nearest Sherrif’s office, fire stations, schools, and hospitals in Gila Bend 40 miles to the west or in Casa Grande 30 miles east of the site."
+  - "Shadow Country Police Sniper Range Legal Description 7S-1E-15 Applicant Applicant Phone/Email 6028033778 Sara GilBride Case Address Parcel Primary: 300-34-018G SU250043 67605 S VEKOL VALLEY RD GILA BEND, AZ 85337 GILA BEND, AZ 85337 Generated August 12, 2026 10:12 AM Gross Acres: 40 approx."
+  - "He completed his third formal class in November 2025 at the Gila River Police training facility, instructing 19 students from 11 agencies due to the high regional demand for qualified SWAT snipers."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-10, packet: June 10, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06102026-3753?packet=true
+  - Also mentions: rezon, site plan, special use
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Case #:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-20, packet: May 20, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05202026-3738?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The site is within Litchfield Park Elementary School District #79 and Agua Fria Union High School District #16."
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, packet: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05072026-3734?packet=true
+  - Also mentions: pad, rezon, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Saguaro Blossom Pet Spa Expansion Applicant:"
+  - "A concurrent application for a zone change from Rural-43 to IND-3 IUPD has been submitted without a precise plan of development to allow future development of the subject site for warehousing, manufacturing, energy production, and a data center. 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-23, packet: April 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04232026-3722?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-03-25, packet: March 25, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_03252026-3689?packet=true
+  - "Further, noncompliance of the conditions of approval may be grounds for the Commission to take action in accordance with Article XXVIII, Section 2806 (Conditional Zoning) the Maricopa County Zoning Ordinance. q) Signs shall be added on-site at Jones and Crismon stating that R.V.s must use Apache Tra"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-03-05, packet: March 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_03052026-3665?packet=true
+  - Also mentions: air quality, pad, planned area development, rezon, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Further, noncompliance of the conditions of approval may be grounds for the Commission to take action in accordance with Article XXVIII, Section 2806 (Conditional Zoning) the Maricopa County Zoning Ordinance. q) Signs shall be added on-site at Jones and Crismon stating that R.V.s must use Apache Tra"
+  - "This will allow for a data center use on a 690 acre portion of four parcels of the overall 9,048 acre Harquahala Sun III-IV site."
+  - "The proposed amendment would expand allowed uses to include gas generating facilities and ancillary uses including accessory electrical substation, other power equipment, distribution facilities, water storage and treatment, and all uses permitted in the IND-2 zoning district (where wastewater dispo"
+  - "To accommodate these additional uses, the applicant requests an increase in maximum height from 60’ to 90’, not including gas generating facility stack height up to 199’."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-02-25, packet: February 25, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_02252026-3642?packet=true
+  - Also mentions: rezon, site plan
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the east Mesa / Apache Junction area Commission February 25, 2026 Board of Supervisors’ Hearing – P&Z Agenda Page 2 of 6 Recommendation:"
+  - "Apache Trail is maintained by ADOT."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the east Mesa / Apache Junction area Site Size:"
+  - "The CUPD overlay is being requested in order to waive the required 25’ x 25’ sight visibility triangles (SVTs) where the driveway intersects Apache Trail due to the narrowness of the site, it is not feasible to provide SVTs without impacting the proposed development layout."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Site Size:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-01-22, minutes: January 22, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & Go To Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_01222026-3558
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Recommendation:"
+  - "Apache Trail is maintained by ADOT."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-01-22, packet: January 22, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & Go To Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_01222026-3558?packet=true
+  - Also mentions: rezon, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Recommendation:"
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Site Size:"
+  - "The site is located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction and east Mesa area."
+  - "The site currently has split zoning with R1-8 towards the rear of the lot and C-3 along the Apache Trail frontage."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-01-08, minutes: January 8, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_01082026-3545
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Continuance:"
+  - "Permitted uses - All uses permitted in the IND-2 Zoning District including Data Centers and accessory uses, electric substations and battery storage, and Power generation facilities for on-site utilization or sale to a utility or other off-site users."
+  - "Caroline Campos said she is speaking on behalf of Brook Hollow Apartments and Donald Berg, the owner of the property."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-01-08, packet: January 8, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_01082026-3545?packet=true
+  - Also mentions: rezon, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Continuance:"
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Site Size: 4.30 acres Support/Opposition:"
+  - "This will permit development of solar power generation, battery energy storage systems (BESS) and other industrial uses. 2."
+  - "Surrounding land uses are agricultural and except for a large gas- powered APS power generating station located adjacent to the immediate southwest. 3."
+- Cochise County, 2026-03-26, minutes: JPA Special meeting to approve SEACOM budget minutes, https://www.cochise.az.gov/AgendaCenter/ViewFile/Minutes/_03262026-329
+  - "Coronado seconded the motion."
+  - "Delivery No, | Customer No, 1 3203922145 9112870753 o 上 1036395743 一 一 — 20202 0” ~ 1 Biking Address Shipping Address FRY FIRE DISTRICT FRY FIRE DISTRICT ATTN Accounts Payable 48175 APACHE AVE i 46175 APACHE aye SIERRA, VISTA 05650 06003 SIERRA VISTA AZ 85850 SIERRA VISTA AZ 45650 | Gniled Stales Un"
+  - "Accounts Payable 13108 Cailections Center Daye USD 24,365. 65 3817 S APACHE AVE Chicago, tL 60693 Tax Include 1,400.85 SIERRA VISTA AZ 85650 United States Payment Due Date Dec 24, 2025 Unied States Provide your femittance details to:"
+  - "FAS) 4817S Apache Ave Purchase Order Motorola Solutions, Inc."
+- Town of Gila Bend, 2026-07-14, agenda: Agenda for the July 14, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07142026-587
+  - "고 0 GILA BEND NOTICE OF PUBLIC MEETING FUDEDOSTAPEDVRADTEDSEROGNGOCTPOUDEDRGG CREE OOUSOD DOD ETEUOGERS CO PSUTPERGDCDOCUOR EMD NSOLUOTOOG IGE ISC OP OOPCPPOUDER OEP LQGTO RNS GILA BEND TOWN COUNCIL Tuesday July 14, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue "
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. ' I."
+  - "The Mayor and Council may discuss and possibly take action to adopt Ordinance 26-04, an Ordinance of the Town Council of the Town of Gila Bend, Arizona adopting the Fiscal Year 2026-2027 Property Tax Levy of $511,313 for the purpose of providing a General Fund for the Town of Gila Bend for Fiscal Ye"
+  - "Professional Services agreement between the Town of Gila Bend and Harrington Planning and Design, Multiuse Path Project:"
+- Town of Gila Bend, 2026-06-09, agenda: Action minutes from the June 9, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_06092026-583
+  - "naa GILA BEND NOTICE OF PUBLIC MEETING TITITIDI OO COU OC GILA BEND TOWN COUNCIL Tuesday June 9, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes 1."
+  - "Town Staff will provide an overview of the draft updated Town of Gila Bend zoning ordinance, including key revisions and proposed changes."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided Mayor, and Town Council, an overview draft of updated Town of Gila Bend zoning ordinances, including key revisions and proposed changes."
+  - "The Mayor and Town Council may discuss and provide feedback on the draft Solar Field Overlay Zone text amendment language included in the current draft of the Town of Gila Bend Zoning Ordinance update."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided information on the Solar Field Overlay Zone Amendment."
+- Town of Gila Bend, 2026-06-09, agenda: Amended Draft Minutes, from June 9, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_06092026-585
+  - "GILA BEND NOTICE OF PUBLIC MEETING OUDED ODODE RDN RD ODOT OOORCH TOO ROOROOD TOLD ORRDODDODUOOCOD DOD OCDE OOO RODUDOOROORDOR UOC SORD DOR DOO DEORE ROR CH OTTORUNOD ION EOGRD GILA BEND TOWN COUNCIL Tuesday June 9, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue "
+  - "Town Staff will provide an overview of the draft updated Town of Gila Bend zoning ordinance, including key revisions and proposed changes."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided Mayor, and Town Council, an overview draft of updated Town of Gila Bend zoning ordinances, including key revisions and proposed changes."
+  - "The Mayor and Town Council may discuss and provide feedback on the draft Solar Field Overlay Zone text amendment language included in the current draft of the Town of Gila Bend Zoning Ordinance update."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided information on the Solar Field Overlay Zone Amendment."
+- Town of Gila Bend, 2026-06-09, minutes: Agenda for the Tuesday, June 9, 2026, Council Meeting minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_06092026-582
+  - "GILA BEND NOTICE OF PUBLIC MEETING OUDED ODODE RDN RD ODOT OOORCH TOO ROOROOD TOLD ORRDODDODUOOCOD DOD OCDE OOO RODUDOOROORDOR UOC SORD DOR DOO DEORE ROR CH OTTORUNOD ION EOGRD GILA BEND TOWN COUNCIL Tuesday June 9, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue "
+  - "Town Staff will provide an overview of the draft updated Town of Gila Bend zoning ordinance, including key revisions and proposed changes."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided Mayor, and Town Council, an overview draft of updated Town of Gila Bend zoning ordinances, including key revisions and proposed changes."
+  - "The Mayor and Town Council may discuss and provide feedback on the draft Solar Field Overlay Zone text amendment language included in the current draft of the Town of Gila Bend Zoning Ordinance update."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided information on the Solar Field Overlay Zone Amendment."
+- Town of Gila Bend, 2025-07-17, agenda: Agenda for the Thursday, July 17, 2025 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07172025-516
+  - "Town Mana�er Approval Town Website: www,gilabendaz.org Initial (V Date 1-1 � X Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 303 E Pima Reasonable Accommodations For Persons With Disabilities And "
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, November 21, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 MINUTES I."
+  - "Town of Gila Bend 2040 General Plan Update:"
+  - "The Commission may discuss and possibly take action to recommend approval/disapproval to Town Council of the Gila Bend 2040 General Plan Update."
+- Town of Gila Bend, 2024-12-10, agenda: Agenda for the December 10th, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_12102024-481
+  - Also mentions: air quality, annex, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday December 10, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Council meeting on Tuesday December 10, 2024, beginn"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Discussion and possible action NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday November 26, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES I."
+  - "The Mayor and Council may discuss and possibly take action to approve Resolution 24-11, a Resolution of the Town Council of the Town of Gila Bend, Arizona, authorizing the submission of an application for Maricopa County Community Development Block Grant funds for a Waterline Replacement Project in "
+- Town of Gila Bend, 2024-11-21, agenda: Agenda for the November 21st, 2024 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11212024-474
+  - Also mentions: air quality, annex, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, September 12, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Gila Bend 7 (Newtown) Subdivision Preliminary Plat PRLM-24-001:"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) preliminary plat (PRLM-24-001) for a total of 19 lots for a single family residential development located south of H"
+  - "The Gila Bend 7 Project is for a proposed subdivision of 19-lot single family detached homes."
+- Town of Gila Bend, 2024-09-12, agenda: Agenda for the September 12th, 2024 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09122024-457
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, July 18, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Lucero also spoke about Yellow Bell Solar wanting to be good community members and have committed to donating $5,000 to the Gila Bend Fire Fighter’s Charity and a $5,000 donation to Cody’s GoFundMe."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Community & Economic Development Department TO:"
+  - "Gila Bend 7/Newtown Preliminary Plat #:"
+- City of Mesa, 2026-06-08, agenda: City Council agenda 2026-06-08, https://legistar1.granicus.com/Mesa/meetings/2026/6/4483_A_City_Council_26-06-08_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(District 3) *3-f 26-0562 Oro Brewing Company A bar is requesting a new Series 7 Beer and Wine Bar License for Oro Brewing Company LLC, 210 West Main Street - David Lawrence Valencia, agent."
+  - "(Citywide) Resolution No. 12545 *5-d 26-0551 Approval of a Fiber Access Agreement with the City of Apache Junction for Information Technology and Related Services."
+  - "(Maximum of three speakers for three minutes per speaker.) 7 Adjournment.¹ City of Mesa Page 7 Printed on 6/4/2026 City Council Meeting Agenda - Final June 8, 2026 ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item lis"
+- City of Mesa, 2026-06-01, agenda: City Council agenda 2026-06-01, https://legistar1.granicus.com/Mesa/meetings/2026/6/4487_A_City_Council_26-06-01_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Citywide) Resolution No. 12525 *6-c 26-0508 Approving and authorizing the City Manager to enter into an Intergovernmental Agreement with City of Apache Junction for cooperative law enforcement training."
+  - "(Maximum of three speakers for three minutes per speaker.) 10 Adjournment.¹ City of Mesa Page 7 Printed on 5/28/2026 City Council Meeting Agenda - Final June 1, 2026 ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item l"
+- City of Mesa, 2026-03-11, packet: Landscpae Plan, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77829/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - "N:\04327\CADD\Preliminary\LS-PRE-LSCAPE.dwg SRP SUBSTATION (NOT-A-PART) 3 -26 1-2 Print Date:"
+  - "ALL PLANTS SHALL BE PER APPROVED SCREENED APACHE AMBROSIA DELTOIDEA TRIANGLELEAF BURSAGE 5 GAL."
+  - "FOUQUIERIA SPLENDENS OCOTILLO 6`-8` HT. - 6 CANES 6 CANES HESPERALOE PARVIFLORA 'PERPA' BRAKELIGHTS® RED YUCCA 5 GAL."
+  - "YUCCA RUPICOLA TWISTLEAF YUCCA 5 GAL."
+  - "(3) 36" BOX INERT MATERIALS 6 SYMBOL DESCRIPTION QTY 1" SCREENED APACHE THIS PLAN IS BEING SUBMITTED IN SUPPORT OF CITY OF MESA LANS BROWN ROCK 501,924 AT 2" MIN."
+- City of Mesa, 2026-01-12, agenda: City Council agenda 2026-01-12, https://legistar1.granicus.com/Mesa/meetings/2026/1/4470_A_City_Council_26-01-12_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "City of Mesa: 65.72%, Town of Gilbert: 16.58%, City of Apache Junction: 9.22%, Town of Queen Creek: 5.67%, Fort McDowell Yavapai Nation: 1.34%, Superstition Fire & Medical District: 0.96%, Fountain Hills: 0.33%, Rio Verde Fire District: 0.18%. *4-f 26-0064 Thirteen-Month Use of a Cooperative Term Co"
+  - "Approval with conditions (Vote: 6-0) 8 Discuss, receive public comment, and take action on the following ordinances: *8-a 25-1040 Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems."
+- City of Mesa, 2026-01-12, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-08, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-01, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-01, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23144/Attachments/76811/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-10-22, packet: Exhibit 4 - Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23023/Attachments/76255/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to pertaining to Battery Energy Storage Systems. The amendments include, but are not limi
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-04-07, agenda: City Council agenda 2025-04-07, https://legistar1.granicus.com/Mesa/meetings/2025/4/4301_A_City_Council_25-04-07_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2024-05-20, agenda: City Council agenda 2024-05-20, https://legistar1.granicus.com/Mesa/meetings/2024/5/3968_A_City_Council_24-05-20_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Citywide) Resolution No. 12192 *5-b 24-0455 Approving and authorizing the City Manager to enter into an Intergovernmental Agreement with Apache Junction, Chandler, Gilbert, Paradise Valley, Scottsdale, Tempe, and Queen Creek to form the East Valley Critical Incident Response Team (EVCIRT)."
+- City of Mesa, 2024-01-22, agenda: City Council agenda 2024-01-22, https://legistar1.granicus.com/Mesa/meetings/2024/1/3952_A_City_Council_24-01-22_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "Costs are shared between members of the TRWC (City of Mesa 65.37%, Town of Gilbert 16.52%, City of Apache Junction 10.45%, Fort McDowell Yavapai Nation 1.71%, Superstition Fire & Medical District 0.82%, Town of Queen Creek 5.09%, and Rio Verde Fire District 0.04%)."
+- Pima County Board of Supervisors, 2026-02-03, agenda: Board of Supervisors agenda 2026-02-03, https://legistar.granicus.com/pima/meetings/2026/2/1795_A_Board_of_Supervisors_26-02-03_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-02-03, minutes: Board of Supervisors minutes 2026-02-03, https://legistar.granicus.com/pima/meetings/2026/2/1795_M_Board_of_Supervisors_26-02-03_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hearing - Rezoning Ordinance ORDINANCE NO. 2026 - 1, Co9-70-11, Investmentor - Valencia Road Rezoning, located on the southeast corner of S."
+  - "I-19 Frontage Road, Green Valley, February 7, 2026. · Christopher White, Apache Leap Media, Ajo Plaza Recreation Hall, 38 W."
+- Pima County Board of Supervisors, 2025-12-16, agenda: Board of Supervisors agenda 2025-12-16, https://legistar.granicus.com/pima/meetings/2025/12/1766_A_Board_of_Supervisors_25-12-16_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-12-16, minutes: Board of Supervisors minutes 2025-12-16, https://legistar.granicus.com/pima/meetings/2025/12/1766_M_Board_of_Supervisors_25-12-16_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Pursuant to A.R.S. §11-251(9), this item requires the unanimous consent of the Board.) Surplus Property Staff requests approval to sell surplus property consisting of 400.82 acres of vacant land to the National Park Service, located north of Gates Pass Road and east of Kinney Road within and adjacen"
+  - "Binding Memorandum of Agreement Houghton Data Center Project Discussion/Direction/Action:"
+  - "Consideration of Binding Memorandum of Agreement with Humphrey’s Peak Properties, L.L.C., a single purpose entity of Beale Infrastructure, outlining Community Benefit Commitments by Beale Infrastructure in connection with development of the Data Center Project known as Project Blue."
+- Pima County Board of Supervisors, 2025-09-16, agenda: Board of Supervisors agenda 2025-09-16, https://legistar.granicus.com/pima/meetings/2025/9/1760_A_Board_of_Supervisors_25-09-16_Online_Agenda.pdf
+  - Leads named: Sunridge
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-09-16, minutes: Board of Supervisors minutes 2025-09-16, https://legistar.granicus.com/pima/meetings/2025/9/1760_M_Board_of_Supervisors_25-09-16_Meeting_Summary.pdf
+  - Leads named: Sunridge
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Apache County, Amendment No. 1, to provide for an intergovernmental agreement for medical examiner services, extend contract term to 6/30/29 and amend contractual language, contract amount $200,000.00 revenue decrease (CTN-FSC-24-182) Motion by Chair Scott, seconded by Supervisor Christy, approved 5"
+  - "Sunridge, a portion of Lot 103 of Canada Heights, Tax Parcel No. 225-06-0850, contract amount $381,000.00 revenue (CT2500000054) Motion by Chair Scott, seconded by Supervisor Christy, approved 5-0."
+- Pima County Board of Supervisors, 2024-06-04, agenda: Board of Supervisors agenda 2024-06-04, https://legistar.granicus.com/pima/meetings/2024/6/1700_A_Board_of_Supervisors_24-06-04_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-06-04, minutes: Board of Supervisors minutes 2024-06-04, https://legistar.granicus.com/pima/meetings/2024/6/1700_M_Board_of_Supervisors_24-06-04_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Exemption of the Valencia Road:"
+  - "Mission Road to Camino de la Tierra Project Staff recommends exemption of the Valencia Road:"
+  - "Apache County, to provide an intergovernmental agreement for medical examiner services, contract amount $150,000.00 revenue (CTN-FSC-24-182) Motion by Chair Grijalva, seconded by Supervisor Heinz, approved 4-0, Supervisor Scott absent."
+
+### Arlington Valley energy facility (L100000401721), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-10, packet: June 10, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06102026-3753?packet=true
+  - Also mentions: rezon, site plan, special use
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Case #:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, minutes: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_05072026-3734
+  - Also mentions: site plan
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, packet: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05072026-3734?packet=true
+  - Also mentions: pad, rezon, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Saguaro Blossom Pet Spa Expansion Applicant:"
+  - "A concurrent application for a zone change from Rural-43 to IND-3 IUPD has been submitted without a precise plan of development to allow future development of the subject site for warehousing, manufacturing, energy production, and a data center. 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-02-25, packet: February 25, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_02252026-3642?packet=true
+  - Also mentions: rezon, site plan
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the east Mesa / Apache Junction area Commission February 25, 2026 Board of Supervisors’ Hearing – P&Z Agenda Page 2 of 6 Recommendation:"
+  - "Apache Trail is maintained by ADOT."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the east Mesa / Apache Junction area Site Size:"
+  - "The CUPD overlay is being requested in order to waive the required 25’ x 25’ sight visibility triangles (SVTs) where the driveway intersects Apache Trail due to the narrowness of the site, it is not feasible to provide SVTs without impacting the proposed development layout."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Site Size:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-01-22, packet: January 22, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & Go To Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_01222026-3558?packet=true
+  - Also mentions: rezon, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Recommendation:"
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Site Size:"
+  - "The site is located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction and east Mesa area."
+  - "The site currently has split zoning with R1-8 towards the rear of the lot and C-3 along the Apache Trail frontage."
+
+### Black Mountain generating station (L100000402344), mohave County
+
+- Pima County Board of Supervisors, 2026-09-08, packet: DSD_P26SA00010_Part1, https://webapi.legistar.com/v1/pima/Matters/21811/Attachments/44206/File
+  - Agenda item: Hearing - Special Action - 138KV Power Substation Permit P26SA00010, STATE OF ARIZONA/TUCSON ELECTRIC POWER COMPANY - W. AJO HIGHWAY 138KV POWER SUBSTATION PERMIT State of Arizona, represented by Rene
+  - "KE 14-124573-00-100 • Screening and Bufferyard Design Manual (2023) • Transmission Structure s BOR Aquaduct · -- · (Approx. ) - - Equipment [_:-~ 15 Acre Lease Site i:'~ Secu rity Wall - Secu rity Road D Subject Parcel D Parcels BOR 4.19A.c P.7....::l Permanent Easement ~ --, WAPA Substation -=-~~='"
+  - "AJO HIGHWAY 138KV POWER SUBSTATION PERMIT Tax Code(s): 212-48-0700 0 500 1,000 2,000 Feet I I I I I I PIMA COUNTY DEVELOPMENT SERVICES DEPARTMENT PLANNING DIVISION Notes: 138KV POWER SUBSTATION PERMIT N n PIMA COUNTY -Dl:VELOPMENT -- I W +E SERVICES I Map Scale: 1:14,000 I Map Date: 7/14/2026 - ds s"
+  - "AJO HIGHWAY c::::I Zoning Boundary 138KV POWER SUBSTATION PERMIT Buffer Overlay Zone (BZ) ::t ;: :, Transfer of Development Rights Tax Code(s): 212-48-0700 C- 600' Notification Area ;::"
+  - "Cl) w z CR-4 W rErrrrr W CALICO HEART·WY ,..:..-~_....._ . 0 500 1,000 2,000 Feet I I I I I I I I I PIMA COUNTY DEVELOPMENT SERVICES DEPARTMENT PLANNING DIVISION • Notes: 138KV POWER SUBSTATION PERMIT N PIMA COUNTY COMPREHENSIVE PLAN CO7-13-10 PIMA COUNTY I Board of Supervisors Hearing:"
+  - "(+ÿ,*-ÿ ÿ Tucson Estates PSP Location c::J Subject Parcel r- __ .J~ 15 Acre Lease Site' 0 500 1,000 ~- - , Substation Footprint ÿ 5 41245ÿÿ 23456789ÿ;9<=>3?=ÿ@2AÿBCD22E2FGHIFEGJHJ;GJHK;G;E2FLBDMBBHL ÿ 012345ÿ7892 2ÿ49ÿÿ012345ÿ7393ÿÿÿ1345ÿ ÿ !ÿ"#$%ÿ&''('')*+'ÿ,-*.(/ÿ0-1ÿ ÿ Tucson Estate"
+- Pima County Board of Supervisors, 2026-09-08, packet: DSD_P26SA00010_Slides_9-8-26, https://webapi.legistar.com/v1/pima/Matters/21811/Attachments/44274/File
+  - Agenda item: Hearing - Special Action - 138KV Power Substation Permit P26SA00010, STATE OF ARIZONA/TUCSON ELECTRIC POWER COMPANY - W. AJO HIGHWAY 138KV POWER SUBSTATION PERMIT State of Arizona, represented by Rene
+  - "Looking north at Tucson Mtns Locations of the 46 kV substations The Existing 46 kV System is at Capacity Bopp-Donald and Bilby 46 kV substations and connecting feeder lines will be replaced with - 0l :aemi- a 138 kV transmission line and .= ~--·-·--'· .-.."
+  - "Bilby substation substation system to meet existing and future electric demands."
+  - "Wlma0l ~ Slide 2 Tucson Electric Power Tucson Electric Power PSP APN: 212-48-0070 Qstcudy Ar't!a Cou nty Preserves Southwest Tu,cs,on 8 Circuiit Tie-in 1::,,,_ M[clv~le Substation ,1 A Planned Tu~on Estates Subst~tion R,e liability Project Surface Man.1gemt'nt ~ C ·0 Bu reau, of Reclamation I Tucson"
+  - "New transmission facilities will C •ti:! ·e u (a u,, replace older, lower-voltage equipment CJ Cl), that cannot keep pace with customers’ - W Valencia Rd growing energy needs."
+  - "Commercial • - • BOR Aquaduct (Approx.) Zoning Adjacent residential Land Use WAPA Substation Heavy Industrial r:::_: 15 Acre Lease Site CR-3 C"'_I Substation Footprint GR-1 C Subject Parcel Retail ~ = 1S Acre Lease Site Manufactured Home Land WAPA Site SH -- Single Family Residential 0 150 300 600 \"
+
+### Coolidge generation station (L100000401832), pinal County
+
+- Pinal County, 2025-09-04, agenda: Pinal County Workforce Development Board Executive Team Meeting agenda, https://www.pinal.gov/AgendaCenter/ViewFile/Agenda/_09042025-384
+  - "Rapid Response In a strategic response to the recent layoffs resulting from Nikola Corporation’s facility closures in Coolidge and Phoenix, ARIZONA@WORK Pinal County partnered with ARIZONA@WORK City of Phoenix, ARIZONA@WORK Maricopa County, and the ARIZONA@WORK Tribal Workforce Area to host four com"
+  - "The April 2025 closures led to significant job losses—approximately 501 employees in Phoenix and 315 in Coolidge."
+- Pinal County, 2025-01-09, agenda: AMENDED: Pinal County Workforce Development Board Executive Team Meeting agenda, https://www.pinal.gov/AgendaCenter/ViewFile/Agenda/_01092025-328
+  - "Overfield Rd., Coolidge, AZ 85128 (520) 494-5296 andrew.clegg@centralaz.edu Housing and Urban Development Employment and X Rolanda Cephas Training Programs Executive Director Pinal County Housing Department 970 Eleven Mile Corner Road Casa Grande, AZ 85194 (520) 866-7200 rolanda.cephas@pinal.gov Fre"
+  - "Coolidge, AZ 8518 B. 11518 E."
+  - "Apache Trail #110, Apache Junction, AZ 85120 C. 401 N."
+  - "Coolidge, AZ 85128 C."
+  - "Apache Junction, AZ 85119 E."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-05, packet: November 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11052026-3886?packet=true
+  - Leads named: Desert Sun
+  - Also mentions: air quality, annex, rezon, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Desert Sun Power Plant Applicant:"
+  - "Generally located at the NEC of Powerline Rd. and Painted Rock Dam Rd. in the Gila Bend area Recommendation:"
+  - "Painted Rock Energy Center Applicant:"
+  - "Generally located at the northwest corner of the Painted Rock Dam Rd. and Powerline Rd. in the Gila Bend area Recommendation:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-15, packet: July 15, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07152026-3792?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, sup
+  - "Any speakers will be directed away from occupied neighboring properties and angled towards the ground. i."
+  - "Min. setback of speaker box to rural or residential zoning districts: 50’ 3."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "Public safety is provided by the Maricopa County Sheriff Office District 4 – North Substation, located at 37622."
+  - "The parcel is located in the Sun City area and is surrounded by the Agua Fria River bottom on the south and west and with a drainage conveyance leading into the Agua Fria River on the east."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-11, packet: June 11, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06112026-3770?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "The parcel is located on the top of a raised ‘bluff’ that is the river terrace along the east side of the Agua Fria river."
+  - "To the west and south, the Site abuts Arizona State Land Department (ASLD) land that is undeveloped and constrained by the Agua Fria River and multiple 500 kV transmission lines."
+  - "Location Current Use Current Zoning Onsite Residence and Auto Repair RU-43 North Residence and ATV/Jet Ski Repair RU-43 East 107th Ave and Residential Subdivision R1-8 South Vacant, Arizona State Land (Peoria) PAD West Vacant, Agua Fria River, Transmission Lines RU-43 LOCATION AND ACCESSIBILITY The "
+- Town of Gila Bend, 2024-11-21, agenda: Agenda for the November 21st, 2024 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11212024-474
+  - Also mentions: air quality, annex, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, September 12, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Gila Bend 7 (Newtown) Subdivision Preliminary Plat PRLM-24-001:"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) preliminary plat (PRLM-24-001) for a total of 19 lots for a single family residential development located south of H"
+  - "The Gila Bend 7 Project is for a proposed subdivision of 19-lot single family detached homes."
+- Town of Gila Bend, 2024-09-12, agenda: Action Minutes for the September 12, 2024 Planning and Zoning Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09122024-459
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, September 12, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Action Minutes I."
+  - "Gila Bend 7 (Newtown) Subdivision Preliminary Plat PRLM-24-001 :"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) preliminary plat (PRLM-24-001) for a total of 19 lots for a single family residential development located south of H"
+  - "The Gila Bend 7 Project is for a proposed subdivision of 19-lot single family detached homes."
+- Town of Gila Bend, 2024-09-12, agenda: Agenda for the September 12th, 2024 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09122024-457
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, July 18, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Lucero also spoke about Yellow Bell Solar wanting to be good community members and have committed to donating $5,000 to the Gila Bend Fire Fighter’s Charity and a $5,000 donation to Cody’s GoFundMe."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Community & Economic Development Department TO:"
+  - "Gila Bend 7/Newtown Preliminary Plat #:"
+- Town of Gila Bend, 2024-09-12, minutes: Agenda for the September 12th, 2024 Planning and Zoning Commission meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_09122024-457
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, September 12, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Gila Bend 7 (Newtown) Subdivision Preliminary Plat PRLM-24-001 :"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) preliminary plat (PRLM-24-001) for a total of 19 lots for a single family residential development located south of H"
+  - "The Gila Bend 7 Project is for a proposed subdivision of 19-lot single family detached homes."
+- City of Mesa, 2026-01-12, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-08, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-01, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-01, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23144/Attachments/76811/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- Pima County Board of Supervisors, 2025-08-18, packet: BOS_ZoningforDataCenters_Dist3Submittal, https://webapi.legistar.com/v1/pima/Matters/20113/Attachments/40887/File
+  - Agenda item: Zoning for Data Centers Discussion/Direction/Action: Directing Development Services Department staff to initiate a zoning code text amendment requiring additional review and public processes on CI-2 z
+  - Also mentions: air quality, conditional use
+  - "Zoning for Data Centers Dear Melissa, Please add the following item to the Addendum Agenda for the August 18th, 2025 Board of Supervisors meeting:"
+  - "Directing Development Services Department staff to initiate a zoning code text amendment requiring additional review and public processes on CI-2 zoned parcels for data centers and other large-scale users of water and electricity."
+  - "Zoning Updates for Data Centers and Large Utility Users As data centers continue to expand in Arizona and across the country, a growing number of jurisdictions are establishing regulations that ensure public participation and transparency, as well as protections for water use, energy consumption, ai"
+  - "Arizona cities and towns including Marana, Phoenix, Chandler, Mesa, Tempe, Coolidge, Avondale, Glendale, and most recently, Tucson, are enacting new regulations that address where it makes sense for data centers to locate, how they are built, and their impact on neighborhoods, water, energy demand, "
+  - "After talking with officials from some of the communities listed above, along with environmental organizations, Pima County Development Services Department, the County Attorney’s Office, and others, we are proposing that Pima County begin the zoning code text amendment process to enact similar regul"
+
+### Coronado Generating Station (L100000103789), apache County
+
+- Cochise County, 2026-06-11, minutes: SEACOM JPA Board meeting minutes, https://www.cochise.az.gov/AgendaCenter/ViewFile/Minutes/_06112026-334
+  - "Mark Dannels, Sheriff, Cochise County Sheriff's Office (CCSO) Chuck Potucek, City Manager, City of Sierra Vista Mark Savage, Chief, Fry Fire District (FFD) Ashley Coronado, City Clerk and Interim City Manager, City of Bisbee Chrissa Presti, City Clerk, City of Tombstone Suzanne Harvey, Town Manager,"
+  - "Coronado moved to approve the minutes of the JPA Board meeting of May 28", 2026;"
+- Cochise County, 2026-05-28, minutes: JPA Special Meeting/Executive Session minutes, https://www.cochise.az.gov/AgendaCenter/ViewFile/Minutes/_05282026-333
+  - "Mark Dannels, Sheriff, Cochise County Sheriffs Office (CCSO) Chuck Potucek, City Manager, City of Sierra Vista Mark Savage, Chief, Fry Fire District (FFD) Ashley Coronado, City Clerk and Interim City Manager, City of Bisbee Charissa Presti, City Clerk, City of Tombstone Suzanne Harvey, Town Manager,"
+- Cochise County, 2026-03-26, minutes: JPA Special meeting to approve SEACOM budget minutes, https://www.cochise.az.gov/AgendaCenter/ViewFile/Minutes/_03262026-329
+  - "Coronado seconded the motion."
+  - "Delivery No, | Customer No, 1 3203922145 9112870753 o 上 1036395743 一 一 — 20202 0” ~ 1 Biking Address Shipping Address FRY FIRE DISTRICT FRY FIRE DISTRICT ATTN Accounts Payable 48175 APACHE AVE i 46175 APACHE aye SIERRA, VISTA 05650 06003 SIERRA VISTA AZ 85850 SIERRA VISTA AZ 45650 | Gniled Stales Un"
+  - "Accounts Payable 13108 Cailections Center Daye USD 24,365. 65 3817 S APACHE AVE Chicago, tL 60693 Tax Include 1,400.85 SIERRA VISTA AZ 85650 United States Payment Due Date Dec 24, 2025 Unied States Provide your femittance details to:"
+  - "FAS) 4817S Apache Ave Purchase Order Motorola Solutions, Inc."
+- Pima County Board of Supervisors, 2026-11-24, agenda: Board of Supervisors agenda 2026-11-24, https://legistar.granicus.com/pima/meetings/2026/11/1834_A_Board_of_Supervisors_26-11-24_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-11-24, minutes: Board of Supervisors minutes 2026-11-24, https://legistar.granicus.com/pima/meetings/2026/11/1834_M_Board_of_Supervisors_26-11-24_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "The proposed geographic area for the Special Area Policy is portions of unincorporated Pima County generally located east of Sabino Creek, south and west of the Coronado National Forest, north and west of Saguaro National Park Rincon Mountain District, and north and east of the Tucson City limits, c"
+  - "HSL Saguaro National, L.L.C. $6,000.00;"
+- Pima County Board of Supervisors, 2026-10-27, agenda: Board of Supervisors agenda 2026-10-27, https://legistar.granicus.com/pima/meetings/2026/10/1831_A_Board_of_Supervisors_26-10-27_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-10-27, minutes: Board of Supervisors minutes 2026-10-27, https://legistar.granicus.com/pima/meetings/2026/10/1831_M_Board_of_Supervisors_26-10-27_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hearing - Rezoning Closure Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests closure for an approximate 95.4 acre rezoning (Parcel Codes 210-23-003C, 210-23-003D, 210-13-003E, 210-13-003F and 210-13-003G) from the GR-1 (Rural"
+  - "Valencia Road and west of and adjacent to Mark Road."
+  - "Hearing - Rezoning Time Extension Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests a five-year time extension."
+- Pima County Board of Supervisors, 2026-06-23, agenda: Board of Supervisors agenda 2026-06-23, https://legistar.granicus.com/pima/meetings/2026/6/1817_A_Board_of_Supervisors_26-06-23_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-06-23, minutes: Board of Supervisors minutes 2026-06-23, https://legistar.granicus.com/pima/meetings/2026/6/1817_M_Board_of_Supervisors_26-06-23_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Drexel Heights Fire District on behalf of Valley Emergency Communication Center, Amendment No. 6, to provide an intergovernmental agreement for data center racks and GIS services, extend contract term to 6/30/27, amend contractual language and scope of services, contract amount $18,000.00 revenue (C"
+  - "Forest Service, Amendment No. 3, to provide a Cooperative Law Enforcement Agreement between the Pima County Sheriff's Department and the USDA, Forest Service Coronado National Forest and 2026 Operating and Financial Plan and amend grant language, $45,000.00 (GA-SD-66356) This item was approved on th"
+- Pima County Board of Supervisors, 2025-08-18, agenda: Board of Supervisors agenda 2025-08-18, https://legistar.granicus.com/pima/meetings/2025/8/1758_A_Board_of_Supervisors_25-08-18_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-08-18, minutes: Board of Supervisors minutes 2025-08-18, https://legistar.granicus.com/pima/meetings/2025/8/1758_M_Board_of_Supervisors_25-08-18_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Lloyd Construction Company, Inc., Amendment No. 4, to provide for design-build services for San Xavier Sheriff Substation (XSXDSS), extend contract term to 12/31/26 and amend contractual language, no cost (PO2500021032) Administering Department:"
+  - "Zoning for Data Centers Discussion/Direction/Action:"
+  - "Directing Development Services Department staff to initiate a zoning code text amendment requiring additional review and public processes on CI-2 zoned parcels for data centers and other large-scale users of water and electricity."
+- Pima County Board of Supervisors, 2025-07-15, agenda: Board of Supervisors agenda 2025-07-15, https://legistar.granicus.com/pima/meetings/2025/7/1756_A_Board_of_Supervisors_25-07-15_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-07-15, minutes: Board of Supervisors minutes 2025-07-15, https://legistar.granicus.com/pima/meetings/2025/7/1756_M_Board_of_Supervisors_25-07-15_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road Specific Plan Rezoning."
+  - "Recognition of Pima County Sheriff’s Auxiliary Volunteers Presentation of a Certificate of Recognition to the Pima County Sheriff’s Auxiliary Volunteers acknowledging their exceptional and exemplary assistance in raising fire safety awareness among visitors to the Coronado National Forest and Summer"
+  - "Coronado National Forest $10,865.46;"
+- Pima County Board of Supervisors, 2025-06-17, agenda: Board of Supervisors agenda 2025-06-17, https://legistar.granicus.com/pima/meetings/2025/6/1754_A_Board_of_Supervisors_25-06-17_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-06-17, minutes: Board of Supervisors minutes 2025-06-17, https://legistar.granicus.com/pima/meetings/2025/6/1754_M_Board_of_Supervisors_25-06-17_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Placita Aquilla in the Coronado Foothills Estates subdivision, located in Section 3, T13S, R14E, USDHS, FEMA, AZDEMA, 20010FD Special Revenue and General ($194,750.00) Funds, contract amount $779,000.00 (PO2500016040) Motion by Chair Scott, seconded by Supervisor Cano, approved 3-1, Supervisor Chris"
+  - "Forest Service, Amendment No. 2, to provide a Cooperative Law Enforcement Agreement between the Pima County Sheriff's Department and the USDA, Forest Service Coronado National Forest and 2023-2027 Operating and Financial Plan and amend grant language, $49,000.00 (GA-SD-66356) Motion by Chair Scott, "
+- Pima County Board of Supervisors, 2025-05-06, agenda: Board of Supervisors agenda 2025-05-06, https://legistar.granicus.com/pima/meetings/2025/5/1751_A_Board_of_Supervisors_25-05-06_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Presentation of a proclamation to Kerwin Dewberry, Coronado Forest Supervisor;"
+  - "Rick Moreno, Coronado Forest Deputy Fire Staff Officer;"
+- Pima County Board of Supervisors, 2025-05-06, minutes: Board of Supervisors minutes 2025-05-06, https://legistar.granicus.com/pima/meetings/2025/5/1751_M_Board_of_Supervisors_25-05-06_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Presentation of a proclamation to Kerwin Dewberry, Coronado Forest Supervisor;"
+  - "Rick Moreno, Coronado Forest Deputy Fire Staff Officer;"
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "MW Morrissey Construction, L.L.C., to provide for Fort Lowell Donaldson House and Commissary rehabilitation of historic structures, Conservation Lands and Resources Capital Project Fund, contract amount $3,582,972.00 (PO2500010930) Administering Department:"
+- Pima County Board of Supervisors, 2025-01-07, agenda: Board of Supervisors agenda 2025-01-07, https://legistar.granicus.com/pima/meetings/2025/1/1743_A_Board_of_Supervisors_25-01-07_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-01-07, minutes: Board of Supervisors minutes 2025-01-07, https://legistar.granicus.com/pima/meetings/2025/1/1743_M_Board_of_Supervisors_25-01-07_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Amphitheater Unified School District No. 10, to provide an intergovernmental agreement for Coronado K-8 School utility assistance, General Fund, contract amount $15,000.00 per year/10 year term (PO2400013013) Motion by Chair Grijalva, seconded by Supervisor Scott, approved 5-0."
+- Pima County Board of Supervisors, 2024-07-02, packet: DSD_P23CU00012, https://webapi.legistar.com/v1/pima/Matters/18695/Attachments/37318/File
+  - Agenda item: (Clerk’s Note: The applicant requests this item be heard prior to consideration of Agenda Item Nos. 50 and 51.) Hearing - Conditional Use Permit P23CU00012, ANDRADA INVESTMENTS, L.L.C., ET AL. - S. WI
+  - Also mentions: conditional use, cup, site plan
+  - "Stephanie Rush Wilmot Energy Center II, LLC 700 Universe Blvd ESE Juno Beach, FL 33408 DISTRICT: 4 STAFF CONTACT:"
+  - "WILMOT ROAD Andrada Investments, LLC et. al., represented by Wilmot Energy Center II, request a Type II Conditional Use Permit for a utility-scale renewable energy facility in accordance with Section 18.07.030.Q of the Pima County Zoning Code, in the Conditional RH (Rural Homestead) , TR (Transition"
+  - "One (1) of these speakers had also submitted a letter of protesUopposition to the proposed solar farm prior to the public hearing; it did not distinguish between the allowed REID portion and the proposed CUP portion."
+  - "The speaker's comments made at the public hearing expressed a general displeasure with what she believes was poor and insufficient information provided to the public by the applicant and by Pima County."
+  - "P23C U00012 Page 2 of 3 A second speaker raised questions about access for nearby property owners , dust control during and after construction , the treatment of wildlife encountered during construction , potential impact upon existing private potable wells, and downstream impacts upon existing drai"
+- Pima County Board of Supervisors, 2024-02-20, agenda: Board of Supervisors agenda 2024-02-20, https://legistar.granicus.com/pima/meetings/2024/2/1693_A_Board_of_Supervisors_24-02-20_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-02-20, minutes: Board of Supervisors minutes 2024-02-20, https://legistar.granicus.com/pima/meetings/2024/2/1693_M_Board_of_Supervisors_24-02-20_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Forest Service, Amendment No. 1, to provide for a Cooperative Law Enforcement Agreement between the Pima County Sheriff’s Department and the USDA, Forest Service Coronado National Forest and 2023 - 2027 Operating and Financial Plan, $38,000.00 (GTAM 24-43) Motion by Supervisor Christy, seconded by S"
+
+### Desert Sun power station (L100001064399), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-05, packet: November 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11052026-3886?packet=true
+  - Leads named: Desert Sun
+  - Also mentions: air quality, annex, rezon, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Desert Sun Power Plant Applicant:"
+  - "Generally located at the NEC of Powerline Rd. and Painted Rock Dam Rd. in the Gila Bend area Recommendation:"
+  - "Painted Rock Energy Center Applicant:"
+  - "Generally located at the northwest corner of the Painted Rock Dam Rd. and Powerline Rd. in the Gila Bend area Recommendation:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+- Town of Gila Bend, 2026-05-12, agenda: Action Minutes from May 12, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_05122026-577
+  - Leads named: Desert Sun
+  - "(San GILA BEND JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING GO OREO CUOGRODCHOUEPOUNUTCIFOLEDE GILA BEND TOWN COUNCIL Tuesday May 12, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES |."
+  - "Desert Sun Transmission Project."
+  - "APS representative David Wiley will present on the Desert Sun Transmission Project."
+  - "David Wiley, Transmission Development at Arizona Public Service, presented on the Desert Sun Transmission Project."
+  - "They have 6,500 employees, and at peak demand generate 8,600 megawatts."
+- Town of Gila Bend, 2026-05-12, agenda: 05/12/2026, Council Meeting, Amended Agenda agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_05122026-576
+  - Leads named: Desert Sun
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. |."
+  - "Desert Sun Transmission Project."
+  - "APS representative David Wiley will present on the Desert Sun Transmission Project."
+  - "APS Utility Easement from Town of Gila Bend (APN 403-11-053)."
+- Town of Gila Bend, 2026-05-12, minutes: 05/12/2026, Council Meeting, Amended Agenda minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_05122026-576
+  - Leads named: Desert Sun
+  - "pte NEN, GILA BEND ㆍ 오드 기 NOTICE OF PUBLIC MEETING suanpotanvesnuaovuovatonvancessnesuecncasusceasonsareseunnuseaeevenvenencoanesenenscognendysnsecnytac cts euHEE nT aay GILA BEND TOWN COUNCIL Tuesday May 12, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES"
+  - "Desert Sun Transmission Project."
+  - "APS representative David Wiley will present on the Desert Sun Transmission Project."
+  - "David Wiley, Transmissian Development at Arizona Public Service, presented on the Desert Sun ."
+  - "They have 6,500 employees, and at peak demand generate 8,600 megawatts."
+
+### Gila Bend power generation station (L100000402405), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-05, packet: November 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11052026-3886?packet=true
+  - Leads named: Desert Sun
+  - Also mentions: air quality, annex, rezon, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Desert Sun Power Plant Applicant:"
+  - "Generally located at the NEC of Powerline Rd. and Painted Rock Dam Rd. in the Gila Bend area Recommendation:"
+  - "Painted Rock Energy Center Applicant:"
+  - "Generally located at the northwest corner of the Painted Rock Dam Rd. and Powerline Rd. in the Gila Bend area Recommendation:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-10-21, packet: October 21, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_10212026-3866?packet=true
+  - Also mentions: site plan, special use, sup
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Commission Recommendation:"
+  - "Inc., South Meridian Road, Apache Junction, Arizona."
+  - "Solar panels, battery storage containers, or ancillary electric generation structures shall not contribute to lot coverage calculations. 3."
+  - "Minimum Loading & Unloading: 1 loading and unloading space for each 10,000 square feet of industrial floor area. 4. 1 loading and unloading space for each 250,000 square feet of data center floor area. 1 loading and unloading space for every 25,000 square feet of commercial floor area. 5."
+  - "Data Center: 1 space per 10,000 sf. 7."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-10, packet: September 10, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09102026-3844?packet=true
+  - Also mentions: site plan, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Recommendation:"
+  - "This site is in a very remote part of the County with the nearest Sherrif’s office, fire stations, schools, and hospitals in Gila Bend 40 miles to the west or in Casa Grande 30 miles east of the site."
+  - "Shadow Country Police Sniper Range Legal Description 7S-1E-15 Applicant Applicant Phone/Email 6028033778 Sara GilBride Case Address Parcel Primary: 300-34-018G SU250043 67605 S VEKOL VALLEY RD GILA BEND, AZ 85337 GILA BEND, AZ 85337 Generated August 12, 2026 10:12 AM Gross Acres: 40 approx."
+  - "He completed his third formal class in November 2025 at the Gila River Police training facility, instructing 19 students from 11 agencies due to the high regional demand for qualified SWAT snipers."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-20, packet: May 20, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05202026-3738?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The site is within Litchfield Park Elementary School District #79 and Agua Fria Union High School District #16."
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-23, packet: April 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04232026-3722?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+- Town of Gila Bend, 2026-12-01, agenda: Agenda, Special Council Meeting, December 1, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_12012026-615
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday, December 1, 2026; 1:00 p.m."
+  - "Gila Bend Town Hall Conference Room 644 West Pima Street Special Meeting Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council Meeting on Tuesday, December 1, 2026; 1:00 p.m., in the Gila Bend Town Hall Conference Room located at 644 West Pima S"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 30 3 E Pima Reasonable Accommodations For Persons With Disabilities And Persons With Limited English Proficiency Will"
+- Town of Gila Bend, 2026-11-24, agenda: Action Minutes from the November 24, 2026 Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11242026-613
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday, November 24, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a special meeting on Tuesday, November 24, 2026"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Pursuant to Title III, Chapter 31, Section 31.025 of the Gila Bend Town Code, the Town Council will select a Mayor from among the members of Council."
+  - "Pursuant to Title III, Chapter 31, Section 31.025 of the Gila Bend Town Code, the Town Council will select a Vice-Mayor from among the members of Council."
+- Town of Gila Bend, 2026-11-24, agenda: Agenda for the November 24th 2026 Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11242026-614
+  - "END JEwET OF THR DFSF AT NOTICE OF PUBLIC MEETING WHEN LETHAL GILA BEND TOWN COUNCIL Tuesday, November 24, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue SPECIAL MEETING Pursuant to ARS § 38-431,02, notice is hereby given that the TOWN COUNCIL will hold a special"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+  - "Pursuant to Title tll, Chapter 31,Section31 025 of the Gila Bend Town Code, the Town Council will select a Mayor from among the members of Council."
+  - "Pursuant to Title Ill, Chapter 31, Section 31.025 of the Gila Bend Town Code, the Town Council will select a Vice-Mayor from among the members of Council."
+- Town of Gila Bend, 2026-11-24, minutes: Agenda for the November 24th 2026 Special Meeting minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_11242026-614
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday, November 24, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a special meeting on Tuesday, November 24, 2026"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Pursuant to Title III, Chapter 31, Section 31.025 of the Gila Bend Town Code, the Town Council will select a Mayor from among the members of Council."
+  - "Pursuant to Title III, Chapter 31, Section 31.025 of the Gila Bend Town Code, the Town Council will select a Vice-Mayor from among the members of Council."
+- Town of Gila Bend, 2026-11-20, agenda: Action Minutes from the November 20, 2026 Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11202026-611
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Friday, November 20, 2026; 1:00 p.m."
+  - "Gila Bend Town Hall Conference Room 644 West Pima Street Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council Meeting on Friday, November 20, 2026; 1:00 p.m., in the Gila Bend Town Hall Conference Room located at 644 West Pima Street, G"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "The Mayor and Town Council may discuss and possibly take action to adopt Resolution 26-14, a Resolution of the Town Council of the Town of Gila Bend, Arizona, declaring and adopting the results of the General Election held on November 3, 2026."
+- Town of Gila Bend, 2026-11-20, agenda: Agenda, Special Council Meeting, November 20, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11202026-610
+  - "GILA BEND NOTICE OF PUBLIC MEETING PYTTITILITILILT LTTE II GILA BEND TOWN COUNCIL Friday, November 20, 2026; 1:00 p.m."
+  - "Gila Bend Town Hall Conference Room 644 West Pima Street Special Meeting Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council Meeting on Friday, November 20, 2026; 1:00 p.m., in the Gila Bend Town Hall Conference Room located at 644 West Pima S"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "The Mayor and Town Council may discuss and possibly take action to adopt Resolution 26-14, a Resolution of the Town Council of the Town of Gila Bend, Arizona, declaring and adopting the results of the General Election held on November 3, 2026."
+- Town of Gila Bend, 2026-11-20, minutes: Agenda, Special Council Meeting, November 20, 2026 minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_11202026-610
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Friday, November 20, 2026; 1:00 p.m."
+  - "Gila Bend Town Hall Conference Room 644 West Pima Street Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council Meeting on Friday, November 20, 2026; 1:00 p.m., in the Gila Bend Town Hall Conference Room located at 644 West Pima Street, G"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "The Mayor and Town Council may discuss and possibly take action to adopt Resolution 26-14, a Resolution of the Town Council of the Town of Gila Bend, Arizona, declaring and adopting the results of the General Election held on November 3, 2026."
+- Town of Gila Bend, 2026-11-19, agenda: Action Minutes, from the November 19, 2026, Planning and Zoning Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11192026-612
+  - Also mentions: conditional use, planned area development
+  - "NOTICE OF PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, November 19, 2026; 4:30pm Gila Bend Town Hall Conference Room 644 W Pima St, Gila Bend AZ 85337 STATEMENT OF ACTION Pursuant to ARS § 38-431.02, notice is hereby given that the Planning and Zoning Commission will hold a meet"
+  - "Commissioners of the Town of Gila Bend Planning and Zoning Commission will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Primarily this applies to Gila Bend Estates but also applies a few other places in town and it's primarily the larger lot subdivisions, the more traditional single family home subdivisions."
+  - "Town Attorney Allen Quist answered that Gila Bend’s zoning ordinance is a bit unique that Planning and Zoning will be the final arbiter of the conditional use permit and make that determination."
+- Town of Gila Bend, 2026-11-10, agenda: Action Minutes for the November 10, 2026 regular Town Council meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11102026-608
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday, November 10, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Regular Council meeting on Tuesday, November 10th, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media "
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-11-10, agenda: Amended agenda for the Tuesday, November 10th, 2026 Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11102026-607
+  - "~ Ts GILA BEND NOTICE OF PUBLIC MEETING TITITISTITILITIRTET TTL KT SA GILA BEND TOWN COUNCIL Tuesday, November 10, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue AMENDED AGENDA Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Regular Council meeting on Tuesday, November 10th, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media "
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-11-10, minutes: Amended agenda for the Tuesday, November 10th, 2026 Council Meeting minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_11102026-607
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday, November 10, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Regular Council meeting on Tuesday, November 10th, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media "
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-10-22, agenda: Action Minutes, From the October 22, 2026, Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_10222026-606
+  - Also mentions: conditional use
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Thursday, October 22, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Thursday, October 22nd, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media "
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-10-22, agenda: Amended Agenda, Special Council Meeting, October 22, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_10222026-605
+  - "~ Ps 는 GILA BEND NOTICE OF PUBLIC MEETING LOVED ECO UCR DODD ODTOUDORDOOCTODECRUSOR UOC URDUDDRDCOTOOSDUOD OD TORO ODODE NOC ROR DOD COON DODODEDORPOUDDDRODEDOOUOEDOOD IO DORGED GILA BEND TOWN COUNCIL Thursday, October 22, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue AMENDED AGENDA Pursuant to ARS 5 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Thursday, October 22nd, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media "
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-10-22, minutes: Amended Agenda, Special Council Meeting, October 22, 2026 minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_10222026-605
+  - Also mentions: conditional use
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Thursday, October 22, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Thursday, October 22nd, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media "
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-09-22, agenda: Agenda, Special Council Meeting, September 22, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09222026-602
+  - "GILA BEND NOTICE OF PUBLIC MEETING LUOEDOEOOTEO RROD UTD OOEDSUORORPOROCRO ORCI OCHOE DODD OR EOTODROD OUD ECOO DORON SSDOUUOD TOOT OT DORTOROGEORU RODS DOSUODOSODOROOENS GILA BEND TOWN COUNCIL Tuesday September 22, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Special Meeting Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday, September 22, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District"
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-09-17, agenda: Action Minutes, from the September 17, 2026, Planning and Zoning Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09172026-603
+  - Also mentions: planned area development
+  - "NOTICE OF PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday September 17, 2026; 4:30pm Gila Bend Town Hall Conference Room 644 W Pima St, Gila Bend AZ 85337 Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the Planning and Zoning Commission will hold a meeting o"
+  - "Commissioners of the Town of Gila Bend Planning and Zoning Commission will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Pursuant to Section 16-3-06(C) of the Town of Gila Bend Zoning Ordinance, the Planning and Zoning Commission will conduct an informal review of a concept plan for the proposed Aluminum Dynamics, Inc. facility and related Planned Area Development on approximately 215 acres located south of Interstate"
+  - "Town of Gila Bend, Engineer Dale Miller asked questions to the applicant."
+- Town of Gila Bend, 2026-09-08, agenda: Action Minutes, From the September 8, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09082026-600
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday, September 8, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue, Gila Bend, Arizona 85337 Action Minutes Pursuant to A.R.S § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Regular Council meeting on Tuesday, September 8, 2026, beginning at 6:00 p.m., in the Gila Bend Unif"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "The Mayor and Council may discuss and possibly take action to approve a Mutual Aid in Emergency Fire Service Agreement, between the Town of Gila Bend and the Secretary of the United States Air Force acting by and through the Commander, Gila Bend Air Force Auxiliary Field."
+- Town of Gila Bend, 2026-09-08, agenda: Agenda for the Tuesday, September 8, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09082026-599
+  - "Pf GILA BEND NOTICE OF PUBLIC MEETING CUDOD TEODOR DRED OED UORDDRODUDOOTORROOD GOOG RU OOO OD EOD TOUOO ROD ODTOLOO OCOD UDOCDROUDOD DOO DONNDRD OOO SUOHOLODCHOSDOR RROD COE ENOND GILA BEND TOWN COUNCIL Tuesday, September 8, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue, Gila Bend, Arizona 85337 Agenda Pursuant to A.R.S § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Regular Council meeting on Tuesday, September 8, 2026, beginning at 6:00 p.m., in the Gila Bend Unified Scho"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. |."
+  - "The Mayor and Council may discuss and possibly take action to approve a Mutual Aid in Emergency Fire Service Agreement, between the Town of Gila Bend and the Secretary of the United States Air Force acting by and through the Commander, Gila Bend Air Force Auxiliary Field."
+- Town of Gila Bend, 2026-08-25, agenda: Action Minutes, Special Council Meeting, August 25, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_08252026-598
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday August 25, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday, August 25, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media Cent"
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-08-25, agenda: Agenda, Special Council Meeting, August 25, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_08252026-597
+  - "pha GILA BEND NOTICE OF PUBLIC MEETING ADGUDPENDCEDDOADOENOCAORDORCIONEGULORD ICR DSDEOEDOROSORSDUGO UE DE UMOURODCTCURORNSRPUDCTORUVOEDONDOUTONUGECHFONGG USED DOCUSETD GILA BEND TOWN COUNCIL Tuesday August 25, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Special Meeting Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday, August 25, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Me"
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. |."
+- Town of Gila Bend, 2026-08-25, minutes: Agenda, Special Council Meeting, August 25, 2026 minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_08252026-597
+  - "peg GILA BEND NOTICE OF PUBLIC MEETING PODODUDOOREDD SOD EO DEOEOORODEDEOEDOSUSD TREN OOROODD LOO NOTOO NUD ORO UCEORNA UTECUUODD UOTE ODOODEDETOSTCHUUAD COO OTDDO RODE TIOROEE GILA BEND TOWN COUNCIL Tuesday August 25, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes Pursuant to ARS 5 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday, August 25, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media Center loca"
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337. |."
+- Town of Gila Bend, 2026-08-11, agenda: Action Minutes, From the August 11, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_08112026-596
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday, August 11, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue, Gila Bend, Arizona 85337 Action Minutes Pursuant to A.R.S § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Regular Council meeting on Tuesday, August 11, 2026, beginning at 6:00 p.m., in the Gila Bend Unifie"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Steel Dynamics is the parent company of Aluminum Dynamics Inc., which is the owner of the 251-acre parcel in Gila Bend."
+- Town of Gila Bend, 2026-08-11, agenda: Agenda for the Tuesday, August 11, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_08112026-595
+  - "Osman Environmental Solutions - OsmanEnv.com What would an 85% reduction mean for Gila Bend? • Assuming the afterburner on the decoater gives an equal reduction. • Inhalation risk would go from 1.1 X10-6 to 1.65 10-7 an inhalation risk that would argue for screening out of a multi-pathway risk asses"
+  - "(Assumes it is very unlikely that the Gila Bend facility would be higher than the 26 evaluated by EPA purely on a statistical basis.) Osman Environmental Solutions - OsmanEnv.com RECAP:"
+  - "(If this is a possible exposure scenario). • Nursing infants Osman Environmental Solutions - OsmanEnv.com Options for Gila Bend 1."
+- Town of Gila Bend, 2026-08-11, minutes: Agenda for the Tuesday, August 11, 2026, Council Meeting minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_08112026-595
+  - "“Tow of GILA BEND NOTICE OF PUBLIC MEETING LUGODCHCHDODONODOEDTCODDOADCEOOEDEO DOUG HT GILA BEND TOWN COUNCIL Tuesday, August 11, 2026; 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue, Gila Bend, Arizona 85337 Minutes Pursuant to A.R.S § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Regular Council meeting on Tuesday, August 11, 2026, beginning at 6:00 p.m., in the Gila Bend Unified Schoo"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Steel Dynamics is the parent company of Aluminum Dynamics Inc., which is the owner of the 251-acre parcel in Gila Bend."
+- Town of Gila Bend, 2026-07-30, agenda: Action Minutes, Special Council Meeting, July 30, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07302026-594
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Thursday, July 30, 2026; 6:00pm Gila Bend Town Hall Conference Hall 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Thursday, July 30, 2026, beginni"
+  - "Pima Street, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, Arizona 85337."
+  - "The Mayor and Council may discuss and possibly take action to approve Resolution No. 26-08, a Resolution of the Mayor and Town Council of the Town of Gila Bend, Maricopa County, Arizona declaring and adopting the results of the Primary Election held on July 21, 2026; certifying the facts requiring a"
+- Town of Gila Bend, 2026-07-30, agenda: Agenda, Special Council Meeting, July 30, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07302026-592
+  - "pty Ps Tome of GILA BEND NOTICE OF PUBLIC MEETING ANVapaneeeenDOEDsnSSURUDVODCLDONOEUAGSCOTEADAOUDREDCODUODREDODUOUUDODOECTESUEDNQOD OT UOOECLDEDELLOLEDEDDECESTEELTMUETECLIELL GILA BEND TOWN COUNCIL Thursday, July 30, 2026; 6:00pm Gila Bend Town Hall Conference Room 308 North Martin Avenue Special M"
+  - "Pima Street, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, Arizona 85337. 1."
+  - "The Mayor and Council may discuss and possibly take action to approve Resolution No. 26-08, a Resolution of the Mayor and Town Council of the Town of Gila Bend, Maricopa County, Arizona declaring and adopting the results of the Primary Election held on July 21, 2026; certifying the facts requiring a"
+- Town of Gila Bend, 2026-07-30, minutes: Agenda, Special Council Meeting, July 30, 2026 minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_07302026-592
+  - "GILA BEND NOTICE OF PUBLIC MEETING 1111101111111111111111111111111111111111111111111.4441141111.111411111111.01.111111.411.111111111111111111111111111111111111111 GILA BEND TOWN COUNCIL Thursday, July 30, 2026; 6:00pm Gila Bend Town Hall Conference Hall 308 North Martin Avenue Minutes Pursuant to AR"
+  - "Pima Street, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, Arizona 85337."
+  - "The Mayor and Council may discuss and possibly take action to approve Resolution No. 26-08, a Resolution of the Mayor and Town Council of the Town of Gila Bend, Maricopa County, Arizona declaring and adopting the results of the Primary Election held on July 21, 2026; certifying the facts requiring a"
+- Town of Gila Bend, 2026-07-28, agenda: Action Minutes from the July 28, 2026, Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07282026-593
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday July 28, 2026, at 6:00p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday, July 28, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media Center"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-07-28, agenda: Agenda for the Tuesday, July 28, 2026, Council Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07282026-591
+  - "GILA BEND NOTICE OF PUBLIC MEETING TITIDILILIPIL IL GILA BEND TOWN COUNCIL Tuesday July 28, 2026, at 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Special Meeting Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Coun"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 303 E Pima Reasonable Accommodations For Persons With Disabilities And Persons With Limited English Proficiency Will "
+- Town of Gila Bend, 2026-07-28, minutes: Agenda for the Tuesday, July 28, 2026, Council Special Meeting minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_07282026-591
+  - "pag GILA BEND NOTICE OF PUBLIC MEETING UADODOE OOOO UOURO CED OSOD RROD CU DOROORROD COCO DOU DOGD TODD UUSDUDD OD FOC COR NODCHFOUOO ODED TROD TONGOO DEO POTODR EOS ODOUR OORDOD COU IOND GILA BEND TOWN COUNCIL Tuesday July 28, 2026, at 6:00p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday, July 28, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media Center locate"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+- Town of Gila Bend, 2026-07-16, agenda: Action Minutes for the July 16, 2026, Planning and Zoning Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07162026-590
+  - "NOTICE OF PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday July 16, 2026; 4:30pm Gila Bend Town Hall Conference Room 644 W Pima St, Gila Bend AZ 85337 Action Minutes Pursuant to ARS § 38-431.02, notice is hereby given that the Planning and Zoning Commission will hold a meeting on Thu"
+  - "Commissioners of the Town of Gila Bend Planning and Zoning Commission will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-07-14, agenda: Action Minutes from the July 14, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07142026-589
+  - "pf GILA BEND NOTICE OF PUBLIC MEETING UUDEDUHOOUEDODED OPP OOEDO DOD USO ECUORROD TOD COGOR DED SRC COR OOROD DUO ENO ROD OROSDOROROD OD ORDOLDOUPOEDOEODUROD EHO RAODODOR INO ONEED GILA BEND TOWN COUNCIL Tuesday July 14, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Av"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. |."
+  - "The Mayor and Council may discuss and possibly take action to adopt Ordinance 26-04, an Ordinance of the Town Council of the Town of Gila Bend, Arizona adopting the Fiscal Year 2026-2027 Property Tax Levy of $511,313 for the purpose of providing a General Fund for the Town of Gila Bend for Fiscal Ye"
+  - "Discussion and possible action Councilmember Fernando Fernandez moved to approve to adopt Ordinance 26-04, an Ordinance of the Town Council of the Town of Gila Bend, Arizona adopting the Fiscal Year 2026-2027 Property Tax Levy of $511,313 for the purpose of providing a General Fund for the Town of G"
+- Town of Gila Bend, 2026-07-14, agenda: Agenda for the July 14, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07142026-587
+  - "고 0 GILA BEND NOTICE OF PUBLIC MEETING FUDEDOSTAPEDVRADTEDSEROGNGOCTPOUDEDRGG CREE OOUSOD DOD ETEUOGERS CO PSUTPERGDCDOCUOR EMD NSOLUOTOOG IGE ISC OP OOPCPPOUDER OEP LQGTO RNS GILA BEND TOWN COUNCIL Tuesday July 14, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue "
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. ' I."
+  - "The Mayor and Council may discuss and possibly take action to adopt Ordinance 26-04, an Ordinance of the Town Council of the Town of Gila Bend, Arizona adopting the Fiscal Year 2026-2027 Property Tax Levy of $511,313 for the purpose of providing a General Fund for the Town of Gila Bend for Fiscal Ye"
+  - "Professional Services agreement between the Town of Gila Bend and Harrington Planning and Design, Multiuse Path Project:"
+- Town of Gila Bend, 2026-07-14, minutes: Agenda for the July 14, 2026, Council Meeting minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_07142026-587
+  - "(aa GILA BEND NOTICE OF PUBLIC MEETING 1 111111111111111111111110111111111111111111.111.0101.111.11111111111.1111..411..11111111.111111111.111..11111111111111111111111111 GILA BEND TOWN COUNCIL Tuesday July 14, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Minut"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "The Mayor and Council may discuss and possibly take action to adopt Ordinance 26-04, an Ordinance of the Town Council of the Town of Gila Bend, Arizona adopting the Fiscal Year 2026-2027 Property Tax Levy of $511,313 for the purpose of providing a General Fund for the Town of Gila Bend for Fiscal Ye"
+  - "Discussion and possible action Councilmember Fernando Fernandez moved to approve to adopt Ordinance 26-04, an Ordinance of the Town Council of the Town of Gila Bend, Arizona adopting the Fiscal Year 2026-2027 Property Tax Levy of $511,313 for the purpose of providing a General Fund for the Town of G"
+- Town of Gila Bend, 2026-06-23, agenda: Action Minutes from the June 23, 2026, Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_06232026-586
+  - "JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING MITT LIDITIT 41 11111141.1111111111111111111011111111110111111111111111111 GILA BEND TOWN COUNCIL Tuesday June 23, 2026, at 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Gila Bend, Arizona 85337 Action Meeting Agenda |."
+  - "Resolution No. 26-05 proposing an extension of the Town's Alternative Expenditure Limitation/Home Rule Option and submitting the proposed extension to the qualified voters of the Town of Gila Bend at the 2026 Town Election."
+  - "Resolution No. 26-05 proposing an extension of the Town’s Alternative Expenditure Limitation/Home Rule Option and submitting the proposed extension to the qualified voters of the Town of Gila Bend at the 2026 Town Election."
+  - "Councilmember Will 51065 moved to approve Resolution No. 26-05 proposing an extension of the Town's Alternative Expenditure Limitation/Home Rule Option and submitting the proposed extension to the qualified voters of the Town of Gila Bend at the 2026 Town Election."
+- Town of Gila Bend, 2026-06-23, agenda: Agenda, Special Meeting, June 23, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_06232026-584
+  - "“Toe of GILA BEND WHERE ET GILA BEND TOWN COUNCIL Tuesday June 23, 2026, at 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Gila Bend, Arizona 85337 Special Meeting Agenda Pursuant to A.R.S § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a’Special Council meeting on Tuesday June 23, 2026, beginning at 6:00 p.m., in the Gila Bend Un"
+  - "District Media Center located at 308 N Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2026-06-23, minutes: Agenda, Special Meeting, June 23, 2026 minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_06232026-584
+  - "JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING MITT LIDITIT 41 11111141.1111111111111111111011111111110111111111111111111 GILA BEND TOWN COUNCIL Tuesday June 23, 2026, at 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Gila Bend, Arizona 85337 Action Meeting Agenda |."
+  - "Resolution No. 26-05 proposing an extension of the Town's Alternative Expenditure Limitation/Home Rule Option and submitting the proposed extension to the qualified voters of the Town of Gila Bend at the 2026 Town Election."
+  - "Resolution No. 26-05 proposing an extension of the Town’s Alternative Expenditure Limitation/Home Rule Option and submitting the proposed extension to the qualified voters of the Town of Gila Bend at the 2026 Town Election."
+  - "Councilmember Will 51065 moved to approve Resolution No. 26-05 proposing an extension of the Town's Alternative Expenditure Limitation/Home Rule Option and submitting the proposed extension to the qualified voters of the Town of Gila Bend at the 2026 Town Election."
+- Town of Gila Bend, 2026-06-09, agenda: Action minutes from the June 9, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_06092026-583
+  - "naa GILA BEND NOTICE OF PUBLIC MEETING TITITIDI OO COU OC GILA BEND TOWN COUNCIL Tuesday June 9, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes 1."
+  - "Town Staff will provide an overview of the draft updated Town of Gila Bend zoning ordinance, including key revisions and proposed changes."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided Mayor, and Town Council, an overview draft of updated Town of Gila Bend zoning ordinances, including key revisions and proposed changes."
+  - "The Mayor and Town Council may discuss and provide feedback on the draft Solar Field Overlay Zone text amendment language included in the current draft of the Town of Gila Bend Zoning Ordinance update."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided information on the Solar Field Overlay Zone Amendment."
+- Town of Gila Bend, 2026-06-09, agenda: Amended Draft Minutes, from June 9, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_06092026-585
+  - "GILA BEND NOTICE OF PUBLIC MEETING OUDED ODODE RDN RD ODOT OOORCH TOO ROOROOD TOLD ORRDODDODUOOCOD DOD OCDE OOO RODUDOOROORDOR UOC SORD DOR DOO DEORE ROR CH OTTORUNOD ION EOGRD GILA BEND TOWN COUNCIL Tuesday June 9, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue "
+  - "Town Staff will provide an overview of the draft updated Town of Gila Bend zoning ordinance, including key revisions and proposed changes."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided Mayor, and Town Council, an overview draft of updated Town of Gila Bend zoning ordinances, including key revisions and proposed changes."
+  - "The Mayor and Town Council may discuss and provide feedback on the draft Solar Field Overlay Zone text amendment language included in the current draft of the Town of Gila Bend Zoning Ordinance update."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided information on the Solar Field Overlay Zone Amendment."
+- Town of Gila Bend, 2026-06-09, agenda: Agenda for the Tuesday, June 9, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_06092026-582
+  - Also mentions: rezon, variance
+  - "ZILA BEND NOTICE OF PUBLIC MEETING MTITITIATIT LITT COO OO OU GILA BEND TOWN COUNCIL :"
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue, Gila Bend, Arizona Pursuant to A.R.S. § 38-431.02, notice is hereby given that the Gila Bend Town Council will hold a Council meeting on Tuesday, June 9, 2026, beginning at 6:00 p.m., at the Gila Bend Unified School District Med"
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "A copy of the final agenda will be available twentyfour hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, Arizona 85337."
+  - "Town Staff will provide an overview of the draft updated Town of Gila Bend zoning ordinance, including key revisions and proposed changes."
+- Town of Gila Bend, 2026-06-09, minutes: Agenda for the Tuesday, June 9, 2026, Council Meeting minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_06092026-582
+  - "GILA BEND NOTICE OF PUBLIC MEETING OUDED ODODE RDN RD ODOT OOORCH TOO ROOROOD TOLD ORRDODDODUOOCOD DOD OCDE OOO RODUDOOROORDOR UOC SORD DOR DOO DEORE ROR CH OTTORUNOD ION EOGRD GILA BEND TOWN COUNCIL Tuesday June 9, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue "
+  - "Town Staff will provide an overview of the draft updated Town of Gila Bend zoning ordinance, including key revisions and proposed changes."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided Mayor, and Town Council, an overview draft of updated Town of Gila Bend zoning ordinances, including key revisions and proposed changes."
+  - "The Mayor and Town Council may discuss and provide feedback on the draft Solar Field Overlay Zone text amendment language included in the current draft of the Town of Gila Bend Zoning Ordinance update."
+  - "Town of Gila Bend, Community Planner, Sandra Hoffman provided information on the Solar Field Overlay Zone Amendment."
+- Town of Gila Bend, 2026-05-26, agenda: Action Minutes from the 05/26/2026, Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_05262026-581
+  - "JEWEL OF BEND NOTICE OF PUBLIC MEETING CUED OOCORODDRRD FED OECDG ROOT ND OREO DOOD TR OCROR NODDED ESOOOD EOD COT SUROGUODOOOORUDOOUD ODO OG R OAR OOF OCEOR NODC TOUDEOOOOD Cb ONOOED GILA BEND TOWN COUNCIL Tuesday May 26, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin "
+  - "Approval of a contract extension between the Town of Gila Bend and Willdan Engineering for oncall inspection and permitting services for FY26-FY27:"
+  - "The Mayor and Council may discuss and possibly take action to approve the contract extension for Willdan Engineering contract for FY26-27_Discussion and possible action Councilmember Will Sipes moved to approve a contract extension between the Town of Gila Bend and Willdan Engineering for on-call in"
+  - "ACooperation Agreement between Maricopa County and Town of Gila Bend for a Community Block Grant Program:"
+- Town of Gila Bend, 2026-05-26, agenda: Agenda for the Tuesday, May 26, 2026, Special Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_05262026-579
+  - "~ JEWEL OF BEND NOTICE OF PUBLIC MEETING TUDO UOC DOEDDDRDOOFOEROGRODED OOOO DOD EDOC DCEO EDO ECOOROD EDD OD OTRO DOGEOROCUODUDOD CROC TORODG DUNT OROORUODUPOUUOUORODIOOCR ERD GILA BEND TOWN COUNCIL Tuesday May 26, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue "
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+  - "Approval of a contract extension between the Town of Gila Bend and Willdan Engineering for oncall inspection and permitting services for FY26-FY27:"
+  - "ACooperation Agreement between Maricopa County and Town of Gila Bend for a Community Block Grant Program:"
+- Town of Gila Bend, 2026-05-26, minutes: Agenda for the Tuesday, May 26, 2026, Special Meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_05262026-579
+  - "JEWEL OF BEND NOTICE OF PUBLIC MEETING CUED OOCORODDRRD FED OECDG ROOT ND OREO DOOD TR OCROR NODDED ESOOOD EOD COT SUROGUODOOOORUDOOUD ODO OG R OAR OOF OCEOR NODC TOUDEOOOOD Cb ONOOED GILA BEND TOWN COUNCIL Tuesday May 26, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin "
+  - "Approval of a contract extension between the Town of Gila Bend and Willdan Engineering for oncall inspection and permitting services for FY26-FY27:"
+  - "The Mayor and Council may discuss and possibly take action to approve the contract extension for Willdan Engineering contract for FY26-27_Discussion and possible action Councilmember Will Sipes moved to approve a contract extension between the Town of Gila Bend and Willdan Engineering for on-call in"
+  - "ACooperation Agreement between Maricopa County and Town of Gila Bend for a Community Block Grant Program:"
+- Town of Gila Bend, 2026-05-12, agenda: Action Minutes from May 12, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_05122026-577
+  - Leads named: Desert Sun
+  - "(San GILA BEND JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING GO OREO CUOGRODCHOUEPOUNUTCIFOLEDE GILA BEND TOWN COUNCIL Tuesday May 12, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES |."
+  - "Desert Sun Transmission Project."
+  - "APS representative David Wiley will present on the Desert Sun Transmission Project."
+  - "David Wiley, Transmission Development at Arizona Public Service, presented on the Desert Sun Transmission Project."
+  - "They have 6,500 employees, and at peak demand generate 8,600 megawatts."
+- Town of Gila Bend, 2026-05-12, agenda: 05/12/2026, Council Meeting, Amended Agenda agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_05122026-576
+  - Leads named: Desert Sun
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. |."
+  - "Desert Sun Transmission Project."
+  - "APS representative David Wiley will present on the Desert Sun Transmission Project."
+  - "APS Utility Easement from Town of Gila Bend (APN 403-11-053)."
+- Town of Gila Bend, 2026-05-12, minutes: 05/12/2026, Council Meeting, Amended Agenda minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_05122026-576
+  - Leads named: Desert Sun
+  - "pte NEN, GILA BEND ㆍ 오드 기 NOTICE OF PUBLIC MEETING suanpotanvesnuaovuovatonvancessnesuecncasusceasonsareseunnuseaeevenvenencoanesenenscognendysnsecnytac cts euHEE nT aay GILA BEND TOWN COUNCIL Tuesday May 12, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES"
+  - "Desert Sun Transmission Project."
+  - "APS representative David Wiley will present on the Desert Sun Transmission Project."
+  - "David Wiley, Transmissian Development at Arizona Public Service, presented on the Desert Sun ."
+  - "They have 6,500 employees, and at peak demand generate 8,600 megawatts."
+- Town of Gila Bend, 2026-04-28, agenda: Action Minutes from the April 28, 2026, Special Meeting and Work Session agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_04282026-575
+  - "Lau GILA BEND JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING LODVODOOONODAUNGDOTODOCORNOD CUO USORSODDTaCUOPDOOEDOELOOEOOROD ORIOL RODRAR TO CODOUDDOD TO UUROUODG DORA UCR OU SOR OUR ORDONOORIONNIOND GILA BEND TOWN COUNCIL Tuesday April 28, 2026; 6:00pm Gila Bend Unified School District Media Center 3"
+- Town of Gila Bend, 2026-04-28, agenda: Agenda Special Meeting and Work Session agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_04282026-574
+  - "GILA“BEND JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING NGN II GILA BEND TOWN COUNCIL Tuesday April 28, 2026; 6:00pm Gila Bend Unified Schoo!"
+  - "District Media Center 308 North Martin Avenue Special Meeting Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special meeting on Tuesday April 28, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media Center located at 308 N Martin "
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 303 E Pima Reasonable Accommodations For Persons With Disabilities And Persons With Limited English Proficiency will "
+- Town of Gila Bend, 2026-04-28, minutes: Agenda Special Meeting and Work Session minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_04282026-574
+  - "Lau GILA BEND JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING LODVODOOONODAUNGDOTODOCORNOD CUO USORSODDTaCUOPDOOEDOELOOEOOROD ORIOL RODRAR TO CODOUDDOD TO UUROUODG DORA UCR OU SOR OUR ORDONOORIONNIOND GILA BEND TOWN COUNCIL Tuesday April 28, 2026; 6:00pm Gila Bend Unified School District Media Center 3"
+- Town of Gila Bend, 2026-04-14, agenda: April 14, 2026, Council Meeting Minutes agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_04142026-573
+  - "Fr ge ~ ai BEND NOTICE OF PUBLIC MEETING UODODUUOOOEDDDODTEDDODDONGDCTOORODODODTDCDOODESOD ODEO EODUOD OO DONDOEDODUNDOUDODOODODDEROROREDODOONDRONODIPOCORDEDODTOOLOGDE GILA BEND TOWN COUNCIL Tuesday April 14, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES"
+  - "A proclamation declaring April 11-17, 2026, as Week of the Young Child in the Town of Gila Bend."
+  - "Mayor Tommy Lee Sikes read the proclamation declaring April 11-17, 2026, as Week of the Young Child in the Town of Gila Bend."
+  - "Vice-Mayor Chris Riggs moved to approve the proclamation declaring April 11-17, 2026, as Week of the Young Child in the Town of Gila Bend."
+  - "Deed of Dedication from Town of Gila Bend (APN 402-15-256F)."
+- Town of Gila Bend, 2026-04-14, agenda: Agenda for the Tuesday Council Meeting, April 14, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_04142026-572
+  - "JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING ITTTEILIIT LILI STILT NI GILA BEND TOWN COUNCIL Tuesday April 14, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Coun"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+  - "A proclamation declaring April 11-17, 2026, as Week of the Young Child in the Town of Gila Bend."
+  - "Deed of Dedication from Town of Gila Bend (APN 402-15-256F)."
+- Town of Gila Bend, 2026-04-14, minutes: Agenda for the Tuesday Council Meeting, April 14, 2026 minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_04142026-572
+  - "Fr ge ~ ai BEND NOTICE OF PUBLIC MEETING UODODUUOOOEDDDODTEDDODDONGDCTOORODODODTDCDOODESOD ODEO EODUOD OO DONDOEDODUNDOUDODOODODDEROROREDODOONDRONODIPOCORDEDODTOOLOGDE GILA BEND TOWN COUNCIL Tuesday April 14, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES"
+  - "A proclamation declaring April 11-17, 2026, as Week of the Young Child in the Town of Gila Bend."
+  - "Mayor Tommy Lee Sikes read the proclamation declaring April 11-17, 2026, as Week of the Young Child in the Town of Gila Bend."
+  - "Vice-Mayor Chris Riggs moved to approve the proclamation declaring April 11-17, 2026, as Week of the Young Child in the Town of Gila Bend."
+  - "Deed of Dedication from Town of Gila Bend (APN 402-15-256F)."
+- Town of Gila Bend, 2026-03-30, agenda: Board of Trustees of the Gila Bend Volunteer Fire Department Alternate Pension and Benefit Plan Minutes for the March 30, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03302026-571
+  - "TOWN OF GILA BEND NOTICE OF A PUBLIC MEETING OF THE BOARD OF TRUSTEES OF THE GILA BEND VOLUNTEER FIRE DEPARTMENT ALTERNATE PENSION AND BENEFIT PLAN MINUTES The agenda for the meeting is as follows: 1."
+- Town of Gila Bend, 2026-03-26, agenda: Action Minutes from the March 26, 2026, Special Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03262026-568
+  - "~ ts GILA"BEND “JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING 1 11111111111111111111111111111111111111011111110.0411111111111411111110.1.0111111111.011011111101111111111111111111111111111 GILA BEND TOWN COUNCIL Thursday, March 26, 2026, 3:30 p.m."
+  - "Town of Gila Bend Council Chamber 644 W."
+- Town of Gila Bend, 2026-03-26, agenda: Agenda for Council Special Meeting 03/26/26 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03262026-566
+  - "N ae THE END NOTICE OF PUBLIC MEETING LDDODOPEOOORDNCDEODOUDUGUGECLPOUOODASOLOODORDOURSD UFR ODOUGR OD DODDROUODUIPUDOURSORCTOCORODOUR EDI SUOFURODUPHCOOOROOR UU EUTUED GILA BEND TOWN COUNCIL Thursday, March 26, 2026 3:30 p.m."
+  - "Town of Gila Bend Council Chamber 644 W."
+  - "Pima Street Special Meeting Agenda Pursuant to A.R.S. § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Council meeting on Thursday March 26, 2026, beginning at 3:30 p.m., in the Gila Bend Town Council Chambers, 644 W."
+  - "Pima Street, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+- Town of Gila Bend, 2026-03-26, minutes: Agenda for Council Special Meeting 03/26/26 minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_03262026-566
+  - "~ ts GILA"BEND “JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING 1 11111111111111111111111111111111111111011111110.0411111111111411111110.1.0111111111.011011111101111111111111111111111111111 GILA BEND TOWN COUNCIL Thursday, March 26, 2026, 3:30 p.m."
+  - "Town of Gila Bend Council Chamber 644 W."
+- Town of Gila Bend, 2026-03-26, agenda: Action minutes for the March 26, 2026, Planning and Zoning Special Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03262026-570
+  - "NOTICE OF PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday March 26, 2026; 4:30pm Gila Bend Town Hall Conference Room 644 W Pima St, Gila Bend AZ 85337 Special Meeting Minutes I."
+  - "North, Gila Bend Rodeo Grounds."
+  - "Gila Bend Town Engineer Dale Miller mentioned that in addition to the sidewalk lights, low-level lights, solar-powered lights, the applicant was relocating any lights that were falling within those new roadway entrances."
+  - "Town of Gila Bend Community Planner, Sandra Hoffman said originally it was discussed that all the solar lights be hardwired."
+  - "Gila Bend Town Engineer Dale Miller explained that the nearest sewer system is west of the canal on Papago Street, west of Stout Road and about half a mile away from the proposed site."
+- Town of Gila Bend, 2026-03-26, agenda: Special Meeting Agenda for March 26, 2026, Planning and Zoning Commission Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03262026-565
+  - "pn _GILA BEND NOTICE OF PUBLIC MEETING FEDODUOOHOODDOROTEOO UDO DDO DER DO FODUOOD CODE OGOU ERROR ODONDO ODOT USORDREODEOOCUROUDGR UOC UOGEGOOD ORDO URDOOODEROCRODUDOD OO CUSUED GILA BEND PLANNING AND ZONING COMMISSION Thursday March 26, 2026; 4:30pm Gila Bend Town Hall Conference Room 644 W Pima S"
+  - "Commissioners of the Town of Gila Bend Planning and Zoning Commission will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+  - "Town Website: www, gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 303 E Pima"
+- Town of Gila Bend, 2026-03-24, agenda: Action Minutes from March 24, 2026, Special Meeting and Work Session agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03242026-567
+  - "JEWEL OF BEND NOTICE OF PUBLIC MEETING DUDODOROUORDDOQDSOEOORRDOSDUDOODODDOOD OCCT OOEROR DDO OODRODUODOD DOOD OONODCDFCUOOUOOD UD OUNOR DOOD UO NdOOSORODOO FOL EDUOGD ODEO NONE GILA BEND TOWN COUNCIL Tuesday March 24, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Aven"
+  - "Community Planner for the Town of Gila Bend, Sanda Hoffman presented zoning code updates."
+- Town of Gila Bend, 2026-03-24, agenda: March 24, 2026, Agenda Special Meeting and Work Session agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03242026-564
+  - "GILA BEND JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING YI TITLE GILA BEND TOWN COUNCIL Tuesday March 24, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council me"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 303 E Pima Reasonable Accommodations For Persons With Disabilities And Persons With Limited English Proficiency Will "
+  - "Numbered + Level: 1 + Numbering Style: through the Town of Gila Bend and Maricopa County Recorder to combine the parcels A,B,C, ... + Start at: 1 + Alignment:"
+- Town of Gila Bend, 2026-03-24, minutes: March 24, 2026, Agenda Special Meeting and Work Session minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_03242026-564
+  - "JEWEL OF BEND NOTICE OF PUBLIC MEETING DUDODOROUORDDOQDSOEOORRDOSDUDOODODDOOD OCCT OOEROR DDO OODRODUODOD DOOD OONODCDFCUOOUOOD UD OUNOR DOOD UO NdOOSORODOO FOL EDUOGD ODEO NONE GILA BEND TOWN COUNCIL Tuesday March 24, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Aven"
+  - "Community Planner for the Town of Gila Bend, Sanda Hoffman presented zoning code updates."
+- Town of Gila Bend, 2026-03-19, agenda: Action minutes for the March 19, 2026, Planning and Zoning Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03192026-563
+  - "NOTICE OF PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday March 19, 2026; 4:30pm Gila Bend Town Hall Conference Room 644 W Pima St, Gila Bend AZ 85337 STATEMENT OF ACTION I."
+- Town of Gila Bend, 2026-03-19, agenda: Amended Agenda for the Thursday, March 19, 2026 Planning and Zoning Commission agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03192026-561
+  - "phat ~ GILA BEND NOTICE OF PUBLIC MEETING DUDEDODOROGUO ORD OUDCCHORRSDUDOODDOGOOD CA OSDORGOOD COD EOGRD NOD OD OOEGORDODERDOTODUOOR OURO DONOR DON OSERORCOR OT OOUONDOOR OD OUOORD GILA BEND PLANNING AND ZONING COMMISSION Thursday March 19, 2026; 4:30pm Gila Bend Town Hall Conference Room 644 W Pim"
+  - "Commissioners of the Town of Gila Bend Planning and Zoning Commission will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. |."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 303 E Pima"
+- Town of Gila Bend, 2026-03-17, agenda: Action Minutes from March 17, 2026 Special Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03172026-562
+  - "JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING ADORDDOODOEODORDOEDEOOODOGDUDOOCDOSOGD TO OOROGUORD ODT OOODDDODORTORODR NODS DOCTOEO DOD GOP EOOU DOOD PEDOUESUNDDIDOFEDDORODEDUOOBNS GILA BEND TOWN COUNCIL Tuesday, March 17, 2026 3:00 p.m."
+  - "Town of Gila Bend Council Chamber 644 W."
+- Town of Gila Bend, 2026-03-17, agenda: Special Meeting, Town Council, March 17, 2026 agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03172026-560
+  - "pcm GILA’BEND JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING PTTYTTITITI ILLITE ETT LE OU GILA BEND TOWN COUNCIL Tuesday, March 17, 2026 3:00 p.m."
+  - "Town of Gila Bend Council Chamber 644 W."
+  - "Pima Street Special Meeting Pursuant to A.R.S. $ 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Council meeting on Tuesday March 17, 2026, beginning at 3:00 p.m., in the Gila Bend Town Council Chambers, 644 W."
+  - "Pima Street, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+- Town of Gila Bend, 2026-03-17, minutes: Special Meeting, Town Council, March 17, 2026 minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_03172026-560
+  - "JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING ADORDDOODOEODORDOEDEOOODOGDUDOOCDOSOGD TO OOROGUORD ODT OOODDDODORTORODR NODS DOCTOEO DOD GOP EOOU DOOD PEDOUESUNDDIDOFEDDORODEDUOOBNS GILA BEND TOWN COUNCIL Tuesday, March 17, 2026 3:00 p.m."
+  - "Town of Gila Bend Council Chamber 644 W."
+- Town of Gila Bend, 2026-03-10, agenda: Action Minutes from March 10, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03102026-559
+  - "JEWEL OF BEND NOTICE OF PUBLIC MEETING LUDODUEDDORDDRODOOTOSEDODODEDPODOODDOE DOO OB EDORDOOOORDOROD ODDO RORDOD EDO ROR RNOD ODOR ODEORRD OTD OOR OD ROR ES ONUOOROGD LODE NO ED GILA BEND TOWN COUNCIL Tuesday, March 10, 2026 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES 1."
+  - "Todd Pobasco, Building Official with Willdan Engineering, and Community Planner for the Town of Gila Bend, Sandra Hoffman with Logan Simpson both discussed the process to obtain permits for the Town."
+  - "Community Planner for the Town of Gila Bend, Sandra Hoffman summarized council meetings, work sessions, and citizen reviews where Zoning Ordinance and Subdivision Regulation Text Amendments to Comply with A.R.S. $ 9-500.49, was discussed."
+- Town of Gila Bend, 2026-03-10, agenda: March 10, 2026, Council Agenda agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_03102026-558
+  - "PIITITILITI TITIES COO CORO COU OOOO UO UL LODO 11111 GILA BEND TOWN COUNCIL Tuesday, March 10, 2026 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue AGENDA Pursuant to A.R.S. § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Council meeting on Tuesday March 10, 2026, beginning at 6:00 p.m., in the Gila Bend Unified School District Media Center located at 3"
+  - "Martin Avenue, Gila Bend, Arizona."
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1 CALL TO ORDER Call to Order Pledge of Allegiance Invocation 1."
+- Town of Gila Bend, 2026-03-10, minutes: March 10, 2026, Council Agenda minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_03102026-558
+  - "Gh OF IRE DESERT NOTICE OF PUBLIC MEETING NING GILA BEND TOWN COUNCIL Tuesday, March 10, 2026 6:00 p.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES 1."
+  - "Todd Pobasco, Building Official with Willdan Engineering, and Community Planner for the Town of Gila Bend, Sandra Hoffman with Logan Simpson both discussed the process to obtain permits for the Town."
+  - "Community Planner for the Town of Gila Bend, Sandra Hoffman summarized council meetings, work sessions, and citizen reviews where Zoning Ordinance and Subdivision Regulation Text Amendments to Comply with A.R.S. 5 9-500.49, was discussed."
+- Town of Gila Bend, 2026-02-24, agenda: Action Minutes from February 24, 2026, Council Work Session agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02242026-557
+  - "^ “JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING UDDEDTOCROR DONOR OR OOORDRDUO STOO UOUOROD LOS OOR DGD ED OGTR UGOOROD COD OCCO RROD CO CER DOR DOD DOC ERODD DOD OC EOUEOGROD TOE ROONDODOOOUSORD GILA BEND TOWN COUNCIL Tuesday February 24, 2026; 6:00pm Gila Bend Unified School District Media Center "
+  - "The Mayor and Town Council may discuss proposed updates to the Town of Gila Bend Zoning Code, including but not limited to Article VIII Signs as it pertains to the Town of Gila Bend 2007 Zoning Code."
+  - "Discussion only Community Planner for the Town of Gila Bend, Sanda Hoffman presented zoning code updates."
+- Town of Gila Bend, 2026-02-24, agenda: February 24, 2026, Council Work Session agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02242026-554
+  - Also mentions: annex
+  - "NOTICE OF PUBLIC MEETING aa GILA BEND TOWN COUNCIL Tuesday February 24, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday February 24, 2026, begi"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+  - "The Mayor and Town Council may discuss proposed updates to the Town of Gila Bend Zoning Code, including but not limited to Article Vill Signs as it pertains to the Town of Gila Bend 2007 Zoning Code."
+  - "Town Website: www, gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 303 E Pima Reasonable Accommodations For Persons With Disabilities And Persons With Limited English Proficiency Will"
+- Town of Gila Bend, 2026-02-24, minutes: February 24, 2026, Council Work Session minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_02242026-554
+  - "^ “JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING UDDEDTOCROR DONOR OR OOORDRDUO STOO UOUOROD LOS OOR DGD ED OGTR UGOOROD COD OCCO RROD CO CER DOR DOD DOC ERODD DOD OC EOUEOGROD TOE ROONDODOOOUSORD GILA BEND TOWN COUNCIL Tuesday February 24, 2026; 6:00pm Gila Bend Unified School District Media Center "
+  - "The Mayor and Town Council may discuss proposed updates to the Town of Gila Bend Zoning Code, including but not limited to Article VIII Signs as it pertains to the Town of Gila Bend 2007 Zoning Code."
+  - "Discussion only Community Planner for the Town of Gila Bend, Sanda Hoffman presented zoning code updates."
+- Town of Gila Bend, 2026-02-10, agenda: Action Minutes from the February 10, 2026, Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02102026-553
+  - "JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING DORODUOOOOED ODED EAD OCDODOODERDONOCDROD TOPO OED DODD ODE TOUDOROD OTD OUOR DOOD CDDOTOOROODCOCUOOROOUDOODEUEO ODOR CUNOOEORDOR EOF EIORD GILA BEND TOWN COUNCIL Tuesday February 10, 2026 6:00pm Gila Bend Unified School District Media Center 308 North Ma"
+- Town of Gila Bend, 2026-02-10, agenda: February 10, 2026, Council Agenda agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02102026-552
+  - Also mentions: site plan
+  - "ZILA BEND NOTICE OF PUBLIC MEETING PUDODOOCCO REDE RD DONOGRORRGDTOOOUOCONOD TEC ONDEROODOLIOOOO DROP ON DORRORUOD UDO OROUO DD COCO DORE DR DODD ECROOUOD ODP OONOORODESeDROEE GILA BEND TOWN COUNCIL Tuesday February 10, 2026 6:00pm Gila Bend Unified School District Media Center 308 North Martin Aven"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. |."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Town Manager Approval Gila Bend Town Hall lobby: 644 W Pima intial 六 Date 26 Lb Community Center lobby: 202 N Euclid “in Family Resource Center: 303 E Pima Reasonable Accommodations For Persons With Disabilities And "
+  - "Telefonee Por Favor Su Pedido Del Alojamiento (928 683-2255 O 1-800-367-8939 Agregan Arizona El Servicio Del Relevo) 72 Horas En El Avance Si Usted Necesita A Un Interprete De Lenguaje Por Sefias O Alterna Las Materias Para Un Visual O Deterioro De Vista. wae GILA BEND “JEWEL OF THE DESERT — NOTICE "
+- Town of Gila Bend, 2026-02-10, minutes: February 10, 2026, Council Agenda minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_02102026-552
+  - "nae GILA BEND 히 이 티 키 티 티 기 이 티 타 타 지 지 치 리 이 티 사 시 티 티 티 서 이 이 하 티 키 자 이 키 지 비 시 티 지 티 하 티 티 티 티 지 티 지 지 시 하 티 티 시 히 이 히 리 티 이 티 치 GILA BEND TOWN COUNCIL Tuesday February 10, 2026 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES |."
+- Town of Gila Bend, 2026-01-27, agenda: Action Minutes from the January 27, 2026 Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_01272026-551
+  - "au GILA BEND NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday January 27, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes Pursuant to ARS § 38-431 .02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday Janua"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+  - "(eat GILA BEND TEWEL OF THE DESERT Vice-Mayor Riggs moved to direct staff to initiate text amendments to the zoning ordinance and subdivison regulations to meet ARS state stature 9-500-49."
+  - "Community Planner for the Town of Gila Bend, Sandra Hoffman, presented on House Bill 2447ARS 9-500.49."
+- Town of Gila Bend, 2026-01-27, agenda: January 27, 2026, Amended Agenda Special Meeting and Work Session agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_01272026-550
+  - "GILA BEND NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday January 27, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Amended Agenda Pursuant to ARS § 38-431 .02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday J"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+  - "Discussion and Possible Action. 에 The Mayor and Town Council may discuss and possibly take action to approve Amendment No. 1 to the Intergovernmental Agreement between the Town of Gila Bend and the Maricopa County Library District."
+  - "This amendment authorizes the Library District to reimburse the Town, up to $200,000, for specified onetime improvements to the Gila Bend Branch Library."
+- Town of Gila Bend, 2026-01-27, minutes: January 27, 2026, Amended Agenda Special Meeting and Work Session minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_01272026-550
+  - "au GILA BEND NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday January 27, 2026; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes Pursuant to ARS § 38-431 .02, notice is hereby given that the TOWN COUNCIL will hold a Special Council meeting on Tuesday Janua"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337. 1."
+  - "(eat GILA BEND TEWEL OF THE DESERT Vice-Mayor Riggs moved to direct staff to initiate text amendments to the zoning ordinance and subdivison regulations to meet ARS state stature 9-500-49."
+  - "Community Planner for the Town of Gila Bend, Sandra Hoffman, presented on House Bill 2447ARS 9-500.49."
+- Town of Gila Bend, 2026-01-13, agenda: Action Minutes from the January 13, 2026 Council Meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_01132026-549
+  - Also mentions: site plan
+  - "pt _GILA BEND JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING WGH GILA BEND TOWN COUNCIL Tuesday January 13, 2026; 6:00pm Gila Bend Unified Schoo!"
+  - "Highway 80 and the Gila Bend Canal, and north and south of W."
+  - "Stipulations: 1) Access to Old Us Highway 80 and SR-85 must be reviewed and approved by ADOT and/or the regulatory agency (Maricopa County or Town of Gila Bend). 2) The Applicant must coordinate with ADOT to address any requirements and impacts to SR-85 right-of way prior to site plan approval."
+  - "The power line design and substations to be bird safe shall follow the standards established by the Avian Power Line Interaction Committee (APLIC) for new powerlines which is found here: nttps://www.aplic.org/documents. 6."
+  - "The requested overlay will allow the applicant to develop a solar energy facility with battery energy storage as an interim use while maintaining the underlying zoning, ensuring longterm flexibility for Gila Bend for future development."
+- Town of Gila Bend, 2025-12-09, agenda: Action Minutes from the December 09, 2025 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_12092025-547
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday December 9, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue STATEMENT OF COUNCIL ACTION I."
+  - "Getzwiller thanked the Town of Gila Bend and he is going out on his own accord and it is just time."
+  - "Van Hofwegen has invested his life’s work in Gila Bend and this is a simple project as it is cleaner than diesel and the trucks are quieter."
+  - "Gila Bend Unified School District High School Basketball Donation Request:"
+  - "The Mayor and Town Council may discuss and possibly take action to approve a donation to the Gila Bend Unified School District High School Basketball teams."
+- Town of Gila Bend, 2025-10-28, agenda: Agenda for the Tuesday, October 28, 2025 Council Special Meeting & Work Session. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_10282025-538
+  - "Research Laboratory and Data Centers:"
+  - "Luke Air Force Base personnel shall review and approve all light fixtures within two (2) miles of the Gila Bend Air Force Auxiliary Airport noise contours to ensure no impact to military operations."
+  - "Luke Air Force Base personnel shall review and approve all buildings/structures within two (2) miles of the Gila Bend Air Force Auxiliary Airport noise contours that may impact military flight safety. 16-5-09 Surface-Water Ponding Natural impoundment shall be retained as much as possible or, if nece"
+  - "Measurement of the required separation shall be made without regard to any intervening boundary of another city, town, county, or other political subdivision, however the other use must be located within the Town of Gila Bend. 2.3."
+  - "Religious assemblies are not exempt from the requirements of the Town of Gila Bend Zoning Ordinance and must meet."
+- Town of Gila Bend, 2025-10-28, minutes: Agenda for the Tuesday, October 28, 2025 Council Special Meeting & Work Session. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_10282025-538
+  - "pt Ps GILA BEND “JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING AITTILIDIITILITI LTO GILA BEND TOWN COUNCIL Tuesday October 28, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES |."
+  - "The Mayor and Town Council may discuss and possibly take action to approve the intergovernmental agreement between the Town of Gila Bend and Maricopa County Library District for the purpose of providing library services."
+  - "The Mayor and Town Council may discuss and possibly take action to approve an extension to the agreement between the Town of Gila Bend and Waste Management for solid waste services through March 31, 2026."
+  - "Area Agency on Aging Vehicle Lease Agreement- The Mayor and Town Council may discuss and possibly take action to approve the vehicle lease agreement between the Town of Gila Bend and Area Agency on Aging for the lease of a 2020 Ford StarCraft Allstar vehicle in the amount not to exceed $1.00 per yea"
+  - "The Mayor and Town Council may discuss proposed updates to the Town of Gila Bend Zoning Code, including but not limited to Article Vi and Article Vil as it pertains to the Town of Gila Bend 2007 Zoning Code."
+- Town of Gila Bend, 2025-10-14, agenda: Amended Agenda for the Tuesday, October 14, 2025 Council meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_10142025-535
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday September 9, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES I."
+  - "Supervisor Gallardo will be visiting Gila Bend as the Town is currently working on an IGA with the County for library services."
+  - "Beth Sanchez, Town Clerk NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday September 23, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Council work session on Tue"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+- Town of Gila Bend, 2025-10-14, minutes: Amended Agenda for the Tuesday, October 14, 2025 Council meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_10142025-535
+  - "“JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING 1 111111111111111111111111111111111111111111111011104011111.4114.1111111444..1111111111111.111.011111111111111111111111111111 GILA BEND TOWN COUNCIL Tuesday October 14, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue M"
+  - "There have been minor changes to the project as it pertains to Gila Bend and there will be more open houses next week for public input."
+  - "Gila Bend Unified School District High School JAG Program Donation Request:"
+  - "The Mayor and Town Council may discuss and possibly take action to approve a donation in the amount of $600 to the Gila Bend Unified School District's Jobs for Arizona Graduates (JAG) high school program to help fund classroom projects, field trips and professional attire."
+  - "Gila Bend Unified School District Middle School JAG Program Donation Request:"
+- Town of Gila Bend, 2025-09-23, agenda: Draft Minutes for the September 23, 2025 Council Work Session. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09232025-534
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday September 23, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue DRAFT MINUTES Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Council work session on Tuesday September 23, "
+  - "Council members of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "The Mayor and Council may discuss proposed updates to the Town of Gila Bend Zoning Code, including but not limited to Article IV, Article V, Article VII, Article IV Zoning Districts as it pertains to the Town of Gila Bend 2007 Zoning Code."
+  - "Vice-Mayor Riggs spoke about solar being a passing fad and the growing number of data centers impacting what solar can produce."
+- Town of Gila Bend, 2025-07-17, agenda: Agenda for the Thursday, July 17, 2025 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07172025-516
+  - "Town Mana�er Approval Town Website: www,gilabendaz.org Initial (V Date 1-1 � X Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 303 E Pima Reasonable Accommodations For Persons With Disabilities And "
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, November 21, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 MINUTES I."
+  - "Town of Gila Bend 2040 General Plan Update:"
+  - "The Commission may discuss and possibly take action to recommend approval/disapproval to Town Council of the Gila Bend 2040 General Plan Update."
+- Town of Gila Bend, 2025-07-17, minutes: Agenda for the Thursday, July 17, 2025 Planning and Zoning Commission meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_07172025-516
+  - "~ GILA BEND NOTICE OF PUBLIC MEETING TURD OOUDOEDOUAOFRLSRDODLGDUEVORGORADEIQCOROEDORDOOISOTADEODONDOUIODIOD CEPR OORUOODLOCLIOLOEDONGCTOREORCHOGUCNTOONLOCHSOND GILA BEND PLANNING AND ZONING COMMISSION Thursday July 17, 2025; 4:30pm ."
+  - "Gila Bend Town Hall Conference Room 644 W Pima St, Gila Bend AZ 85337 MINUTES 1."
+  - "Gila Bend 7 (Newtown) Subdivision Final Plat:"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) Final Plat (FP-25-001) for a total of 19 lots for a single family residential development located south of Hunt Stre"
+  - "Representative Matt Mancini from Gila Bend 7/Newtown responded that the roadways that are developed will meet the standards set by the County, the Town and engineers."
+- Town of Gila Bend, 2025-05-13, agenda: Agenda for the Tuesday, May 13, 2025 Council meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_05132025-502
+  - Also mentions: pad, planned area development, power purchase, rezon, site plan, variance
+  - "NOTICE OF PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday April 08, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES I."
+  - "The Mayor and Town Council may discuss and possibly take action to move the Regular Council meetings to the Town Hall Conference Room located at 644 West Pima Street, Gila Bend, AZ 85337."
+  - "Blanca Cornejo also suggested a round table with the offices of Senator Kelly and Senator Gallego to convey the specific needs of Gila Bend."
+  - "PACE COMPANY INC. $3,785.36 DUE DATE 72580 GILA BEND FOOD MART, LLC. $6,686.86 LOCAL VENDOR 72581 GLOBAL MEDICAL RESPONSE, INC. $1,666.00 DUE DATE 72582 HOME DEPOT/GECF $869.31 AVOID LATE FEES 72583 IFC RADIOS & SAFETY $1,172.32 DUE DATE 72584 IRONWOOD TOWING $4,496.70 LOCAL VENDOR 72585 K & C AUTOM"
+  - "Box A, Gila Bend, AZ 85337 Finance Department EXPLANATION OF RELEASED CHECKS ON APRIL 02, 2025."
+- Town of Gila Bend, 2025-05-13, minutes: Agenda for the Tuesday, May 13, 2025 Council meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_05132025-502
+  - "JEWEL OF THE DESERT NOTICE OF PUBLIC MEETING [11111111011111111111111111111111111111111111111111411.14.11111111111111111111111111111111111111111111111111111111111111111111111 GILA BEND TOWN COUNCIL Tuesday May 13, 2025; 6:00pm Gila Bend Unified School District Media Center - 308 North Martin Avenue "
+  - "Maricopa County Library Gila Bend Branch:"
+  - "Town Manager Katherine Valenzuela will provide information regarding the closure of the Maricopa County Library, Gila Bend Branch."
+  - "The Mayor and Council may discuss and possibly take action to approve Ordinance 25- 02, an ordinance of the Town Council of the Town of Gila Bend, Arizona amending the Gila Bend Town Code, Title XIII:"
+  - "The Mayor and Council may discuss and possibly take action to approve the contract award using the cooperative use provisions of the Cactus Asphalt-Pinal County Contract 234128ROQ, JOC Asphalt Maintenance and Repair Services, for the Town of Gila Bend 2025 Asphalt Chip Seal Program to include reside"
+- Town of Gila Bend, 2025-02-25, agenda: Agenda for the Tuesday, February 25, 2025 Council meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02252025-492
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday February 11, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES I."
+  - "However, members of the Council shall not discuss or take legal action on any matters during an open call to the public unless the matters are properly noticed for discussion and legal action.) Stacey Young-resident, provided Council with a document and letter regarding the Gila Bend Estates."
+  - "The document is a declaration of restrictions for the Gila Bend Estates recorded in 1959."
+  - "Town Planner Sandra Hoffman with Logan Simpson will present to Council the proposed update for Articles I-III of the Town of Gila Bend Zoning Code."
+  - "The Mayor and Council may discuss and possibly take action to approve an amendment to the Hallmark Landscape and Design, Inc contract in an amount not to exceed $44,934 to allow for saguaro rib covering over the framework of steel ramadas, shade structure and privacy screening for the restroom, rail"
+- Town of Gila Bend, 2025-02-25, minutes: Agenda for the Tuesday, February 25, 2025 Council meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_02252025-492
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday February 25, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES 1."
+  - "The project involves new power lines that will be installed along a route including Gila Bend, Buckeye, Goodyear and Avondale."
+  - "Vice-Mayor Chris Riggs asked if Gila Bend is going to be considered for a 300-megawatt SMR as Vice- Mayor Riggs would love to see Gila Bend on the list of possible areas."
+  - "(This is the time the Gila Bend Fire Chief may present a brief summary on fire statistics, data, and incidents."
+  - "James Turner informed Council that they are not asking to have the zoning changed for all over town, they are just asking for theirs to be changed back to how it was before the 2007 zoning change and to rescind what council did to the Gila Bend Estates."
+- Town of Gila Bend, 2025-02-11, agenda: Action Minutes from the February 11, 2025 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02112025-491
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday February 11 , 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue STATEMENT OF COUNCIL ACTION I."
+  - "However, members of the Council shall not discuss or take legal action on any matters during an open call to the public unless the matters are properly noticed for discussion and legal action.) Stacey Young-resident, provided Council with a document and letter regarding the Gila Bend Estates."
+  - "The document is a declaration of restrictions for the Gila Bend Estates recorded in 1959."
+  - "Town Planner Sandra Hoffman with Logan Simpson will present to Council the proposed update for Articles I-III of the Town of Gila Bend Zoning Code."
+  - "The Mayor and Council may discuss and possibly take action to approve an amendment to the Hallmark Landscape and Design, Inc contract in an amount not to exceed $44,934 to allow for saguaro rib covering over the framework of steel ramadas, shade structure and privacy screening for the restroom, rail"
+- Town of Gila Bend, 2024-12-10, agenda: Agenda for the December 10th, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_12102024-481
+  - Also mentions: air quality, annex, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday December 10, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Council meeting on Tuesday December 10, 2024, beginn"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Discussion and possible action NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday November 26, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES I."
+  - "The Mayor and Council may discuss and possibly take action to approve Resolution 24-11, a Resolution of the Town Council of the Town of Gila Bend, Arizona, authorizing the submission of an application for Maricopa County Community Development Block Grant funds for a Waterline Replacement Project in "
+- Town of Gila Bend, 2024-12-10, minutes: Agenda for the December 10th, 2024 Council Meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_12102024-481
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday December 10, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES 1."
+  - "Resolution 24-12 Town of Gila Bend General Plan Update GPU-24-001:"
+  - "The Mayor and Council may discuss and possibly take action to approve Resolution 24-13, a Resolution of the Town Council of the Town of Gila Bend, Arizona, entering into a Right of Way Agreement with the Arizona State Land Department for the runway protection zone for a term of 50 years."
+  - "Mayor and Town Council may convene into executive session pursuant to A.R.S. 8 38-431.03(A)(3) and (4) for discussion and/or consultation for legal advice concerning litigation involving 515 E Pima, Gila Bend vs 1995 Property Development."
+- Town of Gila Bend, 2024-11-21, agenda: Agenda for the November 21st, 2024 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11212024-474
+  - Also mentions: air quality, annex, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, September 12, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Gila Bend 7 (Newtown) Subdivision Preliminary Plat PRLM-24-001:"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) preliminary plat (PRLM-24-001) for a total of 19 lots for a single family residential development located south of H"
+  - "The Gila Bend 7 Project is for a proposed subdivision of 19-lot single family detached homes."
+- Town of Gila Bend, 2024-11-21, minutes: Agenda for the November 21st, 2024 Planning and Zoning Commission meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_11212024-474
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, November 21, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 MINUTES |."
+  - "Town of Gila Bend 2040 General Plan Update:"
+  - "The Commission may discuss and possibly take action to recommend approval/disapproval to Town Council of the Gila Bend 2040 General Plan Update."
+  - "Public Comment Closed Vice-Chairperson moved to recommend to Town Council approval of the Gila Bend 2040 General Plan Update with a few minor changes that we've all looked at here on the map concerning Butterfield Trail Second by Commissioner Will Sipes Motion to recommend to Town Council approval o"
+- Town of Gila Bend, 2024-11-12, agenda: Agenda for the November 12th, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11122024-471
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday October 22, 2024; 5:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue WORK SESSION MINUTES I."
+  - "The Mayor and Council may discuss the proposed Great Bend of the Gila National Monument Establishment Act located on approximately 350,000 acres north and northwest of Gila Bend."
+  - "Doelle sees this as an opportunity for Gila Bend to be a Gateway to two national monuments which have a great economic impact."
+  - "Ella Pierpoint spoke to Council from a local’s perspective and spoke about the people living in Gila Bend needing to be the ones that decide if this land should become a national monument."
+  - "Pierpoint spoke about speaking to Council about this back in 2022 and the different versions of the bill they have had."
+- Town of Gila Bend, 2024-11-12, minutes: Agenda for the November 12th, 2024 Council Meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_11122024-471
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday November 12, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES |."
+- Town of Gila Bend, 2024-11-12, agenda: Amended Agenda for the November 12th, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11122024-472
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday October 22, 2024; 5:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue WORK SESSION MINUTES I."
+  - "The Mayor and Council may discuss the proposed Great Bend of the Gila National Monument Establishment Act located on approximately 350,000 acres north and northwest of Gila Bend."
+  - "Doelle sees this as an opportunity for Gila Bend to be a Gateway to two national monuments which have a great economic impact."
+  - "Ella Pierpoint spoke to Council from a local’s perspective and spoke about the people living in Gila Bend needing to be the ones that decide if this land should become a national monument."
+  - "Pierpoint spoke about speaking to Council about this back in 2022 and the different versions of the bill they have had."
+- Town of Gila Bend, 2024-10-22, agenda: Minutes from the October 22, 2024 Council Work Session. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_10222024-470
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday October 22, 2024; 5:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue WORK SESSION MINUTES I."
+  - "The Mayor and Council may discuss the proposed Great Bend of the Gila National Monument Establishment Act located on approximately 350,000 acres north and northwest of Gila Bend."
+  - "Doelle sees this as an opportunity for Gila Bend to be a Gateway to two national monuments which have a great economic impact."
+  - "Ella Pierpoint spoke to Council from a local’s perspective and spoke about the people living in Gila Bend needing to be the ones that decide if this land should become a national monument."
+  - "Pierpoint spoke about speaking to Council about this back in 2022 and the different versions of the bill they have had."
+- Town of Gila Bend, 2024-09-12, agenda: Action Minutes for the September 12, 2024 Planning and Zoning Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09122024-459
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, September 12, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Action Minutes I."
+  - "Gila Bend 7 (Newtown) Subdivision Preliminary Plat PRLM-24-001 :"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) preliminary plat (PRLM-24-001) for a total of 19 lots for a single family residential development located south of H"
+  - "The Gila Bend 7 Project is for a proposed subdivision of 19-lot single family detached homes."
+- Town of Gila Bend, 2024-09-12, agenda: Agenda for the September 12th, 2024 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09122024-457
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, July 18, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Lucero also spoke about Yellow Bell Solar wanting to be good community members and have committed to donating $5,000 to the Gila Bend Fire Fighter’s Charity and a $5,000 donation to Cody’s GoFundMe."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Community & Economic Development Department TO:"
+  - "Gila Bend 7/Newtown Preliminary Plat #:"
+- Town of Gila Bend, 2024-09-12, minutes: Agenda for the September 12th, 2024 Planning and Zoning Commission meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_09122024-457
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, September 12, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Gila Bend 7 (Newtown) Subdivision Preliminary Plat PRLM-24-001 :"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) preliminary plat (PRLM-24-001) for a total of 19 lots for a single family residential development located south of H"
+  - "The Gila Bend 7 Project is for a proposed subdivision of 19-lot single family detached homes."
+- Town of Gila Bend, 2024-09-10, agenda: Agenda for the September 10, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_09102024-456
+  - Also mentions: development agreement, general plan amendment, pad, planned area development, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday August 27, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Council Action I."
+  - "Motion/Discussion and Vote Town of Gila Bend Planner Sandra Hoffman with Logan Simpson gave the presentation of the Yellow Bell Solar Field zoning case ZON-24-002."
+  - "The request is to add the solar field overlay zone (SFOZ) to the project area about 802 acres in Gila Bend and total acreage of about 2,000 acres."
+  - "The project will include solar panels and battery storage."
+  - "Yellow Bell Solar has obtained full approval from Maricopa County and the Town of Gila Bend Planning and Zoning and they are now seeking approval from the Town of Gila Bend Council."
+- Town of Gila Bend, 2024-09-10, minutes: Agenda for the September 10, 2024 Council Meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_09102024-456
+  - Also mentions: general plan amendment
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday September 10, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Council Minutes |, CALLTO ORDER Call to Order meeting called to order at 6:00 pm Pledge of Allegiance was led by Mayor Tommy Sikes invocation wa"
+  - "Aluminum Dynamics picked Gila Bend because it made sense and not just from a business standpoint but from a community fit standpoint."
+  - "Bill Kautz spoke about the Gila Bend General Plan regarding a bigger brighter future and expanding industry in the Town."
+  - "Union Pacific Railroad will stop here in Gila Bend attracting other industries."
+  - "These are the people that will work in Gila Bend."
+- Town of Gila Bend, 2024-08-27, agenda: Action Minutes from the August 27, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_08272024-454
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday August 27 , 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Council Action I."
+  - "Motion/Discussion and Vote Town of Gila Bend Planner Sandra Hoffman with Logan Simpson gave the presentation of the Yellow Bell Solar Field zoning case ZON-24-002 ."
+  - "The request is to add the solar field overlay zone (SFOZ) to the project area about 802 acres in Gila Bend and total acreage of about 2,000 acres."
+  - "The project will include solar panels and battery storage."
+  - "Yellow Bell Solar has obtained full approval from Maricopa County and the Town of Gila Bend Planning and Zoning and they are now seeking approval from the Town of Gila Bend Council."
+- Town of Gila Bend, 2024-08-27, agenda: Agenda for the August 27, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_08272024-453
+  - Also mentions: rezon, site plan
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid Family Resource Center: 308 E Pima NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday August 13, 2024; 6:00pm Gila Bend Unified School"
+  - "Mayor and Council may discuss and possibly take action to approve Resolution 24-10, a Resolution of the Mayor and Town Council of the Town of Gila Bend, Maricopa County, Arizona declaring and adopting the results of the Primary Election held on July 30, 2024."
+  - "Mayor and Council may discuss and possibly take action to approve an interlocal Cooperative Purchasing Agreement between the Town of Gila Bend and Houston-Galveston Area Council (HGACBuy) for purchasing services."
+  - "Discussion and possible action Councilmember Fernando Fernandez moved to approve the interlocal Cooperative Purchasing Agreement between the Town of Gila Bend and the Houston-Galveston Area Council Second by Councilmember Clyde Kreeger Councilmember Fernando Fernadez asked if this is for purchasing "
+  - "Town Manager Katherine Valenzuela also spoke about the visit with Animal Control and the Town Code is being re-written and the animal control code will be reviewed by Animal Control to ensure the language used is most effective to address the problems in Gila Bend."
+- Town of Gila Bend, 2024-08-27, minutes: Agenda for the August 27, 2024 Council Meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_08272024-453
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday August 27, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Council Minutes 1."
+  - "Motion/Discussion and Vote Town of Gila Bend Planner Sandra Hoffman with Logan Simpson gave the presentation of the Yellow Bell Solar Field zoning case ZON-24-002."
+  - "The request is to add the solar field overlay zone (SFOZ) to the project area about 802 acres in Gila Bend and total acreage of about 2,000 acres."
+  - "The project will include solar panels and battery storage."
+  - "Yellow Bell Solar has obtained full approval from Maricopa County and the Town of Gila Bend Planning and Zoning and they are now seeking approval from the Town of Gila Bend Council."
+- Town of Gila Bend, 2024-07-18, agenda: Agenda for the July 18th, 2024 Planning and Zoning Commission meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07182024-441
+  - Also mentions: air quality, rezon, site plan
+  - "Town Manager Approval Initial � Date .,_ /,b -J._ � NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, June 20, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Action Minutes I."
+  - "Commissioner Catalana also spoke about the Mexican plant of which is 16 miles outside of the city in a predominantly industrial area and in Gila Bend this is a ½ milemile out of the city center."
+  - "Chris Riggs resident of Gila Bend spoke about the letter from Game and Fish regarding a field survey that should be conducted along with other reports regarding the impact of the facility on endangered species."
+  - "Levi Riggs Gila Bend resident asked about the environment impacts and if there were any studies and also asked about how the process works as there are chemicals in the cans."
+- Town of Gila Bend, 2024-07-18, minutes: Agenda for the July 18th, 2024 Planning and Zoning Commission meeting minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_07182024-441
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, July 18, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes |."
+  - "Lucero also spoke about Yellow Bell Solar wanting to be good community members and have committed to donating $5,000 to the Gila Bend Fire Fighter's Charity and a $5,000 donation to Cody's GoFundMe."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid \ 2 和"
+- Town of Gila Bend, 2024-07-09, agenda: Agenda for the July 9th, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07092024-438
+  - Also mentions: development agreement, general plan amendment, pad, planned area development, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday June 25, 2024; 5:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes I."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday June 25, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Mart"
+  - "Contract Agreement- Mayor and Town Council may discuss and possibly take action to approve the contract agreement between the Town of Gila Bend and Kevin Larson for Water and Wastewater operation services for Fiscal Year 2024-2025."
+  - "Discussion and possible action Councilmember Chris Riggs moved to approve the contract agreement between the Town of Gila Bend and Kevin Larson for Water and Wastewater operation services Second by Councilmember Clyde Kreeger Councilmember Scott Swanson asked if the fee went up and Town Manager Kath"
+  - "Motion to approve the contract agreement between the Town of Gila Bend and Kevin Larson passed (6-0) For:"
+- Town of Gila Bend, 2024-07-09, minutes: Agenda for the July 9th, 2024 Council Meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_07092024-438
+  - Also mentions: general plan amendment
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday July 9, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes |."
+  - "Mayor and Council may discuss and possibly take action to approve Resolution 24-05, a Resolution approving an Intergovernmental Agreement between the Town of Gila Bend and the Arizona Game and Fish Commission for the development and maintenance of a Community Fishing Program."
+  - "Mayor and Council may discuss and possibly take action to approve the contract between the Town of Gila Bend and Area Agency on Aging in the amount of $74,474.00 for Fiscal Year 2024-2025 Discussion and possible action Councilmember Chris Riggs moved to approve the Area Agency on Aging Contract Agre"
+  - "Tom Thompson also owns property on the edge of town outside of town limits and they wanted to be where they are because they want to be a part of Gila Bend."
+  - "If | was on Council | would accept what they are doing eliminating stipulations 3-8 because Maricopa County air pollution district will doa much better job than what he thinks Gila Bend can do as far as monitoring emissions."
+- Town of Gila Bend, 2024-06-25, agenda: Agenda for the June 25th, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_06252024-432
+  - "FIRE CHIEF REPORT (This is the time the Gila Bend Fire Chief may present a brief summary on fire statistics, data, and incidents."
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday June 11, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Work Session Agenda MINUTES I."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday June 11, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Mart"
+  - "Councilmember Chris Riggs would like to see SMR in Gila Bend and noted Japan’s success with fusion and would love to see something new like this in Gila Bend."
+  - "Town Website: www,gilabendaz.org Gila Bend Post Office bulletin board: 109 W Papago Gila Bend Town Hall lobby: 644 W Pima Community Center lobby: 202 N Euclid NOTICE OF A SPECIAL PUBLIC MEETING GILA BEND TOWN COUNCIL WORK SESSION Monday June 17, 2024; 6:00 p.m."
+- Town of Gila Bend, 2024-06-25, minutes: Agenda for the June 25th, 2024 Council Meeting. minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_06252024-432
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday June 25, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Minutes 1."
+  - "Contract Agreement- Mayor and Town Council may discuss and possibly take action 10 approve the contract agreement between the Town of Gila Bend and Kevin Larson for Water and Wastewater operation services for Fiscal Year 2024-2025."
+  - "Discussion and possible action CounciImember Chris Riggs moved to approve the contract agreement between the Town of Gila Bend and Kevin Larson for Water and Wastewater operation services Second by Councilmember Clyde Kreeger Councilmember Scott Swanson asked if the fee went up and Town Manager Kath"
+  - "Motion to approve the contract agreement between the Town of Gila Bend and Kevin Larson passed (6-0) For:"
+  - "Contract Agreement- Mayor and Town Council may discuss and possibly take action to approve a contract agreement between the Town of Gila Bend and Cory Drury to provide services to the Gila Bend Municipal Airport for Fiscal Year 2024-2025."
+- Town of Gila Bend, 2024-05-14, agenda: Agenda for the May 14th, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_05142024-418
+  - Also mentions: variance
+  - "Technical Memorandum May 05, 2023 To The Town of Gila Bend From Nicolas Gonzalez Email Nicolas.Gonzalez@ghd.com Project No. 12591291 Project Name Sanitary Sewer Mapping, Audit, and CMOM Development Subject Gila Bend Wastewater System Hydraulic Model Summary and Results 1."
+  - "Introduction GHD was contracted by the Town of Gila Bend to complete a hydraulic model of the sanitary sewer system."
+  - "Management, Operation and Maintenance (CMOM) report. 1.1 Scope and limitations This technical memorandum has been prepared by GHD for Town of Gila Bend."
+  - "This Technical Memorandum is provided as an interim output under our agreement with Town of Gila Bend."
+  - "The peaking factor was determined by comparing the highest recorded flowrate in December of 2022 at a rate of 248,156 gallons per day (gpd) to the average recorded flowrate of 194,060 gpd, this results in a peaking factor of 1.28."
+- Town of Gila Bend, 2024-02-02, agenda: Agenda for February 2, 2024 Special Council Work Session agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02022024-396
+  - "NOTICE OF A SPECIAL PUBLIC MEETING GILA BEND TOWN COUNCIL Friday February 2, 2024; 11:00 a.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Work Session Agenda Pursuant to ARS 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council Work Session on February 2, 2024 beginning at 11:00 a.m., in the Gila Bend Unified School District Media Cent"
+  - "Council Members of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk’s Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "The Council will meet to discuss the Arizona Department of Water Resources’ (“ADWR”) possible initiation of procedures to designate the Gila Bend Groundwater Basin as an Active Management Area (“AMA”); the Council may further discuss the pros and cons of an AMA, proposed legislation that would modif"
+- Town of Gila Bend, 2024-02-02, minutes: Agenda for February 2, 2024 Special Council Work Session minutes, https://www.gilabendaz.org/AgendaCenter/ViewFile/Minutes/_02022024-396
+  - "NOTICE OF A SPECIAL PUBLIC MEETING GILA BEND TOWN COUNCIL Friday February 2, 2024; 11:00 a.m."
+  - "Gila Bend Unified School District Media Center 308 North Martin Avenue Work Session Agenda Pursuant to ARS 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Special Council Work Session on February 2, 2024 beginning at 11:00 a.m., in the Gila Bend Unified School District Media Cent"
+  - "Council Members of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "The Council will meet to discuss the Arizona Department of Water Resources’ (“ADWR’) possible initiation of procedures to designate the Gila Bend Groundwater Basin as an Active Management Area ("AMA"); the Council may further discuss the pros and cons of an AMA, proposed legislation that would modif"
+- City of Mesa, 2026-01-12, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-08, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-01, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76810/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-12-01, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23144/Attachments/76811/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+- City of Mesa, 2025-10-22, packet: Exhibit 4 - Public Comment, https://webapi.legistar.com/v1/mesa/Matters/23023/Attachments/76255/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to pertaining to Battery Energy Storage Systems. The amendments include, but are not limi
+  - Also mentions: site plan
+  - "Draft Mesa Zoning Ordinance Amendments Regarding Battery Energy Storage Systems (BESS) Dear Ms."
+  - "As president and CEO of the state’s premier trade association representing more than 750 science and technology companies, I respectfully request Mesa’s Development Services Department to consider the following information before finalizing amendments to the zoning ordinance that would define and re"
+  - "Recommended Changes and Clarifications to the proposed BESS Ordinance Thank you for providing NextEra Energy Resources with the opportunity to provide comments on the City of Mesa’s ongoing efforts to draft a comprehensive Battery Energy Storage System (BESS) Ordinance."
+  - "The separation requirements should be updated to reflect a setback requirement from the Battery Energy Storage System (BESS) with associated mechanical infrastructure, and not the BESS Facility."
+  - "NFPA 855 standards dictate safe distances for Battery Energy Storage System (BESS) equipment from existing infrastructure."
+
+### Gila River power station (L100000402260), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-05, packet: November 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11052026-3886?packet=true
+  - Leads named: Desert Sun
+  - Also mentions: air quality, annex, rezon, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Desert Sun Power Plant Applicant:"
+  - "Generally located at the NEC of Powerline Rd. and Painted Rock Dam Rd. in the Gila Bend area Recommendation:"
+  - "Painted Rock Energy Center Applicant:"
+  - "Generally located at the northwest corner of the Painted Rock Dam Rd. and Powerline Rd. in the Gila Bend area Recommendation:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-10-21, packet: October 21, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_10212026-3866?packet=true
+  - Also mentions: site plan, special use, sup
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Commission Recommendation:"
+  - "Inc., South Meridian Road, Apache Junction, Arizona."
+  - "Solar panels, battery storage containers, or ancillary electric generation structures shall not contribute to lot coverage calculations. 3."
+  - "Minimum Loading & Unloading: 1 loading and unloading space for each 10,000 square feet of industrial floor area. 4. 1 loading and unloading space for each 250,000 square feet of data center floor area. 1 loading and unloading space for every 25,000 square feet of commercial floor area. 5."
+  - "Data Center: 1 space per 10,000 sf. 7."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-10, packet: September 10, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09102026-3844?packet=true
+  - Also mentions: site plan, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Recommendation:"
+  - "This site is in a very remote part of the County with the nearest Sherrif’s office, fire stations, schools, and hospitals in Gila Bend 40 miles to the west or in Casa Grande 30 miles east of the site."
+  - "Shadow Country Police Sniper Range Legal Description 7S-1E-15 Applicant Applicant Phone/Email 6028033778 Sara GilBride Case Address Parcel Primary: 300-34-018G SU250043 67605 S VEKOL VALLEY RD GILA BEND, AZ 85337 GILA BEND, AZ 85337 Generated August 12, 2026 10:12 AM Gross Acres: 40 approx."
+  - "He completed his third formal class in November 2025 at the Gila River Police training facility, instructing 19 students from 11 agencies due to the high regional demand for qualified SWAT snipers."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-08-19, packet: August 19, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_08192026-3820?packet=true
+  - Leads named: Mariposa
+  - Also mentions: site plan
+  - "Mariposa Energy Park Case #:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Mariposa Energy Park”, consisting of 20 pages, dated April 28, 2026, except as modified by the following conditions. c."
+  - "Z250025 – Mariposa Energy Park Supervisorial District:"
+  - "Yes – City of Goodyear, City of Avondale, Gila River Indian Community Additional Comments: • The proposed IND-2 IUPD on approximately 1,944 acres will facilitate development of a utility- scale photovoltaic (PV) solar generating facility with a battery energy storage system (BESS), on- site substati"
+  - "Per the applicant, the facility would produce several hundred megawatts at buildout; an exact figure is unavailable."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-23, packet: July 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07232026-3806?packet=true
+  - Leads named: Mariposa
+  - Also mentions: pad, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Mariposa Energy Park Applicant:"
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "The project has met all citizen notification, outreach, and reporting requirements as outlined in the zoning ordinance and citizen participation report. • Policy L1.5 Review development proposals along major streets and adjacent to existing and approved land uses to determine compatibility with thos"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-15, packet: July 15, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07152026-3792?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, sup
+  - "Any speakers will be directed away from occupied neighboring properties and angled towards the ground. i."
+  - "Min. setback of speaker box to rural or residential zoning districts: 50’ 3."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "Public safety is provided by the Maricopa County Sheriff Office District 4 – North Substation, located at 37622."
+  - "The parcel is located in the Sun City area and is surrounded by the Agua Fria River bottom on the south and west and with a drainage conveyance leading into the Agua Fria River on the east."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-11, packet: June 11, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06112026-3770?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "The parcel is located on the top of a raised ‘bluff’ that is the river terrace along the east side of the Agua Fria river."
+  - "To the west and south, the Site abuts Arizona State Land Department (ASLD) land that is undeveloped and constrained by the Agua Fria River and multiple 500 kV transmission lines."
+  - "Location Current Use Current Zoning Onsite Residence and Auto Repair RU-43 North Residence and ATV/Jet Ski Repair RU-43 East 107th Ave and Residential Subdivision R1-8 South Vacant, Arizona State Land (Peoria) PAD West Vacant, Agua Fria River, Transmission Lines RU-43 LOCATION AND ACCESSIBILITY The "
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-10, packet: June 10, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06102026-3753?packet=true
+  - Also mentions: rezon, site plan, special use
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Case #:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-20, packet: May 20, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05202026-3738?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The site is within Litchfield Park Elementary School District #79 and Agua Fria Union High School District #16."
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, packet: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05072026-3734?packet=true
+  - Also mentions: pad, rezon, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Saguaro Blossom Pet Spa Expansion Applicant:"
+  - "A concurrent application for a zone change from Rural-43 to IND-3 IUPD has been submitted without a precise plan of development to allow future development of the subject site for warehousing, manufacturing, energy production, and a data center. 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-23, packet: April 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04232026-3722?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-22, packet: April 22, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04222026-3715?packet=true
+  - Also mentions: special use
+  - "This is an area of single-family homes on acre-plus lot-splits located along the Indian Springs Rd. corridor between Avondale Blvd. and 143rd Ave. south of the Gila River and north of the Sierra Estrella Mountains."
+  - "Natural open space along the Gila River and a rock quarry lake form the northern boundary of the community. 13."
+  - "Situated along the north side of West Indian Springs Road, just south of the Gila River, the site lies approximately one-half mile west of properties owned by Phoenix Raceway and less than two miles from the track itself."
+  - "He is committed to protecting the Gila River corridor north of the site and Rancho Bravo Event Center Special Use Permit | 5 ensuring no runoff, waste, or debris will enter the river."
+  - "It is situated approximately 500 feet south of the Gila River, which provides a natural buffer and further reinforces the rural character of the surroundings."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-03-05, minutes: March 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_03052026-3665
+  - Also mentions: rezon
+  - "Maximum Building Height - 90' (Not including gas generating facility stack height up to 199’) 3."
+  - "Permitted uses – Solar electric generating facility and Battery Energy Storage System (BESS) – including ancillary offices and ancillary uses only, Gas generating facility and ancillary uses including accessory electrical substation, other power equipment, and distribution facilities."
+  - "Any speakers will be directed away from occupied neighboring properties and angled towards the ground. i."
+  - "City of Goodyear has rural zoning to the south and to the northwest and to the north you have Gila River with a very large buffer of open space to the north."
+  - "The site slopes downward roughly 10 to 12 feet from the southern portion of the site to the northern portion of the site as it flows naturally down to Gila River."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-03-05, packet: March 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_03052026-3665?packet=true
+  - Also mentions: air quality, pad, planned area development, rezon, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Further, noncompliance of the conditions of approval may be grounds for the Commission to take action in accordance with Article XXVIII, Section 2806 (Conditional Zoning) the Maricopa County Zoning Ordinance. q) Signs shall be added on-site at Jones and Crismon stating that R.V.s must use Apache Tra"
+  - "This will allow for a data center use on a 690 acre portion of four parcels of the overall 9,048 acre Harquahala Sun III-IV site."
+  - "The proposed amendment would expand allowed uses to include gas generating facilities and ancillary uses including accessory electrical substation, other power equipment, distribution facilities, water storage and treatment, and all uses permitted in the IND-2 zoning district (where wastewater dispo"
+  - "To accommodate these additional uses, the applicant requests an increase in maximum height from 60’ to 90’, not including gas generating facility stack height up to 199’."
+- Town of Gila Bend, 2024-12-10, agenda: Agenda for the December 10th, 2024 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_12102024-481
+  - Also mentions: air quality, annex, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday December 10, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue Agenda Pursuant to ARS § 38-431.02, notice is hereby given that the TOWN COUNCIL will hold a Council meeting on Tuesday December 10, 2024, beginn"
+  - "Councilmembers of the Town of Gila Bend Town Council will attend either in person or by telephone or video communication."
+  - "A copy of the final agenda will be available twenty-four hours prior to the meeting in the Town Clerk's Office, 644 West Pima, Gila Bend, AZ 85337."
+  - "Discussion and possible action NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday November 26, 2024; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES I."
+  - "The Mayor and Council may discuss and possibly take action to approve Resolution 24-11, a Resolution of the Town Council of the Town of Gila Bend, Arizona, authorizing the submission of an application for Maricopa County Community Development Block Grant funds for a Waterline Replacement Project in "
+- Town of Gila Bend, 2024-11-21, agenda: Agenda for the November 21st, 2024 Planning and Zoning Commission meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_11212024-474
+  - Also mentions: air quality, annex, rezon, site plan
+  - "NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, September 12, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Minutes I."
+  - "Gila Bend 7 (Newtown) Subdivision Preliminary Plat PRLM-24-001:"
+  - "Stephanie Brewer with Newtown Community Development is requesting a recommendation for approval by the Planning and Zoning Commission to the Town Council for the Gila Bend 7 (Newtown) preliminary plat (PRLM-24-001) for a total of 19 lots for a single family residential development located south of H"
+  - "The Gila Bend 7 Project is for a proposed subdivision of 19-lot single family detached homes."
+- Town of Gila Bend, 2024-07-18, agenda: Agenda for the July 18th, 2024 Planning and Zoning Commission meeting agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_07182024-441
+  - Also mentions: air quality, rezon, site plan
+  - "Town Manager Approval Initial � Date .,_ /,b -J._ � NOTICE OF A PUBLIC MEETING GILA BEND PLANNING AND ZONING COMMISSION Thursday, June 20, 2024 4:30 p.m."
+  - "Town Hall, 644 West Pima Street, Gila Bend, AZ 85337 Action Minutes I."
+  - "Commissioner Catalana also spoke about the Mexican plant of which is 16 miles outside of the city in a predominantly industrial area and in Gila Bend this is a ½ milemile out of the city center."
+  - "Chris Riggs resident of Gila Bend spoke about the letter from Game and Fish regarding a field survey that should be conducted along with other reports regarding the impact of the facility on endangered species."
+  - "Levi Riggs Gila Bend resident asked about the environment impacts and if there were any studies and also asked about how the process works as there are chemicals in the cans."
+- City of Mesa, 2026-09-14, agenda: City Council agenda 2026-09-14, https://legistar1.granicus.com/Mesa/meetings/2026/9/4491_A_City_Council_26-09-14_Meeting_Agenda.pdf
+  - "For an agenda item for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of speakers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizens present," a person may speak on general issues within the Council's jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers is limited to three and each speaker is l"
+  - "(Citywide) Resolution No. 12573 *4-b 26-0704 Approving and authorizing the City Manager to accept Proposition 202 funds from the Gila River Indian Community and administer awarded funds ."
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ City of Mesa Page 6 Printed on 9/12/2026 City Council Meeting Agenda - Final September 14, 2026 ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any i"
+- City of Mesa, 2025-10-20, agenda: City Council agenda 2025-10-20, https://legistar1.granicus.com/Mesa/meetings/2025/10/4311_A_City_Council_25-10-20_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(District 6) Resolution No. 12425 *5-e 25-0903 Approving and authorizing the City Manager to enter into the Third Amendment to the Intergovernmental Agreement with the cities of Avondale, Gilbert, Glendale, Mesa, Scottsdale, and Tempe related to joint legal representation with Engelman Berger, P.C. "
+  - "(Maximum of three speakers for three minutes per speaker.) 8 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2025-09-22, agenda: City Council agenda 2025-09-22, https://legistar1.granicus.com/Mesa/meetings/2025/9/4309_A_City_Council_25-09-22_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-03-03, agenda: City Council agenda 2025-03-03, https://legistar1.granicus.com/Mesa/meetings/2025/3/4302_A_City_Council_25-03-03_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2024-09-23, agenda: City Council agenda 2024-09-23, https://legistar1.granicus.com/Mesa/meetings/2024/9/3984_A_City_Council_24-09-23_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "City of Mesa Page 7 Printed on 9/19/2024 City Council Meeting Agenda - Final September 23, 2024 *5-b 24-0912 Approving and authorizing the City Manager to accept Proposition 202 funds from the Gila River Indian Community in the amount of $437,701 and administer awarded funds as pass-through grants t"
+- City of Mesa, 2024-08-19, agenda: City Council agenda 2024-08-19, https://legistar1.granicus.com/Mesa/meetings/2024/8/3978_A_City_Council_24-08-19_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "City of Mesa Page 9 Printed on 8/15/2024 City Council Meeting Agenda - Final August 19, 2024 *7-c 24-0755 Approving and authorizing the City Manager to accept Proposition 202 funds from the Gila River Indian Community in the amount of $540,000 and administer awarded funds as pass-through grants to d"
+- City of Mesa, 2024-07-08, agenda: City Council agenda 2024-07-08, https://legistar1.granicus.com/Mesa/meetings/2024/7/3976_A_City_Council_24-07-08_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(District 6) City of Mesa Page 3 Printed on 7/3/2024 City Council Meeting Agenda - Final July 8, 2024 4 Take action on the following contracts: *4-a 24-0689 Central Mesa Reuse Pipeline Plant, Construction Manager At Risk (CMAR), Guaranteed Maximum Price (GMP) No. 3 of 3 (District 1) GMP No. 3 includ"
+- Pima County Board of Supervisors, 2026-11-10, agenda: Board of Supervisors agenda 2026-11-10, https://legistar.granicus.com/pima/meetings/2026/11/1833_A_Board_of_Supervisors_26-11-10_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-11-10, minutes: Board of Supervisors minutes 2026-11-10, https://legistar.granicus.com/pima/meetings/2026/11/1833_M_Board_of_Supervisors_26-11-10_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Gila River Indian Community State-Shared Revenue Program Funds RESOLUTION NO. 2026 - 67, of the Board of Supervisors, to approve acceptance of the Gila River Indian Community State-Shared Revenue Program Funds and pass-through to the entity in Pima County selected by the Gila River Indian Community."
+- Pima County Board of Supervisors, 2026-03-24, agenda: Board of Supervisors agenda 2026-03-24, https://legistar.granicus.com/pima/meetings/2026/3/1798_A_Board_of_Supervisors_26-03-24_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-03-24, minutes: Board of Supervisors minutes 2026-03-24, https://legistar.granicus.com/pima/meetings/2026/3/1798_M_Board_of_Supervisors_26-03-24_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "WILMOT ROAD REZONING Wilmot 8890, L.L.C., represented by Solace Energy Center, L.L.C., request a rezoning of approximately 18.02 acres (Parcel Code 140-45-0340) from the SH (TDR-RA) (Suburban Homestead-Transfer of Development Rights - Urban Receiving Area) zone to the Cl-2 (TDR-RA) (General Industri"
+  - "Gila River Indian Community State-Shared Revenue Program Funds RESOLUTION NO. 2026 - 16, of the Board of Supervisors, to approve acceptance of Gila River Indian Community State-Shared Revenue Program funds and pass-through to the entity in Pima County selected by the Gila River Indian Community."
+  - "Valencia Garden Apartments $1,740.00;"
+- Pima County Board of Supervisors, 2025-10-14, agenda: Board of Supervisors agenda 2025-10-14, https://legistar.granicus.com/pima/meetings/2025/10/1761_A_Board_of_Supervisors_25-10-14_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-10-14, minutes: Board of Supervisors minutes 2025-10-14, https://legistar.granicus.com/pima/meetings/2025/10/1761_M_Board_of_Supervisors_25-10-14_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Final Plat With Assurances P25FP00009, Ocotillo Ridge being a Replat of Ocotillo Ridge, Block 1 Lots 451-616, Block 2 Lots 241-450, Block 3 Lots 76-240, and Block 4 Lots 1-75."
+  - "Gila River Indian Community State Shared Revenue Program Funds RESOLUTION NO. 2025 - 42, of the Board of Supervisors, to approve acceptance of Gila River Indian Community State-Shared Revenue Program funds and pass-through to the entity in Pima County selected by the Gila River Indian Community."
+  - "Project Design and Construction 54. 20 Digit Design, to provide for artist services for Valencia Road:"
+- Pima County Board of Supervisors, 2024-07-02, packet: DSD_P23CU00012, https://webapi.legistar.com/v1/pima/Matters/18695/Attachments/37318/File
+  - Agenda item: (Clerk’s Note: The applicant requests this item be heard prior to consideration of Agenda Item Nos. 50 and 51.) Hearing - Conditional Use Permit P23CU00012, ANDRADA INVESTMENTS, L.L.C., ET AL. - S. WI
+  - Also mentions: conditional use, cup, site plan
+  - "Stephanie Rush Wilmot Energy Center II, LLC 700 Universe Blvd ESE Juno Beach, FL 33408 DISTRICT: 4 STAFF CONTACT:"
+  - "WILMOT ROAD Andrada Investments, LLC et. al., represented by Wilmot Energy Center II, request a Type II Conditional Use Permit for a utility-scale renewable energy facility in accordance with Section 18.07.030.Q of the Pima County Zoning Code, in the Conditional RH (Rural Homestead) , TR (Transition"
+  - "One (1) of these speakers had also submitted a letter of protesUopposition to the proposed solar farm prior to the public hearing; it did not distinguish between the allowed REID portion and the proposed CUP portion."
+  - "The speaker's comments made at the public hearing expressed a general displeasure with what she believes was poor and insufficient information provided to the public by the applicant and by Pima County."
+  - "P23C U00012 Page 2 of 3 A second speaker raised questions about access for nearby property owners , dust control during and after construction , the treatment of wildlife encountered during construction , potential impact upon existing private potable wells, and downstream impacts upon existing drai"
+
+### Griffith Energy power station (L100000402304), mohave County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-18, packet: November 18, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11182026-3889?packet=true
+  - "Skyline Battery Energy Storage System (BESS) Case #:"
+  - "Development of the site shall be in substantial conformance with the Zoning Exhibit entitled “Z260039 – Skyline Battery Energy Storage System (BESS) – Zoning Exhibit“, consisting of 1 full-size sheet, dated September 21, 2026 except as modified by the following conditions."
+  - "The IUPD overlay is applied to restrict the use of the site for exclusively to solar power generation, battery energy storage systems (BESS) and ancillary uses."
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+- City of Mesa, 2026-12-01, agenda: City Council agenda 2026-12-01, https://legistar1.granicus.com/Mesa/meetings/2026/12/4494_A_City_Council_26-12-01_Meeting_Agenda.pdf
+  - "For an agenda item for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of speakers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizen present," a person may speak on general issues within the Council's jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers is limited to three and each speaker is li"
+  - "Approval with conditions (Vote: 7-0) *5-b 26-0984 ZON26-00129 "Ellsworth I Energy Center" 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue."
+  - "This request will allow for a Battery Energy Storage System Facility."
+  - "Brooks Griffith, Sunbelt Investment Holdings, Inc, owner;"
+
+### Ocotillo power station (L100000401710), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-10-21, packet: October 21, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_10212026-3866?packet=true
+  - Also mentions: site plan, special use, sup
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Commission Recommendation:"
+  - "Inc., South Meridian Road, Apache Junction, Arizona."
+  - "Solar panels, battery storage containers, or ancillary electric generation structures shall not contribute to lot coverage calculations. 3."
+  - "Minimum Loading & Unloading: 1 loading and unloading space for each 10,000 square feet of industrial floor area. 4. 1 loading and unloading space for each 250,000 square feet of data center floor area. 1 loading and unloading space for every 25,000 square feet of commercial floor area. 5."
+  - "Data Center: 1 space per 10,000 sf. 7."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-10, packet: September 10, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09102026-3844?packet=true
+  - Also mentions: site plan, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Recommendation:"
+  - "This site is in a very remote part of the County with the nearest Sherrif’s office, fire stations, schools, and hospitals in Gila Bend 40 miles to the west or in Casa Grande 30 miles east of the site."
+  - "Shadow Country Police Sniper Range Legal Description 7S-1E-15 Applicant Applicant Phone/Email 6028033778 Sara GilBride Case Address Parcel Primary: 300-34-018G SU250043 67605 S VEKOL VALLEY RD GILA BEND, AZ 85337 GILA BEND, AZ 85337 Generated August 12, 2026 10:12 AM Gross Acres: 40 approx."
+  - "He completed his third formal class in November 2025 at the Gila River Police training facility, instructing 19 students from 11 agencies due to the high regional demand for qualified SWAT snipers."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-02, packet: September 2, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09022026-3836?packet=true
+  - Also mentions: pad, rezon
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "Perimeter Setback to drive-through speaker/menu board: 200' adjacent to any rural or residential zone boundary. 8."
+  - "Warehouse/Data Center Uses: 1 space per 2,500 square feet 3."
+  - "Perimeter Setback to drive-through speaker/menu board: 100' adjacent to any rural or residential zone boundary. 8."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-08-06, packet: August 6, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_08062026-3815?packet=true
+  - Also mentions: pad, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "Minimum Lot Area 6,000 square feet 6,000 square feet Minimum Lot Width 60 feet 60 feet Maximum Lot Coverage 60% 60% As determined by use, per As determined by use, per Section Section 802 of the MCZO 802 of the MCZO Minimum Parking Warehouse Use: 1 space Warehouse/Data Center Uses: 1 per 1,000 squar"
+  - "Long-term employment will be created by the development of uses with highly skilled employment opportunities, such as warehouses, data centers, and power generation uses."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-23, packet: July 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07232026-3806?packet=true
+  - Leads named: Mariposa
+  - Also mentions: pad, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Mariposa Energy Park Applicant:"
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "The project has met all citizen notification, outreach, and reporting requirements as outlined in the zoning ordinance and citizen participation report. • Policy L1.5 Review development proposals along major streets and adjacent to existing and approved land uses to determine compatibility with thos"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-11, packet: June 11, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06112026-3770?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "The parcel is located on the top of a raised ‘bluff’ that is the river terrace along the east side of the Agua Fria river."
+  - "To the west and south, the Site abuts Arizona State Land Department (ASLD) land that is undeveloped and constrained by the Agua Fria River and multiple 500 kV transmission lines."
+  - "Location Current Use Current Zoning Onsite Residence and Auto Repair RU-43 North Residence and ATV/Jet Ski Repair RU-43 East 107th Ave and Residential Subdivision R1-8 South Vacant, Arizona State Land (Peoria) PAD West Vacant, Agua Fria River, Transmission Lines RU-43 LOCATION AND ACCESSIBILITY The "
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+- Cochise County, 2026-04-03, agenda: Board of Health Regular Meeting Agenda agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_04032026-328
+  - "Virtual or In Person Benson Hospital 450 S Ocotillo Ave, Benson, AZ 85602 Ocotillo Room Pursuant to A.R.S. §38-431.02, notice is hereby given that the Cochise County Board of Health will hold a regular meeting on Friday, April 3rd, from 9:00 AM to 10:30 AM, telephonically and virtually through Micro"
+- Cochise County, 2026-04-03, minutes: Board of Health Regular Meeting Agenda minutes, https://www.cochise.az.gov/AgendaCenter/ViewFile/Minutes/_04032026-328
+  - "Ocotillo Ave, Benson, AZ 85602 Members Present:"
+- City of Mesa, 2026-03-11, packet: Landscpae Plan, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77829/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - "N:\04327\CADD\Preliminary\LS-PRE-LSCAPE.dwg SRP SUBSTATION (NOT-A-PART) 3 -26 1-2 Print Date:"
+  - "ALL PLANTS SHALL BE PER APPROVED SCREENED APACHE AMBROSIA DELTOIDEA TRIANGLELEAF BURSAGE 5 GAL."
+  - "FOUQUIERIA SPLENDENS OCOTILLO 6`-8` HT. - 6 CANES 6 CANES HESPERALOE PARVIFLORA 'PERPA' BRAKELIGHTS® RED YUCCA 5 GAL."
+  - "YUCCA RUPICOLA TWISTLEAF YUCCA 5 GAL."
+  - "(3) 36" BOX INERT MATERIALS 6 SYMBOL DESCRIPTION QTY 1" SCREENED APACHE THIS PLAN IS BEING SUBMITTED IN SUPPORT OF CITY OF MESA LANS BROWN ROCK 501,924 AT 2" MIN."
+- Pima County Board of Supervisors, 2026-10-27, agenda: Board of Supervisors agenda 2026-10-27, https://legistar.granicus.com/pima/meetings/2026/10/1831_A_Board_of_Supervisors_26-10-27_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-10-27, minutes: Board of Supervisors minutes 2026-10-27, https://legistar.granicus.com/pima/meetings/2026/10/1831_M_Board_of_Supervisors_26-10-27_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hearing - Rezoning Closure Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests closure for an approximate 95.4 acre rezoning (Parcel Codes 210-23-003C, 210-23-003D, 210-13-003E, 210-13-003F and 210-13-003G) from the GR-1 (Rural"
+  - "Valencia Road and west of and adjacent to Mark Road."
+  - "Hearing - Rezoning Time Extension Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests a five-year time extension."
+- Pima County Board of Supervisors, 2026-01-20, agenda: Board of Supervisors agenda 2026-01-20, https://legistar.granicus.com/pima/meetings/2026/1/1794_A_Board_of_Supervisors_26-01-20_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-01-20, minutes: Board of Supervisors minutes 2026-01-20, https://legistar.granicus.com/pima/meetings/2026/1/1794_M_Board_of_Supervisors_26-01-20_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road addressed as 6400 S."
+  - "Final Plat With Assurances P18FP00020, Saguaro Ridge Estates, Lots 1-26 and Common Areas “A, B, C”."
+  - "Global Water-Ocotillo Water Company Inc., to provide a Non-Exclusive Right-of-Way Use License for Public Utility Facilities, no cost/25 year term (SC2500000664) This item was approved on the Consent Calendar."
+- Pima County Board of Supervisors, 2025-10-14, agenda: Board of Supervisors agenda 2025-10-14, https://legistar.granicus.com/pima/meetings/2025/10/1761_A_Board_of_Supervisors_25-10-14_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-10-14, minutes: Board of Supervisors minutes 2025-10-14, https://legistar.granicus.com/pima/meetings/2025/10/1761_M_Board_of_Supervisors_25-10-14_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Final Plat With Assurances P25FP00009, Ocotillo Ridge being a Replat of Ocotillo Ridge, Block 1 Lots 451-616, Block 2 Lots 241-450, Block 3 Lots 76-240, and Block 4 Lots 1-75."
+  - "Gila River Indian Community State Shared Revenue Program Funds RESOLUTION NO. 2025 - 42, of the Board of Supervisors, to approve acceptance of Gila River Indian Community State-Shared Revenue Program funds and pass-through to the entity in Pima County selected by the Gila River Indian Community."
+  - "Project Design and Construction 54. 20 Digit Design, to provide for artist services for Valencia Road:"
+- Pima County Board of Supervisors, 2024-04-16, agenda: Board of Supervisors agenda 2024-04-16, https://legistar.granicus.com/pima/meetings/2024/4/1697_A_Board_of_Supervisors_24-04-16_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-04-16, minutes: Board of Supervisors minutes 2024-04-16, https://legistar.granicus.com/pima/meetings/2024/4/1697_M_Board_of_Supervisors_24-04-16_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Saguaro Crest Place, and addressed as 5400 S."
+  - "Ocotillo Apartments Tucson $4,315.00;"
+
+### Project Baccara power station (L100001064458), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-23, minutes: July 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_07232026-3806
+  - Leads named: Mariposa, Project Baccara
+  - "Mariposa Energy Park Applicant:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Mariposa Energy Park”, consisting of 20 pages, dated April 28, 2026, except as modified by the following conditions. c."
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "He’s speaking in opposition on behalf of himself and several neighbors within 300 feet of the zoning request."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, minutes: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_04092026-3711
+  - Leads named: Project Baccara
+  - Also mentions: air quality
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "Johnson presented MCP250007 and noted this request is a Military Compatibility Permit (MCP) without a Plan of Development (POD) for utility land uses to include a gas power generation facility and data center on a 160-acre site located north of Olive Road and approximately ½-mile west of Litchfield "
+  - "The uses proposed include natural gas power generating facility with turbines, backup power with propane and diesel, field electrical substation, data center buildings and appurtenances, screening, parking and security."
+  - "For data center uses parking reduced to 10,000 sq. ft. of data center floorspace."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+
+### Red Hawk power station (L100000401711), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-02-25, packet: February 25, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_02252026-3642?packet=true
+  - Also mentions: rezon, site plan
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the east Mesa / Apache Junction area Commission February 25, 2026 Board of Supervisors’ Hearing – P&Z Agenda Page 2 of 6 Recommendation:"
+  - "Apache Trail is maintained by ADOT."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the east Mesa / Apache Junction area Site Size:"
+  - "The CUPD overlay is being requested in order to waive the required 25’ x 25’ sight visibility triangles (SVTs) where the driveway intersects Apache Trail due to the narrowness of the site, it is not feasible to provide SVTs without impacting the proposed development layout."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Site Size:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-01-22, packet: January 22, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & Go To Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_01222026-3558?packet=true
+  - Also mentions: rezon, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Recommendation:"
+  - "Generally located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction area Site Size:"
+  - "The site is located 335 feet west of the SW Corner of Apache Trl. and Meridian Rd. in the Apache Junction and east Mesa area."
+  - "The site currently has split zoning with R1-8 towards the rear of the lot and C-3 along the Apache Trail frontage."
+
+### Saguaro (AZ) power station (L100000401712), pinal County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-10-21, packet: October 21, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_10212026-3866?packet=true
+  - Also mentions: site plan, special use, sup
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Commission Recommendation:"
+  - "Inc., South Meridian Road, Apache Junction, Arizona."
+  - "Solar panels, battery storage containers, or ancillary electric generation structures shall not contribute to lot coverage calculations. 3."
+  - "Minimum Loading & Unloading: 1 loading and unloading space for each 10,000 square feet of industrial floor area. 4. 1 loading and unloading space for each 250,000 square feet of data center floor area. 1 loading and unloading space for every 25,000 square feet of commercial floor area. 5."
+  - "Data Center: 1 space per 10,000 sf. 7."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-10, packet: September 10, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09102026-3844?packet=true
+  - Also mentions: site plan, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Recommendation:"
+  - "This site is in a very remote part of the County with the nearest Sherrif’s office, fire stations, schools, and hospitals in Gila Bend 40 miles to the west or in Casa Grande 30 miles east of the site."
+  - "Shadow Country Police Sniper Range Legal Description 7S-1E-15 Applicant Applicant Phone/Email 6028033778 Sara GilBride Case Address Parcel Primary: 300-34-018G SU250043 67605 S VEKOL VALLEY RD GILA BEND, AZ 85337 GILA BEND, AZ 85337 Generated August 12, 2026 10:12 AM Gross Acres: 40 approx."
+  - "He completed his third formal class in November 2025 at the Gila River Police training facility, instructing 19 students from 11 agencies due to the high regional demand for qualified SWAT snipers."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-23, packet: July 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07232026-3806?packet=true
+  - Leads named: Mariposa
+  - Also mentions: pad, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Mariposa Energy Park Applicant:"
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "The project has met all citizen notification, outreach, and reporting requirements as outlined in the zoning ordinance and citizen participation report. • Policy L1.5 Review development proposals along major streets and adjacent to existing and approved land uses to determine compatibility with thos"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-11, packet: June 11, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06112026-3770?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "The parcel is located on the top of a raised ‘bluff’ that is the river terrace along the east side of the Agua Fria river."
+  - "To the west and south, the Site abuts Arizona State Land Department (ASLD) land that is undeveloped and constrained by the Agua Fria River and multiple 500 kV transmission lines."
+  - "Location Current Use Current Zoning Onsite Residence and Auto Repair RU-43 North Residence and ATV/Jet Ski Repair RU-43 East 107th Ave and Residential Subdivision R1-8 South Vacant, Arizona State Land (Peoria) PAD West Vacant, Agua Fria River, Transmission Lines RU-43 LOCATION AND ACCESSIBILITY The "
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-10, packet: June 10, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06102026-3753?packet=true
+  - Also mentions: rezon, site plan, special use
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Case #:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-20, packet: May 20, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05202026-3738?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The site is within Litchfield Park Elementary School District #79 and Agua Fria Union High School District #16."
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, minutes: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_05072026-3734
+  - Also mentions: site plan
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, packet: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05072026-3734?packet=true
+  - Also mentions: pad, rezon, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Saguaro Blossom Pet Spa Expansion Applicant:"
+  - "A concurrent application for a zone change from Rural-43 to IND-3 IUPD has been submitted without a precise plan of development to allow future development of the subject site for warehousing, manufacturing, energy production, and a data center. 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-23, packet: April 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04232026-3722?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+- Town of Gila Bend, 2025-02-25, agenda: Agenda for the Tuesday, February 25, 2025 Council meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02252025-492
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday February 11, 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue MINUTES I."
+  - "However, members of the Council shall not discuss or take legal action on any matters during an open call to the public unless the matters are properly noticed for discussion and legal action.) Stacey Young-resident, provided Council with a document and letter regarding the Gila Bend Estates."
+  - "The document is a declaration of restrictions for the Gila Bend Estates recorded in 1959."
+  - "Town Planner Sandra Hoffman with Logan Simpson will present to Council the proposed update for Articles I-III of the Town of Gila Bend Zoning Code."
+  - "The Mayor and Council may discuss and possibly take action to approve an amendment to the Hallmark Landscape and Design, Inc contract in an amount not to exceed $44,934 to allow for saguaro rib covering over the framework of steel ramadas, shade structure and privacy screening for the restroom, rail"
+- Town of Gila Bend, 2025-02-11, agenda: Action Minutes from the February 11, 2025 Council Meeting. agenda, https://www.gilabendaz.org/AgendaCenter/ViewFile/Agenda/_02112025-491
+  - "NOTICE OF A PUBLIC MEETING GILA BEND TOWN COUNCIL Tuesday February 11 , 2025; 6:00pm Gila Bend Unified School District Media Center 308 North Martin Avenue STATEMENT OF COUNCIL ACTION I."
+  - "However, members of the Council shall not discuss or take legal action on any matters during an open call to the public unless the matters are properly noticed for discussion and legal action.) Stacey Young-resident, provided Council with a document and letter regarding the Gila Bend Estates."
+  - "The document is a declaration of restrictions for the Gila Bend Estates recorded in 1959."
+  - "Town Planner Sandra Hoffman with Logan Simpson will present to Council the proposed update for Articles I-III of the Town of Gila Bend Zoning Code."
+  - "The Mayor and Council may discuss and possibly take action to approve an amendment to the Hallmark Landscape and Design, Inc contract in an amount not to exceed $44,934 to allow for saguaro rib covering over the framework of steel ramadas, shade structure and privacy screening for the restroom, rail"
+- Pima County Board of Supervisors, 2026-11-24, agenda: Board of Supervisors agenda 2026-11-24, https://legistar.granicus.com/pima/meetings/2026/11/1834_A_Board_of_Supervisors_26-11-24_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-11-24, minutes: Board of Supervisors minutes 2026-11-24, https://legistar.granicus.com/pima/meetings/2026/11/1834_M_Board_of_Supervisors_26-11-24_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "The proposed geographic area for the Special Area Policy is portions of unincorporated Pima County generally located east of Sabino Creek, south and west of the Coronado National Forest, north and west of Saguaro National Park Rincon Mountain District, and north and east of the Tucson City limits, c"
+  - "HSL Saguaro National, L.L.C. $6,000.00;"
+- Pima County Board of Supervisors, 2026-10-27, agenda: Board of Supervisors agenda 2026-10-27, https://legistar.granicus.com/pima/meetings/2026/10/1831_A_Board_of_Supervisors_26-10-27_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-10-27, minutes: Board of Supervisors minutes 2026-10-27, https://legistar.granicus.com/pima/meetings/2026/10/1831_M_Board_of_Supervisors_26-10-27_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hearing - Rezoning Closure Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests closure for an approximate 95.4 acre rezoning (Parcel Codes 210-23-003C, 210-23-003D, 210-13-003E, 210-13-003F and 210-13-003G) from the GR-1 (Rural"
+  - "Valencia Road and west of and adjacent to Mark Road."
+  - "Hearing - Rezoning Time Extension Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests a five-year time extension."
+- Pima County Board of Supervisors, 2026-09-22, packet: CA_CoalitionSonoranDesertProtCommLtr_9-22-26, https://webapi.legistar.com/v1/pima/Matters/21867/Attachments/44365/File
+  - Agenda item: Moratorium on Data Center Development RESOLUTION NO. 2026 - 56, of the Board of Supervisors, implementing a moratorium on data center development. File ID 20801
+  - "Agenda item no. 18, RESOLUTION NO. 2026 - 56, of the Board of Supervisors, Bat Conservation International implementing a moratorium on data center development."
+  - "Center for Biological Diversity The Coalition for Sonoran Desert Protection supports a 120-day moratorium on new data Center for Environmental centers while Pima County develops a zoning code text amendment specifically for these Ethics facilities."
+  - "Friends oflronwood Forest Friends of Saguaro National Park Friends ofTortolita Sincerely, Gates Pass Area Neighborhood Association ..1 ... 1."
+- Pima County Board of Supervisors, 2026-07-14, agenda: Board of Supervisors agenda 2026-07-14, https://legistar.granicus.com/pima/meetings/2026/7/1821_A_Board_of_Supervisors_26-07-14_Online_Agenda.pdf
+  - Also mentions: development agreement
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-07-14, minutes: Board of Supervisors minutes 2026-07-14, https://legistar.granicus.com/pima/meetings/2026/7/1821_M_Board_of_Supervisors_26-07-14_Meeting_Summary.pdf
+  - Also mentions: development agreement
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Drexel to Valencia East Bank Restoration, extend contract term to 12/31/29, amend contractual language and scope of services, Regional Flood Control District Tax Levy Fund, contract amount $593,247.02 (PO2600002611) Administering Department:"
+  - "The DMA boundary update will allow the Town of Marana to provide wastewater service to new development in Saguaro Bloom Blocks 9 and 10."
+  - "GAC Star Valley, L.L.C., to provide a Development Agreement - Camino Verde and Valencia Intersection Improvements, Pima County, Arizona, Roadway Development Impact Fees - West Service Area Fund, contract amount $3,200,000.00/25 year term (PO2600020471) This item was approved on the Consent Calendar."
+- Pima County Board of Supervisors, 2026-06-09, agenda: Board of Supervisors agenda 2026-06-09, https://legistar.granicus.com/pima/meetings/2026/6/1804_A_Board_of_Supervisors_26-06-09_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-06-09, minutes: Board of Supervisors minutes 2026-06-09, https://legistar.granicus.com/pima/meetings/2026/6/1804_M_Board_of_Supervisors_26-06-09_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Saguaro National Park Arizona, Amendment No. 3, to provide an intergovernmental agreement for law enforcement dispatch services and the management of associated records, extend contract term to 6/30/27 and amend contractual language, contract amount $26,385.00 revenue (CTN_SD-23-107) This item was a"
+- Pima County Board of Supervisors, 2026-05-26, agenda: Board of Supervisors agenda 2026-05-26, https://legistar.granicus.com/pima/meetings/2026/5/1816_A_Board_of_Supervisors_26-05-26_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-05-26, minutes: Board of Supervisors minutes 2026-05-26, https://legistar.granicus.com/pima/meetings/2026/5/1816_M_Board_of_Supervisors_26-05-26_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Town of Marana, to provide sewage conveyance and treatment services to Saguaro Bloom 9 and 10, Lots 1 - 174, Blocks 1 - 4 and Common Areas A - C, no cost/100 year term (SC2600000083) This item was approved on the Consent Calendar. 17."
+- Pima County Board of Supervisors, 2026-03-24, packet: DSD_P25RZ00002_SiteAnalysis, https://webapi.legistar.com/v1/pima/Matters/21062/Attachments/42615/File
+  - Agenda item: Hearing - Rezoning P25RZ00002, WILMOT 8890, L.L.C. - S. WILMOT ROAD REZONING Wilmot 8890, L.L.C., represented by Solace Energy Center, L.L.C., request a rezoning of approximately 18.02 acres (Parcel C
+  - Also mentions: rezon, site plan
+  - "SOLACE ENERGY CENTER Rezoning Application from SH to CI-2 8890 S Wilmot Road, Tucson, AZ 85756 Job No. 25008251 Prepared for:"
+  - "Solace Energy Center, LLC 3210 21st Street San Francisco, CA 94110 Prepared by:"
+  - "Atwell, LLC 4900 N Scottsdale Road | Suite 1600 Scottsdale, AZ 85251 January 6, 2026 SOLACE ENERGY CENTER Rezoning Application from SH to CI-2 TABLE OF CONTENTS I."
+  - "The surrounding properties are designated as follows: • North – HIU • South – City of Tucson • East – HIU & City of Tucson • West – HIU ATWELL, LLC SOLACE ENERGY CENTER | REZONING APPLICATION FROM SH TO CI-2 PAGE 1 8890 S Wilmot Road, Tucson, AZ 85756 I.A.5 SURROUNDING LAND USES The surrounding prop"
+  - "ATWELL, LLC SOLACE ENERGY CENTER | REZONING APPLICATION FROM SH TO CI-2 PAGE 2 8890 S Wilmot Road, Tucson, AZ 85756 TOPOGRAPHY AND GRADING I.B.1 TOPOGRAPHIC CHARACTERISTICS The site is relatively flat."
+- Pima County Board of Supervisors, 2026-01-20, agenda: Board of Supervisors agenda 2026-01-20, https://legistar.granicus.com/pima/meetings/2026/1/1794_A_Board_of_Supervisors_26-01-20_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-01-20, minutes: Board of Supervisors minutes 2026-01-20, https://legistar.granicus.com/pima/meetings/2026/1/1794_M_Board_of_Supervisors_26-01-20_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road addressed as 6400 S."
+  - "Final Plat With Assurances P18FP00020, Saguaro Ridge Estates, Lots 1-26 and Common Areas “A, B, C”."
+  - "Global Water-Ocotillo Water Company Inc., to provide a Non-Exclusive Right-of-Way Use License for Public Utility Facilities, no cost/25 year term (SC2500000664) This item was approved on the Consent Calendar."
+- Pima County Board of Supervisors, 2025-12-16, agenda: Board of Supervisors agenda 2025-12-16, https://legistar.granicus.com/pima/meetings/2025/12/1766_A_Board_of_Supervisors_25-12-16_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-12-16, minutes: Board of Supervisors minutes 2025-12-16, https://legistar.granicus.com/pima/meetings/2025/12/1766_M_Board_of_Supervisors_25-12-16_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Pursuant to A.R.S. §11-251(9), this item requires the unanimous consent of the Board.) Surplus Property Staff requests approval to sell surplus property consisting of 400.82 acres of vacant land to the National Park Service, located north of Gates Pass Road and east of Kinney Road within and adjacen"
+  - "Binding Memorandum of Agreement Houghton Data Center Project Discussion/Direction/Action:"
+  - "Consideration of Binding Memorandum of Agreement with Humphrey’s Peak Properties, L.L.C., a single purpose entity of Beale Infrastructure, outlining Community Benefit Commitments by Beale Infrastructure in connection with development of the Data Center Project known as Project Blue."
+- Pima County Board of Supervisors, 2025-08-18, packet: BOS_ZoningforDataCenters_CSDPCommentLetter_8-15-25, https://webapi.legistar.com/v1/pima/Matters/20113/Attachments/40909/File
+  - Agenda item: Zoning for Data Centers Discussion/Direction/Action: Directing Development Services Department staff to initiate a zoning code text amendment requiring additional review and public processes on CI-2 z
+  - "Agenda addendum item no. 3, Zoning for Data Centers ;"
+  - "Friends of Saguaro National PP yp Park . ."
+  - "Friends of Tortlita We appreciate the county’s commitment to ensuring that proposed data centers and other 加 large water and electricity users are subject to effective, thorough review via the Planning Gates Pass Area , 000 , , . ."
+- Pima County Board of Supervisors, 2025-07-01, agenda: Board of Supervisors agenda 2025-07-01, https://legistar.granicus.com/pima/meetings/2025/7/1755_A_Board_of_Supervisors_25-07-01_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-07-01, minutes: Board of Supervisors minutes 2025-07-01, https://legistar.granicus.com/pima/meetings/2025/7/1755_M_Board_of_Supervisors_25-07-01_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Drexel Heights Fire District on behalf of Valley Emergency Communication Center, Amendment No. 5, to provide for data center racks and GIS services, extend contract term to 6/30/26, amend contractual language and scope of services, contract amount $18,000.00 revenue (CTN-IT-20-89) Motion by Supervis"
+  - "Saguaro National Park Arizona, Amendment No. 2, to provide an intergovernmental agreement for law enforcement dispatch services and the management of associated records, extend contract term to 6/30/26 and amend contractual language, contract amount $26,385.00 revenue (CTN-SD-23-107) Motion by Super"
+- Pima County Board of Supervisors, 2024-07-02, packet: DSD_P23CU00012, https://webapi.legistar.com/v1/pima/Matters/18695/Attachments/37318/File
+  - Agenda item: (Clerk’s Note: The applicant requests this item be heard prior to consideration of Agenda Item Nos. 50 and 51.) Hearing - Conditional Use Permit P23CU00012, ANDRADA INVESTMENTS, L.L.C., ET AL. - S. WI
+  - Also mentions: conditional use, cup, site plan
+  - "Stephanie Rush Wilmot Energy Center II, LLC 700 Universe Blvd ESE Juno Beach, FL 33408 DISTRICT: 4 STAFF CONTACT:"
+  - "WILMOT ROAD Andrada Investments, LLC et. al., represented by Wilmot Energy Center II, request a Type II Conditional Use Permit for a utility-scale renewable energy facility in accordance with Section 18.07.030.Q of the Pima County Zoning Code, in the Conditional RH (Rural Homestead) , TR (Transition"
+  - "One (1) of these speakers had also submitted a letter of protesUopposition to the proposed solar farm prior to the public hearing; it did not distinguish between the allowed REID portion and the proposed CUP portion."
+  - "The speaker's comments made at the public hearing expressed a general displeasure with what she believes was poor and insufficient information provided to the public by the applicant and by Pima County."
+  - "P23C U00012 Page 2 of 3 A second speaker raised questions about access for nearby property owners , dust control during and after construction , the treatment of wildlife encountered during construction , potential impact upon existing private potable wells, and downstream impacts upon existing drai"
+- Pima County Board of Supervisors, 2024-05-21, agenda: Board of Supervisors agenda 2024-05-21, https://legistar.granicus.com/pima/meetings/2024/5/1699_A_Board_of_Supervisors_24-05-21_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-05-21, minutes: Board of Supervisors minutes 2024-05-21, https://legistar.granicus.com/pima/meetings/2024/5/1699_M_Board_of_Supervisors_24-05-21_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Saguaro Crest Place, and addressed as 5400 S."
+- Pima County Board of Supervisors, 2024-04-16, agenda: Board of Supervisors agenda 2024-04-16, https://legistar.granicus.com/pima/meetings/2024/4/1697_A_Board_of_Supervisors_24-04-16_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-04-16, minutes: Board of Supervisors minutes 2024-04-16, https://legistar.granicus.com/pima/meetings/2024/4/1697_M_Board_of_Supervisors_24-04-16_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Saguaro Crest Place, and addressed as 5400 S."
+  - "Ocotillo Apartments Tucson $4,315.00;"
+- Pima County Board of Supervisors, 2024-01-23, agenda: Board of Supervisors agenda 2024-01-23, https://legistar.granicus.com/pima/meetings/2024/1/1691_A_Board_of_Supervisors_24-01-23_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-01-23, minutes: Board of Supervisors minutes 2024-01-23, https://legistar.granicus.com/pima/meetings/2024/1/1691_M_Board_of_Supervisors_24-01-23_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Saguaro National Park Arizona, Amendment No. 1, to provide an intergovernmental agreement for law enforcement dispatch services and the management of associated records, extend contract term to 6/30/25 and amend contractual language, contract amount $33,730.00 revenue (CTN-SD-23-107) Motion by Chair"
+
+### Santan power station (L100000402265), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-10, packet: June 10, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06102026-3753?packet=true
+  - Also mentions: rezon, site plan, special use
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Case #:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-20, packet: May 20, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05202026-3738?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The site is within Litchfield Park Elementary School District #79 and Agua Fria Union High School District #16."
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, packet: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05072026-3734?packet=true
+  - Also mentions: pad, rezon, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Saguaro Blossom Pet Spa Expansion Applicant:"
+  - "A concurrent application for a zone change from Rural-43 to IND-3 IUPD has been submitted without a precise plan of development to allow future development of the subject site for warehousing, manufacturing, energy production, and a data center. 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-23, packet: April 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04232026-3722?packet=true
+  - Also mentions: air quality, annex, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "If annexed into Gilbert, this STREET A CITY OF GILBERT CONTROL NETWORK NAVD88 ELEVATION=1287.02 SWC CHANDLER HEIGHTS AND VAL VISTA 50 FINISH FLOOR CERTIFICATION PRELIMINARY PLAT area will become part of the Santan Character area."
+  - "POLICE GILBERT POLICE, SAN TAN SUBSTATION FRONT YARD 40' 10' PROPERTY LINE FIRE GILBERT FIRE DEPARTMENT STATION NO. 8 SIDE YARD none ( 10' adjacent to rural/residential zoning district ) none none SECTION LINE GERMANN ROAD SCHOOL DISTRICT GILBERT UNIFIED #41 GILBERT UNIFIED SCHOOL DISTRICT EASEMENT "
+  - "The property fronts El Mirage Road, across which the Agua Fria River corridor contains active industrial mining operations. 3."
+  - "Litchfield Park Elementary School District #79 & Agua Fria Union High School District #16 Fire:"
+- City of Mesa, 2026-09-28, agenda: City Council agenda 2026-09-28, https://legistar1.granicus.com/Mesa/meetings/2026/9/4477_A_City_Council_26-09-28_Meeting_Agenda.pdf
+  - "For an agenda item for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of speakers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizens present," a person may speak on general issues within the Council's jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers is limited to three and each speaker is l"
+  - "(Primary) and Quail Construction, LLC (Secondary) by $1,175,945, from $1,450,000 in a combined total amount not to exceed $2,625,945, through 12/3/2026 (Year 3) and by $1,543,743 from $1,350,000 in a combined total amount not to exceed $2,893,743 annually for Years 4 and 5. 5 Take action on the foll"
+  - "(Maximum of three speakers for three minutes per speaker.) 8 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2025-03-17, agenda: City Council agenda 2025-03-17, https://legistar1.granicus.com/Mesa/meetings/2025/3/4305_A_City_Council_25-03-17_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2024-05-06, agenda: City Council agenda 2024-05-06, https://legistar1.granicus.com/Mesa/meetings/2024/5/3966_A_City_Council_24-05-06_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "Located south of the Loop 202 SanTan freeway on the east side of Power Road (42± acres)."
+- City of Mesa, 2024-04-10, agenda: Planning and Zoning Board - Public Hearing agenda 2024-04-10, https://legistar1.granicus.com/Mesa/meetings/2024/4/4137_A_Planning_and_Zoning_Board_-_Public_Hearing_24-04-10_Meeting_Agenda.pdf
+  - "Located south of the Loop 202 SanTan freeway on the east side of Power Road."
+- City of Mesa, 2024-04-10, minutes: Planning and Zoning Board - Public Hearing minutes 2024-04-10, https://legistar1.granicus.com/Mesa/meetings/2024/4/4137_M_Planning_and_Zoning_Board_-_Public_Hearing_24-04-10_Meeting_Minutes.pdf
+  - "Located south of the Loop 202 SanTan freeway on the east side of Power Road."
+
+### Valencia power station (L100000402345), santa cruz County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-05, packet: November 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11052026-3886?packet=true
+  - Leads named: Desert Sun
+  - Also mentions: air quality, annex, rezon, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Desert Sun Power Plant Applicant:"
+  - "Generally located at the NEC of Powerline Rd. and Painted Rock Dam Rd. in the Gila Bend area Recommendation:"
+  - "Painted Rock Energy Center Applicant:"
+  - "Generally located at the northwest corner of the Painted Rock Dam Rd. and Powerline Rd. in the Gila Bend area Recommendation:"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+- City of Mesa, 2026-06-08, agenda: City Council agenda 2026-06-08, https://legistar1.granicus.com/Mesa/meetings/2026/6/4483_A_City_Council_26-06-08_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(District 3) *3-f 26-0562 Oro Brewing Company A bar is requesting a new Series 7 Beer and Wine Bar License for Oro Brewing Company LLC, 210 West Main Street - David Lawrence Valencia, agent."
+  - "(Citywide) Resolution No. 12545 *5-d 26-0551 Approval of a Fiber Access Agreement with the City of Apache Junction for Information Technology and Related Services."
+  - "(Maximum of three speakers for three minutes per speaker.) 7 Adjournment.¹ City of Mesa Page 7 Printed on 6/4/2026 City Council Meeting Agenda - Final June 8, 2026 ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item lis"
+- Pima County Board of Supervisors, 2026-10-27, agenda: Board of Supervisors agenda 2026-10-27, https://legistar.granicus.com/pima/meetings/2026/10/1831_A_Board_of_Supervisors_26-10-27_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-10-27, minutes: Board of Supervisors minutes 2026-10-27, https://legistar.granicus.com/pima/meetings/2026/10/1831_M_Board_of_Supervisors_26-10-27_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hearing - Rezoning Closure Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests closure for an approximate 95.4 acre rezoning (Parcel Codes 210-23-003C, 210-23-003D, 210-13-003E, 210-13-003F and 210-13-003G) from the GR-1 (Rural"
+  - "Valencia Road and west of and adjacent to Mark Road."
+  - "Hearing - Rezoning Time Extension Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests a five-year time extension."
+- Pima County Board of Supervisors, 2026-10-13, agenda: Board of Supervisors agenda 2026-10-13, https://legistar.granicus.com/pima/meetings/2026/10/1830_A_Board_of_Supervisors_26-10-13_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-10-13, minutes: Board of Supervisors minutes 2026-10-13, https://legistar.granicus.com/pima/meetings/2026/10/1830_M_Board_of_Supervisors_26-10-13_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road, Tucson. · Walgreens No. 15363, 4655 E."
+  - "Hearing - Rezoning Closure Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests closure for an approximate 95.4 acre rezoning (Parcel Codes 210-23-003C, 210-23-003D, 210-13-003E, 210-13-003F and 210-13-003G) from the GR-1 (Rural"
+  - "Valencia Road and west of and adjacent to Mark Road."
+- Pima County Board of Supervisors, 2026-09-22, agenda: Board of Supervisors agenda 2026-09-22, https://legistar.granicus.com/pima/meetings/2026/9/1828_A_Board_of_Supervisors_26-09-22_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-09-22, minutes: Board of Supervisors minutes 2026-09-22, https://legistar.granicus.com/pima/meetings/2026/9/1828_M_Board_of_Supervisors_26-09-22_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hearing - Rezoning Closure Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests closure for an approximate 95.4 acre rezoning (Parcel Codes 210-23-003C, 210-23-003D, 210-13-003E, 210-13-003F and 210-13-003G) from the GR-1 (Rural"
+  - "Valencia Road and west of and adjacent to Mark Road."
+  - "Rezoning Time Extension Co9-04-17, LEE PLAZA, L.C. - VALENCIA ROAD REZONING Mark Road, L.L.C., represented by Presidio Engineering, L.L.C., requests a five-year time extension."
+- Pima County Board of Supervisors, 2026-09-08, packet: DSD_P26SA00010_Part2, https://webapi.legistar.com/v1/pima/Matters/21811/Attachments/44207/File
+  - Agenda item: Hearing - Special Action - 138KV Power Substation Permit P26SA00010, STATE OF ARIZONA/TUCSON ELECTRIC POWER COMPANY - W. AJO HIGHWAY 138KV POWER SUBSTATION PERMIT State of Arizona, represented by Rene
+  - Also mentions: site plan
+  - "Future 138 kV transmission line to serve Tucson Estates from the Cottonwood Substation at Ajo and 1-10."
+  - "ACC line siting 2025-2026 The Existing 46 kV System is at Capacity Bopp-Donald and Bilby 46 kV substations and connecting feed- er lines will be replaced with a 138 kV transmission line and sub- station system to meet existing W~lll!l Locations of the 46 kV substations 01234567ÿ97 1 ÿ0ÿ000"
+  - "Tucson Estates Setbacks and Bufferyards • Tucson Estates Direction Feet Bufferyord Requirements North 140 D NA Substation Preliminary East 701 D NA South 293 D NA Design ASLD Lease KE 14-124573-00-100 • Transmission Structures BORAquaduct ··-· (Approx.) Required Pima County Setbacks - per 18.07040 a"
+  - "See Pima County correspolldence. ~~~'=' === 150 300 _\ - - -= ==Feet N Tucson Electric Power Tucson Electric Power PSP APN: 212-48-0070 01234567ÿ97 1 ÿ0ÿ0009990 Power Substation Permit Process June 2025 .J."
+  - "" ~\~,'GSm'iS e rs21, ....,_ "' '~ I I n- 9 n®MM rn-001 I =wm 19 I ~ nr J:"" ~ - - - ---- 1---~ "'" "~, n,_J~.~~U/~ ' D Substations I ., &j T4AC:"
+- Pima County Board of Supervisors, 2026-09-08, packet: DSD_P26SA00010_Slides_9-8-26, https://webapi.legistar.com/v1/pima/Matters/21811/Attachments/44274/File
+  - Agenda item: Hearing - Special Action - 138KV Power Substation Permit P26SA00010, STATE OF ARIZONA/TUCSON ELECTRIC POWER COMPANY - W. AJO HIGHWAY 138KV POWER SUBSTATION PERMIT State of Arizona, represented by Rene
+  - "Looking north at Tucson Mtns Locations of the 46 kV substations The Existing 46 kV System is at Capacity Bopp-Donald and Bilby 46 kV substations and connecting feeder lines will be replaced with - 0l :aemi- a 138 kV transmission line and .= ~--·-·--'· .-.."
+  - "Bilby substation substation system to meet existing and future electric demands."
+  - "Wlma0l ~ Slide 2 Tucson Electric Power Tucson Electric Power PSP APN: 212-48-0070 Qstcudy Ar't!a Cou nty Preserves Southwest Tu,cs,on 8 Circuiit Tie-in 1::,,,_ M[clv~le Substation ,1 A Planned Tu~on Estates Subst~tion R,e liability Project Surface Man.1gemt'nt ~ C ·0 Bu reau, of Reclamation I Tucson"
+  - "New transmission facilities will C •ti:! ·e u (a u,, replace older, lower-voltage equipment CJ Cl), that cannot keep pace with customers’ - W Valencia Rd growing energy needs."
+  - "Commercial • - • BOR Aquaduct (Approx.) Zoning Adjacent residential Land Use WAPA Substation Heavy Industrial r:::_: 15 Acre Lease Site CR-3 C"'_I Substation Footprint GR-1 C Subject Parcel Retail ~ = 1S Acre Lease Site Manufactured Home Land WAPA Site SH -- Single Family Residential 0 150 300 600 \"
+- Pima County Board of Supervisors, 2026-08-25, agenda: Board of Supervisors agenda 2026-08-25, https://legistar.granicus.com/pima/meetings/2026/8/1825_A_Board_of_Supervisors_26-08-25_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-08-25, minutes: Board of Supervisors minutes 2026-08-25, https://legistar.granicus.com/pima/meetings/2026/8/1825_M_Board_of_Supervisors_26-08-25_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Santa Cruz Irvington to Valencia Improvements, term date 8/25/26 to 6/30/30, Pima County Flood Control District Tax Levy Fund, contract amount $201,351.43 (PO2600022353) Administering Department:"
+  - "Durazo Construction Corporation, MW Morrissey Construction, L.L.C., and Sellers and Sons, Inc., to provide a Job Order Contract: historic preservation services, Various Funds, contract amount $2,000,000.00 (SC2600000423) Administering Department:"
+- Pima County Board of Supervisors, 2026-08-11, agenda: Board of Supervisors agenda 2026-08-11, https://legistar.granicus.com/pima/meetings/2026/8/1824_A_Board_of_Supervisors_26-08-11_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-08-11, minutes: Board of Supervisors minutes 2026-08-11, https://legistar.granicus.com/pima/meetings/2026/8/1824_M_Board_of_Supervisors_26-08-11_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road, Tucson, Series 9, Liquor Store, Person Transfer."
+  - "Establishing a 120-day Moratorium on Data Centers in Unincorporated Pima County Discussion/Direction/Action:"
+  - "Directing the County Administrator to work with PCAO and county departments to develop a resolution declaring a moratorium on data centers in unincorporated Pima County until the County has completed its zoning code text amendment process."
+- Pima County Board of Supervisors, 2026-07-14, agenda: Board of Supervisors agenda 2026-07-14, https://legistar.granicus.com/pima/meetings/2026/7/1820_A_Board_of_Supervisors_26-07-14_Online_Agenda.pdf
+  - "Historically Pima County Page 2 Printed on 7/13/2026 Board of Supervisors Meeting Agenda July 14, 2026 providing weekly mobile markets at both the Valencia and Quincie Douglas Pima County Library locations, PLAZA Mobile Market is under threat of going away entirely because of the cuts to the SNAP-Ed"
+- Pima County Board of Supervisors, 2026-07-14, minutes: Board of Supervisors minutes 2026-07-14, https://legistar.granicus.com/pima/meetings/2026/7/1820_M_Board_of_Supervisors_26-07-14_Meeting_Summary.pdf
+  - "Historically providing weekly mobile markets at both the Valencia and Quincie Douglas Pima County Library locations, PLAZA Mobile Market is under threat of going away entirely because of the cuts to the SNAP-Ed program in HR1, the One Big Beautiful Bill."
+- Pima County Board of Supervisors, 2026-07-14, agenda: Board of Supervisors agenda 2026-07-14, https://legistar.granicus.com/pima/meetings/2026/7/1821_A_Board_of_Supervisors_26-07-14_Online_Agenda.pdf
+  - Also mentions: development agreement
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-07-14, minutes: Board of Supervisors minutes 2026-07-14, https://legistar.granicus.com/pima/meetings/2026/7/1821_M_Board_of_Supervisors_26-07-14_Meeting_Summary.pdf
+  - Also mentions: development agreement
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Drexel to Valencia East Bank Restoration, extend contract term to 12/31/29, amend contractual language and scope of services, Regional Flood Control District Tax Levy Fund, contract amount $593,247.02 (PO2600002611) Administering Department:"
+  - "The DMA boundary update will allow the Town of Marana to provide wastewater service to new development in Saguaro Bloom Blocks 9 and 10."
+  - "GAC Star Valley, L.L.C., to provide a Development Agreement - Camino Verde and Valencia Intersection Improvements, Pima County, Arizona, Roadway Development Impact Fees - West Service Area Fund, contract amount $3,200,000.00/25 year term (PO2600020471) This item was approved on the Consent Calendar."
+- Pima County Board of Supervisors, 2026-04-21, agenda: Board of Supervisors agenda 2026-04-21, https://legistar.granicus.com/pima/meetings/2026/4/1800_A_Board_of_Supervisors_26-04-21_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Presentation of a proclamation to Kate Harrison, Communications Manager, Shelley Ain, Property Appraisal Supervisor, Danielle Rios, Department Personnel Coordinator, Stacey Bowman, Training and Education Coordinator, and Vanessa Valencia, Administrative Service Manager, Employee Recognition Committe"
+  - "Speakers shall have up to three minutes to speak."
+- Pima County Board of Supervisors, 2026-04-21, minutes: Board of Supervisors minutes 2026-04-21, https://legistar.granicus.com/pima/meetings/2026/4/1800_M_Board_of_Supervisors_26-04-21_Meeting_Summary.pdf
+  - "Presentation of a proclamation to Kate Harrison, Communications Manager, Shelley Ain, Property Appraisal Supervisor, Danielle Rios, Department Personnel Coordinator, Stacey Bowman, Training and Education Coordinator, and Vanessa Valencia, Administrative Service Manager, Employee Recognition Committe"
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "The Old West Building) to be occupied by the Pima County Sheriff’s Department for use as a temporary substation, extend contract term to 5/6/28 and amend contractual language, SD-Vail District Fund, contract amount $84,048.00 (CT_24-444) This item was approved on the Consent Calendar."
+- Pima County Board of Supervisors, 2026-03-24, agenda: Board of Supervisors agenda 2026-03-24, https://legistar.granicus.com/pima/meetings/2026/3/1798_A_Board_of_Supervisors_26-03-24_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-03-24, minutes: Board of Supervisors minutes 2026-03-24, https://legistar.granicus.com/pima/meetings/2026/3/1798_M_Board_of_Supervisors_26-03-24_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "WILMOT ROAD REZONING Wilmot 8890, L.L.C., represented by Solace Energy Center, L.L.C., request a rezoning of approximately 18.02 acres (Parcel Code 140-45-0340) from the SH (TDR-RA) (Suburban Homestead-Transfer of Development Rights - Urban Receiving Area) zone to the Cl-2 (TDR-RA) (General Industri"
+  - "Gila River Indian Community State-Shared Revenue Program Funds RESOLUTION NO. 2026 - 16, of the Board of Supervisors, to approve acceptance of Gila River Indian Community State-Shared Revenue Program funds and pass-through to the entity in Pima County selected by the Gila River Indian Community."
+  - "Valencia Garden Apartments $1,740.00;"
+- Pima County Board of Supervisors, 2026-03-24, packet: DSD_P25RZ00002_SiteAnalysis, https://webapi.legistar.com/v1/pima/Matters/21062/Attachments/42615/File
+  - Agenda item: Hearing - Rezoning P25RZ00002, WILMOT 8890, L.L.C. - S. WILMOT ROAD REZONING Wilmot 8890, L.L.C., represented by Solace Energy Center, L.L.C., request a rezoning of approximately 18.02 acres (Parcel C
+  - Also mentions: rezon, site plan
+  - "SOLACE ENERGY CENTER Rezoning Application from SH to CI-2 8890 S Wilmot Road, Tucson, AZ 85756 Job No. 25008251 Prepared for:"
+  - "Solace Energy Center, LLC 3210 21st Street San Francisco, CA 94110 Prepared by:"
+  - "Atwell, LLC 4900 N Scottsdale Road | Suite 1600 Scottsdale, AZ 85251 January 6, 2026 SOLACE ENERGY CENTER Rezoning Application from SH to CI-2 TABLE OF CONTENTS I."
+  - "The surrounding properties are designated as follows: • North – HIU • South – City of Tucson • East – HIU & City of Tucson • West – HIU ATWELL, LLC SOLACE ENERGY CENTER | REZONING APPLICATION FROM SH TO CI-2 PAGE 1 8890 S Wilmot Road, Tucson, AZ 85756 I.A.5 SURROUNDING LAND USES The surrounding prop"
+  - "ATWELL, LLC SOLACE ENERGY CENTER | REZONING APPLICATION FROM SH TO CI-2 PAGE 2 8890 S Wilmot Road, Tucson, AZ 85756 TOPOGRAPHY AND GRADING I.B.1 TOPOGRAPHIC CHARACTERISTICS The site is relatively flat."
+- Pima County Board of Supervisors, 2026-02-17, agenda: Board of Supervisors agenda 2026-02-17, https://legistar.granicus.com/pima/meetings/2026/2/1796_A_Board_of_Supervisors_26-02-17_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-02-17, minutes: Board of Supervisors minutes 2026-02-17, https://legistar.granicus.com/pima/meetings/2026/2/1796_M_Board_of_Supervisors_26-02-17_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Drexel to Valencia East Bank Restoration, term date 2/17/26 to 8/31/27, Regional Flood Control District Tax Levy Fund, contract amount $1,415,862.75 (SC2600002611) Administering Department:"
+- Pima County Board of Supervisors, 2026-02-03, agenda: Board of Supervisors agenda 2026-02-03, https://legistar.granicus.com/pima/meetings/2026/2/1795_A_Board_of_Supervisors_26-02-03_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-02-03, minutes: Board of Supervisors minutes 2026-02-03, https://legistar.granicus.com/pima/meetings/2026/2/1795_M_Board_of_Supervisors_26-02-03_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hearing - Rezoning Ordinance ORDINANCE NO. 2026 - 1, Co9-70-11, Investmentor - Valencia Road Rezoning, located on the southeast corner of S."
+  - "I-19 Frontage Road, Green Valley, February 7, 2026. · Christopher White, Apache Leap Media, Ajo Plaza Recreation Hall, 38 W."
+- Pima County Board of Supervisors, 2026-01-20, agenda: Board of Supervisors agenda 2026-01-20, https://legistar.granicus.com/pima/meetings/2026/1/1794_A_Board_of_Supervisors_26-01-20_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-01-20, minutes: Board of Supervisors minutes 2026-01-20, https://legistar.granicus.com/pima/meetings/2026/1/1794_M_Board_of_Supervisors_26-01-20_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road addressed as 6400 S."
+  - "Final Plat With Assurances P18FP00020, Saguaro Ridge Estates, Lots 1-26 and Common Areas “A, B, C”."
+  - "Global Water-Ocotillo Water Company Inc., to provide a Non-Exclusive Right-of-Way Use License for Public Utility Facilities, no cost/25 year term (SC2500000664) This item was approved on the Consent Calendar."
+- Pima County Board of Supervisors, 2025-10-14, agenda: Board of Supervisors agenda 2025-10-14, https://legistar.granicus.com/pima/meetings/2025/10/1761_A_Board_of_Supervisors_25-10-14_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-10-14, minutes: Board of Supervisors minutes 2025-10-14, https://legistar.granicus.com/pima/meetings/2025/10/1761_M_Board_of_Supervisors_25-10-14_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Final Plat With Assurances P25FP00009, Ocotillo Ridge being a Replat of Ocotillo Ridge, Block 1 Lots 451-616, Block 2 Lots 241-450, Block 3 Lots 76-240, and Block 4 Lots 1-75."
+  - "Gila River Indian Community State Shared Revenue Program Funds RESOLUTION NO. 2025 - 42, of the Board of Supervisors, to approve acceptance of Gila River Indian Community State-Shared Revenue Program funds and pass-through to the entity in Pima County selected by the Gila River Indian Community."
+  - "Project Design and Construction 54. 20 Digit Design, to provide for artist services for Valencia Road:"
+- Pima County Board of Supervisors, 2025-09-02, agenda: Board of Supervisors agenda 2025-09-02, https://legistar.granicus.com/pima/meetings/2025/9/1759_A_Board_of_Supervisors_25-09-02_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-09-02, minutes: Board of Supervisors minutes 2025-09-02, https://legistar.granicus.com/pima/meetings/2025/9/1759_M_Board_of_Supervisors_25-09-02_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road Specific Plan."
+- Pima County Board of Supervisors, 2025-07-15, agenda: Board of Supervisors agenda 2025-07-15, https://legistar.granicus.com/pima/meetings/2025/7/1756_A_Board_of_Supervisors_25-07-15_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-07-15, minutes: Board of Supervisors minutes 2025-07-15, https://legistar.granicus.com/pima/meetings/2025/7/1756_M_Board_of_Supervisors_25-07-15_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road Specific Plan Rezoning."
+  - "Recognition of Pima County Sheriff’s Auxiliary Volunteers Presentation of a Certificate of Recognition to the Pima County Sheriff’s Auxiliary Volunteers acknowledging their exceptional and exemplary assistance in raising fire safety awareness among visitors to the Coronado National Forest and Summer"
+  - "Coronado National Forest $10,865.46;"
+- Pima County Board of Supervisors, 2025-06-03, agenda: Board of Supervisors agenda 2025-06-03, https://legistar.granicus.com/pima/meetings/2025/6/1753_A_Board_of_Supervisors_25-06-03_Online_Agenda.pdf
+  - Leads named: Sunridge
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-06-03, minutes: Board of Supervisors minutes 2025-06-03, https://legistar.granicus.com/pima/meetings/2025/6/1753_M_Board_of_Supervisors_25-06-03_Meeting_Summary.pdf
+  - Leads named: Sunridge
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Sunridge Drive, by auction to the highest bidder."
+  - "Presentation of a proclamation to Steve Valencia, Founding Member, Tucson Chapter Jobs with Justice, proclaiming the day of Tuesday, June 3, 2025 to be:"
+  - "Valencia Tech Park, L.L.C., Amendment No. 1, to provide for the early termination of the lease agreement for space within 3000 E."
+- Pima County Board of Supervisors, 2025-05-20, agenda: Board of Supervisors agenda 2025-05-20, https://legistar.granicus.com/pima/meetings/2025/5/1752_A_Board_of_Supervisors_25-05-20_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-05-20, minutes: Board of Supervisors minutes 2025-05-20, https://legistar.granicus.com/pima/meetings/2025/5/1752_M_Board_of_Supervisors_25-05-20_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hunter Contracting Co., to provide Construction Manager at Risk Services for West Valencia Road:"
+- Pima County Board of Supervisors, 2025-05-06, agenda: Board of Supervisors agenda 2025-05-06, https://legistar.granicus.com/pima/meetings/2025/5/1751_A_Board_of_Supervisors_25-05-06_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Presentation of a proclamation to Kerwin Dewberry, Coronado Forest Supervisor;"
+  - "Rick Moreno, Coronado Forest Deputy Fire Staff Officer;"
+- Pima County Board of Supervisors, 2025-05-06, minutes: Board of Supervisors minutes 2025-05-06, https://legistar.granicus.com/pima/meetings/2025/5/1751_M_Board_of_Supervisors_25-05-06_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Presentation of a proclamation to Kerwin Dewberry, Coronado Forest Supervisor;"
+  - "Rick Moreno, Coronado Forest Deputy Fire Staff Officer;"
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "MW Morrissey Construction, L.L.C., to provide for Fort Lowell Donaldson House and Commissary rehabilitation of historic structures, Conservation Lands and Resources Capital Project Fund, contract amount $3,582,972.00 (PO2500010930) Administering Department:"
+- Pima County Board of Supervisors, 2025-04-01, agenda: Board of Supervisors agenda 2025-04-01, https://legistar.granicus.com/pima/meetings/2025/4/1749_A_Board_of_Supervisors_25-04-01_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-04-01, minutes: Board of Supervisors minutes 2025-04-01, https://legistar.granicus.com/pima/meetings/2025/4/1749_M_Board_of_Supervisors_25-04-01_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "VALENCIA ROAD SPECIFIC PLAN REZONING 3000 W."
+  - "Valencia, L.L.C., on behalf of Manzanita Investment Group, L.L.C., represented by Lazarus & Silvyn, P.C., request a specific plan rezoning for approximately .11 acres (portion of Parcel Code 137-22-0250) from the CB-1 (Local Business) to the SP (Specific Plan) zone, located at the northwest corner o"
+  - "Valencia Road and S."
+- Pima County Board of Supervisors, 2025-03-18, agenda: Board of Supervisors agenda 2025-03-18, https://legistar.granicus.com/pima/meetings/2025/3/1748_A_Board_of_Supervisors_25-03-18_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-03-18, minutes: Board of Supervisors minutes 2025-03-18, https://legistar.granicus.com/pima/meetings/2025/3/1748_M_Board_of_Supervisors_25-03-18_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Tierra Right-of-Way Services, Ltd., to provide right-of-way acquisition services for Valencia Road:"
+  - "Victor Valencia, Building Out Safer Spaces; and Daniel and Lizette Trujillo, Families Transformed, proclaiming the day of Monday, March 31, 2025 to be:"
+- Pima County Board of Supervisors, 2025-02-18, agenda: Board of Supervisors agenda 2025-02-18, https://legistar.granicus.com/pima/meetings/2025/2/1746_A_Board_of_Supervisors_25-02-18_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-02-18, minutes: Board of Supervisors minutes 2025-02-18, https://legistar.granicus.com/pima/meetings/2025/2/1746_M_Board_of_Supervisors_25-02-18_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road, Tucson, Series 12, Restaurant, New License."
+- Pima County Board of Supervisors, 2025-01-21, agenda: Board of Supervisors agenda 2025-01-21, https://legistar.granicus.com/pima/meetings/2025/1/1744_A_Board_of_Supervisors_25-01-21_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-01-21, minutes: Board of Supervisors minutes 2025-01-21, https://legistar.granicus.com/pima/meetings/2025/1/1744_M_Board_of_Supervisors_25-01-21_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "VALENCIA ROAD SPECIFIC PLAN REZONING DMCI Enterprises, L.L.C., represented by Lazarus & Silvyn, P.C., request a specific plan rezoning for approximately 14 acres (Parcel Codes 137-22-026E and 137-22-0270) from the CB-2 © (General Business - Conditional) and the TR (Transitional) zones to the SP (Spe"
+- Pima County Board of Supervisors, 2024-11-19, agenda: Board of Supervisors agenda 2024-11-19, https://legistar.granicus.com/pima/meetings/2024/11/1711_A_Board_of_Supervisors_24-11-19_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-11-19, minutes: Board of Supervisors minutes 2024-11-19, https://legistar.granicus.com/pima/meetings/2024/11/1711_M_Board_of_Supervisors_24-11-19_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Tech Park, L.L.C., to provide a lease agreement for space located within 3000 E."
+  - "Valencia Road, Suite 190, for the Pima County Recorder’s Office, General Fund, contract amount $1,284,154.28/5 year term (PO2400004442) Motion by Chair Grijalva, seconded by Supervisor Scott, approved 4-1, Supervisor Christy voted nay."
+- Pima County Board of Supervisors, 2024-08-19, agenda: Board of Supervisors agenda 2024-08-19, https://legistar.granicus.com/pima/meetings/2024/8/1705_A_Board_of_Supervisors_24-08-19_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-08-19, minutes: Board of Supervisors minutes 2024-08-19, https://legistar.granicus.com/pima/meetings/2024/8/1705_M_Board_of_Supervisors_24-08-19_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road Rezoning."
+- Pima County Board of Supervisors, 2024-08-13, agenda: Board of Supervisors agenda 2024-08-13, https://legistar.granicus.com/pima/meetings/2024/8/1704_A_Board_of_Supervisors_24-08-13_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Gems" recognition: · Veronica Bustamante - Finance and Risk Management · Anthony Gimino - Communications Department · David Shafer - Information Technology Department · Aime Kenoyer - Health Department · Vanessa Valencia - Library · Tobias Wehner - Library · Kelsey Landreville - Natural Resources, P"
+  - "Speakers shall have up to three minutes to speak."
+- Pima County Board of Supervisors, 2024-08-13, minutes: Board of Supervisors minutes 2024-08-13, https://legistar.granicus.com/pima/meetings/2024/8/1704_M_Board_of_Supervisors_24-08-13_Meeting_Summary.pdf
+  - "Gems" recognition: · Veronica Bustamante - Finance and Risk Management · Anthony Gimino - Communications Department · David Shafer - Information Technology Department · Aime Kenoyer - Health Department · Vanessa Valencia - Library · Tobias Wehner - Library · Kelsey Landreville - Natural Resources, P"
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-06-04, agenda: Board of Supervisors agenda 2024-06-04, https://legistar.granicus.com/pima/meetings/2024/6/1700_A_Board_of_Supervisors_24-06-04_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-06-04, minutes: Board of Supervisors minutes 2024-06-04, https://legistar.granicus.com/pima/meetings/2024/6/1700_M_Board_of_Supervisors_24-06-04_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Exemption of the Valencia Road:"
+  - "Mission Road to Camino de la Tierra Project Staff recommends exemption of the Valencia Road:"
+  - "Apache County, to provide an intergovernmental agreement for medical examiner services, contract amount $150,000.00 revenue (CTN-FSC-24-182) Motion by Chair Grijalva, seconded by Supervisor Heinz, approved 4-0, Supervisor Scott absent."
+- Pima County Board of Supervisors, 2024-03-19, agenda: Board of Supervisors agenda 2024-03-19, https://legistar.granicus.com/pima/meetings/2024/3/1695_A_Board_of_Supervisors_24-03-19_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-03-19, minutes: Board of Supervisors minutes 2024-03-19, https://legistar.granicus.com/pima/meetings/2024/3/1695_M_Board_of_Supervisors_24-03-19_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Westover, L.L.C."
+- Pima County Board of Supervisors, 2024-03-05, agenda: Board of Supervisors agenda 2024-03-05, https://legistar.granicus.com/pima/meetings/2024/3/1694_A_Board_of_Supervisors_24-03-05_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-03-05, minutes: Board of Supervisors minutes 2024-03-05, https://legistar.granicus.com/pima/meetings/2024/3/1694_M_Board_of_Supervisors_24-03-05_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "VALENCIA ROAD REZONING Pascua Yaqui Tribe, represented by The Planning Center, request a rezoning of approximately 1.46 acres (Parcel Code 138-33-1160) from the GR-1 (Rural Residential) to the CB-2 (General Business) zone, located at the southeast corner of W."
+  - "Valencia Road and S."
+- Pima County Board of Supervisors, 2024-02-06, agenda: Board of Supervisors agenda 2024-02-06, https://legistar.granicus.com/pima/meetings/2024/2/1692_A_Board_of_Supervisors_24-02-06_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-02-06, minutes: Board of Supervisors minutes 2024-02-06, https://legistar.granicus.com/pima/meetings/2024/2/1692_M_Board_of_Supervisors_24-02-06_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "City of Tucson, to provide an intergovernmental agreement for Valencia Road between Kolb Road to Houghton Road, Impact Fees Fund, contract amount $4,000,000.00/5 year term (CT-TR-24-300) Motion by Chair Grijalva, seconded by Supervisor Scott, approved 5-0. 28."
+- Pima County Board of Supervisors, 2024-01-09, agenda: Board of Supervisors agenda 2024-01-09, https://legistar.granicus.com/pima/meetings/2024/1/1690_A_Board_of_Supervisors_24-01-09_Online_Agenda.pdf
+  - Also mentions: rezon
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-01-09, minutes: Board of Supervisors minutes 2024-01-09, https://legistar.granicus.com/pima/meetings/2024/1/1690_M_Board_of_Supervisors_24-01-09_Meeting_Summary.pdf
+  - Also mentions: rezon
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Valencia Road No. 2 Rezoning."
+  - "Hearing - Comprehensive Plan Amendment Resolution RESOLUTION NO. 2024 - 4, P23CA00002, SBH Sendero, L.P. - Repeal of Rezoning Policy RP-110 Ajo Highway / Valencia Road Plan Amendment."
+
+### West Phoenix power station (L100000401714), maricopa County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-10, packet: June 10, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06102026-3753?packet=true
+  - Also mentions: rezon, site plan, special use
+  - "Loading Space (Data Center): 1 space per 250,000 sq. ft. 8."
+  - "Parking (Data Center): 1 space per 5,000 sq. ft. f."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Case #:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "A Plan of Development is approved subject to site plan entitled “Arlington Valley Storage Energy 3” consisting of 7 full-size sheets, dated 1/16/2026, and stamped received 3/12/2026."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-07, packet: May 7, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05072026-3734?packet=true
+  - Also mentions: pad, rezon, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Arlington Valley Solar Energy 3 (AVSE 3) Applicant:"
+  - "Kimberly Comacho, Arlington Valley Storage Energy 3, LLC Request:"
+  - "Saguaro Blossom Pet Spa Expansion Applicant:"
+  - "A concurrent application for a zone change from Rural-43 to IND-3 IUPD has been submitted without a precise plan of development to allow future development of the subject site for warehousing, manufacturing, energy production, and a data center. 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-05-06, packet: May 6, 2026 Board of Supervisors - Planning and Zoning packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_05062026-3727?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, site plan
+  - "Project Baccara Case #:"
+  - "Madison Leake, Burch & Cracchiolo / Baccara Eagle Land, LLC Request:"
+  - "Military Compatibility Permit (MCP) for utility land uses to include gas power generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Site Location:"
+  - "Development of the site shall be in substantial conformance with the Narrative Report entitled “Project Baccara Military Compatibility Permit Narrative”, consisting of 20 pages, revision dated 3/17/2026, and stamped received 3/19/26, except as modified by the following conditions. b."
+  - "Natural gas power generating facility with turbines 2."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-09, packet: April 9, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04092026-3711?packet=true
+  - Leads named: Desert Sun, Project Baccara
+  - Also mentions: air quality, pad, site plan
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Project Baccara Applicant:"
+  - "Military Compatibility Permit (MCP) without Plan of Development for utility land uses to include gas generation facility and data center in the IND-3 MAAMF & Rural-43 MAAMF zoning districts Location:"
+  - "EASEMENT FND 1" IRON PIPE -AFFIXED TAG "RLS: 58347" 1474 G "RLS: 58347" 1477 BWF ON OR NEAR -AFFIXED TAG "RLS: 58347" 2 APN 503-79-002K PALM TREE % -0.7 C502 1 FUTURE APPROXIMATE RETENTION BOUNDARY LINE AREA 73 1 67 14 POWER POLE -0 4 -0.5% 492.75' (M) 492.70' (R1) .3 -0.1% % 1476 208.75' (M) -0 SAG"
+  - "Consequently, the area’s land use transitions are reinforced from the Palo Verde Nuclear Generating station to Industrial to Community Retail Center."
+
+### Yucca power station (L100000401526), yuma County
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-10-21, packet: October 21, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_10212026-3866?packet=true
+  - Also mentions: site plan, special use, sup
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Commission Recommendation:"
+  - "Inc., South Meridian Road, Apache Junction, Arizona."
+  - "Solar panels, battery storage containers, or ancillary electric generation structures shall not contribute to lot coverage calculations. 3."
+  - "Minimum Loading & Unloading: 1 loading and unloading space for each 10,000 square feet of industrial floor area. 4. 1 loading and unloading space for each 250,000 square feet of data center floor area. 1 loading and unloading space for every 25,000 square feet of commercial floor area. 5."
+  - "Data Center: 1 space per 10,000 sf. 7."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-10, packet: September 10, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09102026-3844?packet=true
+  - Also mentions: site plan, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Generally located 300’ south of the southwest corner of Merdian Rd. and Apache Trail in the Mesa area Recommendation:"
+  - "This site is in a very remote part of the County with the nearest Sherrif’s office, fire stations, schools, and hospitals in Gila Bend 40 miles to the west or in Casa Grande 30 miles east of the site."
+  - "Shadow Country Police Sniper Range Legal Description 7S-1E-15 Applicant Applicant Phone/Email 6028033778 Sara GilBride Case Address Parcel Primary: 300-34-018G SU250043 67605 S VEKOL VALLEY RD GILA BEND, AZ 85337 GILA BEND, AZ 85337 Generated August 12, 2026 10:12 AM Gross Acres: 40 approx."
+  - "He completed his third formal class in November 2025 at the Gila River Police training facility, instructing 19 students from 11 agencies due to the high regional demand for qualified SWAT snipers."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-02, packet: September 2, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09022026-3836?packet=true
+  - Also mentions: pad, rezon
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "Perimeter Setback to drive-through speaker/menu board: 200' adjacent to any rural or residential zone boundary. 8."
+  - "Warehouse/Data Center Uses: 1 space per 2,500 square feet 3."
+  - "Perimeter Setback to drive-through speaker/menu board: 100' adjacent to any rural or residential zone boundary. 8."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-08-06, packet: August 6, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_08062026-3815?packet=true
+  - Also mentions: pad, rezon
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "Minimum Lot Area 6,000 square feet 6,000 square feet Minimum Lot Width 60 feet 60 feet Maximum Lot Coverage 60% 60% As determined by use, per As determined by use, per Section Section 802 of the MCZO 802 of the MCZO Minimum Parking Warehouse Use: 1 space Warehouse/Data Center Uses: 1 per 1,000 squar"
+  - "Long-term employment will be created by the development of uses with highly skilled employment opportunities, such as warehouses, data centers, and power generation uses."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-23, packet: July 23, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07232026-3806?packet=true
+  - Leads named: Mariposa
+  - Also mentions: pad, site plan, special use
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Mariposa Energy Park Applicant:"
+  - "Imperial Agua Fria II, LLC;"
+  - "Imperial Agua Fria IV, LLC Request:"
+  - "The project has met all citizen notification, outreach, and reporting requirements as outlined in the zoning ordinance and citizen participation report. • Policy L1.5 Review development proposals along major streets and adjacent to existing and approved land uses to determine compatibility with thos"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-11, packet: June 11, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06112026-3770?packet=true
+  - Leads named: Eagle Eye
+  - Also mentions: pad, special use, sup
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "This property Is also near the Gila River Indian Community and access to casinos and other entertainment."
+  - "The parcel is located on the top of a raised ‘bluff’ that is the river terrace along the east side of the Agua Fria river."
+  - "To the west and south, the Site abuts Arizona State Land Department (ASLD) land that is undeveloped and constrained by the Agua Fria River and multiple 500 kV transmission lines."
+  - "Location Current Use Current Zoning Onsite Residence and Auto Repair RU-43 North Residence and ATV/Jet Ski Repair RU-43 East 107th Ave and Residential Subdivision R1-8 South Vacant, Arizona State Land (Peoria) PAD West Vacant, Agua Fria River, Transmission Lines RU-43 LOCATION AND ACCESSIBILITY The "
+- City of Mesa, 2026-05-13, packet: Landscape Plans, https://webapi.legistar.com/v1/mesa/Matters/23559/Attachments/78803/File
+  - Agenda item: ZON25-00626. "NTT Mesa PH10" 170± acres located at the northeast corner of East Pecos Road and the South Crismon Road alignment. Rezone from Light Industrial with a Planned Area Development Overlay (L
+  - "PROPOSED SRP SUBSTATION 10."
+  - "CONTRACTOR SHALL PROVIDE COPY OF SOIL TEST DECIDUOUS TREES OWNER Millimeters Acacia willardiana Palo Blanco 2" Cal. 24" Box F SUBSTATION RESULTS FOR REVIEW AND APPROVAL TO ENGINEERING INSPECTOR AT LEAST Cercis canadensis texensis Texas Redbud 6` Ht. 24" Box Multi-trunked SEVEN DAYS PRIOR TO ANTICIPA"
+  - "LICENSEE NO. 000165 Hesperaloe parviflora 'Desert Flamenco' Desert Flamenco Red Yucca 5 gal. date detailed KEEP CLEAR KEEP CLEAR Hesperaloe parviflora 'Perpa' Brakelights® Red Yucca 5 gal. 11/24/2025 SFW PL STOP Nolina microcarpa 5 gal."
+  - "SCALE IN FEET L112 Name Discipline sheet of sheets License No. file L100_PLSC.dwg 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 no. date by ckd description REF: 1/L111 REF: 1/L113 A PROPOSED SRP SUBSTATION 543,000 SQ."
+  - "PL REF: 1/L113 REF: 1/L114 B HIGH VOLTAGE EASEMENT CRIMSON ROAD EASEMENT PL DRAINAGE SWALE C PL PL D E DRAINAGE SWALE DRAINAGE SWALE TX-6 TX-5 TX-4 TX-3 TX-2 TX-1 PL OWNER SUBSTATION Millimeters F ST Scale For Microfilming PL G SHADE CANOPY PL Inches H ST PL I REF: 1/L113 REF: 1/L115 REF: 1/L115 REF"
+- City of Mesa, 2026-04-22, packet: Landscape Plans, https://webapi.legistar.com/v1/mesa/Matters/23559/Attachments/78803/File
+  - Agenda item: ZON25-00626. "NTT Mesa PH10" 170± acres located at the northeast corner of East Pecos Road and the South Crismon Road alignment. Rezone from Light Industrial with a Planned Area Development Overlay (L
+  - "PROPOSED SRP SUBSTATION 10."
+  - "CONTRACTOR SHALL PROVIDE COPY OF SOIL TEST DECIDUOUS TREES OWNER Millimeters Acacia willardiana Palo Blanco 2" Cal. 24" Box F SUBSTATION RESULTS FOR REVIEW AND APPROVAL TO ENGINEERING INSPECTOR AT LEAST Cercis canadensis texensis Texas Redbud 6` Ht. 24" Box Multi-trunked SEVEN DAYS PRIOR TO ANTICIPA"
+  - "LICENSEE NO. 000165 Hesperaloe parviflora 'Desert Flamenco' Desert Flamenco Red Yucca 5 gal. date detailed KEEP CLEAR KEEP CLEAR Hesperaloe parviflora 'Perpa' Brakelights® Red Yucca 5 gal. 11/24/2025 SFW PL STOP Nolina microcarpa 5 gal."
+  - "SCALE IN FEET L112 Name Discipline sheet of sheets License No. file L100_PLSC.dwg 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 no. date by ckd description REF: 1/L111 REF: 1/L113 A PROPOSED SRP SUBSTATION 543,000 SQ."
+  - "PL REF: 1/L113 REF: 1/L114 B HIGH VOLTAGE EASEMENT CRIMSON ROAD EASEMENT PL DRAINAGE SWALE C PL PL D E DRAINAGE SWALE DRAINAGE SWALE TX-6 TX-5 TX-4 TX-3 TX-2 TX-1 PL OWNER SUBSTATION Millimeters F ST Scale For Microfilming PL G SHADE CANOPY PL Inches H ST PL I REF: 1/L113 REF: 1/L115 REF: 1/L115 REF"
+- City of Mesa, 2026-03-11, packet: Landscpae Plan, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77829/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - "N:\04327\CADD\Preliminary\LS-PRE-LSCAPE.dwg SRP SUBSTATION (NOT-A-PART) 3 -26 1-2 Print Date:"
+  - "ALL PLANTS SHALL BE PER APPROVED SCREENED APACHE AMBROSIA DELTOIDEA TRIANGLELEAF BURSAGE 5 GAL."
+  - "FOUQUIERIA SPLENDENS OCOTILLO 6`-8` HT. - 6 CANES 6 CANES HESPERALOE PARVIFLORA 'PERPA' BRAKELIGHTS® RED YUCCA 5 GAL."
+  - "YUCCA RUPICOLA TWISTLEAF YUCCA 5 GAL."
+  - "(3) 36" BOX INERT MATERIALS 6 SYMBOL DESCRIPTION QTY 1" SCREENED APACHE THIS PLAN IS BEING SUBMITTED IN SUPPORT OF CITY OF MESA LANS BROWN ROCK 501,924 AT 2" MIN."
+- City of Mesa, 2025-11-12, packet: Landscape Plans, https://webapi.legistar.com/v1/mesa/Matters/23087/Attachments/76433/File
+  - Agenda item: ZON25-00599. "AWS PHX 062," 43± acres located approximately 1,840 feet west of the southwest corner of East Elliot Road and South Signal Butte Road. Major Site Plan Modification to allow for an Electr
+  - "DELETE THIS DOCUMENT IF YOU X X X X X SUBSTATION Decomposed Granite 1,182,790 SF HAVE RECEIVED IT IN ERROR 3" Minus, Carmel, 2" Depth Min."
+  - "SUBSTATION KIMLEY-HORN TEMPORARY Carmel, 5 Ton Boulder X CHARLES WURL S.A."
+  - "EV EV EV EV E E E E X E DATA CENTER-10437 E ELLIOT RD."
+  - "ALL TREES IN PARKWAYS AND WITHIN 6' OF CURBS OR MECHANICAL EOR ELECTRICAL EOR FPW FUTURE 1 STORY DATA CENTER (303) 832-2666 (303) 832-2666 SAN SIDEWALKS REQUIRE ROOT BARRIERS PER THE DW MV F F F 1120 LINCOLN ST, 1120 LINCOLN ST, BUILDING B EASTMARK STREET TREE RULES STE 1200 STE 1200 X DENVER, CO 80"
+  - "EV EV EV EV MV E E E E X FPW DATA CENTER-10437 E ELLIOT RD."
+- City of Mesa, 2024-08-26, packet: Submittal Documents, https://webapi.legistar.com/v1/mesa/Matters/21550/Attachments/69953/File
+  - Agenda item: ZON24-00190 "Pacific Proving Technology Campus" (District 6) Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road alignm
+  - Also mentions: annex, cup, general plan amendment, pad, planned area development, rezon, site plan
+  - "PROJECT OVERVIEW On behalf of Pacific Proving, LLC and Mesa BA Land, LLC, the property owner, this application proposes to annex and process a minor general plan amendment, rezone/site plan approval, and council use permit for major utilities (i.e., electrical substation) to facilitate the developme"
+  - "The Property is located immediately adjacent to the future Southeast Power Link 230kV Transmission Line project, which has garnered interest for the development of a hybrid data center and technology employment campus."
+  - "The proposed data center and technology employment campus is the “right fit” for this location and capitalizes on the significant technology infrastructure investments made in the area by the City of Mesa and Salt River Project to supply power and technology resources to the area."
+  - "The proposed hybrid data center and technology employment campus will continue to encourage additional growth in these technological users/businesses."
+  - "Moreover, the proposed data center and technology employment campus is compatible with and supports the ongoing growth and investment adjacent to the Phoenix-Mesa Gateway Airport and State Route 24."
+- City of Mesa, 2024-08-19, packet: Submittal Documents, https://webapi.legistar.com/v1/mesa/Matters/21550/Attachments/69953/File
+  - Agenda item: ZON24-00190 "Pacific Proving Technology Campus" (District 6) Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road alignm
+  - Also mentions: annex, cup, general plan amendment, pad, planned area development, rezon, site plan
+  - "PROJECT OVERVIEW On behalf of Pacific Proving, LLC and Mesa BA Land, LLC, the property owner, this application proposes to annex and process a minor general plan amendment, rezone/site plan approval, and council use permit for major utilities (i.e., electrical substation) to facilitate the developme"
+  - "The Property is located immediately adjacent to the future Southeast Power Link 230kV Transmission Line project, which has garnered interest for the development of a hybrid data center and technology employment campus."
+  - "The proposed data center and technology employment campus is the “right fit” for this location and capitalizes on the significant technology infrastructure investments made in the area by the City of Mesa and Salt River Project to supply power and technology resources to the area."
+  - "The proposed hybrid data center and technology employment campus will continue to encourage additional growth in these technological users/businesses."
+  - "Moreover, the proposed data center and technology employment campus is compatible with and supports the ongoing growth and investment adjacent to the Phoenix-Mesa Gateway Airport and State Route 24."
+- City of Mesa, 2024-08-14, packet: Landscape Plan, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70174/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - "WY 9 2 (INCLUDING DRAINAGE C ) | On eRe. ivil Plans a | | FE 0 | 7 00000 " Box ， SF 639 = \ (see Civil P ) 1 — - I> & 1 oO 의 3 { (:) 8' High Masonry ol | 111 1111 Eh Acacia aneura Matehing Standard TOTAL BUILDING AREA: 1,000,000 ims ——|'90 a 03 [66868 人 A () 1 | 19 creen Wa YP. 기 3) 8 11 i} |! 닌 Tre"
+  - "Plans) IN | Te PBrvech yf | | \ 1 ADMIN/STORAGE L01: ， im | 2 ee Bese [| (see Arch. ee | Ie Hse | | | | | | " 2 20,000 SF 8 =| LJ ot oe ae Loo CL) O- | &) 423) | 00000 Prosopis chilensis watching Standard Tor 430,000 SF 기 m oR 20022 Seer “a a | Te en ip) fy \ 1 ㆍ : 이 Ee PL} of coe ae Lo [그 eu SUBSTA"
+  - "Lees OS AD Ll | | | SHRUBS / ACCENTS —= 259 < 애기 (see Civil Plans) 一 一 A ane SP RB Raggy 5 HALE | a | Caesalpinia gilliesi 5 Gallon DATA CENTER (B): van Beoo 더 여여 i Se 6 ———ES——— 이 | | Wh | ㅣ 1 | 。 ; ， 63 SPACES @ 00000 Pilccsnnnnssnnssssmnsnammsssnnesnssinn ee oe 00 ES 202 FR |... radise DMINISTRAT"
+  - "Yellow Yucca 5 Gallon 28 ¢ 2 4001 60 20 @ © 内 eon Bo 1? es) el | na :"
+  - "Red 다 00000 Mee 0 S88 Hatched Area (see Arch Plans) | <2) 44408 |} IS He | Hesperaloe parviflora 'Red 5 Gallon ORTACENTER(A} SPACES SPACES 名 a }est 2g 9 6 °° ao 08 3 aq ae | \ | ㅣ © Red Yucca NTER (B): 4 SPACES 6 SPAC RS) es OF oO @ 0 a “oe, 3 123 나로 | i 104 이 | ye Little John" 272 DATA CE :"
+- City of Mesa, 2024-07-24, packet: Project Narrative, https://webapi.legistar.com/v1/mesa/Matters/21535/Attachments/69843/File
+  - Agenda item: ZON24-00190 - "Pacific Proving Technology Campus" (District 6). Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road ali
+  - Also mentions: annex, cup, general plan amendment, pad, planned area development, rezon, site plan
+  - "PROJECT OVERVIEW On behalf of Pacific Proving, LLC and Mesa BA Land, LLC, the property owner, this application proposes to annex and process a minor general plan amendment, rezone/site plan approval, and council use permit for major utilities (i.e., electrical substation) to facilitate the developme"
+  - "The Property is located immediately adjacent to the future Southeast Power Link 230kV Transmission Line project, which has garnered interest for the development of a hybrid data center and technology employment campus."
+  - "The proposed data center and technology employment campus is the “right fit” for this location and capitalizes on the significant technology infrastructure investments made in the area by the City of Mesa and Salt River Project to supply power and technology resources to the area."
+  - "The proposed hybrid data center and technology employment campus will continue to encourage additional growth in these technological users/businesses."
+  - "Moreover, the proposed data center and technology employment campus is compatible with and supports the ongoing growth and investment adjacent to the Phoenix-Mesa Gateway Airport and State Route 24."
+- City of Mesa, 2024-07-24, packet: Landscape Plan, https://webapi.legistar.com/v1/mesa/Matters/21535/Attachments/69845/File
+  - Agenda item: ZON24-00190 - "Pacific Proving Technology Campus" (District 6). Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road ali
+  - "Desert Flamenco Red Yucca DRAINAGE EASEMENT Hesperaloe parviflora `Perpa` TM DRAINAGE EASEMENT DRAINAGE EASEMENT DRAINAGE EASEMENT DRAINAGE 5 gal EASEMENT 33.0' DRAINAGE CHANNEL DRAINAGE CHANNEL DRAINAGE HP'P 32 Brakelights Red Yucca 1-31 SOUTHWEST NATIVE GRASS MIX 200,996 sf HYDROSEED WITH EQUAL AM"
+- City of Mesa, 2024-07-24, packet: Citizen Participation Report, https://webapi.legistar.com/v1/mesa/Matters/21535/Attachments/69849/File
+  - Agenda item: ZON24-00190 - "Pacific Proving Technology Campus" (District 6). Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road ali
+  - Also mentions: annex, cup, general plan amendment, pad, planned area development, rezon, site plan
+  - "Annexation of a +/- 138-acre portion of the property into the City of Mesa, a Minor General Plan Amendment to change the property’s Character Area Designation from Mixed Use Community to Employment, a Rezoning to Light Industrial with a Planned Area Development (“PAD”) Overlay/Site Plan Review/Counc"
+  - "As stated, the Property is currently vacant and will be annexed into the City and rezoned to Light Industrial (“LI) with a Planned Area Development overlay to accommodate a potential corporate headquarters/office, light industrial buildings along with a power substation."
+  - "The building heights Notice of Applications Filed / Virtual Neighborhood Meeting ANX24-00192, ZON24-00190 & DRB24-00191 May 8, 2024 Page 2 of 2 _________________________ will range from 38 to 55-feet and the proposed site plan identifies a location for an SRP substation."
+  - "Desert Flamenco Red Yucca PROVIDE 3" DEPTH OF ROCK MULCH TOP DRESSING."
+  - "HP'P 32 5 gal Brakelights Red Yucca Nolina microcarpa 1-26 2-4" ROSE COLORED ROCK."
+- Pima County Board of Supervisors, 2026-09-08, packet: DSD_P26SA00010_Part1, https://webapi.legistar.com/v1/pima/Matters/21811/Attachments/44206/File
+  - Agenda item: Hearing - Special Action - 138KV Power Substation Permit P26SA00010, STATE OF ARIZONA/TUCSON ELECTRIC POWER COMPANY - W. AJO HIGHWAY 138KV POWER SUBSTATION PERMIT State of Arizona, represented by Rene
+  - "KE 14-124573-00-100 • Screening and Bufferyard Design Manual (2023) • Transmission Structure s BOR Aquaduct · -- · (Approx. ) - - Equipment [_:-~ 15 Acre Lease Site i:'~ Secu rity Wall - Secu rity Road D Subject Parcel D Parcels BOR 4.19A.c P.7....::l Permanent Easement ~ --, WAPA Substation -=-~~='"
+  - "AJO HIGHWAY 138KV POWER SUBSTATION PERMIT Tax Code(s): 212-48-0700 0 500 1,000 2,000 Feet I I I I I I PIMA COUNTY DEVELOPMENT SERVICES DEPARTMENT PLANNING DIVISION Notes: 138KV POWER SUBSTATION PERMIT N n PIMA COUNTY -Dl:VELOPMENT -- I W +E SERVICES I Map Scale: 1:14,000 I Map Date: 7/14/2026 - ds s"
+  - "AJO HIGHWAY c::::I Zoning Boundary 138KV POWER SUBSTATION PERMIT Buffer Overlay Zone (BZ) ::t ;: :, Transfer of Development Rights Tax Code(s): 212-48-0700 C- 600' Notification Area ;::"
+  - "Cl) w z CR-4 W rErrrrr W CALICO HEART·WY ,..:..-~_....._ . 0 500 1,000 2,000 Feet I I I I I I I I I PIMA COUNTY DEVELOPMENT SERVICES DEPARTMENT PLANNING DIVISION • Notes: 138KV POWER SUBSTATION PERMIT N PIMA COUNTY COMPREHENSIVE PLAN CO7-13-10 PIMA COUNTY I Board of Supervisors Hearing:"
+  - "(+ÿ,*-ÿ ÿ Tucson Estates PSP Location c::J Subject Parcel r- __ .J~ 15 Acre Lease Site' 0 500 1,000 ~- - , Substation Footprint ÿ 5 41245ÿÿ 23456789ÿ;9<=>3?=ÿ@2AÿBCD22E2FGHIFEGJHJ;GJHK;G;E2FLBDMBBHL ÿ 012345ÿ7892 2ÿ49ÿÿ012345ÿ7393ÿÿÿ1345ÿ ÿ !ÿ"#$%ÿ&''('')*+'ÿ,-*.(/ÿ0-1ÿ ÿ Tucson Estate"
+- Pima County Board of Supervisors, 2026-03-24, packet: DSD_P25RZ00002_SiteAnalysis, https://webapi.legistar.com/v1/pima/Matters/21062/Attachments/42615/File
+  - Agenda item: Hearing - Rezoning P25RZ00002, WILMOT 8890, L.L.C. - S. WILMOT ROAD REZONING Wilmot 8890, L.L.C., represented by Solace Energy Center, L.L.C., request a rezoning of approximately 18.02 acres (Parcel C
+  - Also mentions: rezon, site plan
+  - "SOLACE ENERGY CENTER Rezoning Application from SH to CI-2 8890 S Wilmot Road, Tucson, AZ 85756 Job No. 25008251 Prepared for:"
+  - "Solace Energy Center, LLC 3210 21st Street San Francisco, CA 94110 Prepared by:"
+  - "Atwell, LLC 4900 N Scottsdale Road | Suite 1600 Scottsdale, AZ 85251 January 6, 2026 SOLACE ENERGY CENTER Rezoning Application from SH to CI-2 TABLE OF CONTENTS I."
+  - "The surrounding properties are designated as follows: • North – HIU • South – City of Tucson • East – HIU & City of Tucson • West – HIU ATWELL, LLC SOLACE ENERGY CENTER | REZONING APPLICATION FROM SH TO CI-2 PAGE 1 8890 S Wilmot Road, Tucson, AZ 85756 I.A.5 SURROUNDING LAND USES The surrounding prop"
+  - "ATWELL, LLC SOLACE ENERGY CENTER | REZONING APPLICATION FROM SH TO CI-2 PAGE 2 8890 S Wilmot Road, Tucson, AZ 85756 TOPOGRAPHY AND GRADING I.B.1 TOPOGRAPHIC CHARACTERISTICS The site is relatively flat."
+- Pima County Board of Supervisors, 2024-07-02, packet: DSD_P23CU00012, https://webapi.legistar.com/v1/pima/Matters/18695/Attachments/37318/File
+  - Agenda item: (Clerk’s Note: The applicant requests this item be heard prior to consideration of Agenda Item Nos. 50 and 51.) Hearing - Conditional Use Permit P23CU00012, ANDRADA INVESTMENTS, L.L.C., ET AL. - S. WI
+  - Also mentions: conditional use, cup, site plan
+  - "Stephanie Rush Wilmot Energy Center II, LLC 700 Universe Blvd ESE Juno Beach, FL 33408 DISTRICT: 4 STAFF CONTACT:"
+  - "WILMOT ROAD Andrada Investments, LLC et. al., represented by Wilmot Energy Center II, request a Type II Conditional Use Permit for a utility-scale renewable energy facility in accordance with Section 18.07.030.Q of the Pima County Zoning Code, in the Conditional RH (Rural Homestead) , TR (Transition"
+  - "One (1) of these speakers had also submitted a letter of protesUopposition to the proposed solar farm prior to the public hearing; it did not distinguish between the allowed REID portion and the proposed CUP portion."
+  - "The speaker's comments made at the public hearing expressed a general displeasure with what she believes was poor and insufficient information provided to the public by the applicant and by Pima County."
+  - "P23C U00012 Page 2 of 3 A second speaker raised questions about access for nearby property owners , dust control during and after construction , the treatment of wildlife encountered during construction , potential impact upon existing private potable wells, and downstream impacts upon existing drai"
+
+## Records that name a lead
+
+- Pima County Board of Supervisors, 2025-09-16, packet: CT2500000054, https://webapi.legistar.com/v1/pima/Matters/20371/Attachments/41095/File
+  - Agenda item: Leon Washington Harris, Jr., to provide for Sales Agreement No. Sale-0152 and Special Warranty Deed for property located at 1416 W. Sunridge, a portion of Lot 103 of Canada Heights, Tax Parcel No. 225
+  - Leads named: Sunridge
+  - "Sunridge, a pt. of Lot 103 Canada Heights."
+  - "Sunridge Tucson, Arizona 85714 Exempt from Affidavit of Value per A.R.S. § 11-1134(A)(3)."
+- Pima County Board of Supervisors, 2025-06-03, packet: RPS_SurplusProperty-SunridgeDr, https://webapi.legistar.com/v1/pima/Matters/19904/Attachments/40152/File
+  - Agenda item: Surplus Property Staff requests approval to sell surplus property consisting of 2,304 square feet of a single family residence located at 1416 W. Sunridge Drive, by auction to the highest bidder. (Dis
+  - Leads named: Sunridge
+  - "The Property is owned by Pima County (“County”) and is located at 1416 West Sunridge Drive."
+  - "Date: 和 Zb -202 > Deputy County Administrator Signature: 고 = = Date: 5/19(20z5 County Administrator Signature: bu 与 |ajzz 7/14/2021 ‘ 。 Legend | 1416 West Sunridge Drive - Surplus Property | - " = = 口 Parcels ery’ Baz = 0 { 주 . . 本 + 1 en ~. a 거 ne a oi ~ 을 ~ 일 SS —— — 5 Pe sass So She os Cue 출 u =e"
+- Pima County Board of Supervisors, 2025-06-03, packet: RPS_CAMemo_SurplusProperty, https://webapi.legistar.com/v1/pima/Matters/19904/Attachments/40182/File
+  - Agenda item: Surplus Property Staff requests approval to sell surplus property consisting of 2,304 square feet of a single family residence located at 1416 W. Sunridge Drive, by auction to the highest bidder. (Dis
+  - Leads named: Sunridge
+  - "Sunridge Drive $380,000 2. 5061 N."
+  - "The one residence that will not be listed with a broker (Sunridge Drive) has a tenant in place and that tenant has The Honorable Chair and Members, Pima County Board of Supervisors Re:"
+
+## Other power or data center mentions (check whether they are a new project)
+
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-11-04, packet: November 4, 2026 Board of Supervisors - Planning and Zoning Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11042026-3880?packet=true
+  - "SPEAKER POST SIGNAGE AT39'-58" TALL AND 7.48 SF) 130' F (8,044 S.F) MAX."
+  - "The CPA and Zone Change were requested to allow mixed use development including residential, commercial, industrial, entertainment and high-skilled employment uses, such as data center uses."
+  - "TABLE 1206.2.10 BATTERY TECHNOLOGY SPECIFIC Compliance Required b Battery Technology Other Battery Storage Systems and Battery Technologies b Lead- Ni-Cad & Ni- Lithium-ion Flow acid MH Exhaust ventilation Yes Yes Yes Yes Yes Spill control and neutralization Yes c Yes c No Yes Yes Explosion control "
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-10-08, packet: October 8, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_10082026-3864?packet=true
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "SPEAKER POST SIGNAGE AT39'-58" TALL AND 7.48 SF) 130' F (8,044 S.F) MAX."
+  - "The CPA and Zone Change were requested to allow mixed use development including residential, commercial, industrial, entertainment and high-skilled employment uses, such as data center uses."
+  - "TABLE 1206.2.10 BATTERY TECHNOLOGY SPECIFIC Compliance Required b Battery Technology Other Battery Storage Systems and Battery Technologies b Lead- Ni-Cad & Ni- Lithium-ion Flow acid MH Exhaust ventilation Yes Yes Yes Yes Yes Spill control and neutralization Yes c Yes c No Yes Yes Explosion control "
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-24, minutes: September 24, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_09242026-3854
+  - "Solar panels, battery storage containers, or ancillary electric generation structures shall not contribute to lot coverage calculations. 3."
+  - "Minimum Loading & Unloading: 1 loading and unloading space for each 10,000 square feet of industrial floor area. 4. 1 loading and unloading space for each 250,000 square feet of data center floor area. 1 loading and unloading space for every 25,000 square feet of commercial floor area. 5."
+  - "Data Center: 1 space per 10,000 sf. 7."
+  - "Garry Hayes said he is speaking on behalf of the applicant."
+  - "We have high concern that if it gets changed to heavy industrial, there might be people looking at it to put a data center, or a factory, which would be completely inappropriate so close to all these homes and neighborhoods."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-09-24, packet: September 24, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_09242026-3854?packet=true
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "The proposal is for future industrial uses likely logistics, warehousing and employment uses along the freeway corridor and potentially those uses as well as manufacturing, data centers, energy production and battery storage elsewhere on site."
+  - "Minimum parking requirements will be decreased for data center uses due to a relatively low number of employees compared to building volume thus less need for employee parking. 5."
+  - "The IUPD proposes a ¼-mile buffer from the future right- of-way of the planned I-11 freeway to be utilized for Employment Center activities which will require uses that provide employment opportunities as opposed to potential employee-extensive industrial uses such as data centers or solar power gen"
+  - "Data Center: 1 space per 10,000 sf."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-07-09, packet: July 9, 2026 Planning and Zoning Commission Meeting Cancelled packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_07092026-3791?packet=true
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-25, minutes: June 25, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_06252026-3779
+  - "Any speakers will be directed away from occupied neighboring properties and angled towards the ground. i."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-25, packet: June 25, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_06252026-3779?packet=true
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Any speakers will be directed away from occupied neighboring properties and angled towards the ground. i."
+  - "My fear is that speaking out on an already contentions situation could make said situation even worse."
+  - "Jane and the event staff were great to work with and speaking as a musician who has played many small to mid size festivals in the State, it was one of the better experiences as far as access, performer amenities, and stage/sound."
+  - "I went to with the planning and zoning they feel if you are more than 2 miles away, you should have no say so in it so that’s why I felt it was important to get the point across about the other developments that they have resigned without considering safety and keeping it coherent to the area and fr"
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-06-11, minutes: June 11, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar minutes, https://www.maricopa.gov/AgendaCenter/ViewFile/Minutes/_06112026-3770
+  - "APS does own property in the area and is planning on constructing a substation in the near future."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-04-08, packet: April 8, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_04082026-3706?packet=true
+  - Also mentions: air quality, pad, planned area development, rezon
+  - "Maximum Building Height - 90' (Not including gas generating facility stack height up to 199’) 3."
+  - "Permitted uses – Solar electric generating facility and Battery Energy Storage System (BESS) – including ancillary offices and ancillary uses only, Gas generating facility and ancillary uses including accessory electrical substation, other power equipment, and distribution facilities."
+  - "Minimum Parking - Warehouse/Data Center Uses: 1 space per 2,500 square feet of floor area. 6."
+  - "No amplified music or speakers at any time 7."
+  - "Any speakers will be directed away from occupied neighboring properties and angled towards the ground. i."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-03-19, packet: March 19, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_03192026-3688?packet=true
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-02-19, packet: February 19, 2026 - Zoning, Infrastructure, Policy, Procedure, and Ordinance Review (ZIPPOR) Committee Meeting packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_02192026-3640?packet=true
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-02-11, packet: February 11, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_02112026-3623?packet=true
+  - Also mentions: rezon, site plan
+  - "Permitted uses - All uses permitted in the IND-2 Zoning District including Data Centers and accessory uses, electric substations and battery storage, and Power generation facilities for on-site utilization or sale to a utility or other off-site users."
+  - "These requests will facilitate the development of data centers, utility- scale solar power generation facilities, battery energy storage systems (BESS) and other general industrial uses."
+  - "This will permit development of solar power generation, battery energy storage systems (BESS) and other industrial uses. 2."
+  - "Surrounding land uses are agricultural and except for a large gas- powered APS power generating station located adjacent to the immediate southwest. 3."
+  - "Data centers are capital-intensive, low-trip-generating employers that diversify the County’s economic base, strengthen its position in the knowledge and technology sector, and provide durable tax revenue without straining County services or infrastructure."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-02-05, packet: February 5, 2026 Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_02052026-3624?packet=true
+  - "If you are interested in speaking, use the raise hand feature and you will be contacted by the technology team to provide your name to the Chairman."
+  - "Jane and the event staff were great to work with and speaking as a musician who has played many small to mid size festivals in the State, it was one of the better experiences as far as access, performer amenities, and stage/sound."
+  - "Good afternoon Gentlemen, Darren - thank you so much for speaking with Mark and I today."
+- Maricopa County Board of Supervisors and Planning and Zoning Commission, 2026-01-28, packet: January 28, 2026 Board of Supervisors - Planning and Zoning Agenda Items packet, https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_01282026-3559?packet=true
+  - Also mentions: special use
+  - "There shall be a maximum lot coverage of 75%, and solar panel arrays, battery storage containers, ancillary electric generation structures, and outdoor data center cooling equipment shall not contribute to lot coverage calculations. 6."
+  - "There shall be one loading/unloading space for every 250,000 square feet of data center floor area. 7."
+  - "There shall be one parking space for every 5,000 square feet of floor area for data centers. 9."
+  - "Structures used for energy production, storage, or the cooling of data centers may take place outside of an enclosed building. 12."
+  - "All uses that do not require a special use permit shall be allowed on this site, including data centers. i."
+- Cochise County, 2026-11-06, agenda: SEACOM OPS Committee Board Meeting agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_11062026-349
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-10-15, agenda: Special JPA Board Meeting agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_10152026-348
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-08-06, agenda: SEACOM JPA Special Board Meeting agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_08062026-341
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-06-11, agenda: SEACOM JPA Board meeting agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_06112026-334
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-04-02, agenda: JPA Special meeting agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_04022026-330
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-03-26, agenda: JPA Special meeting to approve SEACOM budget agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_03262026-329
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-03-20, agenda: SEACOM OPS Committee Board Meeting agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_03202026-327
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-02-26, agenda: SEACOM Board & OPS Committee Special In Person Meeting Agenda agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_02262026-323
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-02-26, agenda: SEACOM OPS Committee & JPA Board Special In Person Meeting Agenda agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_02262026-324
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- Cochise County, 2026-01-09, agenda: SEACOM OPS Committee Board Meeting agenda, https://www.cochise.az.gov/AgendaCenter/ViewFile/Agenda/_01092026-320
+  - "If you wish to be heard on a specific item, please sign up to be heard using the ‘Specific Item’ on the speaker form provided, and please list the item about which you wish to be heard."
+- City of Mesa, 2026-12-01, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/24201/Attachments/80964/File
+  - Agenda item: ZON26-00129 "Ellsworth I Energy Center" 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with a
+  - "This request will allow for a ——— STAR IRE Ee 스이 | Battery Energy Storage System facility. \ ' SITE = Bee LD END | op 0 200 400 800 | : 0 LLLLLLLLI \ Re cr [0 0 00 eet WA eee O!NT, =| | 내 주 ee wee Seo 要 FF | ———— SS: a a | | NS NE |) i ，， =| ice 19668 ㅁ anil \ 2 ad aia at 000 [000 | | Af oa il PEP |"
+- City of Mesa, 2026-12-01, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/24201/Attachments/80965/File
+  - Agenda item: ZON26-00129 "Ellsworth I Energy Center" 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with a
+  - Also mentions: pad, site plan
+  - "BENCHMARK OWNER/DEVELOPER OVERALL SITE PLAN WARNER ROAD ELLSWORTH ENERGY CENTER, LLC CITY OF MESA BENCHMARK."
+  - "STORM SEWER FACP AREA PROJECT ADDRESS: 8759 STARFIRE AVENUE, MESA, EXISTING SUBSTATION # DATE COMMENT BY CHK APR EX."
+  - "REGIONAL HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH PROPOSED CULVERT JBOX12B2 JBOX12A2 JBOX12A1 JBOX12C2 JBOX12C1 JBOX11C1 JBOX11A2 JBOX11A1 JBOX11B1 JBOX11B2 JBOX22B1 R55.0' JBOX22B2 DL 26.0' PROPOSED 20' SECURITY GATE 20.0' GATE SETBACK EMPLOYMENT CENTER PROPO"
+  - "BATTERY ENERGY STORAGE SYSTEM PROPOSED SUBSTATION R70.0' (BESS) AND RELATED ANCILLARY STRUCTURES DL DL PROPOSED UNDERGROUND MV (1.93 AC) UMVX 15.0' LANDSCAPE YARD 10.0' CABLE (SEE SUBSTATION SITE PROPOSED SWALE UMV21B2 PAD:"
+  - "POINT 4 Overall Site Plan DL TWENTY-TWO BLVD N:\0077606.00\_CAD\_Civil\0077606.00-OA-SOUTH.dwg 10/14/2026 5:52 PM Dallas Mak DL DL DL DL DL DL DL DL 158.4' DL DL DL DL DL PROPOSED BOL BATTERY STORAGE EQUIPMENT (TYP) DL PROPOSED BOL PCS (TYP) DL 6.5' PROPERTY BOUNDARY PROPOSED 34' WIDE X 13' HIGH SEC"
+- City of Mesa, 2026-12-01, packet: Minutes, https://webapi.legistar.com/v1/mesa/Matters/24201/Attachments/80966/File
+  - Agenda item: ZON26-00129 "Ellsworth I Energy Center" 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with a
+  - ""Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue."
+  - "This request will allow for a Battery Energy Storage System facility."
+  - ""Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue."
+- City of Mesa, 2026-12-01, packet: Submittal Documents, https://webapi.legistar.com/v1/mesa/Matters/24201/Attachments/80967/File
+  - Agenda item: ZON26-00129 "Ellsworth I Energy Center" 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with a
+  - Also mentions: pad, rezon
+  - "Ellsworth I- Battery Energy Storage System (BESS) +/- 22 acres Mesa, Arizona Rezoning Project Narrative Submitted by:"
+  - "Introduction Pew & Lake, PLC (the “Applicant”) on behalf of Ellsworth Energy Center, LLC, a subsidiary of NextEra Energy Resources, LLC (“NextEra”), is pleased to submit this project narrative to the City of Mesa (the “City”) in support of a rezoning request to allow for the development of a Battery"
+  - "About NextEra Energy Resources, LLC NextEra Energy Resources, LLC (together with its affiliated entities, "NextEra Energy Resources") is one of the nation’s top wholesale generators of electric power, with approximately 33,000 megawatts of net generating capacity from all forms of energy, including "
+  - "With the development of the Property within the City of Mesa, NextEra will develop an estimated 160 MW/ 8-hr BESS facility."
+  - "The Project’s major components include BESS containers, inverter stations, and a network of circuits that will route power to an adjacent Project substation that is owned and operated by Salt River Project."
+- City of Mesa, 2026-12-01, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/24202/Attachments/80972/File
+  - Agenda item: ZON26-00131 "Ellsworth II Energy Center" 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with 
+  - "This request will allow for a ~ 06 | 3 op = | =f | Battery Energy Storage System facility - | ee ， Ai 새나 Ln 을 "60. 그 ul 모드 |, 0 150 300 600 | ‘fi = 11 ; 局 ~ Say | yumi 스어 PP ee ARa ae | ee 全 一 = 一 = ea 世上 | A) | IPG 二 四 | 만 : 001 | 本 ; ram S| el i IE AT 上 Ela |: 1 =a - 개도 " eid 0] . | 100 eat [안겨 06"
+- City of Mesa, 2026-12-01, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/24202/Attachments/80973/File
+  - Agenda item: ZON26-00131 "Ellsworth II Energy Center" 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with 
+  - Also mentions: site plan
+  - "BENCHMARK OWNER/DEVELOPER OVERALL SITE PLAN WARNER ROAD ELLSWORTH ENERGY CENTER, LLC FOUND PK-NAIL WITH TAG "COM BM" ON SOUTH SIDE OF A HEADWALL NEAR THE NORTHWEST 700 UNIVERSE BOULEVARD SITE Phone (214) 473-4640 2901 Dallas Parkway, Suite 400 ELLSWORTH ROAD CORNER OF HAWES ROAD AND ELLIOT ROAD."
+  - "LI E 10/14/2026 ISSUED FOR REVIEW DM MS BM PROPOSED SUBSTATION 20.0' PUBLIC UTILITY AND FACILITY EASEMENT GENERAL PLAN DESIGNATION:"
+  - "BATTERY ENERGY STORAGE SYSTEM 8.0' FIBER OPTIC SYSTEM EASEMENT (BESS) AND RELATED ANCILLARY STRUCTURES 1."
+- City of Mesa, 2026-12-01, packet: Minutes, https://webapi.legistar.com/v1/mesa/Matters/24202/Attachments/80974/File
+  - Agenda item: ZON26-00131 "Ellsworth II Energy Center" 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with 
+  - ""Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue."
+  - "This request will allow for a Battery Energy Storage System facility."
+  - ""Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue."
+- City of Mesa, 2026-12-01, packet: Submittal Documents, https://webapi.legistar.com/v1/mesa/Matters/24202/Attachments/80975/File
+  - Agenda item: ZON26-00131 "Ellsworth II Energy Center" 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with 
+  - Also mentions: pad, rezon, site plan
+  - "Ellsworth II- Battery Energy Storage System (BESS) +/- 20.32 acres Mesa, Arizona Good Neighbor Policy Submitted by:"
+  - "The City of Mesa Planning & Zoning Division May 18, 20265 Introduction Pew & Lake, PLC (the “Applicant”) on behalf of Ellsworth Energy Center, LLC, a subsidiary of NextEra Energy Resources, LLC (“NextEra”), is pleased to submit this Good Neighbor Policy to the City of Mesa (the “City”) in support of"
+  - "Good Neighbor Policy In the interest of being a good neighbor, the proposed BESS facility has been designed in compliance with the BESS Ordinance, and with sensitivity to the existing and planned surrounding uses: • This location has been selected by NextEra not only for its proximity to the adjacen"
+  - "Ellsworth II - Battery Energy Storage System (BESS) +/- 20.32 acres Mesa, Arizona Rezoning Project Narrative Submitted by:"
+  - "Introduction Pew & Lake, PLC (the “Applicant”) on behalf of Ellsworth Energy Center, LLC, a subsidiary of NextEra Energy Resources, LLC (“NextEra”), is pleased to submit this project narrative to the City of Mesa (the “City”) in support of a rezoning request to allow for the development of a Battery"
+- City of Mesa, 2026-11-16, agenda: City Council agenda 2026-11-16, https://legistar1.granicus.com/Mesa/meetings/2026/11/4471_A_City_Council_26-11-16_Meeting_Agenda.pdf
+  - "For an agenda item for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of speakers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizen present," a person may speak on general issues within the Council's jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers is limited to three and each speaker is li"
+  - "(Maximum of three speakers for three minutes per speaker.) 11 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2026-11-02, agenda: City Council agenda 2026-11-02, https://legistar1.granicus.com/Mesa/meetings/2026/11/4490_A_City_Council_26-11-02_Meeting_Agenda.pdf
+  - "For an agenda item for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of speakers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizen present," a person may speak on general issues within the Council's jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers is limited to three and each speaker is li"
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2026-10-28, agenda: Planning and Zoning Board - Public Hearing agenda 2026-10-28, https://legistar1.granicus.com/Mesa/meetings/2026/10/4726_A_Planning_and_Zoning_Board_-_Public_Hearing_26-10-28_Meeting_Agenda.pdf
+  - ""Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue."
+  - "This request will allow for a Battery Energy Storage System Facility."
+  - ""Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue."
+- City of Mesa, 2026-10-28, packet: Narrative, https://webapi.legistar.com/v1/mesa/Matters/24116/Attachments/80522/File
+  - Agenda item: ZON26-00129. "Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with
+  - Also mentions: pad, rezon
+  - "Ellsworth I- Battery Energy Storage System (BESS) +/- 22 acres Mesa, Arizona Rezoning Project Narrative Submitted by:"
+  - "Introduction Pew & Lake, PLC (the “Applicant”) on behalf of Ellsworth Energy Center, LLC, a subsidiary of NextEra Energy Resources, LLC (“NextEra”), is pleased to submit this project narrative to the City of Mesa (the “City”) in support of a rezoning request to allow for the development of a Battery"
+  - "About NextEra Energy Resources, LLC NextEra Energy Resources, LLC (together with its affiliated entities, "NextEra Energy Resources") is one of the nation’s top wholesale generators of electric power, with approximately 33,000 megawatts of net generating capacity from all forms of energy, including "
+  - "With the development of the Property within the City of Mesa, NextEra will develop an estimated 160 MW/ 8-hr BESS facility."
+  - "The Project’s major components include BESS containers, inverter stations, and a network of circuits that will route power to an adjacent Project substation that is owned and operated by Salt River Project."
+- City of Mesa, 2026-10-28, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/24116/Attachments/80523/File
+  - Agenda item: ZON26-00129. "Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with
+  - Also mentions: pad, site plan
+  - "ELLSWORTH 1 ENERGY CENTER R Phone (214) 473-4640 2901 Dallas Parkway, Suite 400 TolFree (888) 937-5150 Plano, TX 75093 westwoodps.com Westwood Professional Services, Inc."
+  - "WESTWOOD PROFESSIONAL 08/28/2026 - TRANSFORMERS (2010) IBC INTERNATIONAL BUILDING CODE, AS ADOPTED AND AMENDED BY THE AHJ (2021) Energy Center SERVICES, INC."
+  - "D CONTACT INFORMATION WIND LOADS 102 MPH PROJECT ROLE CONTACT NAME COMPANY PHONE SNOW LOADS 4 PSF ICE LOADS 0 PSF OWNER/DEVELOPER - ELLSWORTH ENERGY CENTER, LLC - ELEVATION ABOVE SEA LEVEL 1391.1 FT / 424m CONTRACTOR TBD TBD TBD ISSUED FOR PERMIT PROJECT MANAGER YASAMINE TAHERIROZBAHANI WESTWOOD PRO"
+  - "BYW-C-001 E OWNER/DEVELOPER BENCHMARK EXISTING CONDITIONS PLAN ELLSWORTH ENERGY CENTER, LLC WARNER ROAD 700 UNIVERSE BOULEVARD CITY OF MESA BENCHMARK."
+  - "BATTERY ENERGY STORAGE SYSTEM 137 81 13 (BESS) AND RELATED ANCILLARY STRUCTURES 1374 81 13 1382 1 PAD:"
+- City of Mesa, 2026-10-28, packet: Landscape Plan, https://webapi.legistar.com/v1/mesa/Matters/24116/Attachments/80524/File
+  - Agenda item: ZON26-00129. "Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with
+  - "PROPOSED SUBSTATION FENCE | PROPOSED 38' WIDE X 13' HIGH SECURITY GATE oRAINAGE EXISTING RIGHT OF WAY EASEMENT 해아 ^ ~ pm 人 Nm 一 mw 一 mw R R R LAL 시 LI 13 [一 一 /一 [一 一 /一 [一 一 /一 一 一 atin aS da ti eel aah NK PEERS E."
+  - "BUFFER OUTSIDE PERIMETER OF < > < > 세 \ kon SCREENING WALL, TYP «<> x SS 4 S [고 기 PROPOSED 13'-TALL SECURITY WALL, TYP xX Sy ' Bo SEE DETAIL 1/L-108 SLL 내 A ee | 1 区; \ E-| PROPOSED ACCESS ROAD, TYP SSS xx) IN SN Roe | | < > ~ <> < 0 30 FT 60 FT 개 ee : i. | PROPOSED SUBSTATION SCREEN, TYP xo <> 人 SC"
+  - "CUSTOM MIXES ALSO PERMITTED. 23' 55' : : 5.5' = WALL LENGTH VARIES - 三 (1 SUBSTATION SCREEN, TYPICAL ELEVATION 홈 No / SCALE: 1" = 2' 다 é E :"
+  - "E vanosoare aronmecr | FTP ELLSWORTH | FULL LENGTH SUBSTATION SCREEN WALL DETAIL | 2 LZNDSCA PE L- 2 aon a ㄴ ㄴ ㄴ ㄴ ㅁㄴ 2 (S/S 01 | | | ee es | ELLSWORTH | BESS - NEXTERA ENERGY RESOURCES | 을 / / 25000 ^ ' ? 8907 E."
+- City of Mesa, 2026-10-28, packet: Grading and Drainage Plan, https://webapi.legistar.com/v1/mesa/Matters/24116/Attachments/80525/File
+  - Agenda item: ZON26-00129. "Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with
+  - Also mentions: pad
+  - "BRASS TAG LOCATED AT THE NORTHWEST CORNER INTERSECTION OF ELLSWORTH & GRADING AND OWNER/DEVELOPER ELLSWORTH ENERGY CENTER, LLC 700 UNIVERSE BOULEVARD WARNER ROAD Phone (214) 473-4640 2901 Dallas Parkway, Suite 400 ELLSWORTH ROAD ELLIOT ON CONCRETE PAD."
+  - "REGIONAL HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH PROPOSED CULVERT DL PROPOSED SUBSTATION EMPLOYMENT CENTER GL 1375 GL PROPOSED FIRE HYDRANT (1.93 AC) DL 13 X PROPOSED SECURITY FENCE PROJECT ACREAGE: 21.8 AC 1+00 79 GL PROPOSED FLOW ARROW 9% 1.1 2450 PROPOSED "
+  - "BATTERY ENERGY STORAGE SYSTEM 13 .9 (BESS) AND RELATED ANCILLARY STRUCTURES 78 DL 8% DL PROPOSED 1' INTERVAL CONTOUR GL PROPOSED GRADING LIMIT UMV14 PAD:"
+- City of Mesa, 2026-10-28, packet: Elevations, https://webapi.legistar.com/v1/mesa/Matters/24116/Attachments/80526/File
+  - Agenda item: ZON26-00129. "Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with
+  - "(1 SUBSTATION SCREEN, TYPICAL ELEVATION 4 No / SCALE: 1" = 2' 을 2 f SS LLSWORTH | BESS SUBSTATION SCREEN WALL DETAIL" 和 | HOT FOR CONSTRUCTION - 9 PO Rev 을 0 00 ELLSWORTH | BESS - NEXTERA ENERGY RESOURCES 5 -天 一 一 一 :"
+  - "Environmental Resources Management, Inc. oy, ~ | fp 00 NOT TO SCALE 290" 72 HN 146 T_T il 72' Sa | SEE NOTE 1 -一 (a SUBSTATION SCREEN WALL, FULL LENGTH, NORTH SIDE 320' 72 一 一 48' 一 二 一 一 一 20° 一 一 一 二 一 一 一 90" a 20' 225 70° SE a 를 22222 SS SEE NOTE 1 = = 人 (a SUBSTATION SCREEN WALL, FULL LENGTH, E"
+  - "CT 3 a 21 SEE NOTE 1 ——————— _______ ㅡ _ : $ (a SUBSTATION SCREEN WALL, FULL LENGTH, SOUTH SIDE 원 (ene / SCALE: 1 = 10' 2 i 320° 을 72 一 二 16 一 二 72 을 = ‘| ee 5 5 让 sEENorE1 -~ r- NOTE: 和 (a SUBSTATION SCREEN WALL, FULL LENGTH, WEST SIDE 1."
+  - "COLORS MAY VARY BASED UPON MANUFACTURER'S AVAILABILITY. 8 (ene / SCALE: 1" = 10' CUSTOM MIXES ALSO PERMITTED. rn a hh | ELLSWORTH | FULL LENGTH SUBSTATION SCREEN WALL DETAIL | "° 7 NOT FOR CONSTRUCTION L- : | | | ELLSWORTH BESS NEE SAE ERGVRESQURGES | "7 加 MESA, AZ 85212 2 ERM SCALE DESIGNED BY PROJ"
+- City of Mesa, 2026-10-28, packet: Citizen Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/24116/Attachments/80527/File
+  - Agenda item: ZON26-00129. "Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with
+  - Also mentions: pad, rezon
+  - "Ellsworth I and II- Battery Energy Storage System (BESS) Facilities +/- 43 acres Mesa, Arizona Citizen Participation Plan Submitted by:"
+  - "Approval of this request will allow for the development of a Battery Energy Storage System (BESS) facility in the “Ellsworth & Point 22 PAD”, in compliance with the requirements established in Section 11-31-37 of the Mesa Zoning Ordinance (the “BESS Ordinance”). • A Rezone of +/-21.3 acres of proper"
+  - "Approval of this request will allow for the development of a Battery Energy Storage System (BESS) facility in the “Warner Gateway 202 PAD”, in compliance with the requirements established in Section 11-31-37 of the Mesa Zoning Ordinance (the “BESS Ordinance”)."
+- City of Mesa, 2026-10-28, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/24116/Attachments/80584/File
+  - Agenda item: ZON26-00129. "Ellsworth I Energy Center," 21.8± acres located approximately 2,450± feet west of the southwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial with
+  - "This request will allow for a ——— STAR IRE Ee 스이 | Battery Energy Storage System facility. \ ' SITE = Bee LD END | op 0 200 400 800 | : 0 LLLLLLLLI \ Re cr [0 0 00 eet WA eee O!NT, =| | 내 주 ee wee Seo 要 FF | ———— SS: a a | | NS NE |) i ，， =| ice 19668 ㅁ anil \ 2 ad aia at 000 [000 | | Af oa il PEP |"
+- City of Mesa, 2026-10-28, packet: Narrative, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80530/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - Also mentions: pad, rezon
+  - "Ellsworth II - Battery Energy Storage System (BESS) +/- 20.32 acres Mesa, Arizona Rezoning Project Narrative Submitted by:"
+  - "Introduction Pew & Lake, PLC (the “Applicant”) on behalf of Ellsworth Energy Center, LLC, a subsidiary of NextEra Energy Resources, LLC (“NextEra”), is pleased to submit this project narrative to the City of Mesa (the “City”) in support of a rezoning request to allow for the development of a Battery"
+  - "About NextEra Energy Resources, LLC NextEra Energy Resources, LLC (together with its affiliated entities, "NextEra Energy Resources") is one of the nation’s top wholesale generators of electric power, with approximately 33,000 megawatts of net generating capacity from all forms of energy, including "
+  - "NextEra Energy Resources offers a wide range of energy solutions to help businesses and customers across the country meet their emissions reduction goals. 3 With the development of the Property within the City of Mesa, NextEra will develop an estimated 190 MW/ 8-hr BESS facility."
+  - "The Project’s major components include BESS containers, inverter stations, and a network of circuits that will route power to an adjacent Project substation that is owned and operated by Salt River Project."
+- City of Mesa, 2026-10-28, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80531/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - Also mentions: pad, site plan
+  - "ELLSWORTH II ENERGY CENTER R Phone (214) 473-4640 2901 Dallas Parkway, Suite 400 TolFree (888) 937-5150 Plano, TX 75093 westwoodps.com Westwood Professional Services, Inc."
+  - "WESTWOOD PROFESSIONAL 08/28/2026 - TRANSFORMERS (2010) IBC INTERNATIONAL BUILDING CODE, AS ADOPTED AND AMENDED BY THE AHJ (2021) Energy Center SERVICES, INC."
+  - "D CONTACT INFORMATION WIND LOADS 102 MPH PROJECT ROLE CONTACT NAME COMPANY PHONE SNOW LOADS 4 PSF ICE LOADS 0 PSF OWNER/DEVELOPER - ELLSWORTH ENERGY CENTER, LLC - ELEVATION ABOVE SEA LEVEL 1391.1 FT / 424m CONTRACTOR TBD TBD TBD PROJECT MANAGER YASAMINE TAHERIROZBAHANI WESTWOOD PROFESSIONAL SERVICES"
+  - "BYW-C-000 E OWNER/DEVELOPER BENCHMARK EXISTING CONDTIONS PLAN WARNER ROAD ELLSWORTH ENERGY CENTER, LLC 700 UNIVERSE BOULEVARD FOUND PK-NAIL WITH TAG "COM BM" ON SOUTH SIDE OF A HEADWALL NEAR THE NORTHWEST JUNO BEACH, FL 33408 SITE Phone (214) 473-4640 2901 Dallas Parkway, Suite 400 ELLSWORTH ROAD CO"
+  - "BATTERY ENERGY STORAGE SYSTEM 8.0' FIBER OPTIC SYSTEM EASEMENT 1385 (BESS) AND RELATED ANCILLARY STRUCTURES 1386 PAD:"
+- City of Mesa, 2026-10-28, packet: Grading and Drainage Plan, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80533/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - Also mentions: pad
+  - "BENCHMARK FOUND PK-NAIL WITH TAG "COM BM" ON SOUTH SIDE OF A HEADWALL NEAR THE NORTHWEST GRADING AND DRAINAGE OWNER/DEVELOPER ELLSWORTH ENERGY CENTER, LLC 700 UNIVERSE BOULEVARD SITE WARNER ROAD Phone (214) 473-4640 2901 Dallas Parkway, Suite 400 ELLSWORTH ROAD CORNER OF HAWES ROAD AND ELLIOT ROAD."
+  - "BATTERY ENERGY STORAGE SYSTEM 2450 PROPOSED 5' INDEX CONTOUR (BESS) AND RELATED ANCILLARY STRUCTURES 1389.50 PROPOSED 1' INTERVAL CONTOUR DL 2+00 GL PROPOSED GRADING LIMIT PAD:"
+- City of Mesa, 2026-10-28, packet: Citizen Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80535/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - Also mentions: pad, rezon
+  - "Ellsworth I and II- Battery Energy Storage System (BESS) Facilities +/- 43 acres Mesa, Arizona Citizen Participation Plan Submitted by:"
+  - "Approval of this request will allow for the development of a Battery Energy Storage System (BESS) facility in the “Ellsworth & Point 22 PAD”, in compliance with the requirements established in Section 11-31-37 of the Mesa Zoning Ordinance (the “BESS Ordinance”). • A Rezone of +/-21.3 acres of proper"
+  - "Approval of this request will allow for the development of a Battery Energy Storage System (BESS) facility in the “Warner Gateway 202 PAD”, in compliance with the requirements established in Section 11-31-37 of the Mesa Zoning Ordinance (the “BESS Ordinance”)."
+- City of Mesa, 2026-10-28, packet: Citizen Participation Report, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80536/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - Also mentions: pad, rezon
+  - "Ellsworth I and II- Battery Energy Storage System (BESS) Facilities +/- 43 acres Mesa, Arizona Citizen Participation Report (ZON26-00129 and ZON26-00131) Submitted by:"
+  - "Approval of this request will allow for the development of a Battery Energy Storage System (BESS) facility in the “Ellsworth & Point 22 PAD”, in compliance with the requirements established in Section 11-31-37 of the Mesa Zoning Ordinance (the “BESS Ordinance”). • (ZON26-00131) A Rezone of +/-21.3 a"
+  - "Approval of this request will allow for the development of a Battery Energy Storage System (BESS) facility in the “Warner Gateway 202 PAD”, in compliance with the requirements established in Section 11-31-37 of the Mesa Zoning Ordinance (the “BESS Ordinance”)."
+  - "Applicant’s/Representative’s signature:______________________________ 04/03/26 SUBSCRIBED AND SWORN before me on _________________________ ____________________________ Notary Public Ellsworth I and II Battery Energy Storage System (BESS) Facilities (ZON26-00129 and ZON26-00131) Mesa, Arizona Summary"
+  - "(the “Applicant”), on behalf of Ellsworth Energy Center I and II, is pleased to provide this Summary and related exhibits documenting the First Neighborhood Meeting that was held for this proposed development on Tuesday, April 21, 2026, at Eastmark High School (9560 East Ray Road, Mesa, AZ 85212) at"
+- City of Mesa, 2026-10-28, packet: Citizen Comment, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80537/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - "Ellsworth Energy Project To Mes a Planni ng and Z oni ng Board Members, As a Mesa reside nt and active, i nformed voter I wanted to express my support for the Ellsworth Energy Center."
+  - "Between the planned 350 MW c apacity and the tax revenue this seems lik e a win for Mes a."
+  - "Report Suspicious ZjQcmQR YFpfptBanner End To Mesa Planning and Zoning Board Members, As a Mesa resident and active, informed voter I wanted to express my support for the Ellsworth Energy Center."
+  - "Between the planned 350 MW capacity and the tax revenue this seems like a win for Mesa."
+- City of Mesa, 2026-10-28, packet: Operational Plan, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80539/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - Also mentions: pad, rezon
+  - "Ellsworth II Battery Energy Storage System (BESS) Facility +/- 20.32 acres Mesa, Arizona Preliminary Operational Plan Submitted by:"
+  - "Introduction NextEra Energy Resources (NextEra) is committed to ensuring the safety of its Battery Energy Storage System (BESS) facilities, through compliance with a comprehensive framework of local, state, and national codes and standards."
+  - "Purpose As required by Section 11-31-37.E.1.2, the purpose of this Operational Plan is to provide the City of Mesa staff with information regarding the operational details of the Battery Energy Storage System (BESS) that will be developed upon the approval of the following request: • A Rezone of app"
+  - "These elements include: • Battery Energy Storage units, • An electrical collection system that includes switchgears, power conversion stations, inverters, transformers and collection lines, • A gen-tie transmission line, and • Infrastructure required by the City of Mesa including perimeter landscapi"
+  - "The gen-tie line that is specific to this Project is located west of the project boundary and will connecting the Project to the Scott substation, just west of the Project."
+- City of Mesa, 2026-10-28, packet: Good Neighbor Policy, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80540/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - Also mentions: rezon
+  - "Ellsworth II- Battery Energy Storage System (BESS) +/- 20.32 acres Mesa, Arizona Good Neighbor Policy Submitted by:"
+  - "The City of Mesa Planning & Zoning Division May 18, 20265 Introduction Pew & Lake, PLC (the “Applicant”) on behalf of Ellsworth Energy Center, LLC, a subsidiary of NextEra Energy Resources, LLC (“NextEra”), is pleased to submit this Good Neighbor Policy to the City of Mesa (the “City”) in support of"
+  - "Good Neighbor Policy In the interest of being a good neighbor, the proposed BESS facility has been designed in compliance with the BESS Ordinance, and with sensitivity to the existing and planned surrounding uses: • This location has been selected by NextEra not only for its proximity to the adjacen"
+- City of Mesa, 2026-10-28, packet: Initial Sound Study, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80542/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - "(ERM) conducted ambient noise level measurement programs near NextEra Energy Resources’ (NEER’s) proposed Ellsworth II Battery Energy Storage System (BESS) project (Project) in Mesa, Arizona."
+  - "M:\US\Projects\M-O\NextEra\Ellsworth\ArcGIS\Ellsworth_NoiseStudy\Ellsworth_NoiseStudy.aprx, 0 350 700 Feet Figure 1 Ellsworth II Ambient Noise Measurement Locations Ellsworth Battery Energy Storage System Project NextEra Energy City of Mesa, Arizona Source:"
+- City of Mesa, 2026-10-28, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80589/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - "This request will allow for a ~ 06 | 3 op = | =f | Battery Energy Storage System facility - | ee ， Ai 새나 Ln 을 "60. 그 ul 모드 |, 0 150 300 600 | ‘fi = 11 ; 局 ~ Say | yumi 스어 PP ee ARa ae | ee 全 一 = 一 = ea 世上 | A) | IPG 二 四 | 만 : 001 | 本 ; ram S| el i IE AT 上 Ela |: 1 =a - 개도 " eid 0] . | 100 eat [안겨 06"
+- City of Mesa, 2026-10-28, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/24117/Attachments/80619/File
+  - Agenda item: ZON26-00131. "Ellsworth II Energy Center," 20.3± acres located approximately 1,200± feet west of the northwest corner of South Ellsworth Road and East Starfire Avenue. Rezone from Light Industrial wit
+  - Also mentions: pad, planned area development, rezon, site plan
+  - "The applicant is requesting approval of a rezoning from Light Industrial with a Planned Area Development Overlay (LI-PAD) overlay to Light Industrial (LI) with no additional PAD overlay and a Site Plan Review to allow for a Battery Energy Storage System (BESS) Facility (Proposed Project)."
+  - "The proposed BESS Facility is compatible with surrounding land uses, which include Industrial buildings, an SRP Substation, and vacant land."
+  - "Northwest North Northeast LI-PAD LI-PAD LI-PAD Industrial Industrial Vacant West Project Site East LI-PAD LI-PAD LI-PAD SRP Substation Vacant Vacant/Industrial Southwest South Southeast (Across Starfire Ave) (Across Starfire Ave) (Across Starfire Ave) LI-PAD LI-PAD RM-4-PAD Vacant Industrial Vacant "
+  - "Attendees raised the following questions: • Why the facilities are needed. • What methods are taken to prevent fires. • Do these facilities benefit data centers. • What is the difference between these facilities and those that have caught fire in the past."
+- City of Mesa, 2026-10-26, agenda: City Council agenda 2026-10-26, https://legistar1.granicus.com/Mesa/meetings/2026/10/4475_A_City_Council_26-10-26_Meeting_Agenda.pdf
+  - "For an agenda item for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of speakers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizen present," a person may speak on general issues within the Council's jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers is limited to three and each speaker is li"
+  - "(Maximum of three speakers for three minutes per speaker.) 11 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2026-10-05, agenda: City Council agenda 2026-10-05, https://legistar1.granicus.com/Mesa/meetings/2026/10/4482_A_City_Council_26-10-05_Meeting_Agenda.pdf
+  - "For an agenda item for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of speakers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizen present," a person may speak on general issues within the Council's jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers is limited to three and each speaker is li"
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2026-08-31, agenda: City Council agenda 2026-08-31, https://legistar1.granicus.com/Mesa/meetings/2026/8/4479_A_City_Council_26-08-31_Meeting_Agenda.pdf
+  - "For an agenda item for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of speakers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizens present," a person may speak on general issues within the Council's jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers is limited to three and each speaker is l"
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2026-08-17, agenda: City Council agenda 2026-08-17, https://legistar1.granicus.com/Mesa/meetings/2026/8/4480_A_City_Council_26-08-17_Meeting_Agenda.pdf
+  - "For an agenda items for Council action, comments need to relate to such item, and unless otherwise determined by the Mayor, the number of the speackers is not limited and each speaker is limited to three minutes (if numerous speakers, reductions in time or a spokesperson may be implemented)."
+  - "During "Items from citizen present," a person may speak on general issues within the Council´s jurisdiction, Councilmembers generally may not discuss or take legal action on issues raised, and unless otherwise determined by the Mayor, the number of speakers, is limited to three and each speaker is l"
+  - "(District 6) 4 Take action on the following contracts: *4-a 26-0631 Three-Year Term Contract with Two-Year Renewal Options for Electric Substation Infrastructure Work for the Energy Resources Department (Sole Source) (Citywide) This contract is for specialized substation engineering, construction su"
+  - "Work includes coordination with existing substation design standards, protection and control schemes, equipment layout, and system integration to ensure compatibility with the City's current substation fleet and operational practices."
+  - "(Maximum of three speakers for three minutes per speaker.) 10 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2026-07-27, agenda: City Council agenda 2026-07-27, https://legistar1.granicus.com/Mesa/meetings/2026/7/4481_A_City_Council_26-07-27_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Maximum of three speakers for three minutes per speaker.) City of Mesa Page 6 Printed on 7/23/2026 City Council Meeting Agenda - Final July 27, 2026 10 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item "
+- City of Mesa, 2026-07-20, agenda: City Council agenda 2026-07-20, https://legistar1.granicus.com/Mesa/meetings/2026/7/4478_A_City_Council_26-07-20_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Maximum of three speakers for three minutes per speaker.) 10 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2026-06-24, packet: Exhibit 1 - 2026 Code Refinement Ordinance, https://webapi.legistar.com/v1/mesa/Matters/23811/Attachments/79303/File
+  - Agenda item: Proposed amendments to Mesa City Code, Title 11, Chapters 5, 6, 7, 8, 30, 31, 33, 34, 43, 67, 81, 86, and 87. The amendments include, but are not limited to: modifying entryway monumentation requireme
+  - "REFINING DATA CENTER AND BATTERY ENERGY STORAGE SYSTEM SCREENING REQUIREMENTS;"
+- City of Mesa, 2026-05-18, agenda: City Council agenda 2026-05-18, https://legistar1.granicus.com/Mesa/meetings/2026/5/4485_A_City_Council_26-05-18_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Maximum of three speakers for three minutes per speaker.) City of Mesa Page 11 Printed on 5/14/2026 City Council Meeting Agenda - Final May 18, 2026 14 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item "
+- City of Mesa, 2026-05-13, agenda: Planning and Zoning Board - Public Hearing agenda 2026-05-13, https://legistar1.granicus.com/Mesa/meetings/2026/5/4668_A_Planning_and_Zoning_Board_-_Public_Hearing_26-05-13_Meeting_Agenda.pdf
+  - "This request will allow for an approximately 2,257,581± square foot Data Center development."
+- City of Mesa, 2026-05-13, packet: Narrative, https://webapi.legistar.com/v1/mesa/Matters/23559/Attachments/78801/File
+  - Agenda item: ZON25-00626. "NTT Mesa PH10" 170± acres located at the northeast corner of East Pecos Road and the South Crismon Road alignment. Rezone from Light Industrial with a Planned Area Development Overlay (L
+  - Also mentions: cup, site plan
+  - "The proposed data center and technology employment campus is ideally suited for this location, leveraging the substantial infrastructure investments made by the City of Mesa and the Salt River Project."
+  - "The seventh building is strategically located at the northernmost edge of the site, providing a prominent visual anchor.</w:t></w:r></w:p><w:p w14:paraId="43C46EB4" w14:textId="77777777" w:rsidR="00814C35" w:rsidRPr="00814C35" w:rsidRDefault="00814C35" w:rsidP="00814C35"><w:pPr><w:pStyle w:val="Body"
+  - "This easement will allow for routine maintenance and future upgrades without impacting adjacent infrastructure, including the neighboring </w:t></w:r><w:r w:rsidRPr="003E126E"><w:rPr><w:spacing w:val="-4"/></w:rPr><w:t xml:space="preserve">Salt River Project (SRP) </w:t></w:r><w:r w:rsidRPr="00E072B"
+  - "Data centers are highly automated environments with minimal daily staffing requirements and do not generate walk-in traffic or high visitor turnover."
+  - "The major utility associated with the proposed development is an electrical substation."
+- City of Mesa, 2026-05-13, packet: Citizen Participation Report, https://webapi.legistar.com/v1/mesa/Matters/23559/Attachments/78807/File
+  - Agenda item: ZON25-00626. "NTT Mesa PH10" 170± acres located at the northeast corner of East Pecos Road and the South Crismon Road alignment. Rezone from Light Industrial with a Planned Area Development Overlay (L
+  - Also mentions: site plan
+  - "NTT Mesa PH 10 Data Center Citizen Participation Report (ZON25-00626) April 26, 2026 A."
+  - "Meeting Date and Location The neighborhood meeting for the NTT Data Center (Case No."
+  - "(i) In speaking with neighbors, we have concern with the location of the substations and would prefer them further away from our homes."
+  - "While the substations are located in the same location as the previously approved site plan, we understand your concerns."
+  - "Ultimately the location of the SRP substation is up to SRP and determined by anticipated future SRP infrastructure."
+- City of Mesa, 2026-05-13, packet: Citizen Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/23559/Attachments/78829/File
+  - Agenda item: ZON25-00626. "NTT Mesa PH10" 170± acres located at the northeast corner of East Pecos Road and the South Crismon Road alignment. Rezone from Light Industrial with a Planned Area Development Overlay (L
+  - Also mentions: site plan
+  - "Citizen Participation Plan NTT Data Center Northeast corner of Pecos Road and Crismon Road August 4, 2025 Revised September 23, 2025 Purpose:"
+  - "NTT Global Data Centers PH10, LLC (“NTT”) is proposing a site plan modiﬁcation to the existing approved development."
+- City of Mesa, 2026-05-04, agenda: City Council agenda 2026-05-04, https://legistar1.granicus.com/Mesa/meetings/2026/5/4486_A_City_Council_26-05-04_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Maximum of three speakers for three minutes per speaker.) 11 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2026-04-22, agenda: Planning and Zoning Board - Public Hearing agenda 2026-04-22, https://legistar1.granicus.com/Mesa/meetings/2026/4/4662_A_Planning_and_Zoning_Board_-_Public_Hearing_26-04-22_Meeting_Agenda.pdf
+  - "This request will allow for an approximately 2,257,581± square foot Data Center development."
+- City of Mesa, 2026-04-22, packet: Narrative, https://webapi.legistar.com/v1/mesa/Matters/23559/Attachments/78801/File
+  - Agenda item: ZON25-00626. "NTT Mesa PH10" 170± acres located at the northeast corner of East Pecos Road and the South Crismon Road alignment. Rezone from Light Industrial with a Planned Area Development Overlay (L
+  - Also mentions: cup, site plan
+  - "The proposed data center and technology employment campus is ideally suited for this location, leveraging the substantial infrastructure investments made by the City of Mesa and the Salt River Project."
+  - "The seventh building is strategically located at the northernmost edge of the site, providing a prominent visual anchor.</w:t></w:r></w:p><w:p w14:paraId="43C46EB4" w14:textId="77777777" w:rsidR="00814C35" w:rsidRPr="00814C35" w:rsidRDefault="00814C35" w:rsidP="00814C35"><w:pPr><w:pStyle w:val="Body"
+  - "This easement will allow for routine maintenance and future upgrades without impacting adjacent infrastructure, including the neighboring </w:t></w:r><w:r w:rsidRPr="003E126E"><w:rPr><w:spacing w:val="-4"/></w:rPr><w:t xml:space="preserve">Salt River Project (SRP) </w:t></w:r><w:r w:rsidRPr="00E072B"
+  - "Data centers are highly automated environments with minimal daily staffing requirements and do not generate walk-in traffic or high visitor turnover."
+  - "The major utility associated with the proposed development is an electrical substation."
+- City of Mesa, 2026-04-22, packet: Citizen Participation Report, https://webapi.legistar.com/v1/mesa/Matters/23559/Attachments/78807/File
+  - Agenda item: ZON25-00626. "NTT Mesa PH10" 170± acres located at the northeast corner of East Pecos Road and the South Crismon Road alignment. Rezone from Light Industrial with a Planned Area Development Overlay (L
+  - Also mentions: site plan
+  - "NTT Mesa PH 10 Data Center Citizen Participation Report (ZON25-00626) April 26, 2026 A."
+  - "Meeting Date and Location The neighborhood meeting for the NTT Data Center (Case No."
+  - "(i) In speaking with neighbors, we have concern with the location of the substations and would prefer them further away from our homes."
+  - "While the substations are located in the same location as the previously approved site plan, we understand your concerns."
+  - "Ultimately the location of the SRP substation is up to SRP and determined by anticipated future SRP infrastructure."
+- City of Mesa, 2026-04-22, packet: Citizen Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/23559/Attachments/78829/File
+  - Agenda item: ZON25-00626. "NTT Mesa PH10" 170± acres located at the northeast corner of East Pecos Road and the South Crismon Road alignment. Rezone from Light Industrial with a Planned Area Development Overlay (L
+  - Also mentions: site plan
+  - "Citizen Participation Plan NTT Data Center Northeast corner of Pecos Road and Crismon Road August 4, 2025 Revised September 23, 2025 Purpose:"
+  - "NTT Global Data Centers PH10, LLC (“NTT”) is proposing a site plan modiﬁcation to the existing approved development."
+- City of Mesa, 2026-04-20, agenda: City Council agenda 2026-04-20, https://legistar1.granicus.com/Mesa/meetings/2026/4/4484_A_City_Council_26-04-20_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Maximum of three speakers for three minutes per speaker.) 11 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2026-04-06, agenda: City Council agenda 2026-04-06, https://legistar1.granicus.com/Mesa/meetings/2026/4/4474_A_City_Council_26-04-06_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Citywide) Resolution No. 12487 *5-f 26-0310 Approving and authorizing the City Manager or designee to purchase and contract with a qualified electric power supplier via a reverse auction for a firm electric power product to provide 12 Megawatts (MW) of off-peak summer supply between June and Septem"
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2026-04-06, packet: Council Report, https://webapi.legistar.com/v1/mesa/Matters/23525/Attachments/78027/File
+  - Agenda item: Approving and authorizing the City Manager or designee to purchase and contract with a qualified electric power supplier via a reverse auction for a firm electric power product to provide 12 Megawatts
+  - "EEI-enabled bidders will be qualified </w:t></w:r><w:r w:rsidRPr="00066ECD"><w:t xml:space="preserve">to sell to the </w:t></w:r><w:proofErr w:type="gramStart"/><w:r w:rsidRPr="00066ECD"><w:t>City</w:t></w:r><w:proofErr w:type="gramEnd"/><w:r w:rsidRPr="00066ECD"><w:t xml:space="preserve"> a supply "
+- City of Mesa, 2026-03-23, agenda: City Council agenda 2026-03-23, https://legistar1.granicus.com/Mesa/meetings/2026/3/4488_A_City_Council_26-03-23_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Maximum of three speakers for three minutes per speaker.) City of Mesa Page 6 Printed on 3/19/2026 City Council Meeting Agenda - Final March 23, 2026 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item "
+- City of Mesa, 2026-03-11, agenda: Planning and Zoning Board - Public Hearing agenda 2026-03-11, https://legistar1.granicus.com/Mesa/meetings/2026/3/4638_A_Planning_and_Zoning_Board_-_Public_Hearing_26-03-11_Meeting_Agenda.pdf
+  - Also mentions: site plan
+  - "Major Site Plan Modification to allow for an approximately 1,236,960± square foot Data Center development ."
+- City of Mesa, 2026-03-11, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77826/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - Also mentions: site plan
+  - "See de Eee od i oe eo a | f RECEP fn 일 그 (District 6). 43.84 acres located at the | ~ See A bare ees 0 | ic "ee “ 이 j oS 山 southwest corner of East Elliot Road and | — ， PETERSONIAVEs ER nh at LN Sue * 03 ‘3 ie fae is 나 @ fee) South Everton Terrace. ral eae | igo Net el Serie Wee ee P| recuse: 0 노아 "
+- City of Mesa, 2026-03-11, packet: Narrative, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77827/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - Also mentions: conditional use, site plan
+  - "Purpose of Request EdgeCore Digital Infrastructure (EdgeCore) requests Site Plan Modification approval for its new data center campus located at the southwest corner of Elliot Road and Everton Terrace (the “Property”), otherwise commonly known as Maricopa County Assessor’s Parcel Number 304-31-002Q."
+  - "Background On January 24, 2024, the Mesa Planning and Zoning Board approved a major site plan modification (ZON23-00688) submitted by EdgeCore to accommodate a data center campus on the Property."
+  - "The approved site plan included three buildings and an SRP substation."
+  - "This enhanced infrastructure will include an SRP-owned switchyard and substation."
+  - "The larger footprint of the substation and switchyard impacts EdgeCore’s approved site plan for the Property, most notably by eliminating the southernmost building."
+- City of Mesa, 2026-03-11, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77828/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - Also mentions: site plan
+  - "AREA NORTH 131' - 7'' SUBSTATION SRP-OWNED SWITCHYARD SRP UTILITY EAST (EVERTON TER) 149' - 0'' 12' - 0'' HIGH SOLID CMU WALL EASEMENT SOUTH 688' - 5'' WEST(EASTMARK PARKWAY) 70' - 11'' BUILDING HEIGHT 94' - 6'' 0" 70' - 0" '- 50 20' - 0" ACCESS GATE 12' - 0'' HIGH SOLID PARKING PROVIDED CMU WALL 50"
+- City of Mesa, 2026-03-11, packet: Grading and Drainage, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77830/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - Also mentions: pad
+  - "N:\04327\CADD\Preliminary\DS-PRE-GRAD.dwg SRP SWITCHYARD SUBSTATION 8 -26 2-1 Print Date:"
+  - "All rights reserved to reproduction in any format EASTMARK PARKWAY FF 28.3 PAD 27.50 BUILDING 4 NOT A PART SUBSTATION SRP NOT A PART SWITCHYARD Arizona Blue Stake, Inc. before you begin excavation."
+- City of Mesa, 2026-03-11, packet: Citizens Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77832/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - Also mentions: site plan
+  - "The Applicant is requesting a Site Plan Modification for the development of new data center facility."
+- City of Mesa, 2026-03-11, packet: Citizen Participation Report, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77833/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - Also mentions: site plan
+  - "The Applicant is requesting a Major Site Plan Modification for the development of new data center facility."
+  - "AREA NORTH 131' - 7'' SUBSTATION SRP-OWNED SWITCHYARD SRP UTILITY EAST (EVERTON TER) 149' - 0'' 12' - 0'' HIGH SOLID CMU WALL EASEMENT SOUTH 688' - 5'' WEST(EASTMARK PARKWAY) 70' - 11'' BUILDING HEIGHT 94' - 6'' 0" 70' - 0" '- 50 20' - 0" ACCESS GATE 12' - 0'' HIGH SOLID PARKING PROVIDED CMU WALL 50"
+- City of Mesa, 2026-03-11, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/23427/Attachments/77913/File
+  - Agenda item: ZON25-00535. "Edgecore Mesa North Campus," 43.8± acres located at the southwest corner of East Elliot Road and South Everton Terrace. Major Site Plan Modification to allow for an approximately 1,236,9
+  - "The proposed data center will provide employment as well as cloud-based services for technology-oriented businesses in the area and throughout Mesa."
+- City of Mesa, 2026-03-09, agenda: City Council agenda 2026-03-09, https://legistar1.granicus.com/Mesa/meetings/2026/3/4640_A_City_Council_26-03-09_Meeting_Agenda.pdf
+  - "During “Items from Citizens Present,” up to three speakers may address general issues within the City Council’s jurisdiction;"
+  - "Councilmembers generally may not discuss or take legal action on matters raised by speakers that are not listed on the agenda."
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2026-02-23, agenda: City Council agenda 2026-02-23, https://legistar1.granicus.com/Mesa/meetings/2026/2/4472_A_City_Council_26-02-23_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2026-02-09, agenda: City Council agenda 2026-02-09, https://legistar1.granicus.com/Mesa/meetings/2026/2/4489_A_City_Council_26-02-09_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 11 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2026-01-26, agenda: City Council agenda 2026-01-26, https://legistar1.granicus.com/Mesa/meetings/2026/1/4492_A_City_Council_26-01-26_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 13 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2026-01-12, packet: Summary of Stakeholder Comments and Responses, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76668/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: rezon
+  - "Has the City thought about the inter-connection lines between the Yes, the decision to underground such lines would be at the discresion of 4 Substation BESS and adjacent substation?"
+  - "Are the substation screening requirements applicable to the The substation screening requirements apply to all substations located on 8 Screening transmission substations? the BESS Facility site."
+  - "How did the city decide on 1 megawatt as the threshold for a 11 Land Use Through research of best practices and other municipal codes. principal BESS use?"
+  - "Residential BESS should be installed by a qualified installer using UL listed 13 Battery Are there safeguards for residential battery storage? equipment."
+  - "How will the City prevent data centers from installing multiple 0.9- MW battery containers and calling each one an “accessory use” to The nameplate capacity applies to the entire site (in the case of a large- 2 Land Use avoid the 1-MW threshold and all safety, screening, and distance scale BESS faci"
+- City of Mesa, 2026-01-12, packet: Ordinance, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76695/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - "(1) the use is a Battery Energy Storage System Facility (“BESS Facility”) as defined in Section 11-86-5 of the Zoning Ordinance;"
+- City of Mesa, 2026-01-12, packet: Council Report, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76949/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - "Battery Energy Storage Systems (BESS) and BESS Facilities</w:t></w:r><w:r w:rsidRPr="00704A92"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve">."
+  - "It is also referred to as rated capacity or peak capacity, and is expressed in megawatts (</w:t></w:r><w:r w:rsidR="00A43B35" w:rsidRPr="001335E2"><w:rPr><w:rFonts w:cs="Arial"/><w:bCs/><w:sz w:val="22"/></w:rPr><w:t>MW</w:t></w:r><w:r w:rsidRPr="001335E2"><w:rPr><w:rFonts w:cs="Arial"/><w:bCs/><w:s"
+  - "The screening standards are based off those adopted for data centers so they are consistent. </w:t></w:r></w:p><w:p w14:paraId="3EDC0189" w14:textId="5C894856" w:rsidR="00BD2E64" w:rsidRDefault="00787405" w:rsidP="00AC6ECC"><w:pPr><w:pStyle w:val="SubBullet2"/><w:spacing w:after="120"/><w:rPr><w:sz "
+  - "Staff choose a middle ground that was consistent with what was adopted for data centers and which</w:t></w:r><w:r w:rsidR="00077C48"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve"> would address compatibility."
+- City of Mesa, 2025-12-08, agenda: City Council agenda 2025-12-08, https://legistar1.granicus.com/Mesa/meetings/2025/12/4315_A_City_Council_25-12-08_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "Adoption (Vote: 4-0) *9-b 25-1040 Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems."
+  - "The amendments include, but are not limited to: adding definitions for Battery Energy Storage System, Battery Energy Storage System Facility, Augmentation, and Nameplate Capacity; modifying land use tables to add Battery Energy Storage System and Battery Energy Storage System Facility; establishing "
+- City of Mesa, 2025-12-08, packet: Summary of Stakeholder Comments and Responses, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76668/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: rezon
+  - "Has the City thought about the inter-connection lines between the Yes, the decision to underground such lines would be at the discresion of 4 Substation BESS and adjacent substation?"
+  - "Are the substation screening requirements applicable to the The substation screening requirements apply to all substations located on 8 Screening transmission substations? the BESS Facility site."
+  - "How did the city decide on 1 megawatt as the threshold for a 11 Land Use Through research of best practices and other municipal codes. principal BESS use?"
+  - "Residential BESS should be installed by a qualified installer using UL listed 13 Battery Are there safeguards for residential battery storage? equipment."
+  - "How will the City prevent data centers from installing multiple 0.9- MW battery containers and calling each one an “accessory use” to The nameplate capacity applies to the entire site (in the case of a large- 2 Land Use avoid the 1-MW threshold and all safety, screening, and distance scale BESS faci"
+- City of Mesa, 2025-12-08, packet: Ordinance, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76695/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - "(1) the use is a Battery Energy Storage System Facility (“BESS Facility”) as defined in Section 11-86-5 of the Zoning Ordinance;"
+- City of Mesa, 2025-12-08, packet: Council Report, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76949/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - "Battery Energy Storage Systems (BESS) and BESS Facilities</w:t></w:r><w:r w:rsidRPr="00704A92"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve">."
+  - "It is also referred to as rated capacity or peak capacity, and is expressed in megawatts (</w:t></w:r><w:r w:rsidR="00A43B35" w:rsidRPr="001335E2"><w:rPr><w:rFonts w:cs="Arial"/><w:bCs/><w:sz w:val="22"/></w:rPr><w:t>MW</w:t></w:r><w:r w:rsidRPr="001335E2"><w:rPr><w:rFonts w:cs="Arial"/><w:bCs/><w:s"
+  - "The screening standards are based off those adopted for data centers so they are consistent. </w:t></w:r></w:p><w:p w14:paraId="3EDC0189" w14:textId="5C894856" w:rsidR="00BD2E64" w:rsidRDefault="00787405" w:rsidP="00AC6ECC"><w:pPr><w:pStyle w:val="SubBullet2"/><w:spacing w:after="120"/><w:rPr><w:sz "
+  - "Staff choose a middle ground that was consistent with what was adopted for data centers and which</w:t></w:r><w:r w:rsidR="00077C48"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve"> would address compatibility."
+- City of Mesa, 2025-12-01, agenda: City Council agenda 2025-12-01, https://legistar1.granicus.com/Mesa/meetings/2025/12/4314_A_City_Council_25-12-01_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Citywide) Ordinance No. 5978 City of Mesa Page 9 Printed on 11/26/2025 City Council Meeting Agenda - Final December 1, 2025 7 Take action on the following resolutions declaring certain documents to be public records available for public use and inspection, and introduction of the following ordinanc"
+  - "Battery Energy Storage System (BESS) and BESS Facilities, Option 1” to be a public record available for public use and inspection at the Office of the City Clerk."
+- City of Mesa, 2025-12-01, packet: Resolution (Option 2), https://webapi.legistar.com/v1/mesa/Matters/23143/Attachments/76600/File
+  - Agenda item: A resolution declaring the document titled "Section 11-31-37: Battery Energy Storage System (BESS) and BESS Facilities, Option 2” to be a public record available for public use and inspection at the O
+  - "Battery Energy Storage Systems (BESS) and BESS Facilities, Option 2,” three copies of which are on file with the City Clerk, is hereby declared a public record, and said copies are ordered to remain on file and available for public use and inspection at the Office of the City Clerk at 20 E."
+- City of Mesa, 2025-12-01, packet: Summary of Stakeholder Comments and Responses, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76668/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: rezon
+  - "Has the City thought about the inter-connection lines between the Yes, the decision to underground such lines would be at the discresion of 4 Substation BESS and adjacent substation?"
+  - "Are the substation screening requirements applicable to the The substation screening requirements apply to all substations located on 8 Screening transmission substations? the BESS Facility site."
+  - "How did the city decide on 1 megawatt as the threshold for a 11 Land Use Through research of best practices and other municipal codes. principal BESS use?"
+  - "Residential BESS should be installed by a qualified installer using UL listed 13 Battery Are there safeguards for residential battery storage? equipment."
+  - "How will the City prevent data centers from installing multiple 0.9- MW battery containers and calling each one an “accessory use” to The nameplate capacity applies to the entire site (in the case of a large- 2 Land Use avoid the 1-MW threshold and all safety, screening, and distance scale BESS faci"
+- City of Mesa, 2025-12-01, packet: Ordinance, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76695/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - "(1) the use is a Battery Energy Storage System Facility (“BESS Facility”) as defined in Section 11-86-5 of the Zoning Ordinance;"
+- City of Mesa, 2025-12-01, packet: Council Report, https://webapi.legistar.com/v1/mesa/Matters/23142/Attachments/76949/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - "Battery Energy Storage Systems (BESS) and BESS Facilities</w:t></w:r><w:r w:rsidRPr="00704A92"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve">."
+  - "It is also referred to as rated capacity or peak capacity, and is expressed in megawatts (</w:t></w:r><w:r w:rsidR="00A43B35" w:rsidRPr="001335E2"><w:rPr><w:rFonts w:cs="Arial"/><w:bCs/><w:sz w:val="22"/></w:rPr><w:t>MW</w:t></w:r><w:r w:rsidRPr="001335E2"><w:rPr><w:rFonts w:cs="Arial"/><w:bCs/><w:s"
+  - "The screening standards are based off those adopted for data centers so they are consistent. </w:t></w:r></w:p><w:p w14:paraId="3EDC0189" w14:textId="5C894856" w:rsidR="00BD2E64" w:rsidRDefault="00787405" w:rsidP="00AC6ECC"><w:pPr><w:pStyle w:val="SubBullet2"/><w:spacing w:after="120"/><w:rPr><w:sz "
+  - "Staff choose a middle ground that was consistent with what was adopted for data centers and which</w:t></w:r><w:r w:rsidR="00077C48"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve"> would address compatibility."
+- City of Mesa, 2025-12-01, packet: Council Report, https://webapi.legistar.com/v1/mesa/Matters/23144/Attachments/76603/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - "Battery Energy Storage Systems (BESS) and BESS Facilities</w:t></w:r><w:r w:rsidRPr="00704A92"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve">."
+  - "It is also referred to as rated capacity or peak capacity, and is expressed in megawatts (</w:t></w:r><w:r w:rsidR="00A43B35" w:rsidRPr="001335E2"><w:rPr><w:rFonts w:cs="Arial"/><w:bCs/><w:sz w:val="22"/></w:rPr><w:t>MW</w:t></w:r><w:r w:rsidRPr="001335E2"><w:rPr><w:rFonts w:cs="Arial"/><w:bCs/><w:s"
+  - "The screening standards are based off those adopted for data centers so they are consistent. </w:t></w:r></w:p><w:p w14:paraId="3EDC0189" w14:textId="5C894856" w:rsidR="00BD2E64" w:rsidRDefault="00787405" w:rsidP="00AC6ECC"><w:pPr><w:pStyle w:val="SubBullet2"/><w:spacing w:after="120"/><w:rPr><w:sz "
+  - "Staff choose a middle ground that was consistent with what was adopted for data centers and which</w:t></w:r><w:r w:rsidR="00077C48"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve"> would address compatibility."
+- City of Mesa, 2025-12-01, packet: Ordinance (Option 2), https://webapi.legistar.com/v1/mesa/Matters/23144/Attachments/76669/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - "(1) the use is a Battery Energy Storage System Facility (“BESS Facility”) as defined in Section 11-86-5 of the Zoning Ordinance;"
+- City of Mesa, 2025-12-01, packet: Summary of Stakeholder Comments and Responses, https://webapi.legistar.com/v1/mesa/Matters/23144/Attachments/76670/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to Battery Energy Storage Systems. The amendments include, but are not limited to: adding
+  - Also mentions: rezon
+  - "Has the City thought about the inter-connection lines between the Yes, the decision to underground such lines would be at the discresion of 4 Substation BESS and adjacent substation?"
+  - "Are the substation screening requirements applicable to the The substation screening requirements apply to all substations located on 8 Screening transmission substations? the BESS Facility site."
+  - "How did the city decide on 1 megawatt as the threshold for a 11 Land Use Through research of best practices and other municipal codes. principal BESS use?"
+  - "Residential BESS should be installed by a qualified installer using UL listed 13 Battery Are there safeguards for residential battery storage? equipment."
+  - "How will the City prevent data centers from installing multiple 0.9- MW battery containers and calling each one an “accessory use” to The nameplate capacity applies to the entire site (in the case of a large- 2 Land Use avoid the 1-MW threshold and all safety, screening, and distance scale BESS faci"
+- City of Mesa, 2025-11-17, agenda: City Council agenda 2025-11-17, https://legistar1.granicus.com/Mesa/meetings/2025/11/4313_A_City_Council_25-11-17_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2025-11-12, agenda: Planning and Zoning Board - Public Hearing agenda 2025-11-12, https://legistar1.granicus.com/Mesa/meetings/2025/11/4594_A_Planning_and_Zoning_Board_-_Public_Hearing_25-11-12_Meeting_Agenda.pdf
+  - Also mentions: site plan
+  - "Major Site Plan Modification to allow for an Electric Substation."
+- City of Mesa, 2025-11-12, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/23087/Attachments/76430/File
+  - Agenda item: ZON25-00599. "AWS PHX 062," 43± acres located approximately 1,840 feet west of the southwest corner of East Elliot Road and South Signal Butte Road. Major Site Plan Modification to allow for an Electr
+  - Also mentions: site plan
+  - "AG) if a approximately 1,840 feet west of the == : = _— 29090 . =) Noes ~ | southwest corner of East Elliot Road and = 一生 ELLIOTERD; = : = mse = South Signal Butte Road. = Ay] | Request: ~ > Major Site Plan Modification to allow for jae an Electric Substation. = = [有 用 县 本 | | | 를 | | | ol N SITE 이 "
+- City of Mesa, 2025-11-12, packet: Narrative, https://webapi.legistar.com/v1/mesa/Matters/23087/Attachments/76431/File
+  - Agenda item: ZON25-00599. "AWS PHX 062," 43± acres located approximately 1,840 feet west of the southwest corner of East Elliot Road and South Signal Butte Road. Major Site Plan Modification to allow for an Electr
+  - "For context, this portion of the project is immediately adjacent to the SRP owned switchyard/substation that will serve this site."
+  - "The control house is not a public building, is kimley-horn.com 1661 E Camelback Road, Suite 400, Phoenix, AZ 85016 602-944-5500 Page 3 not going to be occupied by any person(s) and is only accessible by data center staff with key card access."
+  - "It remains minimally visible from public rights of way, while clearer views are accessible from interior campus roads, including the route connecting the guard shack to the data center."
+- City of Mesa, 2025-11-12, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/23087/Attachments/76432/File
+  - Agenda item: ZON25-00599. "AWS PHX 062," 43± acres located approximately 1,840 feet west of the southwest corner of East Elliot Road and South Signal Butte Road. Major Site Plan Modification to allow for an Electr
+  - "DATA CENTER - 10437 E ELLIOT ROAD NOTE:"
+- City of Mesa, 2025-11-03, agenda: City Council agenda 2025-11-03, https://legistar1.granicus.com/Mesa/meetings/2025/11/4312_A_City_Council_25-11-03_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker) 8 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to A"
+- City of Mesa, 2025-10-22, agenda: Planning and Zoning Board - Public Hearing agenda 2025-10-22, https://legistar1.granicus.com/Mesa/meetings/2025/10/4579_A_Planning_and_Zoning_Board_-_Public_Hearing_25-10-22_Meeting_Agenda.pdf
+  - "City of Mesa Page 2 Printed on 10/20/2025 Planning and Zoning Board - Public Meeting Agenda - Final October 22, 2025 Hearing PZ 25093 Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to pertaining to Battery Energy Storage Systems."
+  - "The amendments include, but are not limited to: adding definitions for Battery Energy Storage System, Battery Energy Storage System Facility, Augmentation, and Nameplate Capacity; modifying land use tables to add Battery Energy Storage System and Battery Energy Storage System Facility; establishing "
+- City of Mesa, 2025-10-22, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/23023/Attachments/76247/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to pertaining to Battery Energy Storage Systems. The amendments include, but are not limi
+  - "Battery Energy Storage Systems (BESS) and BESS Facilities</w:t></w:r><w:r w:rsidRPr="00704A92"><w:rPr><w:sz w:val="22"/><w:szCs w:val="20"/></w:rPr><w:t xml:space="preserve">."
+- City of Mesa, 2025-10-22, packet: BESS Ordinance, https://webapi.legistar.com/v1/mesa/Matters/23023/Attachments/76248/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to pertaining to Battery Energy Storage Systems. The amendments include, but are not limi
+  - "(1) the use is a Battery Energy Storage System Facility (“BESS Facility”) as defined in Section 11-86-5 of the Zoning Ordinance;"
+- City of Mesa, 2025-10-22, packet: Exhibit 1 - Battery Energy Storage Systems Ordinance, https://webapi.legistar.com/v1/mesa/Matters/23023/Attachments/76251/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to pertaining to Battery Energy Storage Systems. The amendments include, but are not limi
+  - Also mentions: pad
+  - "ORDINANCE NO. _________ AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF MESA, MARICOPA COUNTY, ARIZONA, AMENDING ZONING ORDINANCE, MESA CITY CODE TITLE 11, CHAPTERS 4, 5, 6, 7, 8, 10, 31, 86, AND 87 PERTAINING TO BATTERY ENERGY STORAGE SYSTEMS."
+  - "ADDING DEFINITIONS FOR BATTERY ENERGY STORAGE SYSTEM, BATTERY ENERGY STORAGE SYSTEM FACILITY, AUGMENTATION, AND NAMEPLATE CAPACITY;"
+  - "MODIFYING LAND USE TABLES TO ADD BATTERY ENERGY STORAGE SYSTEM AND BATTERY ENERGY STORAGE SYSTEM FACILITY;"
+  - "ESTABLISHING DEVELOPMENT AND OTHER STANDARDS SPECIFIC TO BATTERY ENERGY STORAGE SYSTEM FACILITIES;"
+  - "WHEREAS, battery energy storage systems (BESS) and BESS facilities are an emerging and increasingly prominent land use that present unique considerations related to land use compatibility, safety, and environmental impact."
+- City of Mesa, 2025-10-22, packet: Exhibit 2 - Section 11-31-37 BESS and BESS Facility Standards, https://webapi.legistar.com/v1/mesa/Matters/23023/Attachments/76252/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to pertaining to Battery Energy Storage Systems. The amendments include, but are not limi
+  - Also mentions: pad, planned area development, rezon
+  - "BATTERY ENERGY STORAGE SYSTEM (BESS) AND BESS FACILITIES SECTION 11-31-37: - BATTERY ENERGY STORAGE SYSTEM (BESS) AND BESS FACILITIES All BESS and BESS Facilities shall be located, developed, and operated in compliance with the Land Use Regulations in Article 2 and the following standards and all re"
+  - "A BESS Facility, as defined in Section 11-86-5, that has a nameplate capacity equal to or greater than 1,000 kilowatts (1 megawatt) is a principal use and is prohibited in every zoning district, except that such BESS Facility may be permitted in the Planned Area Development (PAD) Overlay District th"
+  - "The BESS has a nameplate capacity less than 1,000 kilowatts (1 1 megawatt). ii."
+  - "Substations are not subject to these requirements and are regulated by the screening requirements of Section (F)(7) below. b."
+  - "Substation Screening."
+- City of Mesa, 2025-10-22, packet: Exhibit 3 - Summary of Stakeholder Comment and Responses, https://webapi.legistar.com/v1/mesa/Matters/23023/Attachments/76253/File
+  - Agenda item: Proposed amendments to Chapters 4, 5, 6, 7, 8, 10, 31, 86, and 87 of Title 11 of the Mesa City Code pertaining to pertaining to Battery Energy Storage Systems. The amendments include, but are not limi
+  - Also mentions: rezon
+  - "Has the City thought about the inter-connection lines between the Yes, the decision to underground such lines would be at the discresion of 4 Substation BESS and adjacent substation?"
+  - "Are the substation screening requirements applicable to the The substation screening requirements apply to all substations located on 8 Screening transmission substations? the BESS Facility site."
+  - "How did the city decide on 1 megawatt as the threshold for a 11 Land Use Through research of best practices and other municipal codes. principal BESS use?"
+  - "Residential BESS should be installed by a qualified installer using UL listed 13 Battery Are there safeguards for residential battery storage? equipment."
+  - "How will the City prevent data centers from installing multiple 0.9- MW battery containers and calling each one an “accessory use” to The nameplate capacity applies to the entire site (in the case of a large- 2 Land Use avoid the 1-MW threshold and all safety, screening, and distance scale BESS faci"
+- City of Mesa, 2025-10-06, agenda: City Council agenda 2025-10-06, https://legistar1.granicus.com/Mesa/meetings/2025/10/4310_A_City_Council_25-10-06_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-09-08, agenda: City Council agenda 2025-09-08, https://legistar1.granicus.com/Mesa/meetings/2025/9/4308_A_City_Council_25-09-08_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-08-25, agenda: City Council agenda 2025-08-25, https://legistar1.granicus.com/Mesa/meetings/2025/8/4307_A_City_Council_25-08-25_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-08-18, agenda: City Council agenda 2025-08-18, https://legistar1.granicus.com/Mesa/meetings/2025/8/4297_A_City_Council_25-08-18_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-08-18, packet: Council Report, https://webapi.legistar.com/v1/mesa/Matters/22807/Attachments/75364/File
+  - Agenda item: Ten-Year Term Contract for Data Center Colocation Services for the Department of Innovation and Technology (Sole Source) (Citywide) The Comarch Data Center located in Mesa will be the City’s primary d
+  - "Strategically located, the facility minimizes the impact of local disruptions by increasing separation between data centers."
+  - "It also offers substantial growth potential for the City’s expanding data center needs."
+- City of Mesa, 2025-07-08, agenda: City Council agenda 2025-07-08, https://legistar1.granicus.com/Mesa/meetings/2025/7/4292_A_City_Council_25-07-08_Meeting_Agenda.pdf
+  - Also mentions: pad, planned area development
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-07-08, packet: Exhibit 4 - Summary of Steakholder Comments before 6-17, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75008/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, rezon, site plan, variance
+  - "Exhibit 4 - Summary of Planning and Zoning Board Comments Related to Data Centers June 11, 2025 Study Session Line Feedback Topic Last Name Response Revision Made Data centers have distinct operational impacts, such as noise from generators and cooling systems, and aesthetic impacts related to desig"
+  - "The text amendments reflect ongoing consideration of impacts and efforts over the past two and a half years to address and mitigate the specific impacts of data centers."
+  - "Residents in neighborhoods impacted by the existing data centers have 2 Are the concerns coming from the citizen and neighborhoods?"
+  - "The standards are based on the City's current development standards and are tailored specifically to data centers, based on reviews the City has completed, Have the architectural criteria been reviewed by the design review 4 Land Use Peterson to ensure that they meet the City's standards for high-qu"
+  - "Consultant Page 1 Exhibit 4 - Summary of Planning and Zoning Board Comments Related to Data Centers June 11, 2025 Study Session Line Feedback Topic Last Name Response Revision Made The text amendments ensure that the use remains ancillary to the main function of a use that is not considered a data c"
+- City of Mesa, 2025-07-08, packet: Exhibit 5 - Public Comments before 6-19, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75009/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - "Mtg Submitted Submit for Board Case # Name Address Oppose Support Speak Comment for Review Data Center Though I realize the need for development of such centers, it was like adding insult to injury as far as making it an eyesore when they painted the surrounding fence with big brown and white square"
+  - "In addition to this Data Center amendment, its important to require that all future Data Centers that back up to residential neighborhoods be BELOW 3 stories high, have reduced sound and light pollution in that area, Data Center and comply to the visual ethics of that neighborhood using external cla"
+  - "Data Center We support the ordinance but urge you to remove or revise the Eastmark waiver."
+  - "The city has historically let residents down with regards to data Data Center centers (eg 95 high height exemption for score which backs up to residential."
+  - "Data Center I am in support of the amendment to zoning laws to limit the data centers around Eastmark and include more retail and dining options."
+- City of Mesa, 2025-07-08, packet: Exhibit 6 - Industry Comments before 6-19, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75010/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: air quality, development agreement, pad, planned area development, rezon, site plan, special use, sup
+  - "Mesa Data Center Feedback Form Date:"
+  - "Goodman, The City of Mesa’s Planning Division received your comments on the proposed Data Center and PAD text amendments."
+  - "Data centers located within the Eastmark (Mesa Proving Grounds) Planned Community will not be required to comply with Section 11-31-36 of the Zoning Ordinance."
+  - "I have a comment or Data Centers and Planned Area Development question regarding:"
+  - "RE: data center text amendment Date:"
+- City of Mesa, 2025-07-08, packet: Exhibit 7 - Public Comments after 6-19, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75011/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: rezon
+  - "Mtg Submitted Submit for Board Case # Name Address Oppose Support Speak Comment for Review Data Center 1 6/25/2025 Text Satya Chandu N/A X X Data centers shouldn’t be in master planned communities with no jobs creation and these facilities impact the appeal of the Neighbour hood with the noise, heat"
+  - "Eastmark deserves the same protection and thoughtful planning as other communities Data Center The residents of Mesa donot want these industrial buildings in our city."
+  - "Nobody wants to live by a data center."
+  - "Amendment Data Center We have lived in Eastmark for 7 years."
+  - "Much to our chagrin, however, over the last 7 years, we have become boxed in by data centers and empty warehouses."
+- City of Mesa, 2025-07-08, packet: Exhibit 8 - Industry Comments after 6-19, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75012/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: cup, pad, planned area development, rezon, site plan
+  - "Mesa Data Center Feedback Form Date:"
+  - "Mesa Data Center Feedback Form Rachel, Thank you for the note."
+  - "Mesa Data Center Feedback Form Rachel, Thank you for your response to my comments relating to the proposed data center ordinance."
+  - "While I appreciate the technical approach to your recommendation, Apple continues to have concerns about future interpretations of the ordinance Rachel, Thank you for your response to my comments relating to the proposed data center ordinance."
+  - ""Data centers located within the Eastmark (Mesa Proving Grounds) Planned Community will not be required to comply with Section 11-31-36 of the Zoning Ordinance." If too broad, perhaps have the above language apply to existing data centers operating in Eastmark prior to the adoption of the proposed o"
+- City of Mesa, 2025-07-08, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75016/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, rezon
+  - "Mesa Zoning Ordinance text amendment (Data Center and PAD Amendments)- Proposed amendments to Chapters 6, 7, 22, 31, 32, 86, and 87 of the Mesa City Code."
+  - "(Citywide) Recommendation Staff recommends that City Council adopt the proposed Mesa Zoning Ordinance (MZO) Data Center and PAD text amendments."
+  - "On June 11, 2025, The Planning and Zoning Board voted to continue the proposed Data Center and PAD text amendments to the June 25, 2025 Planning and Zoning Board meeting (vote 4-0)."
+  - "On June 25, 2025, the Planning and Zoning Board recommended that City Council adopt (vote: 6-1) the proposed MZO Data Center and PAD text amendments."
+  - "Purpose Currently, data centers are not defined in the MZO and have been interpreted as most closely resembling Indoor Warehousing and Storage, based on their primary function of housing equipment for data storage and processing."
+- City of Mesa, 2025-07-08, packet: Presentation, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75027/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, planned area development
+  - "Generator/cooling noise and large mechanical yards and substations can affect nearby neighborhoods if not carefully managed. •Land Use Compatibility & Community Expectations:"
+  - "Zoning and setback/separation from residential use, addresses two-plus years of community feedback regarding the siting of data centers. •Utility Demand & Coordination:"
+  - "Data Centers  When specifically authorized and approved through a Planned Area Development (PAD) Overlay District • Amendments do not ban data centers Proposed Amendments 7 • Establish criteria for Data Centers as an accessory use • Permitted in Commercial and Employment Zoning Districts • Not subj"
+  - "Data Centers  Exclusively serves the on-site property owner  Does not lease data storage or processing services to third parties  Occupies no more than 10% of the building 8 • Operational Plan • Good Neighbor Policy Proposed • Water Consumption and Thermal Management Report, describing:"
+- City of Mesa, 2025-07-08, packet: Exhibit 2 - Section 11-31-36 Data Centers, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75029/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, planned area development, rezon, site plan, special use, sup
+  - "DATA CENTERS SECTION 11-31-36: - DATA CENTERS A."
+  - "Data Center as an Accessory Use."
+  - "A Data Center that meets all of the criteria (a through c below) may be considered an accessory use and is not subject to the requirements of this Section 11-31-36."
+  - "The Data Center exclusively serves the enterprise functions of the on-site property owner or tenant. b."
+  - "The Data Center does not lease data storage or processing services to third parties. c."
+- City of Mesa, 2025-07-08, packet: Exhibit 1 - Data Center and PAD Ordinance, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75038/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, site plan
+  - "ORDINANCE NO. 5957 AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF MESA, MARICOPA COUNTY, ARIZONA, AMENDING ZONING ORDINANCE, MESA CITY CODE TITLE 11, CHAPTERS 6, 7, 22, 31, 32, AND 86 PERTAINING TO DATA CENTERS AND PLANNED AREA DEVELOPMENT OVERLAY DISTRICTS."
+  - "ADDING A DEFINITION FOR DATA CENTER;"
+  - "MODIFYING LAND USE TABLES TO ADD DATA CENTER;"
+  - "ESTABLISHING DEVELOPMENT AND OTHER STANDARDS SPECIFIC TO DATA CENTERS;"
+  - "ADDING A MINIMUM PARKING REQUIREMENT FOR DATA CENTERS;"
+- City of Mesa, 2025-07-01, agenda: City Council agenda 2025-07-01, https://legistar1.granicus.com/Mesa/meetings/2025/7/4294_A_City_Council_25-07-01_Meeting_Agenda.pdf
+  - Also mentions: pad, planned area development
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-07-01, packet: Section 11-31-36 Data Centers, https://webapi.legistar.com/v1/mesa/Matters/22690/Attachments/75030/File
+  - Agenda item: A resolution declaring the documents filed with the City Clerk titled "Section 11-31-36: Data Centers” and “Planned Area Development Overlay District Amendments” to be a public record and providing fo
+  - Also mentions: pad, planned area development, rezon, site plan, special use, sup
+  - "DATA CENTERS SECTION 11-31-36: - DATA CENTERS A."
+  - "Data Center as an Accessory Use."
+  - "A Data Center that meets all of the criteria (a through c below) may be considered an accessory use and is not subject to the requirements of this Section 11-31-36."
+  - "The Data Center exclusively serves the enterprise functions of the on-site property owner or tenant. b."
+  - "The Data Center does not lease data storage or processing services to third parties. c."
+- City of Mesa, 2025-07-01, packet: Exhibit 4 - Summary of Steakholder Comments before 6-17, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75008/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, rezon, site plan, variance
+  - "Exhibit 4 - Summary of Planning and Zoning Board Comments Related to Data Centers June 11, 2025 Study Session Line Feedback Topic Last Name Response Revision Made Data centers have distinct operational impacts, such as noise from generators and cooling systems, and aesthetic impacts related to desig"
+  - "The text amendments reflect ongoing consideration of impacts and efforts over the past two and a half years to address and mitigate the specific impacts of data centers."
+  - "Residents in neighborhoods impacted by the existing data centers have 2 Are the concerns coming from the citizen and neighborhoods?"
+  - "The standards are based on the City's current development standards and are tailored specifically to data centers, based on reviews the City has completed, Have the architectural criteria been reviewed by the design review 4 Land Use Peterson to ensure that they meet the City's standards for high-qu"
+  - "Consultant Page 1 Exhibit 4 - Summary of Planning and Zoning Board Comments Related to Data Centers June 11, 2025 Study Session Line Feedback Topic Last Name Response Revision Made The text amendments ensure that the use remains ancillary to the main function of a use that is not considered a data c"
+- City of Mesa, 2025-07-01, packet: Exhibit 5 - Public Comments before 6-19, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75009/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - "Mtg Submitted Submit for Board Case # Name Address Oppose Support Speak Comment for Review Data Center Though I realize the need for development of such centers, it was like adding insult to injury as far as making it an eyesore when they painted the surrounding fence with big brown and white square"
+  - "In addition to this Data Center amendment, its important to require that all future Data Centers that back up to residential neighborhoods be BELOW 3 stories high, have reduced sound and light pollution in that area, Data Center and comply to the visual ethics of that neighborhood using external cla"
+  - "Data Center We support the ordinance but urge you to remove or revise the Eastmark waiver."
+  - "The city has historically let residents down with regards to data Data Center centers (eg 95 high height exemption for score which backs up to residential."
+  - "Data Center I am in support of the amendment to zoning laws to limit the data centers around Eastmark and include more retail and dining options."
+- City of Mesa, 2025-07-01, packet: Exhibit 6 - Industry Comments before 6-19, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75010/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: air quality, development agreement, pad, planned area development, rezon, site plan, special use, sup
+  - "Mesa Data Center Feedback Form Date:"
+  - "Goodman, The City of Mesa’s Planning Division received your comments on the proposed Data Center and PAD text amendments."
+  - "Data centers located within the Eastmark (Mesa Proving Grounds) Planned Community will not be required to comply with Section 11-31-36 of the Zoning Ordinance."
+  - "I have a comment or Data Centers and Planned Area Development question regarding:"
+  - "RE: data center text amendment Date:"
+- City of Mesa, 2025-07-01, packet: Exhibit 7 - Public Comments after 6-19, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75011/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: rezon
+  - "Mtg Submitted Submit for Board Case # Name Address Oppose Support Speak Comment for Review Data Center 1 6/25/2025 Text Satya Chandu N/A X X Data centers shouldn’t be in master planned communities with no jobs creation and these facilities impact the appeal of the Neighbour hood with the noise, heat"
+  - "Eastmark deserves the same protection and thoughtful planning as other communities Data Center The residents of Mesa donot want these industrial buildings in our city."
+  - "Nobody wants to live by a data center."
+  - "Amendment Data Center We have lived in Eastmark for 7 years."
+  - "Much to our chagrin, however, over the last 7 years, we have become boxed in by data centers and empty warehouses."
+- City of Mesa, 2025-07-01, packet: Exhibit 8 - Industry Comments after 6-19, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75012/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: cup, pad, planned area development, rezon, site plan
+  - "Mesa Data Center Feedback Form Date:"
+  - "Mesa Data Center Feedback Form Rachel, Thank you for the note."
+  - "Mesa Data Center Feedback Form Rachel, Thank you for your response to my comments relating to the proposed data center ordinance."
+  - "While I appreciate the technical approach to your recommendation, Apple continues to have concerns about future interpretations of the ordinance Rachel, Thank you for your response to my comments relating to the proposed data center ordinance."
+  - ""Data centers located within the Eastmark (Mesa Proving Grounds) Planned Community will not be required to comply with Section 11-31-36 of the Zoning Ordinance." If too broad, perhaps have the above language apply to existing data centers operating in Eastmark prior to the adoption of the proposed o"
+- City of Mesa, 2025-07-01, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75016/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, rezon
+  - "Mesa Zoning Ordinance text amendment (Data Center and PAD Amendments)- Proposed amendments to Chapters 6, 7, 22, 31, 32, 86, and 87 of the Mesa City Code."
+  - "(Citywide) Recommendation Staff recommends that City Council adopt the proposed Mesa Zoning Ordinance (MZO) Data Center and PAD text amendments."
+  - "On June 11, 2025, The Planning and Zoning Board voted to continue the proposed Data Center and PAD text amendments to the June 25, 2025 Planning and Zoning Board meeting (vote 4-0)."
+  - "On June 25, 2025, the Planning and Zoning Board recommended that City Council adopt (vote: 6-1) the proposed MZO Data Center and PAD text amendments."
+  - "Purpose Currently, data centers are not defined in the MZO and have been interpreted as most closely resembling Indoor Warehousing and Storage, based on their primary function of housing equipment for data storage and processing."
+- City of Mesa, 2025-07-01, packet: Presentation, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75027/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, planned area development
+  - "Generator/cooling noise and large mechanical yards and substations can affect nearby neighborhoods if not carefully managed. •Land Use Compatibility & Community Expectations:"
+  - "Zoning and setback/separation from residential use, addresses two-plus years of community feedback regarding the siting of data centers. •Utility Demand & Coordination:"
+  - "Data Centers  When specifically authorized and approved through a Planned Area Development (PAD) Overlay District • Amendments do not ban data centers Proposed Amendments 7 • Establish criteria for Data Centers as an accessory use • Permitted in Commercial and Employment Zoning Districts • Not subj"
+  - "Data Centers  Exclusively serves the on-site property owner  Does not lease data storage or processing services to third parties  Occupies no more than 10% of the building 8 • Operational Plan • Good Neighbor Policy Proposed • Water Consumption and Thermal Management Report, describing:"
+- City of Mesa, 2025-07-01, packet: Exhibit 2 - Section 11-31-36 Data Centers, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75029/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, planned area development, rezon, site plan, special use, sup
+  - "DATA CENTERS SECTION 11-31-36: - DATA CENTERS A."
+  - "Data Center as an Accessory Use."
+  - "A Data Center that meets all of the criteria (a through c below) may be considered an accessory use and is not subject to the requirements of this Section 11-31-36."
+  - "The Data Center exclusively serves the enterprise functions of the on-site property owner or tenant. b."
+  - "The Data Center does not lease data storage or processing services to third parties. c."
+- City of Mesa, 2025-07-01, packet: Exhibit 1 - Data Center and PAD Ordinance, https://webapi.legistar.com/v1/mesa/Matters/22667/Attachments/75038/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, site plan
+  - "ORDINANCE NO. 5957 AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF MESA, MARICOPA COUNTY, ARIZONA, AMENDING ZONING ORDINANCE, MESA CITY CODE TITLE 11, CHAPTERS 6, 7, 22, 31, 32, AND 86 PERTAINING TO DATA CENTERS AND PLANNED AREA DEVELOPMENT OVERLAY DISTRICTS."
+  - "ADDING A DEFINITION FOR DATA CENTER;"
+  - "MODIFYING LAND USE TABLES TO ADD DATA CENTER;"
+  - "ESTABLISHING DEVELOPMENT AND OTHER STANDARDS SPECIFIC TO DATA CENTERS;"
+  - "ADDING A MINIMUM PARKING REQUIREMENT FOR DATA CENTERS;"
+- City of Mesa, 2025-06-25, agenda: Planning and Zoning Board - Public Hearing agenda 2025-06-25, https://legistar1.granicus.com/Mesa/meetings/2025/6/4433_A_Planning_and_Zoning_Board_-_Public_Hearing_25-06-25_Meeting_Agenda.pdf
+  - Also mentions: pad, planned area development
+  - "City of Mesa Page 1 Printed on 6/25/2025 Planning and Zoning Board - Public Meeting Agenda - Final June 25, 2025 Hearing 3 Review, discuss and make a recommendation to the City Council regarding the following proposed amendment to the Mesa Zoning Ordinance: *3-a PZ 25057 Proposed amendments to Chapt"
+  - "The amendments include, but are not limited to: adding a definition for Data Center; modifying land use tables to add Data Center; establishing development and other standards specific to Data Centers; adding a minimum parking requirement for Data Centers; amending the purpose, land use regulations,"
+- City of Mesa, 2025-06-25, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/22716/Attachments/74928/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, rezon
+  - "Mesa Zoning Ordinance text amendment (Data Center and PAD Amendments)- Proposed amendments to Chapters 6, 7, 22, 31, 32, 86, and 87 of the Mesa City Code."
+  - "(Citywide) Recommendation Staff recommends that Planning and Zoning Board recommend that City Council adopt the proposed Mesa Zoning Ordinance (MZO) Data Center and PAD text amendments."
+  - "Purpose Currently, data centers are not defined in the MZO and have been interpreted as most closely resembling Indoor Warehousing and Storage, based on their primary function of housing equipment for data storage and processing."
+  - "However, data centers present unique considerations related to land use compatibility, infrastructure demand, and environmental impacts."
+  - "Over the past six years, 15 data centers have been constructed, approved, or proposed within the City of Mesa."
+- City of Mesa, 2025-06-25, packet: Exhibit 4 - Summary of Public Comments, https://webapi.legistar.com/v1/mesa/Matters/22716/Attachments/74942/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, rezon, site plan, variance
+  - "Exhibit 4 - Summary of Planning and Zoning Board Comments Related to Data Centers June 11, 2025 Study Session Line Feedback Topic Last Name Response Revision Made Data centers have distinct operational impacts, such as noise from generators and cooling systems, and aesthetic impacts related to desig"
+  - "The text amendments reflect ongoing consideration of impacts and efforts over the past two and a half years to address and mitigate the specific impacts of data centers."
+  - "Residents in neighborhoods impacted by the existing data centers have 2 Are the concerns coming from the citizen and neighborhoods?"
+  - "The standards are based on the City's current development standards and are tailored specifically to data centers, based on reviews the City has completed, Have the architectural criteria been reviewed by the design review 4 Land Use Peterson to ensure that they meet the City's standards for high-qu"
+  - "Consultant Page 1 Exhibit 4 - Summary of Planning and Zoning Board Comments Related to Data Centers June 11, 2025 Study Session Line Feedback Topic Last Name Response Revision Made The text amendments ensure that the use remains ancillary to the main function of a use that is not considered a data c"
+- City of Mesa, 2025-06-25, packet: Exhibit 5 - Public Comments, https://webapi.legistar.com/v1/mesa/Matters/22716/Attachments/74955/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - "Mtg Submitted Submit for Board Case # Name Address Oppose Support Speak Comment for Review Data Center Though I realize the need for development of such centers, it was like adding insult to injury as far as making it an eyesore when they painted the surrounding fence with big brown and white square"
+  - "In addition to this Data Center amendment, its important to require that all future Data Centers that back up to residential neighborhoods be BELOW 3 stories high, have reduced sound and light pollution in that area, Data Center and comply to the visual ethics of that neighborhood using external cla"
+  - "Data Center We support the ordinance but urge you to remove or revise the Eastmark waiver."
+  - "The city has historically let residents down with regards to data Data Center centers (eg 95 high height exemption for score which backs up to residential."
+  - "Data Center I am in support of the amendment to zoning laws to limit the data centers around Eastmark and include more retail and dining options."
+- City of Mesa, 2025-06-25, packet: Exhibit 6 - Industry Comments, https://webapi.legistar.com/v1/mesa/Matters/22716/Attachments/74956/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: air quality, development agreement, pad, planned area development, rezon, site plan, special use, sup
+  - "Mesa Data Center Feedback Form Date:"
+  - "Goodman, The City of Mesa’s Planning Division received your comments on the proposed Data Center and PAD text amendments."
+  - "Data centers located within the Eastmark (Mesa Proving Grounds) Planned Community will not be required to comply with Section 11-31-36 of the Zoning Ordinance."
+  - "I have a comment or Data Centers and Planned Area Development question regarding:"
+  - "RE: data center text amendment Date:"
+- City of Mesa, 2025-06-25, packet: Exhibit 8 - Section 11-31-36 Data Centers(Redlined), https://webapi.legistar.com/v1/mesa/Matters/22716/Attachments/74960/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, planned area development, rezon, site plan, special use, sup, variance
+  - "DATA CENTERS SECTION 11-31-36: - DATA CENTERS A."
+  - "Data Center as an Accessory Use."
+  - "A Data Center that meets all of the criteria (a through d below) may be considered an accessory use and is not subject to the requirements of this Section 11-31-36."
+  - "The Data Center exclusively serves the enterprise functions of the on-site property owner or tenant. b."
+  - "The Data Center does not lease data storage or processing services to third parties. c."
+- City of Mesa, 2025-06-25, packet: Exhibit 1 - Data Center and PAD Ordinance, https://webapi.legistar.com/v1/mesa/Matters/22716/Attachments/74963/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, site plan
+  - "ORDINANCE NO. _________ AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF MESA, MARICOPA COUNTY, ARIZONA, AMENDING ZONING ORDINANCE, MESA CITY CODE TITLE 11, CHAPTERS 6, 7, 22, 31, 32, AND 86 PERTAINING TO DATA CENTERS AND PLANNED AREA DEVELOPMENT OVERLAY DISTRICTS."
+  - "ADDING A DEFINITION FOR DATA CENTER;"
+  - "MODIFYING LAND USE TABLES TO ADD DATA CENTER;"
+  - "ESTABLISHING DEVELOPMENT AND OTHER STANDARDS SPECIFIC TO DATA CENTERS;"
+  - "ADDING A MINIMUM PARKING REQUIREMENT FOR DATA CENTERS;"
+- City of Mesa, 2025-06-25, packet: Exhibit 7 - Data Center Ordinance_Redlined, https://webapi.legistar.com/v1/mesa/Matters/22716/Attachments/74964/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, site plan
+  - "ORDINANCE NO. _________ AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF MESA, MARICOPA COUNTY, ARIZONA, AMENDING ZONING ORDINANCE, MESA CITY CODE TITLE 11, CHAPTERS 6, 7, 22, 31, 32, AND 86 PERTAINING TO DATA CENTERS AND PLANNED AREA DEVELOPMENT OVERLAY DISTRICTS."
+  - "ADDING A DEFINITION FOR DATA CENTER;"
+  - "MODIFYING LAND USE TABLES TO ADD DATA CENTER;"
+  - "ESTABLISHING DEVELOPMENT AND OTHER STANDARDS SPECIFIC TO DATA CENTERS;"
+  - "ADDING A MINIMUM PARKING REQUIREMENT FOR DATA CENTERS;"
+- City of Mesa, 2025-06-25, packet: Exhibit 2 - Section 11-31-36 Data Centers, https://webapi.legistar.com/v1/mesa/Matters/22716/Attachments/74990/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, planned area development, rezon, site plan, special use, sup
+  - "DATA CENTERS SECTION 11-31-36: - DATA CENTERS A."
+  - "Data Center as an Accessory Use."
+  - "A Data Center that meets all of the criteria (a through c below) may be considered an accessory use and is not subject to the requirements of this Section 11-31-36."
+  - "The Data Center exclusively serves the enterprise functions of the on-site property owner or tenant. b."
+  - "The Data Center does not lease data storage or processing services to third parties. c."
+- City of Mesa, 2025-06-16, agenda: City Council agenda 2025-06-16, https://legistar1.granicus.com/Mesa/meetings/2025/6/4296_A_City_Council_25-06-16_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-06-11, agenda: Planning and Zoning Board - Public Hearing agenda 2025-06-11, https://legistar1.granicus.com/Mesa/meetings/2025/6/4428_A_Planning_and_Zoning_Board_-_Public_Hearing_25-06-11_Meeting_Agenda.pdf
+  - Also mentions: pad, planned area development
+  - "Approval with conditions 7 Review, discuss and make a recommendation to the City Council regarding the following proposed amendment to the Mesa Zoning Ordinance: *7-a PZ 25054 Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Pl"
+  - "The amendments include, but are not limited to: adding a definition for Data Center; modifying land use tables to add Data Center; establishing development and other standards specific to Data Centers; adding a minimum parking requirement for Data Centers; amending the purpose, land use regulations,"
+- City of Mesa, 2025-06-11, packet: Data Center Ordinance, https://webapi.legistar.com/v1/mesa/Matters/22655/Attachments/74767/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, site plan
+  - "ORDINANCE NO. _________ AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF MESA, MARICOPA COUNTY, ARIZONA, AMENDING ZONING ORDINANCE, MESA CITY CODE TITLE 11, CHAPTERS 6, 7, 22, 31, 32, AND 86 PERTAINING TO DATA CENTERS AND PLANNED AREA DEVELOPMENT OVERLAY DISTRICTS."
+  - "ADDING A DEFINITION FOR DATA CENTER;"
+  - "MODIFYING LAND USE TABLES TO ADD DATA CENTER;"
+  - "ESTABLISHING DEVELOPMENT AND OTHER STANDARDS SPECIFIC TO DATA CENTERS;"
+  - "ADDING A MINIMUM PARKING REQUIREMENT FOR DATA CENTERS;"
+- City of Mesa, 2025-06-11, packet: Section 11-31-36 Data Centers, https://webapi.legistar.com/v1/mesa/Matters/22655/Attachments/74770/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: pad, planned area development, rezon, site plan, special use, sup, variance
+  - "DATA CENTERS SECTION 11-31-36: - DATA CENTERS A."
+  - "Data Center as an Accessory Use."
+  - "A Data Center that meets all of the criteria (a through d below) may be considered an accessory use and is not subject to the requirements of this Section 11-31-36."
+  - "The Data Center exclusively serves the enterprise functions of the on-site property owner. b."
+  - "The Data Center does not lease data storage or processing services to third parties. c."
+- City of Mesa, 2025-06-11, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/22655/Attachments/74773/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, rezon
+  - "Mesa Zoning Ordinance text amendment (Data Center and PAD Amendments)- Proposed amendments to Chapters 6, 7, 22, 31, 32, 86, and 87 of the Mesa City Code."
+  - "(Citywide) Recommendation Staff recommends that Planning and Zoning Board recommend that City Council adopt the proposed Mesa Zoning Ordinance (MZO) Data Center and PAD text amendments."
+  - "Purpose Currently, data centers are not defined in the MZO and have been interpreted as most closely resembling Indoor Warehousing and Storage, based on their primary function of housing equipment for data storage and processing."
+  - "However, data centers present unique considerations related to land use compatibility, infrastructure demand, and environmental impacts."
+  - "Over the past six years, 15 data centers have been constructed, approved, or proposed within the City of Mesa."
+- City of Mesa, 2025-06-11, packet: Public Comment, https://webapi.legistar.com/v1/mesa/Matters/22655/Attachments/74774/File
+  - Agenda item: Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts. The amendments include, but are no
+  - Also mentions: development agreement, pad, planned area development, rezon, site plan, special use, sup, variance
+  - "PZ 25054 - Proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to Data Centers and Planned Area Development Overlay Districts Members of the City of Mesa Planning and Zoning Board:"
+  - "On behalf of the Data Center Coalition (DCC), I am writing to express concerns about proposed amendments to Chapters 6, 7, 22, 31, 32, and 86 of Title 11 of the Mesa City Code pertaining to data centers and planned area development overlay districts."
+  - "DCC is the national membership association for the data center industry."
+  - "Our members include leading data center owners and operators with investment, facilities, and teams in the city, as well as companies that lease large amounts of data center capacity."
+  - "We intend to follow up with more specific details regarding how the draft changes could be improved to simultaneously address the City’s concerns while providing for a landscape that continues to maintain Mesa as a competitive market for data center development."
+- City of Mesa, 2025-06-02, agenda: City Council agenda 2025-06-02, https://legistar1.granicus.com/Mesa/meetings/2025/6/4293_A_City_Council_25-06-02_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-05-19, agenda: City Council agenda 2025-05-19, https://legistar1.granicus.com/Mesa/meetings/2025/5/4291_A_City_Council_25-05-19_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-05-12, agenda: City Council agenda 2025-05-12, https://legistar1.granicus.com/Mesa/meetings/2025/5/4299_A_City_Council_25-05-12_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-04-21, agenda: City Council agenda 2025-04-21, https://legistar1.granicus.com/Mesa/meetings/2025/4/4300_A_City_Council_25-04-21_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-02-24, agenda: City Council agenda 2025-02-24, https://legistar1.granicus.com/Mesa/meetings/2025/2/4303_A_City_Council_25-02-24_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-02-03, agenda: City Council agenda 2025-02-03, https://legistar1.granicus.com/Mesa/meetings/2025/2/4304_A_City_Council_25-02-03_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-01-27, agenda: City Council agenda 2025-01-27, https://legistar1.granicus.com/Mesa/meetings/2025/1/4295_A_City_Council_25-01-27_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2025-01-22, agenda: Planning and Zoning Board - Public Hearing agenda 2025-01-22, https://legistar1.granicus.com/Mesa/meetings/2025/1/4358_A_Planning_and_Zoning_Board_-_Public_Hearing_25-01-22_Meeting_Agenda.pdf
+  - Also mentions: site plan, special use
+  - "Site Plan Review and Special Use Permit for a Data Center."
+- City of Mesa, 2025-01-22, packet: Narrative, https://webapi.legistar.com/v1/mesa/Matters/22207/Attachments/72871/File
+  - Agenda item: ZON24-00291 "Project Borealis," 159± acres located at the northwest corner of East Warner Road and South Ellsworth Road. Site Plan Review and Special Use Permit for a Data Center. Novva Phoenix, LLC, 
+  - Also mentions: pad
+  - "Village 8 Specific Plan For a Data Center Industrial Complex Located at 4120 South Ellsworth Road Northwest Corner of South Ellsworth Road and East Warner Road Parcel No. 304-31-141 Prepared By:"
+  - "Novva - Mesa Ellsworth will be a data center environmentally focused on implementing green technology."
+  - "Before bidding on the Property, the Owner confirmed that the existing zoning permits data centers as-of-right."
+  - "This interpretation confirmed that data centers are included in the Land Use Classification for “Indoor Warehousing and Storage”."
+  - "Therefore, it additionally verified that data centers are permitted by-right on the Property within the Hawes Crossing PAD."
+- City of Mesa, 2025-01-22, packet: Citizen Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/22207/Attachments/72876/File
+  - Agenda item: ZON24-00291 "Project Borealis," 159± acres located at the northwest corner of East Warner Road and South Ellsworth Road. Site Plan Review and Special Use Permit for a Data Center. Novva Phoenix, LLC, 
+  - "Village 8 Specific Plan For a Data Center Industrial Complex Located at the Northwest Corner of South Ellsworth Road and East Warner Road Parcel No. 304-31-141 Prepared By:"
+  - "Quarles & Brady LLP submits this Citizen Participation Plan on behalf of NOVVA Holdings, LLC (“NOVVA” or the “Developer”) in regard to Project Borealis, which will consist of a data center industrial complex comprised of an office building, a warehouse, multiple data hall buildings, and a retail ten"
+- City of Mesa, 2025-01-22, packet: Citizen Participation Report, https://webapi.legistar.com/v1/mesa/Matters/22207/Attachments/72878/File
+  - Agenda item: ZON24-00291 "Project Borealis," 159± acres located at the northwest corner of East Warner Road and South Ellsworth Road. Site Plan Review and Special Use Permit for a Data Center. Novva Phoenix, LLC, 
+  - "Village 8 Specific Plan For a Data Center Industrial Complex Located at the Northwest Corner of South Ellsworth Road and East Warner Road Parcel No. 304-31-141 Prepared By:"
+  - "Quarles & Brady LLP (“Quarles”) submits this Citizen Participation Report on behalf of NOVVA Holdings, LLC (“NOVVA” or the “Developer”) in regard to Project Borealis, which will consist of a data center industrial complex comprised of an office building, a warehouse, multiple data hall buildings, an"
+  - "Dear Property Owner or Neighborhood Association Representative, The law firm of Quarles & Brady LLP represents NOVVA Holdings, LLC (the "Applicant"), in regard to its proposed industrial complex that is comprised of an office building, a warehouse, five data hall buildings (data center use), and a r"
+  - "Dear Property Owner or Neighborhood Association Representative, The law firm of Quarles & Brady LLP represents NOVVA Holdings, LLC (the "Applicant"), in regard to its proposed industrial complex that is comprised of an office building, a warehouse, five data hall buildings (data center use), and a r"
+- City of Mesa, 2025-01-22, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/22207/Attachments/72879/File
+  - Agenda item: ZON24-00291 "Project Borealis," 159± acres located at the northwest corner of East Warner Road and South Ellsworth Road. Site Plan Review and Special Use Permit for a Data Center. Novva Phoenix, LLC, 
+  - Also mentions: site plan, special use
+  - "Site Plan Review and Special Use Permit for a Data Center."
+- City of Mesa, 2025-01-22, packet: Noise Study, https://webapi.legistar.com/v1/mesa/Matters/22207/Attachments/72880/File
+  - Agenda item: ZON24-00291 "Project Borealis," 159± acres located at the northwest corner of East Warner Road and South Ellsworth Road. Site Plan Review and Special Use Permit for a Data Center. Novva Phoenix, LLC, 
+  - "NOVVA DATA CENTERS - MESA ACOUSTIC MODEL REPORT - DRAFT 1.6.2025 Prepared for:"
+  - "Sophia Gump NOVVA Data Centers Page 2 of 6 The following report outlines our noise analysis of air-cooled chillers for the proposed NOVVA data center buildings located in Mesa, Arizona."
+  - "Refer to Appendix B for applicable Code language. 1.0 Mesa City Zoning The following figure presents Mesa zoning surrounding the proposed NOVVA data center property, where the NOVVA Data Center is highlighted in blue."
+  - "Sound Data Each data center is planned to be served by 32 Smardt chillers."
+  - "We have calibrated the data center chiller sound sources in our model to match the 100% capacity sound power levels listed below."
+- City of Mesa, 2025-01-13, agenda: City Council agenda 2025-01-13, https://legistar1.granicus.com/Mesa/meetings/2025/1/4306_A_City_Council_25-01-13_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2024-12-09, agenda: City Council agenda 2024-12-09, https://legistar1.granicus.com/Mesa/meetings/2024/12/3997_A_City_Council_24-12-09_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2024-12-02, agenda: City Council agenda 2024-12-02, https://legistar1.granicus.com/Mesa/meetings/2024/12/3995_A_City_Council_24-12-02_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council with comments on a specific agenda item or during “Items from Citizens Present.” To request to speak in person, submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "To request to speak telephonically, submit the online Council Meeting Speaker/Comment Card to the City Clerk at least one hour before the start of the meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+- City of Mesa, 2024-11-21, agenda: City Council agenda 2024-11-21, https://legistar1.granicus.com/Mesa/meetings/2024/11/4232_A_City_Council_24-11-21_Meeting_Agenda.pdf
+  - "(Maximum of three speakers for three minutes per speaker.) 3 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2024-11-18, agenda: City Council agenda 2024-11-18, https://legistar1.granicus.com/Mesa/meetings/2024/11/3993_A_City_Council_24-11-18_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 10 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2024-11-04, agenda: City Council agenda 2024-11-04, https://legistar1.granicus.com/Mesa/meetings/2024/11/3991_A_City_Council_24-11-04_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "City of Mesa Page 7 Printed on 10/31/2024 City Council Meeting Agenda - Final November 4, 2024 *4-i 24-1108 Three-Year Term Contract with Two-Year Renewal Options for Generator Maintenance and Repair Services for the Department of Innovation and Technology (Citywide) This contract is for the perform"
+- City of Mesa, 2024-10-21, agenda: City Council agenda 2024-10-21, https://legistar1.granicus.com/Mesa/meetings/2024/10/3988_A_City_Council_24-10-21_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "The Business Services Department and Procurement Services recommend increasing the dollar limit with Grainger by $400,000, from $1,300,000 to $1,700,000, for the remaining term of the contract. 5 Take action on the following resolutions: *5-a 24-1004 Approving and authorizing the City Manager to pur"
+- City of Mesa, 2024-10-21, packet: Resolution, https://webapi.legistar.com/v1/mesa/Matters/21807/Attachments/71375/File
+  - Agenda item: Approving and authorizing the City Manager to purchase and enter into contracts with qualified Suppliers for as many as three firm electric power supplies and associated energy, for as much as 15 Mega
+  - "Authorizing the procurement of an annual 7x24, base supply (up to 15 MW) of firm electric power and energy beginning on or after May 1, 2025 for January through December (inclusive) for a duration of up to the full Supply Period with final average pricing over the Supply Period of no greater than $9"
+  - "Authorizing the procurement of an annual 6x16, Summer Peak supply (up to 25 MW) of firm electric power and energy beginning on or after June 1, 2025 for June through September (inclusive) during each year, with a duration of up to the full Supply Period and final average pricing over the Supply Peri"
+  - "Authorizing the procurement of an annual 7x16 or 6x16, July-August Peak supply (10 MW) of firm electric power and energy beginning on or after July 1, 2025 for July through August (inclusive) during each year, with a duration of up to the full Supply Period and final average pricing over the Supply "
+- City of Mesa, 2024-10-21, packet: Council Report, https://webapi.legistar.com/v1/mesa/Matters/21807/Attachments/71376/File
+  - Agenda item: Approving and authorizing the City Manager to purchase and enter into contracts with qualified Suppliers for as many as three firm electric power supplies and associated energy, for as much as 15 Mega
+  - "This agreement will provide fifteen (15) megawatts (MW) of electric power and associated energy throughout the year (January – December 7x24 Firm Energy, “Base”)."
+  - "This agreement will provide between fifteen (15) and twenty- five (25) megawatts (MW) of electric power and associated energy (June – September 7x16 Firm Energy, “Summer Peak”)."
+  - "This agreement will provide ten (10) megawatts (MW) of electric power and associated energy (July-August 7x16 or 6x16 Firm Energy, “July-August Peak”)."
+  - "Summer peak demand in July 2024 for the electric utility reached 86.3 MW."
+  - "Mesa’s current electric power supply portfolio consists of the following electric generation and purchased power supplies: • Western Area Power Administration (“Western”) o Parker-Davis Project (Hydroelectric): 10.4 MW (Summer);"
+- City of Mesa, 2024-10-21, packet: Presentation, https://webapi.legistar.com/v1/mesa/Matters/21807/Attachments/71485/File
+  - Agenda item: Approving and authorizing the City Manager to purchase and enter into contracts with qualified Suppliers for as many as three firm electric power supplies and associated energy, for as much as 15 Mega
+  - "Historic 2021 to Current Moving Forward Base Supply 15 MW 15 MW (expires 4/25) 15 MW and and and Ranging from 0 – 10 MW 10 MW 10 MW (expires 12/25) Summer Peak 15 MW 25 MW (expired 9/24) 15 MW July / August 10 MW 10 MW On-Call Day-Ahead 10 MW 10 Indicative Pricing Received: 1."
+  - "Summer Peak Supply (6 x 16, June - Sept), Starts 6/1/25 • Received Pricing from 4 bidders • Replaces 25 MW Summer Peak Supply that expired 9/30/24 2."
+  - "Base Supply (7 x 24, all year) – Starts 5/1/25 • Received Pricing from 5 bidders • Replaces 15 MW Base Supply that expires 4/30/25 3."
+  - "Electric Supply FY 24/25 Customer Solar 1.0% 7 x 16 Summer Hydro (CRSP and PDP) 13.5% 17.4% Downtown Solar 1 0.4% Downtown Solar SRP Renewables 2 6.7% 0.5% 7 x 24 Base (15 MW) 36.3% 7 x 24 Base (10 MW) 24.2% 12 Questions or Comments?"
+- City of Mesa, 2024-10-21, packet: Presentation, https://webapi.legistar.com/v1/mesa/Matters/21809/Attachments/71484/File
+  - Agenda item: Approving and authorizing the City Manager to purchase and enter into contracts with the Arizona Electric Power Cooperative for solar electric power supplies and associated energy and battery energy s
+  - "Historic 2021 to Current Moving Forward Base Supply 15 MW 15 MW (expires 4/25) 15 MW and and and Ranging from 0 – 10 MW 10 MW 10 MW (expires 12/25) Summer Peak 15 MW 25 MW (expired 9/24) 15 MW July / August 10 MW 10 MW On-Call Day-Ahead 10 MW 10 Indicative Pricing Received: 1."
+  - "Summer Peak Supply (6 x 16, June - Sept), Starts 6/1/25 • Received Pricing from 4 bidders • Replaces 25 MW Summer Peak Supply that expired 9/30/24 2."
+  - "Base Supply (7 x 24, all year) – Starts 5/1/25 • Received Pricing from 5 bidders • Replaces 15 MW Base Supply that expires 4/30/25 3."
+  - "Electric Supply FY 24/25 Customer Solar 1.0% 7 x 16 Summer Hydro (CRSP and PDP) 13.5% 17.4% Downtown Solar 1 0.4% Downtown Solar SRP Renewables 2 6.7% 0.5% 7 x 24 Base (15 MW) 36.3% 7 x 24 Base (10 MW) 24.2% 12 Questions or Comments?"
+- City of Mesa, 2024-10-07, agenda: City Council agenda 2024-10-07, https://legistar1.granicus.com/Mesa/meetings/2024/10/3986_A_City_Council_24-10-07_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "City of Mesa Page 3 Printed on 10/3/2024 City Council Meeting Agenda - Final October 7, 2024 *4-e 24-0973 Generator Maintenance and Repair Services for the Facilities Management Department (Citywide) This contract will provide routine backup generator preventative maintenance, inspections and servic"
+- City of Mesa, 2024-09-09, agenda: City Council agenda 2024-09-09, https://legistar1.granicus.com/Mesa/meetings/2024/9/3982_A_City_Council_24-09-09_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2024-08-26, agenda: City Council agenda 2024-08-26, https://legistar1.granicus.com/Mesa/meetings/2024/8/3980_A_City_Council_24-08-26_Meeting_Agenda.pdf
+  - Also mentions: annex, development agreement
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-26, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/21550/Attachments/69950/File
+  - Agenda item: ZON24-00190 "Pacific Proving Technology Campus" (District 6) Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road alignm
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-26, packet: Minutes, https://webapi.legistar.com/v1/mesa/Matters/21550/Attachments/69952/File
+  - Agenda item: ZON24-00190 "Pacific Proving Technology Campus" (District 6) Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road alignm
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-26, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/21550/Attachments/69955/File
+  - Agenda item: ZON24-00190 "Pacific Proving Technology Campus" (District 6) Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road alignm
+  - Also mentions: site plan
+  - "This request will allow for a data center."
+  - "Office, Warehousing, and Data Center Existing Use(s):"
+  - "The Proposed Project includes a three-story office building totaling approximately 105,000 square feet of gross floor area; a single-story warehouse building totaling approximately 100,000 square feet of gross floor area; and seven, one-story data center buildings totaling approximately 1.9 million "
+  - "A future electrical substation is proposed in the northwest corner of the property."
+  - "Electrical substations are classified as a major utility."
+- City of Mesa, 2024-08-26, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70377/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - Also mentions: pad
+  - "This request will allow for a data center."
+  - "Data Center Existing Use(s):"
+  - "The Proposed Project includes three data center buildings totaling approximately 1,000,000 square feet of gross floor area. 910,000 square feet will be used for data storage; the remaining 90,000 square feet is reserved for administrative and office space."
+  - "A future electrical substation is also proposed in the northeast corner of the property."
+  - "Electrical substations are classified as a major utility."
+- City of Mesa, 2024-08-26, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70380/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-26, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70381/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - "USA 36' - 0" 9' - 0" 16' - 4" " R3 16' - 4" ' -0 5' - LEVEL 01: 195,000 SF (4.0 AC) 5 R3 0" LEVEL 02: 195,000 SF ADMIN/STORAGE L01: 20,000 SF ADMIN/STORAGE L02: 20,000 SF TOTAL: 430,000 SF 44 SPACES 44 SPACES 72' - 0" 72' - 0" DATA CENTER (B):"
+  - "GENERATOR YARD GENERATOR YARD LEVEL 01: 130,000 SF LEVEL 02: 130,000 SF 9' - 0" 9' - 0" LS / RETENTION LS / RETENTION ADMIN/STORAGE L01: 12,500 SF 30' FIRE LANE ADMIN/STORAGE L02: 12,500 SF TOTAL: 285,000 SF 72' - 0" 72' - 0" DATA CENTER (C):"
+  - "DATA CENTER (A):"
+  - "ADMINISTRATION: 100 SPACES 9' - 0" 9' - 0" DATA CENTER:"
+  - "NA TOTAL: 100 SPACES 108 SPACES 76' - 8" 155' - 4" 33' - 4" 30' - 0" 33' - 4" 155' - 4" DATA CENTER (B): 72' - 0" 72' - 0" ADMINISTRATION: 63 SPACES 13' - 5" DATA CENTER:"
+- City of Mesa, 2024-08-26, packet: Minutes, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70382/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-26, packet: Submittal Documents, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70383/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - Also mentions: annex, cup, general plan amendment, pad, planned area development, rezon, site plan
+  - "Upon approval of the Annexation case (ANX23-00800), these applications (ZON23-00802 & ZON24-00617) seek to process a Minor General Plan Amendment, Rezone/Site Plan approval, and Council Use Permit for major utilities (i.e., electrical substation) to facilitate the development by Merit Partners, Inc."
+  - "The proposed development is being positioned to support the growing demand within the technology sector both locally and nationally via data centers, etc."
+  - "Finally, and concurrently, a Council Use Permit for major utilities (i.e., electrical substation) is being requested to facilitate the future development of an electrical substation to serve the proposed Merit Legacy Technology Park."
+  - "The proposed LI-PAD rezoning, the scale of the proposed use, and data center and technology employment campus proposal for the Property is consistent with development patterns in the area.  Per Chapter 5 of the General Plan, the City acknowledges the importance of facilitating strong regional colla"
+  - "Site Layout The Merit Legacy Technology Park consists of three (3) large, 2-floors of warehouse type buildings with generator/mechanical yards providing for 4|Page approximately +910,000 square feet of technology/data center space (See Site Plan Attached:"
+- City of Mesa, 2024-08-19, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/21550/Attachments/69950/File
+  - Agenda item: ZON24-00190 "Pacific Proving Technology Campus" (District 6) Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road alignm
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-19, packet: Minutes, https://webapi.legistar.com/v1/mesa/Matters/21550/Attachments/69952/File
+  - Agenda item: ZON24-00190 "Pacific Proving Technology Campus" (District 6) Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road alignm
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-19, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/21550/Attachments/69955/File
+  - Agenda item: ZON24-00190 "Pacific Proving Technology Campus" (District 6) Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road alignm
+  - Also mentions: site plan
+  - "This request will allow for a data center."
+  - "Office, Warehousing, and Data Center Existing Use(s):"
+  - "The Proposed Project includes a three-story office building totaling approximately 105,000 square feet of gross floor area; a single-story warehouse building totaling approximately 100,000 square feet of gross floor area; and seven, one-story data center buildings totaling approximately 1.9 million "
+  - "A future electrical substation is proposed in the northwest corner of the property."
+  - "Electrical substations are classified as a major utility."
+- City of Mesa, 2024-08-19, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70377/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - Also mentions: pad
+  - "This request will allow for a data center."
+  - "Data Center Existing Use(s):"
+  - "The Proposed Project includes three data center buildings totaling approximately 1,000,000 square feet of gross floor area. 910,000 square feet will be used for data storage; the remaining 90,000 square feet is reserved for administrative and office space."
+  - "A future electrical substation is also proposed in the northeast corner of the property."
+  - "Electrical substations are classified as a major utility."
+- City of Mesa, 2024-08-19, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70380/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-19, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70381/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - "USA 36' - 0" 9' - 0" 16' - 4" " R3 16' - 4" ' -0 5' - LEVEL 01: 195,000 SF (4.0 AC) 5 R3 0" LEVEL 02: 195,000 SF ADMIN/STORAGE L01: 20,000 SF ADMIN/STORAGE L02: 20,000 SF TOTAL: 430,000 SF 44 SPACES 44 SPACES 72' - 0" 72' - 0" DATA CENTER (B):"
+  - "GENERATOR YARD GENERATOR YARD LEVEL 01: 130,000 SF LEVEL 02: 130,000 SF 9' - 0" 9' - 0" LS / RETENTION LS / RETENTION ADMIN/STORAGE L01: 12,500 SF 30' FIRE LANE ADMIN/STORAGE L02: 12,500 SF TOTAL: 285,000 SF 72' - 0" 72' - 0" DATA CENTER (C):"
+  - "DATA CENTER (A):"
+  - "ADMINISTRATION: 100 SPACES 9' - 0" 9' - 0" DATA CENTER:"
+  - "NA TOTAL: 100 SPACES 108 SPACES 76' - 8" 155' - 4" 33' - 4" 30' - 0" 33' - 4" 155' - 4" DATA CENTER (B): 72' - 0" 72' - 0" ADMINISTRATION: 63 SPACES 13' - 5" DATA CENTER:"
+- City of Mesa, 2024-08-19, packet: Minutes, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70382/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-19, packet: Submittal Documents, https://webapi.legistar.com/v1/mesa/Matters/21554/Attachments/70383/File
+  - Agenda item: ZON23-00802 "Merit Partners Legacy Business Park" (District 6) Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Road a
+  - Also mentions: annex, cup, general plan amendment, pad, planned area development, rezon, site plan
+  - "Upon approval of the Annexation case (ANX23-00800), these applications (ZON23-00802 & ZON24-00617) seek to process a Minor General Plan Amendment, Rezone/Site Plan approval, and Council Use Permit for major utilities (i.e., electrical substation) to facilitate the development by Merit Partners, Inc."
+  - "The proposed development is being positioned to support the growing demand within the technology sector both locally and nationally via data centers, etc."
+  - "Finally, and concurrently, a Council Use Permit for major utilities (i.e., electrical substation) is being requested to facilitate the future development of an electrical substation to serve the proposed Merit Legacy Technology Park."
+  - "The proposed LI-PAD rezoning, the scale of the proposed use, and data center and technology employment campus proposal for the Property is consistent with development patterns in the area.  Per Chapter 5 of the General Plan, the City acknowledges the importance of facilitating strong regional colla"
+  - "Site Layout The Merit Legacy Technology Park consists of three (3) large, 2-floors of warehouse type buildings with generator/mechanical yards providing for 4|Page approximately +910,000 square feet of technology/data center space (See Site Plan Attached:"
+- City of Mesa, 2024-08-14, agenda: Planning and Zoning Board - Public Hearing agenda 2024-08-14, https://legistar1.granicus.com/Mesa/meetings/2024/8/4196_A_Planning_and_Zoning_Board_-_Public_Hearing_24-08-14_Meeting_Agenda.pdf
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-14, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70169/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - Also mentions: pad, site plan
+  - "This request will allow for a data center."
+  - "Data Center Existing Use(s):"
+  - "The proposed site plan shows three data center buildings totaling approximately 1,000,000 square feet of gross floor area (Proposed Project)."
+  - "A future electrical substation is also proposed in the northeast corner of the property."
+  - "Electrical substations are classified as a major utility."
+- City of Mesa, 2024-08-14, packet: Citizen Participation Report, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70170/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - Also mentions: annex, cup, general plan amendment, pad, planned area development, rezon, site plan
+  - "Annexation of a +/- 43-acre portion of the Property into the City of Mesa, a Minor General Plan Amendment to change the Property’s Character Area Designation from Mixed Use Community to Employment, a Rezoning to Light Industrial with a Planned Area Development (PAD) Overlay/Site Plan Review/Council "
+  - "The proposed development is being positioned to support the growing demand within the technology sector both locally and nationally via data centers, etc."
+  - "As stated, the Property is currently vacant and will be annexed into the City and rezoned to Light Industrial (“LI) with a Planned Area Development overlay to accommodate three (3) light industrial buildings along with a power substation."
+  - "The proposal includes approximately 450,000 square feet of building/logistics space, buildings 48 to 52-feet in height, truck courts, and an SRP substation."
+  - "Working with Gensler (i.e., the architect/designer) and other design consultants, Pacific/Merit, and our office we are processing the Design Review request to facilitate the proposed development of a high quality approximately 1.0 million square foot technology/data park/officeadministrative/storage"
+- City of Mesa, 2024-08-14, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70171/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - "This request will allow for a data center."
+- City of Mesa, 2024-08-14, packet: Project Narrative, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70172/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - Also mentions: annex, cup, general plan amendment, pad, planned area development, rezon, site plan
+  - "Upon approval of the Annexation case (ANX23-00800), these applications (ZON23-00802 & ZON24-00617) seek to process a Minor General Plan Amendment, Rezone/Site Plan approval, and Council Use Permit for major utilities (i.e., electrical substation) to facilitate the development by Merit Partners, Inc."
+  - "The proposed development is being positioned to support the growing demand within the technology sector both locally and nationally via data centers, etc."
+  - "Finally, and concurrently, a Council Use Permit for major utilities (i.e., electrical substation) is being requested to facilitate the future development of an electrical substation to serve the proposed Merit Legacy Technology Park."
+  - "The proposed LI-PAD rezoning, the scale of the proposed use, and data center and technology employment campus proposal for the Property is consistent with development patterns in the area.  Per Chapter 5 of the General Plan, the City acknowledges the importance of facilitating strong regional colla"
+  - "Site Layout The Merit Legacy Technology Park consists of three (3) large, 2-floors of warehouse type buildings with generator/mechanical yards providing for 4|Page approximately +910,000 square feet of technology/data center space (See Site Plan Attached:"
+- City of Mesa, 2024-08-14, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70173/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - "USA 36' - 0" 9' - 0" 16' - 4" " R3 16' - 4" ' -0 5' - LEVEL 01: 195,000 SF (4.0 AC) 5 R3 0" LEVEL 02: 195,000 SF ADMIN/STORAGE L01: 20,000 SF ADMIN/STORAGE L02: 20,000 SF TOTAL: 430,000 SF 44 SPACES 44 SPACES 72' - 0" 72' - 0" DATA CENTER (B):"
+  - "GENERATOR YARD GENERATOR YARD LEVEL 01: 130,000 SF LEVEL 02: 130,000 SF 9' - 0" 9' - 0" LS / RETENTION LS / RETENTION ADMIN/STORAGE L01: 12,500 SF 30' FIRE LANE ADMIN/STORAGE L02: 12,500 SF TOTAL: 285,000 SF 72' - 0" 72' - 0" DATA CENTER (C):"
+  - "DATA CENTER (A):"
+  - "ADMINISTRATION: 100 SPACES 9' - 0" 9' - 0" DATA CENTER:"
+  - "NA TOTAL: 100 SPACES 108 SPACES 76' - 8" 155' - 4" 33' - 4" 30' - 0" 33' - 4" 155' - 4" DATA CENTER (B): 72' - 0" 72' - 0" ADMINISTRATION: 63 SPACES 13' - 5" DATA CENTER:"
+- City of Mesa, 2024-08-14, packet: Parking Statement, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70175/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - "The proposed development will be comprised of three (3) data center buildings."
+  - "Legacy Business Park PROPOSED SITE The proposed development will be comprised of three (3) data center buildings."
+  - "Building A will provide 430,000 square feet of data center space and Building B and C each will provide 285,000 square feet of data center space."
+  - "Combined, the proposed Legacy Business Park will provide a total of 1,000,000 square feet of data center space."
+  - "The 1,00,000 square feet of data center building includes 910,000 square feet of data hall area and 90,000 square feet of administration/office area."
+- City of Mesa, 2024-08-14, packet: Grading and Drainage Plans, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70176/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - "J 8 ze oo 기고 는 一 个 ， 1 | 비네 | | 으 | 브르! ! | | | Aho all (Jo 2: a 5 &S | re A 1 | 버니 | | » ” 석 fay iS | | $ | SUBSTATION y | | 上 有 ~ | BENCHMARK CONCRETE NAIL W/ TAG, STAMPED a WARMER RD x 38 lel || B Pp e BLN WATT ( | BENCHMARK IS A FOUND SIGNAL BUTTE RD al ㅎ ze 器 工 卫 © | = S et »\ | BENCHM HEAST CO"
+  - "Hy LX | | CURB CURB mo ' | | 비껴 | | qx 4 | 더 ? 로 | 0000 00 | | | pi | SECTION D 4 | Wy || <? | i / = 1 |! | SUBSTATION an 0000 | | i | | SSIONA | | | 了 i | ! | | E PECOS RD = y RN | © H | O Ry TAN Ao FHL UML | 을 47372 이 + | | ? 000 ‘ | ia PROPOSED 62’ PROPOSED in 由 | CASEYR."
+  - "CASEY WHITEMAN Yo =| 느 SUBSTATION RS Wes E -村 는 브 | ARCHITECT GT Be o 는 Ju 다 | GENSLER = 08 FH (TYP) | | 2575 E CAMELBACK RD, STE #175 5 28 由 一 下 = 8 PUFE 65° | PHOENIX，AZ 85016 (5 8 28 由 一 | -一 (싸우 | PHONE:"
+- City of Mesa, 2024-08-14, packet: Elevations and Perspectives, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70177/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - "PARAPET 03 7' - 5" 62' - 5" DH ROOF 50' - 0" ADMIN ROOF 40' - 9" CT-02 CT-04 04 04 LEVEL 02 25' - 0" YARD WALL 20' - 0" BT 04 04 LEVEL 01 0' - 0" 04 BUILDING B - ELEVATION SOUTH SCALE: 1" = 30'-0" Seal / Signature Autodesk Docs://057.8433.000 - Merit Partners Data Center/57.8433.000 - Legacy_Elevati"
+  - "PARAPET 03 62' - 5" 7' - 5" DH ROOF 50' - 0" ADMIN ROOF 40' - 9" 04 04 CT-04 CT-02 LEVEL 02 25' - 0" YARD WALL 20' - 0" 04 04 BT LEVEL 01 0' - 0" 04 BUILDING C - ELEVATION SOUTH SCALE: 1" = 30'-0" Seal / Signature Autodesk Docs://057.8433.000 - Merit Partners Data Center/57.8433.000 - Legacy_Elevati"
+- City of Mesa, 2024-08-14, packet: Citizen Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/21620/Attachments/70178/File
+  - Agenda item: ZON23-00802 - "Merit Partners Legacy Business Park" (District 6). Within the 9700 to the 10000 blocks of East Pecos Road (north side) and within the 6600 to 6800 blocks of the future South Crismon Roa
+  - "Warehousing, e-commerce, data center, and distribution activity space."
+- City of Mesa, 2024-07-24, agenda: Planning and Zoning Board - Public Hearing agenda 2024-07-24, https://legistar1.granicus.com/Mesa/meetings/2024/7/4186_A_Planning_and_Zoning_Board_-_Public_Hearing_24-07-24_Meeting_Agenda.pdf
+  - "Approval with conditions *3-b PZ 24095 ZON24-00251 - "CyrusOne Data Center" (District 6)."
+  - "This request will allow for a data center."
+- City of Mesa, 2024-07-24, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69872/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - "SITE This request will allow for a data center."
+- City of Mesa, 2024-07-24, packet: Narrative, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69873/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - "______________________________________________________________________________ May 3, 2024 Planning Division City of Mesa 55 North Center Street, Mesa, Arizona 85003 Project Description/Narrative for proposed CyrusOne data center property located at northeast corner of E."
+  - "The Zoning Interpretation dated March 8, 2023, classifies data centers under Indoor Warehousing and Storage."
+  - "Project Summary and Improvements CyrusOne is proposing to develop master planning and construction of (5) new two-story data center facilities and an on-site Salt River Project (SRP) switchyard and CyrusOne-owned substation."
+  - "The proposed data centers and supporting infrastructure will house customer data hall spaces and office spaces."
+  - "Parking Reduction A total number of parking spaces based on precedent use of similarly sized data center facilities is being proposed as a modification to the number of spaces typically required by the City’s code for the proposed use."
+- City of Mesa, 2024-07-24, packet: Site Plan, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69874/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - "(602) 263-1100 8' ELEC ESMT LANE (TYP) CYRUSONE SUBSTATION 1 O' FUEL J I LANE (TYP) 530' X 200' 10' FUEL LANE (TYP) l __ 3: ,...... '-.. a... >- Cf) I­ u."
+  - "LAND USE VACANT LAND DATA CENTERS 0 PLAN) CONCRETE SIDEWALK (WIDTH PER @ ELECTRIC VEHICLE PARKING TING SEWER STUB 0 N BUILDING AREA N/A 16.64AC CD EXISTING FENCE @l RETENTION BASIN (SIZE PER PLAN) a::: ® TRAFFIC/PEDESTRIAN EXIT ONL,f;;\ � 1\.!l) EXISTING SEWER MANHOLE <( ?OFT 3ooFT '1ri'I LANDSCAPE "
+- City of Mesa, 2024-07-24, packet: Landscape Plan, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69875/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - "(602) 263-1100 CYRUSONE SUBSTATION S89°37'52"E 55.00' E."
+- City of Mesa, 2024-07-24, packet: Grading and Drainage Plan, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69876/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - "(602) 263-1100 1431 1436 CYRUSONE SUBSTATION TC=29.96 1431 1432 TC=30.67 P=32.25 1433 E."
+- City of Mesa, 2024-07-24, packet: Elevations, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69877/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - "WEB GRAY (OR SIMILAR) CYRUSONE DATA CENTER - MESA CAMPUS EXTERIOR 1/16" =ELEVATIONS 1'-0" 05/03/2024 This Document was produced by or under the authority of BILLY DRESEL."
+  - "WEB GRAY (OR SIMILAR) CYRUSONE DATA CENTER - MESA CAMPUS EXTERIOR ELEVATIONS As indicated 05/03/2024 This Document was produced by or under the authority of BILLY DRESEL."
+  - "CMU SCREEN WALL COLOR TO BE BLACK 8' - 0" 4' - 0" North Perimeter Fence Elevation 1 3/16" = 1'-0" CYRUSONE DATA CENTER MESA As indicated This Document was produced by or under the authority of BILLY DRESEL."
+- City of Mesa, 2024-07-24, packet: Citizen Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69878/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - "Citizen Participation Plan (CPP) C-1 Mesa CyrusOne Data Center (ERTC) Case#:"
+  - "PRS23-00952 Mesa, Arizona Last revised on March 19, 2024 1 Purpose The purpose of this Citizen Participation Plan is to inform citizens, property owners, neighborhood associations, agencies, schools, and businesses in the vicinity of the site of an application for the C-1 Mesa CyrusONE Data Center ("
+  - "This site is located at the northeast corner of East Prairie Avenue and South 96th Street and is an application for the C-1 Mesa CyrusONE Data Center (ERTC) facility."
+  - "The applicant is proposing to develop master planning and construction of (5) new two-story data center facilities and an on-site Salt River Project (SRP) switchyard and CyrusOne-owned substation."
+  - "The proposed data centers and supporting infrastructure will house customer data hall spaces and office spaces."
+- City of Mesa, 2024-07-24, packet: Citizen Participation Report, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69879/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - Also mentions: site plan, special use
+  - "Citizen Participation Report C-1 Mesa CyrusOne Data Center (ERTC) Case#:"
+  - "ZON24-00251 Mesa, Arizona Last revised on July 9, 2024 1 Citizen Participation Report OVERVIEW This report provides the results of implementing the Citizen Participation Plan for C1 Mesa CyrusOne Data Center (ERTC)."
+  - "The application is for a Special Use Permit and Site Plan Review to develop new two-story data center facilities (5) and an on-site Salt River Project (SRP) switchyard and CyrusOne-owned substation."
+  - "The proposed data center and supporting infrastructure will house customer data halls and office spaces."
+  - "Action Plan This Citizen Participation Plan aims to inform citizens, property owners, neighborhood associations, agencies, schools, and businesses near the site of an application for the C-1 Mesa CyrusONE Data Center (ERTC) facility."
+- City of Mesa, 2024-07-24, packet: Neighborhood Letters, https://webapi.legistar.com/v1/mesa/Matters/21537/Attachments/69880/File
+  - Agenda item: ZON24-00251 - "CyrusOne Data Center" (District 6). Within the 3200 to 3400 blocks of South Crismon Road (west side) and within the 3200 to 3400 blocks of 96th Street (east side). Located north of Elli
+  - "Report Suspicious Cassidy, Anson and I visited your Design Review yesterday concerning DRB24-0251 brought forward by CyrusOne to build enormously large concrete data centers almost in our backyards."
+- City of Mesa, 2024-07-24, packet: Vicinity Map, https://webapi.legistar.com/v1/mesa/Matters/21535/Attachments/69842/File
+  - Agenda item: ZON24-00190 - "Pacific Proving Technology Campus" (District 6). Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road ali
+  - "This request will allow for a data center."
+- City of Mesa, 2024-07-24, packet: Citizen Participation Plan, https://webapi.legistar.com/v1/mesa/Matters/21535/Attachments/69848/File
+  - Agenda item: ZON24-00190 - "Pacific Proving Technology Campus" (District 6). Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road ali
+  - Also mentions: annex, general plan amendment, pad, planned area development, rezon, site plan
+  - "Our client, Pacific Proving, LLC (“Pacific Proving”), is requesting approvals of the following: annexation of a +/- 138-acre portion of the Property into the City of Mesa, a minor General Plan amendment to change the Property’s character area designation from Mixed Use Community to Employment, rezon"
+- City of Mesa, 2024-07-24, packet: Staff Report, https://webapi.legistar.com/v1/mesa/Matters/21535/Attachments/69894/File
+  - Agenda item: ZON24-00190 - "Pacific Proving Technology Campus" (District 6). Within the 10000 to 10400 blocks of East Pecos Road (north side) and within the 6200 to 6800 blocks of the future South Crismon Road ali
+  - Also mentions: site plan
+  - "This request will allow for a data center."
+  - "Office, Warehousing, and Data Center Existing Use(s):"
+  - "The proposed site plan shows a three-story office building totaling approximately 105,000 square feet of gross floor area; a single-story warehouse building totaling approximately 100,000 square feet of gross floor area; and seven, one-story data center buildings totaling approximately 1.9 million s"
+  - "A future electrical substation is also proposed in the northwest corner of the property."
+  - "Electrical substations are classified as a major utility."
+- City of Mesa, 2024-07-01, agenda: City Council agenda 2024-07-01, https://legistar1.granicus.com/Mesa/meetings/2024/7/3974_A_City_Council_24-07-01_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "This purchase is funded by Utility Replacement Extension & Renewal Solid Waste Fund. *3-n 24-0656 Three-Year Term Contract with Two-Year Renewal Options for Video Surveillance System Maintenance and Installations for the Water Resources Department (Citywide) This contract will provide a qualified ve"
+- City of Mesa, 2024-06-17, agenda: City Council agenda 2024-06-17, https://legistar1.granicus.com/Mesa/meetings/2024/6/3972_A_City_Council_24-06-17_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2024-06-03, agenda: City Council agenda 2024-06-03, https://legistar1.granicus.com/Mesa/meetings/2024/6/3970_A_City_Council_24-06-03_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 10 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2024-04-15, agenda: City Council agenda 2024-04-15, https://legistar1.granicus.com/Mesa/meetings/2024/4/3964_A_City_Council_24-04-15_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "With the emergence of virtualized call services, data centers, and Next Generation 911 technology, the efficacy of the MR911 model has changed."
+- City of Mesa, 2024-04-15, packet: Council Report, https://webapi.legistar.com/v1/mesa/Matters/21122/Attachments/68110/File
+  - Agenda item: Dollar Limit Increase For Additional Work and Two-Year Renewal to the Term Contract for Roofing Repairs and Installation Services for the Parks, Recreation, and Community Facilities Department (PRCF) 
+  - "Kellwood Electric Substation;"
+- City of Mesa, 2024-04-01, agenda: City Council agenda 2024-04-01, https://legistar1.granicus.com/Mesa/meetings/2024/4/3962_A_City_Council_24-04-01_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 10 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2024-03-18, agenda: City Council agenda 2024-03-18, https://legistar1.granicus.com/Mesa/meetings/2024/3/3960_A_City_Council_24-03-18_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 8 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2024-03-04, agenda: City Council agenda 2024-03-04, https://legistar1.granicus.com/Mesa/meetings/2024/3/3958_A_City_Council_24-03-04_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 10 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- City of Mesa, 2024-02-26, agenda: City Council agenda 2024-02-26, https://legistar1.granicus.com/Mesa/meetings/2024/2/3956_A_City_Council_24-02-26_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 8 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2024-02-05, agenda: City Council agenda 2024-02-05, https://legistar1.granicus.com/Mesa/meetings/2024/2/3954_A_City_Council_24-02-05_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 9 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to "
+- City of Mesa, 2024-01-08, agenda: City Council agenda 2024-01-08, https://legistar1.granicus.com/Mesa/meetings/2024/1/3950_A_City_Council_24-01-08_Meeting_Agenda.pdf
+  - "Members of the public at the meeting may address the City Council by providing comments on a specific agenda item or during “Items from Citizens Present.” To request to speak, submit a blue speaker card to the City Clerk prior to the start of a meeting."
+  - "During “Items from Citizens Present,” the speaker may address the City Council on more general issues."
+  - "If you would like handouts distributed to the City Council, please give them to the City Clerk at the time you submit your blue speaker card."
+  - "To request removal of an item from the consent agenda, please submit a blue speaker card to the City Clerk prior to the start of the meeting."
+  - "(Maximum of three speakers for three minutes per speaker.) 12 Adjournment.¹ ¹ Prior to adjournment, at this Council meeting, the City Council may vote to go into executive session for legal advice on any item listed on this agenda pursuant to A.R.S. §38-431.03(A)(3); this notice is given pursuant to"
+- Pima County Board of Supervisors, 2026-09-22, packet: CA_ResoMoratoriumonDataCenterDev, https://webapi.legistar.com/v1/pima/Matters/21867/Attachments/44279/File
+  - Agenda item: Moratorium on Data Center Development RESOLUTION NO. 2026 - 56, of the Board of Supervisors, implementing a moratorium on data center development. File ID 20801
+  - "RESOLUTION NO. 2026-_____ PIMA COUNTY RESOLUTION IMPLEMENTING A MORATORIUM ON DATA CENTER DEVELOPMENT Agenda Item Report Introduction / Background:"
+  - "On August 11, 2026, the Board of Supervisors (BOS) directed creation of a moratorium resolution regarding data centers in unincorporated Pima County for 120 days during which the zoning code text will be updated."
+  - "In August of 2025 the BOS requested the zoning code be amended to address data centers."
+  - "The County Administrator's July 17, 2026 memo provided a framework for the amendment process to ensure Pima County zoning categories reflect the unique attributes of data centers."
+  - "This resolution would start the 120 day moratorium on data center permits."
+- Pima County Board of Supervisors, 2026-09-22, packet: CA_MoratoriumDataCenterDev_CommLtr_9-21-26_Redacted, https://webapi.legistar.com/v1/pima/Matters/21867/Attachments/44351/File
+  - Agenda item: Moratorium on Data Center Development RESOLUTION NO. 2026 - 56, of the Board of Supervisors, implementing a moratorium on data center development. File ID 20801
+  - "Resolution 2026 - Moratorium on Data Center Development You don't often get email from Learn why this is important , CAUTION:"
+  - "Data centers should be outright banned, until the true affects of these monstrosities is determined."
+  - "We can't afford to willingly serve up our environment on a platter to big tech and their data centers to satisfy the current addiction to Al."
+  - "That data centers bear the cost of electric system upgrades required to provide electric utility service to large loads, That renewable energy and dry cooling be required and that utility service not be paid by every-day Tucsonans 5."
+  - "The state, county and city create regulatory frameworks to address the large-scale water use and treatment from data centers which could strain aquifers, surface waters, and public infrastructure 6."
+- Pima County Board of Supervisors, 2026-09-22, packet: CA_MoratoriumDataCenterDev_CommLtrs_9-22-26_Redacted, https://webapi.legistar.com/v1/pima/Matters/21867/Attachments/44356/File
+  - Agenda item: Moratorium on Data Center Development RESOLUTION NO. 2026 - 56, of the Board of Supervisors, implementing a moratorium on data center development. File ID 20801
+  - "Vote on Data Center moratorium i | You don't often get email from iS Learn why this is important CAUTION:"
+  - "Please notify all members of the board that | want them ALL to vote YES on a data center moratorium. | may not be able to be there in person, but | am devoted to my Tucson community and will protect them and our water without hesitation."
+  - "GTCC Support for Resolution No. 2026 - Data Center Moratorium CAUTION:"
+  - "GTCC supports the proposed 120-day moratorium while the County va completes its zoning code update and develops appropriate standards for future projects. 站 i We also join the Pima County Board of Health, which unanimously recommended a 120-day moratorium on large-scale data centers at its August 26"
+- Pima County Board of Supervisors, 2026-09-22, packet: CA_MoratoriumDataCenterDev_CommLtrs2_9-22-26_Redacted, https://webapi.legistar.com/v1/pima/Matters/21867/Attachments/44367/File
+  - Agenda item: Moratorium on Data Center Development RESOLUTION NO. 2026 - 56, of the Board of Supervisors, implementing a moratorium on data center development. File ID 20801
+  - "Data Center Moratorium !"
+  - "Good afternoon, | am a community member living in Pima County. 1 am reaching out as a concerned citizen to urge representatives Matt Heinz and Rex Scott to vote yes on the Moratorium that would pause Data Center building in Pima County."
+  - "Data Centers _ You don't often get email from ( Learn why this is important CAUTION:"
+  - "Verify the sender's identity before performing any action, such as clicking on a link or opening an attachment. | strongly urge a moratorium on ALL DATA CENTERS in Arizona."
+  - "The public must be informed about any and all details and contracts in the near and distant future regarding plans about land purchases and construction of data centers, Thank you, Norma Itule med ra 上 C3 eid rel nh. 1"
+- Pima County Board of Supervisors, 2026-09-22, packet: CA_MoratoriumDataCenterDev_CommLtrs3_9-22-26_Redacted, https://webapi.legistar.com/v1/pima/Matters/21867/Attachments/44369/File
+  - Agenda item: Moratorium on Data Center Development RESOLUTION NO. 2026 - 56, of the Board of Supervisors, implementing a moratorium on data center development. File ID 20801
+  - "Data center vote [You don't often get email from Learn why this is important at https://aka.ms/LearnAboutSenderldentification ] CAUTION:"
+  - "Please vote yes to ban data centers."
+  - "Pima county does not want data centers in our desert."
+  - "Data center moratorium You don't often get email from Learn why this is important , CAUTION:"
+  - "I am at Pima county constituent and I'm writing to implore that we vote in favor of the temporary data center moratorium."
+- Pima County Board of Supervisors, 2026-09-08, agenda: Board of Supervisors agenda 2026-09-08, https://legistar.granicus.com/pima/meetings/2026/9/1827_A_Board_of_Supervisors_26-09-08_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-09-08, minutes: Board of Supervisors minutes 2026-09-08, https://legistar.granicus.com/pima/meetings/2026/9/1827_M_Board_of_Supervisors_26-09-08_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Hearing - Special Action - 138KV Power Substation Permit P26SA00010, STATE OF ARIZONA/TUCSON ELECTRIC POWER COMPANY - W."
+  - "AJO HIGHWAY 138KV POWER SUBSTATION PERMIT State of Arizona, represented by Renee Darling of Sonoran Land Resources on behalf of Tucson Electric Power, requests a 138kV power substation permit in accordance with 18.07.040.B.5 of the Pima County Zoning Code located on an approximate 15-acre subject po"
+- Pima County Board of Supervisors, 2026-09-08, packet: DSD_TucsonMountainsAssoc_CommLtr_9-4-26, https://webapi.legistar.com/v1/pima/Matters/21811/Attachments/44248/File
+  - Agenda item: Hearing - Special Action - 138KV Power Substation Permit P26SA00010, STATE OF ARIZONA/TUCSON ELECTRIC POWER COMPANY - W. AJO HIGHWAY 138KV POWER SUBSTATION PERMIT State of Arizona, represented by Rene
+  - "P26SA00010 - State of Arizona/Tucson Electric Power Company - West Ajo Highway, 138-kV Power Substation Permit September 8, 2026 Meeting, Agenda Item 19 Dear Chair and Members of the Board: 4 The Tucson Mountains Association is a nonprofit community organization 加 whose boundaries include the area o"
+  - "TEP’s own project materials state that a future 138-kV transmission line will serve the Tucson Estates Substation from the Cottonwood Substation at Ajo Highway and I-10, with Arizona Corporation Commission line siting identified for 2025-2026."
+  - "Because this future transmission connection is an integral part of the long-term project, TMA requests that the County and TEP clearly identify the anticipated relationship between the approved substation and future transmission structures, corridors, and rights-of-way before construction proceeds."
+  - "Second, TMA requests enforceable maximum height limits for substation equipment and related structures."
+  - "TMA asks that the permit include measurable nighttime noise limits at the nearest residential properties and, if appropriate, post-construction verification after the substation becomes operational."
+- Pima County Board of Supervisors, 2026-08-25, packet: SC2600000423, https://webapi.legistar.com/v1/pima/Matters/21743/Attachments/44076/File
+  - Agenda item: Durazo Construction Corporation, MW Morrissey Construction, L.L.C., and Sellers and Sons, Inc., to provide a Job Order Contract: historic preservation services, Various Funds, contract amount $2,000,0
+  - "MW Morrissey Construction, LLC;"
+  - "SC2600000423 Commencement Date: 09/07/2026 Termination Date: 09/06/2027 Supplier / Subrecipient Durazo Construction Corporation (Tucson, AZ) Headquarters Location MW Morrissey Construction, LLC (Tucson, AZ) Sellers and Sons, Inc."
+  - "AWARDEE NAMES Durazo Construction Corporation MW Morrissey Construction, LLC Sellers and Sons, Inc."
+  - "Durazo Construction Corporation 934 S. 6th Ave Tucson, AZ 85701 MW Morrissey Construction, LLC 3497 N Campbell Ave, Suite 703 Tucson, AZ 85719 Sellers and Sons, Inc. 2845 E Ganley Tucson, AZ 85706 CONTRACT NO.:"
+  - "This Agreement is entered into between Pima County, a body politic and corporate of the State of Arizona, hereinafter called County, and Durazo Construction Corporation, MW Morrissey Construction, LLC, and Sellers and Sons, Inc. hereinafter called Contractor in the singular, Contractors in the plura"
+- Pima County Board of Supervisors, 2026-08-11, packet: BOS_MoratoriumDataCenters_Dist3Submittal, https://webapi.legistar.com/v1/pima/Matters/21703/Attachments/43981/File
+  - Agenda item: Establishing a 120-day Moratorium on Data Centers in Unincorporated Pima County Discussion/Direction/Action: Directing the County Administrator to work with PCAO and county departments to develop a re
+  - "Establishing a 120-day moratorium on data centers in unincorporated Pima County."
+  - "Directing the County Administrator to work with PCAO and county departments to develop a resolution declaring a moratorium on data centers in unincorporated Pima County until the County has completed its zoning code text amendment process."
+  - "The zoning code change process was initiated by a BOS vote in September 2025; a July 17, 2026 County Administrator memo provided a framework for the process to ensure Pima County zoning categories reflect the unique attributes of data centers."
+- Pima County Board of Supervisors, 2026-08-11, packet: BOS_MoratoriumDataCenters_CommLtr_8-11-26_Redacted, https://webapi.legistar.com/v1/pima/Matters/21703/Attachments/44046/File
+  - Agenda item: Establishing a 120-day Moratorium on Data Centers in Unincorporated Pima County Discussion/Direction/Action: Directing the County Administrator to work with PCAO and county departments to develop a re
+  - "No Desert Data Center Coalition;"
+  - "It's time to permanently ban large data centers in Pima County. | CAUTION:"
+  - "Dear members of the Pima County Board of Supervisors, i ; | am writing to support today’s agenda items to improve non-disclosure rules and to place a moratoriun}!: on data centers in unincorporated Pima County. 2 Ley md A little over a year ago, this board voted to approve Project Blue, backed by Bl"
+  - "Their intent was to deceive us by withholding information, and they did. e Welearned that Beale Infrastructure lied about their contract terms, continuing their project under conditions they explicitly said would end it. | still struggle to believe that a company can lie to public officials about co"
+  - "Source: https://okenergytoday.com/2026/06/fraudulent-email-issue-raisedin-coweta-data-center/ e Arnaud Dusser, a representative for Beale, told me in December 2025 that his company would provide a predicted noise contour map for Project Blue, like they provided for their Luckett Road data center pro"
+- Pima County Board of Supervisors, 2026-07-28, agenda: Board of Supervisors agenda 2026-07-28, https://legistar.granicus.com/pima/meetings/2026/7/1822_A_Board_of_Supervisors_26-07-28_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-07-28, minutes: Board of Supervisors minutes 2026-07-28, https://legistar.granicus.com/pima/meetings/2026/7/1822_M_Board_of_Supervisors_26-07-28_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-06-23, packet: CTN_IT-20-89, https://webapi.legistar.com/v1/pima/Matters/21476/Attachments/43479/File
+  - Agenda item: Drexel Heights Fire District on behalf of Valley Emergency Communication Center, Amendment No. 6, to provide an intergovernmental agreement for data center racks and GIS services, extend contract term
+  - "Intergovernmental Agreement between Pima County and Drexel Heights Fire District on behalf of Valley Emergency Communications Center for Data Center Racks and GIS Services Purpose:"
+  - "B06B9939-8F50-8566-8204-913A7D1FDE85         CTN-IT-20*089 Intergovernmental Agreement between Pima County and Drexel Heights Fire District on behalf of Valley Emergency Communication Center for Data Center Racks and GIS Services This Intergovernmental Agreement (IGA) is en"
+  - "County and District desire to have County provide data center rack(s) for staff located at PECOC."
+  - "County is providing one PECOC data center rack ("Rack 8.12"), numbered as such by County's IT Department, at the PECOC data center to District for VECC's use."
+- Pima County Board of Supervisors, 2026-05-12, agenda: Board of Supervisors agenda 2026-05-12, https://legistar.granicus.com/pima/meetings/2026/5/1802_A_Board_of_Supervisors_26-05-12_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-05-12, minutes: Board of Supervisors minutes 2026-05-12, https://legistar.granicus.com/pima/meetings/2026/5/1802_M_Board_of_Supervisors_26-05-12_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-04-21, packet: CT_24-444, https://webapi.legistar.com/v1/pima/Matters/21202/Attachments/42949/File
+  - Agenda item: Southwestern Fair Commission, Inc., Amendment No. 2, to provide a license agreement granting use of office space located at the Pima County Fairgrounds (a.k.a. The Old West Building) to be occupied by
+  - "The License Agreement with the Southwest Fair Commission (“Licensor”) grants use of office space to Pima County (the “County”) to be occupied by the Pima County Sheriff's Department (the “Sheriff’) for use as temporary substation."
+  - "Program Goals/Predicted Sheriff will have a temporary substation for an additional two (2) years within the Outcomes: boundaries of the Property to serve the surrounding unincorporated area."
+  - "On May 07, 2021, County and Contractor entered into the above referenced agreement to provide a temporary substation for the Pima County Sheriff's Department, and Amended on May 7, 2024 1.2."
+  - "Purpose, County has a need for temporary substation for the Pima County Sheriffs Department."
+- Pima County Board of Supervisors, 2026-04-07, agenda: Board of Supervisors agenda 2026-04-07, https://legistar.granicus.com/pima/meetings/2026/4/1799_A_Board_of_Supervisors_26-04-07_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-04-07, minutes: Board of Supervisors minutes 2026-04-07, https://legistar.granicus.com/pima/meetings/2026/4/1799_M_Board_of_Supervisors_26-04-07_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-03-24, packet: DSD_P25RZ00002, https://webapi.legistar.com/v1/pima/Matters/21062/Attachments/42614/File
+  - Agenda item: Hearing - Rezoning P25RZ00002, WILMOT 8890, L.L.C. - S. WILMOT ROAD REZONING Wilmot 8890, L.L.C., represented by Solace Energy Center, L.L.C., request a rezoning of approximately 18.02 acres (Parcel C
+  - Also mentions: rezon
+  - "The proposed rezoning plans for a Battery Energy Storage System (BESS) containing 275 metal container enclosures, approximately 160 square feet each with maximum heights of 15 feet, a 138kV substation and two, 320-square-foot- maintenance-buildings with maximum heights of 12 feet avoiding the Xerori"
+  - "Solace Energy Center, LLC Emma Riley 3210 21 st Street San Francisco, CA 94110 DISTRICT: 2 STAFF CONTACT:"
+  - "WILMOT ROAD REZONING Wilmot 8890 LLC, represented by Solace Energy Center, LLC , request a rezoning of approximately 18.02 acres (parcel code 140-45-0340) from the SH (TOR-RA) (Suburban Homestead-Transfer of Development Rights - Urban Receiving Area) zone to the Cl-2 (TOR-RA) (General Industrial - T"
+  - "A commissioner discussed his support for the Battery Energy Storage System (BESS) and the need for clean energy systems because this is something that will protect our ecosystems and reduce greenhouse gas emissions and furthered support, not for data centers, but renewable green energy systems."
+  - "Battery storage systems allow for those renewable resources that are already on the grid to extend their life and the life of existing infrastructure, including the point of interconnection to the 138 kV substation to the north that the BESS would connect to."
+- Pima County Board of Supervisors, 2026-03-24, packet: DSD_P25RZ00002_Slides_3-20-26, https://webapi.legistar.com/v1/pima/Matters/21062/Attachments/42726/File
+  - Agenda item: Hearing - Rezoning P25RZ00002, WILMOT 8890, L.L.C. - S. WILMOT ROAD REZONING Wilmot 8890, L.L.C., represented by Solace Energy Center, L.L.C., request a rezoning of approximately 18.02 acres (Parcel C
+  - Also mentions: rezon
+  - "WHAT DO BATTERY ENERGY STORAGE SYSTEMS (BESS) DO? • BESS store energy from the public power grid when the energy supply is greater than the energy demand and release that energy during high demand periods • BESS are reservoirs of energy; balancing supply and demand."
+  - "Approval for Rezoning • The property's Industrial (I) comprehensive plan land use designation and the renewable energy goals and policies of Pima Prosper's • The County's comprehensive land use plan through the expansion of a battery energy storage system to meet some of the demand for clean energy,"
+  - "Boad of Supervisor • Plan to interconnect over 3,970 MW of new energy resources over t he next 15 years include 1,330 MW of new energy storage Approval for Rezone • 15% renewab le energy production by 2025 • Increase in the share of renewable energy in the State's power mix by 2024 Copyright Mission"
+  - "I Confidential & Proprietary Tota l tax payment for Solace Energy Center is $3,801,219 over 25 years Library District 4½ Pima County Flood 3% Central Arizona WJtcr 1% Economic Benefits:"
+  - "I Co nfi dential & Prop ri eta ry Total tax payment for Solace Energy Center is $3,801,219 over 25 years Entity Percentage Tax Revenues Total Tax Revenues ($) Sunnyside Unified School District 50.14% $1 ,905 ,931.21 Pima County 31.03% $1 ,179,518.26 Economic Benefits:"
+- Pima County Board of Supervisors, 2026-03-03, agenda: Board of Supervisors agenda 2026-03-03, https://legistar.granicus.com/pima/meetings/2026/3/1797_A_Board_of_Supervisors_26-03-03_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-03-03, minutes: Board of Supervisors minutes 2026-03-03, https://legistar.granicus.com/pima/meetings/2026/3/1797_M_Board_of_Supervisors_26-03-03_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-01-06, agenda: Board of Supervisors agenda 2026-01-06, https://legistar.granicus.com/pima/meetings/2026/1/1793_A_Board_of_Supervisors_26-01-06_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2026-01-06, minutes: Board of Supervisors minutes 2026-01-06, https://legistar.granicus.com/pima/meetings/2026/1/1793_M_Board_of_Supervisors_26-01-06_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-12-16, packet: CA_BindingMOAHumphreysPeakProperties, https://webapi.legistar.com/v1/pima/Matters/20735/Attachments/41942/File
+  - Agenda item: Binding Memorandum of Agreement Houghton Data Center Project Discussion/Direction/Action: Consideration of Binding Memorandum of Agreement with Humphrey’s Peak Properties, L.L.C., a single purpose ent
+  - "Consideration of Binding Memorandum of Agreement with Humphrey’s Peak Properties, LLC, a Single Purpose Entity of Beale Infrastructure, Outlining Community Benefit Commitments by Beale Infrastructure in Connection with Development of the Data Center Project Known as Project Blue."
+  - "They further state that this commitment will be achieved through an energy supply agreement with Tucson Electric Power (TEP) and that Beale will seek to accelerate development of new renewable resources for TEP’s grid that produce enough energy to provide 100 percent of the data center’s energy cons"
+  - "Carmine DeBonis, Jr., Deputy County Administrator Steve Holmes, Deputy County Administrator Heath Vescovi-Chiordi, Director, Economic Development Department Sam Brown, Chief Civil Deputy County Attorney, Pima County Attorney’s Office November 6, 2025 Dear County Administrator Lesher, Today, Beale In"
+  - "Beale is committing to match 100% of energy use at its Pima County data center with renewable energy and to invest $15 million in Pima County to support local education, workforce development, and long-term community growth."
+  - "Beale’s commitment to pursue 100% renewable energy for its Pima County data center is a significant additional investment and reflects the company’s dedication to sustainable infrastructure development."
+- Pima County Board of Supervisors, 2025-12-16, packet: CT2500000087, https://webapi.legistar.com/v1/pima/Matters/20735/Attachments/41943/File
+  - Agenda item: Binding Memorandum of Agreement Houghton Data Center Project Discussion/Direction/Action: Consideration of Binding Memorandum of Agreement with Humphrey’s Peak Properties, L.L.C., a single purpose ent
+  - "Houghton Data Center Project Purpose:"
+  - "Binding Memorandum of Agreement with Humphrey's Peak Properties, LLC, A single Purpose of Entity of Beale Infrastructure, Outlining Community Benefit Commitments by Beale Infrastructure, in Connection with Development of the Data Center Project known as Project Blue Procurement Method:"
+- Pima County Board of Supervisors, 2025-12-16, packet: CA_CAMemo_BindingMOAHumphreysPeakProperties, https://webapi.legistar.com/v1/pima/Matters/20735/Attachments/41944/File
+  - Agenda item: Binding Memorandum of Agreement Houghton Data Center Project Discussion/Direction/Action: Consideration of Binding Memorandum of Agreement with Humphrey’s Peak Properties, L.L.C., a single purpose ent
+  - Also mentions: annex
+  - "Consideration of Binding Memorandum of Agreement with Humphrey’s Peak Properties, LLC, Outlining Community Benefit Commitments by Beale Infrastructure in Connection with Project Blue On June 16, 2025, the Board of Supervisors approved a Specific Plan and a land acquisition agreement for a data cente"
+  - "They further state that this commitment will be achieved through an energy supply agreement with Tucson Electric Power (TEP) and that Beale will seek to accelerate development of new renewable resources for TEP’s grid that produce enough energy to provide 100 percent of the data center’s energy cons"
+  - "Carmine DeBonis, Jr., Deputy County Administrator Steve Holmes, Deputy County Administrator Heath Vescovi-Chiordi, Director, Economic Development Department Sam Brown, Chief Civil Deputy County Attorney, Pima County Attorney’s Office November 6, 2025 Dear County Administrator Lesher, Today, Beale In"
+  - "Beale is committing to match 100% of energy use at its Pima County data center with renewable energy and to invest $15 million in Pima County to support local education, workforce development, and long-term community growth."
+  - "Beale’s commitment to pursue 100% renewable energy for its Pima County data center is a significant additional investment and reflects the company’s dedication to sustainable infrastructure development."
+- Pima County Board of Supervisors, 2025-12-16, packet: CA_BindingMOAHumphreysPeakProperties_CommLtr_12-16-25_Redacted, https://webapi.legistar.com/v1/pima/Matters/20735/Attachments/41982/File
+  - Agenda item: Binding Memorandum of Agreement Houghton Data Center Project Discussion/Direction/Action: Consideration of Binding Memorandum of Agreement with Humphrey’s Peak Properties, L.L.C., a single purpose ent
+  - "Since I can't make a Tuesday meeting because I have a job and kids and responsibilities see below for my direct message to those voting yes on Project Blue specifically Heinz and Scott who traveled with the Southern AZ chamber of commerce for Al investment and development of data center just a few w"
+  - "For refusal to listen to constituents on the data centers in favor of temporary jobs and Chamber of Commerce paid trips, Christy/Heinz/Scott alone should be responsible for the below financial penalties: 1.) A fund of $50million for loss of property values for surrounding communities. 2.) A $500mill"
+  - "The diesel generators Beale is planning to run - throughout the life of the data center- will cause an increase ground ozone pollution that will, by the very nature of ozone pollution, burn developing lungs in our children and cause 1 permanent damage unable to be filtered out."
+- Pima County Board of Supervisors, 2025-12-02, agenda: Board of Supervisors agenda 2025-12-02, https://legistar.granicus.com/pima/meetings/2025/12/1765_A_Board_of_Supervisors_25-12-02_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-12-02, minutes: Board of Supervisors minutes 2025-12-02, https://legistar.granicus.com/pima/meetings/2025/12/1765_M_Board_of_Supervisors_25-12-02_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Responding to the Board of Health's unanimous vote to "advise the Board of Supervisors to utilize the due diligence policy for heavy water and power users for data centers prior to any final closing decision on the Project Blue contract." (District 3) Motion by Supervisor Allen, seconded by Supervis"
+- Pima County Board of Supervisors, 2025-12-02, packet: BOS_BOHRecommendation_Dist3Submittal, https://webapi.legistar.com/v1/pima/Matters/20673/Attachments/41811/File
+  - Agenda item: Board of Health Recommendation Regarding Project Blue Discussion/Direction/Action: Responding to the Board of Health's unanimous vote to "advise the Board of Supervisors to utilize the due diligence p
+  - "Responding to the Board of Health's unanimous vote to "advise the Board of Supervisors to utilize the due diligence ordinance for heavy water and power users for data centers prior to any final closing decision on the Project Blue contract." Thank you."
+  - ""That the Board of Health advise the Board of Supervisors to utilize !he due diligence ordinance for heavy water and power users to data centers prior to any final closing decision on the Project Blue contract." I am writing to confirm this motion."
+- Pima County Board of Supervisors, 2025-12-02, packet: BOS_BOHRecommendation_CommLtr_12-1-25_Redacted, https://webapi.legistar.com/v1/pima/Matters/20673/Attachments/41845/File
+  - Agenda item: Board of Health Recommendation Regarding Project Blue Discussion/Direction/Action: Responding to the Board of Health's unanimous vote to "advise the Board of Supervisors to utilize the due diligence p
+  - "We are not asking you to judge all data center projects in this decision."
+- Pima County Board of Supervisors, 2025-11-18, agenda: Board of Supervisors agenda 2025-11-18, https://legistar.granicus.com/pima/meetings/2025/11/1764_A_Board_of_Supervisors_25-11-18_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-11-18, minutes: Board of Supervisors minutes 2025-11-18, https://legistar.granicus.com/pima/meetings/2025/11/1764_M_Board_of_Supervisors_25-11-18_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-11-04, agenda: Board of Supervisors agenda 2025-11-04, https://legistar.granicus.com/pima/meetings/2025/11/1763_A_Board_of_Supervisors_25-11-04_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-11-04, minutes: Board of Supervisors minutes 2025-11-04, https://legistar.granicus.com/pima/meetings/2025/11/1763_M_Board_of_Supervisors_25-11-04_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Directing the County Administrator to send a letter to Governor Katie Hobbs, Arizona Senate President Warren Peterson, Arizona House Speaker Steve Montenegro, and the legislative delegation of Pima County urging them to support legislative action to address short-term rentals."
+- Pima County Board of Supervisors, 2025-11-04, packet: BOS_SupportLegislativeActiononShortTermRentals_Dist3Submittal, https://webapi.legistar.com/v1/pima/Matters/20552/Attachments/41490/File
+  - Agenda item: Legislative Action to Address Short-Term Rentals Discussion/Direction/Action: Directing the County Administrator to send a letter to Governor Katie Hobbs, Arizona Senate President Warren Peterson, Ari
+  - "Directing the County Administrator to send a letter to Governor Katie Hobbs, Arizona Senate President Warren Peterson, Arizona House Speaker Steve Montenegro, and the legislative delegation of Pima County urging them to support legislative action to address short-term rentals."
+- Pima County Board of Supervisors, 2025-10-21, agenda: Board of Supervisors agenda 2025-10-21, https://legistar.granicus.com/pima/meetings/2025/10/1762_A_Board_of_Supervisors_25-10-21_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-10-21, minutes: Board of Supervisors minutes 2025-10-21, https://legistar.granicus.com/pima/meetings/2025/10/1762_M_Board_of_Supervisors_25-10-21_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Historically speaking, supporting refugee resettlement in the United States has always been a bipartisan issue."
+- Pima County Board of Supervisors, 2025-10-21, packet: BOS_EffectsofHR1onRefugeeCommunities_Dist2Submittal, https://webapi.legistar.com/v1/pima/Matters/20524/Attachments/41432/File
+  - Agenda item: The Effects of H.R.1 (“One Big Beautiful Bill Act”) on Refugee Communities in Pima County Discussion/Direction/Action: Inviting Aaron Rippenkroeger, Melanie Reyes, and Meheria Habibi, International Re
+  - "Historically speaking, supporting refugee resettlement in the United States has always been a bipartisan issue."
+- Pima County Board of Supervisors, 2025-08-18, packet: PO2500021032, https://webapi.legistar.com/v1/pima/Matters/20231/Attachments/40789/File
+  - Agenda item: Lloyd Construction Company, Inc., Amendment No. 4, to provide for design-build services for San Xavier Sheriff Substation (XSXDSS), extend contract term to 12/31/26 and amend contractual language, no 
+  - "Design-Build Services for San Xavier Sheriff Substation (XSXDSS) *Purpose:"
+  - "This new Sheriff Substation facility will be specifically built for the needs of the Sheriff’s Department and is located in the southwest area that is currently underserved. *Public Benefit:"
+  - "San Xavier Sheriff Substation (XSXDSS) CONTRACTOR:"
+  - "On November 1, 2022, County and Contractor entered into the above referenced agreement to provide Design-Build Services for the San Xavier Sheriff Substation (XSXDSS). 1.2."
+- Pima County Board of Supervisors, 2025-08-18, packet: BOS_ZoningforDataCenters_CommentLetter_8-18-25, https://webapi.legistar.com/v1/pima/Matters/20113/Attachments/40918/File
+  - Agenda item: Zoning for Data Centers Discussion/Direction/Action: Directing Development Services Department staff to initiate a zoning code text amendment requiring additional review and public processes on CI-2 z
+  - "I Verify the sender's identity before performing any action, such as clicking on a link or opening an attachment. #3 data centers How is noise pollution being addressed in data centers' impact on human neighbors and desert wildlife?"
+- Pima County Board of Supervisors, 2025-08-05, agenda: Board of Supervisors agenda 2025-08-05, https://legistar.granicus.com/pima/meetings/2025/8/1757_A_Board_of_Supervisors_25-08-05_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-08-05, minutes: Board of Supervisors minutes 2025-08-05, https://legistar.granicus.com/pima/meetings/2025/8/1757_M_Board_of_Supervisors_25-08-05_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Amending the 2026 Legislative Agenda to include a provision instructing Pima County's lobbyist to advocate for the elimination of state and local sales tax exemptions on equipment purchases by computer data centers."
+  - "City of Tucson, to provide an intergovernmental agreement for data center racks, total contract amount $180,000.00/5 year term revenue ($36,000.00 annually) (CT2500000043) Motion by Chair Scott, seconded by Supervisor Cano, approved 4-0, Supervisor Heinz not present."
+- Pima County Board of Supervisors, 2025-08-05, packet: BOS_Amend2026LegislativeAgenda_Dist3Submittal, https://webapi.legistar.com/v1/pima/Matters/20197/Attachments/40752/File
+  - Agenda item: Amendment to the 2026 Legislative Agenda Discussion/Direction/Action: Amending the 2026 Legislative Agenda to include a provision in structing Pima County's lobbyist to advocate for the elimination of
+  - "Amending the 2026 Legis lative Agenda to include a provision in structing Pima County's lobbyist to advocate for the elimination of state and local sa les tax exemptions on equ ipm ent purchases by computer data centers (CDCs)."
+- Pima County Board of Supervisors, 2025-08-05, packet: CT2500000043, https://webapi.legistar.com/v1/pima/Matters/20182/Attachments/40680/File
+  - Agenda item: City of Tucson, to provide an intergovernmental agreement for data center racks, total contract amount $180,000.00/5 year term revenue ($36,000.00 annually) (CT2500000043) File ID 19087
+  - "Inte rgovernmental Agree ment betw ee n Pima County and City of Tucson for Data Center Rac ks *Purpose:"
+  - "This Intergovernmental Agreement will allow the City of Tucson to utilize three data center racks at the Pima County Emergency Operations Center (PECOC), establishing a backup data center for the City of Tucson. *Procurement Method:"
+  - "The City of Tucson will have the use of three data center racks at PECOC for which they will be billed monthly, generating an annual revenue of $36,000 for Pima County. *Public Benefit:"
+  - "In addition to the revenue generated, this agreement ensures that the City of Tucson has a backup data center capable of meeting the City's needs in the event of an incident or outage at the City's primary center. *Metrics Available to Measure Performance:"
+  - ""J ~ 1~2-tJ':iT County Administrator Signature: - - - - - - - - ---=:=,-- - - - - - - - - - - - Date: _ - J_l _ ,__ _7_}_~--~---- Intergovernmental Agreement between Pima County and City of Tucson for Data Center Racks This Intergovernmental Agreement (IGA) is entered into by Pima County, a body pol"
+- Pima County Board of Supervisors, 2025-07-01, packet: CTN-IT-20-89, https://webapi.legistar.com/v1/pima/Matters/20044/Attachments/40472/File
+  - Agenda item: Drexel Heights Fire District on behalf of Valley Emergency Communication Center, Amendment No. 5, to provide for data center racks and GIS services, extend contract term to 6/30/26, amend contractual 
+  - "Interg ov ernme ntal Agr ee ment betw ee n Pima County and Drexel Heights Fire District on behalf of Vall ey Emerge ncy Communication Center For Data Center Racks and GIS Services *Purpose:"
+  - "County and District desire to have County provide data center rack(s) for staff located at PECOC."
+  - "County is providing one PECOC data center rack ("Rack 8.12"), numbered as such by County's IT Department, at the PECOC data center toDistrictforVECC's use."
+- Pima County Board of Supervisors, 2025-05-06, packet: PO2500010930, https://webapi.legistar.com/v1/pima/Matters/19800/Attachments/39813/File
+  - Agenda item: MW Morrissey Construction, L.L.C., to provide for Fort Lowell Donaldson House and Commissary rehabilitation of historic structures, Conservation Lands and Resources Capital Project Fund, contract amou
+  - "MW Morrissey Construction, LLC *Project Title/Description:"
+  - "Award Awardee Base Bid Add Alt 1 Add Alt 2 Add Alt 3 Add Alt 4 Total Bid Amount* MW Morrissey $3,440,582.00 $124,450.00 $17,940.00 $37,682.00 $29,177.00 $3,649,831.00 $3,582,972.00 Construction, LLC Other Respondents Durazo Construction $3,521,000.00 $133,472.00 $122,593.00 $37,891.00 $31,719.00 $3,"
+  - "MW Morrissey Construction, LLC 3497 N."
+  - "This Contract is entered into between Pima County, a body politic and corporate of the State of Arizona, hereafter called County, and MW Morrissey Construction, LLC, hereinafter called Contractor, and collectively referred to as the Parties. 1.2."
+  - "Rod Lane, Director Kevin Morrissey Pima County Project Design & Construction Department MW Morrissey Construction, LLC 150 W."
+- Pima County Board of Supervisors, 2025-05-06, packet: PO2500010930_CommentLetter_5-5-25_Redacted, https://webapi.legistar.com/v1/pima/Matters/19800/Attachments/39908/File
+  - Agenda item: MW Morrissey Construction, L.L.C., to provide for Fort Lowell Donaldson House and Commissary rehabilitation of historic structures, Conservation Lands and Resources Capital Project Fund, contract amou
+  - "Procurement - MW Morrissey Construction, L.L.C., to provide for Fort Lowell Donaldson House and Commissary rehabilitation of historic structures, Conservation Lands and Resources Capital Project Fund, contract amount $3,582,972.00 (PO2500010930)."
+- Pima County Board of Supervisors, 2025-04-15, agenda: Board of Supervisors agenda 2025-04-15, https://legistar.granicus.com/pima/meetings/2025/4/1750_A_Board_of_Supervisors_25-04-15_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-04-15, minutes: Board of Supervisors minutes 2025-04-15, https://legistar.granicus.com/pima/meetings/2025/4/1750_M_Board_of_Supervisors_25-04-15_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-03-04, agenda: Board of Supervisors agenda 2025-03-04, https://legistar.granicus.com/pima/meetings/2025/3/1747_A_Board_of_Supervisors_25-03-04_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-03-04, minutes: Board of Supervisors minutes 2025-03-04, https://legistar.granicus.com/pima/meetings/2025/3/1747_M_Board_of_Supervisors_25-03-04_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-02-04, agenda: Board of Supervisors agenda 2025-02-04, https://legistar.granicus.com/pima/meetings/2025/2/1745_A_Board_of_Supervisors_25-02-04_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2025-02-04, minutes: Board of Supervisors minutes 2025-02-04, https://legistar.granicus.com/pima/meetings/2025/2/1745_M_Board_of_Supervisors_25-02-04_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-12-17, agenda: Board of Supervisors agenda 2024-12-17, https://legistar.granicus.com/pima/meetings/2024/12/1713_A_Board_of_Supervisors_24-12-17_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-12-17, minutes: Board of Supervisors minutes 2024-12-17, https://legistar.granicus.com/pima/meetings/2024/12/1713_M_Board_of_Supervisors_24-12-17_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-12-03, agenda: Board of Supervisors agenda 2024-12-03, https://legistar.granicus.com/pima/meetings/2024/12/1712_A_Board_of_Supervisors_24-12-03_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-12-03, minutes: Board of Supervisors minutes 2024-12-03, https://legistar.granicus.com/pima/meetings/2024/12/1712_M_Board_of_Supervisors_24-12-03_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-11-12, agenda: Board of Supervisors agenda 2024-11-12, https://legistar.granicus.com/pima/meetings/2024/11/1710_A_Board_of_Supervisors_24-11-12_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-11-12, minutes: Board of Supervisors minutes 2024-11-12, https://legistar.granicus.com/pima/meetings/2024/11/1710_M_Board_of_Supervisors_24-11-12_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Motion to censure Sheriff Nanos additionally for violations of federal and/or state laws regarding free speech and election interference, for his actions taken during this election to put his chief political rival on paid administrative leave during an active general election for dubious and shiftin"
+- Pima County Board of Supervisors, 2024-11-12, packet: BOS_MotiontoCensureSheriffNanos,RequestInvestigation_Dist2Submittal, https://webapi.legistar.com/v1/pima/Matters/19116/Attachments/38340/File
+  - Agenda item: Motion to Censure Sheriff Nanos and Request Investigation Discussion/Direction/Action: Motion to censure Sheriff Chris Nanos for violations of the First Amendment Free Speech rights of Lieutenant Heat
+  - "Motion to censure Sheriff Nanos additionally for violations of federal and/or state laws regarding free speech and election interference, for his actions taken during this election to put his chief political rival on paid administrative leave during an active general election for dubious and shiftin"
+- Pima County Board of Supervisors, 2024-10-15, agenda: Board of Supervisors agenda 2024-10-15, https://legistar.granicus.com/pima/meetings/2024/10/1709_A_Board_of_Supervisors_24-10-15_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-10-15, minutes: Board of Supervisors minutes 2024-10-15, https://legistar.granicus.com/pima/meetings/2024/10/1709_M_Board_of_Supervisors_24-10-15_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-10-15, packet: HR_ClassificationCompensation2, https://webapi.legistar.com/v1/pima/Matters/19054/Attachments/38261/File
+  - Agenda item: Classification/Compensation The Human Resources Department requests approval to create the following new classifications, associated costs will be borne by the user department from within its current 
+  - "Data Center Engineer | 2."
+  - "Data Center Engineer II 3."
+  - "Data Center Engineer III | 4."
+  - "Data Center Engineer |, Pay Grade: 16, Salary Range: $73,189 - $102,465, EEO Code: 2 (Professionals), FLSA Code:"
+  - "Data Center Engineer 11, Pay Grade: 17, Salary Range: $80,508 - $112,711, EEO Code: 2 (Professionals), FLSA Code:"
+- Pima County Board of Supervisors, 2024-10-01, agenda: Board of Supervisors agenda 2024-10-01, https://legistar.granicus.com/pima/meetings/2024/10/1708_A_Board_of_Supervisors_24-10-01_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-10-01, minutes: Board of Supervisors minutes 2024-10-01, https://legistar.granicus.com/pima/meetings/2024/10/1708_M_Board_of_Supervisors_24-10-01_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-09-17, agenda: Board of Supervisors agenda 2024-09-17, https://legistar.granicus.com/pima/meetings/2024/9/1707_A_Board_of_Supervisors_24-09-17_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-09-17, minutes: Board of Supervisors minutes 2024-09-17, https://legistar.granicus.com/pima/meetings/2024/9/1707_M_Board_of_Supervisors_24-09-17_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-09-03, agenda: Board of Supervisors agenda 2024-09-03, https://legistar.granicus.com/pima/meetings/2024/9/1706_A_Board_of_Supervisors_24-09-03_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-09-03, minutes: Board of Supervisors minutes 2024-09-03, https://legistar.granicus.com/pima/meetings/2024/9/1706_M_Board_of_Supervisors_24-09-03_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-07-16, agenda: Board of Supervisors agenda 2024-07-16, https://legistar.granicus.com/pima/meetings/2024/7/1703_A_Board_of_Supervisors_24-07-16_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-07-16, minutes: Board of Supervisors minutes 2024-07-16, https://legistar.granicus.com/pima/meetings/2024/7/1703_M_Board_of_Supervisors_24-07-16_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-07-02, agenda: Board of Supervisors agenda 2024-07-02, https://legistar.granicus.com/pima/meetings/2024/7/1702_A_Board_of_Supervisors_24-07-02_Online_Agenda.pdf
+  - Also mentions: conditional use
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-07-02, minutes: Board of Supervisors minutes 2024-07-02, https://legistar.granicus.com/pima/meetings/2024/7/1702_M_Board_of_Supervisors_24-07-02_Meeting_Summary.pdf
+  - Also mentions: conditional use
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "WILMOT ROAD Andrada Investments, L.L.C., et. al., represented by Wilmot Energy Center II, request a Type II Conditional Use Permit for a utility-scale renewable energy facility in accordance with Section 18.07.030.Q of the Pima County Zoning Code, in the Conditional RH (Rural Homestead), TR (Transit"
+- Pima County Board of Supervisors, 2024-07-02, packet: DSD_P23CU00012_CommentLetter_7-2-24, https://webapi.legistar.com/v1/pima/Matters/18695/Attachments/37395/File
+  - Agenda item: (Clerk’s Note: The applicant requests this item be heard prior to consideration of Agenda Item Nos. 50 and 51.) Hearing - Conditional Use Permit P23CU00012, ANDRADA INVESTMENTS, L.L.C., ET AL. - S. WI
+  - "The Wilmot Energy Center II project is more than solar panels —- it represents a significant capital investment in Arizona."
+- Pima County Board of Supervisors, 2024-06-18, agenda: Board of Supervisors agenda 2024-06-18, https://legistar.granicus.com/pima/meetings/2024/6/1701_A_Board_of_Supervisors_24-06-18_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-06-18, minutes: Board of Supervisors minutes 2024-06-18, https://legistar.granicus.com/pima/meetings/2024/6/1701_M_Board_of_Supervisors_24-06-18_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Drexel Heights Fire District on behalf of Valley Emergency Communication Center, Amendment No. 4, to provide for data center racks and GIS services, extend contract term to 6/30/25, amend contractual language and scope of services, contract amount $18,000.00 revenue (CTN-IT-20-89) Motion by Chair Gr"
+- Pima County Board of Supervisors, 2024-06-18, packet: CTN-IT-20-89, https://webapi.legistar.com/v1/pima/Matters/18615/Attachments/37072/File
+  - Agenda item: Drexel Heights Fire District on behalf of Valley Emergency Communication Center, Amendment No. 4, to provide for data center racks and GIS services, extend contract term to 6/30/25, amend contractual 
+  - "Intergovernmental Agreement between Pima County and Drexel Heights Fire District on behalf of Valley Emergency Communication Center For Data Center Racks and GIS Services *Purpose:"
+  - "County and District desire to have County provide data center rack(s) for staff located at PECOC."
+  - "County is providing one PECOC data center rack (“Rack 8.12”), numbered as such by County’s IT Department, at the PECOC data center to District for VECC’s use."
+- Pima County Board of Supervisors, 2024-05-07, agenda: Board of Supervisors agenda 2024-05-07, https://legistar.granicus.com/pima/meetings/2024/5/1698_A_Board_of_Supervisors_24-05-07_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-05-07, minutes: Board of Supervisors minutes 2024-05-07, https://legistar.granicus.com/pima/meetings/2024/5/1698_M_Board_of_Supervisors_24-05-07_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+  - "Klingler, d.b.a First Plaza, L.L.C., Amendment No. 3, to provide for a lease agreement for the Pima County Sheriff’s Catalina Substation located at 15631 N."
+- Pima County Board of Supervisors, 2024-05-07, packet: CT-SD-15-472, https://webapi.legistar.com/v1/pima/Matters/18362/Attachments/36485/File
+  - Agenda item: Larry E. and Claire B. Klingler, d.b.a First Plaza, L.L.C., Amendment No. 3, to provide for a lease agreement for the Pima County Sheriff’s Catalina Substation located at 15631 N. Oracle Road, Suite N
+  - "Amendment 3 to extend Lease Term for 3 years for Pima County Sheriff's Catalina substation. *Purpose:"
+  - "Extend the current Lease Term of 3 additional years for Pima County Sheriff's substation located at 15631 N."
+  - "Amendment 3 to extend Lease Term for 3 years for Pima County Sheriff's Catalina substation."
+- Pima County Board of Supervisors, 2024-04-02, agenda: Board of Supervisors agenda 2024-04-02, https://legistar.granicus.com/pima/meetings/2024/4/1696_A_Board_of_Supervisors_24-04-02_Online_Agenda.pdf
+  - "Cox 96 Webcast: www.pima.gov PUBLIC PARTICIPATION SPEAKERS ARE LIMITED UP TO 3 MINUTES To address the Board of Supervisors, please complete a Speaker’s Card."
+  - "Speaker Card(s) are required for Call to the Public and Public Hearing Items."
+  - "Once completed submit your Speaker Card(s) to Clerk staff."
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+- Pima County Board of Supervisors, 2024-04-02, minutes: Board of Supervisors minutes 2024-04-02, https://legistar.granicus.com/pima/meetings/2024/4/1696_M_Board_of_Supervisors_24-04-02_Meeting_Summary.pdf
+  - "Speakers shall have up to three minutes to speak."
+  - "However, for any meeting where 20 or more individuals have submitted speaker cards, each speaker's time shall be limited to two minutes."
+
+## Bodies a script did not read (a person opens them)
+
+- Casa Grande City Council and Planning and Zoning Commission (Pinal): the AgendaCenter at www.casagrandeaz.gov answers but lists no files for any date range (a search from 2024 returned zero rows); the council packets sit on a separate meeting portal that was not found from the city site. Who to ask: Casa Grande City Clerk, www.casagrandeaz.gov, listed on the city's contact page.
+- Eloy City Council and Planning Commission (Pinal): the AgendaCenter at www.eloyaz.gov answers but lists no files for any date range; the city's agendas page links a Granicus site that was not read. Who to ask: Eloy City Clerk, www.eloyaz.gov.
+- Coolidge City Council and Planning Commission (Pinal): agendas sit on an IQM2 portal (coolidgecityaz.iqm2.com) that serves a page of links to a browser but no file listing to a plain request; Coolidge has the Coolidge Generating Station and the cancelled Coolidge units. Who to ask: Coolidge City Clerk, www.coolidgeaz.com.
+- Town of Florence Council and Planning and Zoning Commission (Pinal): the town site posts agendas as event pages and uploaded PDFs with no list that a script can walk by date; the AgendaCenter address answers 404. Who to ask: Florence Town Clerk, www.florenceaz.gov.
+- City of Buckeye City Council and Planning and Zoning Commission (Maricopa): agendas and minutes sit behind the Granicus site builder at /government/city-clerk/meeting-agendas-minutes; the page loads but its meeting table is filled by script and returned no file links. Who to ask: Buckeye City Clerk, www.buckeyeaz.gov.
+- Town of Queen Creek Council and Planning Commission (Maricopa): the meetings page loads through a Granicus site builder and returned no file links to a script. Who to ask: Queen Creek Town Clerk, www.queencreekaz.gov.
+- Mohave County Board of Supervisors (Mohave): the county posts agendas on an OpenGov transparency portal (mohavecountyaz.opengov.com/transparency) and the AgendaCenter address answers 404; the portal gave no file list to a script. Who to ask: Mohave County Clerk of the Board, www.mohave.gov.
+- Yuma County Board of Supervisors (Yuma): agendas are posted as a list of uploaded files under /i-want-to/meetings-minutes/board-meeting-agendas with no dated index that this run walked. Who to ask: Yuma County Clerk of the Board, www.yumacountyaz.gov.
+- La Paz County Board of Supervisors (La Paz): the county site did not connect from this machine on 2026-12-01; Eagle Eye Energy Center (La Paz County) is a lead, so the siting record at the Corporation Commission is the main source. Who to ask: La Paz County Clerk of the Board, listed in the Arizona Association of Counties directory.

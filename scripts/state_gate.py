@@ -1019,7 +1019,8 @@ def gate_location(lanes, index, batch):
     for lane, rid, rec in iter_records(lanes, ("updates",)):
         fields = rec.get("fields") or {}
         have = [f for f in LOCATION_FIELDS if f in fields]
-        if not have or rec.get("verdict") == "match" or rec.get("reverified"):
+        if not have or rec.get("verdict") == "match" or rec.get("reverified") \
+                or rec.get("location_point_kept"):
             continue
         pid = rec.get("gem_plant_id")
         if len(have) < 3 and not rec.get("location_method"):

@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "plant_id": "L100001081912",
+  "plant_name": "APS 2023 IRP power station 6",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:34:43-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001092233",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "November 2023: APS filed its 2023 Integrated Resource Plan, whose preferred portfolio adds a 206 MW gas combustion turbine placeholder in 2036. This is the date the unit entered the tracker as announced.\n\nhttps://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+     "refs": [
+      "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "irp": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2023,
+       "period": "November",
+       "sources": [
+        "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf"
+       ],
+       "note": "APS filed its 2023 integrated resource plan on November 1, 2023, with this gas placeholder in the preferred portfolio."
+      }
+     ],
+     "note": "Open the plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf. The cover letter on the first pages is dated 'November 1, 2023'. On PDF page 258, in 'ATTACHMENT F.1(A)(9): PREFERRED (SELECTED) L&R AND ENERGY MIX' (printed page 247), row 32 'Combustion Turbines' under Future Resources rises from 1,302 megawatts in 2035 to 1,508 megawatts in 2036. That step of 206 MW matches the unit. The plan gives a total year of 2036 for it. The plan does not name a site or turbine maker."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "City",
+    "Backup Power",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Latest Activity (project moving)"
+   ],
+   "notes": "The 2023 plan still shows this unit as a 206 MW gas combustion turbine placeholder starting 2036, so status, capacity, fuel, technology and start year agree with GEM. The newest APS plan no longer lists a block of this size. See the question raised."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001092233",
+   "concern_type": "Capacity (MW)",
+   "question": "Should the 206 MW placeholder stay now that APS filed its 2026 plan?",
+   "finding": "The 2023 APS plan lists a 206 MW combustion turbine step in 2036. The 2026 APS plan filed on October 30, 2026 lists different gas blocks, such as 355 MW 'Future CT' units in 2031, 2033, 2036 and 2038, and combined cycle units in 2032 and 2033. None is 206 MW.",
+   "recommendation": "Keep the unit for now with its 2023 plan source, or ask the project manager whether to restate the placeholder as the 2026 plan's gas blocks. Do not delete it.",
+   "note": "Open the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. Use the generator table near the end, where rows read 'Future CT 1' to 'Future CT 8' and 'Future CC 1' and 'Future CC 2', each with an in-service year. Also see the preferred portfolio table on PDF page 298, row 'Combustion Turbines' under Future Resources, which reads 1,309 MW in 2031 and 2,625 MW in 2036. The 2023 plan is at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf, PDF page 258. I did not find the results of the APS all-source request for proposals in the time available, so no site or developer is known for this unit.",
+   "refs": [
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+   ],
+   "irp": true
+  },
+  {
+   "gem_unit_id": "G100001092233",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for this placeholder unit?",
+   "finding": "I searched the 2023 APS plan for the word backup and found only references to customer backup generators and microgrids. Nothing says whether this gas turbine placeholder is backup power.",
+   "recommendation": "Leave Backup Power as no. A planned peaking turbine for the grid is not a backup unit, and no source gives a different value.",
+   "note": "Searched the 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf and the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0 for 'backup'. Neither ties it to this unit.",
+   "refs": [
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001092233",
+   "concern_type": "location",
+   "question": "Where is this APS placeholder unit located?",
+   "finding": "Neither APS plan names a site for a 206 MW block, so I could not place it. The point GEM holds (34.18412, -114.21935) is a stand-in.",
+   "recommendation": "Leave the point approximate and City blank until APS names a site, for example through its all-source request for proposals.",
+   "note": "Searched the 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf and the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. No address, parcel or city appears for this block.",
+   "refs": [
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+   "used_for": [
+    "Status Detail",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Read the preferred portfolio table on PDF page 258."
+  },
+  {
+   "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "The 2026 plan; read the preferred portfolio table and generator list."
+  }
+ ]
+}

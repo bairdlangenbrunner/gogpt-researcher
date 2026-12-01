@@ -66,7 +66,7 @@ qa record (four parts): `{"gem_plant_id", "plant_name", "concern_type", "questio
 {"meta": {"task": "<name>", "model": "<your model>", "generated": "<ISO time>", "done": true, "urls_attempted": 0, "urls_verified": 0, "searched": ["one plain sentence per thing read"]},
  "newplants": [], "newunits": [], "monitor": [], "qa": [],
  "coverage": {"sources": {"<id>": {"status": "searched", "how": "...", "found": "...", "read": ["addresses or harvest files opened"], "date": "2026-12-01"}},
-              "queues": {"<key>": {"decision": "add|already_in_gem|withdrawn|uprate|below_threshold|not_gas", "record_id": "", "plant_id": "", "evidence": "..."}},
+              "queues": {"<key>": {"decision": "add|already_in_gem|withdrawn|update|below_threshold|not_gas_or_oil", "record_id": "", "plant_id": "", "evidence": "..."}},
               "ids_followup": {"<eia id>": {"decision": "...", "evidence": "...", "gem_plant_id": ""}},
               "data_centers": {"<site_id>": {"decision": "add|already_in_gem|update|below_threshold|no_generators|not_data_center|nothing_found", "record_id": "", "plant_id": "", "note": "...", "checked": "2026-12-01"}},
               "irp_plans": {}},

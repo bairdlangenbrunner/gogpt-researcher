@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100000402345",
+  "plant_name": "Valencia power station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:39:36-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403709",
+   "unit_name": "GT4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 6515, generator GT4, status OP, nameplate 54.0 MW, natural gas combustion turbine, operating year 2006, owner UNS Electric, Inc. Generators GT1 to GT3 are listed as standby (SB). The unit is still listed as operating, with no planned retirement year and no change of owner. So the status stays operating.\n\nWhat was not found:\n- I searched the web for a 2026 retirement, mothballing or sale and found none."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://legacy.azdeq.gov/environ/air/permits/title_v/32961/epasupport.pdf",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://legacy.azdeq.gov/environ/air/permits/title_v/32961/epasupport.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Arizona Department of Environmental Quality technical review for UNS Electric at https://legacy.azdeq.gov/environ/air/permits/title_v/32961/epasupport.pdf and read the project description near the top. The sentence that starts 'The UNSE Valencia Power Plant is a peaking power plant' describes simple cycle turbines in a peaking plant. A peaking plant sells power to the grid at high demand times. It is not a data center backup unit.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists GT4 as operating (OP) and the older units GT1 to GT3 as standby (SB). So GT4 is not marked standby.\n- The permit review is from about 2006 and the EIA file only implies the value, so the confidence is medium.\n\nWhat was not found:\n- No document uses the words backup power for this unit."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power stays no."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403709",
+   "concern_type": "Capacity (MW)",
+   "question": "Is the 54 MW rating for Valencia GT4 right, given the permit says under 25 MW?",
+   "finding": "The Arizona Department of Environmental Quality technical review at https://legacy.azdeq.gov/environ/air/permits/title_v/32961/epasupport.pdf describes a fourth unit, a General Electric LM2500 or equivalent rated at less than 25 MW. The EIA-860M table for October 2026 lists GT4 at 54.0 MW, which matches GEM.",
+   "recommendation": "Leave 54 MW as it is. EIA is the newer source, and the permit review is from about 2006 and may describe a different or planned unit.",
+   "note": "Open the PDF and search for 'LM2500'. The sentence reads 'one General Electric LM2500 or equivalent rated at less than'. Nothing was changed.",
+   "refs": [
+    "https://legacy.azdeq.gov/environ/air/permits/title_v/32961/epasupport.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly. Plant 6515, generator GT4, status OP, nameplate 54.0 MW, natural gas combustion turbine, operating year 2006, owner UNS Electric, Inc. Generators GT1 to GT3 are listed as standby (SB)."
+  },
+  {
+   "url": "https://legacy.azdeq.gov/environ/air/permits/title_v/32961/epasupport.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Verified with Valencia and LM2500."
+  },
+  {
+   "url": "https://legacy.azdeq.gov/calendar/draft_permit_valencia_powerplant.pdf",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Draft permit 63697. Names the plant. Not cited."
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110015956009",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Page did not show the plant name as text."
+  }
+ ]
+}

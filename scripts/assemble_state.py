@@ -1058,9 +1058,11 @@ class Assembler:
         cur_acc = ws(current["Location accuracy"]).lower()
         lat, lon = parse_coord(values["Latitude"]), parse_coord(values["Longitude"])
         acc = values["Location accuracy"].lower()
+        point_kept = False
         if lat is None or lon is None:
             if (acc or place_new) and cur_lat is not None and cur_lon is not None:
                 lat, lon = cur_lat, cur_lon      # only the accuracy or the place changes
+                point_kept = not acc or acc == cur_acc
             else:
                 self.warnings.append(f"{pid}: location finding without a full point; skipped")
                 return
@@ -1227,6 +1229,9 @@ class Assembler:
             "location_route": ws(meta.get("location_route") or meta.get("route")),
             "location_moved_m": None if moved is None else int(round(moved)),
             "location_needs_review": bool(meta.get("needs_review"))})
+        if point_kept:
+            # only City or county changes; GEM's point and accuracy are carried as they are
+            rec["location_point_kept"] = True
         if checks:
             rec["checks"] = checks
         if any(fds[f].get("irp") for f in keys):

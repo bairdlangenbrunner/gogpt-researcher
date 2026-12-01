@@ -1,0 +1,211 @@
+{
+ "meta": {
+  "plant_id": "L100001083285",
+  "plant_name": "Vermaland La Osa power station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:36:41-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094027",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Pinal County supervisors voted 4-1 on August 26, 2026 to deny the rezoning for the La Osa project near Eloy. The developer had cut the plan to 11 data center buildings and one 500 MW gas plant. The project is still listed as announced because no source says it was cancelled.",
+     "refs": [
+      "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects",
+      "https://www.azfamily.com/2026/09/08/pinal-county-rejects-data-center-despite-developers-concessions/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.azfamily.com/2026/09/08/pinal-county-rejects-data-center-despite-developers-concessions/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://www.prnewswire.com/news-releases/vermaland-unveils-33-billion-data-center-industrial-park-in-federal-qualified-opportunity-zone-302517792.html"
+       ],
+       "note": "Vermaland announced the $33 billion La Osa data center park in a press release dated July 31, 2025. The release says the project uses a hybrid system with natural gas."
+      }
+     ],
+     "note": "New line for the top of the box.\n\nWhat it says:\n- A KJZZ article from August 26, 2026 at https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects says supervisors rejected the rezoning and the 11 buildings and 500-megawatt gas plant plan. It says 'The supervisors voted 4-1 to reject La Osa's rezoning request'.\n- An azfamily article from September 8, 2026 at https://www.azfamily.com/2026/09/08/pinal-county-rejects-data-center-despite-developers-concessions/ repeats the 4-1 vote.\n\nAnnounced step date:\n- The press release at https://www.prnewswire.com/news-releases/vermaland-unveils-33-billion-data-center-industrial-park-in-federal-qualified-opportunity-zone-302517792.html is dated July 31, 2025 and describes the plan with natural gas. That dates the announced step as July 2025."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://pinalpost.com/la-osa-data-center-where-does-the-power-come-from/"
+     ],
+     "verifications": [
+      {
+       "url": "https://pinalpost.com/la-osa-data-center-where-does-the-power-come-from/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nWhere to find it:\n- The Pinal Post column at https://pinalpost.com/la-osa-data-center-where-does-the-power-come-from/ says 'On-site gas plants would generate up to 2,000 megawatts' to supply the campus. That is routine power, not a backup fleet.\n- A Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/ quotes the developer saying turbines would be for emergencies after solar is connected. That is the only hint of backup use and it is one brief sentence."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "CHP",
+    "Latest Activity",
+    "Conversion/replacement?"
+   ],
+   "notes": "The rezoning was denied on August 26, 2026. No start year, turbine make or model was found. The Pinal Post column says the application does not name the turbine number, maker or model. The 2025 to 2026 queue entries in the brief belong to the utilities' own queues and none names Vermaland or La Osa, so they were not used. Latest Activity is left alone because the newest report is from September 2026."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Eloy",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "City is Eloy.\n\nWhere to find it:\n- The Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/ says the project would be 'on a 3,300-acre site south of Eloy'. Eloy is the nearest city."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001094027",
+   "concern_type": "Capacity (MW)",
+   "question": "Should capacity drop from 2,000 MW to the 500 MW plan after the rezoning denial?",
+   "finding": "A KJZZ article from August 26, 2026 says the revised plan had one 500-megawatt natural gas plant. GEM shows 2,000 MW from the original plan, and the Pinal Post column says on-site gas would reach 2,000 MW.",
+   "recommendation": "Change capacity to 500 MW if the reviewer accepts the revised plan as the latest word, and keep 2,000 MW in Status Detail history. Otherwise leave it as is until the developer refiles.",
+   "note": "Sources: https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects (sentence starting 'The developer, Vermaland, had plans to build 11 data center buildings, a 500-megawatt natural gas plant') and https://www.kjzz.org/fronteras-desk/2026-05-28/largest-proposed-data-center-in-arizona-to-be-scaled-back-80-after-opposition (project cut by about 80 percent in May 2026). The project was denied, so no plant is approved at either size.",
+   "refs": [
+    "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects",
+    "https://www.kjzz.org/fronteras-desk/2026-05-28/largest-proposed-data-center-in-arizona-to-be-scaled-back-80-after-opposition",
+    "https://pinalpost.com/la-osa-data-center-where-does-the-power-come-from/"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "500"
+   }
+  },
+  {
+   "gem_unit_id": "G100001094027",
+   "concern_type": "Status",
+   "question": "Does the denied rezoning mean this unit should be shelved or cancelled?",
+   "finding": "Pinal County supervisors denied the rezoning 4-1 on August 26, 2026. No source says the developer cancelled the project, appealed, or refiled.",
+   "recommendation": "Leave the status as announced and recheck by March 2027 for an appeal or new filing. If the developer drops the project, change the status to cancelled.",
+   "note": "Sources: https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects and https://www.azfamily.com/2026/09/08/pinal-county-rejects-data-center-despite-developers-concessions/. Bisnow reports the county may amend its zoning code, but I did not open that article.",
+   "refs": [
+    "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects",
+    "https://www.azfamily.com/2026/09/08/pinal-county-rejects-data-center-despite-developers-concessions/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094027",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Was a newer air permit found for the La Osa fleet?",
+   "finding": "No air permit or permit application for La Osa turned up. The permit harvest had no match and the project has no built plant.",
+   "recommendation": "Leave the fleet as it is. Search the Pinal County air quality permit list again if the developer refiles.",
+   "note": "I searched the news coverage listed above and the harvested permit index, which has no file for this plant. I did not open the Pinal County air permit portal in this pass.",
+   "refs": [
+    "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094027",
+   "concern_type": "location",
+   "question": "Is the approximate point south of Eloy close enough for this site?",
+   "finding": "The Data Center Dynamics article places the site on 3,300 acres south of Eloy along the Greene Canal. GEM's point at 32.68000, -111.55000 sits about 8 km south of Eloy and fits that description.",
+   "recommendation": "Leave the point and accuracy as they are. No address, parcel or coordinates were found in the sources read.",
+   "note": "Geocoding 'Greene Canal Eloy Arizona' returned no candidates, so no satellite check was made. Source: https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.azfamily.com/2026/09/08/pinal-county-rejects-data-center-despite-developers-concessions/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/vermaland-unveils-33-billion-data-center-industrial-park-in-federal-qualified-opportunity-zone-302517792.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://pinalpost.com/la-osa-data-center-where-does-the-power-come-from/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/",
+   "used_for": [
+    "City",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.kjzz.org/fronteras-desk/2026-05-28/largest-proposed-data-center-in-arizona-to-be-scaled-back-80-after-opposition",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}
