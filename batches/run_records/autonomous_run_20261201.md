@@ -1,20 +1,75 @@
 # Unattended run: Virginia, Wyoming, Utah, Arizona (started 2026-12-01)
 
-Plan: `notes/autonomous_run_plan_2026-12-01.md`. Sections 1 to 7 are written at the end of the run.
+Plan: `notes/autonomous_run_plan_2026-12-01.md`. Sections 1 to 7 were written on 2026-12-02, after the follow-on work that closed the open items.
 
 ## 1. Where things stand
 
+All four states are staged, pass the gate and are on Amalia's review page (version 206, published 2026-12-02). Virginia and Wyoming were rebuilt on 2026-12-02 after follow-on work; Utah and Arizona keep their 2026-12-01 packets. Nothing was written to the database, nothing was pushed, and every packet is waiting for review.
+
+| State | Plants read | Edits | New plants | New units | Questions | Watch items | Gate | Packet | Page |
+|---|---|---|---|---|---|---|---|---|---|
+| Virginia | 50 | 236 | 109 | 16 | 89 | 13 | clean | `gogpt_batch_20261202_1034_ET_us-va_update` | yes |
+| Wyoming | 11 | 109 | 6 | 1 | 55 | 9 | clean | `gogpt_batch_20261202_1047_ET_us-wy_update` | yes |
+| Utah | 14 | 96 | 15 | 9 | 29 | 6 | clean | `gogpt_batch_20261201_1451_ET_us-ut_update` | yes |
+| Arizona | 45 | 281 | 9 | 6 | 84 | 10 | clean | `gogpt_batch_20261201_1514_ET_us-az_update` | yes |
+
+Most of Virginia's 109 new plants are data center backup diesel fleets taken from state air permits.
+
 ## 2. What went right
+
+- Splitting the statewide search into source families (queues, plans, permits, local records, data centers, federal sources), one agent each with a shared written contract, made Virginia's 158 data center sites tractable. Later states reused the contract with a section of lessons, and their first gate rounds were shorter.
+- The state air permit records scripted cleanly in all four states: Virginia's DEQ document pages, Utah's approval order register, Arizona's ADEQ and county pages through the Chrome fingerprint, and Wyoming's Open Air system once the disclaimer session was scripted. Commission dockets scripted too: Virginia's case API, Arizona's eDocket JSON and Wyoming's docket system.
+- Permit reading found real projects GEM lacked: the Microsoft Cheyenne generator fleets, Shute Creek, Rolling Cedar and Deer Creek in Wyoming; the Steele, Sunridge and Eagle Eye siting cases and the North Loop turbines in Arizona; and many Virginia and Utah data center fleets.
+- Sonnet held up for plant research and for reading one plan or one source family. The gates caught every record-shape problem before a packet was built.
+- Re-assembly reproduces the staging exactly. On 2026-12-02 both Virginia and Wyoming re-assembled to identical records, so follow-on findings could be merged into the statewide file and rebuilt safely.
 
 ## 3. What went wrong
 
+- **A resource plan was missed.** Wyoming's plan reader wrote that no Cheyenne Light plan was public. The 2026 plan had been filed with the Wyoming commission on June 30, 2026. The harvester had saved only the first five filings of that docket, and the plan itself was not among them. It was found and read on 2026-12-02 (five watch items), and `fetch.py` now opens commission files by name so they can be cited.
+- **The permit table reader was wrong on many Virginia permits.** It was repaired twice, and the remaining disagreements were counted by hand on 2026-12-02. The batch's own hand counts were right on most sites, but three were corrected: Gainesville Crossing (only one building of four had been counted; now 567.05 MW), NTT Gigabit Plaza (a de-rated figure had been used; now 306.2 MW at nameplate) and Equinix Culpeper CU1 to CU4 (two engines too many; now 59.5 MW). One plant agent left eight 1,250 kW house generators out of QTS Richmond V as "under the threshold", which misreads the rule; the question now recommends 627.5 MW.
+- **Local records lagged.** Virginia's briefs were built from the harvest before five readers were fixed. A follow-on agent read the added records on 2026-12-02 and found two Greensville County data center campuses with on-site gas plants. Utah merged before its county records harvest finished, and that harvest had never written its output; it was rerun on 2026-12-02 (see the Utah line below).
+- **Sources not reached.** Navajo County, Arizona, posts no 2024 or later board or planning agendas online. Its AgendaCenter holds only archives, its pages link only to YouTube, and no agenda service hosts it; it is listed for a records request. The other walls are in each state's drafts file: the Virginia and Arizona company lookups behind captchas, the Prince William County land use portal, the utility OASIS queues and blackhillsenergy.com.
+- **Agents corrected after the fact.** Arizona's Apache GT5 and GT6 and Wyoming's Cheyenne Prairie 02A were written in the wrong record shape and had to be reshaped to stage as new units. Arizona's Cholla and Saguaro units came from two agents each and were merged by hand.
+- **Look at these first on the page.** Virginia data center adds against Amalia's own newest rows, since she was adding the same sites; Digital Dulles (announced on one article); Remington's 534 MW; the two Greensville campuses, which may be one developer; Utah's Aligned West Valley City answered as under the bar; Wyoming's Evanston point moved 15 km to the Atlas site.
+- **Older files.** Utah's statewide agents read the county records harvested by midday on 2026-12-01, not the full harvest.
+
 ## 4. Decisions made without you
+
+Fixed by the plan: the order Virginia, Wyoming, Utah, Arizona; every "for Baird to confirm" default taken; colleagues' recent values changed only when a document disagrees; project calls staged as suggestions or questions, never held back; one review page (Amalia's); local commits on `baird`, no push.
+
+Logged calls, by state (the full wording and how to reverse each is in the decision log below):
+
+- **Virginia.** The data center census was staged in this batch rather than a later one, because the data center gate requires it. Digital Dulles is announced, not pre-construction. Seven Amazon and other sites with no engines named are watch items. Remington's question recommends 534 MW. The batch's hand counts were kept over the reader except where a recount on 2026-12-02 proved the reader right. Gainesville Crossing was widened to the whole campus. Otterdam Technology Group and MAMaC Tech Campus One are two plants, not one. Amazon Warrenton is a watch item because its approvals are under a court stay (the gate notes that data center generators are normally an add, not a watch item).
+- **Utah.** Merged without waiting for the county harvest. Central Utah Agri-Park is a duplicate check, not an add. Aligned West Valley City is under the bar at 24 MW from its approval order. Fairfield cites the project file, not the scanned order. Baccara's point accepted as exact.
+- **Arizona.** The resource plan agent's Cholla units were kept over the plant agent's. The docket agent's Saguaro records were kept. Apache GT5 and GT6 are adds, and the GT7 and GT8 status is a question. A place-only location card keeps the current point (assembler and gate change).
+- **Wyoming.** The main Microsoft campus stages with capacity blank (horsepower only). Cheyenne Prairie 02A was reshaped to a new unit. In the Cheyenne Light 2026 plan, the preferred 36 MW engine tranches and the Wygen II conversion are watch items, not adds: the engines are under 50 MW with no site, and the conversion is not in the preferred plan. Say if you want the conversion staged as a unit.
 
 ## 5. What only a person can do
 
+- Virginia: [drafts_for_baird.md](../us-va/drafts_for_baird.md). Top three: check the data center adds against Amalia's newest rows; open the Loudoun land use portal for Digital Dulles; confirm Remington's permit total.
+- Wyoming: [drafts_for_baird.md](../us-wy/drafts_for_baird.md). Top three: check the six entity records; paste the Prometheus and Evanston reply on the open comment; compare the Evanston points on the map.
+- Utah: [drafts_for_baird.md](../us-ut/drafts_for_baird.md). Top three: check the 15 new plants against the database; look for a Division of Air Quality application for QTS North Virtual Drive; tell Central Utah Agri-Park apart from Currant Creek and queue request C2-02.
+- Arizona: [drafts_for_baird.md](../us-az/drafts_for_baird.md). Top three: check the nine new plants; look up the Steele, Sunridge and Eagle Eye project companies in the Corporation Commission business search; send the Maricopa County permit requests and the clerk emails, Navajo County included.
+- All states: the review page holds 352 decisions by Amalia and Baird from October and November that are not in the store spreadsheet yet. They are safe in the page's own database. Importing them needs each reviewer's address: `python review_app/import_log.py <files> --reviewer AL=<Amalia's address> --reviewer B=<Baird's address>`.
+
 ## 6. Cost and effort
 
+- Stage A builds: 3 Sonnet agents (Wyoming, Utah, Arizona), plus 1 Sonnet agent for the Virginia reader fixes.
+- Virginia: 50 per-plant Sonnet agents, 16 statewide Sonnet agents, an Opus merge. About 1.5 hours from briefs to packet (10:00 to 11:30 ET). Two gate rounds.
+- Utah: 6 Sonnet plant groups (14 plants), 4 Opus statewide agents, location reviews on Opus. About 2.5 hours (12:30 to 14:50 ET). Three gate rounds.
+- Arizona: Sonnet plant agents for 45 plants, 4 Opus statewide agents, location reviews on Opus. Built alongside Utah, packet at 15:14 ET. Three gate rounds.
+- Wyoming: 7 Sonnet plant groups (11 plants), 4 Opus statewide agents, 1 Sonnet follow-up on permit links, an Opus location review. About 1.3 hours (15:22 to 16:36 ET). Two gate rounds.
+- Follow-on on 2026-12-02: 3 Sonnet agents (Cheyenne Light plan, Virginia local records, Virginia permit hand count), about 1.5 hours of wall clock, mostly waiting on the plan reader.
+- Plant agents rerun: none failed outright; the follow-up agent in Wyoming rechecked 14 permit links after the Open Air route was fixed.
+
 ## 7. Suggested rule changes
+
+- Commission docket harvesters should download every filing of a docket whose caption names a resource plan, not the first five. Wyoming's cap is what hid the Cheyenne Light plan.
+- A plan reader that writes "no plan is public" should be required to list the commission docket search it ran; gate `irp-plans` could reject that note without one.
+- The data center rule should say plainly in the statewide contract that small house and admin generators count toward the fleet total. One plant agent left them out.
+- The Virginia permit table reader still cannot read one-row-per-engine Title V permits. Build a separate reader before the next Virginia data center batch, or keep the hand count step.
+- The assembler writes the export's full local path into every staging file. It should write a repo-relative path, so the staging can be committed without a cleanup step.
+- The decision log could carry a `date` stamp on every line; some 2026-12-01 lines have none, which made the timings above approximate.
 
 ## 8. Decision log
 
@@ -66,3 +121,16 @@ Plan: `notes/autonomous_run_plan_2026-12-01.md`. Sections 1 to 7 are written at 
 - Cheyenne Prairie 02A (40 MW, EIA plant 57703, operating since October 2014) was written as a watch item by its agent because of its record shape; it was reshaped and stages as a new unit.
 - The Wayback copy of the Black Hills docket page and the FERC agreement listing were opened; neither holds values, so both are recorded as not relevant, and the FERC files are listed for a person.
 - Wyoming gate clean after two fix rounds (Microsoft data sources, unit names and milestones, saved copies, queue keys, data center totals, duplicate answers, local record notes, question lengths, the Neil Simpson validation item). Packet `gogpt_batch_20261201_1636_ET_us-wy_update` built: 108 edits, 55 questions, 6 new plants, 1 new unit, 4 watch items, 6 entity records. Amalia's page republished (version 203) and marked published.
+
+### 2026-12-02, follow-on to close the open items
+
+- 10:00 ET. Shared lines from the finish notes applied: site access rows for Utah, Arizona and Wyoming, the Virginia commission document address, two learned web routes, and the Tucson Electric Power and UniSource name variants in `irp_sheet.py`.
+- 10:05 ET. Navajo County, Arizona: three routes tried (its AgendaCenter, the county pages, the Legistar, CivicClerk and NovusAGENDA services). Only archives before 2024 exist online. Listed for a records request. To change: if the clerk sends records, read them for Cholla.
+- 10:10 ET. Wyoming plan list corrected from the documents: Rocky Mountain Power docket 20000-676-EA-24, Cheyenne Light 2026 plan docket 20003-275-EA-26, Basin's North Dakota case 25-0086 is its Bison siting application and not a plan, Tri-State's plan is dated December 1, 2023, Gillette's due date is July 1, 2025. Wyoming's two Google Sheets entries now name the real sheets.
+- 10:15 ET. The Cheyenne Light 2026 plan was found in the Wyoming docket and read by a Sonnet agent. Five watch items, no adds: the preferred engines are 36 MW each with no site, and the Wygen II conversion is not in the preferred plan. To change: stage the conversion as a Wygen II gas unit at status announced, start year 2040.
+- 10:20 ET. Virginia data center step rerun with the repaired reader (158 sites, 106 at 50 MW or more). Twelve disagreements counted by hand by a Sonnet agent: batch right on 8, reader on 3, neither on 1. Gainesville Crossing, NTT Gigabit Plaza and Equinix Culpeper corrected; the QTS Richmond V question rewritten to add eight house generators. Digital Realty Lemur VA3 answered as under the bar (18 sets, 37.08 MW, the whole facility per its permit).
+- 10:25 ET. A Sonnet agent read 343 local records entries the fixed Virginia readers added. Two adds (Otterdam Technology Group and MAMaC Tech Campus One, Greensville County, gas plants on data center campuses, capacity blank), one watch item (Amazon Warrenton, court stay) and three questions. Kept as two plants because each has its own special use permit and approval date. To change: reject one and merge the notes if the developer confirms one site.
+- 10:35 ET. Virginia re-assembled, gate clean after one round (record id after the Gainesville rename, two new site answers, one note wording, one recommendation length). Packet `gogpt_batch_20261202_1034_ET_us-va_update`.
+- 10:47 ET. Wyoming re-assembled, gate clean after two rounds (the plan answer's evidence and additions fields, watch item ids). Packet `gogpt_batch_20261202_1047_ET_us-wy_update`. Amalia's page republished as version 205 after checking the live page was the 16:39 build unchanged.
+- 10:50 ET. Download caches cleared with `clean_work.py` for Virginia (22 GB), Wyoming (3.4 GB) and Arizona (6.9 GB); text copies kept, manifests in each scope's `cleanups/`. Virginia has 675 files with no recorded web address; their text copies stay.
+- 10:55 ET. Committed as 2961b8b. Utah's county records harvest, which never wrote its output on 2026-12-01, rerun in full.
