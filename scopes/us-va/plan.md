@@ -257,18 +257,17 @@ G. **Drafts for a person** in `batches/us-va/drafts_for_baird.md`.
 
 The backup fleet census reuses the DEQ harvest. Its own plan is written when this batch reaches Stage F: every data center permit in the DEQ table and the weekly list, summed engine nameplate per campus, the 50 MW threshold, Backup Power yes, owner, and the county record for each site. Expect well over a hundred campuses, mostly in Loudoun, Prince William, Fauquier, Culpeper and Stafford, so it runs as its own sweep with its own review page dirs entry.
 
-### Engine totals to recheck (parser rerun of 2026-12-01)
+### Engine totals to recheck (settled 2026-12-02)
 
-The repaired permit table reader was run again on every Virginia data center permit after the batch was built. Where its total differs from the batch, the follow-up batch reopens the permit and settles the number. The batch figure is listed first.
+The repaired permit table reader was run again on 2026-12-02 and every site where it disagreed with the batch was counted by hand from the permit text (`scratchpad` hand count, results below). Corrections were made in the batch's statewide file and the batch was rebuilt.
 
-- QTS Richmond V, GEM plant L100001089971: GEM has 247 engines and 617.5 MW. Permit 53259-1 of April 22, 2026 also lists eight 1,250 kW house generators, HGEN001 to HGEN008, for 255 engines and 627.5 MW. Stage a capacity update.
-- CyrusOne Kincora, permit 74114-3: batch 102 engines and 229 MW, reader 138 and 309.44 MW.
-- Gainesville Crossing, permit 74241-4: batch 65 engines and 146.25 MW, reader 229 and 567.05 MW.
-- Amazon IAD-55, permit 74052-9: batch 93 engines and 211.85 MW, reader 136 and 284.35 MW.
-- Digital Realty Digital L, permit 74126-4: batch 245 engines and 715.85 MW, reader 224 and 647.95 MW.
-- Equinix McLean, permit 73233-8: batch 41 engines and 94.65 MW, reader 18 and 45.05 MW. If the reader is right the site is under 50 MW and the add is rejected.
-- Small gaps of one to three engines: Amazon IAD-130, IAD-12, IAD-7 and IAD-264, NTT Global Data Centers permit 74120-7, Equinix CU 1-4, Digital Western Lands, Stack Infrastructure permit 74269-2 and Microsoft Gainesville.
-- CyrusOne Northern Virginia, permit 74164-3: the batch's 49.1 MW, under 50 MW, stands. The house set is 1,500 ekW de-rated to 1,125 ekW, so the total is 49.5 MW at nameplate, still under 50 MW.
+- Gainesville Crossing, permit file 74241: the reader was right. The file holds three permits (Building 1, Building 2, Buildings 4 and 5 with the security center): 229 engines, 567.05 MW. The batch had counted Building 1 only. The record is now the whole campus.
+- NTT Gigabit Plaza, permit 74120-7: 306.2 MW. The batch used the de-rated 1,500 ekW for 27 Kohler sets whose nameplate is 1,600 ekW.
+- Equinix Culpeper CU1 to CU4, permit 41064-8: 26 engines and 59.5 MW; the batch had 18 sets of 2,500 kWe where the table has 16.
+- The batch was right on QTS Ashburn Shellhorn (65, 162.5 MW), Digital Loudoun 3 and 4 (245, 715.85 MW), Equinix Filigree Court (41, 94.65 MW; the site is in Ashburn, all under permit 73233-8), Amazon IAD-264, IAD-7, Digital Western Lands, Microsoft Leesburg, and the two Microsoft Mecklenburg sites (horsepower only, capacity stays blank).
+- CyrusOne Kincora and Amazon IAD-55 now read the same as the batch.
+- QTS Richmond V (L100001089971): the question on the plant now recommends 255 engines and 627.5 MW, adding the eight 1,250 kW house generators in permit 53259-1.
+- Still read wrong by the reader, hand counts stand: Digital Realty Ashburn (73370-12, -13), Equinix Ashburn (73946), Equinix DC-21 and DC-22 (74189), Nova Mango Farms (74216).
 
 ## What done looks like
 
@@ -286,3 +285,4 @@ The repaired permit table reader was run again on every Virginia data center per
 - Stage B (2026-11-30): permit, commission, queue, resource plan, existing link and data center steps ran 2026-11-25. The local harvest stopped on 2026-11-27 after 13 bodies and was rerun in full: 49 bodies, 4,274 records with findings in `batches/us-va/harvest/local_records.json`. Surry and Orange moved from AgendaCenter (frozen at May 2021) to CivicClerk (`surrycova`, `orangecova`). Still open before the sweep: Greensville, Warrenton and Strasburg list no documents (Strasburg's meeting pages do load through `fetch.py --render`, so the reader needs fixing; Warrenton's AgendaCenter answers), Chesapeake's Accela listing failed, Hanover's eTRAKiT read only the first page for Doswell and Chickahominy, and the EnerGov keyword search (module 2) returns HTTP 500 on all six portals. `access_audit.py --retry`: 57 give-ups, 36 now pass, 17 gone (no saved copy either), 4 other.
 - Fresh pull 2026-12-01 (108 Virginia unit rows, 34 tagged ALQ42026, up from 18). Amalia is working Virginia data centers herself: since 2026-11-24 she added Amazon IAD-120/121/122, Digital Carver Brickyard, Chirisa Richmond, Clean Arc VA-1, Iron Mountain Henrico, Iron Mountain Manassas and QTS Richmond V, edited Cloud HQ MCC, NRG Data Center 3 and 4, and set Pittsylvania to cancelled. Commonwealth Chesapeake, Vantage Ashburn I, the three Dominion placeholders, Gordonsville and Wise were also touched. All of these are baseline: the sweep cites around them and `dedup_check.py` runs on a pull taken at assembly time, so her adds are never staged twice. Re-pull before assembly and again before the page is built.
 - Stages C to F (2026-12-01): 50 per-plant Sonnet agents, 16 scope-wide Sonnet agents, Opus merge. Two gate fix rounds (record shapes, coverage ids, milestones, chase wording, access notes); GATE CLEAN at 11:25 ET. Packet `gogpt_batch_20261201_1129_ET_us-va_update` built and published on Amalia's page. Stage G: `drafts_for_baird.md`, roster row and `INDEX.md` written. Open: the local records rerun with the repaired readers was still running at the build; its finds go to a follow-on batch. `clean_work.py` waits until that run ends.
+- Follow-on (2026-12-02): data center step rerun with the repaired reader, every disagreement hand-counted (Gainesville Crossing, NTT Gigabit Plaza and Equinix Culpeper corrected; QTS Richmond V question fixed); local records the fixed readers added read by one Sonnet agent (two Greensville County adds, one watch item, three questions). GATE CLEAN, packet `gogpt_batch_20261202_1034_ET_us-va_update`, Amalia's page version 205.

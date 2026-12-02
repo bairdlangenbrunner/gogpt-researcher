@@ -142,3 +142,8 @@ Same stages as Wisconsin.
 - Every queue request needing an answer is answered, and the OASIS readings are recorded or named as a human wall.
 - Every plan in `irp_plans.json` is read in full.
 - All gates pass, `qc_checks.py --staged` shows zero errors, and the page is republished.
+
+## Stage status
+
+- Stages A to F (2026-12-01): see `batches/us-wy/INDEX.md` and `batches/run_records/autonomous_run_20261201.md`. Packet `gogpt_batch_20261201_1636_ET_us-wy_update`.
+- Follow-on (2026-12-02): the Cheyenne Light 2026 resource plan (docket 20003-275-EA-26), missed by the first run, read in full; five watch items. Plan list dockets and dates corrected. GATE CLEAN, packet `gogpt_batch_20261202_1047_ET_us-wy_update`, Amalia's page version 205.

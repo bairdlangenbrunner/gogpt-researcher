@@ -1,6 +1,6 @@
 # Links already in the database: Wyoming
 
-Read 2026-12-01. 24 unit rows, 58 distinct web addresses in the Data Source boxes (hydrogen boxes skipped).
+Read 2026-12-02. 24 unit rows, 58 distinct web addresses in the Data Source boxes (hydrogen boxes skipped).
 
 - Live: 56
 - Gone from the old address: 2

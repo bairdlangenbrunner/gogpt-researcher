@@ -1,6 +1,6 @@
 # Duplicate check, us-wy
 
-Run 2026-12-01 16:36 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-02 10:42 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Microsoft Cheyenne Data Center power station
 

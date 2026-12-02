@@ -99,14 +99,14 @@
  "qa": [
   {
    "gem_unit_id": "G100001102650",
-   "concern_type": "validation",
+   "concern_type": "capacity",
    "checks": [
     7
    ],
-   "question": "Is the permit comparison for this data center complete?",
-   "finding": "The newest permit, number 53259 dated April 22, 2026, matches GEM on engine count, rating, fuel and backup use. It lists 247 diesel sets of 2,500 kW or 2,250 kW and eight house sets of 1,250 kW.",
-   "recommendation": "Leave capacity, fuel, engine count and Backup Power as they are. Change the status to pre-construction as in the status finding.",
-   "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000. The 'Equipment to be constructed' table on page 3 gives the counts and ratings. Hours of use are capped by a fuel limit of 685,700 gallons a year for all generators combined in section 6 of the conditions.",
+   "question": "Should the capacity include the eight house generators the newest permit lists?",
+   "finding": "The newest permit, number 53259 dated April 22, 2026, lists 247 diesel sets that match GEM and also eight Caterpillar C32 house generators of 1,250 kW each. GEM records the summed nameplate of the whole backup fleet, so the total is 255 engines and 627.5 MW.",
+   "recommendation": "Change the capacity to 627.5 MW and the engine count to 255, citing the permit, and keep fuel and Backup Power. Change the status to pre-construction as in the status finding.",
+   "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000. The 'Equipment to be constructed' table on page 3 gives the counts and ratings. Hours of use are capped by a fuel limit of 685,700 gallons a year for all generators combined in section 6 of the conditions. A hand count on 2026-12-02 confirmed the eight house sets of 1,250 kW on page 3; the first reading left them out as small, but the 50 MW threshold applies to the fleet total, not to each engine.",
    "refs": [
     "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000"
    ]

@@ -1,6 +1,6 @@
 # Links already in the database: Virginia
 
-Read 2026-12-01. 108 unit rows, 116 distinct web addresses in the Data Source boxes (hydrogen boxes skipped).
+Read 2026-12-02. 108 unit rows, 116 distinct web addresses in the Data Source boxes (hydrogen boxes skipped).
 
 - Live: 109
 - Gone from the old address: 5
@@ -20,7 +20,7 @@ Read 2026-12-01. 108 unit rows, 116 distinct web addresses in the Data Source bo
 
 ## Saved copies that show the value (1 unit boxes)
 
-These are ready to stage. Run again without --dry-run, after the assembler, to stage them.
+These were added to the staging file.
 
 - Vantage Fredericksburg Data Center power station, unit EG01-48 (backup), Start Year Data Source: https://vantage-dc.com/data-center-locations/north-america/fredericksburg-va  
   saved copy: https://web.archive.org/web/20261027103604/https://vantage-dc.com/data-center-locations/north-america/fredericksburg-va

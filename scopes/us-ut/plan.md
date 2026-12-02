@@ -142,3 +142,7 @@ Same stages as Wisconsin.
 - Every queue request needing an answer is answered, and the PacifiCorp OASIS reading is recorded or named as a human wall.
 - Every plan in `irp_plans.json` is read in full.
 - All gates pass, `qc_checks.py --staged` shows zero errors, and the page is republished.
+
+## Stage status
+
+- Stages A to F (2026-12-01): see `batches/us-ut/INDEX.md` and `batches/run_records/autonomous_run_20261201.md`. Packet `gogpt_batch_20261201_1451_ET_us-ut_update`. The 13 owners the plan list lacked are listed as not planners (checked 2026-12-02). The county records harvest that was still running when Utah merged is for a follow-on batch.

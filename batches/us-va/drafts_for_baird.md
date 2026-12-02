@@ -1,12 +1,19 @@
 # Virginia: what only a person can do
 
-Batch of 2026-12-01. Packet `gogpt_batch_20261201_1129_ET_us-va_update`. Review page: Amalia's page, Virginia section.
+Batch of 2026-12-01, follow-on of 2026-12-02. Packet `gogpt_batch_20261202_1034_ET_us-va_update` (replaces `gogpt_batch_20261201_1129_ET_us-va_update`). Review page: Amalia's page, Virginia section.
 
 ## Most important
 
-1. Look at the data center adds first. The batch adds 107 plants, most of them backup diesel engine fleets at data centers, taken from Virginia Department of Environmental Quality air permits. Amalia has been adding Virginia data centers by hand since November 24. The duplicate check ran against the database as it stood on December 1, but anything she added after that could now be in twice. Check her newest rows before accepting the data center cards.
+1. Look at the data center adds first. The batch adds 109 plants, most of them backup diesel engine fleets at data centers, taken from Virginia Department of Environmental Quality air permits. Amalia has been adding Virginia data centers by hand since November 24. The duplicate check ran against the database as it stood on December 1, but anything she added after that could now be in twice. Check her newest rows before accepting the data center cards.
 2. Digital Dulles is staged as announced, not pre-construction. The Loudoun County special exception and plan records (SPEX-2025-0145, PCOR-2025-0083) could not be read by any script, so the add rests on a Piedmont Environmental Council article of June 22, 2026. If you can open the Loudoun land use portal in a browser and the special exception was filed, the status can move to pre-construction.
 3. Remington Data Center: the question card asks to replace 503.1 MW with 534 MW, the sum of the 178 main generators in the air permit. Confirm the permit page before accepting.
+
+## Added on 2026-12-02
+
+- Three data center totals were corrected from a hand count of the permits: Gainesville Crossing now covers the whole campus (Buildings 1, 2, 4 and 5, 229 sets, 567.05 MW, permit file 74241), NTT Gigabit Plaza is 306.2 MW at nameplate, and Equinix Culpeper CU1 to CU4 is 26 sets and 59.5 MW. The QTS Richmond V question now recommends 627.5 MW, adding eight house generators.
+- Two new plants from Greensville County records: Otterdam Technology Group (special use permit SP-3-2025, approved December 1, 2025) and MAMaC Tech Campus One (SP-4-2025, approved January 5, 2026), each a data center campus with an on-site natural gas plant and no megawatts given. They sit side by side on Otterdam Road and may be one developer; merge them if the county or the developer says so. Ask the Greensville County planning office for the power and gas studies the papers say were still under way.
+- Takanock Strasburg: ask the Department of Environmental Quality for the draft permit of application 81958-1, which should give the diesel generator count.
+- Amazon Warrenton (Blackwell Road) is a watch item: about 24 generators with no rating, and its approvals are under a court stay.
 
 ## Searches only a person can run
 

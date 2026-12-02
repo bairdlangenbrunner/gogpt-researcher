@@ -2,7 +2,7 @@
 
 Read every plan below in full. For each one, find the preferred or recommended portfolio and every alternative portfolio that names a gas or oil plant. Match each gas or oil addition to a GEM unit, stage an update, add it, or put it on the watch list. A plan option that the board has not chosen is a watch item with watch case not_committed. Answer each utility in coverage.json under irp_plans with the key shown.
 
-## PacifiCorp (Rocky Mountain Power): 2025 IRP and the 2025 IRP Update, case Wyoming Public Service Commission docket for the Rocky Mountain Power 2025 IRP (number to confirm on psc.wyo.gov hot topics)
+## PacifiCorp (Rocky Mountain Power): 2025 IRP and the 2025 IRP Update, case Wyoming Public Service Commission docket 20000-676-EA-24 (record 17741, Rocky Mountain Power 2025 IRP)
 Answer key: `plan PacifiCorp (Rocky Mountain Power)`.
 - Document 1: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf (read, 335 pages; text saved at scopes/us-wy/work/irp/pace/1.txt)
 - Document 2: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_2.pdf (read, 553 pages; text saved at scopes/us-wy/work/irp/pace/2.txt)
@@ -68,32 +68,39 @@ Answer key: `plan Idaho Power`.
   - 1:63: Coal Conversion to Natural Gas
   - 1:63: The most common method to convert an existing coal power plant to natural gas is to convert
 
-## Black Hills Energy (Cheyenne Light, Fuel and Power, and Black Hills Power): 2023 IRP (filed April 2023, amended May 31, 2023, final plan approved September 19, 2024), with the South Dakota ten-year facility plans that restate the Black Hills Power plan, case Wyoming Public Service Commission dockets 20003 (Cheyenne Light) and 30026 (Black Hills Power), numbers not confirmed
+## Black Hills Energy (Cheyenne Light, Fuel and Power, and Black Hills Power): Cheyenne Light 2026 IRP (filed June 30, 2026), with the Black Hills Power South Dakota ten-year facility plans of 2024 and 2026, case Wyoming Public Service Commission docket 20003-275-EA-26 (record 18175, Cheyenne Light 2026 IRP); Black Hills Power was excused from a 2024 plan in docket 20002-139-EA-24
 Answer key: `plan Black Hills Energy (Cheyenne Light, Fuel and Power, and Black Hills Power)`.
-- Document 1: https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf (read, 16 pages; text saved at scopes/us-wy/work/irp/bhe/1.txt)
-- Document 2: https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2024.pdf (read, 16 pages; text saved at scopes/us-wy/work/irp/bhe/2.txt)
-- 21 lines name gas or oil with a megawatt figure. The first ones:
-  - 1:4: Combustion 25 MW 20 MW Diesel Fuel Oil
-  - 1:4: Turbine 4 each each Natural Gas
-  - 1:4: Internal Combustion 2 MW 2 MW Diesel
-  - 1:4: Diesels 5 each each Fuel Oil
-  - 1:5: combustion turbines used a total of 1,722 gallons in 2024 and 15,012 gallons in 2025.
-  - 1:5: The Internal combustion diesels consumed a total of 4,535 gallons in 2024 and 5,699
-  - 1:5: diesels, are planned to be retired in 2027. These units have been in service for 50 to 60
-  - 1:5: Combustion Turbine 1 40 MW 38 MW Natural Gas
-  - 1:5: Combustion Turbine 115,379 144,457
-  - 1:6: Border Station. The combustion turbines consumed 1,180,444 MCF in 2024 and
-  - 1:6: 2. The Lange II facility will consist of six 16.6 MW dual-fuel (natural gas and diesel)
-  - 1:6: reciprocating internal combustion engine (“RICE”) generating units. The
-  - 1:6: 7. A metal prefabricated building will be constructed to house the RICE engines as
-  - 2:4: Combustion 25 MW 20 MW Diesel Fuel Oil
-  - 2:4: Turbine 4 each each Natural Gas
-  - 2:4: Internal Combustion 2 MW 2 MW Diesel
-  - 2:4: Diesels 5 each each Fuel Oil
-  - 2:5: combustion turbines used a total of 128,315 gallons in 2022 and 2,879 gallons in 2023.
-  - 2:5: The Internal combustion diesels consumed a total of 6,576 gallons in 2022 and 2,695
-  - 2:5: Combustion Turbine 27,683 38,170
-  - 2:5: Border Station. The combustion turbines consumed 289,646 MCF in 2022 and 415,076
+- Document 1: https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf (read, 141 pages; text saved at scopes/us-wy/work/irp/bhe/1.txt)
+- Document 2: https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf (read, 16 pages; text saved at scopes/us-wy/work/irp/bhe/2.txt)
+- Document 3: https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2024.pdf (read, 16 pages; text saved at scopes/us-wy/work/irp/bhe/3.txt)
+- Pages that name the preferred or recommended plan (document:page): 1:5, 1:11, 1:12, 1:13, 1:40, 1:41, 1:44, 1:60, 1:109, 1:112, 1:137, 1:139, 1:140
+- Named sites in gas lines that match no GEM plant (document:page): Converting Coal Plant (1:4)
+- 130 lines name gas or oil with a megawatt figure. The first ones:
+  - 1:2: 2.1 EPA Greenhouse Gas Emissions Standards for New and Existing
+  - 1:4: 5.9.4.1 Converting Coal Plants to Natural Gas 83
+  - 1:9: Table 05-13 Coal to Gas Modeling Assumptions 84
+  - 1:10: Figure 02-2 United States Natural Gas Production, 2007-2025 29
+  - 1:11: addition of natural gas fired reciprocating internal combustion engines ("RICE") with
+  - 1:12: the Wyoming Public Service Commission for approval to construct 36 MW of RICE
+  - 1:12: these filings in the second half of 2026 or 2027. The RICE units and energy storage
+  - 1:12: • Two natural gas-fired generating units with a nameplate capacity of 77
+  - 1:12: o 40 MW LMCC1 CPGS utility owned natural gas fired generation
+  - 1:12: o 37 MW LM6000 CPGS utility owned natural gas fired generation
+  - 1:13: storage and 36 MW RICE need.
+  - 1:15: 2.1 EPA Greenhouse Gas Emissions Standards for New and Existing
+  - 1:15: greenhouse gas ("GHG") from new and existing fossil-based thermal generation. The
+  - 1:15: fired plants and new natural gas-fired combustion turbines ("CT") is the application
+  - 1:17: 111(d) - Existing Combustion Turbines: EPA deferred action. Proposed rule in
+  - 1:17: lllfb) - New High Utilization Combustion Turbines
+  - 1:17: Ulfb) - New Intermediate and Low Utilization Combustion Turbines
+  - 1:17: On June 11, 2025, EPA proposed a rule to repeal all greenhouse gas (GHG) standards
+  - 1:28: natural gas, enabling producers to access vast supplies of shale gas. New technology
+  - 1:35: ten years, as well as many planned additions of natural gas, storage, wind, and solar
+  - 1:48: Base Natural Gas 31.33 19.76
+  - 1:48: Low Natural Gas 22.77 14.19
+  - 1:48: High Natural Gas 33.48 31.36
+  - 1:49: Base Natural Gas 30.08 12.06
+  - 1:49: High Natural Gas 32.10 18.64
 
 ## City of Gillette electric utility: 2025 Integrated Resource Plan, draft (a Western Area Power Administration customer plan), case none (a customer plan filed with the Western Area Power Administration, not the commission)
 Answer key: `plan City of Gillette electric utility`.
@@ -102,7 +109,7 @@ Answer key: `plan City of Gillette electric utility`.
   - 1:9: In 2014 the City acquired a 40 MW simple-cycle gas-fired combustion turbine for
   - 1:9: meeting its peaking requirements. The unit, referred to as CT2, entered
 
-## Basin Electric Power Cooperative: Integrated resource plan and ten-year plan (filed in North Dakota and South Dakota, and with the Western Area Power Administration), case North Dakota case 25-0086 (to confirm that it is the Basin plan)
+## Basin Electric Power Cooperative: Integrated resource plan and ten-year plan (filed in North Dakota and South Dakota, and with the Western Area Power Administration), case none in Wyoming; Basin files its resource plan with the Western Area Power Administration. North Dakota case 25-0086 is the Bison Generation Station siting application of March 2025 (checked 2026-12-02), read as a supporting document, not the plan
 Answer key: `plan Basin Electric Power Cooperative`.
 - Document 1: https://www.psc.nd.gov/webdocs/case/25-0086/001-020.pdf (read, 345 pages; text saved at scopes/us-wy/work/irp/bepc/1.txt)
 - Document 2: https://www.psc.nd.gov/webdocs/case/26-0210/001-010.pdf (read, 19 pages; text saved at scopes/us-wy/work/irp/bepc/2.txt)

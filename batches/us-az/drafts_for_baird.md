@@ -24,6 +24,7 @@ Batch of 2026-12-01. Packet `gogpt_batch_20261201_1514_ET_us-az_update`. Review 
 
 These bodies post no agendas or minutes a script can read. Ask each clerk for 2024 and later records that name a gas plant, a generator fleet or a data center power supply.
 
+- Navajo County Clerk of the Board (928-524-4000). The county's agenda site holds only board and planning commission agendas from before 2024, and its pages link only to the meeting videos on YouTube. Ask for 2024 and later agendas and minutes that name Cholla Power Plant, its conversion to gas, or any other generation project.
 - Casa Grande City Clerk.
 - Eloy City Clerk.
 - Coolidge City Clerk.

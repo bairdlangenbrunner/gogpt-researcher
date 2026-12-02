@@ -889,6 +889,52 @@ def _openair_file(url: str, timeout: int):
     return "200", "application/pdf", url, raw
 
 
+_WYDMS_FILE = re.compile(r"^https?://dms\.wyo\.gov/(?:\(S\([^)]*\)\)/)?OpenAttachment\.aspx\?file=([^&#]+)", re.I)
+
+
+def wydms_address(url: str) -> str:
+    """The citable form of a Wyoming commission attachment address: the per-visit session
+    part `(S(...))/` dropped, the file name kept."""
+    m = _WYDMS_FILE.match(url or "")
+    return f"https://dms.wyo.gov/OpenAttachment.aspx?file={m.group(1)}" if m else url
+
+
+def _wydms_file(url: str, timeout: int):
+    """
+    Wyoming Public Service Commission Docket Management System (2026-12-02): a
+    docket attachment is `dms.wyo.gov/(S(<session>))/OpenAttachment.aspx?file=<name>`.
+    The session part changes on every visit, but the file name is stable, and a
+    fresh session opens any file by name once its "public users" button has been
+    pressed. So the address to cite is the one without the session part
+    (`wydms_address`), and this rule opens a session, presses the button and
+    asks for the file with the search page as Referer. None when nothing came.
+    """
+    m = _WYDMS_FILE.match(url)
+    if not m:
+        return None
+    try:
+        import requests
+        s = requests.Session()
+        s.headers["User-Agent"] = CHROME_UA
+        r = s.get("https://dms.wyo.gov/external/publicusers.aspx", timeout=timeout)
+        base = re.match(r"(https://dms\.wyo\.gov/\(S\([^)]+\)\))", r.url)
+        if not base:
+            return None
+        fields = dict(re.findall(r'<input[^>]+name="([^"]+)"[^>]*value="([^"]*)"', r.text))
+        fields["btnSubmit"] = "Submit"
+        r2 = s.post(r.url, data=fields, timeout=timeout)
+        got = s.get(f"{base.group(1)}/OpenAttachment.aspx?file={m.group(1)}",
+                    headers={"Referer": r2.url}, timeout=max(timeout, 120))
+    except Exception as e:
+        print(f"  [fetch] Wyoming commission session error for {url}: {e}", file=sys.stderr)
+        return None
+    raw = got.content
+    if got.status_code != 200 or raw.lstrip()[:15].lower().startswith((b"<!do", b"<html")):
+        return None
+    ct = "application/pdf" if raw.startswith(b"%PDF") else (got.headers.get("content-type") or "application/octet-stream")
+    return "200", ct, wydms_address(url), raw
+
+
 _OCC_DOCVIEW = re.compile(r"^https?://public\.occ\.ok\.gov/WebLink/DocView\.aspx\?(?:.*&)?id=(\d+)", re.I)
 OCC_WEBLINK = "https://public.occ.ok.gov/WebLink/"
 OCC_MAX_PAGES = 60
@@ -1005,7 +1051,8 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
     iepa = bool(_IEPA_RECORD.match(url))    # permit files in a DocuWare cabinet; read through its session
     occ = bool(_OCC_DOCVIEW.match(url))     # an imaged OCC order; read through the viewer's text service
     openair = bool(_OPENAIR_FILE.match(url))  # a Wyoming permit file behind the site's disclaimer session
-    cached = _cache_get(url) if not headers and not (ferc or iepa or occ) else None
+    wydms = bool(_WYDMS_FILE.match(url))      # a Wyoming commission docket file behind its public-users session
+    cached = _cache_get(url) if not headers and not (ferc or iepa or occ or wydms) else None
     if openair and cached and not cached[2][:5].startswith(b"%PDF"):
         cached = None                      # a disclaimer page saved before the session route existed
     learned = "" if sec else _route_for(host)
@@ -1045,6 +1092,9 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
         elif openair and (got := _openair_file(url, timeout)):
             status, content_type, final_url, raw = got
             notes.append("openair_session")
+        elif wydms and (got := _wydms_file(url, timeout)):
+            status, content_type, final_url, raw = got
+            notes.append("wydms_session")
         elif host in _IMPERSONATE_HOSTS:
             got = _impersonate(url, timeout, ua, headers, cookie)
             if got:
@@ -1052,7 +1102,7 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
                 notes.append("cf_impersonate")
             else:
                 _IMPERSONATE_HOSTS.discard(host)     # the wall changed; run the full ladder
-        if not cached and not any(n in notes for n in ("cf_impersonate", "ferc_api", "iepa_docuware", "occ_weblink", "openair_session")):
+        if not cached and not any(n in notes for n in ("cf_impersonate", "ferc_api", "iepa_docuware", "occ_weblink", "openair_session", "wydms_session")):
             if pace_key:
                 with _host_turn(pace_key, pace_gap):
                     status, content_type, final_url, raw = _curl_attempts(
@@ -1091,7 +1141,7 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
                     status, content_type, final_url, raw = got
 
         text, is_pdf = _extract(url, tmp, content_type, raw, notes)
-        if is_pdf and not text.strip() and status == "200" and not openair:
+        if is_pdf and not text.strip() and status == "200" and not (openair or wydms):
             # Large PDFs on slow hosts truncate often enough that one empty
             # extraction is not evidence of a missing text layer.
             notes.append("pdf_retry")

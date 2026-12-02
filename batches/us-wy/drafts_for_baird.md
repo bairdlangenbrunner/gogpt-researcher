@@ -1,6 +1,6 @@
 # Wyoming: what only a person can do
 
-Batch of 2026-12-01. Packet `gogpt_batch_20261201_1636_ET_us-wy_update`. Review page: Amalia's page, Wyoming section.
+Batch of 2026-12-01, follow-on of 2026-12-02. Packet `gogpt_batch_20261202_1047_ET_us-wy_update` (replaces `gogpt_batch_20261201_1636_ET_us-wy_update`). Review page: Amalia's page, Wyoming section.
 
 ## Most important
 
@@ -8,6 +8,11 @@ Batch of 2026-12-01. Packet `gogpt_batch_20261201_1636_ET_us-wy_update`. Review 
 2. The main Microsoft campus has 61 diesel sets with capacity blank. The permits give engine models and horsepower but no electrical rating for most of them, so no total could be added up.
 3. Cheyenne Prairie generating station gets a new unit, 02A, a 40 MW gas turbine that EIA lists as operating since October 2014 and GEM does not have.
 4. Six entity records: three Black Hills companies at Cheyenne Prairie, PacifiCorp at Dave Johnston and Naughton, and Seminoe Power Company, LLC. Check each against the entity search before creating anything. The export spells the Cheyenne utility "Cheyenne Light Fuel & Power", and the batch uses that spelling.
+
+## Added on 2026-12-02
+
+- The Cheyenne Light 2026 resource plan, filed with the Wyoming Public Service Commission on June 30, 2026 (docket 20003-275-EA-26), was found and read in full. Its preferred plan adds 36 MW of gas engines in 2029 and 36 MW in 2033, likely in Cheyenne, with no site named; both are watch items. The Wygen II conversion to gas (90 MW, 2040) appears in the base and standard scenarios but not in the preferred plan, so it is a watch item too. If you want the conversion staged as a Wygen II gas unit now, say so.
+- A 649 MW combined cycle for large power customers appears in the joint portfolio. It may be the Cheyenne Prairie data center expansion already in GEM; the watch item links that plant.
 
 ## Comment thread to answer
 

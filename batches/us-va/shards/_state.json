@@ -65,7 +65,8 @@
    "Read the data center load growth orders in PUR-2024-00144 for on-site generation.",
    "Checked rate clause cases for Dresden (Ohio), Yorktown and coal ash sites against GEM.",
    "Read Dominion 2026, 2025 and 2024 plan appendices and matched units to the GEM Virginia export.",
-   "The local land use portal harvest for Strasburg, Warrenton, Greensville, Chesapeake, Hanover, Loudoun, Manassas, Accomack, Goochland, Dinwiddie and Fauquier was still running when this merge was written on December 1, 2026. Records it saves later were not read here; Strasburg and Warrenton had no saved records yet."
+   "The local land use portal harvest for Strasburg, Warrenton, Greensville, Chesapeake, Hanover, Loudoun, Manassas, Accomack, Goochland, Dinwiddie and Fauquier was still running when this merge was written on December 1, 2026. Records it saves later were not read here; Strasburg and Warrenton had no saved records yet.",
+   "2026-12-02 follow-on: local records from Greensville, Warrenton, Strasburg, Chesapeake and Hanover read after the readers were fixed (part va-local-followon); data center totals for Gainesville Crossing, NTT Gigabit Plaza and Equinix Culpeper corrected from a hand count of the permits."
   ],
   "irp_summary": {
    "Old Dominion Power": "Kentucky Utilities serves about 27,800 Virginia customers as Old Dominion Power; Virginia retail sales are 614 GWh in 2023 and forecast to fall slowly from 646 GWh in 2024 to 589 GWh in 2039, under 5 percent of system sales. The recommended plan adds combined cycle units in 2030 and 2031, a Ghent 2 emission control and batteries and solar, all in Kentucky. Nothing is sited in Virginia.",
@@ -449,6 +450,101 @@
      "note": "DEQ permit equipment list."
     }
    ]
+  },
+  {
+   "gem_plant_id": "L100001080156",
+   "plant_name": "Cumberland Energy Center",
+   "concern_type": "Status Detail",
+   "question": "Should the Status Detail for the Cumberland Energy Center also record the May 2026 county steps that came before the October 2026 permit approval?",
+   "finding": "The Cumberland County Board of Supervisors held a special called meeting on May 5, 2026 and authorized staff to negotiate with Dominion Energy Virginia about 'the location of a power generating facility in Cumberland, along with any tangential projects or needs', and hired outside counsel for the project. At the May 12, 2026 meeting Dominion representatives gave an overview of the Cumberland Energy Center Project, which shows the May 5 item is the same plant.",
+   "recommendation": "Add a dated line for May 12, 2026 to Status Detail below the October 20, 2026 line already proposed in this batch, with the May 12 minutes link on its own line. Do not change the status, which stays pre-construction.",
+   "researcher_notes": "The May 5, 2026 minutes of the Special Called Meeting, item on retaining Gentry Locke and authorizing negotiation, is at the first link. The May 12, 2026 regular meeting minutes, agenda item 11b Dominion Energy, say 'Representatives from Dominion Energy provided an overview of the Cumberland Energy Center Project', and citizens spoke for and against the Dominion project under public comment. The May 5 minutes call the project a possible power generating project without naming the plant, so the May 12 minutes are the link that ties them together. No site address or capacity is given in either.",
+   "refs": [
+    "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05052026-751",
+    "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05122026-755"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05052026-751",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Minutes of the May 5, 2026 special called meeting. Item 2 of the motion reads: authorized to negotiate with Dominion Energy Virginia regarding the location of a power generating facility in Cumberland."
+    },
+    {
+     "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05122026-755",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Minutes of the May 12, 2026 regular meeting, item 11b: Representatives from Dominion Energy provided an overview of the Cumberland Energy Center Project."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Tallmadge Power Station",
+   "concern_type": "Status Detail",
+   "question": "Should the Tallmadge Power Station record carry an earlier announced step from the Strasburg planning papers of October 2025?",
+   "finding": "Strasburg Planning Commission minutes of October 28, 2025 say the developer's first design showed two natural gas turbines in place of diesel generators. Minutes of February 24, 2026 say the design was moving to a mix of generators and gas turbines, possibly only one turbine. The State Corporation Commission application of September 2026 names ten turbines of about 389 MW, so the early town figures were superseded.",
+   "recommendation": "Keep ten turbines and 389 MW from the State Corporation Commission application. Add an announced milestone for October 2025 with the October 28, 2025 minutes link, and add a note that the Strasburg Town Council said on July 14, 2026 that the project was approved by right and needed no special use permit.",
+   "researcher_notes": "The October 28, 2025 Planning Commission minutes quote the town planner: 'Their initial design they are showing two turbines instead of having diesel generators.' The February 24, 2026 minutes quote: 'they are looking at a mixture of generators and natural gas turbines.' The July 14, 2026 Town Council minutes, mayor's statement, say the developer bought the property in 2024 and that Project Tallmadge did not require Town Council approval or a special use permit. At the same meeting speakers named nine to eighteen turbines, ten turbines and 320 or 400 MW. Those are public comments, not filed documents, so they are not used for capacity.",
+   "refs": [
+    "https://strasburgva.com/media/23816",
+    "https://strasburgva.com/media/24801",
+    "https://strasburgva.com/media/25346"
+   ],
+   "verifications": [
+    {
+     "url": "https://strasburgva.com/media/23816",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Strasburg Planning Commission minutes, October 28, 2025, planner's report: Their initial design they are showing two turbines instead of having diesel generators."
+    },
+    {
+     "url": "https://strasburgva.com/media/24801",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Strasburg Planning Commission minutes, February 24, 2026: a mixture of generators and natural gas turbines."
+    },
+    {
+     "url": "https://strasburgva.com/media/25346",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Strasburg Town Council minutes, July 14, 2026, mayor's statement: Project Tallmadge did not require Town Council approval or a Special Use Permit."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Takanock Strasburg Data Center power station",
+   "concern_type": "capacity",
+   "question": "Can the Takanock Strasburg data center record get a diesel generator count now?",
+   "finding": "A resident told the Strasburg Town Council on July 14, 2026 that Takanock's May 13, 2026 filing with the Virginia Department of Environmental Quality asked for air permits for about 80 diesel generators for data center number one. The town staff report of September 8, 2026 says one of the developer's air permits was approved and is expected to substantially reduce the number of proposed diesel generators.",
+   "recommendation": "Keep capacity blank. Ask the Department of Environmental Quality for the draft permit text of application 81958-1 and the May 13, 2026 separate source request, and fill the count and rating from the permit when it is public.",
+   "researcher_notes": "The 80 generator figure is a resident's reading of the filing in the July 14, 2026 Town Council minutes, public comment by Paula Knight. It names no rating per generator, and the staff later said the number would fall. It is therefore not a citable count. The separate source request is the filing that treats the data center and the Tallmadge gas turbines as two sources. The Tallmadge Power Station record covers the gas turbines; this record covers the diesel or gas backup fleet at the data center.",
+   "refs": [
+    "https://strasburgva.com/media/25346",
+    "https://strasburgva.com/media/25781"
+   ],
+   "verifications": [
+    {
+     "url": "https://strasburgva.com/media/25346",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Strasburg Town Council minutes, July 14, 2026, public comment: a request for separate source determination to the DEQ air permit manager; the filing speaks of diesel generators for data center number one."
+    },
+    {
+     "url": "https://strasburgva.com/media/25781",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Strasburg Town Council minutes, September 8, 2026, town manager's report: The applicant has received approval for one of its Department of Environmental Quality permits, which is expected to substantially reduce the number of proposed diesel generators."
+    }
+   ]
   }
  ],
  "monitor": [
@@ -744,6 +840,31 @@
    ],
    "researcher_notes": "Combined-cycle units in 2035, 2038 or 2040 and turbine units in 2036, 2037 or 2043 appear only in alternative portfolios, in Appendix 1 on PDF pages 106 to 110. The Company Preferred Plan does not include them. Source is the 2026 Integrated Resource Plan Update at https://www.scc.virginia.gov/docketsearch/DOCS/8f6q01%21.PDF. Recheck after Dominion's full Virginia plan due in 2027.",
    "record_id": "us-va:watch:dominion-2026-alternative-portfolio-gas"
+  },
+  {
+   "plant_name": "Amazon Warrenton Blackwell Road Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Amazon Data Services [100%]",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-7100b1e660a143b4945982a02ee7a8c3.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-7100b1e660a143b4945982a02ee7a8c3.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Town of Warrenton Board of Zoning Appeals packet of May 5, 2026, reprinted FauquierNow story. It says the Amazon Web Services representative was asked about turning on its approximately 24 generators in a power outage. The packet's cover memo says there is an existing stay of approvals relating to the data center."
+    }
+   ],
+   "researcher_notes": "Amazon Data Services holds a special use permit, SUP 22-03, for a 220,000 square foot data center at Blackwell Road and Lee Highway in Warrenton, Fauquier County. The Board of Zoning Appeals packet of May 5, 2026 reprints a news story in which an Amazon representative speaks of the site's approximately 24 generators. No source gives the generator rating, so the total cannot be put against the 50 MW limit. Town papers from 2024 say Amazon redacted its noise study for generators and air chillers from the public site plan. The DEQ permit harvest for Virginia has no air permit for this address. The same packet says approvals for the data center are under a court stay. Recheck when DEQ posts an air permit or the court case ends. Amazon Data Services already exists as an entity in GEM."
   }
  ],
  "newplants": [
@@ -19810,7 +19931,7 @@
    ]
   },
   {
-   "plant_name": "Gainesville Crossing Data Campus Building 1 power station",
+   "plant_name": "Gainesville Crossing Data Campus power station",
    "gem_plant_id": "",
    "country": "United States",
    "fields": {
@@ -19862,7 +19983,7 @@
     "Start year": "the permit does not give one.",
     "Developer Corscale named in news; the permit names GCDC Purc": "Developer Corscale named in news; the permit names GCDC Purchaser Phase 1 LLC. Check the entity table."
    },
-   "researcher_notes": "Virginia DEQ permit 74241-4 dated 2026-07-29 lists 65 emergency diesel generators with a summed electrical rating of 146.25 MW. The ratings are in the equipment table of the permit, read by hand, in ekW or kW electrical units. The site address is in the permit header: Building 1, 13760 University Boulevard, Gainesville. All 65 generators were first permitted on November 17, 2022; the July 2026 permit amends that. The earlier automatic count of 165 engines was wrong. Status is a guess of construction or operation; two data center listing sites report the building operating in 2025, so please confirm.  The owner is the permit holder named on page 1. Unit 1 is the group the source describes as Diesel generators 2.25 MW.",
+   "researcher_notes": "Virginia DEQ permit file 74241, approved July 29, 2026, holds three permit documents for the Gainesville Crossing Data Campus: Building 1 (GCDC Purchaser Phase 1 LLC, 13760 University Boulevard), Building 2 (GCDC Purchaser Phase 2 LLC, 13710 University Boulevard) and Buildings 4 and 5 with the security operations center. Together they list 229 emergency diesel generators with a summed electrical rating of 567.05 MW: 65 MTU sets of 2,250 ekW in Building 1 (PDF page 5), 65 Caterpillar 3516C sets of 2,250 ekW in Building 2 (page 22), 98 MTU 20V4000 sets of 2,800 ekW in Buildings 4 and 5 and one 150 ekW set (page 39). Building 3 is permitted separately and is the Amazon IAD-264 record. The batch first counted Building 1 only (65 sets, 146.25 MW); a hand count on 2026-12-02 found the other buildings in the same file. Status of Building 1 is a guess of construction; two data center listing sites report it operating in 2025, so please confirm. The owner is Corscale, the campus developer; the permits name its per-building companies.",
    "action": "Add this plant and its units to the database as new records. Status and capacity come from the permit link.",
    "record_id": "us-va:new:gainesville-crossing-data-campus",
    "units": [
@@ -19920,6 +20041,171 @@
       }
      ],
      "researcher_notes": "DEQ permit text loaded and the permit rating appears in the equipment table."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "65",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "146.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Captive Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Backup Power Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Virginia DEQ permit 74241, approved July 29, 2026, PDF page 22: Caterpillar 3516C, 2,250 ekW, Ref. 66 through 130, Building 2, 13710 University Boulevard. The link checker passed on the model and rating on 2026-12-02."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+       ]
+      }
+     ],
+     "researcher_notes": "The Building 2, 13710 University Boulevard permit document inside the same DEQ file, PDF page 22, lists 65 Caterpillar 3516C diesel generator sets of 2,250 ekW each, Ref. 66 through 130. The permit, the county records and the listing sites were searched for an installation date and none gives one, so the unit is pre-construction from the July 2026 permit."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "98",
+      "Capacity Per Engine": "2.8",
+      "Capacity (MW)": "274.4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Captive Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Backup Power Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Virginia DEQ permit 74241, approved July 29, 2026, PDF page 39: MTU 20V4000 DS2800, 2,800 ekW, Ref. 180 through 277, Buildings 4 and 5. The link checker passed on the model and rating on 2026-12-02."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+       ]
+      }
+     ],
+     "researcher_notes": "The Buildings 4 and 5 permit document inside the same DEQ file, PDF page 39, lists 98 MTU 20V4000 DS2800 diesel generator sets of 2,800 ekW each, Ref. 180 through 277. The permit, the county records and the listing sites were searched for an installation date and none gives one, so the unit is pre-construction from the July 2026 permit."
+    },
+    {
+     "unit_name": "4",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.15",
+      "Capacity (MW)": "0.15",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Captive Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ],
+      "Backup Power Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Virginia DEQ permit 74241, approved July 29, 2026, PDF page 39: MTU 6R0113 DS150, 150 ekW, Ref. SEC1, the campus security operations center. The link checker passed on the model and rating on 2026-12-02."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://www.deq.virginia.gov/home/showpublisheddocument/35467/639213635754630000"
+       ]
+      }
+     ],
+     "researcher_notes": "The the campus security operations center permit document inside the same DEQ file, PDF page 39, lists 1 MTU 6R0113 DS150 diesel generator sets of 150 ekW each, Ref. SEC1. The permit, the county records and the listing sites were searched for an installation date and none gives one, so the unit is pre-construction from the July 2026 permit."
     }
    ]
   },
@@ -20203,7 +20489,7 @@
    "not_found": {
     "Start year": "the permit does not give one."
    },
-   "researcher_notes": "Virginia DEQ permit 41064-8 dated 2018-08-10 lists 28 emergency diesel generators with a summed electrical rating of 64.5 MW. The ratings are in the equipment table of the permit, read by hand, in ekW or kW electrical units. The site address is in the permit header: 18155 Technology Drive, Culpeper. The permits for the site date from 2008 to 2018. The earlier permits date back to 2008, so the status is operating, but no source says so directly; please confirm.  The owner is the permit holder named on page 1. Unit 1 is the group the source describes as Diesel generators 2.5 MW. Unit 2 is the group the source describes as Diesel generators 2.25 MW. Unit 3 is the group the source describes as Diesel generators 1.5 MW.",
+   "researcher_notes": "Virginia DEQ permit 41064-8 dated 2018-08-10 lists 26 emergency diesel generators with a summed electrical rating of 59.5 MW (hand count of 2026-12-02; the first count had 18 sets of 2,500 kWe where the table has 16). The ratings are in the equipment table of the permit, read by hand, in ekW or kW electrical units. The site address is in the permit header: 18155 Technology Drive, Culpeper. The permits for the site date from 2008 to 2018. The earlier permits date back to 2008, so the status is operating, but no source says so directly; please confirm.  The owner is the permit holder named on page 1. Unit 1 is the group the source describes as Diesel generators 2.5 MW. Unit 2 is the group the source describes as Diesel generators 2.25 MW. Unit 3 is the group the source describes as Diesel generators 1.5 MW.",
    "action": "Add this plant and its units to the database as new records. Status and capacity come from the permit link.",
    "record_id": "us-va:new:equinix-culpeper-cu1-4-data-center",
    "units": [
@@ -20213,9 +20499,9 @@
       "Fuel": "fossil liquids: diesel",
       "Status": "operating",
       "Turbine/Engine Technology": "internal combustion",
-      "Number Of Engines": "18",
+      "Number Of Engines": "16",
       "Capacity Per Engine": "2.5",
-      "Capacity (MW)": "45.0",
+      "Capacity (MW)": "40.0",
       "Captive industry use": "power",
       "Captive industry type": "data center",
       "Captive non-industry use": "none",
@@ -20260,7 +20546,7 @@
        ]
       }
      ],
-     "researcher_notes": "DEQ permit text loaded and the permit rating appears in the equipment table."
+     "researcher_notes": "DEQ permit 41064-8, PDF pages 5 and 6: Caterpillar 3516C sets of 2,500 kWe: DCB-A to DCB-F (6), DCC-A to DCC-D (4), DCD-A to DCD-C (3) and DCD-D, DCD-E, DCD-R (3), 16 in all."
     },
     {
      "unit_name": "2",
@@ -24344,7 +24630,7 @@
     "Start year": "searched the permit text and the aggregator pages opened; none states when the engines started.",
     "Owner(s)": "searched entity records and the permit; the permit names the company above."
    },
-   "researcher_notes": "The source is a Virginia Department of Environmental Quality air permit, number 74120-7, issued July 11, 2025 (https://www.deq.virginia.gov/home/showpublisheddocument/25835/638880859260730000). Its equipment table lists VA3 25 Kohler sets of 1,500 ekW. VA4 and VA5 20 sets each and VA6 16 sets of 3,250 ekW, with one 1,500 ekW set each. VA7 24 sets of 3,250 ekW and one 1,500 ekW set. That is 109 engines. The summed electrical nameplate is 303.5 MW across 109 engines. Engine sizes are electrical ratings; horsepower is not used. The site address in the permit is 44245, 44760 and 44761 Gigabit Plaza, Ashburn, Loudoun County. VA3 to VA6 are shown as operating and VA7 as under construction on aggregator pages, so the status is marked as needing a second source. The point is approximate and was set by address search or town center. The owner is the permit holder or its parent as named in the permit; no start year was found in the permit or the sources opened. Unit 1 is the group the source describes as 24 generators, 3,250 kWe, construction. Unit 2 is the group the source describes as 56 generators, 3,250 kWe, operating. Unit 3 is the group the source describes as 1 generators, 1,500 kWe, construction. Unit 4 is the group the source describes as 28 generators, 1,500 kWe, operating.",
+   "researcher_notes": "The source is a Virginia Department of Environmental Quality air permit, number 74120-7, issued July 11, 2025 (https://www.deq.virginia.gov/home/showpublisheddocument/25835/638880859260730000). Its equipment table lists VA3 25 Kohler sets of 1,500 ekW. VA4 and VA5 20 sets each and VA6 16 sets of 3,250 ekW, with one 1,500 ekW set each. VA7 24 sets of 3,250 ekW and one 1,500 ekW set. That is 109 engines. The summed electrical nameplate is 306.2 MW across 109 engines, counting the 27 Kohler sets at their 1,600 ekW nameplate rather than the 1,500 ekW they are de-rated to (hand count of 2026-12-02). Engine sizes are electrical ratings; horsepower is not used. The site address in the permit is 44245, 44760 and 44761 Gigabit Plaza, Ashburn, Loudoun County. VA3 to VA6 are shown as operating and VA7 as under construction on aggregator pages, so the status is marked as needing a second source. The point is approximate and was set by address search or town center. The owner is the permit holder or its parent as named in the permit; no start year was found in the permit or the sources opened. Unit 1 is the group the source describes as 24 generators, 3,250 kWe, construction. Unit 2 is the group the source describes as 56 generators, 3,250 kWe, operating. Unit 3 is the group the source describes as 1 generators, 1,500 kWe, construction. Unit 4 is the 27 Kohler sets of 1,600 ekW, operating. Unit 5 is the one Cummins set of 1,500 ekW in VA6, operating.",
    "action": "Create the plant NTT Ashburn Gigabit Plaza Data Center power station in Virginia with the 4 unit rows below, all diesel internal combustion engines with Backup Power yes. Total 303.5 MW.",
    "units": [
     {
@@ -24539,9 +24825,9 @@
       "Fuel": "fossil liquids: diesel",
       "Status": "operating",
       "Turbine/Engine Technology": "internal combustion",
-      "Number Of Engines": "28",
-      "Capacity Per Engine": "1.5",
-      "Capacity (MW)": "42.0",
+      "Number Of Engines": "27",
+      "Capacity Per Engine": "1.6",
+      "Capacity (MW)": "43.2",
       "Captive industry use": "power",
       "Captive industry type": "data center",
       "Captive non-industry use": "none",
@@ -24573,7 +24859,7 @@
        "ok": true,
        "contains_value": true,
        "name_found": true,
-       "note": "A Virginia DEQ air permit, number 74120-7, issued July 11, 2025. The engine table and the facility address 44245, 44760 and 44761 Gigabit Plaza, Ashburn are in the permit text."
+       "note": "DEQ permit 74120-7 equipment table, PDF pages 5 and 6: the Kohler KD45V20 sets are listed at 1,600 ekW de-rated to 1,500 ekW. The link checker passed on \"de-rated\" and \"1,600\" on 2026-12-02."
       },
       {
        "url": "https://baxtel.com/campus/ntt-ashburn-megawatt-drive-campus",
@@ -24594,7 +24880,70 @@
        ]
       }
      ],
-     "researcher_notes": "A Virginia DEQ air permit, number 74120-7, issued July 11, 2025. The engine table and the facility address 44245, 44760 and 44761 Gigabit Plaza, Ashburn are in the permit text. A Baxtel campus page lists the NTT Ashburn campus as operational."
+     "researcher_notes": "DEQ permit 74120-7, PDF pages 5 and 6: 25 Kohler KD45V20 sets in VA3 and one each in VA4 and VA5 (Gen4H, Gen5H), each 1,600 ekW \"de-rated to\" 1,500 ekW. GEM records nameplate, so 1,600 ekW is used."
+    },
+    {
+     "unit_name": "5",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.5",
+      "Capacity (MW)": "1.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25835/638880859260730000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25835/638880859260730000"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25835/638880859260730000"
+      ],
+      "Status Data Source": [
+       "https://baxtel.com/campus/ntt-ashburn-megawatt-drive-campus"
+      ],
+      "Captive Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25835/638880859260730000"
+      ],
+      "Backup Power Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25835/638880859260730000"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25835/638880859260730000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEQ permit 74120-7 equipment table, PDF pages 5 and 6: the Kohler KD45V20 sets are listed at 1,600 ekW de-rated to 1,500 ekW. The link checker passed on \"de-rated\" and \"1,600\" on 2026-12-02."
+      },
+      {
+       "url": "https://baxtel.com/campus/ntt-ashburn-megawatt-drive-campus",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Baxtel campus page lists the NTT Ashburn campus as operational."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2018",
+       "period": "March",
+       "sources": [
+        "https://baxtel.com/campus/ntt-ashburn-megawatt-drive-campus",
+        "https://ntt.com/en/about-us/press-releases/news/article/2018/0320.html"
+       ]
+      }
+     ],
+     "researcher_notes": "DEQ permit 74120-7, PDF page 6: one Cummins QSK50-G5 set of 1,500 ekW in VA6 (Gen6H)."
     }
    ],
    "record_id": "us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station"
@@ -27055,6 +27404,235 @@
     }
    ],
    "record_id": "us-va:new:yondr-jk-2-aldie-data-center-power-station"
+  },
+  {
+   "plant_name": "Otterdam Technology Group Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Greensville",
+    "City": "Jarratt",
+    "Other Name(s)": "Otterdam Technology Group data center campus; SP-3-2025",
+    "Latitude": "36.81423",
+    "Longitude": "-77.46818",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Otterdam Technology Group LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2010142025.pdf?t=202510140946000"
+    ],
+    "Owners Data Source": [
+     "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2010142025.pdf?t=202510140946000"
+    ],
+    "links": [
+     "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2010142025.pdf?t=202510140946000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Planning Commission agenda packet for October 14, 2025. The application summary reads: Location State Highway 614, Otterdam Road, Jarratt, VA; request to construct up to eight data center buildings; Applicant Otterdam Technology Group LLC. The planned uses table reads Natural Gas Plant/Storage: 7.2 acres."
+    },
+    {
+     "url": "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Board of Supervisors minutes of December 1, 2025. The SP-3-2025 entry says the campus includes a natural gas plant and storage facility and a 10-acre Power Storage Facility, and the Board approved the special use permit with its conditions."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2025",
+     "period": "December",
+     "sources": [
+      "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the county planning and Board of Supervisors papers for this campus; none gives a construction or start year, and they say phasing depends on market demand and power supply.",
+    "Capacity (MW)": "Searched the county planning staff report, the applicant statements and the Board of Supervisors minutes; they give the size of the natural gas plant as acres only and give no megawatts or turbine count.",
+    "Turbine/Engine Technology": "Searched the same county papers; they name a natural gas plant and storage facility but no turbine or engine type.",
+    "Backup Power": "The papers say the campus has on-site power generation and backup power but do not say whether the gas plant is the backup or the main supply.",
+    "Latitude/Longitude": "The county papers give the road and the tax parcels but no coordinates. The point is the center of Jarratt, which is near Otterdam Road, so it is approximate only."
+   },
+   "researcher_notes": "Otterdam Technology Group LLC applied on September 10, 2025 for special use permit SP-3-2025 to build up to eight data center buildings on about 186 acres of a 495-acre site on Otterdam Road near Jarratt in Greensville County. The Planning Commission recommended approval on October 14, 2025 by five to zero with two abstentions, and the Board of Supervisors approved it on December 1, 2025 in the Board minutes. The campus plan lists substations, a utility switchyard, a natural gas plant and storage facility of 7.2 acres, and a 10-acre power storage facility. The county papers say a power study with Mecklenburg Electric Cooperative and Dominion Energy is still under way and the gas study had not been submitted. A company manager told the commission that the power and the gas line are in place nearby. The owner is the applicant named in the packet, Otterdam Technology Group LLC, at the address 440 Monticello Ave, Suite 2200, Norfolk. The entity lookup found no existing entity with this name, so it is a new owner. The other research files for this batch and the DEQ permit harvest hold no record of this campus, so no air permit gives an engine count. A separate special use permit, SP-4-2025, covers a second Otterdam Road campus and is recorded as its own plant. The two may be one developer's phases, which the reviewer can check.",
+   "action": "Create the Otterdam Technology Group Data Center power station with one unit row. Leave capacity blank because no source gives megawatts. Set the point to Jarratt as an approximate location.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590"
+      ],
+      "Status Data Source": [
+       "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590"
+      ],
+      "Captive Data Source": [
+       "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Board of Supervisors minutes of December 1, 2025. The SP-3-2025 entry says the campus includes a natural gas plant and storage facility and a 10-acre Power Storage Facility, and the Board approved the special use permit with its conditions."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "December",
+       "sources": [
+        "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the natural gas plant and storage facility in the planning papers. The Board of Supervisors minutes of December 1, 2025 say the campus includes 'a natural gas plant and storage facility' and the Board approved special use permit SP-3-2025. The October 14, 2025 Planning Commission packet, planned uses table, lists Natural Gas Plant/Storage at 7.2 acres. No megawatts are given."
+    }
+   ],
+   "record_id": "us-va:new:otterdam-technology-group-data-center-power-station"
+  },
+  {
+   "plant_name": "MAMaC Tech Campus One Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Greensville",
+    "City": "Jarratt",
+    "Other Name(s)": "North MAMaC data center campus; SP-4-2025",
+    "Latitude": "36.81423",
+    "Longitude": "-77.46818",
+    "Location accuracy": "approximate",
+    "Owner(s)": "MAMaC Tech Campus One LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110"
+    ],
+    "Owners Data Source": [
+     "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250"
+    ],
+    "links": [
+     "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250",
+     "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Planning Commission agenda packet for November 12, 2025. The staff report for SP-4-2025, MAMaC Tech Campus One LLC, says the campus includes up to twelve data center buildings and 'includes on-site power generation and backup power i.e. substations and natural gas plants'. The planned uses table reads Natural Gas Plant/Storage: 15 acres. The application was submitted September 17, 2025."
+    },
+    {
+     "url": "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Board of Supervisors minutes of January 5, 2026. The hearing entry for SP-4-2025 MAMaC-Tech Campus One LLC (North MAMaC) says the project will include twelve data centers located on Otterdam Road and the Board voted to approve it with all conditions."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "January",
+     "sources": [
+      "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the county planning and Board of Supervisors papers for this campus; none gives a construction or start year, and they say phasing depends on market demand and power supply.",
+    "Capacity (MW)": "Searched the county planning staff report, the applicant statements and the Board of Supervisors minutes; they give the size of the natural gas plant as acres only and give no megawatts or turbine count.",
+    "Turbine/Engine Technology": "Searched the same county papers; they name a natural gas plant and storage facility but no turbine or engine type.",
+    "Backup Power": "The papers say the campus has on-site power generation and backup power but do not say whether the gas plant is the backup or the main supply.",
+    "Latitude/Longitude": "The county papers give the road and the tax parcels but no coordinates. The point is the center of Jarratt, which is near Otterdam Road, so it is approximate only."
+   },
+   "researcher_notes": "MAMaC Tech Campus One LLC applied on September 17, 2025 for special use permit SP-4-2025 to build up to twelve data center buildings of about 5 million square feet on Otterdam Road near Jarratt in Greensville County. The lawyer for the applicant is Curata Partners. The Planning Commission recommended approval six to zero on November 12, 2025. The Board of Supervisors approved it on January 5, 2026 with a condition to break ground within six years. The staff report says the project will include electrical substations, back-up generators and a natural gas plant of 15 acres, and that each data center is expected to use 200 to 330 watts per square foot. An applicant representative said one building uses about 100 MW and that the gas line and power are near the site. The owner is the applicant named in the packet, MAMaC Tech Campus One LLC. The entity lookup found no existing entity with this name. The same staff report carries figures captioned for Otterdam Technology Group, so the same developer may be behind both Otterdam Road campuses. No DEQ air permit in the harvest covers this campus, so no engine count is available. It sits beside the Otterdam Technology Group campus approved under SP-3-2025, which is recorded as its own plant. The reviewer can merge the two if the developer confirms one site.",
+   "action": "Create the MAMaC Tech Campus One Data Center power station with one unit row. Leave capacity blank because no source gives megawatts. Set the point to Jarratt as an approximate location.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250",
+       "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110"
+      ],
+      "Status Data Source": [
+       "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250",
+       "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110"
+      ],
+      "Captive Data Source": [
+       "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250",
+       "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Planning Commission agenda packet for November 12, 2025. The staff report for SP-4-2025, MAMaC Tech Campus One LLC, says the campus includes up to twelve data center buildings and 'includes on-site power generation and backup power i.e. substations and natural gas plants'. The planned uses table reads Natural Gas Plant/Storage: 15 acres. The application was submitted September 17, 2025."
+      },
+      {
+       "url": "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Board of Supervisors minutes of January 5, 2026. The hearing entry for SP-4-2025 MAMaC-Tech Campus One LLC (North MAMaC) says the project will include twelve data centers located on Otterdam Road and the Board voted to approve it with all conditions."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "January",
+       "sources": [
+        "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the natural gas plant in the campus plan. The November 12, 2025 Planning Commission packet says the campus 'includes on-site power generation and backup power i.e. substations and natural gas plants' and lists Natural Gas Plant/Storage at 15 acres. The Board of Supervisors minutes of January 5, 2026 record approval of SP-4-2025. No megawatts are given."
+    }
+   ],
+   "record_id": "us-va:new:mamac-tech-campus-one-data-center-power-station"
   }
  ],
  "newunits": [
@@ -29092,6 +29670,94 @@
    ],
    "outcome": "verified",
    "note": "search result listing: Kentucky Utilities d/b/a Old Dominion Power Company plan of April 28, 2017; not opened further; no newer Virginia plan seen"
+  },
+  {
+   "url": "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2010142025.pdf?t=202510140946000",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://www.greensvillecountyva.gov/Planning%20Commissions%20Agenda%20-%2011122025.pdf?t=202510311619250",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://www.greensvillecountyva.gov/Board%20of%20Supervisors%20Minutes%2012012025.pdf?t=202601201416590",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://www.greensvillecountyva.gov/Documents%20Center/Agenda%20&%20Minutes/Board%20of%20Supervisors/2026/Minutes/Board%20of%20Supervisors%20Minutes%20-%2001052026.pdf?t=202609281024110",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05052026-751",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05122026-755",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://strasburgva.com/media/23816",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://strasburgva.com/media/24801",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://strasburgva.com/media/25346",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://strasburgva.com/media/25781",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
+  },
+  {
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/warrntonva-pubu/MEET-Packet-7100b1e660a143b4945982a02ee7a8c3.pdf",
+   "used_for": [
+    "document read"
+   ],
+   "outcome": "verified",
+   "note": "Passed url_verifier.py with the quoted sentence."
   }
  ]
 }

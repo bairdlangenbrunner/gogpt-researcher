@@ -85,6 +85,9 @@ BODIES = [
 ]
 # Bodies a script did not read. "why" says what was tried; "contact" says what a person does.
 NOT_POSTED = [
+    {"name": "Navajo County Board of Supervisors and Planning and Zoning Commission (meetings since 2024)", "county": "Navajo",
+     "why": "the county AgendaCenter holds only archived agendas for these two bodies (the newest files are from 2024), the county's agenda and board pages link only to its YouTube channel, and no Legistar, CivicClerk or NovusAGENDA site exists for the county (checked 2026-12-02); Cholla Power Plant is in Navajo County",
+     "contact": "Navajo County Clerk of the Board, www.navajocountyaz.gov/184/Board-of-Supervisors, phone 928-524-4000"},
     {"name": "Casa Grande City Council and Planning and Zoning Commission", "county": "Pinal",
      "why": "the AgendaCenter at www.casagrandeaz.gov answers but lists no files for any date range (a search from 2024 returned zero rows); the council packets sit on a separate meeting portal that was not found from the city site",
      "contact": "Casa Grande City Clerk, www.casagrandeaz.gov, listed on the city's contact page"},

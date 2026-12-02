@@ -188,3 +188,8 @@ Models: harvesters and the per-plant sweep on Sonnet; the scope-wide agent, reso
 - Every one of the 42 plants has a record or a plain answer, every lead has a record or a coverage answer, every validation item is cleared by an edit, and every queue request and every resource plan is answered.
 - The four air agencies each have a `permit_record` answer, and every data center site at the threshold has a `data_centers` answer.
 - All gates pass, `--closeout` prints CLOSE-OUT CLEAN and COMMENTS CLEAN, the deliverable pair is stamped fresh, and the `amalia` page is rebuilt and republished.
+
+## Stage status
+
+- Stages A to F (2026-12-01): see `batches/us-az/INDEX.md` and `batches/run_records/autonomous_run_20261201.md`. Packet `gogpt_batch_20261201_1514_ET_us-az_update`.
+- 2026-12-02: Maricopa County records were already reread in the run (120 documents). Navajo County posts no 2024 or later board or planning agendas a script can reach; its clerk is listed in the drafts file and in the harvester's not-posted list. The Tucson Electric Power and UniSource name variants were added to `irp_sheet.py`.
