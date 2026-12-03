@@ -55,19 +55,23 @@ def pull_first(cfg, skip=False, puller=None):
     return True
 
 
-def render(data, reviewer, title=None, cfg=None, reviewer_name=""):
-    """The page as one html string, from the shared builder with the GOGPT config. `reviewer` is the initials; `reviewer_name` the full name the copy for Chrome text uses."""
+def render(data, reviewer, title=None, cfg=None, reviewer_name="", sandbox=False):
+    """The page as one html string, from the shared builder with the GOGPT config. `reviewer` is the initials; `reviewer_name` the full name the copy for Chrome text uses.
+    A sandbox (testing) page gets no link to the decision store and no list of logged calls."""
+    if sandbox:
+        return core.render(data, reviewer, store.CONFIG, title=title, ledger_url="", root=None, reviewer_name=reviewer_name, sandbox=True)
     return core.render(data, reviewer, store.CONFIG, title=title, ledger_url=ledger_url(cfg), root=store.ROOT, reviewer_name=reviewer_name)
 
 
-def build(dirs, reviewer, export_csv=None, title=None, cfg=None, artifact=""):
+def build(dirs, reviewer, export_csv=None, title=None, cfg=None, artifact="", sandbox=False):
     """-> (html, data, pictures). pictures is {"artifact", "shown", "missing"}: the map pictures the page shows (asset names)
-    and the ones page `artifact` has not uploaded yet; the urls of the uploaded ones are filled into the data from ASSETS."""
+    and the ones page `artifact` has not uploaded yet; the urls of the uploaded ones are filled into the data from ASSETS.
+    sandbox=True builds a testing page: the real calls are laid over it like any page (so it shows what reviewers have decided), but every call made on it carries `sandbox`, which import_log.py refuses."""
     data = review_data.build(dirs, export_csv)
     store.overlay(data, {label: Path(d) for label, d in zip(data["dirs"], dirs)})
     shown = list(dict.fromkeys(i["asset"] for i in core_assets.images_in(data)))
     missing = core_assets.fill_urls(data, core_assets.load_manifest(ASSETS), artifact) if shown else []
-    return render(data, store.initials(reviewer), title, cfg, reviewer_name=reviewer), data, {"artifact": artifact, "shown": shown, "missing": missing}
+    return render(data, store.initials(reviewer), title, cfg, reviewer_name=reviewer, sandbox=sandbox), data, {"artifact": artifact, "shown": shown, "missing": missing}
 
 
 def write_pictures(path, pictures):
