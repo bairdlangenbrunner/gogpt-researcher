@@ -1,6 +1,6 @@
 # Utah: what only a person can do
 
-Batch of 2026-12-01. Packet `gogpt_batch_20261201_1451_ET_us-ut_update`. Review page: Amalia's page, Utah section.
+Batch of 2026-12-01, county records follow-on 2026-12-02. Packet `gogpt_batch_20261202_1950_ET_us-ut_update`. Review page: Amalia's page, Utah section.
 
 ## Most important
 
@@ -40,3 +40,9 @@ Eight owners are not in the entity system and are staged as entity records: Cree
 
 - Five PacifiCorp 2025 resource plan update proxy gas resources are watch items because no site or developer is named.
 - The Utah county records harvest was still running when the packet was built. Anything it finds goes into a follow-on batch.
+
+## Added on 2026-12-02
+
+- Grand County Clerk in Moab: the county agenda site holds nothing after 2022. Ask where current Commission and Planning Commission agendas are posted. The statewide public notice website is read in the meantime.
+- Duchesne County: ask the Planning Commission clerk for the Nine Mile Data LLC conditional use permit file approved April 2, 2026. The county notice does not give the size of the gas generation.
+- Iron County: ask the Clerk for E3 Platforms' Project Juniper presentation to the County Commission. A resident letter says it claims 300 MW or more of on-campus generation.

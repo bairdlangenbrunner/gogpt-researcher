@@ -145,4 +145,4 @@ Same stages as Wisconsin.
 
 ## Stage status
 
-- Stages A to F (2026-12-01): see `batches/us-ut/INDEX.md` and `batches/run_records/autonomous_run_20261201.md`. Packet `gogpt_batch_20261201_1451_ET_us-ut_update`. The 13 owners the plan list lacked are listed as not planners (checked 2026-12-02). The county records harvest that was still running when Utah merged is for a follow-on batch.
+- Stages A to F (2026-12-01): see `batches/us-ut/INDEX.md` and `batches/run_records/autonomous_run_20261201.md`. Packet `gogpt_batch_20261201_1451_ET_us-ut_update`. The 13 owners the plan list lacked are listed as not planners (checked 2026-12-02). The county records harvest finished on 2026-12-02 and its follow-on is in packet `gogpt_batch_20261202_1950_ET_us-ut_update` (three new plants and a QTS gas unit). Eagle Mountain and Salt Lake County are now read through their CivicClerk interface.

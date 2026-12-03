@@ -307,14 +307,16 @@
   },
   "local-planning-records": {
    "status": "searched",
-   "how": "Read the local records harvest in full and the Salt Lake County and Utah County agenda interfaces item by item. Bodies with no posted record are listed for a person: the Millard County, Fillmore, Delta, Juab County, Iron County, Tooele County and West Jordan clerks.",
-   "found": "No power project in the local records. The Cedar City lead was a false match.",
+   "how": "Read the local records harvest since 2024-01-01 in full: the statewide public notice website (5,872 documents), the AgendaCenter sites of Cedar City, Saratoga Springs, Box Elder County and Nephi, and the Eagle Mountain City and Salt Lake County meeting portals (579 and 740 files). Bodies with no posted record are listed for a person: the Millard County, Fillmore, Delta, Juab County, Iron County, Tooele County, West Jordan and Grand County clerks.",
+   "found": "Three new plants (Antelope Data Center in Iron County, Project Juniper in Iron County, Nine Mile Data Center in Duchesne County) and a gas unit at the QTS Eagle Mountain add. The earlier Cedar City lead was a false match.",
    "read": [
     "https://www.cedarcityut.gov/AgendaCenter/ViewFile/Minutes/_11192026-3195",
     "https://saltlakecounty.api.civicclerk.com/v1/Events",
-    "https://agenda.utahcounty.gov/api/public/agenda/meetings?year=2026&order=asc"
+    "https://agenda.utahcounty.gov/api/public/agenda/meetings?year=2026&order=asc",
+    "batches/us-ut/harvest/local_records.json",
+    "https://eaglemountainut.api.civicclerk.com/v1/Events"
    ],
-   "date": "2026-12-01"
+   "date": "2026-12-02"
   },
   "utah-legals": {
    "status": "searched",
@@ -325,6 +327,28 @@
    ],
    "date": "2026-12-01",
    "human_wall": "A person opens each notice on utahlegals.com and completes the challenge page to read the full text."
+  },
+  "local_records_followon": {
+   "status": "searched",
+   "how": "Read the quoted sentences of 552 harvest records with strong power wording, grouped by project, then opened the full saved text of each remaining candidate. Then read every Eagle Mountain City and Salt Lake County meeting file since 2024 through their meeting portals (579 and 740 files).",
+   "found": "Three adds: the Antelope Data Center power plants in Iron County, Project Juniper in Iron County and the Nine Mile Data Center in Duchesne County. Everything else was already in GEM or the batch, below 50 MW, a fuel cell project, or an ordinance with no named project. The Eagle Mountain records add the QTS on-site gas plant of about 200 MW from the January 28, 2025 Planning Commission minutes, staged as unit 2 of the QTS Eagle Mountain add. Salt Lake County records hold only a data center ordinance and a moratorium with no named project.",
+   "read": [
+    "https://www.utah.gov/pmn/files/1457855.pdf",
+    "https://www.utah.gov/pmn/sitemap/notice/1085723.html",
+    "https://www.utah.gov/pmn/files/1513429.pdf",
+    "https://www.utah.gov/pmn/files/1523026.pdf",
+    "https://www.utah.gov/pmn/files/1491521.pdf",
+    "https://www.utah.gov/pmn/files/1444799.pdf",
+    "https://www.utah.gov/pmn/sitemap/notice/1073369.html",
+    "https://www.utah.gov/pmn/files/1240359.pdf",
+    "https://www.utah.gov/pmn/files/1478035.pdf",
+    "https://www.utah.gov/pmn/files/1493235.pdf",
+    "batches/us-ut/harvest/local_records.json",
+    "https://eaglemountainut.api.civicclerk.com/v1/Events",
+    "https://saltlakecounty.api.civicclerk.com/v1/Events",
+    "https://www.utah.gov/pmn/files/1232551.pdf"
+   ],
+   "date": "2026-12-02"
   }
  },
  "queues": {
@@ -755,6 +779,39 @@
    "plant_id": "",
    "note": "Site 16399, Volition Industries in Spanish Fork, notice of intent November 9, 2026: molten carbonate fuel cells, about 450 MW, used instead of combustion. Fuel cells are not combustion units. The local records harvest read the Utah Public Notice Website for Spanish Fork city and Utah County planning and council notices since November 1, 2026; none named a generator fleet at this site.",
    "checked": "2026-12-01"
+  },
+  "pronghorn-antelope": {
+   "decision": "add",
+   "record_id": "us-ut:new:pronghorn-antelope-data-center-power-station",
+   "plant_id": "",
+   "note": "Iron County conditional use permit June 4, 2026, five 18-engine power plants, about 300 MW each, 1.5 GW at full buildout.",
+   "checked": "2026-12-02"
+  },
+  "juniper-e3": {
+   "decision": "add",
+   "record_id": "us-ut:new:project-juniper-power-station",
+   "plant_id": "",
+   "note": "Project Juniper, E3 Platforms, Iron County: natural gas generation named in the draft Iron Springs project area plan, Utah Inland Port Authority, October 2026. Capacity blank; a resident letter quotes 300+ MW.",
+   "checked": "2026-12-02"
+  },
+  "nine-mile-myton": {
+   "decision": "add",
+   "record_id": "us-ut:new:nine-mile-data-center-power-station",
+   "plant_id": "",
+   "note": "Duchesne County permit April 2, 2026, natural gas generation named in a Grand County staff report, capacity blank.",
+   "checked": "2026-12-02"
+  },
+  "provo-airport-self-serve": {
+   "decision": "nothing_found",
+   "note": "Provo City Planning Commission report of action of February 26, 2025, https://www.utah.gov/pmn/files/1240359.pdf, item 1: an individual, Jon Jensen, asked for a text amendment adding data centers and self-serve power plants to the airport zones. No company, site or plant was named. The Provo Municipal Council minutes of April 28, 2026, https://www.utah.gov/pmn/files/1432509.pdf, item 6, amended the data center code's power generation rules. No Provo record names a gas plant project.",
+   "checked": "2026-12-02",
+   "source": "https://www.utah.gov/pmn/files/1240359.pdf"
+  },
+  "spanish-fork-volition": {
+   "decision": "no_generators",
+   "note": "Spanish Fork City Council minutes and Volition's presentation of August 18, 2026, https://www.utah.gov/pmn/files/1478035.pdf, and the City Council minutes of September 1, 2026, https://www.utah.gov/pmn/files/1493235.pdf, cover the Title 15 ordinance for data centers that make their own power, put forward by Volition. The air permit notice DAQE-IN163550001-26 describes 393 MW of fuel cells and a covenant of no diesel. Fuel cells are out of scope, and no gas engine or turbine is named.",
+   "checked": "2026-12-02",
+   "source": "https://www.utah.gov/pmn/files/1478035.pdf"
   }
  },
  "irp_plans": {
@@ -1001,6 +1058,18 @@
   "us-ut:new:drunkards-wash-energy-power-station": {
    "decision": "not_a_duplicate",
    "evidence": "Searched the unfiltered export for Drunkards Wash and for gas plants in Emery County. The nearest GEM plants are the Huntington coal plant 9.1 km and the Hunter coal plant 20.1 km away, neither with a gas unit. No other add in Emery County in this batch."
+  },
+  "us-ut:new:pronghorn-antelope-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's Iron County plant is Red Butte Energy Centre, BrightNight, about 12 miles west, a different owner and site; a resident letter names Antelope and Red Butte as separate projects. No same-county adds in the batch."
+  },
+  "us-ut:new:project-juniper-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearest GEM plant is Red Butte Energy Centre in Iron County, BrightNight; Project Juniper is E3 Platforms on a different site and the Pronghorn Antelope add is a separate developer. No staged record names Juniper."
+  },
+  "us-ut:new:nine-mile-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant in Duchesne County. The batch has no staged record for Nine Mile or Energence."
   }
  }
 }

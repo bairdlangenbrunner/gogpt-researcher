@@ -14,9 +14,14 @@ air permit exists. Two routes were proven on 2026-12-01 and neither needs a sign
                its attached files at /pmn/files/<id>.pdf. This one route covers every county, city and town in the
                state, including the Millard, Juab, Iron, Tooele, Salt Lake, Utah and Box Elder bodies, so each
                lead name, GEM plant name and power word is searched statewide.
-  agendacenter CivicPlus AgendaCenter sites (Cedar City, Saratoga Springs, Box Elder County, Nephi, Grand County,
-               Eagle Mountain): a GET of /AgendaCenter/Search/ over the date range lists every agenda and minutes
-               file. Every file is downloaded and read.
+  agendacenter CivicPlus AgendaCenter sites (Cedar City, Saratoga Springs, Box Elder County, Nephi): a GET of
+               /AgendaCenter/Search/ over the date range lists every agenda and minutes file. Every file is downloaded
+               and read.
+  civicclerk   Eagle Mountain City and Salt Lake County (checked 2026-12-02): the open OData API at
+               <host>.api.civicclerk.com/v1/Events lists every meeting and its published files; the reader is the one
+               scopes/us-ky/harvest_local.py proved. Eagle Mountain moved off AgendaCenter (its /AgendaCenter is a 404 on
+               the city's WordPress site), and Grand County's AgendaCenter holds nothing after 2022, so Grand County is
+               read only through the statewide notices.
 
 The generic readers (the plain-request-then-fetch.py document download with OCR, the AgendaCenter parser, the page
 lister) are the ones scopes/us-va/harvest_local.py proved; they are loaded from there, not copied.
@@ -48,6 +53,7 @@ from harvest_lib import REPO, clean_ws, report_failure, sentences, tag_batch  # 
 from paths import load_scope_module, scope_work  # noqa: E402
 
 _va = load_scope_module("us-va", "harvest_local")
+_ky = load_scope_module("us-ky", "harvest_local")
 _hp = load_scope_module("us-ut", "harvest_permits")
 Net, doc, read, parse_agendacenter = _va.Net, _va.doc, _va.read, _va.parse_agendacenter
 list_agendacenter = _va.list_agendacenter_va
@@ -67,14 +73,19 @@ def _ac(slug, name, county, host):
     return {"id": slug, "name": name, "county": county, "reader": "agendacenter", "site": f"https://{host}"}
 
 
+def _civic(slug, name, county, host):
+    return {"id": slug, "name": name, "county": county, "reader": "civicclerk", "site": f"https://{host}.portal.civicclerk.com",
+            "api": f"https://{host}.api.civicclerk.com/v1"}
+
+
 BODIES = [
     {"id": "pmn", "name": "Utah Public Notice Website (every public body in the state)", "county": "", "reader": "pmn", "site": PMN},
     _ac("cedar-city", "Cedar City", "Iron", "www.cedarcityut.gov"),
     _ac("saratoga-springs", "Saratoga Springs", "Utah", "www.saratogasprings-ut.gov"),
     _ac("box-elder", "Box Elder County", "Box Elder", "www.boxeldercountyut.gov"),
     _ac("nephi", "Nephi City", "Juab", "nephi.utah.gov"),
-    _ac("grand", "Grand County", "Grand", "www.grandcountyutah.net"),
-    _ac("eagle-mountain", "Eagle Mountain City", "Utah", "eaglemountain.gov"),
+    _civic("eagle-mountain", "Eagle Mountain City", "Utah", "eaglemountainut"),
+    _civic("salt-lake", "Salt Lake County (Council and Planning)", "Salt Lake", "saltlakecounty"),
 ]
 
 # Bodies whose own site posts nothing reachable by script; pmn is still searched for them. A person asks the clerk.
@@ -95,8 +106,9 @@ NOT_POSTED = [
      "why": "the county site is unreachable from here (connection refused); the statewide notices are read", "contact": "the Tooele County Clerk"},
     {"id": "west-jordan", "name": "West Jordan City", "county": "Salt Lake",
      "why": "westjordan.utah.gov has no AgendaCenter (404); the statewide notices are read", "contact": "the West Jordan City Recorder"},
-    {"id": "salt-lake", "name": "Salt Lake County Council", "county": "Salt Lake",
-     "why": "agendas sit behind a script portal (CivicClerk); the statewide notices are read", "contact": "the Salt Lake County Clerk"},
+    {"id": "grand", "name": "Grand County Commission", "county": "Grand",
+     "why": "the county AgendaCenter holds nothing after 2022 (checked 2026-12-02); the statewide notices are read",
+     "contact": "the Grand County Clerk in Moab"},
     {"id": "utah-county", "name": "Utah County Commission", "county": "Utah",
      "why": "agendas sit behind a script portal (eScribe); the statewide notices are read", "contact": "the Utah County Clerk"},
 ]
@@ -275,7 +287,8 @@ def list_pmn(net, body, since, until, terms=(), **_):
     return docs if ok_any else None
 
 
-LISTERS = {"pmn": list_pmn, "agendacenter": list_agendacenter}
+LISTERS = {"pmn": list_pmn, "agendacenter": list_agendacenter,
+           "civicclerk": lambda net, body, since, until, **_: _ky.list_civicclerk(net, body, since, until)}
 
 
 # ------------------------------------------------------------- findings ---

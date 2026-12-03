@@ -9,7 +9,7 @@ Every item below was applied or settled on 2026-12-02; the status line under eac
 - Stage B: re-run harvest_local for Maricopa County and Navajo (0 documents and address warnings in the last run); run irp_plans.py on scopes/us-az/irp_plans.json.
 
 ## Utah Stage A
-- Status 2026-12-02: site access row added; the 13 owners were already listed as not planners. The county records harvest never wrote its output on 2026-12-01 and was rerun.
+- Status 2026-12-02: site access row added; the 13 owners were already listed as not planners. The county records harvest never wrote its output on 2026-12-01; it was rerun, read in full on 2026-12-02, and its follow-on is in packet `gogpt_batch_20261202_1950_ET_us-ut_update`.
 - site_access and fetch_routes: daqpermitting.utah.gov plain requests, POST /ajax_report_data with csrf; psc.utah.gov curl 403, use fetch_page, WP JSON 40 per page; pscdocs.utah.gov plain GET; www.utah.gov/pmn POST search with csrf; deq.utah.gov fetch.py.
 - Stage C: add 13 owners to scopes/us-ut/irp_plans.json under utilities or not_planners (Bridger Valley, Dixie Power, Garkane, Moon Lake, Mt. Wheeler cooperatives; Creekstone, Will-Power OH, Enyo, Mosida, BrightNight, NEVCO project companies).
 

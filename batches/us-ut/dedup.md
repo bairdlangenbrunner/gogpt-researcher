@@ -1,6 +1,6 @@
 # Duplicate check, us-ut
 
-Run 2026-12-01 14:04 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-02 19:42 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Aligned WJU West Jordan Data Center power station
 
@@ -115,3 +115,15 @@ No GEM plant of any fuel shares its name or sits within 10 kilometers of its poi
 ## Drunkards Wash Energy power station
 
 - Nearby: Huntington Power Plant (coal, operating, 1.0 km away), GEM location L100000104224.
+
+## Pronghorn Antelope Data Center power station
+
+- In this batch, same county: Project Juniper power station (us-ut:new:project-juniper-power-station).
+
+## Project Juniper power station
+
+- In this batch, same county: Pronghorn Antelope Data Center power station (us-ut:new:pronghorn-antelope-data-center-power-station).
+
+## Nine Mile Data Center power station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
