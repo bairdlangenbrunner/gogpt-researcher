@@ -72,7 +72,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
 from harvest_lib import (DOCKET_MAKER, DOCKET_SIZE, REPO, clean_ws, docket_cache, get,  # noqa: E402
-                         merge_facts, report_failure, sentences)
+                         log_download, merge_facts, report_failure, sentences)
 
 from paths import load_scope_module  # noqa: E402
 
@@ -280,6 +280,7 @@ class WebLink:
             report_failure(url, str(r.status_code), "not a PDF" if r.status_code == 200 else "")
             return False
         path.write_bytes(r.content)
+        log_download(path, url, "harvest_psc: plain request")
         return True
 
 
@@ -432,6 +433,7 @@ def read_doc(wl, doc, folder, max_bytes):
             report_failure(doc["url"], page.status, "imaged order text")
     if text.strip():
         txt.write_text(text)
+        log_download(txt, doc["url"], "harvest_psc: text of the saved document or viewer page")
     return text
 
 
@@ -595,8 +597,10 @@ def fetch_daily(links, refresh_after):
             failed.append(day)
             continue
         pdf.write_bytes(r.content)
+        log_download(pdf, url, "harvest_psc: plain request")
         text = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout
         txt.write_text(text)
+        log_download(txt, url, "harvest_psc: text of the saved daily docket PDF")
         out.append((day, url, text))
         time.sleep(0.3)
     return out, failed

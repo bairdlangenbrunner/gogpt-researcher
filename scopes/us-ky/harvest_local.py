@@ -52,7 +52,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
-from harvest_lib import REPO, clean_ws, get, report_failure, sentences, tag_batch  # noqa: E402
+from harvest_lib import REPO, clean_ws, get, log_download, report_failure, sentences, tag_batch  # noqa: E402
 
 from paths import load_scope_module, scope_work  # noqa: E402
 
@@ -448,6 +448,7 @@ def read(net, d, folder, ocr, max_bytes):
     if body[:5] == b"%PDF-":
         folder.mkdir(parents=True, exist_ok=True)
         pdf.write_bytes(body)
+        log_download(pdf, d["url"], "harvest_local: plain request")
         text, used_ocr = pdf_text(pdf, ocr)
     else:
         p = get(d["url"], timeout=600)
@@ -460,6 +461,7 @@ def read(net, d, folder, ocr, max_bytes):
     if text.strip():
         folder.mkdir(parents=True, exist_ok=True)
         txt.write_text(text)
+        log_download(txt, d["url"], "harvest_local: text of the document, " + state)
         d["saved"] = str(txt.relative_to(REPO))
     return text, state + (", OCR" if used_ocr else "") + ("" if text.strip() else ", no text")
 

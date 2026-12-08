@@ -61,6 +61,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 import fetch  # noqa: E402
+from harvest_lib import log_download  # noqa: E402
 from paths import REPO_ROOT, scope_base, scope_coverage, scope_work  # noqa: E402
 
 PROOF_FILE = "access_proof.json"
@@ -301,6 +302,7 @@ def check_entry(entry: dict, sample_dir: Path, timeout: int = 60, fetch_fn=None,
         ext = "pdf" if kind == "pdf" and body.startswith(b"%PDF") else "txt"
         sp = sample_dir / f"{entry.get('id')}.{ext}"
         sp.write_bytes(body if ext == "pdf" else text[:SAMPLE_CHARS].encode("utf-8", "replace"))
+        log_download(sp, url, "access_check: access proof sample")
         rec["sample"] = str(sp.relative_to(REPO_ROOT)) if sp.is_relative_to(REPO_ROOT) else str(sp)
     except OSError:
         pass

@@ -58,7 +58,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-from fetch import CHROME_UA, fetch_page  # noqa: E402
+from fetch import CHROME_UA, OLE_MAGIC, fetch_page, is_media, office_text  # noqa: E402
 from harvest_lib import REPO, clean_ws, get, log_download, report_failure, sentences, tag_batch  # noqa: E402
 
 from paths import scope_work  # noqa: E402
@@ -670,6 +670,8 @@ def read(net, d, folder, ocr, max_bytes):
         log_download(txt, d["url"], "harvest_local: text taken from the page or portal")
         d["saved"] = str(txt.relative_to(REPO))
         return d["text"], "text taken from the page or portal"
+    if is_media(d["url"]):
+        return "", "audio, video or image recording, not downloaded (no text to read)"
     if txt.exists():
         d["saved"] = str(txt.relative_to(REPO))
         return txt.read_text(errors="replace"), "saved (from an earlier run)"
@@ -686,6 +688,17 @@ def read(net, d, folder, ocr, max_bytes):
         pdf.write_bytes(body)
         log_download(pdf, d["url"], "harvest_local: plain request")
         text, used_ocr = pdf_text(pdf, ocr)
+    elif body and is_media(d["url"], r.headers.get("Content-Type", ""), body):
+        return "", f"{state}; an audio, video or image file, nothing to read"
+    elif body[:4] in (b"PK\x03\x04", OLE_MAGIC) or body[:5] == b"{\\rtf":
+        office = pdf.with_suffix(".office")
+        folder.mkdir(parents=True, exist_ok=True)
+        office.write_bytes(body)
+        text = office_text(str(office))
+        office.unlink()
+        state += ", Word, Excel or RTF file read"
+        if not text.strip():
+            return "", state + ", no text"
     else:
         p = get(d["url"], timeout=600)
         if p.status == "200" and p.text.strip():

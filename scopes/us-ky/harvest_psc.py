@@ -69,7 +69,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
 from harvest_lib import (DOCKET_MAKER, DOCKET_SIZE, REPO, clean_ws, docket_cache,  # noqa: E402
-                         merge_facts, report_failure, sentences)
+                         merge_facts, report_failure, sentences, log_download)
 
 from paths import load_scope_module  # noqa: E402
 
@@ -272,6 +272,7 @@ class PSC:
             return False
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(buf)
+        log_download(path, url, "harvest_psc: plain request")
         return True
 
 
@@ -285,6 +286,7 @@ def year_cases(psc, year, refresh):
             return None
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_text(text)
+        log_download(cache, YEAR_LIST.format(year=year), "harvest_psc: plain request")
     return parse_year(text)
 
 
@@ -412,6 +414,7 @@ def read_doc(psc, doc, folder, max_bytes):
         text = pdf_text(pdf)
     if text.strip():
         txt.write_text(text)
+        log_download(txt, doc["url"], "harvest_psc: text of the downloaded document")
     return text, txt
 
 

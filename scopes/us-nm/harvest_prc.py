@@ -75,7 +75,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
 from harvest_lib import (DOCKET_MAKER, DOCKET_SIZE, REPO, clean_ws, docket_cache,  # noqa: E402
-                         merge_facts, norm_county, report_failure, sentences)
+                         log_download, merge_facts, norm_county, report_failure, sentences)
 
 SITE = "https://e360.prc.nm.gov"
 CORE = SITE + "/core/api/"
@@ -318,6 +318,7 @@ class PRC:
             tmp.unlink(missing_ok=True)
             return False
         tmp.replace(path)
+        log_download(path, f"{PREVIEW}?document={doc['id']}", "harvest_prc: plain request with a one-time token")
         return True
 
 
@@ -494,6 +495,7 @@ def read_doc(prc, doc, folder, max_bytes):
         text = pdf_text(pdf)
     if text.strip():
         txt.write_text(text)
+        log_download(txt, f"{PREVIEW}?document={doc['id']}", "harvest_prc: text taken from the saved PDF")
     return text, txt
 
 

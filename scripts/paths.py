@@ -164,10 +164,27 @@ def scope_work(tag: str) -> Path:
     tag = Path(str(tag)).name
     base = scope_base(tag)
     d = SCOPES_DIR / base / "work"
+    new = not d.exists()
     if tag != base:
         d = d / tag
     d.mkdir(parents=True, exist_ok=True)
+    if new:
+        dropbox_ignore(SCOPES_DIR / base / "work")
     return d
+
+
+def dropbox_ignore(path: Path) -> None:
+    """Tell the Dropbox app not to upload a download cache (the com.dropbox.ignored attribute;
+    the folder stays on this disk). The repo lives in Dropbox, and every harvest would otherwise
+    upload gigabytes that clean_work.py later deletes. Does nothing off macOS or outside Dropbox."""
+    import subprocess
+    import sys
+    if sys.platform != "darwin" or "/Dropbox/" not in str(Path(path).resolve()):
+        return
+    try:
+        subprocess.run(["xattr", "-w", "com.dropbox.ignored", "1", str(path)], capture_output=True, timeout=10)
+    except (OSError, subprocess.SubprocessError):
+        pass
 
 
 def scope_permits(tag: str, legacy: bool = True) -> Path:

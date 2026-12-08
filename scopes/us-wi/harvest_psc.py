@@ -63,7 +63,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
 from harvest_lib import (CSV, DOCKET_MAKER, DOCKET_SIZE, REPO, clean, clean_ws, docket_cache,  # noqa: E402
-                         get, merge_facts, report_failure, sentences)
+                         get, log_download, merge_facts, report_failure, sentences)
 
 SITE = "https://apps.psc.wi.gov"
 SEARCH = (SITE + "/ERF/ERFsearch/content/searchResult.aspx?UTIL={util}&CASE={case}&SEQ={seq}&START={start}"
@@ -326,6 +326,7 @@ class Erf:
                 if len(data) > max_bytes:
                     return False
             dest.write_bytes(data)
+            log_download(dest, url, "harvest_psc: plain request")
             return True
         except requests.RequestException as e:
             report_failure(url, "000", str(e)[:120])
@@ -512,6 +513,7 @@ def read_docket(erf, d, rec, cap, max_bytes):
                 text = file_text(raw, f["format"])
             if text.strip():
                 txt.write_text(text)
+                log_download(txt, DOWNLOAD.format(id=f["doc_id"]), "harvest_psc: text of the saved document")
         out = {"doc_id": f["doc_id"], "title": f["description"][:200], "kind": f["doc_type"], "date": f["received"],
                "url": CITE.format(id=f["doc_id"]), "format": f["format"],
                "saved": str(txt.relative_to(REPO)) if text.strip() else "", "read": len(text.strip()) >= 300}

@@ -75,8 +75,8 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
 from geo import distance_m  # noqa: E402
-from harvest_lib import (CSV, REPO, SIZE, clean_ws, get, harvest_out, norm_county, pick, report_failure,  # noqa: E402
-                         wayback_url)
+from harvest_lib import (CSV, REPO, SIZE, clean_ws, get, harvest_out, log_download, norm_county, pick,  # noqa: E402
+                         report_failure, wayback_url)
 
 APMAP_UI = "https://rsmt.air.net.env.nm.gov/"
 APMAP = "https://rsmt-api-c4cwg2h3a2ewdjf4.westus2-01.azurewebsites.net/"
@@ -574,6 +574,7 @@ def download(net, url, path, headers=None):
         r, state = r2, "downloaded from a saved copy at the Wayback Machine (" + wb + ")"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(r.content)
+    log_download(path, url, f"harvest_permits: {state}")
     return state
 
 
@@ -606,6 +607,7 @@ def read_doc(net, out_dir, f, d, pages=None):
     text = pdf_text(path, pages) if path.exists() else ""
     if path.exists():
         txt.write_text(text, encoding="utf-8")
+        log_download(txt, d["url"], "harvest_permits: text taken from the saved PDF")
     d["state"] = state if text.strip() or not d["file"] else state + ", no text layer (a scan; use fetch.py --render for OCR)"
     d["facts"] = doc_facts(text) if text.strip() else {}
     return text
@@ -702,6 +704,7 @@ def read_abq(net, pages_for=None):
             tmp = REPO / "scopes" / "us-nm" / "work" / "permits" / "albuquerque" / "aqn-report.pdf"
             tmp.parent.mkdir(parents=True, exist_ok=True)
             tmp.write_bytes(pdf.content)
+            log_download(tmp, ABQ_AQN, "harvest_permits: plain request")
             t = pdf_text(tmp)
     if t:
         aqn = parse_aqn_report(t)

@@ -72,8 +72,8 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
-from harvest_lib import (CSV, REPO, SIZE, clean_ws, harvest_out, norm_county, pick, report_failure,  # noqa: E402
-                         wayback_url)
+from harvest_lib import (CSV, REPO, SIZE, clean_ws, harvest_out, log_download, norm_county, pick,  # noqa: E402
+                         report_failure, wayback_url)
 
 WARP = "https://apps.dnr.wi.gov/warp_ext/"
 SEARCH_PAGE = WARP + "AM_PermitTrackingSearch.aspx"
@@ -673,6 +673,7 @@ def download(net, url, path):
         return "offline, not downloaded"
     r = net.req(url, timeout=300)
     state = "downloaded"
+    route = "harvest_permits: plain request"
     ok = lambda x: x is not None and (x.content[:5] == b"%PDF-" or x.content[:2] == b"PK" or x.content[:4] == b"\xd0\xcf\x11\xe0")
     if not ok(r):
         if r is not None:
@@ -682,8 +683,10 @@ def download(net, url, path):
         if not ok(r2):
             return "not downloaded" if r is None else "not a document"
         r, state = r2, "downloaded from a saved copy at the Wayback Machine (" + wb + ")"
+        route = "harvest_permits: Wayback Machine copy of the original address"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(r.content)
+    log_download(path, url, route)
     return state
 
 
@@ -727,6 +730,7 @@ def read_doc(net, out_dir, f, d, pages=None, ocr_pages=6):
             if len(ocr.strip()) > len(text.strip()):
                 text, state = ocr, state + ", read by OCR (a scan; check figures against the page)"
         txt.write_text(text, encoding="utf-8")
+        log_download(txt, d["url"], "harvest_permits: text of the saved document")
     d["state"] = state if text.strip() or not d["file"] else state + ", no text found (a scan or an unreadable file; open the link)"
     d["facts"] = doc_facts(text) if text.strip() else {}
     return text

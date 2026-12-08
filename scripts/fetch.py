@@ -350,9 +350,9 @@ def _unzip_text(path: str) -> str:
                         continue
                     if head == b"%PDF-":
                         text = _pdftotext(fpath)
-                    elif name.lower().endswith((".xlsx", ".xlsm", ".docx")) and head[:2] == b"PK":
-                        # an Office file is itself a zip of XML (EIA-860's annual zip of workbooks)
-                        text = _unzip_text(fpath)
+                    elif name.lower().endswith(OFFICE_EXTS) or head[:4] == OLE_MAGIC:
+                        # an Office file inside the bundle (EIA-860's annual zip of workbooks)
+                        text = office_text(fpath)
                     elif name.lower().endswith((".txt", ".csv", ".xml", ".html", ".htm")):
                         try:
                             text = Path(fpath).read_bytes().decode("utf-8", errors="replace")
@@ -365,6 +365,147 @@ def _unzip_text(path: str) -> str:
             return "\n".join(chunks)
     except (FileNotFoundError, subprocess.SubprocessError, OSError):
         return ""
+
+
+# Audio, video and image bodies have no text to read. Before 2026-12-04 they fell
+# through to the HTML decoder and were saved as multi-hundred-MB ".txt" copies (Utah's
+# public notice site posts meeting recordings: 774 files, 39 GB).
+MEDIA_EXTS = (".mp3", ".m4a", ".mp4", ".m4v", ".mov", ".wav", ".wma", ".wmv", ".aac", ".ogg",
+              ".oga", ".flac", ".avi", ".mkv", ".webm", ".3gp", ".mpg", ".mpeg", ".amr", ".opus",
+              ".jpg", ".jpeg", ".png", ".gif", ".tif", ".tiff", ".bmp", ".heic", ".webp")
+OFFICE_EXTS = (".docx", ".docm", ".dotx", ".xlsx", ".xlsm", ".pptx", ".pptm", ".doc", ".xls", ".ppt", ".rtf", ".odt")
+OLE_MAGIC = b"\xd0\xcf\x11\xe0"
+
+
+def url_ext(url: str) -> str:
+    """Lower-case extension of the address path ('' if none)."""
+    path = url.split("?")[0].split("#")[0].rsplit("/", 1)[-1].lower()
+    return "." + path.rsplit(".", 1)[-1] if "." in path else ""
+
+
+def is_media(url: str = "", content_type: str = "", raw: bytes = b"") -> bool:
+    """True for an audio, video or image body, judged by content type, address or the
+    first bytes. A caller that sees True for the address alone can skip the download."""
+    ct = (content_type or "").lower().split(";")[0].strip()
+    if ct.startswith(("audio/", "video/", "image/")):
+        return True
+    if url and url_ext(url) in MEDIA_EXTS:
+        return True
+    h = raw[:16]
+    return bool(h) and (h[4:8] == b"ftyp"                       # mp4, m4a, mov, 3gp, heic
+                        or h[:3] == b"ID3" or h[:2] in (b"\xff\xfb", b"\xff\xf3", b"\xff\xf2")  # mp3
+                        or (h[:4] == b"RIFF" and h[8:12] in (b"WAVE", b"AVI ", b"WEBP"))
+                        or h[:4] in (b"OggS", b"fLaC", b"\x1aE\xdf\xa3", b"\x00\x00\x01\xba", b"\x00\x00\x01\xb3")
+                        or h[:3] == b"\xff\xd8\xff" or h[:8] == b"\x89PNG\r\n\x1a\n" or h[:4] == b"GIF8"
+                        or h[:4] in (b"II*\x00", b"MM\x00*"))
+
+
+def _xml_text(xml: bytes) -> str:
+    """Words of an Office XML part, paragraph and cell breaks kept as new lines. Word and
+    PowerPoint parts keep only their text runs (w:t, a:t), so drawing offsets and other
+    layout numbers stay out."""
+    s = xml.decode("utf-8", errors="replace")
+    runs = re.compile(r"<(w|a):t(?:\s[^>]*)?>(.*?)</\1:t>|<w:tab/>|<w:br/>", re.S)
+    paras = re.findall(r"<(?:w|a):p[ >].*?</(?:w|a):p>", s, re.S)
+    if paras:
+        import html as _html
+        out = []
+        for para in paras:
+            out.append("".join(m.group(2) if m.group(2) is not None else " " for m in runs.finditer(para)))
+        return _html.unescape("\n".join(out))
+    s = re.sub(r"</(?:w:p|a:p|text:p|row)>|<w:br/>|<w:tab/>", "\n", s)
+    s = re.sub(r"<[^>]+>", "", s)
+    import html as _html
+    return re.sub(r"[ \t]+", " ", _html.unescape(s))
+
+
+def _textutil(path: str) -> str:
+    """macOS textutil (Word .doc, RTF, ODT): '' when missing or failing."""
+    if not shutil.which("textutil"):
+        return ""
+    try:
+        r = subprocess.run(["textutil", "-convert", "txt", "-stdout", path],
+                           capture_output=True, timeout=120)
+        return r.stdout.decode("utf-8", errors="replace") if r.returncode == 0 else ""
+    except (subprocess.SubprocessError, OSError):
+        return ""
+
+
+def office_text(path: str) -> str:
+    """Text of a Word, Excel, PowerPoint or RTF file on disk, chosen by its bytes, not its
+    name: OOXML (a zip with word/, xl/ or ppt/ parts) is read part by part, a legacy OLE file
+    as .xls through xlrd or as .doc through textutil, RTF and ODT through textutil. '' when
+    nothing readable comes out."""
+    import zipfile
+    try:
+        with open(path, "rb") as f:
+            head = f.read(8)
+    except OSError:
+        return ""
+    if head[:4] == b"PK\x03\x04":
+        try:
+            with zipfile.ZipFile(path) as z:
+                names = z.namelist()
+                if "word/document.xml" in names:
+                    parts = ["word/document.xml"] + sorted(n for n in names if re.match(r"word/(header|footer|footnotes|endnotes)\d*\.xml$", n))
+                elif "xl/workbook.xml" in names:
+                    shared = []
+                    if "xl/sharedStrings.xml" in names:
+                        shared = [_xml_text(si.encode()).strip()
+                                  for si in re.findall(r"<si>.*?</si>", z.read("xl/sharedStrings.xml").decode("utf-8", "replace"), re.S)]
+                    rows = []
+                    for n in sorted(n for n in names if re.match(r"xl/worksheets/sheet\d+\.xml$", n)):
+                        for row in re.findall(r"<row[^>]*>(.*?)</row>", z.read(n).decode("utf-8", "replace"), re.S):
+                            cells = []
+                            for attrs, body in re.findall(r"<c([^>]*)>(.*?)</c>", row, re.S):
+                                v = re.search(r"<v>(.*?)</v>", body, re.S)
+                                t = re.search(r"<t[^>]*>(.*?)</t>", body, re.S)
+                                if 't="s"' in attrs and v and v.group(1).isdigit() and int(v.group(1)) < len(shared):
+                                    cells.append(shared[int(v.group(1))])
+                                elif t:
+                                    cells.append(_xml_text(t.group(1).encode()).strip())
+                                elif v:
+                                    cells.append(v.group(1))
+                            if any(cells):
+                                rows.append("\t".join(cells))
+                    return "\n".join(rows)
+                elif any(n.startswith("ppt/slides/slide") for n in names):
+                    parts = sorted((n for n in names if re.match(r"ppt/slides/slide\d+\.xml$", n)),
+                                   key=lambda n: int(re.search(r"(\d+)\.xml$", n).group(1)))
+                elif "content.xml" in names:
+                    parts = ["content.xml"]
+                else:
+                    return ""
+                return "\n".join(_xml_text(z.read(p)) for p in parts)
+        except (zipfile.BadZipFile, OSError, KeyError, ValueError):
+            return ""
+    if head[:4] == OLE_MAGIC:
+        try:
+            import xlrd
+            book = xlrd.open_workbook(path, on_demand=True)
+            rows = []
+            for sh in book.sheets():
+                for i in range(sh.nrows):
+                    vals = [str(v) for v in sh.row_values(i) if str(v).strip()]
+                    if vals:
+                        rows.append("\t".join(vals))
+            return "\n".join(rows)
+        except Exception:  # noqa: BLE001 - not a workbook: try it as a Word file
+            return _textutil(path)
+    if head[:5] == b"{\\rtf":
+        return _textutil(path)
+    return ""
+
+
+def _looks_like_office(url: str, content_type: str, raw: bytes) -> bool:
+    ct = (content_type or "").lower()
+    if raw[:4] == OLE_MAGIC or raw[:5] == b"{\\rtf":
+        return True
+    if raw[:4] == b"PK\x03\x04":
+        head = raw[:4096]
+        return (b"word/" in head or b"xl/" in head or b"ppt/" in head or b"[Content_Types].xml" in head
+                or url_ext(url) in OFFICE_EXTS)
+    return any(k in ct for k in ("msword", "officedocument", "ms-excel", "ms-powerpoint", "rtf"))
 
 
 def _decode_html(raw: bytes, content_type: str) -> str:
@@ -404,7 +545,18 @@ def _extract(url: str, tmp: str, content_type: str, raw: bytes,
              notes: list[str]) -> tuple[str, bool]:
     """(text, is_pdf) for a fetched body: zip -> members' text; PDF -> text
     layer / OCR; a .pdf URL that returned HTML is an interstitial (bot
-    challenge, login wall) and is handed downstream as HTML; else decode."""
+    challenge, login wall) and is handed downstream as HTML; Word, Excel,
+    PowerPoint and RTF -> their words; audio, video and images -> '' with the
+    note "media" (nothing to read); else decode."""
+    if is_media(url, content_type, raw) and raw[:5] != b"%PDF-" and raw.lstrip()[:1] != b"<":
+        notes.append("media")
+        return "", True
+    if _looks_like_office(url, content_type, raw):
+        Path(tmp).write_bytes(raw)
+        notes.append("office")
+        text = office_text(tmp)
+        if text.strip() or raw[:4] != b"PK\x03\x04":
+            return text, True
     if _looks_like_zip(url, content_type, raw):
         Path(tmp).write_bytes(raw)
         notes.append("zip")

@@ -83,7 +83,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
-from harvest_lib import CSV, REPO, SIZE, clean_ws, get, harvest_out, norm_county, pick, report_failure  # noqa: E402
+from harvest_lib import CSV, REPO, SIZE, clean_ws, get, harvest_out, log_download, norm_county, pick, report_failure  # noqa: E402
 
 API = "https://dep.gateway.ky.gov/eSearch.WebApi/api"
 UI = "https://dep.gateway.ky.gov/eSearch/"
@@ -425,6 +425,7 @@ class ESearch:
             return "not a PDF"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(r.content)
+        log_download(path, url, "harvest_permits: plain request")
         return "downloaded"
 
 
@@ -457,6 +458,7 @@ def read_doc(es, out_dir, f, d, pages=None, ocr=True):
             if text.strip():
                 txt_path.parent.mkdir(parents=True, exist_ok=True)
                 txt_path.write_text(text, encoding="utf-8")
+                log_download(txt_path, d["url"], "harvest_permits: read through fetch.py")
         d["file"] = str(txt_path.relative_to(REPO)) if txt_path.exists() else ""
     else:
         state = "saved (from an earlier run)" if path.exists() else es.download(d["url"], path)
@@ -468,6 +470,7 @@ def read_doc(es, out_dir, f, d, pages=None, ocr=True):
                 text, state = page.text, state + ", text read by OCR"
         if path.exists():
             txt_path.write_text(text, encoding="utf-8")
+            log_download(txt_path, d["url"], "harvest_permits: text of the downloaded document")
     d["state"] = state if text.strip() or not d["file"] else state + ", no text layer"
     d["facts"] = doc_facts(text) if text.strip() else {}
     return text
