@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "plant_id": "L100001080252",
+  "plant_name": "NRG Data Center power station 4",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090114",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "Development work was under way across the sites of NRG's 5.4 GW gas program in November 2025. The program has not named a Virginia site.",
+     "refs": [
+      "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      }
+     ],
+     "tier": "low",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/"
+       ],
+       "note": "On its third quarter 2025 earnings call of November 6, 2025, NRG said development activities were in progress across all sites of the 5.4 GW program"
+      }
+     ],
+     "note": "This is a new line for the status log.\n\nSource:\n- Open the Utility Dive article at https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/. The paragraph that starts 'NRG, GE Vernova and Kiewit plan to have 1.2 GW' ends with the sentence 'Development activities are in progress across all sites, the company said.'\n- The article is about the whole program. It does not name this plant or Virginia, so it only partly supports the date.\n\nWhy this is here:\n- The database validation report says a step in the status history has no date. This gives the best dated report found, November 2025."
+    },
+    "Start year": {
+     "value": "2032",
+     "refs": [
+      "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "low",
+     "independent": false,
+     "milestones": [],
+     "note": "The start year stays as it is. The Utility Dive article at https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/ says in the paragraph that starts 'NRG, GE Vernova and Kiewit plan to have 1.2 GW' that 1.2 GW is due in service by 2029, another 1.2 GW by 2030, and an additional 3 GW from 2030 to 2032. It does not say which plant gets which year or where the plants are. So 2032 is only in line with that range. The human adds a scheduled event with Event Year 2032 and Source Year 2025."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "The Engineering News-Record article at https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers says the plants are gas-fired power plants built for data centers. It says the first 1.2 GW plant would run with a pair of GE Vernova gas turbines. That describes routine power, so the Backup Power value stays no. The article does not use the words backup power."
+    }
+   },
+   "not_found": [
+    "City",
+    "Local area (taluk, county)",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Equipment Manufacturer/Model",
+    "Owner(s) change",
+    "Operator(s)",
+    "Latest Activity"
+   ],
+   "notes": "No Virginia site, county, address, turbine model, gas supply or permit was found for this placeholder. The Latest Activity date stays blank because NRG reported development work in November 2025, within the last twelve months. Start year of 2032 is consistent with the program range but not tied to this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001090114",
+   "concern_type": "existence",
+   "question": "Does this Virginia placeholder have any named site or document?",
+   "finding": "No source names a Virginia site for NRG's 5.4 GW gas program. Engineering News-Record at https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers says NRG declined to share locations and only said the plants would be in the Texas or PJM grid areas. A search of the State Corporation Commission cases, the PJM queue and the Department of Environmental Quality permit harvest found nothing for this plant.",
+   "recommendation": "Keep the entry as a placeholder with its status unchanged until NRG names a site. Ask Amalia Llano whether the point should stay, since no document supports it.",
+   "note": "What was searched:\n- The Utility Dive article at https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/ and the Engineering News-Record article at https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers.\n- The batch's PJM queue file, State Corporation Commission case list and air permit harvest, which all list no match for this plant.\n- Web searches for NRG with Virginia and the program's turbine and construction partners.\n\nCapacity:\n- GEM shows 1,500 MW. The articles give only 5.4 GW for four plants, so 1,500 MW is an estimate that no source states for this plant.\n\nStatus:\n- GEM shows pre-construction. The manual's ladder uses pre-construction for a permit application, land or financing. A report of development work only is announced. No such step was found for this plant.",
+   "refs": [
+    "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/",
+    "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers"
+   ],
+   "proposed_value": {
+    "Status": "announced"
+   }
+  },
+  {
+   "gem_unit_id": "G100001090114",
+   "concern_type": "location",
+   "question": "Is GEM's point of 38.74036, -78.02822 supported by any document?",
+   "finding": "No document gives an address, parcel or town for this plant, so the point could not be checked or improved. The ladder stopped at the first step, because there is no address to turn into a point.",
+   "recommendation": "Leave the point and the approximate accuracy as they are. Replace the point when NRG names a site.",
+   "note": "City, county and the area fields stay blank because no source places the plant.",
+   "refs": [
+    "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "NRG Energy Inc",
+   "role": "owner",
+   "lookup_result": "Already the owner in GEM at 100 percent. No change proposed, so no entity lookup was needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.utilitydive.com/news/nrg-aims-for-2026-next-step-in-54-gw-gas-deal-with-ge-vernova-kiewit/805692/",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Utility Dive article on NRG's November 2025 earnings call. The Yahoo Finance copy at https://finance.yahoo.com/news/nrg-aims-2026-next-step-112607994.html is a mirror of the same article and counts as one source."
+  },
+  {
+   "url": "https://www.enr.com/articles/60376-nrg-ge-vernova-and-kiewit-will-build-5-gw-of-power-plants-for-data-centers",
+   "used_for": [
+    "Backup Power",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Engineering News-Record article. NRG declined to name locations."
+  },
+  {
+   "url": "https://finance.yahoo.com/news/nrg-aims-2026-next-step-112607994.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Mirror of the Utility Dive article, already cited in the database."
+  }
+ ]
+}

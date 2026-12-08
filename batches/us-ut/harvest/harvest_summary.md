@@ -1,0 +1,111 @@
+# Utah air permit harvest, 2026-12-01 10:09
+
+Rows per tab: AOsIssuedAll 931, AOsOutForCmt 8, NOI_Pub_H 126, OPS_Issued 63, OPS_OutForCmt 2, OPS_OutForEPA 1. Power-like sites: 123. Matched: 60. Unmatched: 63. Calls: 12.
+
+## Matches per GEM plant
+
+- Creekstone Gigasite Data Center power station (L100001081008): no site matched
+- Currant Creek power station (L100000402186): PacifiCorp- Currant Creek Power Plant (12524, matched by a hand-checked name, check it is this plant)
+- Eagle Mountain power station (L100001083286): Will-Power UT, LLC- Eagle Mountain Power Generation Facility (16322, matched by a hand-checked name, check it is this plant)
+- Fairfield power station (L100001083337): no site matched
+- Gadsby power station (L100000402187): Gadsby Power Plant (10355, checked by hand (site ID))
+- Intermountain power station (L100000104225): Intermountain Power Service Corporation- Intermountain Generation Station (10327, checked by hand (site ID))
+- Joule Capital power station (L100001063347): Joule Capital Partners, LLC- Site #1 Data Center (16281, checked by hand (site ID)); Joule Capital Partners, LLC- Site #2 Data Center (16290, checked by hand (site ID)); Joule Capital Partners, LLC- Site #3 Data Center (16291, checked by hand (site ID)); Joule Capital Partners, LLC- Site #4 Data Center (16292, checked by hand (site ID)); Joule Capital Partners, LLC- Site #5 Data Center (16293, checked by hand (site ID)); Joule Capital Partners, LLC- Site #6 Data Center (16294, checked by hand (site ID))
+- Lake Side power plant (L100000402188): PacifiCorp - Lake Side Power Plant (13031, checked by hand (site ID))
+- Millard County Peaking Plant Power Station (L100001046250): Utah Associated Municipal Power Systems - Veyo Waste Heat Recovery Facility (15523, matched by a hand-checked name, check it is this plant)
+- Mosida Energy power station (L100001046336): Mosida Energy, LLC- Mosida Power Plant (16253, checked by hand (site ID))
+- Nebo power station (L100000402346): Utah Assoc. Municipal Power Systems - Nebo (Payson) Power Plant (12825, checked by hand (site ID))
+- Novva Utah Data Center power station (L100001082659): Novva SLC Common, LLC. (16066, checked by hand (site ID))
+- Red Butte Energy Centre (L100001084833): no site matched
+- Stratos Project power station (L100001083336): no site matched
+- Bonanza power station (L100000104220): no site matched
+- Carbon Power Plant (L100000104221): no site matched
+- Green River Plant (L100000104222): no site matched
+- Hunter Power Plant (L100000104223): PacifiCorp- Hunter Power Plant (10237, matched by a hand-checked name, check it is this plant)
+- Huntington Power Plant (L100000104224): PacifiCorp- Huntington Power Plant (10238, matched by a hand-checked name, check it is this plant)
+- Sevier Plant (L100000104226): no site matched
+- Sunnyside Cogeneration Facility (L100000104227): Sunnyside Cogeneration Associates- Sunnyside Cogeneration Facility (10096, matched by a hand-checked name, check it is this plant)
+- Utah Smelter Power Plant (L100000104228): no site matched
+
+## Leads
+
+- West Valley Generation Project (Utah Municipal Power Agency, 217 MW, EIA 55622): Utah Municipal Power Agency - West Valley Power Plant (12495)
+- Millcreek Power Generation (St George, 80 MW, EIA 56253): St. George City Power- Red Rock Power Generation Station (10892)
+- Granite Fortress data center (Juab): Design & Construction Performance Collaboration, LLC – Granite Fortress Data Center (16311)
+- NYDIG Duchesne data center power station: NYDIG DFM LLC - Duchesne Data Center Power Station (14408); NYDIG DFM LLC - Duchesne Data Center Power Station (16121); NYDIG DFM LLC - Mullins Tap Facility (16140); NYDIG DFM LLC- Osguthorpe Facility (16166); NYDIG DFM LLC- Ross Pad (16279); NYDIG DFM LLC- West Lateral Facility (16142); NYDIG DFM LLC.- Myton Facility (16141)
+- Running Foxes Grand Central (Grand County): Running Foxes Petroleum, Inc.- Grand Central Data Center (16201)
+- QTS Eagle Mountain data center: QTS Eagle Mountain I, LLC- Eagle Mountain Data Center Campus (16238); Quality Technology Services (QTS)- North Virtual Drive Data Center (16342)
+- Stadion Eagle Mountain data center: Stadion LLC - Eagle Mountain Data Center (15941)
+- Aligned West Jordan data center: Aligned Data Centers (WJU) PropCo, LLC. - West Jordan Data Center (16221); Aligned Energy Data Centers (SLC), LLC- West Jordan Data Center (15939); Aligned Energy Data Centers (WVC) PropCo, LLC - West Valley City Data Center (16064)
+- DataBank Bluffdale: DataBank Holdings Ltd. - Bluffdale Data Center (16209)
+- NSA Utah Data Center (Bluffdale): National Security Agency; Utah Data Center (14354)
+- Atlas Energy Solutions power plants (many sites, check county and size): Atlas Energy Solutions- Fillingim-Meatloaf Power Plant (16391); Atlas Energy Solutions- Osguthorpe Power Plant (16392); Atlas Energy Solutions- Roberts Power Plant (16393); Atlas Energy Solutions- Sandlot East Power Plant (16394); Atlas Energy Solutions- Sandlot West Power Plant (16395); Atlas Energy Solutions- Texas Anderson Power Plant (16396); Atlas Energy Solutions- Taft Power Plant (16389); Atlas Energy Solutions- Zubiate II Power Plant (16390); Atlas Energy Solutions- Brotherson East Power Plant (16380); Atlas Energy Solutions- Sprouse North Power Plant (16388); Atlas Energy Solutions- Elf Booster Power Plant (16384); Atlas Energy Solutions- Duncan Power Plant (16383); Atlas Energy Solutions- Bunkbed SWD Power Plant (16381); Atlas Energy Solutions- Bateman Power Plant (16379); Atlas Energy Solutions- Chaney Power Plant (16382); Atlas Energy Solutions- Gopher Power Plant (16385); Atlas Energy Solutions- Miracle Power Plant (16386); Atlas Energy Solutions- Rising Sun Power Plant (16387); Atlas Energy Solutions- Axia WT Power Plant (16378); Atlas Energy Solutions- Hash WT Power Plant (16375)
+- UAMPS Veyo waste heat recovery (order 2026-10-22): Utah Associated Municipal Power Systems - Veyo Waste Heat Recovery Facility (15523)
+- Intermountain Power Project renewed gas units 3 and 4: Intermountain Power Service Corporation- Intermountain Generation Station (10327)
+- PacifiCorp combined cycle plans (Sierra Club CC2 525 and CC5 199 rows): Gadsby Power Plant (10355); PacifiCorp - Lake Side Power Plant (13031); PacifiCorp- Currant Creek Power Plant (12524); PacifiCorp- Blundell Geothermal Power Plant (13310); PacifiCorp- Hunter Power Plant (10237); PacifiCorp- Huntington Power Plant (10238); PacifiCorp- Portable Diesel Generators (11093); Rocky Mountain Power- RMP Terminal Substation (10431)
+
+## Unmatched power-like sites
+
+- Alta Ski Lifts- Alta Ski Area (Salt Lake)
+- Anfield Resources Holding Corp.- Velvet Mine (San Juan)
+- Ares Strategic Mining- Delta Processing Facility (Millard)
+- Ares Strategic Mining- Lost Sheep Mine (Juab)
+- AT&T Communications of the Mountain States, Inc- Standby Generators (Box Elder)
+- Bluehost Holdings - Data Center (Utah)
+- Bountiful City Light and Power- Power Plant (Davis)
+- Brigham City Power- Brigham City Power Plant (Box Elder)
+- City of Lehi Power - Power Plant (Utah)
+- Coal Energy Group 2, LLC - Wildcat Loadout Facility (Carbon)
+- Coastal Plains Energy, Inc.- Drunkards Wash CBM Central Processing Facility (Carbon)
+- Deseret Power Electric Cooperative - Solomon Generating Station (Washington)
+- Dixie Regional Medical Center (Washington)
+- E.T. Technologies Incorporated- Soils Regeneration Site (Salt Lake)
+- eBay Inc.- SLC Data Center (Salt Lake)
+- Energy Fuels Resources (USA) Inc. - La Sal Mines (San Juan)
+- Ephraim City Power- Ephraim Power Plant (Sanpete)
+- Garkane Energy Cooperative Inc.- Todd Substation Portable Diesel Generator (Kane)
+- Global Carbon Strategies - West Ridge Mine Degasification Engines (Carbon)
+- Heber Light & Power Company - Power Plant (Wasatch)
+- Holly Energy Partners - Woods Cross Terminal (Davis)
+- Hurricane City Power- Power Plant (Washington)
+- HyClone Laboratories, Inc.- Research Laboratory Emergency Generator (Cache)
+- Hyrum City Power- Hyrum Power Plant (Cache)
+- IACX Energy, LLC- Harley Dome Helium Recovery Plant (Grand)
+- Intermountain Health Care- Park City Medical Center (Summit)
+- Intermountain Healthcare- Central Laundry Facility (Davis)
+- Intermountain Healthcare- IHC Lake Park Office Complex (Salt Lake)
+- IsoEnergy Ltd - Daneros Mine Bullseye Canyon (San Juan)
+- IsoEnergy Ltd - Tony M Mines Henry Mountain Basin (Garfield)
+- Kilgore Companies, LLC - Grantsville Pit (Tooele)
+- Logan City Light and Power Department- Logan Power Plant (Cache)
+- Logan City Power- Logan Natural Gas Power Plant #2 (Cache)
+- Morgan City Power- Morgan City Power Plant (Morgan)
+- Multi-Chem Group, LLC- Multi-Chem Roosevelt Facility (Duchesne)
+- Murray City Power Department- Electrical Generation Plant (Salt Lake)
+- Ogden Regional Medical Center- Ogden Regional Medical Center (Weber)
+- Oracle America, Inc. - Utah Computer Center (Salt Lake)
+- Ormat Cove Fort LLC- Sulphurdale Geothermal Power Plant (Beaver)
+- Payson City Corporation - Payson City Power (Utah)
+- Price River Energy, LLC - Gordon Creek Compressor Facility (Carbon)
+- QLEVR, LLC- Salt Lake City QLEVR Data Center (Salt Lake)
+- Qwest- Standby Diesel Emergency Generator (Salt Lake)
+- Regence Blue Cross Blue Shield of Utah- Data Center (Salt Lake)
+- RTE 73 Energy, LLC- RTE 73 Power Plant (Utah)
+- Salt Lake Energy Systems, L.L.C.- Power Plant at Salt Lake Valley Landfill (Salt Lake)
+- Santa Clara City Power- Power Generation Facility (Washington)
+- Savage Services Corporation - Savage Energy Terminal (Carbon)
+- SM Energy Company - Betts 2-26B1 (Duchesne)
+- SM Energy Company- Patry Gas Booster Station (Duchesne)
+- SM Energy Solutions- Water Holding Pit (Duchesne)
+- Springville City Corporation- Whitehead Power Plant (Utah)
+- Strataflex Industrial Service Group - ABL Energy Rail Transfer Facility (Carbon)
+- Ticaboo Utility Improvement District- Ticaboo Generation Facility (Garfield)
+- Uinta Wax Operating, LLC- Zager Booster Station (Duchesne)
+- UNICO Investment Group - Standby Diesel Emergency Generator (Salt Lake)
+- Utah Municipal Power Agency (UMPA) - Provo Power Plant (Utah)
+- Utah Municipal Power Agency (UMPA)- Nephi Power Generation Plant (Juab)
+- Volition Industries Inc.- Spanish Fork Fuel Cell Data Center (Utah)
+- Wardell Brothers Construction, Inc.- Devils Hollow Pit (Morgan)
+- Washington City Corporation-Washington City Generation Facility (Washington)
+- Westinghouse Electric Company LLC- Zirconium Hafnium Production Plant (Weber)
+- Williams International- Gas Turbine Engine Production Plant (Weber)

@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "plant_id": "L100001083423",
+  "plant_name": "Vantage Ashburn III Data Center power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:31:10-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094305",
+   "unit_name": "EG1-17 (backup)",
+   "findings": {},
+   "not_found": [],
+   "notes": "This is the operating backup fleet of 17 Kohler KD2800 engines. I found no retirement, mothballing or owner change. The January 5, 2026 DEQ permit still lists all 17 engines at 3,010 ekW each, which matches GEM's 51 MW. I did not run a separate news search for a retirement, so the status is left as it is."
+  },
+  {
+   "gem_unit_id": "G100001094306",
+   "unit_name": "GEN1-60",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The DEQ air permit for Vantage Data Centers VA3, issued January 5, 2026, says these 60 engines are not emergency units.\n\nWhere to find it:\n- Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000 and go to the Equipment List on page 3. The row for GEN-1 through GEN-60 reads '(60) Volvo Penta TWD1673 GE non-emergency diesel engine gen-sets'. GEM shows 42.0 MW for this unit.\n- Condition 11 on page 7 sets separate operating hours for 'Non-Emergency Engine Gen-Sets'. The 17 Kohler engines, EG-1 to EG-17, are the ones called 'emergency'.\n- The permit rates the GEN engines for both standby and prime use, so they can supply routine power. That is why Backup Power stays no."
+    },
+    "Capacity (MW)": {
+     "value": "37.5",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "GEM shows 42.0 MW for 60 engines at 0.7 MW each. The permit gives an electrical rating of 625 ekW each, which makes 37.5 MW.\n\nWhere to find it:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000 and go to the Equipment List on page 3. The GEN-1 through GEN-60 row shows '685 mkW, 625 ekW, 932 bhp (standby)' and '625 mkW, 560 ekW, 850 bhp (prime)'.\n- GEM's 0.7 MW per engine looks like the 685 mkW mechanical figure. GEM records electrical nameplate, so 60 times 0.625 MW is 37.5 MW. The standby rating is used because it is the nameplate."
+    },
+    "Capacity Per Engine": {
+     "value": "0.625",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same Equipment List row on page 3 of https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000 gives 625 ekW for each of the 60 Volvo Penta TWD1673 GE engines, standby rating. That is 0.625 MW per engine. GEM shows 0.7 MW, which matches the mechanical rating of 685 mkW instead."
+    },
+    "Status Detail": {
+     "value": "DEQ issued permit 74284-2 on January 5, 2026 for the 60 non-emergency diesel engines, 42.0 MW in GEM, based on an application dated July 8, 2025. A further application, 74284-3, was received by DEQ on June 24, 2026. Its contents are not public yet, so it is unknown whether more engines are added.",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000",
+      "https://permits.virginia.gov/Permit/Details/158313"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://permits.virginia.gov/Permit/Details/158313",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a new line to place above the existing Status Detail text.\n\nWhere to find it:\n- The permit at https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000 says on page 2 that it is based on 'the permit application dated July 8, 2025' and is dated January 5, 2026.\n- The Virginia Permit Transparency page at https://permits.virginia.gov/Permit/Details/158313 shows application number 74284-3, with 'Initial application review' starting 06/24/2026 and a target completion date of 11/26/2026, revised to 12/5/2026. The application text itself is not posted there."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Latest Activity"
+   ],
+   "notes": "The unit is still pre-construction. The permit allows construction, which does not change the status. I found no start year or construction start date. Latest Activity is left alone because DEQ activity in June 2026 shows the project is moving."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094306",
+   "concern_type": "other",
+   "question": "Does DEQ application 74284-3 add engines at Ashburn III?",
+   "finding": "DEQ received application 74284-3 for Vantage Data Center VA3 on June 24, 2026, and it is under review with a target date of December 5, 2026. The application document is not posted, so I could not read the units or capacity.",
+   "recommendation": "Leave the unit as it is. When DEQ issues the permit, read it and compare the engine count and ratings with the current 60 engines and 17 engines.",
+   "note": "I opened https://permits.virginia.gov/Permit/Details/158313, which shows only the process timeline. DEQ's permit page for registration 74284 lists no document for 74284-3 yet. The Public Evidence Project record at https://publicevidence.org/records/vantage-data-center-va3-llc-air-permit-74284-2 covers only the January 2026 permit.",
+   "refs": [
+    "https://permits.virginia.gov/Permit/Details/158313"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000",
+   "used_for": [
+    "Capacity (MW)",
+    "Capacity Per Engine",
+    "Backup Power",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "DEQ permit 74284-2 read in full text. Fetched with the repo's fetcher, which used browser impersonation."
+  },
+  {
+   "url": "https://permits.virginia.gov/Permit/Details/158313",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Permit Transparency page for application 74284-3."
+  },
+  {
+   "url": "https://publicevidence.org/records/vantage-data-center-va3-llc-air-permit-74284-2",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Index of the same January 2026 permit. Not cited."
+  }
+ ]
+}

@@ -1,0 +1,3926 @@
+# Duplicate check, us-va
+
+Run 2026-12-02 10:33 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+
+## Low Moor power station
+
+- Nearby: Covington Westvaco power station (bioenergy, operating, 9.4 km away), GEM location L100000201335.
+
+## Northern Neck power station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+
+## Buchanan Generation power station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+
+## Tallmadge Power Station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+
+## Stack Danville power station
+
+No GEM plant of any fuel shares its name or sits in Henry county. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+
+## Excursion Generating Station
+
+- Nearby: Expedition Generating Station (fossil gas, pre-construction, same county), GEM location L100001064676.
+- Nearby: Tenaska Virginia generating station (fossil gas, operating, same county), GEM location L100000401626.
+
+## Digital Dulles power station
+
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.5 km away), GEM location L100001083422.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.6 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 8.2 km away), GEM location L100001083423.
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## PointOne Charles City Data Center power station
+
+- Nearby: C4GT power station (fossil gas, cancelled, 1.0 km away), GEM location L100000402394.
+- Nearby: Chickahominy power station (fossil gas, cancelled, 1.7 km away), GEM location L100000407478.
+- Nearby: Iron Mountain Henrico Data Center power station (fossil liquids, pre-construction, 8.5 km away), GEM location L100001089955.
+
+## Aligned Sterling IAD03 Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.4 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.4 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.2 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Aligned Ashburn UUNET Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 2.7 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.0 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.9 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.8 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 7.4 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 8.2 km away), GEM location L100000401992.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Sterling IAD-146 Data Center power station
+
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 0.6 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.6 km away), GEM location L100001083422.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 0.7 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.0 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Ashburn IAD-50 Data Center power station
+
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.3 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.4 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 6.6 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 8.2 km away), GEM location L100000401992.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.5 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Sterling IAD-10 Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.2 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.0 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.4 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.6 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Manassas IAD-100 Data Center power station
+
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 0.4 km away), GEM location L100001089783.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 0.4 km away), GEM location L100001090129.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 2.1 km away), GEM location L100001083417.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 5.3 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Ashburn IAD-114 Data Center power station
+
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 4.0 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 4.1 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.6 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 6.4 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 8.6 km away), GEM location L100000401992.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.8 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Sterling IAD-116 Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.0 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.6 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.7 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Sterling IAD-12 Data Center power station
+
+- Same name: Vantage Ashburn I Data Center power station (fossil liquids, operating), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.3 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.7 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.0 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.6 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Manassas IAD-132 Data Center power station
+
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 2.7 km away), GEM location L100001090129.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.7 km away), GEM location L100001089943.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 3.2 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 4.8 km away), GEM location L100001083417.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Manassas IAD-14 Data Center power station
+
+- Same name: Vantage Ashburn I Data Center power station (fossil liquids, operating), GEM location L100001083421.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.2 km away), GEM location L100001089943.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 6.9 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 7.7 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 9.4 km away), GEM location L100001083417.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Sterling IAD-140 Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.1 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.9 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.0 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.5 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Sterling IAD-144 Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.0 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.6 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 2.6 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.8 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Chantilly IAD-150 Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.1 km away), GEM location L100001090128.
+- Nearby: Dominion Energy VA and NC 2025 IRP power station 1 (fossil gas, announced, 9.7 km away), GEM location L100001080154.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Sterling IAD-51 Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.3 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.4 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001083421.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.2 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Haymarket IAD-55 Data Center power station
+
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Sterling IAD-57 Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.3 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.6 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.6 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.1 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Ashburn IAD-6 Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.7 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.9 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.3 km away), GEM location L100001090128.
+- Nearby: Potomac Energy Center (fossil gas, operating, 8.0 km away), GEM location L100000401992.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 8.0 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Chantilly IAD-61 Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 4.6 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Sterling IAD-62 Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.2 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.0 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.4 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.6 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Manassas IAD-7 Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.1 km away), GEM location L100001089943.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 6.5 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 7.3 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 9.0 km away), GEM location L100001083417.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Woodford IAD-457 Data Center power station
+
+- Nearby: Ladysmith power station (fossil gas, operating, 4.6 km away), GEM location L100000402358.
+
+## Amazon Louisa IAD-557 Data Center power station
+
+- Same name: Louisa generation facility (VA) (fossil gas, operating), GEM location L100000402168.
+- In this batch, same county: Amazon Mineral IAD-550 Data Center power station (us-va:new:amazon-mineral-iad-550-data-center-power-station).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403324:status).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403324:backup-power).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403325:status).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403325:backup-power).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403326:status).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403326:backup-power).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403327:status).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403327:backup-power).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403328:status).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403328:backup-power).
+- In this batch, same name: Louisa generation facility (VA) (L100000402168:G100000403328:capacity-mw).
+
+## ADP Appomattox Data Hub Data Center power station
+
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
+
+## Amazon Manassas IAD-73 Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 1.4 km away), GEM location L100001089943.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 6.9 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 8.6 km away), GEM location L100001083417.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Manassas IAD-75 Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 0.7 km away), GEM location L100001089943.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 5.0 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 5.7 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 7.5 km away), GEM location L100001083417.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Sterling IAD-90 Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.8 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.6 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.0 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.3 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Manassas IAD-130 Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.7 km away), GEM location L100001089943.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 2.8 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 3.6 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 5.4 km away), GEM location L100001083417.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Ashburn IAD-215 Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.5 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.7 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.6 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 6.7 km away), GEM location L100001083423.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.1 km away), GEM location L100001090128.
+- Nearby: Potomac Energy Center (fossil gas, operating, 7.4 km away), GEM location L100000401992.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Fredericksburg IAD-870 Data Center power station
+
+- Nearby: Vantage Fredericksburg Data Center power station (fossil liquids, construction, 10.0 km away), GEM location L100001083425.
+- In this batch, same county: Amazon Spotsylvania Cosner Data Center power station (us-va:new:amazon-spotsylvania-cosner-data-center-power-station).
+
+## Amazon Stevensburg DCA-060 Data Center power station
+
+- In this batch, same county: DataBank Culpeper Data Center power station (us-va:new:databank-culpeper-data-center-power-station).
+- In this batch, same county: Equinix Culpeper CU1 to CU4 Data Center power station (us-va:new:equinix-culpeper-cu1-to-cu4-data-center-power-station).
+
+## Amazon Springfield DCA-64 Data Center power station
+
+- Nearby: Covanta Fairfax power station (bioenergy, operating, 6.9 km away), GEM location L100000407473.
+- Nearby: Covanta Alexandria/Arlington Energy power station (bioenergy, operating, 8.4 km away), GEM location L100001048298.
+- In this batch, same county: Amazon Herndon IAD-500 Data Center power station (us-va:new:amazon-herndon-iad-500-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-134 Data Center power station (us-va:new:amazon-chantilly-iad-134-data-center-power-station).
+- In this batch, same county: Amazon Herndon IAD-165 Data Center power station (us-va:new:amazon-herndon-iad-165-data-center-power-station).
+- In this batch, same county: 13832 Redskin Acquisition Herndon Data Center power station (us-va:new:13832-redskin-acquisition-herndon-data-center-power-station).
+
+## Amazon Herndon IAD-500 Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.8 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 7.5 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 7.6 km away), GEM location L100001083421.
+- In this batch, same county: Amazon Springfield DCA-64 Data Center power station (us-va:new:amazon-springfield-dca-64-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-134 Data Center power station (us-va:new:amazon-chantilly-iad-134-data-center-power-station).
+- In this batch, same county: Amazon Herndon IAD-165 Data Center power station (us-va:new:amazon-herndon-iad-165-data-center-power-station).
+- In this batch, same county: 13832 Redskin Acquisition Herndon Data Center power station (us-va:new:13832-redskin-acquisition-herndon-data-center-power-station).
+
+## Amazon Mineral IAD-550 Data Center power station
+
+- In this batch, same county: Amazon Louisa IAD-557 Data Center power station (us-va:new:amazon-louisa-iad-557-data-center-power-station).
+
+## Amazon Manassas IAD-104 Data Center power station
+
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 3.6 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 4.4 km away), GEM location L100001083417.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.4 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Chantilly IAD-134 Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.0 km away), GEM location L100001090128.
+- In this batch, same county: Amazon Springfield DCA-64 Data Center power station (us-va:new:amazon-springfield-dca-64-data-center-power-station).
+- In this batch, same county: Amazon Herndon IAD-500 Data Center power station (us-va:new:amazon-herndon-iad-500-data-center-power-station).
+- In this batch, same county: Amazon Herndon IAD-165 Data Center power station (us-va:new:amazon-herndon-iad-165-data-center-power-station).
+- In this batch, same county: 13832 Redskin Acquisition Herndon Data Center power station (us-va:new:13832-redskin-acquisition-herndon-data-center-power-station).
+
+## Amazon Sterling IAD-163 Data Center power station
+
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.4 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001083422.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.8 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.5 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.6 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Herndon IAD-165 Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 8.2 km away), GEM location L100001083422.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 8.5 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 8.6 km away), GEM location L100001083421.
+- In this batch, same county: Amazon Springfield DCA-64 Data Center power station (us-va:new:amazon-springfield-dca-64-data-center-power-station).
+- In this batch, same county: Amazon Herndon IAD-500 Data Center power station (us-va:new:amazon-herndon-iad-500-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-134 Data Center power station (us-va:new:amazon-chantilly-iad-134-data-center-power-station).
+- In this batch, same county: 13832 Redskin Acquisition Herndon Data Center power station (us-va:new:13832-redskin-acquisition-herndon-data-center-power-station).
+
+## Amazon Sterling IAD-243 Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.8 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.6 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.0 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.3 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Leesburg IAD-667 Data Center power station
+
+- Nearby: Potomac Energy Center (fossil gas, operating, 6.6 km away), GEM location L100000401992.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 6.9 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Gainesville IAD-110 Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 4.0 km away), GEM location L100001089943.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 8.7 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 9.2 km away), GEM location L100001089783.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Aldie IAD-124 Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.4 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Chantilly IAD-156 Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001090128.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 9.5 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 9.8 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 9.9 km away), GEM location L100001083422.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Ashburn IAD-161 Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 4.3 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 4.4 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 5.3 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 5.6 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 6.9 km away), GEM location L100000401992.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.3 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Ashburn IAD-169 Data Center power station
+
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.9 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.9 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.8 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.6 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 8.0 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 9.3 km away), GEM location L100000401992.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Stone Ridge IAD-170 Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 4.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Loudoun IAD-180 Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Amazon Prince William IAD-195 Data Center power station
+
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.2 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 3.7 km away), GEM location L100001083417.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 4.5 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Manassas IAD-205 Data Center power station
+
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 3.6 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 4.4 km away), GEM location L100001083417.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.4 km away), GEM location L100001089943.
+
+## Amazon Prince William IAD-210 Data Center power station
+
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.2 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 3.7 km away), GEM location L100001083417.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 4.5 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Gainesville IAD-264 Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.7 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Stafford IAD-350 Data Center power station
+
+- Nearby: Vantage Fredericksburg Data Center power station (fossil liquids, construction, 5.2 km away), GEM location L100001083425.
+
+## Amazon Prince William IAD-45 Data Center power station
+
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 1.5 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.2 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 3.7 km away), GEM location L100001083417.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 4.5 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Amazon Spotsylvania Cosner Data Center power station
+
+- In this batch, same county: Amazon Fredericksburg IAD-870 Data Center power station (us-va:new:amazon-fredericksburg-iad-870-data-center-power-station).
+
+## Quality Technology Services Sterling Ashburn Lockridge Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.5 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.1 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Compass Loudoun County Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.5 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 3.6 km away), GEM location L100000401992.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## CyrusOne Kincora Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 2.0 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.6 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.1 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.6 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same name: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## CyrusOne Loudoun Tech Center Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.5 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.1 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## CyrusOne Sterling NVA9-NVA11 Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 2.6 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 2.9 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.8 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.4 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 7.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 8.4 km away), GEM location L100000401992.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## CyrusOne NVA14 Data Center power station
+
+- Same name: Vantage Ashburn I Data Center power station (fossil liquids, operating), GEM location L100001083421.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.2 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.3 km away), GEM location L100001083422.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.6 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.3 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.6 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## DataBank Culpeper Data Center power station
+
+- In this batch, same county: Amazon Stevensburg DCA-060 Data Center power station (us-va:new:amazon-stevensburg-dca-060-data-center-power-station).
+- In this batch, same county: Equinix Culpeper CU1 to CU4 Data Center power station (us-va:new:equinix-culpeper-cu1-to-cu4-data-center-power-station).
+
+## Digital Realty Filigree Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Digital Loudoun Parkway Center North Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Digital Realty Digital Loudoun 3 and 4 Data Center power station
+
+- Same name: C4GT power station (fossil gas, cancelled), GEM location L100000402394.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+- In this batch, same name: C4GT power station (L100000402394:G100000403793:backup-power).
+
+## Digital Realty Ashburn Campus Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Digital Realty Sterling Premier Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.4 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.1 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 10.0 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Digital Western Lands Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 1.4 km away), GEM location L100001083424.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 8.1 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 10.0 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Equinix DC-21 and DC-22 Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Gainesville Crossing Data Campus power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.6 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## H5 Data Centers Ashburn Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Kincora Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 0.6 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 1.0 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.9 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.5 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same name: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Equinix Culpeper CU1 to CU4 Data Center power station
+
+- Same name: C4GT power station (fossil gas, cancelled), GEM location L100000402394.
+- In this batch, same county: Amazon Stevensburg DCA-060 Data Center power station (us-va:new:amazon-stevensburg-dca-060-data-center-power-station).
+- In this batch, same county: DataBank Culpeper Data Center power station (us-va:new:databank-culpeper-data-center-power-station).
+- In this batch, same name: C4GT power station (L100000402394:G100000403793:backup-power).
+
+## Equinix Ashburn Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Equinix Filigree Court Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 3.7 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 5.2 km away), GEM location L100000401992.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 6.2 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 6.3 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 7.2 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 9.7 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Microsoft Gainesville Data Center power station
+
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.9 km away), GEM location L100001089783.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001090129.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 3.5 km away), GEM location L100001083417.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 5.5 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Microsoft Manassas Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 2.7 km away), GEM location L100001089943.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 6.8 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 7.6 km away), GEM location L100001089783.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 9.3 km away), GEM location L100001083417.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## Microsoft Boydton AVC17 Data Center power station
+
+- In this batch, same county: Microsoft Boydton LVL Data Center power station (us-va:new:microsoft-boydton-lvl-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LYH10 Data Center power station (us-va:new:microsoft-boydton-lyh10-data-center-power-station).
+- In this batch, same county: Microsoft La Crosse AVC09 Data Center power station (us-va:new:microsoft-la-crosse-avc09-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC01 Data Center power station (us-va:new:microsoft-south-hill-avc01-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC43 Data Center power station (us-va:new:microsoft-south-hill-avc43-data-center-power-station).
+- In this batch, same county: Microsoft Boydton East Coast Data Center power station (us-va:new:microsoft-boydton-east-coast-data-center-power-station).
+- In this batch, same county: Microsoft Chase City LYH03 Data Center power station (us-va:new:microsoft-chase-city-lyh03-data-center-power-station).
+- In this batch, same county: Microsoft Boydton Timber Data Center power station (us-va:new:microsoft-boydton-timber-data-center-power-station).
+
+## Microsoft Leesburg Data Center power station
+
+- Nearby: Potomac Energy Center (fossil gas, operating, 3.3 km away), GEM location L100000401992.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 5.1 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Microsoft Boydton LVL Data Center power station
+
+- In this batch, same county: Microsoft Boydton AVC17 Data Center power station (us-va:new:microsoft-boydton-avc17-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LYH10 Data Center power station (us-va:new:microsoft-boydton-lyh10-data-center-power-station).
+- In this batch, same county: Microsoft La Crosse AVC09 Data Center power station (us-va:new:microsoft-la-crosse-avc09-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC01 Data Center power station (us-va:new:microsoft-south-hill-avc01-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC43 Data Center power station (us-va:new:microsoft-south-hill-avc43-data-center-power-station).
+- In this batch, same county: Microsoft Boydton East Coast Data Center power station (us-va:new:microsoft-boydton-east-coast-data-center-power-station).
+- In this batch, same county: Microsoft Chase City LYH03 Data Center power station (us-va:new:microsoft-chase-city-lyh03-data-center-power-station).
+- In this batch, same county: Microsoft Boydton Timber Data Center power station (us-va:new:microsoft-boydton-timber-data-center-power-station).
+
+## Microsoft Boydton LYH10 Data Center power station
+
+- In this batch, same county: Microsoft Boydton AVC17 Data Center power station (us-va:new:microsoft-boydton-avc17-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LVL Data Center power station (us-va:new:microsoft-boydton-lvl-data-center-power-station).
+- In this batch, same county: Microsoft La Crosse AVC09 Data Center power station (us-va:new:microsoft-la-crosse-avc09-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC01 Data Center power station (us-va:new:microsoft-south-hill-avc01-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC43 Data Center power station (us-va:new:microsoft-south-hill-avc43-data-center-power-station).
+- In this batch, same county: Microsoft Boydton East Coast Data Center power station (us-va:new:microsoft-boydton-east-coast-data-center-power-station).
+- In this batch, same county: Microsoft Chase City LYH03 Data Center power station (us-va:new:microsoft-chase-city-lyh03-data-center-power-station).
+- In this batch, same county: Microsoft Boydton Timber Data Center power station (us-va:new:microsoft-boydton-timber-data-center-power-station).
+
+## Microsoft Aldie Blue Ridge Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.1 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Microsoft La Crosse AVC09 Data Center power station
+
+- In this batch, same county: Microsoft Boydton AVC17 Data Center power station (us-va:new:microsoft-boydton-avc17-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LVL Data Center power station (us-va:new:microsoft-boydton-lvl-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LYH10 Data Center power station (us-va:new:microsoft-boydton-lyh10-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC01 Data Center power station (us-va:new:microsoft-south-hill-avc01-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC43 Data Center power station (us-va:new:microsoft-south-hill-avc43-data-center-power-station).
+- In this batch, same county: Microsoft Boydton East Coast Data Center power station (us-va:new:microsoft-boydton-east-coast-data-center-power-station).
+- In this batch, same county: Microsoft Chase City LYH03 Data Center power station (us-va:new:microsoft-chase-city-lyh03-data-center-power-station).
+- In this batch, same county: Microsoft Boydton Timber Data Center power station (us-va:new:microsoft-boydton-timber-data-center-power-station).
+
+## Microsoft South Hill AVC01 Data Center power station
+
+- In this batch, same county: Microsoft Boydton AVC17 Data Center power station (us-va:new:microsoft-boydton-avc17-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LVL Data Center power station (us-va:new:microsoft-boydton-lvl-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LYH10 Data Center power station (us-va:new:microsoft-boydton-lyh10-data-center-power-station).
+- In this batch, same county: Microsoft La Crosse AVC09 Data Center power station (us-va:new:microsoft-la-crosse-avc09-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC43 Data Center power station (us-va:new:microsoft-south-hill-avc43-data-center-power-station).
+- In this batch, same county: Microsoft Boydton East Coast Data Center power station (us-va:new:microsoft-boydton-east-coast-data-center-power-station).
+- In this batch, same county: Microsoft Chase City LYH03 Data Center power station (us-va:new:microsoft-chase-city-lyh03-data-center-power-station).
+- In this batch, same county: Microsoft Boydton Timber Data Center power station (us-va:new:microsoft-boydton-timber-data-center-power-station).
+
+## Microsoft South Hill AVC43 Data Center power station
+
+- In this batch, same county: Microsoft Boydton AVC17 Data Center power station (us-va:new:microsoft-boydton-avc17-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LVL Data Center power station (us-va:new:microsoft-boydton-lvl-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LYH10 Data Center power station (us-va:new:microsoft-boydton-lyh10-data-center-power-station).
+- In this batch, same county: Microsoft La Crosse AVC09 Data Center power station (us-va:new:microsoft-la-crosse-avc09-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC01 Data Center power station (us-va:new:microsoft-south-hill-avc01-data-center-power-station).
+- In this batch, same county: Microsoft Boydton East Coast Data Center power station (us-va:new:microsoft-boydton-east-coast-data-center-power-station).
+- In this batch, same county: Microsoft Chase City LYH03 Data Center power station (us-va:new:microsoft-chase-city-lyh03-data-center-power-station).
+- In this batch, same county: Microsoft Boydton Timber Data Center power station (us-va:new:microsoft-boydton-timber-data-center-power-station).
+
+## Microsoft Boydton East Coast Data Center power station
+
+- In this batch, same county: Microsoft Boydton AVC17 Data Center power station (us-va:new:microsoft-boydton-avc17-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LVL Data Center power station (us-va:new:microsoft-boydton-lvl-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LYH10 Data Center power station (us-va:new:microsoft-boydton-lyh10-data-center-power-station).
+- In this batch, same county: Microsoft La Crosse AVC09 Data Center power station (us-va:new:microsoft-la-crosse-avc09-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC01 Data Center power station (us-va:new:microsoft-south-hill-avc01-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC43 Data Center power station (us-va:new:microsoft-south-hill-avc43-data-center-power-station).
+- In this batch, same county: Microsoft Chase City LYH03 Data Center power station (us-va:new:microsoft-chase-city-lyh03-data-center-power-station).
+- In this batch, same county: Microsoft Boydton Timber Data Center power station (us-va:new:microsoft-boydton-timber-data-center-power-station).
+
+## Microsoft Chase City LYH03 Data Center power station
+
+- In this batch, same county: Microsoft Boydton AVC17 Data Center power station (us-va:new:microsoft-boydton-avc17-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LVL Data Center power station (us-va:new:microsoft-boydton-lvl-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LYH10 Data Center power station (us-va:new:microsoft-boydton-lyh10-data-center-power-station).
+- In this batch, same county: Microsoft La Crosse AVC09 Data Center power station (us-va:new:microsoft-la-crosse-avc09-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC01 Data Center power station (us-va:new:microsoft-south-hill-avc01-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC43 Data Center power station (us-va:new:microsoft-south-hill-avc43-data-center-power-station).
+- In this batch, same county: Microsoft Boydton East Coast Data Center power station (us-va:new:microsoft-boydton-east-coast-data-center-power-station).
+- In this batch, same county: Microsoft Boydton Timber Data Center power station (us-va:new:microsoft-boydton-timber-data-center-power-station).
+
+## Microsoft Boydton Timber Data Center power station
+
+- In this batch, same county: Microsoft Boydton AVC17 Data Center power station (us-va:new:microsoft-boydton-avc17-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LVL Data Center power station (us-va:new:microsoft-boydton-lvl-data-center-power-station).
+- In this batch, same county: Microsoft Boydton LYH10 Data Center power station (us-va:new:microsoft-boydton-lyh10-data-center-power-station).
+- In this batch, same county: Microsoft La Crosse AVC09 Data Center power station (us-va:new:microsoft-la-crosse-avc09-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC01 Data Center power station (us-va:new:microsoft-south-hill-avc01-data-center-power-station).
+- In this batch, same county: Microsoft South Hill AVC43 Data Center power station (us-va:new:microsoft-south-hill-avc43-data-center-power-station).
+- In this batch, same county: Microsoft Boydton East Coast Data Center power station (us-va:new:microsoft-boydton-east-coast-data-center-power-station).
+- In this batch, same county: Microsoft Chase City LYH03 Data Center power station (us-va:new:microsoft-chase-city-lyh03-data-center-power-station).
+
+## Nova Mango Farms Bristow Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 3.4 km away), GEM location L100001089943.
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 7.9 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 8.4 km away), GEM location L100001089783.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## NTT Ashburn Gigabit Plaza Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 3.1 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.2 km away), GEM location L100001083422.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 7.0 km away), GEM location L100001083423.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 7.1 km away), GEM location L100001090128.
+- Nearby: Potomac Energy Center (fossil gas, operating, 7.9 km away), GEM location L100000401992.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## NTT Gainesville VA10 VA11 Data Center power station
+
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 6.6 km away), GEM location L100001089943.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: QTS Manassas Data Center power station (us-va:new:qts-manassas-data-center-power-station).
+
+## QTS Sterling Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 0.5 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 0.9 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 1.7 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.4 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 9.5 km away), GEM location L100001083423.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## QTS Manassas Data Center power station
+
+- Nearby: Digital Carver Brickyard / Third Second Data Center power station (fossil liquids, operating, 1.6 km away), GEM location L100001090129.
+- Nearby: CloudHQ MDC Campus power station (fossil liquids, construction, 2.4 km away), GEM location L100001089783.
+- Nearby: Iron Mountain Manassas Data Centers power station (fossil liquids, operating, 3.5 km away), GEM location L100001089943.
+- Nearby: Cloud HQ MCC Campus power station (fossil liquids, operating, 4.2 km away), GEM location L100001083417.
+- In this batch, same county: Amazon Manassas IAD-100 Data Center power station (us-va:new:amazon-manassas-iad-100-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-132 Data Center power station (us-va:new:amazon-manassas-iad-132-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-14 Data Center power station (us-va:new:amazon-manassas-iad-14-data-center-power-station).
+- In this batch, same county: Amazon Haymarket IAD-55 Data Center power station (us-va:new:amazon-haymarket-iad-55-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-7 Data Center power station (us-va:new:amazon-manassas-iad-7-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-73 Data Center power station (us-va:new:amazon-manassas-iad-73-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-75 Data Center power station (us-va:new:amazon-manassas-iad-75-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-130 Data Center power station (us-va:new:amazon-manassas-iad-130-data-center-power-station).
+- In this batch, same county: Amazon Manassas IAD-104 Data Center power station (us-va:new:amazon-manassas-iad-104-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-110 Data Center power station (us-va:new:amazon-gainesville-iad-110-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-195 Data Center power station (us-va:new:amazon-prince-william-iad-195-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-210 Data Center power station (us-va:new:amazon-prince-william-iad-210-data-center-power-station).
+- In this batch, same county: Amazon Gainesville IAD-264 Data Center power station (us-va:new:amazon-gainesville-iad-264-data-center-power-station).
+- In this batch, same county: Amazon Prince William IAD-45 Data Center power station (us-va:new:amazon-prince-william-iad-45-data-center-power-station).
+- In this batch, same county: Gainesville Crossing Data Campus power station (us-va:new:gainesville-crossing-data-campus-power-station).
+- In this batch, same county: Microsoft Gainesville Data Center power station (us-va:new:microsoft-gainesville-data-center-power-station).
+- In this batch, same county: Microsoft Manassas Data Center power station (us-va:new:microsoft-manassas-data-center-power-station).
+- In this batch, same county: Nova Mango Farms Bristow Data Center power station (us-va:new:nova-mango-farms-bristow-data-center-power-station).
+- In this batch, same county: NTT Gainesville VA10 VA11 Data Center power station (us-va:new:ntt-gainesville-va10-va11-data-center-power-station).
+
+## QTS Ashburn Shellhorn Data Center power station
+
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 2.8 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 3.2 km away), GEM location L100001083421.
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001083422.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 5.3 km away), GEM location L100001090128.
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 8.5 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 8.7 km away), GEM location L100000401992.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## QTS Richmond Data Center power station
+
+- Same name: QTS Richmond V Data Center power station (fossil liquids, construction), GEM location L100001089971.
+- Nearby: Iron Mountain Henrico Data Center power station (fossil liquids, pre-construction, 1.5 km away), GEM location L100001089955.
+- Nearby: QTS Richmond V Data Center power station (fossil liquids, construction, 2.6 km away), GEM location L100001089971.
+- Nearby: C4GT power station (fossil gas, cancelled, 8.5 km away), GEM location L100000402394.
+- In this batch, same county: Meta Sandston Data Center power station (us-va:new:meta-sandston-data-center-power-station).
+- In this batch, same name: QTS Richmond V Data Center power station (L100001089971:G100001102650:status).
+- In this batch, same name: QTS Richmond V Data Center power station (L100001089971:G100001102650:status-detail).
+- In this batch, same name: QTS Richmond V Data Center power station (L100001089971:G100001102650:status-timeline).
+
+## Meta Sandston Data Center power station
+
+- Nearby: QTS Richmond V Data Center power station (fossil liquids, construction, 0.0 km away), GEM location L100001089971.
+- Nearby: Iron Mountain Henrico Data Center power station (fossil liquids, pre-construction, 2.7 km away), GEM location L100001089955.
+- Nearby: Darbytown power station (fossil gas, operating, 9.5 km away), GEM location L100000402353.
+- In this batch, same county: QTS Richmond Data Center power station (us-va:new:qts-richmond-data-center-power-station).
+
+## SI NVA06A Leesburg Data Center power station
+
+- Nearby: Vantage Ashburn III Data Center power station (fossil liquids, operating, pre-construction, 2.2 km away), GEM location L100001083423.
+- Nearby: Potomac Energy Center (fossil gas, operating, 4.2 km away), GEM location L100000401992.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## Wheeler Survey Sterling Data Center power station
+
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 4.6 km away), GEM location L100001090128.
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Yondr JK 2 Aldie Data Center power station (us-va:new:yondr-jk-2-aldie-data-center-power-station).
+
+## 13832 Redskin Acquisition Herndon Data Center power station
+
+- Nearby: Vantage Ashburn II Data Center power station (fossil liquids, operating, 3.6 km away), GEM location L100001083422.
+- Nearby: Vantage Sterling Data Center VA16 power station (fossil liquids, operating, 4.0 km away), GEM location L100001083424.
+- Nearby: Vantage Ashburn I Data Center power station (fossil liquids, operating, 4.1 km away), GEM location L100001083421.
+- Nearby: Amazon IAD-120/121/122 Data Center power station (fossil liquids, operating, 6.4 km away), GEM location L100001090128.
+- In this batch, same county: Amazon Springfield DCA-64 Data Center power station (us-va:new:amazon-springfield-dca-64-data-center-power-station).
+- In this batch, same county: Amazon Herndon IAD-500 Data Center power station (us-va:new:amazon-herndon-iad-500-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-134 Data Center power station (us-va:new:amazon-chantilly-iad-134-data-center-power-station).
+- In this batch, same county: Amazon Herndon IAD-165 Data Center power station (us-va:new:amazon-herndon-iad-165-data-center-power-station).
+
+## Yondr JK 2 Aldie Data Center power station
+
+- In this batch, same county: Digital Dulles power station (us-va:new:digital-dulles-power-station).
+- In this batch, same county: Aligned Sterling IAD03 Data Center power station (us-va:new:aligned-sterling-iad03-data-center-power-station).
+- In this batch, same county: Aligned Ashburn UUNET Data Center power station (us-va:new:aligned-ashburn-uunet-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-146 Data Center power station (us-va:new:amazon-sterling-iad-146-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-50 Data Center power station (us-va:new:amazon-ashburn-iad-50-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-10 Data Center power station (us-va:new:amazon-sterling-iad-10-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-114 Data Center power station (us-va:new:amazon-ashburn-iad-114-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-116 Data Center power station (us-va:new:amazon-sterling-iad-116-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-12 Data Center power station (us-va:new:amazon-sterling-iad-12-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-140 Data Center power station (us-va:new:amazon-sterling-iad-140-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-144 Data Center power station (us-va:new:amazon-sterling-iad-144-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-150 Data Center power station (us-va:new:amazon-chantilly-iad-150-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-51 Data Center power station (us-va:new:amazon-sterling-iad-51-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-57 Data Center power station (us-va:new:amazon-sterling-iad-57-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-6 Data Center power station (us-va:new:amazon-ashburn-iad-6-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-61 Data Center power station (us-va:new:amazon-chantilly-iad-61-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-62 Data Center power station (us-va:new:amazon-sterling-iad-62-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-90 Data Center power station (us-va:new:amazon-sterling-iad-90-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-215 Data Center power station (us-va:new:amazon-ashburn-iad-215-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-163 Data Center power station (us-va:new:amazon-sterling-iad-163-data-center-power-station).
+- In this batch, same county: Amazon Sterling IAD-243 Data Center power station (us-va:new:amazon-sterling-iad-243-data-center-power-station).
+- In this batch, same county: Amazon Leesburg IAD-667 Data Center power station (us-va:new:amazon-leesburg-iad-667-data-center-power-station).
+- In this batch, same county: Amazon Aldie IAD-124 Data Center power station (us-va:new:amazon-aldie-iad-124-data-center-power-station).
+- In this batch, same county: Amazon Chantilly IAD-156 Data Center power station (us-va:new:amazon-chantilly-iad-156-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-161 Data Center power station (us-va:new:amazon-ashburn-iad-161-data-center-power-station).
+- In this batch, same county: Amazon Ashburn IAD-169 Data Center power station (us-va:new:amazon-ashburn-iad-169-data-center-power-station).
+- In this batch, same county: Amazon Stone Ridge IAD-170 Data Center power station (us-va:new:amazon-stone-ridge-iad-170-data-center-power-station).
+- In this batch, same county: Amazon Loudoun IAD-180 Data Center power station (us-va:new:amazon-loudoun-iad-180-data-center-power-station).
+- In this batch, same county: Quality Technology Services Sterling Ashburn Lockridge Data Center power station (us-va:new:quality-technology-services-sterling-ashburn-lockridge-data-center-power-station).
+- In this batch, same county: Compass Loudoun County Data Center power station (us-va:new:compass-loudoun-county-data-center-power-station).
+- In this batch, same county: CyrusOne Kincora Data Center power station (us-va:new:cyrusone-kincora-data-center-power-station).
+- In this batch, same county: CyrusOne Loudoun Tech Center Data Center power station (us-va:new:cyrusone-loudoun-tech-center-data-center-power-station).
+- In this batch, same county: CyrusOne Sterling NVA9-NVA11 Data Center power station (us-va:new:cyrusone-sterling-nva9-nva11-data-center-power-station).
+- In this batch, same county: CyrusOne NVA14 Data Center power station (us-va:new:cyrusone-nva14-data-center-power-station).
+- In this batch, same county: Digital Realty Filigree Data Center power station (us-va:new:digital-realty-filigree-data-center-power-station).
+- In this batch, same county: Digital Loudoun Parkway Center North Data Center power station (us-va:new:digital-loudoun-parkway-center-north-data-center-power-station).
+- In this batch, same county: Digital Realty Digital Loudoun 3 and 4 Data Center power station (us-va:new:digital-realty-digital-loudoun-3-and-4-data-center-power-station).
+- In this batch, same county: Digital Realty Ashburn Campus Data Center power station (us-va:new:digital-realty-ashburn-campus-data-center-power-station).
+- In this batch, same county: Digital Realty Sterling Premier Data Center power station (us-va:new:digital-realty-sterling-premier-data-center-power-station).
+- In this batch, same county: Digital Western Lands Data Center power station (us-va:new:digital-western-lands-data-center-power-station).
+- In this batch, same county: Equinix DC-21 and DC-22 Data Center power station (us-va:new:equinix-dc-21-and-dc-22-data-center-power-station).
+- In this batch, same county: H5 Data Centers Ashburn Data Center power station (us-va:new:h5-data-centers-ashburn-data-center-power-station).
+- In this batch, same county: Kincora Data Center power station (us-va:new:kincora-data-center-power-station).
+- In this batch, same county: Equinix Ashburn Data Center power station (us-va:new:equinix-ashburn-data-center-power-station).
+- In this batch, same county: Equinix Filigree Court Data Center power station (us-va:new:equinix-filigree-court-data-center-power-station).
+- In this batch, same county: Microsoft Leesburg Data Center power station (us-va:new:microsoft-leesburg-data-center-power-station).
+- In this batch, same county: Microsoft Aldie Blue Ridge Data Center power station (us-va:new:microsoft-aldie-blue-ridge-data-center-power-station).
+- In this batch, same county: NTT Ashburn Gigabit Plaza Data Center power station (us-va:new:ntt-ashburn-gigabit-plaza-data-center-power-station).
+- In this batch, same county: QTS Sterling Data Center power station (us-va:new:qts-sterling-data-center-power-station).
+- In this batch, same county: QTS Ashburn Shellhorn Data Center power station (us-va:new:qts-ashburn-shellhorn-data-center-power-station).
+- In this batch, same county: SI NVA06A Leesburg Data Center power station (us-va:new:si-nva06a-leesburg-data-center-power-station).
+- In this batch, same county: Wheeler Survey Sterling Data Center power station (us-va:new:wheeler-survey-sterling-data-center-power-station).
+
+## Otterdam Technology Group Data Center power station
+
+- In this batch, same county: MAMaC Tech Campus One Data Center power station (us-va:new:mamac-tech-campus-one-data-center-power-station).
+
+## MAMaC Tech Campus One Data Center power station
+
+- In this batch, same county: Otterdam Technology Group Data Center power station (us-va:new:otterdam-technology-group-data-center-power-station).

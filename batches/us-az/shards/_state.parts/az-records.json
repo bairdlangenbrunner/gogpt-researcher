@@ -1,0 +1,1223 @@
+{
+ "meta": {
+  "task": "az-records",
+  "model": "claude-opus-5-5",
+  "generated": "2026-12-01T14:03:51-05:00",
+  "done": true,
+  "urls_attempted": 10,
+  "urls_verified": 9,
+  "searched": [
+   "Unmatched 1, Lhoist Douglas Lime Manufacturing Plant: a lime plant, not a power plant.",
+   "Unmatched 2, Ehrenberg Compressor Station: a North Baja gas pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 3, El Paso Natural Gas Seligman Compressor Station: a pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 4, BrightNight Power Plant, ADEQ Class I application 114112: this is the Eagle Eye Energy Center, 350 megawatts in La Paz County, added by the docket task as us-az:new:eagle-eye-energy-center.",
+   "Unmatched 5, Valencia Power Plant Nogales in AZURITE: GEM plant Valencia, L100000402345, under another name.",
+   "Unmatched 6, Powell Substation Diesel Project, Page Utility Enterprises, Page: a Class II minor source renewal, application 116037. It is not in the EIA monthly generator file, and Page is a small city served by a 15 megavolt ampere transformer. Under the 50 megawatt bar.",
+   "Unmatched 7, Cholla Generating Station in AZURITE: GEM plant Cholla, L100000103788, a coal plant, under another name.",
+   "Unmatched 8, Gowan Milling herbicide plant, Yuma: a chemical plant, not a power plant.",
+   "Unmatched 9, Casa Grande St. Anthony Lift Station: a sewage lift station, not a power plant.",
+   "Unmatched 10, Casa Grande Compressor Station, Pinal County permit: a pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 11, Oracle Compressor Station, Pinal County permit: a pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 12, APS Fairview Generating Station, Douglas, in ECHO: this is the Arizona Public Service Douglas plant, EIA plant 114, one 26.1 megawatt petroleum liquids unit in the October 2026 EIA monthly generator file. Under the 50 megawatt bar.",
+   "Unmatched 13, APS West Phoenix Power Plant in ECHO: GEM plant West Phoenix, L100000401714, under another name.",
+   "Unmatched 14, Cholla Generating Station in ECHO: GEM plant Cholla, L100000103788, under another name.",
+   "Unmatched 15, Coolidge Generating Station in ECHO: GEM plant Coolidge, L100000401832, under another name.",
+   "Unmatched 16, El Paso Natural Gas Mojave Topock Compressor Station in ECHO: a pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 17, Griffith Power Plant in ECHO: GEM plant Griffith, L100000402304, under another name.",
+   "Unmatched 18, Mesquite Generating Station in ECHO: GEM plants Mesquite, L100000402264 and L100000402078, under another name.",
+   "Unmatched 19, Novo BioPower, Snowflake, in ECHO: a biomass plant, out of scope for GOGPT; GEM's bioenergy tracker has it as Snowflake White Mountain, L100001047605.",
+   "Unmatched 20, Palo Verde Nuclear Generating Station in ECHO: a nuclear plant, out of scope.",
+   "Unmatched 21, Topock LNG Plant 1 cooling water blowdown pond in ECHO: a wastewater pond at the Topock compressor site, not a power plant.",
+   "Unmatched 22, Tri-Cities Energy Landfill power plant, Scottsdale, in ECHO: landfill gas engines, out of scope as landfill gas.",
+   "Unmatched 23, Tucson Electric Power Irvington in ECHO: GEM plant H. Wilson Sundt, L100000103790, the plant's other name.",
+   "Unmatched 24, Valencia Power Plant in ECHO: GEM plant Valencia, L100000402345, under another name.",
+   "Read the Maricopa County hearing notice, application, proposed permit and technical support document for ME-PHX Tech Campus LLC, facility F057422; added as a data center plant.",
+   "Read the Wayback Machine saved copies of the Maricopa County draft permit for Iron Mountain Data Centers, F002655, and the technical support document for LMK-PHX, F003678.",
+   "Read the El Mirage City Council packet of December 3, 2024 for Microsoft PHX83; added as a data center plant.",
+   "Read the Pinal County technical support document for the Grande Valley Data Center, draft permit C31530.000; 16 megawatts of diesel generators, under the bar.",
+   "Read the KJZZ story of September 7, 2026 and the azfamily story of January 9, 2026 on Project Blue; added as a data center plant with capacity blank.",
+   "Read the stopbaccara.com permit analysis and the Maricopa County Planning and Zoning minutes of April 9, 2026 and packet of May 6, 2026 for Project Baccara; both describe the 18 turbine plant GEM already has.",
+   "Read the Maricopa County Planning and Zoning agenda of November 5, 2026. Painted Rock Energy Center, case CPA260011, is a Strata Clean Energy solar and battery project per its staff report at https://www.maricopa.gov/AgendaCenter/ViewFile/Item/10600?fileID=103346, and the Northeast case CPA260012 staff report at https://www.maricopa.gov/AgendaCenter/ViewFile/Item/10601?fileID=103347 also describes solar and battery storage. Neither is gas. Desert Sun on the same agenda is in GEM.",
+   "Read the Maricopa County Planning and Zoning packet of February 11, 2026, cases CPA250009 and Z250027: a 638 acre data center, solar and battery campus in the Harquahala Valley next to an Arizona Public Service gas plant. It names no generator fleet or count, so it is answered as nothing found under data centers.",
+   "Mesa Ellsworth I and II Energy Center, Salt River Project and NextEra, in Mesa council records: battery storage, not gas.",
+   "Pima County Solace Energy Center on Wilmot Road, Mission Clean Energy: solar and battery storage in the county records, not gas.",
+   "Retried Pima County Board of Supervisors events 1746, February 18, 2025, and 1713, December 17, 2024: all four agenda and minutes files opened in full with fetch.py. None mentions a power plant, generators, a data center or natural gas.",
+   "Ran the fetch ladder on air.azdeq.gov: plain curl answered 403; fetch.py passed with the Chrome fingerprint and a clearance cookie. Read the home page, the air permits page and the public notices list; the current air notices are for the Marine Corps Air Station Yuma, South32 Hermosa, CalPortland Rillito and the Maricopa dust general permit. None is a power plant or data center.",
+   "Read the 607 local records in batches/us-az/local_records.md for gas plants and data center generators GEM lacks. Nine bodies post nothing a script can read; each is listed with its clerk under local-planning-records."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "ME-PHX Tech Campus Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa",
+    "City": "Phoenix",
+    "Other Name(s)": "MD-PHX1",
+    "Latitude": "33.31327",
+    "Longitude": "-111.97685",
+    "Location accuracy": "approximate",
+    "Owner(s)": "ME-PHX Tech Campus LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=33.31327,-111.97685&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Maricopa County Air Quality Department public hearing notice for ME-PHX Tech Campus LLC, facility F057422. It gives the site as 4801 East Thistle Landing Drive in Phoenix and sets the hearing for December 14, 2026. The verifier passed on the name, 4801 and December 14."
+    },
+    {
+     "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The ME-PHX Tech Campus LLC air permit application to the Maricopa County Air Quality Department, facility F057422. The engine table lists Caterpillar C175-16 diesel engines rated 4,423 brake horsepower and 3,000 kilowatts each. The text gives the address 4801 East Thistle Landing Drive and the commercial operation dates by building: Building 1 in the second quarter of 2027, the second building in the first quarter of 2028, Building 3 in the third quarter of 2028. The verifier passed on C175-16, 3,000, 4801 East Thistle Landing and Q2 2027."
+    },
+    {
+     "url": "https://www.maricopa.gov/DocumentCenter/View/124802",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The proposed Maricopa County permit for ME-PHX Tech Campus LLC. The equipment list names Caterpillar C175-16 Tier 2 emergency engines. The verifier passed on C175-16 and Tier 2."
+    },
+    {
+     "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Maricopa County technical support document for ME-PHX Tech Campus LLC. It describes the site as a data center with 72 Caterpillar C175-16 emergency diesel generators. The verifier passed on C175-16, 72 and data center."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=33.31327,-111.97685&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 33.31327, -111.97685, the Census geocoder point for 4801 East Thistle Landing Drive, Phoenix, Arizona 85044. No comparison with the buildings in satellite images was made, so accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period_note": "The application and the December 14, 2026 hearing notice are from 2026. Neither gives the month the application was filed.",
+     "sources": [
+      "https://www.maricopa.gov/DocumentCenter/View/124799"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "ME-PHX Tech Campus LLC applied to the Maricopa County Air Quality Department for a non Title V permit for a data center campus at 4801 East Thistle Landing Drive in Phoenix. The facility number is F057422 and the proposed permit is P0015353. The hearing notice at https://www.maricopa.gov/DocumentCenter/View/124799 sets a public hearing for December 14, 2026. The application at https://www.maricopa.gov/DocumentCenter/View/124800 lists Caterpillar C175-16 diesel engines in its engine table, each 4,423 brake horsepower and 3,000 kilowatts. The technical support document at https://www.maricopa.gov/DocumentCenter/View/124803 gives 72 engines in all. That is 216 megawatts for the three buildings now in the permit. The application describes a five building campus with a 257 megawatt utility substation and an IT load of 180 megawatts. It says there is no onsite power generation for base load. Buildings 4 and 5 are not in this permit. The application calls the campus MD-PHX1. Its contact is in Menlo Park, California, with a Menlo Equities email address. Neither ME-PHX Tech Campus LLC nor Menlo Equities is in the GEM entity list, so the owner is the permit applicant. The point is the Census geocoder point for the street address.",
+   "action": "Create the ME-PHX Tech Campus Data Center power station in Phoenix, Maricopa County, Arizona, with the three backup generator unit rows below.",
+   "units": [
+    {
+     "unit_name": "B1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Equipment Manufacturer/Model": "Caterpillar C175-16",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "72.0",
+      "Start year": "2027",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Status Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124799"
+      ],
+      "Capacity Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Start Year Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Captive Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Backup Power Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Maricopa County Air Quality Department public hearing notice for ME-PHX Tech Campus LLC, facility F057422. It gives the site as 4801 East Thistle Landing Drive in Phoenix and sets the hearing for December 14, 2026. The verifier passed on the name, 4801 and December 14."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ME-PHX Tech Campus LLC air permit application to the Maricopa County Air Quality Department, facility F057422. The engine table lists Caterpillar C175-16 diesel engines rated 4,423 brake horsepower and 3,000 kilowatts each. The text gives the address 4801 East Thistle Landing Drive and the commercial operation dates by building: Building 1 in the second quarter of 2027, the second building in the first quarter of 2028, Building 3 in the third quarter of 2028. The verifier passed on C175-16, 3,000, 4801 East Thistle Landing and Q2 2027."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Maricopa County technical support document for ME-PHX Tech Campus LLC. It describes the site as a data center with 72 Caterpillar C175-16 emergency diesel generators. The verifier passed on C175-16, 72 and data center."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period_note": "The application and the December 14, 2026 hearing notice are from 2026. Neither gives the month the application was filed.",
+       "sources": [
+        "https://www.maricopa.gov/DocumentCenter/View/124799"
+       ]
+      }
+     ],
+     "researcher_notes": "B1 is the group of 24 Caterpillar C175-16 diesel generators for one data center building. The application engine table gives 3,000 kilowatts each, so 24 times 3.0 is 72.0 megawatts. The application gives commercial operation in the second quarter of 2027. The technical support document gives the 72 engine total for the three buildings."
+    },
+    {
+     "unit_name": "B2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Equipment Manufacturer/Model": "Caterpillar C175-16",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "72.0",
+      "Start year": "2028",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Status Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124799"
+      ],
+      "Capacity Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Start Year Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Captive Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Backup Power Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Maricopa County Air Quality Department public hearing notice for ME-PHX Tech Campus LLC, facility F057422. It gives the site as 4801 East Thistle Landing Drive in Phoenix and sets the hearing for December 14, 2026. The verifier passed on the name, 4801 and December 14."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ME-PHX Tech Campus LLC air permit application to the Maricopa County Air Quality Department, facility F057422. The engine table lists Caterpillar C175-16 diesel engines rated 4,423 brake horsepower and 3,000 kilowatts each. The text gives the address 4801 East Thistle Landing Drive and the commercial operation dates by building: Building 1 in the second quarter of 2027, the second building in the first quarter of 2028, Building 3 in the third quarter of 2028. The verifier passed on C175-16, 3,000, 4801 East Thistle Landing and Q2 2027."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Maricopa County technical support document for ME-PHX Tech Campus LLC. It describes the site as a data center with 72 Caterpillar C175-16 emergency diesel generators. The verifier passed on C175-16, 72 and data center."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period_note": "The application and the December 14, 2026 hearing notice are from 2026. Neither gives the month the application was filed.",
+       "sources": [
+        "https://www.maricopa.gov/DocumentCenter/View/124799"
+       ]
+      }
+     ],
+     "researcher_notes": "B2 is the group of 24 Caterpillar C175-16 diesel generators for one data center building. The application engine table gives 3,000 kilowatts each, so 24 times 3.0 is 72.0 megawatts. The application gives commercial operation in the first quarter of 2028. The technical support document gives the 72 engine total for the three buildings."
+    },
+    {
+     "unit_name": "B3",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Equipment Manufacturer/Model": "Caterpillar C175-16",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "72.0",
+      "Start year": "2028",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Status Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124799"
+      ],
+      "Capacity Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Start Year Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Captive Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Backup Power Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Maricopa County Air Quality Department public hearing notice for ME-PHX Tech Campus LLC, facility F057422. It gives the site as 4801 East Thistle Landing Drive in Phoenix and sets the hearing for December 14, 2026. The verifier passed on the name, 4801 and December 14."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ME-PHX Tech Campus LLC air permit application to the Maricopa County Air Quality Department, facility F057422. The engine table lists Caterpillar C175-16 diesel engines rated 4,423 brake horsepower and 3,000 kilowatts each. The text gives the address 4801 East Thistle Landing Drive and the commercial operation dates by building: Building 1 in the second quarter of 2027, the second building in the first quarter of 2028, Building 3 in the third quarter of 2028. The verifier passed on C175-16, 3,000, 4801 East Thistle Landing and Q2 2027."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Maricopa County technical support document for ME-PHX Tech Campus LLC. It describes the site as a data center with 72 Caterpillar C175-16 emergency diesel generators. The verifier passed on C175-16, 72 and data center."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period_note": "The application and the December 14, 2026 hearing notice are from 2026. Neither gives the month the application was filed.",
+       "sources": [
+        "https://www.maricopa.gov/DocumentCenter/View/124799"
+       ]
+      }
+     ],
+     "researcher_notes": "B3 is the group of 24 Caterpillar C175-16 diesel generators for one data center building. The application engine table gives 3,000 kilowatts each, so 24 times 3.0 is 72.0 megawatts. The application gives commercial operation in the third quarter of 2028. The technical support document gives the 72 engine total for the three buildings."
+    }
+   ],
+   "record_id": "us-az:new:me-phx-tech-campus-data-center-power-station"
+  },
+  {
+   "plant_name": "Iron Mountain Phoenix Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa",
+    "City": "Phoenix",
+    "Latitude": "33.45414",
+    "Longitude": "-111.97838",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Iron Mountain Data Centers LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=33.45414,-111.97838&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A saved copy of October 14, 2021 of the Maricopa County Air Quality Department draft permit revision for Iron Mountain Data Centers, LLC, facility F002655, permit P0008382, at 615 North 48th Street, Phoenix. The equipment list on page 3 gives Caterpillar 3516C 3,634 brake horsepower installed 2019, 4 units; MTU DS2500/LS 3,674 brake horsepower installed 2019, 1 unit; MTU DS3000 4,680 brake horsepower installed 2019, 3 units; MTU DS3000 installed 2021, 5 units; MTU DS3000 G94S installed 2021 or later, 22 units; Caterpillar C175-16 4,423 brake horsepower installed 2021, 1 unit. The verifier passed on Iron Mountain Data Centers, 615 N 48TH, MTU DS3000 and 22 units."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=33.45414,-111.97838&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 33.45414, -111.97838, the Census geocoder point for 615 North 48th Street, Phoenix, Arizona 85008. No satellite comparison was made, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2019",
+     "period_note": "The draft permit says installed 2019 and gives no month.",
+     "sources": [
+      "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "The draft permit gives each engine in brake horsepower only. Searched the permit, its technical support document list and the Maricopa County permit pages for a kilowatt rating; none gives one. The engines sum to about 163,000 brake horsepower, roughly 115 megawatts electrical by estimate, so the fleet is well over 50 megawatts."
+   },
+   "researcher_notes": "Iron Mountain Data Centers, LLC holds Maricopa County Air Quality Department permit P0008382 for facility F002655 at 615 North 48th Street in Phoenix. The draft permit revision was posted for comment in 2021. The live county address is gone, so the citation is the Wayback Machine saved copy of October 14, 2021. Page 3 lists 36 emergency diesel generator engines. Fourteen were installed in 2019 and 2021, and 22 MTU DS3000 G94S engines were added by the revision. The permit gives brake horsepower, not kilowatts, so capacity is left blank. The engines sum to about 163,000 brake horsepower, roughly 115 megawatts electrical, well over the 50 megawatt bar. The GEM entity list has Iron Mountain Information Management, the parent company, but not the data center subsidiary, so the owner is the permit holder.",
+   "action": "Create the Iron Mountain Phoenix Data Center power station at 615 North 48th Street, Phoenix, Maricopa County, Arizona, with the two backup generator unit rows below. Before saving, check the current Maricopa County permit P0008382 for whether the 22 added engines are installed.",
+   "units": [
+    {
+     "unit_name": "EG1-14",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "14",
+      "Start year": "2019",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Status Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Capacity Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Start Year Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Captive Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Backup Power Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A saved copy of October 14, 2021 of the Maricopa County Air Quality Department draft permit revision for Iron Mountain Data Centers, LLC, facility F002655, permit P0008382, at 615 North 48th Street, Phoenix. The equipment list on page 3 gives Caterpillar 3516C 3,634 brake horsepower installed 2019, 4 units; MTU DS2500/LS 3,674 brake horsepower installed 2019, 1 unit; MTU DS3000 4,680 brake horsepower installed 2019, 3 units; MTU DS3000 installed 2021, 5 units; MTU DS3000 G94S installed 2021 or later, 22 units; Caterpillar C175-16 4,423 brake horsepower installed 2021, 1 unit. The verifier passed on Iron Mountain Data Centers, 615 N 48TH, MTU DS3000 and 22 units."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2019",
+       "period_note": "The draft permit says installed 2019 for the first engines and gives no month. Searched the permit for a month.",
+       "sources": [
+        "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The draft permit gives each engine in brake horsepower only. Searched the permit, its technical support document list and the Maricopa County permit pages for a kilowatt rating; none gives one. The engines sum to about 163,000 brake horsepower, roughly 115 megawatts electrical by estimate, so the fleet is well over 50 megawatts."
+     },
+     "researcher_notes": "EG1-14 is the 14 engines the draft permit lists as installed in 2019 and 2021: four Caterpillar 3516C, one MTU DS2500, eight MTU DS3000 and one Caterpillar C175-16. They are on page 3 of the draft permit. Start year 2019 is the first installation year the permit gives."
+    },
+    {
+     "unit_name": "EG15-36",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Equipment Manufacturer/Model": "MTU DS3000 G94S",
+      "Number Of Engines": "22",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Status Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Capacity Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Captive Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Backup Power Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A saved copy of October 14, 2021 of the Maricopa County Air Quality Department draft permit revision for Iron Mountain Data Centers, LLC, facility F002655, permit P0008382, at 615 North 48th Street, Phoenix. The equipment list on page 3 gives Caterpillar 3516C 3,634 brake horsepower installed 2019, 4 units; MTU DS2500/LS 3,674 brake horsepower installed 2019, 1 unit; MTU DS3000 4,680 brake horsepower installed 2019, 3 units; MTU DS3000 installed 2021, 5 units; MTU DS3000 G94S installed 2021 or later, 22 units; Caterpillar C175-16 4,423 brake horsepower installed 2021, 1 unit. The verifier passed on Iron Mountain Data Centers, 615 N 48TH, MTU DS3000 and 22 units."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2021",
+       "period": "October",
+       "sources": [
+        "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The draft permit gives each engine in brake horsepower only. Searched the permit, its technical support document list and the Maricopa County permit pages for a kilowatt rating; none gives one. The engines sum to about 163,000 brake horsepower, roughly 115 megawatts electrical by estimate, so the fleet is well over 50 megawatts."
+     },
+     "researcher_notes": "EG15-36 is the 22 MTU DS3000 G94S engines the draft permit revision adds, listed on page 3 as installed 2021 or later. The saved copy of the draft is from October 14, 2021. No later permit or inspection record was found that says they were installed, so the status is the permit stage."
+    }
+   ],
+   "record_id": "us-az:new:iron-mountain-phoenix-data-center-power-station"
+  },
+  {
+   "plant_name": "Microsoft El Mirage Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa",
+    "City": "El Mirage",
+    "Latitude": "33.56561",
+    "Longitude": "-112.34174",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Microsoft Corp [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=33.56561,-112.34174&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The site plan narrative for Microsoft PHX83, case SPA24-09-01, in the El Mirage City Council packet for December 3, 2024. It places the building on Microsoft's 150.52 acre site at the southeast corner of West Olive Avenue and North Dysart Road. It says 21 diesel-fueled emergency generators will be installed for PHX83, 20 for the data halls and 1 for the administration area, and that PHX80 is built and PHX81 and PHX82 are permitted and under construction. The verifier passed on diesel-fueled emergency generators, PHX83 and Dysart."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=33.56561,-112.34174&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 33.56561, -112.34174, near the southeast corner of West Olive Avenue and North Dysart Road in El Mirage. No satellite comparison was made, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2024",
+     "period": "December",
+     "sources": [
+      "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "The site plan narrative gives the generator count but no kilowatt rating. Searched the El Mirage packet, the Maricopa County Air Quality Department permit lists and notices for Microsoft El Mirage, and news; none gives a rating.",
+    "Start year": "Searched the site plan narrative and the council packet; neither gives a date for PHX83 to start."
+   },
+   "researcher_notes": "Microsoft's El Mirage data center campus sits on a 150.52 acre site at the southeast corner of West Olive Avenue and North Dysart Road in El Mirage, Maricopa County. The site plan narrative for the fourth building, PHX83, case SPA24-09-01, is in the El Mirage City Council packet for December 3, 2024. It says 21 diesel-fueled emergency generators will be installed for PHX83: 20 for the data halls and 1 for the administration area. It gives no kilowatt rating, so capacity is blank. Data center generators of this kind are usually 2 to 3 megawatts each, which would put this one building near or above 50 megawatts. The narrative says PHX80 is built and PHX81 and PHX82 are under construction. No generator count was found for those three buildings, so they are not given unit rows. The owner is Microsoft, the existing GEM entity Microsoft Corp.",
+   "action": "Create the Microsoft El Mirage Data Center power station in El Mirage, Maricopa County, Arizona, with the backup generator unit row below.",
+   "units": [
+    {
+     "unit_name": "PHX83",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "21",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Status Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Captive Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The site plan narrative for Microsoft PHX83, case SPA24-09-01, in the El Mirage City Council packet for December 3, 2024. It places the building on Microsoft's 150.52 acre site at the southeast corner of West Olive Avenue and North Dysart Road. It says 21 diesel-fueled emergency generators will be installed for PHX83, 20 for the data halls and 1 for the administration area, and that PHX80 is built and PHX81 and PHX82 are permitted and under construction. The verifier passed on diesel-fueled emergency generators, PHX83 and Dysart."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "December",
+       "sources": [
+        "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The site plan narrative gives the generator count but no kilowatt rating. Searched the El Mirage packet, the Maricopa County Air Quality Department permit lists and notices for Microsoft El Mirage, and news; none gives a rating.",
+      "Start year": "Searched the site plan narrative and the council packet; neither gives a date for PHX83 to start."
+     },
+     "researcher_notes": "PHX83 is the group the site plan narrative describes as 21 diesel-fueled emergency generators for the PHX83 building, in the utilities section of the narrative. Technology is internal combustion because these are diesel generator sets."
+    }
+   ],
+   "record_id": "us-az:new:microsoft-el-mirage-data-center-power-station"
+  },
+  {
+   "plant_name": "Beale Infrastructure Tucson Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Pima",
+    "City": "Tucson",
+    "Other Name(s)": "Project Blue",
+    "Latitude": "32.04851",
+    "Longitude": "-110.77389",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Beale Infrastructure [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=32.04851,-110.77389&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A KJZZ news story of September 7, 2026 about Project Blue. It says the 300 acre project on unincorporated county land near the Pima County Fairgrounds will include 10 data center buildings powered by Tucson Electric Power and a fleet of heavy-duty diesel backup generators, and that the first phase is expected to use 286 megawatts. It names Beale Infrastructure. The verifier passed on Project Blue, diesel backup generators, 286 megawatts, Pima County Fairgrounds and Beale."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=32.04851,-110.77389&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 32.04851, -110.77389, the geocoder point for the Pima County Fairgrounds, 11300 South Houghton Road, Tucson. The news story places the site near the fairgrounds; the exact parcel was not found, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Pima County Department of Environmental Quality permit lists and comment notices in the harvest, the Pima County Board of Supervisors records and news; none gives a generator count or rating. A 286 megawatt first phase needs a backup fleet far above 50 megawatts.",
+    "Number Of Engines": "No source gives a count. A Marana council member said hundreds of generators would be needed, which is an opinion, not a permit figure.",
+    "Start year": "Searched the news and county records; none gives a date for the generators to start."
+   },
+   "researcher_notes": "Project Blue is a Beale Infrastructure data center campus on about 300 acres of unincorporated Pima County land near the Pima County Fairgrounds, southeast of Tucson. Pima County approved the land deal in 2025. A KJZZ story of September 7, 2026 says the campus will have 10 data center buildings powered by Tucson Electric Power and a fleet of heavy-duty diesel backup generators, and that the first phase will use 286 megawatts. It says the project is moving through permitting. No air permit, generator count or rating was found, so capacity is blank. The status is pre-construction because the land is secured and the project is in permitting. Beale Infrastructure is not in the GEM entity list.",
+   "action": "Create the Beale Infrastructure Tucson Data Center power station, also called Project Blue, in Pima County, Arizona, with the backup generator unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ],
+      "Status Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ],
+      "Captive Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ],
+      "Backup Power Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A KJZZ news story of September 7, 2026 about Project Blue. It says the 300 acre project on unincorporated county land near the Pima County Fairgrounds will include 10 data center buildings powered by Tucson Electric Power and a fleet of heavy-duty diesel backup generators, and that the first phase is expected to use 286 megawatts. It names Beale Infrastructure. The verifier passed on Project Blue, diesel backup generators, 286 megawatts, Pima County Fairgrounds and Beale."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the Pima County Department of Environmental Quality permit lists and comment notices in the harvest, the Pima County Board of Supervisors records and news; none gives a generator count or rating. A 286 megawatt first phase needs a backup fleet far above 50 megawatts.",
+      "Number Of Engines": "No source gives a count. A Marana council member said hundreds of generators would be needed, which is an opinion, not a permit figure.",
+      "Start year": "Searched the news and county records; none gives a date for the generators to start."
+     },
+     "researcher_notes": "Unit 1 is the fleet the KJZZ story describes as heavy-duty diesel backup generators, in its third paragraph. Technology is internal combustion because these are diesel generator sets."
+    }
+   ],
+   "record_id": "us-az:new:beale-infrastructure-tucson-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Aligned Data Centers Phoenix Union Hills Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-02",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Aligned Data Centers",
+   "capacity_mw": "",
+   "refs": {
+    "links": []
+   },
+   "verifications": [],
+   "researcher_notes": "The Maricopa County Air Quality Department public notice list of June 24, 2026 names Aligned Data Centers at 2500 West Union Hills Drive, Phoenix, facility F004209, permit P0013535. The notice documents did not open, so no generator count or rating was read and nothing passed the verifier. A campus of this kind usually has a backup fleet over 50 megawatts. Next step: open the permit and technical support document for P0013535 on the county permit pages or by request to the county."
+  },
+  {
+   "plant_name": "EdgeCore Mesa Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-02",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "MECP1 Mesa 1 LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": []
+   },
+   "verifications": [],
+   "researcher_notes": "The Wayback Machine list of Maricopa County documents has a draft permit for MECP1 Mesa 1 LLC, facility F004157, at DocumentCenter View 99673. MECP1 is the EdgeCore campus in Mesa. The saved copy could not be read because the Wayback Machine answered with rate limit errors on three tries. Next step: read the draft permit and count the generators."
+  }
+ ],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "adeq-notices": {
+    "status": "searched",
+    "how": "Read the ADEQ notices in the permit harvest, then the live public notices list at air.azdeq.gov/PublicNotices through fetch.py with the Chrome fingerprint and clearance cookie.",
+    "found": "One power-like notice, the Lhoist Douglas lime plant, which is not a power plant. The current air notices are for the Marine Corps Air Station Yuma, South32 Hermosa, CalPortland Rillito and the Maricopa dust general permit. No power plant or data center notice.",
+    "read": [
+     "batches/us-az/harvest/facilities.json",
+     "https://air.azdeq.gov/PublicNotices"
+    ],
+    "date": "2026-12-01"
+   },
+   "adeq-azurite": {
+    "status": "searched",
+    "how": "Read every AZURITE Class I and Class II facility and application in the permit harvest, and searched by name for each lead.",
+    "found": "BrightNight Power Plant, Class I application 114112, which is the Eagle Eye Energy Center added by the docket task. Powell Substation Diesel Project in Page, a Class II renewal under the bar. Valencia and Cholla are GEM plants. Compressor stations and industrial plants are not power plants. No data center permit is held by ADEQ; the data centers are permitted by the county agencies.",
+    "read": [
+     "batches/us-az/harvest/facilities.json",
+     "https://legacy.azdeq.gov/cgi-bin/databases/ltf.pl?Application+ID=&Applicant=&Place+Name=&Place+City=&Category=Class+I&pagenum=1&cgifunction=Search",
+     "https://legacy.azdeq.gov/cgi-bin/databases/ltf.pl?Application+ID=&Applicant=&Place+Name=&Place+City=&Category=Class+II&pagenum=1&cgifunction=Search"
+    ],
+    "date": "2026-12-01"
+   },
+   "adeq-megasearch": {
+    "status": "searched",
+    "how": "Read the MegaSearch results in the permit harvest, searched by facility name for every GEM plant and lead.",
+    "found": "No document for a gas plant or data center GEM lacks beyond the AZURITE entries above.",
+    "read": [
+     "batches/us-az/harvest/facilities.json"
+    ],
+    "date": "2026-12-01"
+   },
+   "adeq-nodes": {
+    "status": "searched",
+    "how": "Ran the fetch ladder on air.azdeq.gov: plain curl answered 403, and fetch.py passed with the Chrome fingerprint and a clearance cookie. Read the home page, the air permits page and the public notices page.",
+    "found": "The site is readable through fetch.py, so no person is needed. No power plant or data center permit page was listed.",
+    "read": [
+     "https://air.azdeq.gov/",
+     "https://air.azdeq.gov/air-permits-comp",
+     "https://air.azdeq.gov/PublicNotices"
+    ],
+    "date": "2026-12-01"
+   },
+   "maricopa-air": {
+    "status": "searched",
+    "how": "Read the Maricopa County entries in the permit harvest, then the county DocumentCenter files for each data center permit, and Wayback Machine saved copies of older permit documents that the county has removed.",
+    "found": "ME-PHX Tech Campus, 72 diesel generators, added. Iron Mountain Phoenix, 36 diesel generators, added. LMK-PHX, 19 generator sets, about 46 megawatts, under the bar. Aligned Data Centers on Union Hills Drive, permit P0013535, documents did not open, kept as a watch item. MECP1 Mesa 1, EdgeCore, saved copy not readable, kept as a watch item. Project Baccara draft permit P0013417 matches GEM.",
+    "read": [
+     "batches/us-az/harvest/facilities.json",
+     "https://www.maricopa.gov/DocumentCenter/View/124799",
+     "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+     "https://www.maricopa.gov/DocumentCenter/View/124802",
+     "https://www.maricopa.gov/DocumentCenter/View/124803",
+     "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+     "https://web.archive.org/web/20211014024723/https://www.maricopa.gov/DocumentCenter/View/71091/F003678-LMK-PHX-TSD-DRAFT-PDF"
+    ],
+    "date": "2026-12-01"
+   },
+   "pima-air": {
+    "status": "searched",
+    "how": "Read the Pima County Department of Environmental Quality entries in the permit harvest and searched them for Project Blue, Beale and every Pima County GEM plant.",
+    "found": "No air permit for Project Blue was listed. The Project Blue add rests on a KJZZ story naming its diesel backup generator fleet. No other data center or gas plant permit GEM lacks.",
+    "read": [
+     "batches/us-az/harvest/facilities.json"
+    ],
+    "date": "2026-12-01"
+   },
+   "pinal-air": {
+    "status": "searched",
+    "how": "Read the Pinal County permit entries in the permit harvest and the Grande Valley Data Center technical support document through fetch.py, since pinal.gov answers 403 to plain curl.",
+    "found": "Grande Valley Data Center, Sonoran Outrider LLC, 16 diesel generators of 1,000 kilowatts, under the bar. Casa Grande and Oracle compressor stations are mechanical drive. No air permit for Griffin or Vermaland La Osa.",
+    "read": [
+     "batches/us-az/harvest/facilities.json",
+     "https://pinal.gov/DocumentCenter/View/31837/C31530TSD?bidId="
+    ],
+    "date": "2026-12-01"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Read the EPA ECHO Arizona power facility list in the permit harvest and matched every facility to GEM.",
+    "found": "All 13 ECHO facilities with no GEM match by name are answered one by one in the searched list. Most are GEM plants under another name. The others are nuclear, biomass, landfill gas, compressor stations, a pond, or the 26 megawatt Douglas oil unit under the bar.",
+    "read": [
+     "batches/us-az/harvest/facilities.json"
+    ],
+    "date": "2026-12-01"
+   },
+   "local-planning-records": {
+    "status": "searched",
+    "how": "Read batches/us-az/local_records.md and local_records.json: 607 records from Pinal, Maricopa, Navajo and Cochise counties, Gila Bend, Mesa and Pima County. Opened the full text of the hits for gas plants and data centers. Retried Pima County events 1746 and 1713, which now open. Read the Maricopa County staff report for Painted Rock Energy Center.",
+    "found": "Project Baccara, Desert Sun and Griffin approvals, already in GEM. Painted Rock Energy Center is solar and storage. Ellsworth and Solace are storage. Project Blue diesel generators led to an add. The El Mirage packet for Microsoft PHX83 led to an add. Bodies with nothing posted that a script can read: Casa Grande City Council and Planning and Zoning Commission: contact the Casa Grande City Clerk, www.casagrandeaz.gov, listed on the city's contact page. Eloy City Council and Planning Commission: contact the Eloy City Clerk, www.eloyaz.gov. Coolidge City Council and Planning Commission: contact the Coolidge City Clerk, www.coolidgeaz.com. Town of Florence Council and Planning and Zoning Commission: contact the Florence Town Clerk, www.florenceaz.gov. City of Buckeye City Council and Planning and Zoning Commission: contact the Buckeye City Clerk, www.buckeyeaz.gov. Town of Queen Creek Council and Planning Commission: contact the Queen Creek Town Clerk, www.queencreekaz.gov. Mohave County Board of Supervisors: contact the Mohave County Clerk of the Board, www.mohave.gov. Yuma County Board of Supervisors: contact the Yuma County Clerk of the Board, www.yumacountyaz.gov. La Paz County Board of Supervisors: contact the La Paz County Clerk of the Board, listed in the Arizona Association of Counties directory.",
+    "read": [
+     "batches/us-az/local_records.md",
+     "batches/us-az/local_records.json",
+     "https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11052026-3886?packet=true",
+     "https://www.maricopa.gov/AgendaCenter/ViewFile/Item/10600?fileID=103346",
+     "https://www.maricopa.gov/AgendaCenter/ViewFile/Item/10601?fileID=103347",
+     "https://legistar.granicus.com/pima/meetings/2025/2/1746_M_Board_of_Supervisors_25-02-18_Meeting_Summary.pdf",
+     "https://legistar.granicus.com/pima/meetings/2024/12/1713_M_Board_of_Supervisors_24-12-17_Meeting_Summary.pdf",
+     "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+    ],
+    "date": "2026-12-01"
+   }
+  },
+  "data_centers": {
+   "az-dc-me-phx-tech-campus": {
+    "decision": "add",
+    "record_id": "us-az:new:me-phx-tech-campus-data-center-power-station",
+    "plant_id": "",
+    "note": "72 Caterpillar C175-16 diesel generators at 3,000 kilowatts each, 216 megawatts, in the Maricopa County permit application and technical support document for facility F057422.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-iron-mountain-phoenix": {
+    "decision": "add",
+    "record_id": "us-az:new:iron-mountain-phoenix-data-center-power-station",
+    "plant_id": "",
+    "note": "36 diesel generator engines in the Maricopa County draft permit P0008382, about 115 megawatts by horsepower; capacity left blank.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-microsoft-el-mirage": {
+    "decision": "add",
+    "record_id": "us-az:new:microsoft-el-mirage-data-center-power-station",
+    "plant_id": "",
+    "note": "21 diesel emergency generators for the PHX83 building in the El Mirage site plan narrative; no rating, capacity blank.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-beale-project-blue": {
+    "decision": "add",
+    "record_id": "us-az:new:beale-infrastructure-tucson-data-center-power-station",
+    "plant_id": "",
+    "note": "Project Blue near the Pima County Fairgrounds: a fleet of diesel backup generators for a 286 megawatt first phase, per KJZZ; no count or rating, capacity blank.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-aligned-phoenix-union-hills": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Maricopa County notice of June 24, 2026 for permit P0013535 at 2500 West Union Hills Drive. The documents did not open, so the size is unknown. Kept as a watch item to read the permit.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-edgecore-mesa": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "A Maricopa County draft permit for MECP1 Mesa 1 LLC, facility F004157, exists only as a Wayback Machine entry that answered with rate limit errors. Kept as a watch item.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-lmk-phx": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Maricopa County draft technical support document for LMK-PHX, facility F003678, permit P0007830, lists 19 emergency engine generator sets, the largest 4,423 horsepower. About 67,600 horsepower in all, roughly 46 megawatts electrical by estimate. It straddles the bar: 50.4 megawatts if counted as mechanical power. Source: https://web.archive.org/web/20211014024723/https://www.maricopa.gov/DocumentCenter/View/71091/F003678-LMK-PHX-TSD-DRAFT-PDF",
+    "checked": "2026-12-01",
+    "summed_nameplate_mw": 46
+   },
+   "az-dc-grande-valley-casa-grande": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Pinal County draft permit C31530.000 for Sonoran Outrider LLC, the Grande Valley Data Center at 25586 Maricopa Casa Grande Highway. The technical support document table lists 16 Caterpillar C32 Tier 2 diesel emergency generators at 1,000 kilowatts each, 16 megawatts. Its 1.2 gigawatts of Bloom fuel cells are out of scope. Source: https://pinal.gov/DocumentCenter/View/31837/C31530TSD?bidId=",
+    "checked": "2026-12-01",
+    "summed_nameplate_mw": 16
+   },
+   "copia-power-devco-llc-10-griffin-energy-": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083390",
+    "note": "GEM has Griffin at 500 megawatts announced. The Pinal County comprehensive plan amendment was recommended 6 to 2 on October 16, 2025 for gas up to 500 megawatts with solar and storage southwest of Casa Grande. No air permit was found in the Pinal County or ADEQ records.",
+    "checked": "2026-12-01"
+   },
+   "takanock-project-baccara-power-station": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001064458",
+    "note": "GEM has Baccara as 18 engines of 39 megawatts, 702 megawatts. The Maricopa County draft permit P0013417 for facility F053690, out for comment March 4 to April 8, 2026, lists 18 simple cycle turbines CT1 to CT18 plus 4 small emergency diesels. The Board of Supervisors approved the zoning in 2026; the April 9, 2026 Planning and Zoning minutes describe the 18 turbines. The per-plant brief covers the permit; the turbine versus engine technology is for that brief.",
+    "checked": "2026-12-01"
+   },
+   "vermaland-vermaland-la-osa-power-station": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083285",
+    "note": "GEM has Vermaland La Osa at 2,000 megawatts announced. News from KJZZ, KTAR and azfamily says the Pinal County Board of Supervisors rejected the rezoning 4 to 1 on August 26, 2026, after the gas plant had been cut to 500 megawatts. No air permit was found. The per-plant brief should weigh the rejection.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-microsoft-goodyear": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Microsoft Goodyear: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-google-mesa": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Google Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-meta-mesa": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Meta Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-apple-mesa": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Apple Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-novva-mesa": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Novva Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-cyrusone-chandler": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "CyrusOne Chandler at 2335 South Ellis Street: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-qts-phoenix": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "QTS Phoenix: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-stream-goodyear": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Stream Data Centers Goodyear: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-vantage-goodyear": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Vantage Goodyear: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-ntt-phoenix-ph1": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "NTT PH1 at 10256 East Elliot Road, Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-compass-goodyear": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Compass Goodyear: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-tract-buckeye": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Tract Buckeye: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-prime-phoenix": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Prime Phoenix: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-zayo-phoenix": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Zayo, Maricopa County facility F003358: listed in the county permit index; no document with a generator count or rating could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-scottsdale-azs-1": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Scottsdale AZS-1, Maricopa County facility F002278: listed in the county permit index; no document with a generator count could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-dish-network": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Dish, Maricopa County facility F043813: listed in the county permit index; no document with a generator count or rating could be read.",
+    "checked": "2026-12-01"
+   },
+   "az-dc-harquahala-valley-cpa250009": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "A 638 acre data center campus in the Harquahala Valley next to an Arizona Public Service gas plant, Maricopa County cases CPA250009 and Z250027, in the Planning and Zoning packet of February 11, 2026. The staff report mentions generators only in general terms and names no fleet, count or developer. No air permit for the site was found in the Maricopa County records.",
+    "checked": "2026-12-01"
+   }
+  },
+  "dedup": {
+   "us-az:new:me-phx-tech-campus-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the unfiltered GEM export for ME-PHX, MD-PHX1, Menlo, Thistle Landing and every Maricopa County plant. GEM's only Maricopa County data center plant is Project Baccara, L100001064458, a gas turbine site in the west of the county. The nearest GEM gas plants, Ocotillo in Tempe and Santan in Gilbert, are utility plants on other sites. No other Arizona part adds a plant in Phoenix."
+   },
+   "us-az:new:iron-mountain-phoenix-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the unfiltered GEM export for Iron Mountain, 48th Street and every Maricopa County plant. GEM's only Maricopa County data center plant is Project Baccara, L100001064458, on another site. West Phoenix power station, the nearest GEM gas plant, is a utility plant at 4606 West Hadley Street, a different site."
+   },
+   "us-az:new:microsoft-el-mirage-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the unfiltered GEM export for Microsoft, El Mirage, Olive and Dysart. GEM's Microsoft plants are in Georgia, Virginia and other states, none in Arizona. GEM's only Maricopa County data center plant is Project Baccara, L100001064458, on another site."
+   },
+   "us-az:new:beale-infrastructure-tucson-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the unfiltered GEM export for Beale, Project Blue and every Pima County plant. GEM's Pima County plants are H. Wilson Sundt, L100000103790, and DeMoss Petrie, L100000402331, both Tucson Electric Power utility plants; neither is a data center. No other Arizona part adds a plant in Pima County."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://pinal.gov/DocumentCenter/View/31837/C31530TSD?bidId=",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://web.archive.org/web/20211014024723/https://www.maricopa.gov/DocumentCenter/View/71091/F003678-LMK-PHX-TSD-DRAFT-PDF",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.kold.com/2026/01/09/two-southern-arizona-data-centers-move-forward-so-do-fights-over-power-water-growth/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "failed",
+   "note": "first try missed a value; see the verifier log"
+  },
+  {
+   "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.maricopa.gov/DocumentCenter/View/124802",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  }
+ ]
+}

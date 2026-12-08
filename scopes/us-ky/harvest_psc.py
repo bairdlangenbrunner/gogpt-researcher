@@ -69,7 +69,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
 from harvest_lib import (DOCKET_MAKER, DOCKET_SIZE, REPO, clean_ws, docket_cache,  # noqa: E402
-                         merge_facts, report_failure, sentences)
+                         merge_facts, report_failure, sentences, log_download)
 
 from paths import load_scope_module  # noqa: E402
 
@@ -139,7 +139,7 @@ INSERVICE = re.compile(r"in[- ]service|commercial operation|\bCOD\b|placed in se
 RETIRE = re.compile(r"retire|retirement|deactivat|mothball|cease operat|shut ?down|decommission", re.I)
 LOCATION = re.compile(r"located (at|in|on|near|approximately)|site (is|in|at)|county,? kentucky|"
                       r"latitude|longitude|acres? (site|parcel|tract)", re.I)
-LATLON = re.compile(r"\b(3[6-9]\.\d{3,})\s*[,;/ °]*\s*N?\s*[,;/ ]?\s*-?\s*(8[2-9]\.\d{3,})\b")
+LATLON = re.compile(r"\b(3[6-9]\.\d{3,})[\s,;/°N-]{1,12}(8[2-9]\.\d{3,})\b")
 DOC_PRIORITY = re.compile(r"application|testimony|order|report|settlement|stipulation|exhibit|"
                           r"resource plan|\bIRP\b|request for proposal|\bRFP\b|supplement|read.?first|"
                           r"notice of intent|construction|commencement|siting|site assessment", re.I)
@@ -272,6 +272,7 @@ class PSC:
             return False
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(buf)
+        log_download(path, url, "harvest_psc: plain request")
         return True
 
 
@@ -285,6 +286,7 @@ def year_cases(psc, year, refresh):
             return None
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_text(text)
+        log_download(cache, YEAR_LIST.format(year=year), "harvest_psc: plain request")
     return parse_year(text)
 
 
@@ -412,6 +414,7 @@ def read_doc(psc, doc, folder, max_bytes):
         text = pdf_text(pdf)
     if text.strip():
         txt.write_text(text)
+        log_download(txt, doc["url"], "harvest_psc: text of the downloaded document")
     return text, txt
 
 

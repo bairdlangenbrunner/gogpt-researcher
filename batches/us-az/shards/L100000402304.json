@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "plant_id": "L100000402304",
+  "plant_name": "Griffith Energy power station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:37:26-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401806",
+   "unit_name": "1111",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 55124, generators CTG1, CTG2 and STG, unit code 1111, status OP, nameplate 176.6, 176.6 and 301.8 MW, operating January 2002.\n- No planned retirement year is listed, and the unit is not on the Retired or Canceled or Postponed sheets."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA-860M table with no planned retirement. I found no document that states Backup Power either way. The EIA-860M table does not carry a backup flag, so I could not source that field."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 Excel file read with pandas; matching rows quoted in the unit notes."
+  }
+ ]
+}

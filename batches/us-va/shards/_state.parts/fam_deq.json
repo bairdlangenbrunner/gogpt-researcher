@@ -1,0 +1,497 @@
+{
+ "meta": {
+  "task": "fam_deq",
+  "model": "sonnet",
+  "generated": "2026-12-01T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 12,
+  "urls_verified": 11,
+  "searched": [
+   "Read the leads file, the weekly active applications list, Permit Transparency searches, the project pages list, the EPA list and the Title V permit texts saved under scopes/us-va/work/permits for every lead that is not a data center.",
+   "Read the Chesterfield Energy Reliability Center final permit and the Expedition Generating Station application and compared them to GEM.",
+   "Compared the Title V permits for Doswell, Possum Point, Ladysmith, Louisa, Marsh Run, Tenaska, Wolf Hills, Hopewell and Bear Garden with GEM's units.",
+   "Checked a news search for whether work has started at the Chesterfield site."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Buchanan Generation power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Buchanan",
+    "City": "Marvin",
+    "Other Name(s)": "Buchanan Generating Station",
+    "Owner(s)": "Buchanan Generation [100%]",
+    "Location accuracy": "approximate"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+    ],
+    "Owners Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ Title V permit for Buchanan Generating Station (Buchanan Generation, LLC), page 4 of the permit text: two General Electric LM6000PC SPRINT simple cycle gas turbines burning coal seam methane gas, each with a rated peak load of 50.58 MW output. Facility location: off State Route 2, one mile southwest of Marvin, Buchanan County."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "date": "2023-10-19",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+    }
+   ],
+   "not_found": [
+    "Latitude and Longitude: the permit gives only 'off State Route 2, one mile southwest of Marvin'; the location step must place it",
+    "Start year: the permit lists the original permit of January 31, 2002 but no start of operation; searched the permit text only",
+    "Owner is named in the permit as Buchanan Generation, LLC; an entity with the name Buchanan Generation exists in the entity system (id 100002008471)"
+   ],
+   "researcher_notes": "GEM has no Buchanan plant. A DEQ air permit for Buchanan Generating Station, amended October 19, 2023, describes two General Electric LM6000PC SPRINT simple cycle gas turbines that burn coal seam methane gas, each rated at 50.58 MW. The facility description is on page 4 of the permit. The fuel is coalbed methane, which the form lists under fossil gas. EIA reports the plant at a lower figure (about 88 MW), so the permit figure is the nameplate value to use. A lead site could not be used for the start year. The plant is currently operating as a peaking plant (the permit sets annual limits on hours of operation).",
+   "action": "Create Buchanan Generation power station with the two unit rows below, location approximate near Marvin in Buchanan County.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: coalbed methane",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "50.58"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: coalbed methane",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "50.58"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:buchanan-generation-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Northern Neck CT Station",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Virginia Electric and Power Co",
+   "capacity_mw": "82.8",
+   "refs": {
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ Title V air permit for Dominion Energy Northern Neck CT Station, Process Equipment table: four General Electric PB 5221 turbines from July 1971, each 338 MMBtu/hr nominal (20.7 Megawatts)."
+    }
+   ],
+   "researcher_notes": "GEM has no Northern Neck plant. A DEQ air permit for Dominion Energy Northern Neck CT Station lists four General Electric PB 5221 oil-fired turbines from July 1971, each 20.7 MW (338 MMBtu/hr nominal), 82.8 MW in all. Each turbine is under the 50 MW unit threshold and they are frame machines, not an aeroderivative set, so the units are kept on the watch list. If the merge reviewer reads the plant total of 82.8 MW as enough, add four units of 20.7 MW, fuel oil, gas turbine, operating, owner Virginia Electric and Power Co [100%], start year 1971."
+  },
+  {
+   "plant_name": "Low Moor CT Station",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Virginia Electric and Power Co",
+   "capacity_mw": "82.8",
+   "refs": {
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000",
+     "https://www.gridinfo.com/plant/low-moor/3799"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ air permit of April 27, 2023 for Low Moor CT Station: equipment table lists four General Electric PB5221 combustion turbines at 323 MMBtu/hr heat input each, and the description says a peaking plant built in 1971 burning distillate oil. The permit gives no megawatts."
+    },
+    {
+     "url": "https://www.gridinfo.com/plant/low-moor/3799",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A lead site page for Low Moor, which lists 20.7 MW nameplate per turbine. A lead site only, so a value resting on it stays yellow."
+    }
+   ],
+   "researcher_notes": "GEM has no Low Moor plant. A DEQ air permit of April 27, 2023 lists four General Electric PB5221 turbines built in 1971, burning distillate oil. The permit gives heat input only (323 MMBtu/hr each). The same turbine model is 20.7 MW at Northern Neck, and a lead site lists 20.7 MW per turbine for Low Moor, 82.8 MW in all. Each turbine is under the 50 MW unit threshold, so the units are kept on the watch list. If the merge reviewer adds it, use four units of 20.7 MW, fuel oil, gas turbine, operating, start year 1971, owner Virginia Electric and Power Co [100%]; the capacity would rest on a lead site and stay yellow."
+  },
+  {
+   "plant_name": "Possum Point oil peaking turbines (units 6 to 11)",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Virginia Electric and Power Co",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ Title V permit of July 22, 2025 for Possum Point Power Station: six oil-fired General Electric MS5001L combustion turbines (ES-6 to ES-11), built 1968, 245 MMBtu/hr each. Also units 6A and 6B combined cycle."
+    }
+   ],
+   "researcher_notes": "GEM's Possum Point plant has units 5 (retired) and G784 (combined cycle units 6A and 6B, 613 MW). A DEQ Title V permit of July 22, 2025 also lists six small oil-fired General Electric MS5001L peaking turbines built in 1968, 245 MMBtu/hr each, that GEM does not carry. The permit gives no megawatts. A frame turbine of this size is well under 50 MW. Kept on the watch list."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100000401853",
+   "plant_name": "Doswell energy center",
+   "concern_type": "start_year",
+   "question": "Should the start years of Doswell units GEN8 and GEN9 be 2001 rather than 2018?",
+   "finding": "GEM gives GEN8 and GEN9 a start year of 2018. The DEQ renewal Title V permit of July 30, 2026 lists all three simple cycle turbines (CT-1, CT-2, CT-3) as constructed in 2001, on pages 6 and 7 of the permit.",
+   "recommendation": "Check the source of the 2018 start years. If it is only an uprate or a rebuild, change the start years of GEN8 and GEN9 to 2001 and cite the permit; if it is a separate source for a new build, add a note that explains it.",
+   "researcher_notes": "The permit says 'Constructed: 2-2001' for CT-1 and 'Constructed: 2001' for CT-2 and CT-3. The same permit gives about 190 MW per turbine against GEM's 187. No DEQ record exists for a 449.6 MW Doswell expansion: Permit Transparency searches for Doswell, Doswell LP and Tyr Energy returned no rows, and the weekly applications list has no Doswell row.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/5965/639245610498330000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5965/639245610498330000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ renewal Title V permit of July 30, 2026 for Doswell Energy Center, equipment table page 6 to 7: simple cycle turbines CT-1 'Constructed: 2-2001', CT-2 and CT-3 'Constructed: 2001', each GE7FA at about 190 MW."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402168",
+   "plant_name": "Louisa generation facility (VA)",
+   "concern_type": "capacity",
+   "question": "Should Louisa units 1 to 4 and unit 5 carry the capacities in the DEQ permit rather than 85 MW and 171 MW?",
+   "finding": "The DEQ Title V permit describes four GE PG7121 EA turbines of about 102 MW base load each and one GE PG7241S-FA turbine of about 198 MW. GEM carries 85 MW for units 1 to 4 and 171 MW for unit 5.",
+   "recommendation": "Compare the permit's base load figures with the nameplate figures in EIA and the owner's own pages, then use the nameplate figure and cite it. If only the permit is found, change unit 5 to 198 and leave units 1 to 4 until a nameplate source is read.",
+   "researcher_notes": "The permit figures are base load at design conditions, not nameplate, so they are not a certain replacement. EIA's September 2026 file already gives unit 5 as 198.9 MW. The permit facility description reads 'nominal 600 megawatt (MW) peaking power station consisting of five simple-cycle, dual fuel combustion turbines'.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/25213/638597614142270000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25213/638597614142270000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ Title V permit for the Old Dominion Electric Cooperative Louisa Generation Facility, facility description: five simple-cycle turbines, four GE PG7121 EA of about 102 MW each and one GE PG7241S-FA of about 198 MW."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402476",
+   "plant_name": "Hopewell cogeneration power station",
+   "concern_type": "capacity",
+   "question": "Is the plant's capacity 356.5 MW as the DEQ permit says, rather than the 399 MW in GEM?",
+   "finding": "A DEQ Title V permit of September 14, 2021 calls the Hopewell Power Generation Facility a 356.5 MW combined cycle plant with three combustion turbines. GEM carries one unit of 399 MW. DEQ has two open applications from April 2025 (a significant PSD amendment and a Title V modification) and a renewal from January 2026 that could change the equipment.",
+   "recommendation": "Open the April 2025 application documents in Permit Transparency to see what changed, and keep 399 MW unless a document shows the nameplate is lower.",
+   "researcher_notes": "The 356.5 MW figure may be a net or permit figure, not nameplate. The application documents were not saved in the harvest, so what the amendment covers is not known.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ Title V permit of September 14, 2021 for Hopewell Power Generation Facility, facility description on page 2: a 356.5 MW combined cycle facility with three combustion turbines."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001064676",
+   "plant_name": "Expedition Generating Station",
+   "concern_type": "capacity",
+   "question": "Should each Expedition unit be recorded at 790 MW instead of 776 MW?",
+   "finding": "The April 30, 2026 DEQ application describes two combined cycle units of about 780 MW (GE 7HA.03) or about 790 MW (Mitsubishi M501JAC), vendor not chosen, totaling 1,560 or 1,580 MW. GEM has 776 MW each. DEQ has issued no permit yet (DEQ's initial letter of determination is dated June 1, 2026 and the applicant answered July 17, 2026), so the status stays pre-construction.",
+   "recommendation": "Change both units to 790 MW, the high end of the range, and cite the application, section 1.2.",
+   "researcher_notes": "The Permit Transparency search for Expedition shows one open row, received April 30, 2026, and the weekly list shows application 81947-1 as a PSD permit. Nothing moves the status.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/36594/639238663147300000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36594/639238663147300000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Volume I of Expedition's PSD air permit application dated April 30, 2026, section 1.2: two combined cycle units, each about 780 MW with GE 7HA.03 or about 790 MW with Mitsubishi M501JAC, vendor not yet chosen."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001026043",
+   "plant_name": "Chesterfield Energy Reliability Center",
+   "concern_type": "status",
+   "question": "Does the final DEQ permit of December 19, 2025 move the Chesterfield Energy Reliability Center from pre-construction?",
+   "finding": "DEQ issued the permit to construct four 250 MW dual fuel simple cycle turbines on December 19, 2025, matching GEM's four units of 250 MW. The permit asks Dominion to report the date construction starts, and no DEQ document or news report found says work has begun. Opponents have appealed the permit in Richmond Circuit Court.",
+   "recommendation": "Keep the status as pre-construction and add the December 19, 2025 permit to the Status Detail and the Status Data Source; change to construction only when a document reports a start of construction.",
+   "researcher_notes": "The final permit is page 1 of the DEQ document. Searches for Chesterfield in Permit Transparency returned no rows because the permit is already issued. Dominion has said it expects construction to begin in 2026 and operation in 2029.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/32681/639020172177500000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/32681/639020172177500000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A DEQ letter and permit of December 19, 2025 to Virginia Electric and Power Company approving construction of the Chesterfield Energy Reliability Center; permit condition asks for the actual date construction commenced within 30 days of starting."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "deq-dc-permits": {
+    "status": "searched",
+    "how": "Searched by name for every GEM plant and every non data center lead in the harvest of the data center permit table (195 rows) and the saved permit text for each; the data center sites themselves go to the data center agents.",
+    "found": "No power plant, peaker or engine fleet for power outside the data center sites was in the table; the GEM data center plants appear as expected.",
+    "read": [
+     "scopes/us-va/work/permits/_dc_rows.md",
+     "scopes/us-va/work/permits/_leads.md",
+     "scopes/us-va/work/permits/index.json"
+    ],
+    "date": "2026-12-01"
+   },
+   "deq-title-v": {
+    "status": "searched",
+    "how": "Searched by name for every GEM plant, owner and lead (230 rows) and read the saved permit text for Doswell, Possum Point, Louisa, Marsh Run, Tenaska, Wolf Hills, Ladysmith, Hopewell, Bear Garden, Low Moor, Northern Neck and Buchanan.",
+    "found": "Found three plants GEM lacks: Buchanan Generation (added), Low Moor and Northern Neck (under the unit threshold, watch list). Found six oil peaking turbines at Possum Point. Found start year, capacity and unit differences at Doswell, Louisa and Hopewell.",
+    "read": [
+     "scopes/us-va/work/permits/_leads.md",
+     "scopes/us-va/work/permits/docs/51018",
+     "scopes/us-va/work/permits/docs/70225",
+     "scopes/us-va/work/permits/docs/20675",
+     "scopes/us-va/work/permits/docs/40198",
+     "scopes/us-va/work/permits/docs/11390",
+     "scopes/us-va/work/permits/docs/40989",
+     "scopes/us-va/work/permits/docs/40996",
+     "scopes/us-va/work/permits/docs/50967"
+    ],
+    "date": "2026-12-01"
+   },
+   "deq-active-applications": {
+    "status": "searched",
+    "how": "Read all 199 rows of the weekly list as of 2026-11-23 and searched by name for every GEM plant and lead; filtered for power, energy, cogeneration, turbine and SIC 4911 names.",
+    "found": "Power plant rows: Expedition (PSD, 2026-04-30), Hopewell Power Generation (three open items), Ladysmith (minor NSR, 2026-10-27, no documents saved), Bear Garden (minor PSD amendment), Greensville (renewal). None is a project GEM lacks. Excursion, Stack Danville, Doswell expansion, Loudoun Energy Center, Digital Dulles and VALCO2 have no row.",
+    "read": [
+     "scopes/us-va/work/permits/_active_applications.md",
+     "scopes/us-va/work/permits/_leads.md"
+    ],
+    "date": "2026-12-01"
+   },
+   "deq-project-pages": {
+    "status": "searched",
+    "how": "Read the list of five project pages and the saved documents for the Chesterfield and Expedition pages; searched by name for every lead.",
+    "found": "Chesterfield final permit issued 2025-12-19 for four 250 MW turbines, matching GEM; Expedition application under review, no permit.",
+    "read": [
+     "scopes/us-va/work/permits/_project_pages.md",
+     "scopes/us-va/work/permits/docs/proj-cerc",
+     "scopes/us-va/work/permits/docs/proj-expedition"
+    ],
+    "date": "2026-12-01"
+   },
+   "deq-permit-pdf": {
+    "status": "searched",
+    "how": "Opened each permit document cited above through the DEQ document address, searched by name for every lead; each cited address passed the URL verifier.",
+    "found": "Documents cited in the qa and add records.",
+    "read": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/32681/639020172177500000",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36594/639238663147300000",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5965/639245610498330000",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25213/638597614142270000",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000"
+    ],
+    "date": "2026-12-01"
+   },
+   "deq-public-notices": {
+    "status": "searched",
+    "how": "Read the harvest note for the notice feed; the feed lists 4 events and the event pages are behind the Akamai check, which blocked the browser load and the render route in the harvest (three attempts). Searched by name through the other DEQ sources instead.",
+    "found": "No power plant or engine fleet notice could be read from the event pages. The same projects were searched in the weekly list, Permit Transparency and the project pages.",
+    "read": [
+     "scopes/us-va/work/permits/_notices.md"
+    ],
+    "date": "2026-12-01"
+   },
+   "deq-geohub": {
+    "status": "searched",
+    "how": "Searched by name for every lead against the harvest, which holds the EPA facility list and the registration numbers; the DEQ GeoHub layer itself was not opened by this task because the registration numbers from the permits already tie each permit to its site.",
+    "found": "Registration numbers tied to the permits: Buchanan 11390, Low Moor 20675, Northern Neck 40198, Possum Point 70225, Doswell 51018. Coordinates for Buchanan are left for the location step.",
+    "read": [
+     "scopes/us-va/work/permits/_epa.md",
+     "scopes/us-va/work/permits/index.json"
+    ],
+    "date": "2026-12-01"
+   },
+   "va-permit-transparency": {
+    "status": "searched",
+    "how": "Read the 2026-11-25 search results for all 100 and more names, including every GEM plant, owner and lead, and the 204 rows of all open air applications.",
+    "found": "No row for Excursion, Stack Danville, Doswell, Loudoun Energy, Digital Dulles, VALCO, Low Moor, Northern Neck or Buchanan. Rows for Expedition, Hopewell, Ladysmith, Bear Garden, Greensville, Takanock and Tallmadge (data center, handled elsewhere). The search reaches back to 2023-05-25.",
+    "read": [
+     "scopes/us-va/work/permits/_permit_transparency.md"
+    ],
+    "date": "2026-12-01"
+   }
+  },
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {}
+ },
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/32681/639020172177500000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36594/639238663147300000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5873/638652103804030000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/38018/639216236147630000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36796/639172951605370000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5965/639245610498330000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25213/638597614142270000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/low-moor/3799",
+   "used_for": [
+    "permit text"
+   ],
+   "outcome": "verified",
+   "note": "passed the verifier"
+  }
+ ]
+}

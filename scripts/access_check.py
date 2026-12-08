@@ -61,6 +61,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 import fetch  # noqa: E402
+from harvest_lib import log_download  # noqa: E402
 from paths import REPO_ROOT, scope_base, scope_coverage, scope_work  # noqa: E402
 
 PROOF_FILE = "access_proof.json"
@@ -73,6 +74,19 @@ _SOFT_ERROR = re.compile(r"<title>[^<]*(?:not found|error|access denied|forbidde
 
 
 # ----------------------------------------------------------------- checks ---
+
+_FRAME_RX = re.compile(r"<\s*(frameset|frame|iframe)\b", re.I)
+FRAME_TEXT_MIN = 300   # visible characters a framed page needs to count as content
+
+
+def _frame_only(html: str) -> bool:
+    """True for a page that is a frame or iframe around another page and has almost no
+    visible text of its own, so a phrase such as 'OASIS' in its title proves nothing."""
+    if not _FRAME_RX.search(html or ""):
+        return False
+    body = re.sub(r"(?is)<(script|style|noscript|title|head)\b.*?</\1>", " ", html)
+    visible = re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", body)).strip()
+    return len(visible) < FRAME_TEXT_MIN
 
 def check_kind(kind: str, raw: bytes, text: str, content_type: str, min_rows: int | None = None,
                ladder_pdf: bool = False) -> str:
@@ -118,6 +132,9 @@ def check_kind(kind: str, raw: bytes, text: str, content_type: str, min_rows: in
             return "an empty body"
         if _SOFT_ERROR.search(text[:4000]):
             return f"a soft error page (title {re.search(r'<title>([^<]*)', text, re.I).group(1).strip()!r})"
+        if _frame_only(text):
+            return ("a frame around another page with almost no text of its own (the OATI OASIS "
+                    "shell is one); point the entry at the documents the frame loads")
         return ""
     return f"unknown kind {kind!r}: use one of {', '.join(KINDS)}"
 
@@ -285,6 +302,7 @@ def check_entry(entry: dict, sample_dir: Path, timeout: int = 60, fetch_fn=None,
         ext = "pdf" if kind == "pdf" and body.startswith(b"%PDF") else "txt"
         sp = sample_dir / f"{entry.get('id')}.{ext}"
         sp.write_bytes(body if ext == "pdf" else text[:SAMPLE_CHARS].encode("utf-8", "replace"))
+        log_download(sp, url, "access_check: access proof sample")
         rec["sample"] = str(sp.relative_to(REPO_ROOT)) if sp.is_relative_to(REPO_ROOT) else str(sp)
     except OSError:
         pass

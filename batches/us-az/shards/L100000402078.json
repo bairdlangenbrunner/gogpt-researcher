@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "plant_id": "L100000402078",
+  "plant_name": "Mesquite generating station block 2",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:38:17-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401942",
+   "unit_name": "BLK2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This confirms the unit is still operating.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet.\n- Plant ID 55481, generators GT3, GT4 and ST2, unit code BLK2, each carry the status '(OP) Operating', operating year 2003, and blank planned retirement columns.\n- The table shows no retirement, mothballing or planned retirement for this block.\n- I did not find any announced change of owner. The table lists Mesquite Power LLC as the entity.\n\nOwner check:\n- A web search on December 1, 2026 for a sale of the Mesquite plant found only the earlier Sempra sale of one block to Salt River Project, reported by Power Engineering at https://www.power-eng.com/gas/turbines/sempra-unit-sells-natural-gas-fired-power-block-for-371mn/. It found no later sale."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating per the EIA-860M table for October 2026. No document stating Backup Power was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401942",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does any document state whether this unit is a backup power unit?",
+   "finding": "I looked for a document that says whether the unit serves as backup power. The EIA-860M table for October 2026 lists it as a base combined cycle block and says nothing about backup use. SRP's page of generating stations at https://www.srpnet.com/grid-water-management/grid-management/power-generation-stations did not mention Mesquite.",
+   "recommendation": "Leave Backup Power as no. No document found states it either way, so no source link can be added from this search.",
+   "note": "Where I looked:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55481. It has no backup power column.\n- SRP's power generation stations page, which has no Mesquite entry.\n\nBackup power matters mainly for data center engines. This is a three-turbine combined cycle block that has run since 2003.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for the plant. Passes the loader check."
+  },
+  {
+   "url": "https://www.srpnet.com/grid-water-management/grid-management/power-generation-stations",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "not relevant",
+   "note": "Page loads through the fetch tool but has no Mesquite text."
+  }
+ ]
+}

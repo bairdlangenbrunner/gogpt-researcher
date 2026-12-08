@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "plant_id": "L100001089971",
+  "plant_name": "QTS Richmond V Data Center power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001102650",
+   "unit_name": "GEN001-GEN247",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000",
+      "https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      },
+      {
+       "url": "https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000"
+       ],
+       "note": "The air permit application is dated November 25, 2025"
+      }
+     ],
+     "note": "This is a status change from construction to pre-construction. Neither source says in those words that construction has not started, so both only imply it.\n\nWhat the sources say:\n- Open the Department of Environmental Quality permit letter at https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000. Page 1 says the department 'deemed the application complete on March 5, 2026'. The 'Equipment to be constructed' table on page 3 lists the 247 diesel generator sets, GEN001-GEN247. Page 2 lists the 'permit application dated November 25, 2025'. An issued permit only allows construction.\n- Open the Permitting Council press release of April 2, 2026 at https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage. The paragraph that starts 'The QTS Richmond Technology Park Data Center 5 project is located in Richmond' says that once permitted, 'QTS Richmond V, LLC anticipates construction to begin by January 2028'. It also says four buildings already operate and Data Center 5 covers two additional buildings.\n\nWhy the status moves:\n- The manual dates pre-construction by the application date, and construction by the start of work. No start of work was found. The latest report says construction should start by January 2028.\n- I did not find a second report that work has started, so the current status of construction has no support."
+    },
+    "Status Detail": {
+     "value": "QTS applied for the air permit on November 25, 2025. The Department of Environmental Quality approved it on April 22, 2026 for 247 diesel generator sets. QTS told the Permitting Council in April 2026 that it expects construction to begin by January 2028.",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000",
+      "https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000"
+       ],
+       "note": "The air permit application is dated November 25, 2025"
+      }
+     ],
+     "note": "This is a new line for the status log, above the existing text.\n\nSources:\n- The permit letter at https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000 gives the application date of November 25, 2025 on page 2 and the approval date of April 22, 2026 on page 1.\n- The press release at https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage gives the sentence 'anticipates construction to begin by January 2028'."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Latest Activity",
+    "Operator(s)",
+    "CHP"
+   ],
+   "notes": "The permit and press release both show construction has not begun. No start year or in-service date was found, so Start year stays blank. Latest Activity stays blank because the permit is from April 2026, within twelve months."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001102650",
+   "concern_type": "capacity",
+   "checks": [
+    7
+   ],
+   "question": "Should the capacity include the eight house generators the newest permit lists?",
+   "finding": "The newest permit, number 53259 dated April 22, 2026, lists 247 diesel sets that match GEM and also eight Caterpillar C32 house generators of 1,250 kW each. GEM records the summed nameplate of the whole backup fleet, so the total is 255 engines and 627.5 MW.",
+   "recommendation": "Change the capacity to 627.5 MW and the engine count to 255, citing the permit, and keep fuel and Backup Power. Change the status to pre-construction as in the status finding.",
+   "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000. The 'Equipment to be constructed' table on page 3 gives the counts and ratings. Hours of use are capped by a fuel limit of 685,700 gallons a year for all generators combined in section 6 of the conditions. A hand count on 2026-12-02 confirmed the eight house sets of 1,250 kW on page 3; the first reading left them out as small, but the 50 MW threshold applies to the fleet total, not to each engine.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "QTS Richmond V LLC",
+   "role": "owner",
+   "lookup_result": "Already the owner in GEM and named on the permit letter. No change proposed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35705/639128999105270000",
+   "used_for": [
+    "Status",
+    "Status Detail",
+    "Capacity (MW)",
+    "Fuel",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Permit 53259 dated April 22, 2026. Confirms 247 diesel generator sets of 2,500 kW or 2,250 kW each, so the 617.5 MW, diesel fuel and 2.5 MW per engine in GEM are right. It also lists eight Caterpillar C32 house generators of 1,250 kW each, which GEM leaves out as under the threshold."
+  },
+  {
+   "url": "https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Permitting Council press release of April 2, 2026."
+  },
+  {
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The four queue rows S86 to S89 connect at Darbytown 230 kV and were matched to this plant only by area. They are 20 MW gas units in service since 2008 and do not describe this data center, so they were not used."
+  }
+ ]
+}

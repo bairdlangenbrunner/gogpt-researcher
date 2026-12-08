@@ -350,6 +350,9 @@ def _unzip_text(path: str) -> str:
                         continue
                     if head == b"%PDF-":
                         text = _pdftotext(fpath)
+                    elif name.lower().endswith(OFFICE_EXTS) or head[:4] == OLE_MAGIC:
+                        # an Office file inside the bundle (EIA-860's annual zip of workbooks)
+                        text = office_text(fpath)
                     elif name.lower().endswith((".txt", ".csv", ".xml", ".html", ".htm")):
                         try:
                             text = Path(fpath).read_bytes().decode("utf-8", errors="replace")
@@ -362,6 +365,147 @@ def _unzip_text(path: str) -> str:
             return "\n".join(chunks)
     except (FileNotFoundError, subprocess.SubprocessError, OSError):
         return ""
+
+
+# Audio, video and image bodies have no text to read. Before 2026-12-04 they fell
+# through to the HTML decoder and were saved as multi-hundred-MB ".txt" copies (Utah's
+# public notice site posts meeting recordings: 774 files, 39 GB).
+MEDIA_EXTS = (".mp3", ".m4a", ".mp4", ".m4v", ".mov", ".wav", ".wma", ".wmv", ".aac", ".ogg",
+              ".oga", ".flac", ".avi", ".mkv", ".webm", ".3gp", ".mpg", ".mpeg", ".amr", ".opus",
+              ".jpg", ".jpeg", ".png", ".gif", ".tif", ".tiff", ".bmp", ".heic", ".webp")
+OFFICE_EXTS = (".docx", ".docm", ".dotx", ".xlsx", ".xlsm", ".pptx", ".pptm", ".doc", ".xls", ".ppt", ".rtf", ".odt")
+OLE_MAGIC = b"\xd0\xcf\x11\xe0"
+
+
+def url_ext(url: str) -> str:
+    """Lower-case extension of the address path ('' if none)."""
+    path = url.split("?")[0].split("#")[0].rsplit("/", 1)[-1].lower()
+    return "." + path.rsplit(".", 1)[-1] if "." in path else ""
+
+
+def is_media(url: str = "", content_type: str = "", raw: bytes = b"") -> bool:
+    """True for an audio, video or image body, judged by content type, address or the
+    first bytes. A caller that sees True for the address alone can skip the download."""
+    ct = (content_type or "").lower().split(";")[0].strip()
+    if ct.startswith(("audio/", "video/", "image/")):
+        return True
+    if url and url_ext(url) in MEDIA_EXTS:
+        return True
+    h = raw[:16]
+    return bool(h) and (h[4:8] == b"ftyp"                       # mp4, m4a, mov, 3gp, heic
+                        or h[:3] == b"ID3" or h[:2] in (b"\xff\xfb", b"\xff\xf3", b"\xff\xf2")  # mp3
+                        or (h[:4] == b"RIFF" and h[8:12] in (b"WAVE", b"AVI ", b"WEBP"))
+                        or h[:4] in (b"OggS", b"fLaC", b"\x1aE\xdf\xa3", b"\x00\x00\x01\xba", b"\x00\x00\x01\xb3")
+                        or h[:3] == b"\xff\xd8\xff" or h[:8] == b"\x89PNG\r\n\x1a\n" or h[:4] == b"GIF8"
+                        or h[:4] in (b"II*\x00", b"MM\x00*"))
+
+
+def _xml_text(xml: bytes) -> str:
+    """Words of an Office XML part, paragraph and cell breaks kept as new lines. Word and
+    PowerPoint parts keep only their text runs (w:t, a:t), so drawing offsets and other
+    layout numbers stay out."""
+    s = xml.decode("utf-8", errors="replace")
+    runs = re.compile(r"<(w|a):t(?:\s[^>]*)?>(.*?)</\1:t>|<w:tab/>|<w:br/>", re.S)
+    paras = re.findall(r"<(?:w|a):p[ >].*?</(?:w|a):p>", s, re.S)
+    if paras:
+        import html as _html
+        out = []
+        for para in paras:
+            out.append("".join(m.group(2) if m.group(2) is not None else " " for m in runs.finditer(para)))
+        return _html.unescape("\n".join(out))
+    s = re.sub(r"</(?:w:p|a:p|text:p|row)>|<w:br/>|<w:tab/>", "\n", s)
+    s = re.sub(r"<[^>]+>", "", s)
+    import html as _html
+    return re.sub(r"[ \t]+", " ", _html.unescape(s))
+
+
+def _textutil(path: str) -> str:
+    """macOS textutil (Word .doc, RTF, ODT): '' when missing or failing."""
+    if not shutil.which("textutil"):
+        return ""
+    try:
+        r = subprocess.run(["textutil", "-convert", "txt", "-stdout", path],
+                           capture_output=True, timeout=120)
+        return r.stdout.decode("utf-8", errors="replace") if r.returncode == 0 else ""
+    except (subprocess.SubprocessError, OSError):
+        return ""
+
+
+def office_text(path: str) -> str:
+    """Text of a Word, Excel, PowerPoint or RTF file on disk, chosen by its bytes, not its
+    name: OOXML (a zip with word/, xl/ or ppt/ parts) is read part by part, a legacy OLE file
+    as .xls through xlrd or as .doc through textutil, RTF and ODT through textutil. '' when
+    nothing readable comes out."""
+    import zipfile
+    try:
+        with open(path, "rb") as f:
+            head = f.read(8)
+    except OSError:
+        return ""
+    if head[:4] == b"PK\x03\x04":
+        try:
+            with zipfile.ZipFile(path) as z:
+                names = z.namelist()
+                if "word/document.xml" in names:
+                    parts = ["word/document.xml"] + sorted(n for n in names if re.match(r"word/(header|footer|footnotes|endnotes)\d*\.xml$", n))
+                elif "xl/workbook.xml" in names:
+                    shared = []
+                    if "xl/sharedStrings.xml" in names:
+                        shared = [_xml_text(si.encode()).strip()
+                                  for si in re.findall(r"<si>.*?</si>", z.read("xl/sharedStrings.xml").decode("utf-8", "replace"), re.S)]
+                    rows = []
+                    for n in sorted(n for n in names if re.match(r"xl/worksheets/sheet\d+\.xml$", n)):
+                        for row in re.findall(r"<row[^>]*>(.*?)</row>", z.read(n).decode("utf-8", "replace"), re.S):
+                            cells = []
+                            for attrs, body in re.findall(r"<c([^>]*)>(.*?)</c>", row, re.S):
+                                v = re.search(r"<v>(.*?)</v>", body, re.S)
+                                t = re.search(r"<t[^>]*>(.*?)</t>", body, re.S)
+                                if 't="s"' in attrs and v and v.group(1).isdigit() and int(v.group(1)) < len(shared):
+                                    cells.append(shared[int(v.group(1))])
+                                elif t:
+                                    cells.append(_xml_text(t.group(1).encode()).strip())
+                                elif v:
+                                    cells.append(v.group(1))
+                            if any(cells):
+                                rows.append("\t".join(cells))
+                    return "\n".join(rows)
+                elif any(n.startswith("ppt/slides/slide") for n in names):
+                    parts = sorted((n for n in names if re.match(r"ppt/slides/slide\d+\.xml$", n)),
+                                   key=lambda n: int(re.search(r"(\d+)\.xml$", n).group(1)))
+                elif "content.xml" in names:
+                    parts = ["content.xml"]
+                else:
+                    return ""
+                return "\n".join(_xml_text(z.read(p)) for p in parts)
+        except (zipfile.BadZipFile, OSError, KeyError, ValueError):
+            return ""
+    if head[:4] == OLE_MAGIC:
+        try:
+            import xlrd
+            book = xlrd.open_workbook(path, on_demand=True)
+            rows = []
+            for sh in book.sheets():
+                for i in range(sh.nrows):
+                    vals = [str(v) for v in sh.row_values(i) if str(v).strip()]
+                    if vals:
+                        rows.append("\t".join(vals))
+            return "\n".join(rows)
+        except Exception:  # noqa: BLE001 - not a workbook: try it as a Word file
+            return _textutil(path)
+    if head[:5] == b"{\\rtf":
+        return _textutil(path)
+    return ""
+
+
+def _looks_like_office(url: str, content_type: str, raw: bytes) -> bool:
+    ct = (content_type or "").lower()
+    if raw[:4] == OLE_MAGIC or raw[:5] == b"{\\rtf":
+        return True
+    if raw[:4] == b"PK\x03\x04":
+        head = raw[:4096]
+        return (b"word/" in head or b"xl/" in head or b"ppt/" in head or b"[Content_Types].xml" in head
+                or url_ext(url) in OFFICE_EXTS)
+    return any(k in ct for k in ("msword", "officedocument", "ms-excel", "ms-powerpoint", "rtf"))
 
 
 def _decode_html(raw: bytes, content_type: str) -> str:
@@ -401,7 +545,18 @@ def _extract(url: str, tmp: str, content_type: str, raw: bytes,
              notes: list[str]) -> tuple[str, bool]:
     """(text, is_pdf) for a fetched body: zip -> members' text; PDF -> text
     layer / OCR; a .pdf URL that returned HTML is an interstitial (bot
-    challenge, login wall) and is handed downstream as HTML; else decode."""
+    challenge, login wall) and is handed downstream as HTML; Word, Excel,
+    PowerPoint and RTF -> their words; audio, video and images -> '' with the
+    note "media" (nothing to read); else decode."""
+    if is_media(url, content_type, raw) and raw[:5] != b"%PDF-" and raw.lstrip()[:1] != b"<":
+        notes.append("media")
+        return "", True
+    if _looks_like_office(url, content_type, raw):
+        Path(tmp).write_bytes(raw)
+        notes.append("office")
+        text = office_text(tmp)
+        if text.strip() or raw[:4] != b"PK\x03\x04":
+            return text, True
     if _looks_like_zip(url, content_type, raw):
         Path(tmp).write_bytes(raw)
         notes.append("zip")
@@ -464,7 +619,7 @@ def _curl(url: str, tmp: str, timeout: int, ua: str | None, insecure: bool,
 _CF_WALL_STATUSES = {"403", "503", "429"}
 # Refusals that earn a TLS-impersonation retry even without wall markers
 # (Akamai "Access Denied", bare nginx 403). One retry per fingerprint is cheap.
-_BLOCK_STATUSES = {"401", "403", "406", "429"}
+_BLOCK_STATUSES = {"401", "402", "403", "406", "429"}   # 402: Gannett's "Access Restricted" wall (2026-11-17)
 _IMPERSONATE_AS = ("chrome", "firefox")
 _CF_WALL_MARKERS = (b"just a moment", b"attention required", b"cf-mitigated",
                     b"challenge-platform", b"cf_chl_", b"cf-chl", b"cloudflare",
@@ -697,6 +852,9 @@ def _render(url: str, timeout: int, tmp: str, notes: list[str]):
     except ClearanceError as e:
         print(f"  [fetch] {host}: browser render failed: {e}", file=sys.stderr)
         return None
+    except Exception as e:      # a Chrome connection timeout must not stop the caller
+        print(f"  [fetch] {host}: browser render failed: {type(e).__name__}: {e}", file=sys.stderr)
+        return None
     if r["challenge"]:
         print(f"  [fetch] {host}: the bot check did not clear in Chrome either", file=sys.stderr)
         return None
@@ -846,6 +1004,89 @@ def _iepa_record(url: str, timeout: int):
     return "200", "text/plain; charset=utf-8", url, text.encode("utf-8")
 
 
+_OPENAIR_FILE = re.compile(r"^https?://openair\.wyo\.gov/filestore/", re.I)
+
+
+def _openair_file(url: str, timeout: int):
+    """
+    Wyoming Open Air filestore (2026-12-01): permit and application files under
+    `openair.wyo.gov/filestore/` answer only inside a session that has accepted
+    the site's disclaimer; a plain request is sent to the disclaimer page. The
+    Wyoming harvester's `OpenAir` class opens that session (GET the disclaimer,
+    POST its agree button) and streams the file with the session cookie. None
+    when the session or the file gave nothing.
+    """
+    if not _OPENAIR_FILE.match(url):
+        return None
+    try:
+        from paths import load_scope_module
+        oa = load_scope_module("us-wy", "harvest_permits").OpenAir()
+        fd, tmp = tempfile.mkstemp(prefix="openair_", suffix=".pdf")
+        os.close(fd)
+        os.unlink(tmp)
+        try:
+            oa.download(url, tmp)
+            raw = Path(tmp).read_bytes() if Path(tmp).exists() else b""
+        finally:
+            for f in (tmp, str(Path(tmp).with_suffix(".part"))):
+                try:
+                    os.unlink(f)
+                except OSError:
+                    pass
+    except Exception as e:
+        print(f"  [fetch] Open Air session error for {url}: {e}", file=sys.stderr)
+        return None
+    if not raw.startswith(b"%PDF"):
+        return None
+    return "200", "application/pdf", url, raw
+
+
+_WYDMS_FILE = re.compile(r"^https?://dms\.wyo\.gov/(?:\(S\([^)]*\)\)/)?OpenAttachment\.aspx\?file=([^&#]+)", re.I)
+
+
+def wydms_address(url: str) -> str:
+    """The citable form of a Wyoming commission attachment address: the per-visit session
+    part `(S(...))/` dropped, the file name kept."""
+    m = _WYDMS_FILE.match(url or "")
+    return f"https://dms.wyo.gov/OpenAttachment.aspx?file={m.group(1)}" if m else url
+
+
+def _wydms_file(url: str, timeout: int):
+    """
+    Wyoming Public Service Commission Docket Management System (2026-12-02): a
+    docket attachment is `dms.wyo.gov/(S(<session>))/OpenAttachment.aspx?file=<name>`.
+    The session part changes on every visit, but the file name is stable, and a
+    fresh session opens any file by name once its "public users" button has been
+    pressed. So the address to cite is the one without the session part
+    (`wydms_address`), and this rule opens a session, presses the button and
+    asks for the file with the search page as Referer. None when nothing came.
+    """
+    m = _WYDMS_FILE.match(url)
+    if not m:
+        return None
+    try:
+        import requests
+        s = requests.Session()
+        s.headers["User-Agent"] = CHROME_UA
+        r = s.get("https://dms.wyo.gov/external/publicusers.aspx", timeout=timeout)
+        base = re.match(r"(https://dms\.wyo\.gov/\(S\([^)]+\)\))", r.url)
+        if not base:
+            return None
+        fields = dict(re.findall(r'<input[^>]+name="([^"]+)"[^>]*value="([^"]*)"', r.text))
+        fields["btnSubmit"] = "Submit"
+        r2 = s.post(r.url, data=fields, timeout=timeout)
+        got = s.get(f"{base.group(1)}/OpenAttachment.aspx?file={m.group(1)}",
+                    headers={"Referer": r2.url}, timeout=max(timeout, 120))
+    except Exception as e:
+        print(f"  [fetch] Wyoming commission session error for {url}: {e}", file=sys.stderr)
+        return None
+    raw = got.content
+    if got.status_code != 200 or raw.lstrip()[:15].lower().startswith((b"<!do", b"<html")):
+        return None
+    ct = "application/pdf" if raw.startswith(b"%PDF") else (got.headers.get("content-type") or "application/octet-stream")
+    return "200", ct, wydms_address(url), raw
+
+
 _OCC_DOCVIEW = re.compile(r"^https?://public\.occ\.ok\.gov/WebLink/DocView\.aspx\?(?:.*&)?id=(\d+)", re.I)
 OCC_WEBLINK = "https://public.occ.ok.gov/WebLink/"
 OCC_MAX_PAGES = 60
@@ -961,7 +1202,11 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
     ferc = host == "elibrary.ferc.gov"      # a JS shell even when rendered; read through its API
     iepa = bool(_IEPA_RECORD.match(url))    # permit files in a DocuWare cabinet; read through its session
     occ = bool(_OCC_DOCVIEW.match(url))     # an imaged OCC order; read through the viewer's text service
-    cached = _cache_get(url) if not headers and not (ferc or iepa or occ) else None
+    openair = bool(_OPENAIR_FILE.match(url))  # a Wyoming permit file behind the site's disclaimer session
+    wydms = bool(_WYDMS_FILE.match(url))      # a Wyoming commission docket file behind its public-users session
+    cached = _cache_get(url) if not headers and not (ferc or iepa or occ or wydms) else None
+    if openair and cached and not cached[2][:5].startswith(b"%PDF"):
+        cached = None                      # a disclaimer page saved before the session route existed
     learned = "" if sec else _route_for(host)
     if learned == "cf_impersonate":
         _IMPERSONATE_HOSTS.add(host)
@@ -996,6 +1241,12 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
         elif occ and (got := _occ_weblink(url, timeout)):
             status, content_type, final_url, raw = got
             notes.append("occ_weblink")
+        elif openair and (got := _openair_file(url, timeout)):
+            status, content_type, final_url, raw = got
+            notes.append("openair_session")
+        elif wydms and (got := _wydms_file(url, timeout)):
+            status, content_type, final_url, raw = got
+            notes.append("wydms_session")
         elif host in _IMPERSONATE_HOSTS:
             got = _impersonate(url, timeout, ua, headers, cookie)
             if got:
@@ -1003,7 +1254,7 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
                 notes.append("cf_impersonate")
             else:
                 _IMPERSONATE_HOSTS.discard(host)     # the wall changed; run the full ladder
-        if not cached and not any(n in notes for n in ("cf_impersonate", "ferc_api", "iepa_docuware", "occ_weblink")):
+        if not cached and not any(n in notes for n in ("cf_impersonate", "ferc_api", "iepa_docuware", "occ_weblink", "openair_session", "wydms_session")):
             if pace_key:
                 with _host_turn(pace_key, pace_gap):
                     status, content_type, final_url, raw = _curl_attempts(
@@ -1042,7 +1293,7 @@ def fetch_page(url: str, *, timeout: int = 30, ua: str = CHROME_UA,
                     status, content_type, final_url, raw = got
 
         text, is_pdf = _extract(url, tmp, content_type, raw, notes)
-        if is_pdf and not text.strip() and status == "200":
+        if is_pdf and not text.strip() and status == "200" and not (openair or wydms):
             # Large PDFs on slow hosts truncate often enough that one empty
             # extraction is not evidence of a missing text layer.
             notes.append("pdf_retry")

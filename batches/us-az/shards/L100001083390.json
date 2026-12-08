@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "plant_id": "L100001083390",
+  "plant_name": "Griffin Energy Project power station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:43:14-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094249",
+   "unit_name": "1",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://pinalpost.com/proposed-2685-acre-solar-gas-battery-complex-faces-flooding-concerns-at-pinal-county-planning-session/"
+     ],
+     "verifications": [
+      {
+       "url": "https://pinalpost.com/proposed-2685-acre-solar-gas-battery-complex-faces-flooding-concerns-at-pinal-county-planning-session/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "Technology:\n- Open https://pinalpost.com/proposed-2685-acre-solar-gas-battery-complex-faces-flooding-concerns-at-pinal-county-planning-session/. It says 'The natural gas component would occupy a minimum of 50 acres' and 'would include gas turbine power generation islands, additional battery storage systems, utility switchyards'. The reporter does not give a turbine model."
+    },
+    "City": {
+     "value": "Stanfield",
+     "refs": [
+      "https://pinalpost.com/supervisors-approve-griffin-energy-solar-gas-and-battery-project-for-data-center/"
+     ],
+     "verifications": [
+      {
+       "url": "https://pinalpost.com/supervisors-approve-griffin-energy-solar-gas-and-battery-project-for-data-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "City:\n- https://pinalpost.com/supervisors-approve-griffin-energy-solar-gas-and-battery-project-for-data-center/ says the project sits 'along I-8 southeast of Stanfield' in unincorporated Pinal County. Stanfield is the nearest named place. The site has no street address in the sources I found."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Start year"
+   ],
+   "notes": "Technology and City found. Status stays announced. Location is still approximate because no document gives the gas plant's coordinates.\nBackup Power not found: I read the two Pinal Post stories and the AZBEX story. They say the plant and solar feed the data center, with no statement that the gas plant is a backup source.\nEquipment Manufacturer/Model not found: No turbine maker or model was named in the news reports, the county staff report or the transcript I read.\nNumber Of Engines not found: No turbine count was named in any source.\nStart year not found: No operating date was named. The county approved only a land use plan change, and rezoning is still needed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094249",
+   "concern_type": "location",
+   "question": "Where exactly is the Griffin gas plant site?",
+   "finding": "The county approved a 2,685 acre site on both sides of Interstate 8 between Santa Rosa Wash and Greene Wash, next to the ED3 Caywood substation. No document I read gives a coordinate, a street address or a parcel number for the gas plant itself.",
+   "recommendation": "Keep the approximate point at 32.83, -111.92 and open the Pinal County case file for the Griffin Energy plan amendment (PZ-PA-014-25), which lists parcel numbers, to place the 50 acre gas area.",
+   "note": "Where I looked: https://pinalpost.com/supervisors-approve-griffin-energy-solar-gas-and-battery-project-for-data-center/ and https://pinalpost.com/proposed-2685-acre-solar-gas-battery-complex-faces-flooding-concerns-at-pinal-county-planning-session/ describe the site only in words. The October 16, 2025 county packet covered a different data center case on the same agenda.",
+   "refs": [
+    "https://pinalpost.com/supervisors-approve-griffin-energy-solar-gas-and-battery-project-for-data-center/",
+    "https://pinalpost.com/proposed-2685-acre-solar-gas-battery-complex-faces-flooding-concerns-at-pinal-county-planning-session/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094249",
+   "concern_type": "permit",
+   "question": "Has an air permit application been filed for the Griffin gas plant?",
+   "finding": "The data center permit harvest found no permit for this plant, and my search found no Pinal County air permit for it. Reports give up to 500 MW of gas, matching GEM.",
+   "recommendation": "Leave the status as announced and check the Pinal County air quality permit list again after the county rezoning.",
+   "note": "Where I looked: the permit harvest list for Arizona data centers, and https://azbex.com/planning-development/pinal-pz-advances-energy-project-for-data-center/, which gives up to 500 MW of gas.",
+   "refs": [
+    "https://azbex.com/planning-development/pinal-pz-advances-energy-project-for-data-center/"
+   ]
+  }
+ ],
+ "monitor": [
+  {
+   "gem_unit_id": "G100001094249",
+   "watch_case": "possible duplicate",
+   "note": "The sources give the same developer for a Saddleback Generation Station, 1,250 MW, that the brief lists as missing from GEM. Check whether Saddleback and Griffin are the same project.",
+   "recheck_by": "2027-03"
+  }
+ ],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://pinalpost.com/proposed-2685-acre-solar-gas-battery-complex-faces-flooding-concerns-at-pinal-county-planning-session/",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Pinal Post, planning session story"
+  },
+  {
+   "url": "https://pinalpost.com/supervisors-approve-griffin-energy-solar-gas-and-battery-project-for-data-center/",
+   "used_for": [
+    "City",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Pinal Post, supervisors approval 2025-11-28"
+  },
+  {
+   "url": "https://azbex.com/planning-development/pinal-pz-advances-energy-project-for-data-center/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "AZBEX, up to 500 MW gas"
+  }
+ ]
+}

@@ -1,65 +1,69 @@
-# Illinois interconnection queues, gas and oil (2026-10-30)
+# Illinois interconnection queues, gas and oil (2026-11-24)
 
 A queue entry is a lead, not proof that a plant exists or will be built. The queue file or page below is the citation.
 
 ## Sources
 
-- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4030 projects, 494 in Illinois, 35 state-hidden leads of the state's own owners, 0 ERAS rows, 28 state-hidden entries of owners shared with other states not kept, 60 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
+- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4104 projects, 475 in Illinois, 58 state-hidden leads of the state's own owners, 0 ERAS rows, 52 state-hidden entries of owners shared with other states not kept, 67 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
 - PJM serial queue (A01 through AJ1): open XML https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml, plain GET; 67 Illinois gas, oil or thermal-unknown entries (https://www.pjm.com/planning/service-requests/serial-service-request-status)
 - PJM cycle queue (Transition Cycle 1 and 2, Cycle 1): open XML posted to https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll with an empty grid filter; 11 Illinois gas, oil or thermal-unknown entries (https://www.pjm.com/planning/m/cycle-service-request-status)
 
 ## Completeness
 
-- MISO generator interconnection queue (includes ERAS rows): 4030 rows read, 529 for the state, 3 gas or oil, 48 fuel not shown
+- MISO generator interconnection queue (includes ERAS rows): 4104 rows read, 533 for the state, 3 gas or oil, 52 fuel not shown
 - PJM serial queue (A01 through AJ1): 9263 rows read, 706 for the state, 67 gas or oil, 0 fuel not shown
 - PJM cycle queue (Transition Cycle 1 and 2, Cycle 1): 1792 rows read, 239 for the state, 11 gas or oil, 0 fuel not shown
 
-Requests to answer in coverage.json under `queues`: 49.
+Requests to answer in coverage.json under `queues`: 53.
 
-- MISO J4443
+- MISO J4415
 - MISO J4282
 - MISO J4283
+- MISO J4443
 - MISO J4402
 - MISO J4419
-- MISO J4415
 - MISO J4344
 - MISO J4401
 - MISO J4412
-- MISO J4429
+- MISO J4498
 - MISO J4438
+- MISO J4429
+- MISO J4465
+- MISO J4504
 - MISO J4439
 - MISO J955
 - MISO J734
 - MISO J1839
 - MISO J4301
+- MISO J4262
 - MISO J4267
 - MISO J4334
-- MISO J4262
+- MISO J4363
 - MISO J4329
 - MISO J4336
-- MISO J4363
 - MISO S1143
 - MISO J2656
 - MISO S1168
 - MISO R5101
 - MISO S1041
-- MISO S1040
 - MISO R1025
+- MISO S1040
 - MISO S1149
 - MISO S1150
 - MISO J4238
 - MISO S1167
-- MISO J4247
 - MISO J4254
+- MISO J4247
 - MISO J4232
 - MISO J4257
 - MISO J4343
 - MISO J4321
 - MISO J4260
+- MISO J4510
 - MISO S1057
 - MISO R1055
-- MISO J2656
 - MISO S1052
+- MISO J2656
 - PJM AD2-194
 - PJM C01-1569
 - PJM C01-1570
@@ -71,6 +75,13 @@ Requests to answer in coverage.json under `queues`: 49.
 ### Aligned Elk Grove Village Data Center power station (L100001089100), Elk Grove Village,  County
 
 No queue entry matched.
+
+### Aligned Northlake Data Center power station (L100001089297), Northlake, Cook County
+
+- PJM U1-054; Natural Gas; 27 MW; Cook County; In Service; queued 2008-03-26; in service 2013-01-25; point of interconnection: Calumet; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AA1-129; Natural Gas; 27 MW; Cook County; Withdrawn; queued 2014-10-31; in service 2018-06-01; point of interconnection: Northbrook-Skokie; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC1-067; Natural Gas; 1092 MW; Cook County; Withdrawn; queued 2016-09-21; in service 2021-12-01; point of interconnection: Davis Creek-Burnham; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AG1-507; Natural Gas; 296 MW; Cook County; Withdrawn; queued 2020-09-30; in service 2024-06-01; point of interconnection: Calumet 138 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 
 ### Aurora power station (L100000401731), Aurora, Dupage County
 
@@ -128,6 +139,33 @@ No queue entry matched.
 - PJM AH1-567; Natural Gas; 5 MW; Will County; Withdrawn; queued 2021-09-10; in service 2025-11-27; point of interconnection: University Park 138 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/m/cycle-service-request-status
 - PJM C01-1569; Natural Gas; 346 MW; Will County; Active; queued 2026-04-25; in service 2029-12-31; point of interconnection: Braidwood 345 kV Switchyard 345 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/m/cycle-service-request-status
 
+### CyrusOne Aurora Bilter Road Data Center power station (L100001089115), Aurora, Dupage County
+
+No queue entry matched.
+
+### CyrusOne Aurora Diehl Road Data Center power station (L100001089298), Aurora, Dupage County
+
+No queue entry matched.
+
+### CyrusOne Wood Dale Data Center power station (L100001089229), Wood Dale,  County
+
+No queue entry matched.
+
+### Digital Northlake Data Center power station (L100001089249), Northlake,  County
+
+No queue entry matched.
+
+### Digital Realty Franklin Park Data Center power station (L100001089300), Franklin Park, Cook County
+
+- PJM U1-054; Natural Gas; 27 MW; Cook County; In Service; queued 2008-03-26; in service 2013-01-25; point of interconnection: Calumet; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AA1-129; Natural Gas; 27 MW; Cook County; Withdrawn; queued 2014-10-31; in service 2018-06-01; point of interconnection: Northbrook-Skokie; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC1-067; Natural Gas; 1092 MW; Cook County; Withdrawn; queued 2016-09-21; in service 2021-12-01; point of interconnection: Davis Creek-Burnham; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AG1-507; Natural Gas; 296 MW; Cook County; Withdrawn; queued 2020-09-30; in service 2024-06-01; point of interconnection: Calumet 138 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+
+### Edged Aurora Bilter Road Data Center power station (L100001089254), Aurora,  County
+
+No queue entry matched.
+
 ### Edged DeKalb Project Vector Data Center power station (L100001089110), DeKalb,  County
 
 No queue entry matched.
@@ -160,6 +198,19 @@ No queue entry matched.
 ### Energy Shelby County power station (L100000402273), Neoga, Shelby County
 
 No queue entry matched.
+
+### Equinix Elk Grove Village Data Center power station (L100001089337), Elk Grove Village, Cook County
+
+- PJM U1-054; Natural Gas; 27 MW; Cook County; In Service; queued 2008-03-26; in service 2013-01-25; point of interconnection: Calumet; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AA1-129; Natural Gas; 27 MW; Cook County; Withdrawn; queued 2014-10-31; in service 2018-06-01; point of interconnection: Northbrook-Skokie; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC1-067; Natural Gas; 1092 MW; Cook County; Withdrawn; queued 2016-09-21; in service 2021-12-01; point of interconnection: Davis Creek-Burnham; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AG1-507; Natural Gas; 296 MW; Cook County; Withdrawn; queued 2020-09-30; in service 2024-06-01; point of interconnection: Calumet 138 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+
+### Equinix Minooka Data Center power station (L100001089235), Minooka, Kendall County
+
+- PJM V1-022; Natural Gas; 380 MW; Kendall County; Withdrawn; queued 2009-03-31; in service 2015-06-01; point of interconnection: Plano 345kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AA2-136; Natural Gas; 10 MW; Kendall County; Withdrawn; queued 2015-04-30; in service 2016-05-01; point of interconnection: Kendall; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AB2-154; Natural Gas; 65 MW; Kendall County; Withdrawn; queued 2016-04-29; in service 2017-05-01; point of interconnection: Kendall 345kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 
 ### Freedom power project (L100000402290), St. Elmo, Fayette County
 
@@ -295,6 +346,22 @@ No queue entry matched.
 
 No queue entry matched.
 
+### Marquis Solar Putnam County gas power station (L100001089146), , Putnam County
+
+- PJM C01-2036; Natural Gas; 1150 MW; Putnam County; Active; queued 2026-04-27; in service 2031-06-30; point of interconnection: Crescent Ridge - Corbin 138 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/m/cycle-service-request-status
+
+### Microsoft Franklin Park Data Center power station (L100001089237), Franklin Park,  County
+
+No queue entry matched.
+
+### Microsoft Hoffman Estates Data Center power station (L100001089238), Hoffman Estates,  County
+
+No queue entry matched.
+
+### Milkweed Energy Center power station (L100001089248), Winnebago,  County
+
+No queue entry matched.
+
 ### Morris cogeneration power station (L100000402519), Morris, Grundy County
 
 - PJM Y2-113; Natural Gas; 12.6 MW; Grundy County; In Service; queued 2012-11-02; in service 2014-03-14; point of interconnection: Morris 138kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
@@ -348,6 +415,10 @@ No queue entry matched.
 
 No queue entry matched.
 
+### Prairie Pulse power station (L100001089148), , Lasalle County
+
+- PJM C01-1571; Natural Gas; 346 MW; Lasalle County; Active; queued 2026-04-25; in service 2029-12-31; point of interconnection: LaSalle 345 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/m/cycle-service-request-status
+
 ### Raccoon Creek energy center (L100000402341), Flora, Clay County
 
 No queue entry matched.
@@ -360,6 +431,13 @@ No queue entry matched.
 - PJM AF1-072; Natural Gas; 17.2 MW; Kane County; Withdrawn; queued 2019-08-14; in service 2019-08-01; point of interconnection: Rocky Road; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 
 ### Southeast Chicago Energy Project (L100000401941), Chicago, Cook County
+
+- PJM U1-054; Natural Gas; 27 MW; Cook County; In Service; queued 2008-03-26; in service 2013-01-25; point of interconnection: Calumet; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AA1-129; Natural Gas; 27 MW; Cook County; Withdrawn; queued 2014-10-31; in service 2018-06-01; point of interconnection: Northbrook-Skokie; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC1-067; Natural Gas; 1092 MW; Cook County; Withdrawn; queued 2016-09-21; in service 2021-12-01; point of interconnection: Davis Creek-Burnham; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AG1-507; Natural Gas; 296 MW; Cook County; Withdrawn; queued 2020-09-30; in service 2024-06-01; point of interconnection: Calumet 138 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+
+### Stream Data Centers Elk Grove Village Data Center power station (L100001089338), Elk Grove Village, Cook County
 
 - PJM U1-054; Natural Gas; 27 MW; Cook County; In Service; queued 2008-03-26; in service 2013-01-25; point of interconnection: Calumet; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 - PJM AA1-129; Natural Gas; 27 MW; Cook County; Withdrawn; queued 2014-10-31; in service 2018-06-01; point of interconnection: Northbrook-Skokie; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
@@ -410,6 +488,24 @@ No queue entry matched.
 
 No queue entry matched.
 
+### Will County Facility power station (L100001089151), , Will County
+
+- PJM O43; Natural Gas; 54 MW; Will County; In Service; queued 2005-07-07; in service 2011-12-19; point of interconnection: University Park; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM U3-031; Natural Gas; 40 MW; Will County; In Service; queued 2008-10-31; in service 2013-01-24; point of interconnection: Lincoln Generating Facility; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM U4-033; Natural Gas; 36 MW; Will County; In Service; queued 2008-12-31; in service 2014-01-21; point of interconnection: University Park North; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Z1-127; Natural Gas; 20 MW; Will County; In Service; queued 2013-10-31; in service 2014-02-10; point of interconnection: University Park; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AA1-078; Natural Gas; 20 MW; Will County; In Service; queued 2014-10-23; in service 2016-06-01; point of interconnection: University Park North; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC1-142A; Natural Gas; 64 MW; Will County; Deactivated; queued 2016-10-28; in service 2020-12-08; point of interconnection: Joliet; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC1-204; Natural Gas; 1115.9 MW; Will County; In Service; queued 2016-10-31; in service 2022-05-03; point of interconnection: Elwood; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AC2-117; Natural Gas; 46 MW; Will County; In Service; queued 2017-03-21; in service 2023-11-06; point of interconnection: University Park North; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AD2-194; Natural Gas; 120 MW; Will County; Partially in Service - Under Construction; queued 2018-03-31; in service 2027-01-01; point of interconnection: Elwood 345 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AD2-198; Natural Gas; 135 MW; Will County; Withdrawn; queued 2018-03-30; in service 2020-03-01; point of interconnection: Ellwood; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AE1-070 - moved to TC1; Natural Gas; 135 MW; Will County; Withdrawn; queued 2018-07-31; in service 2020-12-31; point of interconnection: Elwood 345 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AH1-567 - moved to TC2; Natural Gas; 5 MW; Will County; Withdrawn; queued 2021-09-10; in service 2025-11-27; point of interconnection: University Park 138 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM AE1-070; Natural Gas; 135 MW; Will County; Withdrawn; queued 2018-07-31; in service 2020-12-31; point of interconnection: Elwood 345 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM AH1-567; Natural Gas; 5 MW; Will County; Withdrawn; queued 2021-09-10; in service 2025-11-27; point of interconnection: University Park 138 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1569; Natural Gas; 346 MW; Will County; Active; queued 2026-04-25; in service 2029-12-31; point of interconnection: Braidwood 345 kV Switchyard 345 kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/m/cycle-service-request-status
+
 ### Zion energy center (L100000402389), Zion, Lake County
 
 - PJM S55; Natural Gas; 495 MW; Lake County; In Service; queued 2007-06-06; in service 2011-12-19; point of interconnection: Zion 345kV; ComEd (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
@@ -428,8 +524,6 @@ No queue entry matched.
 - PJM AC1-111; Natural Gas; 36 MW; Du Page County; In Service; queued 2016-10-26; in service 2020-08-27; point of interconnection: Aurora 138kV; ComEd. Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 - PJM AH1-563; Natural Gas,Storage,Hybrid; 150 MW; Not Specified County; Withdrawn; queued 2021-09-11; in service 2029-06-01; point of interconnection: Aurora E.C. 138kV; ComEd. Citation: https://www.pjm.com/planning/m/cycle-service-request-status
 - PJM C01-1570; Natural Gas; 347 MW; Ogle County; Active; queued 2026-04-25; in service 2029-12-31; point of interconnection: Byron 345 kV Switchyard 345 kV; ComEd. Citation: https://www.pjm.com/planning/m/cycle-service-request-status
-- PJM C01-1571; Natural Gas; 346 MW; Lasalle County; Active; queued 2026-04-25; in service 2029-12-31; point of interconnection: LaSalle 345 kV; ComEd. Citation: https://www.pjm.com/planning/m/cycle-service-request-status
-- PJM C01-2036; Natural Gas; 1150 MW; Putnam County; Active; queued 2026-04-27; in service 2031-06-30; point of interconnection: Crescent Ridge - Corbin 138 kV; ComEd. Citation: https://www.pjm.com/planning/m/cycle-service-request-status
 - PJM M21; Diesel; 20 MW; Ogle County; In Service; queued 2004-07-23; in service 2005-11-11; point of interconnection: Rochelle; ComEd. Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 - PJM O05; Diesel; 2 MW; Ogle County; In Service; queued 2005-02-22; in service 2005-06-30; point of interconnection: Rochelle; ComEd. Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 - PJM O27; Natural Gas; 60 MW; Livingston County; Withdrawn; queued 2005-05-13; in service 2015-05-31; point of interconnection: Powerton-Goodings Grove 345kV; ComEd. Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
@@ -445,9 +539,11 @@ MISO blanks state, fuel, county and point of interconnection on its newest entri
 - MISO R1055; (not shown); 322 MW; Peoria County; Done; queued 2024-07-12; in service 2025-09-30; point of interconnection: E.D. Edwards 138kV; AMEREN ILLINOIS
 - MISO J4443; (not shown); 300 MW; Active; queued 2026-09-07; in service 2031-09-30; AMEREN ILLINOIS
 - MISO J4344; (not shown); 300 MW; Macon County; Active; queued 2026-09-09; in service 2028-09-06; point of interconnection: Oreana; AMEREN ILLINOIS
+- MISO J4498; (not shown); 300 MW; Active; queued 2026-09-09; in service 2031-09-01; AMEREN ILLINOIS
 - MISO J4260; (not shown); 300 MW; Wayne County; Active; queued 2026-08-25; in service 2031-06-01; point of interconnection: Kays - Reifen 138kV; AMEREN ILLINOIS
 - MISO J4334; (not shown); 294 MW; Active; queued 2026-09-03; in service 2031-11-30; AMEREN TRANSMISSION COMPANY OF ILLINOIS
 - MISO R1054; (not shown); 261 MW; Tazewell County; Withdrawn; queued 2024-07-12; in service 2025-09-30; point of interconnection: E.D. Edwards 69kV; AMEREN ILLINOIS
+- MISO J4504; (not shown); 260 MW; Active; queued 2026-09-11; in service 2031-06-30; AMEREN ILLINOIS
 - MISO J4412; (not shown); 250 MW; Active; queued 2026-09-22; in service 2029-03-16; AMEREN TRANSMISSION COMPANY OF ILLINOIS
 - MISO J4262; (not shown); 250 MW; Tazewell County; Active; queued 2026-08-20; in service 2030-12-01; point of interconnection: Tazewell; AMEREN ILLINOIS
 - MISO J4329; (not shown); 250 MW; Active; queued 2026-09-01; in service 2030-04-15; AMEREN TRANSMISSION COMPANY OF ILLINOIS
@@ -466,9 +562,10 @@ MISO blanks state, fuel, county and point of interconnection on its newest entri
 - MISO R1056; (not shown); 184.71 MW; Tazewell County; Withdrawn; queued 2024-07-12; in service 2025-09-30; point of interconnection: E.D. Edwards 138kV; AMEREN ILLINOIS
 - MISO J2656; (not shown); 180 MW; Macon County; Active; queued 2022-09-15; in service 2026-05-01; point of interconnection: 4LATHAM-4N DEC E 138 kV
 - MISO J2656; (not shown); 180 MW; Macon County; Active; queued 2022-09-15; in service 2026-05-01; point of interconnection: 4LATHAM-4N DEC E 138 kV; AMEREN ILLINOIS
-- MISO J4419; (not shown); 150 MW; Active; queued 2026-09-12; in service 2031-06-30; AMEREN ILLINOIS
 - MISO J4415; (not shown); 150 MW; Active; queued 2026-09-11; in service 2030-04-30; AMEREN TRANSMISSION COMPANY OF ILLINOIS
+- MISO J4419; (not shown); 150 MW; Active; queued 2026-09-12; in service 2031-06-30; AMEREN ILLINOIS
 - MISO J4429; (not shown); 150 MW; Active; queued 2026-09-10; in service 2031-01-01; AMEREN ILLINOIS
+- MISO J4465; (not shown); 150 MW; Active; queued 2026-09-14; in service 2031-08-31; AMEREN ILLINOIS
 - MISO S1052; (not shown); 150 MW; Cumberland County; Active; queued 2024-06-14; in service 2026-09-22; point of interconnection: Neoga South 138kV; AMEREN ILLINOIS
 - MISO J4439; (not shown); 140 MW; Active; queued 2026-09-11; in service 2028-11-01; AMEREN ILLINOIS
 - MISO S1143; (not shown); 135 MW; Active; queued 2026-01-20; in service 2027-12-31; AMEREN ILLINOIS
@@ -478,8 +575,8 @@ MISO blanks state, fuel, county and point of interconnection on its newest entri
 - MISO J4401; (not shown); 123 MW; Active; queued 2026-09-08; in service 2005-10-01; AMEREN ILLINOIS
 - MISO J4247; (not shown); 120 MW; Active; queued 2026-06-24; in service 2031-10-01; AMEREN ILLINOIS
 - MISO S1168; (not shown); 99 MW; Marion County; Active; queued 2026-07-02; in service 2028-12-01; point of interconnection: Finks 138 kV; AMEREN ILLINOIS
-- MISO S1029; (not shown); 99 MW; Mclean County; Withdrawn; queued 2022-06-03; in service 2024-02-01; point of interconnection: Aster Substation
 - MISO S1030; (not shown); 99 MW; Fayette County; Withdrawn; queued 2022-06-13; in service 2024-02-01
+- MISO S1029; (not shown); 99 MW; Mclean County; Withdrawn; queued 2022-06-03; in service 2024-02-01; point of interconnection: Aster Substation
 - MISO S1167; (not shown); 99 MW; Coles County; Active; queued 2026-07-02; in service 2028-12-01; point of interconnection: Greenway 138 kV; AMEREN ILLINOIS
 - MISO S1149; (not shown); 80 MW; Active; queued 2026-02-09; in service 2028-08-01; AMEREN ILLINOIS
 - MISO S1150; (not shown); 80 MW; Active; queued 2026-03-24; in service 2028-08-01; AMEREN ILLINOIS

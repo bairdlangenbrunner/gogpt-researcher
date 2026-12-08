@@ -1,0 +1,570 @@
+{
+ "meta": {
+  "plant_id": "L100000402359",
+  "plant_name": "Possum Point power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:35:40-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414205",
+   "unit_name": "5",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power is no.\n\n- Open the Virginia Department of Environmental Quality Title V air permit for Possum Point, number NRO-70225, issued July 22, 2025, at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000 and go to the Facility Description near the start of the permit.\n- The sentence reads 'The facility is an electrical power generation plant that produces power for sale.' The plant supplies the grid as routine generation, so it is not a backup fleet.\n- The permit lists its emergency generators separately, as ES-21, ES-33 and ES-34, and those are not the plant's generating units."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit 5 is retired in the EIA-860M table for October 2026 (Retired sheet, plant 3804, generator 5, 882.0 MW, retired December 2020). Only the Backup Power source task was asked for."
+  },
+  {
+   "gem_unit_id": "G100000401682",
+   "unit_name": "G784",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power is no.\n\n- Open the Virginia Department of Environmental Quality Title V air permit for Possum Point, number NRO-70225, issued July 22, 2025, at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000 and go to the Facility Description near the start of the permit.\n- The sentence reads 'The facility is an electrical power generation plant that produces power for sale.' The plant supplies the grid as routine generation, so it is not a backup fleet.\n- The permit lists its emergency generators separately, as ES-21, ES-33 and ES-34, and those are not the plant's generating units."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Unit G784 is still operating.\n\n- The EIA-860M table for October 2026, Operating sheet, plant 3804, lists generators 6A (174.0 MW), 6B (174.0 MW) and 6ST (265.0 MW), unit code G784, status OP, natural gas combined cycle, operating July 2003.\n- The planned retirement columns are blank.\n- No mothballing, retirement notice or owner change was found. Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 54 lists a combined cycle uprate for Possum Point 6 and no retirement."
+    },
+    "Status Detail": {
+     "value": "NF 12/16/25: Capacity uprate of 94 MW was included into the PJM's List of Selected RRI Project in May 2025 with the in-service date of 2030. Project ID H1-696. NF 5/12/25: The installed capacity will increase by 44 MW through modernized gas and steam turbines.",
+     "refs": [
+      "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103"
+     ],
+     "verifications": [
+      {
+       "url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The existing text already says what the new plan shows, so it is left unchanged and the plan is added as a source.\n\n- Open Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 and go to page 54, the table of Cycle 1 capacity interconnection rights uprates (Figure 4-16).\n- The row reads 'AH 1-696 Possum Point 6 CC CIR Uprate 2030 94', which is 94 MW in 2030.\n- Because the uprate adds capacity interconnection rights and not a new unit, the nameplate of 613.0 MW is not changed here. The PJM queue row was not opened because the queue pages are drawn by script."
+    }
+   },
+   "not_found": [
+    "Planned retire (no retirement notice found)"
+   ],
+   "notes": "Unit G784 is operating. The 94 MW uprate in 2030 is already in the Status Detail text. Units 3 and 4 of this plant are not in GEM, and both retired in 2019 (EIA-860M Retired sheet), before the 2020 tracking start, so nothing is proposed for them."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000402359",
+   "plant_name": "Possum Point power station",
+   "unit_name": "GT1",
+   "fields": {
+    "Unit name": "GT1",
+    "Capacity (MW)": "16.0",
+    "Fuel": "fossil liquids: fuel oil",
+    "Status": "operating",
+    "Start year": "1968",
+    "Turbine/Engine Technology": "gas turbine",
+    "Owner(s)": "Virginia Electric and Power Co [100%]",
+    "Equipment Manufacturer/Model": "General Electric: MS5001L"
+   },
+   "refs": {
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1968",
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA-860M lists operating month 5 and year 1968."
+    }
+   ],
+   "note": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found.",
+   "tier": "high",
+   "researcher_notes": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found."
+  },
+  {
+   "gem_plant_id": "L100000402359",
+   "plant_name": "Possum Point power station",
+   "unit_name": "GT2",
+   "fields": {
+    "Unit name": "GT2",
+    "Capacity (MW)": "16.0",
+    "Fuel": "fossil liquids: fuel oil",
+    "Status": "operating",
+    "Start year": "1968",
+    "Turbine/Engine Technology": "gas turbine",
+    "Owner(s)": "Virginia Electric and Power Co [100%]",
+    "Equipment Manufacturer/Model": "General Electric: MS5001L"
+   },
+   "refs": {
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1968",
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA-860M lists operating month 5 and year 1968."
+    }
+   ],
+   "note": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found.",
+   "tier": "high",
+   "researcher_notes": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found."
+  },
+  {
+   "gem_plant_id": "L100000402359",
+   "plant_name": "Possum Point power station",
+   "unit_name": "GT3",
+   "fields": {
+    "Unit name": "GT3",
+    "Capacity (MW)": "16.0",
+    "Fuel": "fossil liquids: fuel oil",
+    "Status": "operating",
+    "Start year": "1968",
+    "Turbine/Engine Technology": "gas turbine",
+    "Owner(s)": "Virginia Electric and Power Co [100%]",
+    "Equipment Manufacturer/Model": "General Electric: MS5001L"
+   },
+   "refs": {
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1968",
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA-860M lists operating month 5 and year 1968."
+    }
+   ],
+   "note": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found.",
+   "tier": "high",
+   "researcher_notes": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found."
+  },
+  {
+   "gem_plant_id": "L100000402359",
+   "plant_name": "Possum Point power station",
+   "unit_name": "GT4",
+   "fields": {
+    "Unit name": "GT4",
+    "Capacity (MW)": "16.0",
+    "Fuel": "fossil liquids: fuel oil",
+    "Status": "operating",
+    "Start year": "1968",
+    "Turbine/Engine Technology": "gas turbine",
+    "Owner(s)": "Virginia Electric and Power Co [100%]",
+    "Equipment Manufacturer/Model": "General Electric: MS5001L"
+   },
+   "refs": {
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1968",
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA-860M lists operating month 5 and year 1968."
+    }
+   ],
+   "note": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found.",
+   "tier": "high",
+   "researcher_notes": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found."
+  },
+  {
+   "gem_plant_id": "L100000402359",
+   "plant_name": "Possum Point power station",
+   "unit_name": "GT5",
+   "fields": {
+    "Unit name": "GT5",
+    "Capacity (MW)": "16.0",
+    "Fuel": "fossil liquids: fuel oil",
+    "Status": "operating",
+    "Start year": "1968",
+    "Turbine/Engine Technology": "gas turbine",
+    "Owner(s)": "Virginia Electric and Power Co [100%]",
+    "Equipment Manufacturer/Model": "General Electric: MS5001L"
+   },
+   "refs": {
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1968",
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA-860M lists operating month 5 and year 1968."
+    }
+   ],
+   "note": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found.",
+   "tier": "high",
+   "researcher_notes": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found."
+  },
+  {
+   "gem_plant_id": "L100000402359",
+   "plant_name": "Possum Point power station",
+   "unit_name": "GT6",
+   "fields": {
+    "Unit name": "GT6",
+    "Capacity (MW)": "16.0",
+    "Fuel": "fossil liquids: fuel oil",
+    "Status": "operating",
+    "Start year": "1968",
+    "Turbine/Engine Technology": "gas turbine",
+    "Owner(s)": "Virginia Electric and Power Co [100%]",
+    "Equipment Manufacturer/Model": "General Electric: MS5001L"
+   },
+   "refs": {
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    },
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1968",
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "EIA-860M lists operating month 5 and year 1968."
+    }
+   ],
+   "note": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found.",
+   "tier": "high",
+   "researcher_notes": "Possum Point has six small oil-fired peaking turbines that GEM does not list.\n\nCapacity, fuel, status and start year:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3804, generators GT1 to GT6.\n- Each row reads status OP, nameplate 16.0 MW, energy source DFO (distillate fuel oil), prime mover GT, operating May 1968. The six together are 96 MW.\n\nTechnology and model:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000, equipment table on page 11 and 12 of 84. Emission units ES-6 to ES-11 are described as 'No.2 oil-fired combustion turbine General Electric Model MS5001L built 1968', and the Facility Description calls them six small peaking oil-fired combustion turbines.\n- The permit calls them Units 6 to 11 and EIA calls them GT1 to GT6, so the EIA names are used.\n\nPlanned retirement:\n- Dominion's 2026 resource plan update at https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103 page 354, Appendix 4K-6 Potential Unit Retirements, lists Possum Point CT 1 to 6 with projected retirement year 2027. It is a list of potential retirements, so no planned retirement year is proposed.\n\nStart month is May 1968 per EIA. Owner is the Dominion company listed by EIA, and no separate transaction was found."
+  }
+ ],
+ "entities": [
+  {
+   "entity_name": "Virginia Electric and Power Co",
+   "role": "owner",
+   "lookup_result": "Already in GEM as the owner of units 5 and G784; no new entity needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 3804 rows on the Operating and Retired sheets."
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/6120/638892958270730000",
+   "used_for": [
+    "Backup Power",
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit NRO-70225 read in full text."
+  },
+  {
+   "url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf?rev=22c87cd8027d4db69b4e31945e488103",
+   "used_for": [
+    "Status Detail",
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Pages 54 and 354."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/dominion-to-expand-natural-gas-plant-in-virginia-to-meet-data-center-demand/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Existing source; names Possum Point and the 94 MW uprate."
+  }
+ ]
+}

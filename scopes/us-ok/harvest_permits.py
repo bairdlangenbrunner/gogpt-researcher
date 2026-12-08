@@ -110,7 +110,8 @@ import urllib3
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
-from harvest_lib import CSV, REPO, SIZE, clean, get, harvest_out, norm_county, pick, report_failure  # noqa: E402
+from harvest_lib import (CSV, REPO, SIZE, clean, get, harvest_out, log_download, norm_county, pick,  # noqa: E402
+                         report_failure)
 
 PPR = "https://applications.deq.ok.gov/PermitsPublicReview/"
 PPR_ROW = PPR + "permitinformation.aspx?id={oid}"
@@ -417,6 +418,7 @@ def read_lists(out_dir, stamp):
                     except UnicodeDecodeError:
                         text = r.content.decode("latin-1")
                     (out_dir / "lists" / stamp / f"{slug(name)}.csv").write_text(text, encoding="utf-8")
+                    log_download(out_dir / "lists" / stamp / f"{slug(name)}.csv", url, "harvest_permits: plain request")
                     got = parse_list(name, text)
                     rows += got
                     states.append(f"{name}: {len(got)} rows")
@@ -486,13 +488,17 @@ def comment_docs(out_dir, facs):
             tried += 1
             url = comment_url(r)
             path = out_dir / "docs" / slug(permit_base(r["permit"]) or "no-permit-number") / f"comment_{slug(r['permit'])}.pdf"
-            ok, state = (True, "saved (from an earlier run)") if path.exists() else fetch_pdf(url, path)
+            had = path.exists()
+            ok, state = (True, "saved (from an earlier run)") if had else fetch_pdf(url, path)
+            if ok and not had:
+                log_download(path, url, "harvest_permits: plain request")
             if not ok:
                 f["found_by"].append(f"public comment PDF by name pattern: not found ({state}); the draft is in the notice store or OnBase")
                 continue
             found += 1
             text = pdf_text(path)
             path.with_suffix(".txt").write_text(text, encoding="utf-8")
+            log_download(path.with_suffix(".txt"), url, "harvest_permits: text of the saved PDF")
             add_docs(f, [{"number": "comment", "title": f"public comment documents {r['permit']}", "type": "public comment documents",
                           "date": r["date"], "name_permits": [r["permit"]], "url": url, "key": url, "store": "comment",
                           "state": state, "file": str(path.relative_to(REPO)), "facts": doc_facts(text)}],
@@ -581,7 +587,8 @@ class NoticeStore:
     def _read(self, n):
         meta = self.idx[str(n)]
         pdf = self.dir / "pdf" / f"{n}.pdf"
-        ok, state = (True, "saved") if pdf.exists() else fetch_pdf(NOTICE.format(n=n), pdf, verify=False)
+        had = pdf.exists()
+        ok, state = (True, "saved") if had else fetch_pdf(NOTICE.format(n=n), pdf, verify=False)
         if not ok:
             return n, {"read": False, "state": state}
         text = pdf_text(pdf, 3)
@@ -590,8 +597,12 @@ class NoticeStore:
         if power:
             full = pdf_text(pdf)
             (self.dir / f"{n}.txt").write_text(full, encoding="utf-8")
+            if not had:
+                log_download(pdf, NOTICE.format(n=n), "harvest_permits: plain request, certificate check off")
+            log_download(self.dir / f"{n}.txt", NOTICE.format(n=n), "harvest_permits: text of the saved PDF")
         else:
             (self.dir / f"{n}.txt").write_text(text, encoding="utf-8")
+            log_download(self.dir / f"{n}.txt", NOTICE.format(n=n), "harvest_permits: text of the notice PDF (PDF not kept)")
             pdf.unlink()
         date = re.search(r"\b(January|February|March|April|May|June|July|August|September|October|November|December)"
                          r" \d{1,2}, (19|20)\d{2}\b", text[:3000])
@@ -746,6 +757,7 @@ class OnBase:
                 if r.status_code == 200 and body[:5] == b"%PDF-":
                     path.parent.mkdir(parents=True, exist_ok=True)
                     path.write_bytes(bytes(body))
+                    log_download(path, doc["url"], "harvest_permits: ODEQ OnBase streamed request")
                     return "saved"
                 err = f"HTTP {r.status_code}" + ("" if r.status_code != 200 else ", not a PDF")
             except (requests.RequestException, TimeoutError) as e:
@@ -807,6 +819,7 @@ def read_doc(ob, out_dir, f, d, pages=None, ocr=True):
             text, state = page.text, state + ", text read by OCR"
     if path.exists():
         path.with_suffix(".txt").write_text(text, encoding="utf-8")
+        log_download(path.with_suffix(".txt"), d["url"], "harvest_permits: text of the saved PDF")
     d["state"] = state if text.strip() or not path.exists() else state + ", no text layer"
     d["facts"] = doc_facts(text) if text.strip() else {}
     return text

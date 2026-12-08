@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "plant_id": "L100001083387",
+  "plant_name": "SWPP ERAS Hobbs power station",
+  "state": "New Mexico",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-18T09:28:36-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094233",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "The open queue file confirms the 234 MW and 2029 values. I did not find the turbine make, a commission document naming this unit, a site address or a Backup Power statement. The status stays announced because no document I could read says construction started."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094233",
+   "concern_type": "duplicate",
+   "question": "Is this Hobbs turbine really the fifth turbine of the Gaines County Power Plant in Texas, which the database already has?",
+   "finding": "The grid operator's file for queue request ERAS-2025-014 holds an email from Southwestern Public Service saying the request is \"utilizing the extra capacity available from the SPS Gaines County Power Plant thermal units\". The Gaines plant has five gas turbines of 1,160 MW in total, four of them due by December 2028, and the 234 MW request is due June 2029 on the same Hobbs to Andrews 345 kV line. The database already lists Gaines County Power Plant at 1,160 MW.",
+   "recommendation": "Delete the SWPP ERAS Hobbs power station record and leave the Gaines County Power Plant as it is, since its 1,160 MW already counts this turbine.",
+   "note": "Where to find each piece:\n- The Southwest Power Pool study file for ERAS-2025-014 at https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-014%20FS%20Draft%20-%20Combined.pdf. Page 1 is an email from SPS Transmission Planning. It says SPS will not submit a facility study for ERAS-2025-014 because it \"is utilizing the extra capacity available from the SPS Gaines County Power Plant thermal units (GEN-2020-065)\" and needs no new upgrades at the Sidewinder 345 kV substation.\n- The open queue file at https://opsportal.spp.org/Studies/GenerateActiveCSV. Row ERAS-2025-014: nearest town Hobbs, combustion turbine, nameplate 234 MW, 159.5 MW of service, commercial operation 6/1/2029, Hobbs-Andrews 345kV Line. Row GEN-2020-065: nearest town Gaines, combined cycle, 1,003 MW, commercial operation 7/2/2028, the same Hobbs-Andrews 345 kV line.\n- The Southwestern Public Service application to the Texas Public Utility Commission in docket 58664, filed in 2025, at https://interchange.puc.texas.gov/Documents/58664_2_1542635.PDF. The table on page 3 lists Gaines County at 1,160 MW and 1,003 MW of accredited capacity. Page 15 says the project should meet \"an estimated December 1, 2028, in-service date for four of its five units\". Five turbines at 232 MW each make the 1,160 MW the database already shows for Gaines.\n- The match of the 234 MW request to the fifth Gaines turbine is my reading of these three documents. No document says it in one sentence.\n- The Gaines plant is in Gaines County, Texas, south of Hobbs. The queue calls the place Hobbs because that is the nearest town.\n- This record was created in the database on 2026-11-10 and is marked in progress, so check with the researcher working New Mexico before deleting it.\n- Earlier I looked for New Mexico commission case 25-00066-UT. It is not in the commission's public index, and its public summary in a Utility Dive article from May 2026 at https://www.utilitydive.com/news/new-mexico-regulators-approve-sps-9b-gas-heavy-resource-plan/820978/ does not name Hobbs.\n- I dropped the capacity, start year, technology and owner edits I had proposed for this record, since they would only fill out a likely duplicate.",
+   "refs": [
+    "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-014%20FS%20Draft%20-%20Combined.pdf",
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+    "https://interchange.puc.texas.gov/Documents/58664_2_1542635.PDF"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://opsportal.spp.org/Studies/GIActive",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page is drawn by scripts; the open CSV behind it was read instead."
+  },
+  {
+   "url": "https://newsroom.xcelenergy.com/news/xcel-energy-files-plan-to-meet-southwest-power-needs-MCWA2MCKS3CJDGDFOYTL3UWZROWE",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "not relevant",
+   "note": "Describes the 2023 plan; no ERAS Hobbs unit."
+  },
+  {
+   "url": "https://www.infrasure.ai/project/spp-eras-2025-014",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Lead site only, about 160 MW."
+  },
+  {
+   "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year",
+    "Turbine/Engine Technology",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Open queue CSV, row ERAS-2025-014 read."
+  },
+  {
+   "url": "https://www.utilitydive.com/news/new-mexico-regulators-approve-sps-9b-gas-heavy-resource-plan/820978/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Reports the May 2026 approval of 2,088 MW of gas without naming Hobbs."
+  },
+  {
+   "url": "https://www.prc.nm.gov/?p=32787",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Commission press release, page text did not name Hobbs."
+  }
+ ]
+}

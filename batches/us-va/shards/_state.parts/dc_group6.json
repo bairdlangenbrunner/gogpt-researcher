@@ -1,0 +1,1124 @@
+{
+ "meta": {
+  "task": "dc_group6",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:38:46.367205",
+  "done": true,
+  "urls_attempted": 30,
+  "urls_verified": 28,
+  "searched": [
+   "Read the DEQ permit texts for every site with a document and summed ekW ratings from the equipment lists.",
+   "Compared each permit address and name with GEM's Virginia plants in the unfiltered export.",
+   "Searched the web for owners and status of the five new plants and for the three sites with no document."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Meta Sandston Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Henrico",
+    "City": "Sandston",
+    "Other Name(s)": "Scout Development LLC; Meta Henrico Data Center",
+    "Latitude": "37.5094",
+    "Longitude": "-77.2616",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Scout Development LLC [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+    ],
+    "Owners Data Source": [
+     "https://richmondbizsense.com/2022/11/28/facebook-parent-meta-adding-to-henrico-footprint-with-code-named-project-tropical-data-center-development/"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "2019 DEQ permit 52629-4. Equipment list on page 2 gives 3,000 ekW per set for the QSK95-G11 rows."
+    },
+    {
+     "url": "https://richmondbizsense.com/2022/11/28/facebook-parent-meta-adding-to-henrico-footprint-with-code-named-project-tropical-data-center-development/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "News article that names Scout Development as the buyer of the White Oak land for Meta."
+    },
+    {
+     "url": "https://cleanview.co/data-centers/virginia/meta-white-oak-technology-park-199",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page that lists the Meta White Oak campus as operating."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2019-06-27",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit and news pages opened do not give one.",
+    "Exact point: only the technology park is named in the permit."
+   ],
+   "researcher_notes": "A Virginia DEQ air permit of June 27, 2019 for Scout Development LLC, registration 52629, covers 54 plus 36 Cummins QSK95-G11 diesel generator sets rated 3,000 ekW each and 2 Cummins QST30 sets rated 1,000 ekW each. That is 272 MW. The harvest summed this permit at 198 MW, but the equipment list on page 2 gives 54 plus 36 sets at 3,000 ekW, so the reviewer should use 272 MW. The permit places the site in White Oak Technology Park, Sandston, Henrico County. A Richmond BizSense article of November 2022 says Scout Development bought the White Oak land for Meta. A Cleanview page lists the Meta White Oak campus as operating. The point is the park, not the building, so the location is approximate. The permit is scanned and the text is rough, so check the counts on the PDF.",
+   "action": "Create the plant and the three unit rows below. Data Source for every value is the 2019 DEQ permit.",
+   "units": [
+    {
+     "unit_name": "54 generators, 3,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "54",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "162.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ]
+     }
+    },
+    {
+     "unit_name": "36 generators, 3,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "36",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "108.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 1,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "1.0",
+      "Capacity (MW)": "2.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25660/638627890513100000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:meta-sandston-data-center-power-station"
+  },
+  {
+   "plant_name": "SI NVA06A Leesburg Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "City": "Leesburg",
+    "Other Name(s)": "STACK Infrastructure NVA06A; 19265 & 19275 Compass Creek Parkway",
+    "Latitude": "39.0900",
+    "Longitude": "-77.5200",
+    "Location accuracy": "approximate",
+    "Owner(s)": "SI NVA06A LLC [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+    ],
+    "Owners Data Source": [
+     "https://baxtel.com/data-center/stack-nva06a"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "2026 DEQ permit 74269-2. Equipment table page 3, rows EG-01 to EG-44."
+    },
+    {
+     "url": "https://baxtel.com/data-center/stack-nva06a",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page for STACK NVA06A at Compass Creek."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-02-11",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit and news pages opened do not give one.",
+    "Owner parent: the permit holder is an affiliate of STACK Infrastructure but no page opened states the parent in words that could be cited."
+   ],
+   "researcher_notes": "A Virginia DEQ air permit of February 11, 2026, registration 74269, for SI NVA06A LLC covers diesel generator sets at 19265 and 19275 Compass Creek Parkway SE, Leesburg. The equipment table on page 3 lists 42 generators of 3,000 ekW and one of 1,600 ekW limited to 1,200 ekW, all previously constructed under a June 2024 permit, and one new 1,250 ekW set limited to 938 ekW. That sums to 128.1 MW electrical, using the limited ratings. The harvest used the unlimited ratings and got 134.9 MW. A Baxtel page names the buildings as STACK NVA06A at Compass Creek and lists it as operating. The new set is pre-construction. Other trackers disagree on status, so the status of the older sets is medium confidence.",
+   "action": "Create the plant and three unit rows. Use the de-rated ratings from the permit.",
+   "units": [
+    {
+     "unit_name": "42 generators, 3,000 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "42",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "126.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 1,200 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "1.2",
+      "Capacity (MW)": "1.2",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 938 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.938",
+      "Capacity (MW)": "0.94",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/35466/639105417614630000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:si-nva06a-leesburg-data-center-power-station"
+  },
+  {
+   "plant_name": "Wheeler Survey Sterling Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "City": "Sterling",
+    "Other Name(s)": "Google Arcola Data Center; Wheeler Data Center; 24400 Howling Rooster Ln",
+    "Latitude": "38.9500",
+    "Longitude": "-77.5500",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Wheeler Survey Company LLC [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+    ],
+    "Owners Data Source": [
+     "https://www.datacentermap.com/usa/virginia/sterling/google-arcola-data-center-1"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "2024 DEQ permit 74152-5, equipment list page 3."
+    },
+    {
+     "url": "https://www.datacentermap.com/usa/virginia/sterling/google-arcola-data-center-1",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page that lists the Google Arcola Data Center at 24400 Howling Rooster Ln."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2024-01-30",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit and news pages opened do not give one.",
+    "Owner parent: no page opened says Wheeler Survey Company is owned by Google."
+   ],
+   "researcher_notes": "A Virginia DEQ air permit of January 30, 2024, registration 74152, for Wheeler Survey Company LLC at 24400 Howling Rooster Lane, Sterling lists, on page 3, 14 MTU sets and 68 Caterpillar 3516E sets at 2,750 ekW, 3 MTU sets and 20 Caterpillar 3512C sets at 1,750 ekW, and one 250 ekW set. That is 266 MW. A fire pump and cooling towers are in the same table and are not counted. The permit lists the company's address as 1600 Amphitheatre Parkway, Mountain View, which is Google's headquarters, and a tracker page puts the Google Arcola data center at the same street address. No page says in words that Wheeler is owned by Google, so the owner is the permit holder. Status is not confirmed: most sets were permitted in 2018 and 2021 and the site looks built.",
+   "action": "Create the plant and three unit rows. Ask a person whether to change the owner to Google.",
+   "units": [
+    {
+     "unit_name": "82 generators, 2,750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "82",
+      "Capacity Per Engine": "2.75",
+      "Capacity (MW)": "225.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ]
+     }
+    },
+    {
+     "unit_name": "23 generators, 1,750 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "23",
+      "Capacity Per Engine": "1.75",
+      "Capacity (MW)": "40.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ]
+     }
+    },
+    {
+     "unit_name": "1 generator, 250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "1",
+      "Capacity Per Engine": "0.25",
+      "Capacity (MW)": "0.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/25851/638628778348300000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:wheeler-survey-sterling-data-center-power-station"
+  },
+  {
+   "plant_name": "13832 Redskin Acquisition Herndon Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Fairfax",
+    "City": "Herndon",
+    "Other Name(s)": "Word of Grace Data Center; IAD05; IAD06; Starwood Word of Grace Data Centers",
+    "Latitude": "38.9667",
+    "Longitude": "-77.4250",
+    "Location accuracy": "approximate",
+    "Owner(s)": "13832 Redskin Acquisition LP [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+    ],
+    "Owners Data Source": [
+     "https://commercialobserver.com/2025/12/starwood-data-center-washington-commanders/"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "2026 DEQ permit 74336-1, equipment list page 3."
+    },
+    {
+     "url": "https://commercialobserver.com/2025/12/starwood-data-center-washington-commanders/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Article that names the Word of Grace data center buildings and Starwood."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-05-22",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit and news pages opened do not give one.",
+    "Owner parent: the article ties the buyer to Starwood Capital but spells the company name differently, so the permit holder is used."
+   ],
+   "researcher_notes": "A Virginia DEQ air permit of May 22, 2026, registration 74336, for 13832 Redskin Acquisition LP covers diesel generator sets at the Word of Grace data center, 2850 and 2860 Towerview Road, Herndon. The equipment list on page 3 gives 60 Caterpillar 3516E sets at 3,100 ekW and 2 Caterpillar 3512C sets at 1,500 ekW. That is 189 MW. A Commercial Observer article from December 2025 says Starwood plans two buildings called Word of Grace Data Centers on the former Washington Commanders practice site. The exact point of the site is a city-level guess.",
+   "action": "Create the plant and two unit rows.",
+   "units": [
+    {
+     "unit_name": "60 generators, 3,100 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "60",
+      "Capacity Per Engine": "3.1",
+      "Capacity (MW)": "186.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+      ]
+     }
+    },
+    {
+     "unit_name": "2 generators, 1,500 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "1.5",
+      "Capacity (MW)": "3.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/36294/639150607463270000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:13832-redskin-acquisition-herndon-data-center-power-station"
+  },
+  {
+   "plant_name": "Yondr JK 2 Aldie Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Loudoun",
+    "City": "Aldie",
+    "Other Name(s)": "Yondr Loudoun County Campus; 42455 Allegro Lane",
+    "Latitude": "38.9700",
+    "Longitude": "-77.6400",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Yondr JK 2 LLC [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+    ],
+    "Location Data Source": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+    ],
+    "Owners Data Source": [
+     "https://www.datacentermap.com/usa/virginia/dulles/yondr-loundoun-county-campus/"
+    ],
+    "links": [
+     "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "2026 DEQ permit 74265-3, equipment list page 3."
+    },
+    {
+     "url": "https://www.datacentermap.com/usa/virginia/dulles/yondr-loundoun-county-campus/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tracker page for the Yondr Loudoun campus."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-08-13",
+     "source": "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+    }
+   ],
+   "not_found": [
+    "Start year: the permit and news pages opened do not give one.",
+    "Status of the two earlier groups: only tracker pages were found."
+   ],
+   "researcher_notes": "A Virginia DEQ air permit of August 13, 2026, registration 74265, for Yondr JK 2 LLC covers emergency diesel generator sets at 42455 Allegro Lane, Aldie. The equipment list on page 3 gives 41 new MTU 16V4000G84S sets plus 80 earlier ones, all at 2,250 ekW. That is 121 sets and 272.25 MW. The earlier sets were permitted in September 2023 (40) and October 2024 (40). A tracker says the first building opened in 2024 and the second was due in 2026, so the statuses of the earlier groups are a guess and need a county or company check. The point is city-level.",
+   "action": "Create the plant and three unit rows. Confirm the status of the earlier sets with a person.",
+   "units": [
+    {
+     "unit_name": "40 generators, 2,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "40",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "90.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ]
+     }
+    },
+    {
+     "unit_name": "40 generators, 2,250 kWe (second group)",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "40",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "90.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ]
+     }
+    },
+    {
+     "unit_name": "41 generators, 2,250 kWe",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "41",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "92.25",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Status Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Capacity Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ],
+      "Technology Data Source": [
+       "https://www.deq.virginia.gov/home/showpublisheddocument/26000/639249936177630000"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:yondr-jk-2-aldie-data-center-power-station"
+  },
+  {
+   "plant_name": "Takanock Strasburg Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Virginia",
+    "Local area (taluk, county)": "Shenandoah",
+    "City": "Strasburg",
+    "Other Name(s)": "Project Tallmadge; Takanock Tallmadge",
+    "Latitude": "39.0000",
+    "Longitude": "-78.3600",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Takanock Tallmadge LLC [100%]"
+   },
+   "refs": {
+    "Other Name(s) Data Source": [
+     "https://permits.virginia.gov/Permit/Details/171989"
+    ],
+    "Location Data Source": [
+     "https://permits.virginia.gov/Permit/Details/171989"
+    ],
+    "Owners Data Source": [
+     "https://permits.virginia.gov/Permit/Details/171989"
+    ],
+    "links": [
+     "https://permits.virginia.gov/Permit/Details/171989"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://permits.virginia.gov/Permit/Details/171989",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit Transparency record for application 81958-1, Takanock Tallmadge LLC."
+    },
+    {
+     "url": "https://shenandoahalliance.org/data-center-interviews-joel-zemanek-takanock/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interview page, mentions natural gas generators."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "date": "2026-09-11",
+     "source": "https://permits.virginia.gov/Permit/Details/171989"
+    }
+   ],
+   "not_found": [
+    "Capacity: the application text is not posted; searched Permit Transparency, DEQ data center permit table, local news.",
+    "Number of engines: not found for the same reason.",
+    "Start year: not found."
+   ],
+   "researcher_notes": "The Virginia Permit Transparency record for application 81958-1, received September 11, 2026, shows a minor new source permit with public interest for Takanock Tallmadge LLC, Strasburg, industry code data processing. No draft permit text exists yet, so the number and size of the generators are not known. A Shenandoah Alliance interview with a Takanock manager says the company plans natural gas backup generators. Capacity is left blank.",
+   "action": "Create the plant with one unit row and capacity blank. Look again when DEQ posts the draft permit.",
+   "units": [
+    {
+     "unit_name": "gas generators, number and size not found",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://shenandoahalliance.org/data-center-interviews-joel-zemanek-takanock/"
+      ],
+      "Status Data Source": [
+       "https://permits.virginia.gov/Permit/Details/171989"
+      ],
+      "Technology Data Source": [
+       "https://shenandoahalliance.org/data-center-interviews-joel-zemanek-takanock/"
+      ]
+     }
+    }
+   ],
+   "record_id": "us-va:new:takanock-strasburg-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Skyward Holdings LLC data center",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-01",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Skyward Holdings LLC data center",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://permits.virginia.gov/Permit/Details/161023"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://permits.virginia.gov/Permit/Details/161023",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit Transparency record for application 53280-1."
+    }
+   ],
+   "researcher_notes": "DEQ lists application 53280-1, received June 30, 2026, for a data center at Moseley in Chesterfield County. A Richmond BizSense article ties Skyward to the Project Skye land. No generator count is posted. Check the DEQ page again for the draft permit."
+  },
+  {
+   "plant_name": "Twin Creeks Campus",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-01",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Twin Creeks Campus",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-air-permits-for-data-centers"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-air-permits-for-data-centers",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "DEQ data center permit page, searched for Twin Creeks without result."
+    }
+   ],
+   "researcher_notes": "DEQ lists application 74351-1, received June 29, 2026, for a data center in Leesburg. No operator, draft permit or generator count was found. Check again for the draft permit."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001080258",
+   "plant_name": "Remington Data Center power station",
+   "concern_type": "capacity",
+   "question": "Should the 24 natural gas engines in the 2022 Remington permit be added to this plant?",
+   "finding": "A Virginia DEQ permit of December 6, 2022, registration 74172, authorizes 24 Caterpillar G3520H natural gas engine generator sets of 2,485 ekW each, 59.6 MW in all, at Remington Technology Park. GEM's plant holds only the 192 diesel generators of the 2025 application.",
+   "recommendation": "Check the newest 74172 permit text for whether the gas sets are still authorized. If they are, add a unit row of 24 gas engines at 2.485 MW each, status pre-construction.",
+   "researcher_notes": "Equipment table in the permit letter dated December 6, 2022, page 3, row G3520H natural gas engine 2,485 ekW. The final 2025 permit text was not in the harvest.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/25932/638633798982670000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25932/638633798982670000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEQ permit equipment list."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001083423",
+   "plant_name": "Vantage Ashburn III Data Center power station",
+   "concern_type": "capacity",
+   "question": "Does the GEM unit count match the January 2026 VA3 permit?",
+   "finding": "The permit of January 5, 2026, registration 74284, lists 17 Kohler 3,010 ekW sets and 60 Volvo Penta sets of 625 ekW, 77 engines and 88.7 MW. GEM holds 77 engines and 93 MW.",
+   "recommendation": "Compare GEM's two unit rows with the two groups in the permit and correct the capacity if it differs from 51.2 MW and 37.5 MW.",
+   "researcher_notes": "Equipment list page 3 of the permit. The harvest counted 78 sets and 89.2 MW, which does not match the 77 on the page.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/35465/639105417613130000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEQ permit equipment list."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {},
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {
+   "qts-sandston": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001089971",
+    "note": "GEM plant L100001089971 holds 247 diesel generators at 617.5 MW and cites DEQ permit 53259-1. No newer permit for QTS Richmond V was found in the harvest. Nothing to change.",
+    "checked": "2026-12-01"
+   },
+   "red-post-energy-group-in-wise": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083407",
+    "note": "GEM plant L100001083407 holds the 100 MW Wise Innovation Hub gas project. No DEQ data center permit for it was in the harvest, so there is no newer permit to compare.",
+    "checked": "2026-12-01"
+   },
+   "remington-technology-par-remington-techn": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080258",
+    "note": "Registration 74172 is the same permit family that GEM's Remington Data Center plant cites. The 2022 permit adds 24 natural gas engines of 59.6 MW. A question record asks whether to add them.",
+    "checked": "2026-12-01"
+   },
+   "remington-technology-par-remington": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001080258",
+    "note": "GEM plant L100001080258 holds 192 diesel generators at 503.1 MW from the 74172 application. No newer permit text was in the harvest.",
+    "checked": "2026-12-01"
+   },
+   "scout-development-llc-scout-development-": {
+    "decision": "add",
+    "record_id": "us-va:new:meta-sandston-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 52629-4 of June 27, 2019 lists 90 Cummins 3,000 ekW sets and 2 of 1,000 ekW, 272 MW at White Oak Technology Park, Sandston. A news article ties Scout Development to Meta. The harvest sum of 198 MW was wrong.",
+    "checked": "2026-12-01"
+   },
+   "skyward-holdings-llc-skyward-holdings-ll": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Opened the Permit Transparency record for application 53280-1 (received 2026-06-30), the DEQ active applications list, the DEQ data center permit table and a Richmond BizSense article on Skyward Holdings land near Moseley. They show a data center application and the Project Skye land, but no generator count or draft permit text. A monitor record keeps it for a later check.",
+    "checked": "2026-12-01"
+   },
+   "stack-infrastructure-dat-stack-infrastru": {
+    "decision": "add",
+    "record_id": "us-va:new:si-nva06a-leesburg-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74269-2 of February 11, 2026: 42 sets of 3,000 ekW, one of 1,200 ekW limited and one of 938 ekW limited, 128.1 MW at Compass Creek Parkway, Leesburg.",
+    "checked": "2026-12-01"
+   },
+   "takanock-tallmadge-llc-takanock-tallmadg": {
+    "decision": "add",
+    "record_id": "us-va:new:takanock-strasburg-data-center-power-station",
+    "plant_id": "",
+    "note": "Application 81958-1 received 2026-09-11 for a Strasburg data center with public interest. A company interview says natural gas backup generators are planned. No draft permit yet, so capacity is blank.",
+    "checked": "2026-12-01"
+   },
+   "twin-creeks-campus-twin-creeks-campus": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Opened the Permit Transparency listing and DEQ active applications for application 74351-1 (received 2026-06-29, Leesburg, Northern region), searched the DEQ data center permit table and the web for Twin Creeks campus Leesburg generators. No draft permit text, operator or generator count was found. A monitor record keeps it for a later check.",
+    "checked": "2026-12-01"
+   },
+   "va1-data-center-va1-data-center": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permit 73954-1 of November 11, 2011 for RagingWire Enterprise Solutions at 44664 Guilford Drive, Ashburn lists 19 Cummins 2000DQKAB sets of 2,000 kW each, 38 MW, below the 50 MW threshold. The harvest count of 2 sets was wrong. Summed 38.0 MW.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-center-va3-vantage-data-cen": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083423",
+    "note": "Permit 74284-2 at 19590 Belmont Ridge Road, Ashburn matches GEM plant L100001083423 (Vantage Ashburn III, 77 engines). A question record compares the capacity.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-center-va3-ashburn": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083423",
+    "note": "Same plant as permit 74284. 77 engines in GEM match the 17 plus 60 sets in the January 2026 permit.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-centers-llc-sterling": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083421",
+    "note": "GEM plant L100001083421 (Vantage Ashburn I) holds 333.8 MW, which matches permit 74162-5 of 333.75 MW at 45194 Vantage Data Plaza, Sterling.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-centers-va1-vantage-data-ce": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083421",
+    "note": "Permit 74162-5 of April 20, 2022, 123 sets and 333.75 MW at 45194 Vantage Data Plaza, matches GEM plant L100001083421 (other name VA11 to VA15). Nothing to add.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-centers-va1-vantage-data-ce-2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083424",
+    "note": "Permit 74287-1 of October 15, 2024 at 22321 Pacific Blvd, Sterling lists 2 new 2,750 ekW sets and belongs to Vantage VA16, GEM plant L100001083424 (22 engines, 61.6 MW). Not a separate plant.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-centers-va1-sterling": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083424",
+    "note": "GEM plant L100001083424 holds 22 engines and 61.6 MW at Sterling. Permit 74287-1 adds 2 sets of 2,750 ekW, 5.5 MW. No other permit was in the harvest.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-centers-va2-vantage-data-ce": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083422",
+    "note": "Permit 74242-2 of September 15, 2023 at 22318 Glenn Drive, Sterling is Vantage VA2, GEM plant L100001083422 (51 engines, 142.8 MW). The permit table shows only 2 sets of 2,750 ekW, the changed ones.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-centers-va2-sterling": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083422",
+    "note": "GEM plant L100001083422 holds 51 engines and 142.8 MW. No permit total beyond the 2-set table was in the harvest.",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-centers-va4-vantage-data-ce": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083425",
+    "note": "Permit 74338-1 of May 12, 2026 at 255 Centreport Parkway, Fredericksburg lists 2 sets of 2,750 ekW and belongs to Vantage VA4, GEM plant L100001083425 (48 engines, 134.4 MW).",
+    "checked": "2026-12-01"
+   },
+   "vantage-data-centers-va4-fredericksburg": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083425",
+    "note": "GEM plant L100001083425 holds 48 engines and 134.4 MW at Fredericksburg. Permit 74338-1 adds 2 sets, 5.5 MW.",
+    "checked": "2026-12-01"
+   },
+   "vienna-cloud-vienna-cloud": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permit 71804-4 of November 9, 2016 for Meridian Science 7990 LLC at 7990 Science Applications Court, Vienna lists 5 Cummins 900 ekW and 3 Cummins 1,365 ekW sets, 8.6 MW. The other permit, 71804-3, names no generators. Summed 8.6 MW.",
+    "checked": "2026-12-01"
+   },
+   "wheeler-data-center-wheeler-data-center": {
+    "decision": "add",
+    "record_id": "us-va:new:wheeler-survey-sterling-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74152-5 of January 30, 2024: 106 sets, 266 MW, at 24400 Howling Rooster Lane, Sterling. Permit address is Google headquarters.",
+    "checked": "2026-12-01"
+   },
+   "word-of-grace-data-cente-word-of-grace-d": {
+    "decision": "add",
+    "record_id": "us-va:new:13832-redskin-acquisition-herndon-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74336-1 of May 22, 2026: 60 sets of 3,100 ekW and 2 of 1,500 ekW, 189 MW, at Towerview Road, Herndon.",
+    "checked": "2026-12-01"
+   },
+   "yondr-data-center-yondr-data-center": {
+    "decision": "add",
+    "record_id": "us-va:new:yondr-jk-2-aldie-data-center-power-station",
+    "plant_id": "",
+    "note": "Permit 74265-3 of August 13, 2026: 121 sets of 2,250 ekW, 272.25 MW, at 42455 Allegro Lane, Aldie.",
+    "checked": "2026-12-01"
+   }
+  },
+  "irp_plans": {}
+ },
+ "source_log": []
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Wyoming",
+      "postal": "wy",
+      "kind": "state",
+      "slug": "wyoming",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-02T10:42:47-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 1
+    }
+  },
+  "records": [
+    {
+      "unit_name": "02A",
+      "plant_id": "L100000401690",
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Capacity Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Fuel Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "note": "EIA-860M October 2026, sheet Operating, plant 57703, generator 02A, 40.0 MW, prime mover GT, operating October 2014.",
+      "milestones": [
+        {
+          "status": "operating",
+          "year": 2014,
+          "period": "October",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ],
+          "note": "EIA operating month October 2014"
+        }
+      ],
+      "fields": {
+        "Status": "operating",
+        "Capacity (MW)": "40",
+        "Fuel": "fossil gas: natural gas",
+        "Turbine/Engine Technology": "gas turbine",
+        "Start year": "2014"
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026 generator file, sheet Operating, plant 57703, generator 02A, 40.0 MW, prime mover GT, operating October 2014."
+        }
+      ],
+      "researcher_notes": "The EIA-860M October 2026 generator file, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, row for plant 57703 Cheyenne Prairie Generating Station, generator 02A, lists a 40.0 MW natural gas combustion turbine, operating since October 2014. GEM has no unit with this code. The plant's owners carry over to the new unit.",
+      "gem_plant_id": "L100000401690",
+      "plant_name": "Cheyenne Prairie generating station",
+      "country": "United States",
+      "record_id": "L100000401690:new:02a"
+    }
+  ]
+}

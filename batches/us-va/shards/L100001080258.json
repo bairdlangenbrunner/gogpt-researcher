@@ -1,0 +1,195 @@
+{
+ "meta": {
+  "plant_id": "L100001080258",
+  "plant_name": "Remington Data Center power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001090122",
+   "unit_name": "1 (backup)",
+   "findings": {
+    "Fuel": {
+     "value": "fossil liquids: diesel",
+     "refs": [
+      "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
+     ],
+     "verifications": [
+      {
+       "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "This replaces the Fuel Data Source link, which no longer opens. The old page at https://www.pointonecorp.com/remington-data-center returns a not found error and no saved copy shows the value. The value stays the same.\n\nWhere to find it:\n- Open the air permit application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af. The section 'BACK-UP GENERATORS DESCRIPTION' on the fourth intro page says each of the six data center buildings has Caterpillar 3516E diesel-fired generators, 178 in all. The equipment table lists each one as 'CAT 3516E Tier 2' with fuel 'Diesel' and 3,000 kW."
+    }
+   },
+   "not_found": [
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Start year",
+    "Latest Activity"
+   ],
+   "notes": "The unit's engine counts could not be given as one number until the capacity question is settled."
+  }
+ ],
+ "plant_findings": {
+  "Captive industry use": {
+   "value": "power",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
+   ],
+   "verifications": [
+    {
+     "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "milestones": [],
+   "note": "The application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af says on the first intro page that the park plans 304 MW of critical IT load and that on-site gas turbine generation serves the buildings. The power serves the data center buildings and is not sold, which fits captive power. The page does not use the word captive."
+  },
+  "Captive industry type": {
+   "value": "data center",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
+   ],
+   "verifications": [
+    {
+     "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "milestones": [],
+   "note": "The application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af is for a facility named Remington Technology Park. The first intro page says it plans 304 MW of critical IT load in six data center buildings."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001090122",
+   "concern_type": "capacity",
+   "question": "Should the capacity of this plant be changed from 503.1 MW to about 547.3 MW?",
+   "finding": "The December 2025 application lists 178 Caterpillar 3516E generators of 3,000 kW, two black start generators of 1,825 kW and twelve house generators of 800 kW. That sums to about 547.3 MW. GEM shows 503.1 MW.",
+   "recommendation": "Replace 503.1 MW with 534 MW, the sum of the 178 main generators, and leave out the house and black start sets. Add them only if the manual counts station sets in a backup fleet.",
+   "note": "Open the application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af. The generator table in section 'BACK-UP GENERATORS DESCRIPTION' gives 24, 42, 28, 28, 28 and 28 sets in buildings 1 to 6, which is 178. The paragraph after it gives the twelve 800 kW house sets. The equipment list on the later pages gives the 1,825 kW black start sets and the 3,000 kW rating. The application also describes about nine gas turbines running as the main power. Those are not counted here and need a person to read the turbine pages.",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "547.3"
+   }
+  },
+  {
+   "gem_unit_id": "G100001090122",
+   "concern_type": "status",
+   "question": "Is construction under way here, or should the status be pre-construction?",
+   "finding": "Oil and Gas Watch shows the plant as proposed. The permit 74172-3 is older and the new application 74172-5 is still under review. No report says generator work has started.",
+   "recommendation": "Change the status to pre-construction, dated by the December 23, 2025 application, unless the reviewer finds a report of work on the generators.",
+   "note": "Open https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af for the application date. Open https://www.pecva.org/region/fauquier/gas-plant-proposed-by-remington-tech-park-data-center-developers-to-be-reviewed-by-planning-commission-feb-19/ for the February 2026 planning commission review of the gas plant. Open https://oilandgaswatch.org/facility/6692aae1-e6fa-4337-aad5-1141b91b0f68 for the proposed label. The PointOne release at https://www.pointonecorp.com/news/pointone-receives-approval-for-remington-technology-park-fuel-cell-equipment-yard says approval was for the fuel cell equipment yard, which is a different part of the site.",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af",
+    "https://www.pecva.org/region/fauquier/gas-plant-proposed-by-remington-tech-park-data-center-developers-to-be-reviewed-by-planning-commission-feb-19/",
+    "https://www.pointonecorp.com/news/pointone-receives-approval-for-remington-technology-park-fuel-cell-equipment-yard"
+   ],
+   "proposed_value": {
+    "Status": "pre-construction"
+   }
+  },
+  {
+   "gem_unit_id": "G100001090122",
+   "concern_type": "location",
+   "question": "Is GEM's point of 38.53928, -77.78350 correct for this site?",
+   "finding": "The point sits about 3.5 km from the location marked in the saved satellite checks. No document gave an address or parcel that settles which is right.",
+   "recommendation": "Ask the reviewer to look at the two satellite images and the county rezoning agendas for the parcel, then set the point and the accuracy.",
+   "note": "Satellite images are saved in the work folder under work/sweep_va/maps as L100001080258_1.png and L100001080258_2.png. The Fauquier County agendas in the brief name the rezoning REZN-25-025515 for Remington Technology Park but do not give coordinates.",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001090122",
+   "concern_type": "validation",
+   "question": "What is the state of the older permit 74172-3 and the newer application 74172-5?",
+   "finding": "The Department of Environmental Quality brief shows permit 74172-3 lists 24 gas engines of 2,485 kW each, and application 74172-5 was received in July 2026. The December 2025 application describes a different plan with gas turbines and diesel sets.",
+   "recommendation": "Have the reviewer pull the newest application and decide which plan GEM follows, then update the unit list.",
+   "note": "Open https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af for the December 2025 plan. The July 2026 application was not downloaded in this pass.",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/74172_Application_(2025-12-23)_67dee6af",
+   "used_for": [
+    "Fuel",
+    "Captive industry use",
+    "Captive industry type",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Air permit application 74172-5 dated December 23, 2025."
+  },
+  {
+   "url": "https://www.pointonecorp.com/news/pointone-receives-approval-for-remington-technology-park-fuel-cell-equipment-yard",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "PointOne news release. Covers the fuel cell equipment yard approval, which is out of scope."
+  },
+  {
+   "url": "https://www.pecva.org/region/fauquier/gas-plant-proposed-by-remington-tech-park-data-center-developers-to-be-reviewed-by-planning-commission-feb-19/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Piedmont Environmental Council page on the gas plant proposal, with the planning commission date of February 19, 2026."
+  },
+  {
+   "url": "https://www.pointonecorp.com/remington-data-center",
+   "used_for": [
+    "Fuel",
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "The live page returns a 404 error. The saved copy of February 11, 2026 was read in full and is listed below."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/6692aae1-e6fa-4337-aad5-1141b91b0f68",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "An Oil and Gas Watch facility page listed in the brief. It shows the plant as proposed. It is a lead site only and the status rests on the DEQ permit, so it is not cited."
+  },
+  {
+   "url": "https://web.archive.org/web/20260211230057/https://www.pointonecorp.com/remington-data-center",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "A saved copy of the PointOne Remington campus page from February 11, 2026. The figures row reads '136 MW Powered by Natural Gas', and a heading reads 'Natural Gas Prime Power Solution'. The 136 MW is data center load, not generator nameplate, so it is not used for capacity."
+  }
+ ]
+}

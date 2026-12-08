@@ -1,0 +1,563 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!-- Author - Thiruloga Chandar Bodapati Ramamurthy (aka) Chad Ramamurthy - 2/24/2010 -->
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head><meta http-equiv="X-UA-Compatible" content="IE=7" /><link href="Styles/DMSCss.css" rel="stylesheet" type="text/css" />
+    
+    <title>
+	WY Public Service Commission Docket Management System
+</title>
+    
+    
+</head>
+<body onload="LoadTab()">
+    <form name="aspnetForm" method="post" action="./SearchDocket.aspx" onsubmit="javascript:return WebForm_OnSubmit();" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'ctl00_ContentPlaceHolder_uctSearchCompliants_btnSearch')" id="aspnetForm">
+<div>
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="VS123" />
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="9870F842" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+</div>
+    <input type="hidden" name="ctl00$SaveTab" id="ctl00_SaveTab" />
+    <input type="hidden" name="ctl00$SaveTab1" id="ctl00_SaveTab1" />
+    <div>
+        
+<table cellpadding="0" cellspacing="0"  width="100%" >
+    <tr>
+        <td style="width:30%" align="left">
+            <img src="images/WPSClogo.jpg"/>
+        </td>
+        <td style="width:40%">
+            
+            <img src="images/dockets.jpg"/>
+            
+        </td>
+        
+        <td class="Caption" valign="top" align="left"> 
+            <table class="LineBorder" width="100%" height="110px">
+                <tr>
+                    <td valign="top">
+                        <font size="4px">Welcome</font>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Public Login
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr class="HeaderRow">
+        <td colspan="3" width="100%">            
+            
+<table class="Menu" width="100%">
+    <tr>
+        <td>
+            <a href="#ctl00_header_mainMenu_menuNavigation_SkipLink"><img alt="Skip Navigation Links" src="/WebResource.axd?d=CUiKieoCv21ep1G5YkgHONmTG6V55ydxKWccqujq6VxI-0_J-Z8rn4pqqWib9oUL5f9awXv2S2aPuxQPm1bk9UA1TB_ay_1cDB44jN8Nrfk1&amp;t=639190628600000000" width="0" height="0" style="border-width:0px;" /></a><table id="ctl00_header_mainMenu_menuNavigation" class="ctl00_header_mainMenu_menuNavigation_2" cellpadding="0" cellspacing="0" border="0">
+	<tr>
+		<td onmouseover="Menu_HoverStatic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_header_mainMenu_menuNavigationn0"><table class="ctl00_header_mainMenu_menuNavigation_4" cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td style="white-space:nowrap;"><a class="ctl00_header_mainMenu_menuNavigation_1 ctl00_header_mainMenu_menuNavigation_3" href="javascript:__doPostBack(&#39;ctl00$header$mainMenu$menuNavigation&#39;,&#39;Dockets&#39;)">Dockets</a></td><td style="width:0;"><img src="/WebResource.axd?d=G4UAylgb3hktUEB9JNfc681QfMInS3UAf46nd2u1YzHy7P_HMMjZlX3VPSh7Fm5dzb2jJFevWYirylawoWiXAqt8s6HIVGEP-KaQpyxed9M1&amp;t=639190628600000000" alt="Expand Dockets" style="border-style:none;vertical-align:middle;" /></td>
+			</tr>
+		</table></td><td onmouseover="Menu_HoverStatic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_header_mainMenu_menuNavigationn1"><table class="ctl00_header_mainMenu_menuNavigation_4" cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td style="white-space:nowrap;"><a class="ctl00_header_mainMenu_menuNavigation_1 ctl00_header_mainMenu_menuNavigation_3" href="javascript:__doPostBack(&#39;ctl00$header$mainMenu$menuNavigation&#39;,&#39;Complaint&#39;)">Complaint</a></td><td style="width:0;"><img src="/WebResource.axd?d=G4UAylgb3hktUEB9JNfc681QfMInS3UAf46nd2u1YzHy7P_HMMjZlX3VPSh7Fm5dzb2jJFevWYirylawoWiXAqt8s6HIVGEP-KaQpyxed9M1&amp;t=639190628600000000" alt="Expand Complaint" style="border-style:none;vertical-align:middle;" /></td>
+			</tr>
+		</table></td><td onmouseover="Menu_HoverStatic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_header_mainMenu_menuNavigationn2"><table class="ctl00_header_mainMenu_menuNavigation_4" cellpadding="0" cellspacing="0" border="0" width="100%">
+			<tr>
+				<td style="white-space:nowrap;"><a class="ctl00_header_mainMenu_menuNavigation_1 ctl00_header_mainMenu_menuNavigation_3" href="javascript:__doPostBack(&#39;ctl00$header$mainMenu$menuNavigation&#39;,&#39;Companies&#39;)">Companies</a></td><td style="width:0;"><img src="/WebResource.axd?d=G4UAylgb3hktUEB9JNfc681QfMInS3UAf46nd2u1YzHy7P_HMMjZlX3VPSh7Fm5dzb2jJFevWYirylawoWiXAqt8s6HIVGEP-KaQpyxed9M1&amp;t=639190628600000000" alt="Expand Companies" style="border-style:none;vertical-align:middle;" /></td>
+			</tr>
+		</table></td>
+	</tr>
+</table><div id="ctl00_header_mainMenu_menuNavigationn0Items" class="ctl00_header_mainMenu_menuNavigation_0 ctl00_header_mainMenu_menuNavigation_7">
+	<table border="0" cellpadding="0" cellspacing="0">
+		<tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_header_mainMenu_menuNavigationn3">
+			<td><table class="ctl00_header_mainMenu_menuNavigation_6" cellpadding="0" cellspacing="0" border="0" width="100%">
+				<tr>
+					<td style="white-space:nowrap;width:100%;"><a class="ctl00_header_mainMenu_menuNavigation_1 ctl00_header_mainMenu_menuNavigation_5" href="SearchDocket.aspx?id=mnu">Search</a></td>
+				</tr>
+			</table></td>
+		</tr>
+	</table><div class="ctl00_header_mainMenu_menuNavigation_6 ctl00_header_mainMenu_menuNavigation_0" id="ctl00_header_mainMenu_menuNavigationn0ItemsUp" onmouseover="PopOut_Up(this)" onmouseout="PopOut_Stop(this)" style="text-align:center;">
+		<img src="/WebResource.axd?d=WCJjxsIOyogK3RpWurkyTi0TDCrUeHFEnJcu4l4qc2es1truD90aNfxtwSiCJvLwKjm6nxqFIo3ss8JU4c1R5iiBupJShEozZ4M7AgNl6Os1&amp;t=639190628600000000" alt="Scroll up" />
+	</div><div class="ctl00_header_mainMenu_menuNavigation_6 ctl00_header_mainMenu_menuNavigation_0" id="ctl00_header_mainMenu_menuNavigationn0ItemsDn" onmouseover="PopOut_Down(this)" onmouseout="PopOut_Stop(this)" style="text-align:center;">
+		<img src="/WebResource.axd?d=VChH7WxWdAnTWlJ5gJ5SaiSBUaEq6yTazr0BONIHqa9vkhPd81OGaPG27BJS2iS6zPTVqrbgGunXKEOvbw-UzKWDaRh4DbqJ41w6LXoLHCk1&amp;t=639190628600000000" alt="Scroll down" />
+	</div>
+</div><div id="ctl00_header_mainMenu_menuNavigationn1Items" class="ctl00_header_mainMenu_menuNavigation_0 ctl00_header_mainMenu_menuNavigation_7">
+	<table border="0" cellpadding="0" cellspacing="0">
+		<tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_header_mainMenu_menuNavigationn4">
+			<td><table class="ctl00_header_mainMenu_menuNavigation_6" cellpadding="0" cellspacing="0" border="0" width="100%">
+				<tr>
+					<td style="white-space:nowrap;width:100%;"><a class="ctl00_header_mainMenu_menuNavigation_1 ctl00_header_mainMenu_menuNavigation_5" href="PublicCompliant.aspx">New</a></td>
+				</tr>
+			</table></td>
+		</tr>
+	</table><div class="ctl00_header_mainMenu_menuNavigation_6 ctl00_header_mainMenu_menuNavigation_0" id="ctl00_header_mainMenu_menuNavigationn1ItemsUp" onmouseover="PopOut_Up(this)" onmouseout="PopOut_Stop(this)" style="text-align:center;">
+		<img src="/WebResource.axd?d=WCJjxsIOyogK3RpWurkyTi0TDCrUeHFEnJcu4l4qc2es1truD90aNfxtwSiCJvLwKjm6nxqFIo3ss8JU4c1R5iiBupJShEozZ4M7AgNl6Os1&amp;t=639190628600000000" alt="Scroll up" />
+	</div><div class="ctl00_header_mainMenu_menuNavigation_6 ctl00_header_mainMenu_menuNavigation_0" id="ctl00_header_mainMenu_menuNavigationn1ItemsDn" onmouseover="PopOut_Down(this)" onmouseout="PopOut_Stop(this)" style="text-align:center;">
+		<img src="/WebResource.axd?d=VChH7WxWdAnTWlJ5gJ5SaiSBUaEq6yTazr0BONIHqa9vkhPd81OGaPG27BJS2iS6zPTVqrbgGunXKEOvbw-UzKWDaRh4DbqJ41w6LXoLHCk1&amp;t=639190628600000000" alt="Scroll down" />
+	</div>
+</div><div id="ctl00_header_mainMenu_menuNavigationn2Items" class="ctl00_header_mainMenu_menuNavigation_0 ctl00_header_mainMenu_menuNavigation_7">
+	<table border="0" cellpadding="0" cellspacing="0">
+		<tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_header_mainMenu_menuNavigationn5">
+			<td><table class="ctl00_header_mainMenu_menuNavigation_6" cellpadding="0" cellspacing="0" border="0" width="100%">
+				<tr>
+					<td style="white-space:nowrap;width:100%;"><a class="ctl00_header_mainMenu_menuNavigation_1 ctl00_header_mainMenu_menuNavigation_5" href="SearchCompany.aspx">Search</a></td>
+				</tr>
+			</table></td>
+		</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_header_mainMenu_menuNavigationn6">
+			<td><table class="ctl00_header_mainMenu_menuNavigation_6" cellpadding="0" cellspacing="0" border="0" width="100%">
+				<tr>
+					<td style="white-space:nowrap;width:100%;"><a class="ctl00_header_mainMenu_menuNavigation_1 ctl00_header_mainMenu_menuNavigation_5" href="CompanyNotification.aspx">Email Notification</a></td>
+				</tr>
+			</table></td>
+		</tr><tr onmouseover="Menu_HoverDynamic(this)" onmouseout="Menu_Unhover(this)" onkeyup="Menu_Key(event)" id="ctl00_header_mainMenu_menuNavigationn7">
+			<td><table class="ctl00_header_mainMenu_menuNavigation_6" cellpadding="0" cellspacing="0" border="0" width="100%">
+				<tr>
+					<td style="white-space:nowrap;width:100%;"><a class="ctl00_header_mainMenu_menuNavigation_1 ctl00_header_mainMenu_menuNavigation_5" href="AdministerCompanySrchAddr.aspx">Search Company Address</a></td>
+				</tr>
+			</table></td>
+		</tr>
+	</table><div class="ctl00_header_mainMenu_menuNavigation_6 ctl00_header_mainMenu_menuNavigation_0" id="ctl00_header_mainMenu_menuNavigationn2ItemsUp" onmouseover="PopOut_Up(this)" onmouseout="PopOut_Stop(this)" style="text-align:center;">
+		<img src="/WebResource.axd?d=WCJjxsIOyogK3RpWurkyTi0TDCrUeHFEnJcu4l4qc2es1truD90aNfxtwSiCJvLwKjm6nxqFIo3ss8JU4c1R5iiBupJShEozZ4M7AgNl6Os1&amp;t=639190628600000000" alt="Scroll up" />
+	</div><div class="ctl00_header_mainMenu_menuNavigation_6 ctl00_header_mainMenu_menuNavigation_0" id="ctl00_header_mainMenu_menuNavigationn2ItemsDn" onmouseover="PopOut_Down(this)" onmouseout="PopOut_Stop(this)" style="text-align:center;">
+		<img src="/WebResource.axd?d=VChH7WxWdAnTWlJ5gJ5SaiSBUaEq6yTazr0BONIHqa9vkhPd81OGaPG27BJS2iS6zPTVqrbgGunXKEOvbw-UzKWDaRh4DbqJ41w6LXoLHCk1&amp;t=639190628600000000" alt="Scroll down" />
+	</div>
+</div><a id="ctl00_header_mainMenu_menuNavigation_SkipLink"></a>
+        </td>
+        <td valign="middle" align="right">                                               
+                <a href="SearchDocket.aspx"><img border="0" src="Images/home.gif" /></a>&nbsp;&nbsp;&nbsp;&nbsp;                
+                <a href="Logout.aspx"><img border="0" src="Images/logout.gif" /></a>
+        </td>
+    </tr>
+</table>            
+        </td>
+    </tr>
+</table>
+        
+    <table  cellpadding="0" cellspacing="0" width="100%">
+        <tr id="ctl00_ContentPlaceHolder_trOptions" align="center">
+	<td id="ctl00_ContentPlaceHolder_tdDockets" class="Caption" style="font-size:larger">
+                Search Dockets           
+                <input id="ctl00_ContentPlaceHolder_rdbSearchDockets" type="radio" name="ctl00$ContentPlaceHolder$G" value="rdbSearchDockets" checked="checked" />
+            </td>
+	<td id="ctl00_ContentPlaceHolder_tdCompany" class="Caption" style="font-size:larger">
+                Search Companies/Search Annual Reports           
+                <input id="ctl00_ContentPlaceHolder_rdbSearchCompany" type="radio" name="ctl00$ContentPlaceHolder$G" value="rdbSearchCompany" onclick="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder$rdbSearchCompany\&#39;,\&#39;\&#39;)&#39;, 0)" />
+            </td>
+	<td id="ctl00_ContentPlaceHolder_tdOrders" class="Caption" style="font-size:larger">
+                Search Orders           
+                <input id="ctl00_ContentPlaceHolder_rdbByOrders" type="radio" name="ctl00$ContentPlaceHolder$G" value="rdbByOrders" onclick="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder$rdbByOrders\&#39;,\&#39;\&#39;)&#39;, 0)" />
+            </td>
+	<td id="ctl00_ContentPlaceHolder_tdCompliants" class="Caption" style="font-size: larger">
+            
+                
+               
+                <input type="button" name="ctl00$ContentPlaceHolder$btnNewCompliant" value="New Complaint" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$btnNewCompliant&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))" id="ctl00_ContentPlaceHolder_btnNewCompliant" class="ColorButton" />
+            </td>
+</tr>
+
+        <tr>
+            <td colspan="6">                
+                
+<table class="LineBorderBackground" cellpadding="2" cellspacing="2" width="100%">
+    <tr class="HeaderRow">
+        <td colspan="6"> Search Dockets</td>
+    </tr>
+    <tr>
+        <td class="Caption">Record No</td>
+        <td><input name="ctl00$ContentPlaceHolder$uctSearchDockets$txtRecordNo" type="text" id="ctl00_ContentPlaceHolder_uctSearchDockets_txtRecordNo" class="BoxStyle" style="width:200px;" /></td>
+        <td class="Caption">Utility Type</td>
+        <td><select name="ctl00$ContentPlaceHolder$uctSearchDockets$ddlDocketType" id="ctl00_ContentPlaceHolder_uctSearchDockets_ddlDocketType" class="DropDown" style="width:200px;">
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+</select>
+        </td>
+        <td class="Caption">Case Type</td>
+        <td><select name="ctl00$ContentPlaceHolder$uctSearchDockets$ddlCaseType" id="ctl00_ContentPlaceHolder_uctSearchDockets_ddlCaseType" class="DropDown" style="width:200px;">
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+</select>
+        </td>
+    </tr>
+     <tr>
+        <td class="Caption">Docket Status</td>
+        <td><select name="ctl00$ContentPlaceHolder$uctSearchDockets$ddlDocketStatus" id="ctl00_ContentPlaceHolder_uctSearchDockets_ddlDocketStatus" class="DropDown" style="width:200px;">
+	
+	
+	
+	
+
+</select>
+        </td>
+        <td class="Caption">From Date</td>
+        <td>
+            <input name="ctl00$ContentPlaceHolder$uctSearchDockets$txtFromDate" type="text" id="ctl00_ContentPlaceHolder_uctSearchDockets_txtFromDate" class="BoxStyle" onKeyUp="javascript:DateFormat(this,this.value,event,false,&#39;1&#39;)" onBlur="javascript:DateFormat(this,this.value,event,true,&#39;1&#39;)" style="width:150px;" />
+            <a href="javascript:;" onclick="calendarPicker('ctl00_ContentPlaceHolder_uctSearchDockets_txtFromDate');" title="Pick Date from Calendar">
+			<img src="images/SmallCalendar.gif" border="0"></a>
+        </td>
+        <td class="Caption">To Date</td>
+        <td>
+            <input name="ctl00$ContentPlaceHolder$uctSearchDockets$txtToDate" type="text" id="ctl00_ContentPlaceHolder_uctSearchDockets_txtToDate" class="BoxStyle" onKeyUp="javascript:DateFormat(this,this.value,event,false,&#39;1&#39;)" onBlur="javascript:DateFormat(this,this.value,event,true,&#39;1&#39;)" style="width:150px;" />
+            <a href="javascript:;" onclick="calendarPicker('ctl00_ContentPlaceHolder_uctSearchDockets_txtToDate');" title="Pick Date from Calendar">
+			<img src="images/SmallCalendar.gif" border="0"></a>
+        </td>
+    </tr>
+    <tr>
+        <td class="Caption">Company Id</td>
+        <td>
+            <input name="ctl00$ContentPlaceHolder$uctSearchDockets$txtCompanyId" type="text" id="ctl00_ContentPlaceHolder_uctSearchDockets_txtCompanyId" class="BoxStyle" style="width:100px;" />
+        </td>
+        <td class="Caption">Company Name</td>
+        <td><input name="ctl00$ContentPlaceHolder$uctSearchDockets$txtCompanyName" type="text" value="Cheyenne Light" id="ctl00_ContentPlaceHolder_uctSearchDockets_txtCompanyName" class="BoxStyle" colspan="2" style="width:200px;" /></td>
+        <td></td>
+    </tr>
+    <tr id="ctl00_ContentPlaceHolder_uctSearchDockets_trStaff">
+	<td class="Caption">Staff</td>
+	<td><select name="ctl00$ContentPlaceHolder$uctSearchDockets$ddlStaff" id="ctl00_ContentPlaceHolder_uctSearchDockets_ddlStaff" class="DropDown" style="width:200px;">
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+	</select>
+        </td>
+	<td class="Caption">Staff Name</td>
+	<td><input name="ctl00$ContentPlaceHolder$uctSearchDockets$txtStaffName" type="text" id="ctl00_ContentPlaceHolder_uctSearchDockets_txtStaffName" class="BoxStyle" colspan="2" style="width:200px;" /></td>
+	<td class="Caption">Position Type</td>
+	<td><select name="ctl00$ContentPlaceHolder$uctSearchDockets$ddlPositionType" id="ctl00_ContentPlaceHolder_uctSearchDockets_ddlPositionType" class="DropDown" style="width:200px;">
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+	</select>
+        </td>
+</tr>
+
+    <tr>
+        <td colspan="6" align="right">
+            <input type="submit" name="ctl00$ContentPlaceHolder$uctSearchDockets$btnSearch" value="Search" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$btnSearch&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" id="ctl00_ContentPlaceHolder_uctSearchDockets_btnSearch" class="ColorButton" />
+            &nbsp;&nbsp;
+            <input type="submit" name="ctl00$ContentPlaceHolder$uctSearchDockets$btnClear" value="Clear" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$btnClear&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" id="ctl00_ContentPlaceHolder_uctSearchDockets_btnClear" class="ColorButton" />
+            &nbsp;&nbsp;
+            
+        </td>
+    </tr>
+    <tr>
+        <td colspan="6" align="left">
+            <span id="ctl00_ContentPlaceHolder_uctSearchDockets_vld3" style="color:Red;display:none;"></span>
+            <span id="ctl00_ContentPlaceHolder_uctSearchDockets_vld4" style="color:Red;display:none;"></span>
+            <span id="ctl00_ContentPlaceHolder_uctSearchDockets_vld1" style="color:Red;display:none;"></span>
+            <span id="ctl00_ContentPlaceHolder_uctSearchDockets_vld2" style="color:Red;display:none;"></span>
+            <div id="ctl00_ContentPlaceHolder_uctSearchDockets_Summary" style="color:Red;display:none;">
+
+</div>
+        </td>
+    </tr>
+</table> <br />
+
+<table cellpadding="0" cellspacing="0" width="100%" class="LineBorder">
+    <tr class="HeaderRow">
+        <td>Dockets <br /></td><td>&nbsp;</td><td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td valign="top"  colspan="3">
+          <div>
+	<table cellspacing="0" rules="cols" border="1" id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets" style="width:100%;border-collapse:collapse;">
+		<tr class="HeaderRow">
+			<th align="left" scope="col" style="color:White;"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets&#39;,&#39;Sort$DcktId&#39;)" style="color:White;">Record Number</a></th><th align="left" scope="col">Docket Type</th><th align="left" scope="col">Case Type</th><th align="left" scope="col" style="color:White;"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets&#39;,&#39;Sort$CmpnyId&#39;)" style="color:White;">Company Id</a></th><th align="left" scope="col" style="color:White;"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets&#39;,&#39;Sort$CmpnyNm&#39;)" style="color:White;">Company Name</a></th>
+		</tr><tr class="OddRow">
+			<td style="width:120px;">
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl02_lnkDcktId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl02$lnkDcktId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">18279</a>
+                        </td><td style="width:200px;">Electric</td><td style="width:200px;">Non-Traditional and Other Rate Making Mechanism</td><td>20003</td><td>
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl02_lnkCmpnyId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl02$lnkCmpnyId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Cheyenne Light, Fuel and Power Co.</a>
+                        </td>
+		</tr><tr class="EvenRow">
+			<td style="width:120px;">
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl03_lnkDcktId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl03$lnkDcktId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">18275</a>
+                        </td><td style="width:200px;">Electric</td><td style="width:200px;">Certificate of Public Convenience &amp; Necessity</td><td>20003</td><td>
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl03_lnkCmpnyId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl03$lnkCmpnyId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Cheyenne Light, Fuel and Power Co.</a>
+                        </td>
+		</tr><tr class="OddRow">
+			<td style="width:120px;">
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl04_lnkDcktId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl04$lnkDcktId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">18237</a>
+                        </td><td style="width:200px;">Electric</td><td style="width:200px;">Tariff only</td><td>20003</td><td>
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl04_lnkCmpnyId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl04$lnkCmpnyId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Cheyenne Light, Fuel and Power Co.</a>
+                        </td>
+		</tr><tr class="EvenRow">
+			<td style="width:120px;">
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl05_lnkDcktId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl05$lnkDcktId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">18235</a>
+                        </td><td style="width:200px;">Electric</td><td style="width:200px;">Certificate of Public Convenience &amp; Necessity</td><td>20003</td><td>
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl05_lnkCmpnyId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl05$lnkCmpnyId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Cheyenne Light, Fuel and Power Co.</a>
+                        </td>
+		</tr><tr class="OddRow">
+			<td style="width:120px;">
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl06_lnkDcktId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl06$lnkDcktId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">18184</a>
+                        </td><td style="width:200px;">Electric</td><td style="width:200px;">Authority</td><td>20003</td><td>
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl06_lnkCmpnyId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl06$lnkCmpnyId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Cheyenne Light, Fuel and Power Co.</a>
+                        </td>
+		</tr><tr class="EvenRow">
+			<td style="width:120px;">
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl07_lnkDcktId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl07$lnkDcktId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">18177</a>
+                        </td><td style="width:200px;">Electric</td><td style="width:200px;">Authority</td><td>20003</td><td>
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl07_lnkCmpnyId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl07$lnkCmpnyId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Cheyenne Light, Fuel and Power Co.</a>
+                        </td>
+		</tr><tr class="OddRow">
+			<td style="width:120px;">
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl08_lnkDcktId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl08$lnkDcktId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">18175</a>
+                        </td><td style="width:200px;">Electric</td><td style="width:200px;">Authority</td><td>20003</td><td>
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl08_lnkCmpnyId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl08$lnkCmpnyId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Cheyenne Light, Fuel and Power Co.</a>
+                        </td>
+		</tr><tr class="EvenRow">
+			<td style="width:120px;">
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl09_lnkDcktId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl09$lnkDcktId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">18163</a>
+                        </td><td style="width:200px;">Electric</td><td style="width:200px;">Tariff only</td><td>20003</td><td>
+                            <a id="ctl00_ContentPlaceHolder_uctSearchDockets_dgDockets_ctl09_lnkCmpnyId" class="LookupDescriptionColumn" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder$uctSearchDockets$dgDockets$ctl09$lnkCmpnyId&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Cheyenne Light, Fuel and Power Co.</a>
+                        </td>
+		</tr></table>
+</div>
+           
+        </td>
+    </tr>
+</table>
+
+
+
+
+
+
+
+
+    
+                    
+                
+                
+                
+                
+                
+            </td>
+        </tr>        
+    </table>    
+    
+    
+    
+    
+    
+
+    </div>
+    
+
+
+
+
+
+
+</form>
+</body>
+</html>
+
+
+
+
+
+

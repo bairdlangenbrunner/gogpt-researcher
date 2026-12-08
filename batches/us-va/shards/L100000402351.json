@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "plant_id": "L100000402351",
+  "plant_name": "Brunswick County power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:33:08-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402062",
+   "unit_name": "BC01",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/26293/638652790134170000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26293/638652790134170000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The permit describes a grid power plant.\n\nBackup Power:\n- Open the Title V permit 52404 at https://www.deq.virginia.gov/home/showpublisheddocument/26293/638652790134170000, Facility Description. It says the plant 'is a nominal 1400 MW combined-cycle electrical power generating facility' with three combustion turbines and one steam turbine. The only emergency equipment named is a fire water pump and three emergency generators for the site.\n- It does not use the words backup power. I rate this medium for that reason."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.deq.virginia.gov/home/showpublisheddocument/26293/638652790134170000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26293/638652790134170000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- EIA-860M October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 58260, generators CT01, CT02, CT03 and ST01 are all Operating, with operating month 4 and year 2016.\n- The DEQ Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/26293/638652790134170000 covers the operating plant. I found no retirement, mothballing or owner change.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2016,
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives operating month 4 and year 2016."
+      }
+     ]
+    }
+   },
+   "not_found": [],
+   "notes": "Operating check done. No other field was researched, as the brief asks."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402062",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Brunswick County capacity of 1511.5 MW be checked against the 1472.2 MW nameplate?",
+   "finding": "EIA lists CT01, CT02 and CT03 at 297.5 MW each and ST01 at 579.7 MW, 1472.2 MW in all. GEM shows 1511.5 MW, which an earlier researcher set as a possible winter figure.",
+   "recommendation": "Ask the project manager whether to use the EIA nameplate of 1472.2 MW, as for Bear Garden. Leave the value alone until then.",
+   "note": "EIA at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 58260. The PJM queue rows AH1-678 for 34 MW at Heritage 500 kV are an uprate that PJM expected in September 2025. I did not find a document that says it was built, so it is not added.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "1472.2"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 58260 rows."
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26293/638652790134170000",
+   "used_for": [
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "DEQ Title V permit 52404-6, dated July 1, 2023. It is the newest copy the permit harvest holds."
+  },
+  {
+   "url": "https://www.pjm.com/pub/planning/downloads/xml/PlanningQueues.xml",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Queue file loads. Not used for a value."
+  }
+ ]
+}

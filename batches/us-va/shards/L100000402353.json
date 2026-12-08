@@ -1,0 +1,361 @@
+{
+ "meta": {
+  "plant_id": "L100000402353",
+  "plant_name": "Darbytown power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:33:13-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403712",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives the operating month and year for this generator."
+      }
+     ],
+     "note": "Still operating, so this re-verifies the existing status.\n\nEIA table:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet. Plant 7212, generator 1, status '(OP) Operating', nameplate 92.1 MW, operating year 1990, operating month 5. The Planned Retirement columns are blank.\n\nDominion plan:\n- Open https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf and find the table of existing generation. Darbytown 1 is listed as a peak natural gas unit from 1990, so Dominion still counts it as an existing unit. The plan lists no retirement for it.\n\nNo retirement, mothballing or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Virginia Department of Environmental Quality Title V permit dated August 24, 2023 describes the station as an electric power generation facility.\n\nWhere to look:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000 and go to the Facility Description. It reads 'NAICS 221112 - Fossil Fuel Electric Power Generation' and 'The facility operates four General Electric Model PG7111-EA simple cycle turbines firing natural gas and No. 2 fuel oil'.\n- The permit lists a separate 13 kW propane emergency engine only. The turbines are not described as emergency or standby units.\n\nThe permit does not use the words backup power, so the value no is implied by the grid power description, not stated."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "General Electric: PG7111-EA",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This value comes from the 2023 Title V air permit from the Virginia Department of Environmental Quality.\n\nWhere to look:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000 and go to the Facility Description and the Emission Units table. The text reads 'four General Electric Model PG7111-EA simple cycle turbines'. The table lists emission units ES-1a to ES-4b, each a 'General Electric PG7111-EA', two lines per turbine for the two firing stages.\n- The permit does not match one line to one unit number. It gives four turbines, which fits units 1 to 4."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating and unchanged. The Backup Power box now has a source, and the turbine model is found."
+  },
+  {
+   "gem_unit_id": "G100000403713",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives the operating month and year for this generator."
+      }
+     ],
+     "note": "Still operating, so this re-verifies the existing status.\n\nEIA table:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet. Plant 7212, generator 2, status '(OP) Operating', nameplate 92.1 MW, operating year 1990, operating month 5. The Planned Retirement columns are blank.\n\nDominion plan:\n- Open https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf and find the table of existing generation. Darbytown 2 is listed as a peak natural gas unit from 1990, so Dominion still counts it as an existing unit. The plan lists no retirement for it.\n\nNo retirement, mothballing or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Virginia Department of Environmental Quality Title V permit dated August 24, 2023 describes the station as an electric power generation facility.\n\nWhere to look:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000 and go to the Facility Description. It reads 'NAICS 221112 - Fossil Fuel Electric Power Generation' and 'The facility operates four General Electric Model PG7111-EA simple cycle turbines firing natural gas and No. 2 fuel oil'.\n- The permit lists a separate 13 kW propane emergency engine only. The turbines are not described as emergency or standby units.\n\nThe permit does not use the words backup power, so the value no is implied by the grid power description, not stated."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "General Electric: PG7111-EA",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This value comes from the 2023 Title V air permit from the Virginia Department of Environmental Quality.\n\nWhere to look:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000 and go to the Facility Description and the Emission Units table. The text reads 'four General Electric Model PG7111-EA simple cycle turbines'. The table lists emission units ES-1a to ES-4b, each a 'General Electric PG7111-EA', two lines per turbine for the two firing stages.\n- The permit does not match one line to one unit number. It gives four turbines, which fits units 1 to 4."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating and unchanged. The Backup Power box now has a source, and the turbine model is found."
+  },
+  {
+   "gem_unit_id": "G100000403714",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives the operating month and year for this generator."
+      }
+     ],
+     "note": "Still operating, so this re-verifies the existing status.\n\nEIA table:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet. Plant 7212, generator 3, status '(OP) Operating', nameplate 92.1 MW, operating year 1990, operating month 4. The Planned Retirement columns are blank.\n\nDominion plan:\n- Open https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf and find the table of existing generation. Darbytown 3 is listed as a peak natural gas unit from 1990, so Dominion still counts it as an existing unit. The plan lists no retirement for it.\n\nNo retirement, mothballing or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Virginia Department of Environmental Quality Title V permit dated August 24, 2023 describes the station as an electric power generation facility.\n\nWhere to look:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000 and go to the Facility Description. It reads 'NAICS 221112 - Fossil Fuel Electric Power Generation' and 'The facility operates four General Electric Model PG7111-EA simple cycle turbines firing natural gas and No. 2 fuel oil'.\n- The permit lists a separate 13 kW propane emergency engine only. The turbines are not described as emergency or standby units.\n\nThe permit does not use the words backup power, so the value no is implied by the grid power description, not stated."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "General Electric: PG7111-EA",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This value comes from the 2023 Title V air permit from the Virginia Department of Environmental Quality.\n\nWhere to look:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000 and go to the Facility Description and the Emission Units table. The text reads 'four General Electric Model PG7111-EA simple cycle turbines'. The table lists emission units ES-1a to ES-4b, each a 'General Electric PG7111-EA', two lines per turbine for the two firing stages.\n- The permit does not match one line to one unit number. It gives four turbines, which fits units 1 to 4."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating and unchanged. The Backup Power box now has a source, and the turbine model is found."
+  },
+  {
+   "gem_unit_id": "G100000403715",
+   "unit_name": "4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives the operating month and year for this generator."
+      }
+     ],
+     "note": "Still operating, so this re-verifies the existing status.\n\nEIA table:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet. Plant 7212, generator 4, status '(OP) Operating', nameplate 92.1 MW, operating year 1990, operating month 4. The Planned Retirement columns are blank.\n\nDominion plan:\n- Open https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf and find the table of existing generation. Darbytown 4 is listed as a peak natural gas unit from 1990, so Dominion still counts it as an existing unit. The plan lists no retirement for it.\n\nNo retirement, mothballing or owner change was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Virginia Department of Environmental Quality Title V permit dated August 24, 2023 describes the station as an electric power generation facility.\n\nWhere to look:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000 and go to the Facility Description. It reads 'NAICS 221112 - Fossil Fuel Electric Power Generation' and 'The facility operates four General Electric Model PG7111-EA simple cycle turbines firing natural gas and No. 2 fuel oil'.\n- The permit lists a separate 13 kW propane emergency engine only. The turbines are not described as emergency or standby units.\n\nThe permit does not use the words backup power, so the value no is implied by the grid power description, not stated."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "General Electric: PG7111-EA",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This value comes from the 2023 Title V air permit from the Virginia Department of Environmental Quality.\n\nWhere to look:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000 and go to the Facility Description and the Emission Units table. The text reads 'four General Electric Model PG7111-EA simple cycle turbines'. The table lists emission units ES-1a to ES-4b, each a 'General Electric PG7111-EA', two lines per turbine for the two firing stages.\n- The permit does not match one line to one unit number. It gives four turbines, which fits units 1 to 4."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating and unchanged. The Backup Power box now has a source, and the turbine model is found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 7212 generators 1 to 4 read with python."
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5961/638652796728570000",
+   "used_for": [
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit PRO-50997 issued August 24, 2023."
+  },
+  {
+   "url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/about/our-company/irp/pdfs/2026-integrated-resource-plan-update.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Dominion 2026 plan update lists Darbytown 1 to 4 as existing peak gas units."
+  },
+  {
+   "url": "https://www.dominionenergy.com/about/our-company/irp",
+   "used_for": [],
+   "outcome": "verified",
+   "note": "Dominion plan page, loads."
+  }
+ ]
+}

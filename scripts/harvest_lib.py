@@ -15,6 +15,8 @@ Nothing here is cited; it fetches and reads.
 """
 from __future__ import annotations
 
+import datetime as dt
+import json
 import os
 import re
 import time
@@ -62,6 +64,25 @@ def docket_cache(scope: str) -> Path:
     d = scope_work(scope) / "psc"
     d.mkdir(parents=True, exist_ok=True)
     return d
+
+
+def log_download(path, url: str, route: str = "") -> None:
+    """Record a saved file in scopes/<tag>/downloads.jsonl (outside work/, so it survives a
+    cleanup): when, the address it came from, where it was saved, its size and the route
+    (which harvester and how). Call it right after every write of a downloaded document or
+    its text. scripts/clean_work.py reads this ledger to know each cached file's address, and
+    its --restore downloads them again. Never raises: a logging failure must not stop a harvest."""
+    try:
+        path = Path(path).resolve()
+        rel = path.relative_to(REPO)
+        if rel.parts[0] != "scopes" or len(rel.parts) < 3:
+            return
+        rec = {"at": dt.datetime.now().isoformat(timespec="seconds"), "url": url, "path": str(rel),
+               "bytes": path.stat().st_size if path.exists() else None, "route": route}
+        with (REPO / "scopes" / rel.parts[1] / "downloads.jsonl").open("a") as f:
+            f.write(json.dumps(rec) + "\n")
+    except Exception:  # noqa: BLE001
+        pass
 
 
 # ---------------------------------------------------------------- fetch ---
@@ -130,9 +151,17 @@ def pick(text, rx, limit, lo=12, hi=260):
     return out
 
 
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
+
+
 def sentences(text):
-    """A filing's text as sentences (hyphenated line breaks joined)."""
-    t = re.sub(r"-\n(?=[a-z])", "", text)
+    """A filing's text as sentences (hyphenated line breaks joined).
+
+    Email addresses are replaced with "[email removed]": the quotes land in committed harvest files
+    in a public repo, and a citizen's or a staff member's address is never committed.
+    """
+    t = EMAIL_RE.sub("[email removed]", text)
+    t = re.sub(r"-\n(?=[a-z])", "", t)
     t = re.sub(r"\s+", " ", t)
     return [s.strip() for s in re.split(r"(?<=[.;:!?])\s+(?=[A-Z(\"])", t) if s.strip()]
 

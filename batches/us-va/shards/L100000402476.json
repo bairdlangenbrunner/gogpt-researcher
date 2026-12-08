@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100000402476",
+  "plant_name": "Hopewell cogeneration power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:34:01-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401599",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "Q1",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table lists operating years of 1990 for all four generators, with the first in January and the last in March."
+      }
+     ],
+     "note": "This is a re-check that leaves the status unchanged.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 10633, Hopewell Cogeneration, has four rows. Generators GT1, GT2, GT3 and ST1 each read '(OP) Operating', with the Planned Retirement Year column blank.\n- The owner on those rows is Luminant Generation Company LLC, the same as GEM.\n\nWhat was not found:\n- I found no news of a retirement, mothballing or sale in 2026. The state air permit list also shows a renewal application received January 2026 and permit amendment applications received April 2025, so the owner is still keeping the permits live."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The state air permit supports Backup Power no for this unit.\n\nBackup Power:\n- Open the Virginia Department of Environmental Quality Title V permit PRO50967, effective September 14, 2021, at https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000 and go to the Facility Description on page 1 of the permit text.\n- It reads 'a 356.5 MW combined cycle turbine powered facility that produces electric power and steam to be utilized by nearby facilities'.\n- The same sentence lists the emergency generators separately, as 'two emergency generators firing no. 2 fuel oil and one diesel fire pump engine'. Those are small standby engines. The combined cycle block itself supplies routine power and steam, so it is not backup.\n- The permit's printed expiration is September 13, 2026, but the renewal application was received on January 28, 2026, so the permit stays in effect while DEQ reviews it."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The unit is still operating. The EIA table for October 2026 lists it as operating with no planned retirement, and I found no reports of a sale, retirement or mothballing. Backup Power is no, supported by the state permit text."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401599",
+   "concern_type": "Owner(s)",
+   "question": "Is Luminant Generation Company LLC still the right owner for Hopewell?",
+   "finding": "The EIA table for October 2026 names Luminant Generation Company LLC. The state air permit at https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000 names the permittee as Hopewell Power Generation LLC.",
+   "recommendation": "Leave the owner as it is. If a person wants to tidy it, ask the project manager whether Hopewell Power Generation LLC should be named as the holding company.",
+   "note": "The brief asked only for a last check on the status. Ownership was checked against the permit only. The permit's first page gives the permittee name and 'Hopewell Power Generation Facility' as the facility name.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5959/637776739653730000",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read with fetch.py. The verifier passed on the plant name and on the phrase 'combined cycle'."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read with python. Plant 10633 rows for GT1, GT2, GT3 and ST1 are all operating."
+  }
+ ]
+}

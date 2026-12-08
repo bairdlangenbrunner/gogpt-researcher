@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "plant_id": "L100000402186",
+  "plant_name": "Currant Creek power station",
+  "state": "Utah",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T12:41:38-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401999",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=79589&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=79589&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The unit is still operating. No retirement, mothballing or owner change was found.\n\nStatus:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56102. Rows CT1A, CT1B and ST1 all read status Operating, with operating year 2005 for the two combustion turbines and 2006 for the steam turbine.\n- The Division of Air Quality order of January 2015 at https://daqpermitting.utah.gov/DocViewer?IntDocID=79589&contentType=application/pdf says the plant may only run in combined cycle mode.\n- A web search for 2026 news on a retirement or sale of this plant found nothing."
+    },
+    "Capacity (MW)": {
+     "value": "566.9",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The nameplate total is 566.9 MW, not 649 MW.\n\nCapacity:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56102. Row CT1A reads 146.2 MW, row CT1B reads 146.2 MW and row ST1 reads 274.5 MW. Together they make 566.9 MW.\n- The 2015 air permit at https://daqpermitting.utah.gov/DocViewer?IntDocID=79589&contentType=application/pdf calls the plant a nominal 525 MW and rates the turbines at about 140 MW each and the steam turbine at 250 MW. Those are older nominal figures, so the EIA nameplate is the one to record."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=79589&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=79589&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the air permit at https://daqpermitting.utah.gov/DocViewer?IntDocID=79589&contentType=application/pdf. It lists the two combustion turbines with one steam turbine as combined cycle plant equipment that supplies the grid, and the only standby equipment it names is one 800 kilowatt diesel emergency generator.\n- The units are not a backup source for another site, so the current value of no is right.\n- The permit does not use the words backup power, so this rests on what the permit describes."
+    }
+   },
+   "not_found": [
+    "Latest Activity (not filled for an operating unit)"
+   ],
+   "notes": "Still operating. EIA nameplate is 566.9 MW against GEM's 649 MW. Backup Power stays no."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Plant 56102 rows CT1A, CT1B, ST1 read in the downloaded file."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=79589&contentType=application/pdf",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Approval order of January 2015."
+  }
+ ]
+}

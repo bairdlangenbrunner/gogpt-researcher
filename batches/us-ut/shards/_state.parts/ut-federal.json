@@ -1,0 +1,1162 @@
+{
+ "meta": {
+  "task": "ut-federal",
+  "model": "claude-opus-5-5",
+  "generated": "2026-12-01T12:57:22",
+  "done": true,
+  "urls_attempted": 12,
+  "urls_verified": 11,
+  "searched": [
+   "PacifiCorp live queue on OATI OASIS, all cluster, transition, provisional and surplus pages",
+   "LBNL queue file rows in the harvest list, all 12 unmatched gas rows answered",
+   "EIA 860M October 2026 and EIA 860 2024 for Utah",
+   "EPA Clean Air Markets 2025 for all Utah facilities",
+   "EPA ECHO air facilities, industry 2211, Utah",
+   "EPA RBLC: blocked after three attempts, a person must search the dashboard",
+   "FERC eLibrary search service, SEC EDGAR full text search",
+   "EIP sheet through the ID match file, possible updates sheet, captive LNG brief, Operation Gigawatt page, Utah news",
+   "FOR THE DATA CENTER AGENT: Altigen Energy Jurassic Spark gas plant for a data center east of Wellington, Carbon County, 250 MW at first and up to 3 GW, Grist October 7, 2026, https://grist.org/accountability/data-centers-utah-smr-gas-beehive-jurassic-spark/. Not in GEM, not in any brief. Not staged here.",
+   "FOR THE DATA CENTER AGENT: Granite Fortress, Design and Construction Performance Collaboration LLC, Mona, Juab County, a major air source in ECHO. Already in the data center list.",
+   "FOR THE COUNTY RECORDS AGENT: Public Service Commission docket 26-035-50, Kennecott Utah Copper smelter power purchase agreement, filed October 28, 2026. EIA 860 2024 shows Kennecott's 207.9 MW combined cycle unit 5CTG as cancelled with no date.",
+   "FOR THE COUNTY RECORDS AGENT: Cedar City minutes of November 19, 2026 mention Veyo.",
+   "FOR THE RESOURCE PLAN AGENT: PacifiCorp 2025 resource plan Hunter retirement variant with 484 MW of new gas peaking; the identifier match file also lists two planned PacifiCorp combined cycle rows of 525 MW and 199 MW from a reference list that is never cited.",
+   "Currant Creek and Lake Side PacifiCorp queue requests: no document found saying uprate or new unit; left to the plant agents through their briefs."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "West Valley power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Salt Lake",
+    "City": "West Valley City",
+    "Latitude": "40.6667",
+    "Longitude": "-112.0317",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Utah Municipal Power Agency [100%]",
+    "Other Name(s)": "West Valley Generation Project"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf",
+     "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 55622 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+    },
+    {
+     "url": "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Utah Municipal Power Agency resource plan of September 28, 2022, page 24, section West Valley Plant: five General Electric LM6000 simple cycle gas turbines of 43.4 MW each, 217 MW in total, in West Valley City, acquired by the agency in 2016."
+    },
+    {
+     "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Clean Air Markets data of the Environmental Protection Agency for facility 55622, year 2025: West Valley Power Plant, units U1 to U5, pipeline natural gas, operating, owner Utah Municipal Power Agency."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2001",
+     "period": "October",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "This is an operating gas peaking plant that GEM does not have. The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, lists plant 55622, West Valley Generation Project, in Salt Lake County. It has five gas turbine units, U1 to U5, of 43.4 MW each, 217 MW in total. U3 and U4 started in October 2001, U1 and U2 in May 2002 and U5 in July 2002. The coordinates 40.6667 and -112.0317 come from the same file. The utility named in the file is Utah Municipal Power Agency. The agency's resource plan of September 28, 2022 says on page 24 that the West Valley Plant in West Valley City has five General Electric LM6000 simple cycle gas turbines of 43.4 MW each, 217 MW in total, and that the agency acquired it in 2016. The Environmental Protection Agency's Clean Air Markets data for 2025 lists the same five units as operating on pipeline natural gas, owned by the agency. Searched the unfiltered export by name, by county and by EIA plant number; nothing matched. The nearest GEM plants are Novva Utah Data Center power station 10 km away, Gadsby 14 km away and the Kennecott smelter plant 15 km away, all different sites. No document was found that plans a retirement.",
+   "action": "Create West Valley power station with the five unit rows below. Set Owner to Utah Municipal Power Agency at 100 percent. The entity already exists, entity ID 100001001068. Add EIA plant ID 55622 under Other IDs.",
+   "units": [
+    {
+     "unit_name": "U1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Start year": "2002",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "43.4"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Clean Air Markets data of the Environmental Protection Agency for facility 55622, year 2025: West Valley Power Plant, units U1 to U5, pipeline natural gas, operating, owner Utah Municipal Power Agency."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 55622 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+      },
+      {
+       "url": "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Utah Municipal Power Agency resource plan of September 28, 2022, page 24, section West Valley Plant: five General Electric LM6000 simple cycle gas turbines of 43.4 MW each, 217 MW in total, in West Valley City, acquired by the agency in 2016."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2002",
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, row for plant 55622 generator U1, gives 43.4 MW nameplate, natural gas fired combustion turbine, operating since May 2002. The Utah Municipal Power Agency resource plan of 2022, page 24, gives 43.4 MW for each of the five turbines."
+    },
+    {
+     "unit_name": "U2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Start year": "2002",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "43.4"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Clean Air Markets data of the Environmental Protection Agency for facility 55622, year 2025: West Valley Power Plant, units U1 to U5, pipeline natural gas, operating, owner Utah Municipal Power Agency."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 55622 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+      },
+      {
+       "url": "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Utah Municipal Power Agency resource plan of September 28, 2022, page 24, section West Valley Plant: five General Electric LM6000 simple cycle gas turbines of 43.4 MW each, 217 MW in total, in West Valley City, acquired by the agency in 2016."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2002",
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, row for plant 55622 generator U2, gives 43.4 MW nameplate, natural gas fired combustion turbine, operating since May 2002. The Utah Municipal Power Agency resource plan of 2022, page 24, gives 43.4 MW for each of the five turbines."
+    },
+    {
+     "unit_name": "U3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Start year": "2001",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "43.4"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Clean Air Markets data of the Environmental Protection Agency for facility 55622, year 2025: West Valley Power Plant, units U1 to U5, pipeline natural gas, operating, owner Utah Municipal Power Agency."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 55622 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+      },
+      {
+       "url": "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Utah Municipal Power Agency resource plan of September 28, 2022, page 24, section West Valley Plant: five General Electric LM6000 simple cycle gas turbines of 43.4 MW each, 217 MW in total, in West Valley City, acquired by the agency in 2016."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "October",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, row for plant 55622 generator U3, gives 43.4 MW nameplate, natural gas fired combustion turbine, operating since October 2001. The Utah Municipal Power Agency resource plan of 2022, page 24, gives 43.4 MW for each of the five turbines."
+    },
+    {
+     "unit_name": "U4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Start year": "2001",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "43.4"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Clean Air Markets data of the Environmental Protection Agency for facility 55622, year 2025: West Valley Power Plant, units U1 to U5, pipeline natural gas, operating, owner Utah Municipal Power Agency."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 55622 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+      },
+      {
+       "url": "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Utah Municipal Power Agency resource plan of September 28, 2022, page 24, section West Valley Plant: five General Electric LM6000 simple cycle gas turbines of 43.4 MW each, 217 MW in total, in West Valley City, acquired by the agency in 2016."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2001",
+       "period": "October",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, row for plant 55622 generator U4, gives 43.4 MW nameplate, natural gas fired combustion turbine, operating since October 2001. The Utah Municipal Power Agency resource plan of 2022, page 24, gives 43.4 MW for each of the five turbines."
+    },
+    {
+     "unit_name": "U5",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Start year": "2002",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "43.4"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Clean Air Markets data of the Environmental Protection Agency for facility 55622, year 2025: West Valley Power Plant, units U1 to U5, pipeline natural gas, operating, owner Utah Municipal Power Agency."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 55622 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+      },
+      {
+       "url": "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Utah Municipal Power Agency resource plan of September 28, 2022, page 24, section West Valley Plant: five General Electric LM6000 simple cycle gas turbines of 43.4 MW each, 217 MW in total, in West Valley City, acquired by the agency in 2016."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2002",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, row for plant 55622 generator U5, gives 43.4 MW nameplate, natural gas fired combustion turbine, operating since July 2002. The Utah Municipal Power Agency resource plan of 2022, page 24, gives 43.4 MW for each of the five turbines."
+    }
+   ],
+   "record_id": "us-ut:new:west-valley-power-station"
+  },
+  {
+   "plant_name": "Millcreek power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Washington",
+    "City": "St. George",
+    "Latitude": "37.112092",
+    "Longitude": "-113.5166",
+    "Location accuracy": "approximate",
+    "Owner(s)": "City of St George (Utah) [100%]",
+    "Other Name(s)": "Millcreek Power Generation"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://wchsutah.org/miscellaneous/millcreek-pgf.php"
+    ],
+    "Owners Data Source": [
+     "https://wchsutah.org/miscellaneous/millcreek-pgf.php",
+     "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://wchsutah.org/miscellaneous/millcreek-pgf.php"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 56253 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+    },
+    {
+     "url": "https://wchsutah.org/miscellaneous/millcreek-pgf.php",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Washington County Historical Society page on the Millcreek power generation facility: 170 North 3232 East in the Millcreek Industrial Park, owned and operated by the City of St. George, first generator a General Electric LM 6000 turbine of up to 40 megawatts, a new turbine online in May 2010."
+    },
+    {
+     "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Clean Air Markets data of the Environmental Protection Agency for facility 56253, year 2025: Millcreek Power, units MC-1 and MC-2, operating, owner City of St. George."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2006",
+     "period": "April",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "This is an operating gas peaking plant that GEM does not have. The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, lists plant 56253, Millcreek Power Generation, in Washington County, owned by the City of St George. It has two gas turbine units of 40 MW each, 80 MW in total. MC1 started in April 2006 and MC2 in June 2010. The coordinates 37.112092 and -113.5166 come from the same file. The Washington County Historical Society page on the plant gives the address 170 North 3232 East in the Millcreek Industrial Park, says it is owned and operated by the City of St. George Energy Services Department, and says the first generator was a General Electric LM 6000 turbine of up to 40 megawatts. A KSL news article of March 25, 2010 says the second turbine would more than double the plant's 40 megawatt output. The Environmental Protection Agency's Clean Air Markets data for 2025 lists both units as operating, owned by the City of St. George. Searched the unfiltered export by name, county and EIA plant number; nothing matched. The other gas plants of the city, such as Red Rock, are separate sites. No document was found that plans a retirement.",
+   "action": "Create Millcreek power station with the two unit rows below. Set Owner to City of St George (Utah) at 100 percent. The entity already exists, entity ID 100002008711. Add EIA plant ID 56253 under Other IDs.",
+   "units": [
+    {
+     "unit_name": "MC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Start year": "2006",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "40"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://wchsutah.org/miscellaneous/millcreek-pgf.php"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://wchsutah.org/miscellaneous/millcreek-pgf.php"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Clean Air Markets data of the Environmental Protection Agency for facility 56253, year 2025: Millcreek Power, units MC-1 and MC-2, operating, owner City of St. George."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 56253 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+      },
+      {
+       "url": "https://wchsutah.org/miscellaneous/millcreek-pgf.php",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Washington County Historical Society page on the Millcreek power generation facility: 170 North 3232 East in the Millcreek Industrial Park, owned and operated by the City of St. George, first generator a General Electric LM 6000 turbine of up to 40 megawatts, a new turbine online in May 2010."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2006",
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, row for plant 56253 generator MC1, gives 40 MW nameplate, natural gas fired combustion turbine, operating since April 2006. The Washington County Historical Society page says the first generator was a General Electric LM 6000 turbine producing up to 40 megawatts."
+    },
+    {
+     "unit_name": "MC2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Start year": "2010",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "40"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "https://www.ksl.com/article/news/utah/st-george-expands-electric-plant/10140647"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Clean Air Markets data of the Environmental Protection Agency for facility 56253, year 2025: Millcreek Power, units MC-1 and MC-2, operating, owner City of St. George."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Monthly generator file of the US Energy Information Administration, October 2026, sheet Operating. The rows for plant 56253 give the unit names, nameplate megawatts, natural gas combustion turbine technology, operating status, start month and year, county and coordinates."
+      },
+      {
+       "url": "https://www.ksl.com/article/news/utah/st-george-expands-electric-plant/10140647",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "KSL news article of March 25, 2010, St. George expands electric plant: the second turbine goes online in May and more than doubles the 40 megawatt output of the Millcreek plant."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2010",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "The monthly generator file of the US Energy Information Administration for October 2026, sheet Operating, row for plant 56253 generator MC2, gives 40 MW nameplate, natural gas fired combustion turbine, operating since June 2010. A KSL news article of March 25, 2010 says the second turbine would go online in May 2010. The Clean Air Markets data gives April 25, 2010 as its commercial operation date. The sources differ by a month or two; the year 2010 is the same in all."
+    }
+   ],
+   "record_id": "us-ut:new:millcreek-power-station"
+  },
+  {
+   "plant_name": "Drunkards Wash Energy power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Emery",
+    "Latitude": "39.37",
+    "Longitude": "-111.08",
+    "Location accuracy": "approximate",
+    "Other Name(s)": "PacifiCorp surplus interconnection request S0043"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm",
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaq1.htm"
+    ],
+    "links": [
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm",
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaq1.htm"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PacifiCorp surplus interconnection queue page, row S0043: queued 9/18/2026, in progress, 450 MW, Emery County, gas, point of interconnection at the C1-11 substation on the Huntington to Spanish Fork line, in service 10/27/2028."
+    },
+    {
+     "url": "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaq1.htm",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PacifiCorp cluster 1 queue page, row C1-11: Drunkards Wash Energy, LLC, 450 MW solar and battery storage, Emery County, on the Huntington to Spanish Fork line, interconnection agreement executed."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "The S0043 row leaves the customer column blank. Searched the PacifiCorp queue pages, the Federal Energy Regulatory Commission eLibrary, the Securities and Exchange Commission full text search and Utah news for a company behind this gas request; none names one.",
+    "City": "The queue row gives only Emery County and the transmission line. No document gives a town or site."
+   },
+   "researcher_notes": "This is a new gas request in PacifiCorp's live interconnection queue that GEM does not have. The PacifiCorp surplus interconnection queue page, row S0043, lists a 450 MW gas request in Emery County, queued September 18, 2026 and in progress, with a planned in service date of October 27, 2028. Its point of interconnection is the C1-11 substation on the Huntington to Spanish Fork transmission line. The PacifiCorp cluster 1 queue page shows that C1-11 is a 450 MW solar and battery project of Drunkards Wash Energy, LLC in Emery County on the same line, with a signed interconnection agreement. Surplus interconnection service lets the owner of an existing interconnection add generation behind it, so the gas request very likely belongs to the same company. The S0043 row itself leaves the customer blank, so the owner is left empty here. Drunkards Wash Energy is not in the GEM entity list. The plant is named after that project. The point 39.37 and -111.08 is near the Huntington plant, where the Huntington to Spanish Fork line starts. It is a placeholder for the county, not a site. Searched the unfiltered export by county and distance: the nearest GEM plants are the Huntington coal plant about 9 km away and the Hunter coal plant about 20 km away, neither with a gas unit. No news, permit or Federal Energy Regulatory Commission filing about this gas request was found. The Utah Division of Air Quality record is for the county records agent.",
+   "action": "Create Drunkards Wash Energy power station with one 450 MW gas unit at announced. Leave Owner empty unless the reviewer accepts Drunkards Wash Energy, LLC, the cluster 1 customer at the same substation; that entity would be new.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Start year": "2028",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "450"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm"
+      ],
+      "Status Data Source": [
+       "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm"
+      ],
+      "Capacity Data Source": [
+       "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm"
+      ],
+      "Start Year Data Source": [
+       "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "PacifiCorp surplus interconnection queue page, row S0043: queued 9/18/2026, in progress, 450 MW, Emery County, gas, point of interconnection at the C1-11 substation on the Huntington to Spanish Fork line, in service 10/27/2028."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm"
+       ]
+      }
+     ],
+     "not_found": {
+      "Turbine/Engine Technology": "Searched the PacifiCorp queue pages, the Federal Energy Regulatory Commission eLibrary, Utah news and the Securities and Exchange Commission full text search for Drunkards Wash Energy and request S0043; none names the generating technology."
+     },
+     "researcher_notes": "The PacifiCorp surplus interconnection queue page, row S0043, gives 450 MW, fuel gas, queued September 18, 2026 and a planned in service date of October 27, 2028. The start year 2028 is that planned date. The row does not give the turbine or engine type."
+    }
+   ],
+   "record_id": "us-ut:new:drunkards-wash-energy-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "pacificorp-oasis": {
+    "status": "searched",
+    "how": "Read every live PacifiCorp queue page on the OATI OASIS site in full: cluster 1, cluster 2, transition cluster, provisional and surplus pages, and matched every gas or unknown fuel Utah row to GEM plants and plant briefs.",
+    "found": "One new gas request, S0043, 450 MW in Emery County, staged as Drunkards Wash Energy power station. Every other live gas row is a PacifiCorp request carried on the Currant Creek, Lake Side, Mosida, Fairfield, Millard County Peaking or Red Butte briefs.",
+    "read": [
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm",
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaq1.htm",
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaq2.htm",
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaqT2.htm",
+     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpplgiaq.htm",
+     "batches/us-ut/harvest/queues.json"
+    ],
+    "date": "2026-12-01"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Ran the ECHO air facility search for Utah with industry code 2211 and read all 22 facilities.",
+    "found": "All match GEM plants or data center sites already in briefs, including Granite Fortress in Mona, which the data center agent has. Nothing new.",
+    "read": [
+     "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=UT&p_ncs=2211"
+    ],
+    "date": "2026-12-01"
+   },
+   "epa-rblc": {
+    "status": "blocked",
+    "how": "Attempt 1: the old cfpub.epa.gov RBLC search address returns 404. Attempt 2: opened the new dashboard at cdxoarapps.epa.gov/oar-rblc, which is a script page with no readable results. Attempt 3: searched the page's script bundle for its data service address and found none.",
+    "found": "Nothing read. The Utah permits it would summarize are Division of Air Quality approval orders, which the county records agent reads directly.",
+    "human_wall": "A person must open https://cdxoarapps.epa.gov/oar-rblc/, search by state Utah and process type turbines and engines, and export the list.",
+    "read": [
+     "https://cdxoarapps.epa.gov/oar-rblc/?tabIndex=0"
+    ],
+    "date": "2026-12-01",
+    "access": "fetch.py returned the dashboard's script shell with no records on the real-Chrome route; the old cfpub.epa.gov address answers 404. The Wayback lookup for the dashboard address holds only the same empty shell."
+   },
+   "epa-campd": {
+    "status": "searched",
+    "how": "Read the Clean Air Markets facility attributes service for every Utah facility for 2025.",
+    "found": "Two gas plants not in GEM: West Valley 55622 and Millcreek 56253, both staged as adds. Intermountain units 3SGA and 4SGA started on October 10 and November 23, 2025; that is for the Intermountain plant agent. No other unknown gas units.",
+    "read": [
+     "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+     "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+     "batches/us-ut/work_scope/ut-federal/campd_ut_2025.json"
+    ],
+    "date": "2026-12-01"
+   },
+   "ferc-elibrary": {
+    "status": "searched",
+    "how": "Searched the eLibrary search service for Drunkards Wash Energy, Currant Creek and Will-Power.",
+    "found": "No filing on Drunkards Wash Energy. The Currant Creek search returned a server error twice. Will-Power returned only unrelated hits. Nothing new.",
+    "read": [
+     "https://elibrary.ferc.gov/eLibrarywebapi/api/Search/AdvancedSearch"
+    ],
+    "date": "2026-12-01"
+   },
+   "sec-edgar": {
+    "status": "searched",
+    "how": "Ran the EDGAR full text search for Utah, natural gas-fired, megawatt and data center, filings from June 2025 to December 2026, and read the hits.",
+    "found": "32 hits, all utilities of other states or companies with no Utah gas plant. The American Power Gen Form C mentions Utah only in a list of states. Nothing new.",
+    "read": [
+     "https://efts.sec.gov/LATEST/search-index?q=%22natural%20gas-fired%22%20Utah%20%22data%20center%22"
+    ],
+    "date": "2026-12-01"
+   },
+   "eia-860m": {
+    "status": "searched",
+    "how": "Read the October 2026 monthly generator file, Operating, Planned, Retired and Canceled sheets, for Utah gas and oil units and compared them to the unfiltered export by plant number and name.",
+    "found": "Two operating plants at 50 MW or more are missing from GEM: West Valley 55622 at 217 MW and Millcreek 56253 at 80 MW, both staged. Planned units are Intermountain, already in GEM, or under 50 MW.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "work/ids_us-utah.md"
+    ],
+    "date": "2026-12-01"
+   },
+   "eia-860": {
+    "status": "searched",
+    "how": "Read the 2024 annual generator file, Operating, Proposed and Retired and Canceled sheets, for Utah.",
+    "found": "Kennecott Power Plant 56163 has a cancelled 207.9 MW combined cycle unit, 5CTG, with no date; it is an old proposal and not tracked. Proposed Utah gas units are Intermountain, already in GEM, or small units at Payson, Hurricane and Logan, all under 50 MW.",
+    "read": [
+     "work/eia/eia8602024.zip"
+    ],
+    "date": "2026-12-01"
+   },
+   "eip-oil-gas-watch": {
+    "status": "searched",
+    "how": "Read the identifier match file built from the Environmental Integrity Project sheet of July 28, 2026, and opened the Oil and Gas Watch site.",
+    "found": "Every Utah power project on the sheet matches a GEM plant. Status questions on Creekstone and Intermountain are in those plant briefs. Nothing new.",
+    "read": [
+     "work/ids_us-utah.md",
+     "https://oilandgaswatch.org/search?state=Utah"
+    ],
+    "date": "2026-12-01"
+   },
+   "utah-energy-office": {
+    "status": "searched",
+    "how": "Opened the Office of Energy Development Operation Gigawatt page.",
+    "found": "General program text with no specific gas plant. No lead beyond those already in GEM or in briefs.",
+    "read": [
+     "https://energy.utah.gov/about/operation-gigawatt/"
+    ],
+    "date": "2026-12-01"
+   },
+   "possible-updates-sheet": {
+    "status": "searched",
+    "how": "Read the gas and oil plants tab of the possible updates sheet, read only, and picked the Utah rows.",
+    "found": "Intermountain is marked done. An Overwatch Capital and Idemitsu data center row covers several states and is marked monitor. Nothing new for Utah.",
+    "read": [
+     "possible-updates sheet, gas/oil plants tab"
+    ],
+    "date": "2026-12-01"
+   },
+   "captive-lng-sheet": {
+    "status": "searched",
+    "how": "Read the captive power brief built from the LNG team workbook.",
+    "found": "The workbook has no Utah row. No LNG terminal with on-site generation was found in Utah.",
+    "read": [
+     "batches/us-ut/briefs/_captive.md"
+    ],
+    "date": "2026-12-01"
+   },
+   "state-news": {
+    "status": "searched",
+    "how": "Searched Utah news for new gas plants, peakers, data center power and the queue requests above.",
+    "found": "Altigen Energy's Jurassic Spark gas plant for a data center near Wellington in Carbon County, 250 MW at first and up to 3 GW, reported by Grist on October 7, 2026, is not in GEM; it is passed to the data center agent. Other reports cover plants already in GEM or under 50 MW.",
+    "read": [
+     "https://grist.org/accountability/data-centers-utah-smr-gas-beehive-jurassic-spark/"
+    ],
+    "date": "2026-12-01"
+   }
+  },
+  "queues": {
+   "PACE C2-02": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402186",
+    "evidence": "Cluster 2 queue page: PacifiCorp, 199.9 MW, Clover substation, in service 12/15/2026. PacifiCorp's own request at a substation next to Currant Creek power station. The PacifiCorp queue pages list it with PacifiCorp as customer in Juab County. No document was found that says whether it is an uprate or a new unit at Currant Creek. The Currant Creek plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE C2-05": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402186",
+    "evidence": "Cluster 2 queue page: PacifiCorp, 199.9 MW, Mona substation, in service 12/15/2026. PacifiCorp's own request at a substation next to Currant Creek power station. The PacifiCorp queue pages list it with PacifiCorp as customer in Juab County. No document was found that says whether it is an uprate or a new unit at Currant Creek. The Currant Creek plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE PIS009": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402186",
+    "evidence": "Provisional queue twin of C2-02, 199.9 MW at Clover. PacifiCorp's own request at a substation next to Currant Creek power station. The PacifiCorp queue pages list it with PacifiCorp as customer in Juab County. No document was found that says whether it is an uprate or a new unit at Currant Creek. The Currant Creek plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE PIS012": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402186",
+    "evidence": "Provisional queue twin of C2-05, 199.9 MW at Mona. PacifiCorp's own request at a substation next to Currant Creek power station. The PacifiCorp queue pages list it with PacifiCorp as customer in Juab County. No document was found that says whether it is an uprate or a new unit at Currant Creek. The Currant Creek plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE PIS093": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402186",
+    "evidence": "Provisional queue page: 56 MW at Mona, the twin of T2-014. PacifiCorp's own request at a substation next to Currant Creek power station. The PacifiCorp queue pages list it with PacifiCorp as customer in Juab County. No document was found that says whether it is an uprate or a new unit at Currant Creek. The Currant Creek plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE T2-014": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402186",
+    "evidence": "Transition cluster queue page: PacifiCorp, 56 MW, Juab County, Mona, in service 2/1/2028, moved from C4-058. PacifiCorp's own request at a substation next to Currant Creek power station. The PacifiCorp queue pages list it with PacifiCorp as customer in Juab County. No document was found that says whether it is an uprate or a new unit at Currant Creek. The Currant Creek plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE T2-020": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402186",
+    "evidence": "Transition cluster queue page: PacifiCorp, 363.25 MW, fuel Steam and Gas, Juab County, Mona, in service 6/1/2029; provisional twin PIS117 gives 6/1/2030. This size could be a new combined cycle unit rather than an uprate. PacifiCorp's own request at a substation next to Currant Creek power station. The PacifiCorp queue pages list it with PacifiCorp as customer in Juab County. No document was found that says whether it is an uprate or a new unit at Currant Creek. The Currant Creek plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE PIS090": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402188",
+    "evidence": "Provisional queue page: 25 MW at Dynamo, the twin of T2-018, under 50 MW. PacifiCorp's own request at a substation that serves Lake Side power plant in Vineyard. No document was found that says what is being added. The Lake Side plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE PIS092": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402188",
+    "evidence": "Provisional queue page: 55 MW at Steel Mill, the twin of T2-019. PacifiCorp's own request at a substation that serves Lake Side power plant in Vineyard. No document was found that says what is being added. The Lake Side plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE T2-019": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402188",
+    "evidence": "Transition cluster queue page: PacifiCorp, 55 MW, Utah County, Steel Mill, in service 11/1/2028. PacifiCorp's own request at a substation that serves Lake Side power plant in Vineyard. No document was found that says what is being added. The Lake Side plant brief carries it, so the plant agent answers it there."
+   },
+   "PACE PIS040": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046336",
+    "evidence": "Provisional queue page: 300 MW at Mercer, the twin of T2-059. Mercer substation is in Eagle Mountain, where GEM already has Mosida power station, 648 MW at pre-construction. Fairfield, 564 MW announced, is the other gas project in the area. The Mosida and Fairfield plant briefs carry this request, so the plant agents settle which plant it belongs to."
+   },
+   "PACE T2-059": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046336",
+    "evidence": "Transition cluster queue page: 300 MW, Utah County, Mercer Annex, moved from C3-053, in service 12/31/2025. Mercer substation is in Eagle Mountain, where GEM already has Mosida power station, 648 MW at pre-construction. Fairfield, 564 MW announced, is the other gas project in the area. The Mosida and Fairfield plant briefs carry this request, so the plant agents settle which plant it belongs to."
+   },
+   "PACE S0021": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046336",
+    "evidence": "Surplus queue page: 200 MW natural gas, Utah County, Mercer substation, queued 10/17/2023, in service 9/1/2025. Surplus service is added behind an existing interconnection. Mercer substation is in Eagle Mountain, where GEM already has Mosida power station, 648 MW at pre-construction. Fairfield, 564 MW announced, is the other gas project in the area. The Mosida and Fairfield plant briefs carry this request, so the plant agents settle which plant it belongs to."
+   },
+   "PACE S0035": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084833",
+    "evidence": "Surplus queue page: 300 MW natural gas, Washington County, Red Butte to Three Peaks to Sigurd line, queued 4/1/2025, in service 12/31/2027. GEM has Red Butte Energy Centre at the same substation, and its plant brief carries S0035."
+   },
+   "PACE T2-035": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001046250",
+    "evidence": "Transition cluster queue page: 185 MW, Millard County, Pavant, moved from C4-031, in service 4/1/2029; provisional twin PIS119. GEM has Millard County Peaking at Pavant, and its plant brief carries this request."
+   },
+   "PACE S0043": {
+    "decision": "add",
+    "record_id": "us-ut:new:drunkards-wash-energy-power-station",
+    "plant_id": "",
+    "evidence": "Surplus queue page: 450 MW gas, Emery County, queued 9/18/2026, at the point of interconnection of C1-11, the Drunkards Wash Energy solar and battery project. Nothing in GEM matches."
+   },
+   "PACE 9": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists an operational 80 MW gas request of Desert Power, L.P. at Rowley substation in Tooele County. That is Desert Power, EIA plant 55858, which the EIA files show retired in 2007, before GEM tracks retirements from 2020."
+   },
+   "PACE 244": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 380 MW gas request at the Ben Lomond line in Weber County as withdrawn. It is an old request with no current PacifiCorp queue row and no project named in any document found."
+   },
+   "PACE 264": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 380 MW gas request at the Ben Lomond to Warren line in Weber County as withdrawn. It is an old request with no current PacifiCorp queue row and no project named in any document found."
+   },
+   "PACE 307": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 400 MW gas request at the Ben Lomond to Warren line in Weber County as withdrawn. It is an old request with no current PacifiCorp queue row and no project named in any document found."
+   },
+   "PACE 403": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 525 MW gas request at the Sigurd substation in Sevier County as withdrawn. It is an old request with no current PacifiCorp queue row and no project named in any document found."
+   },
+   "PACE 406": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 65 MW gas request at the Helper to Moab line in Emery County as withdrawn. It is an old request with no current PacifiCorp queue row and no project named in any document found."
+   },
+   "PACE 424": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 175 MW gas request at the Ben Lomond to Warren line in Weber County as withdrawn. It is an old request with no current PacifiCorp queue row and no project named in any document found."
+   },
+   "PACE C4-083": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 525 MW gas and battery request at Pinto substation in San Juan County as withdrawn. It no longer appears on the PacifiCorp cluster 4 or transition cluster pages, and no project or company is named."
+   },
+   "PACE 347": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 7.5 MW gas request, withdrawn. It is under 50 MW."
+   },
+   "PACE 51": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 31 MW gas request, withdrawn. It is under 50 MW."
+   },
+   "PACE 558": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 21 MW gas request, withdrawn. It is under 50 MW."
+   },
+   "PACE 841": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Lawrence Berkeley National Laboratory queue file lists a 2.814 MW gas request, withdrawn. It is under 50 MW."
+   }
+  },
+  "ids_followup": {
+   "55622": {
+    "decision": "add",
+    "evidence": "EIA plant 55622, West Valley Generation Project, five operating gas turbines of 43.4 MW, owner Utah Municipal Power Agency. Not in GEM. Staged as West Valley power station.",
+    "gem_plant_id": "",
+    "record_id": "us-ut:new:west-valley-power-station"
+   },
+   "56253": {
+    "decision": "add",
+    "evidence": "EIA plant 56253, Millcreek Power Generation, two operating gas turbines of 40 MW, owner City of St George. Not in GEM. Staged as Millcreek power station.",
+    "gem_plant_id": "",
+    "record_id": "us-ut:new:millcreek-power-station"
+   }
+  },
+  "dedup": {
+   "us-ut:new:west-valley-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the unfiltered export for West Valley, UMPA and EIA 55622 and found nothing. Nearest GEM plants: Novva Utah Data Center power station 10 km, Gadsby 14.2 km, Kennecott smelter plant 15.3 km, all different sites. No other add in Salt Lake County in this batch."
+   },
+   "us-ut:new:millcreek-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the unfiltered export for Millcreek, St George and EIA 56253 and found nothing. The city's Red Rock and other Washington County gas plants in GEM are separate sites. Red Butte Energy Centre is a different, planned project. No other add in Washington County in this batch."
+   },
+   "us-ut:new:drunkards-wash-energy-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the unfiltered export for Drunkards Wash and for gas plants in Emery County. The nearest GEM plants are the Huntington coal plant 9.1 km and the Hunter coal plant 20.1 km away, neither with a gas unit. No other add in Emery County in this batch."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "http://umpa.energy/wp-content/uploads/2022/09/Final-Draft-2022-IRP-9.28.2022.pdf",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=55622&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+   "used_for": [
+    "West Valley"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://api.epa.gov/easey/facilities-mgmt/facilities/attributes?facilityId=56253&year=2025&api_key=DEMO_KEY&page=1&perPage=100",
+   "used_for": [
+    "Millcreek"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://wchsutah.org/miscellaneous/millcreek-pgf.php",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://www.ksl.com/article/news/utah/st-george-expands-electric-plant/10140647",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaq1.htm",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaq2.htm",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpcliaqT2.htm",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpplgiaq.htm",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/pacificorpslgiaq.htm",
+   "used_for": [
+    "queue and adds"
+   ],
+   "outcome": "verified",
+   "note": "Passed the URL checker."
+  },
+  {
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/?tabIndex=0",
+   "used_for": [
+    "RBLC search"
+   ],
+   "outcome": "not relevant",
+   "note": "The dashboard loads but holds no Utah records in its readable text. The Utah approval orders it summarizes were read directly from the Division of Air Quality register, the permit record system for this batch."
+  }
+ ]
+}

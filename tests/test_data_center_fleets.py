@@ -146,3 +146,208 @@ def test_writes_only_under_work(tmp_path):
         assert "outside work" in str(e)
     else:
         raise AssertionError("expected refusal")
+
+
+# ---------------------------------------------------------------- Virginia DEQ equipment tables (ekW)
+
+VA = Path(__file__).parent / "fixtures" / "data_center_fleets_va"
+
+
+def va(name):
+    return (VA / name).read_text()
+
+
+def test_ekw_is_an_electrical_rating():
+    u = one(dcf.parse_generator_lines("Four (4) Cummins 900DQFAD 900 ekW diesel emergency generators."))
+    assert u["count"] == 4 and u["mw_each"] == 0.9 and u["kw_each"] == 900
+    # a space after the thousands comma is read as one number
+    u = one(dcf.parse_generator_lines("Six (6) emergency diesel generators, 2, 000 ekW each."))
+    assert u["count"] == 6 and u["mw_each"] == 2.0
+
+
+def test_va_table_counts_phrase_and_adds_both_tables():
+    units = dcf.parse_va_equipment_table(va("74232_table.txt"))
+    assert sorted((u["count"], u["kw_each"]) for u in units) == [(1, 1500.0), (1, 1588.0), (62, 2250.0)]
+    assert round(dcf.sum_fleet(units), 3) == 142.588     # the bhp column is never used
+    assert not any(u.get("uncertain") for u in units)
+
+
+def test_va_table_units_tags_and_reference_ranges():
+    units = dcf.parse_va_equipment_table(va("74085_table.txt"))
+    assert sorted((u["count"], u["kw_each"]) for u in units) == [
+        (1, 600.0), (1, 750.0), (1, 1600.0), (1, 2000.0), (6, 2500.0), (90, 2500.0)]
+    assert round(dcf.sum_fleet(units), 2) == 244.95
+
+
+def test_va_table_bare_parenthesis_counts():
+    units = dcf.parse_va_equipment_table(va("74342_table.txt"))
+    assert sorted((u["count"], u["kw_each"]) for u in units) == [
+        (1, 400.0), (1, 600.0), (1, 750.0), (2, 750.0), (2, 2000.0), (44, 2800.0), (52, 2750.0)]
+    assert round(dcf.sum_fleet(units), 2) == 273.45
+
+
+def test_va_table_one_engine_per_row_with_ekw_on_its_own_line():
+    units = dcf.parse_va_equipment_table(va("73643_rows.txt"))
+    assert units and all(u["count"] == 1 and u["kw_each"] == 2500.0 for u in units)
+
+
+def test_va_table_word_counts_and_wrapped_references():
+    units = dcf.parse_va_equipment_table(va("74086_table.txt"))
+    assert sorted((u["count"], u["kw_each"]) for u in units) == [(1, 750.0), (10, 2250.0), (28, 2250.0)]
+
+
+def test_va_table_spaced_thousands_and_prefixed_ranges():
+    units = dcf.parse_va_equipment_table(va("72367_range.txt"))
+    u = one(units)
+    assert u["count"] == 7 and u["kw_each"] == 2000.0
+
+
+def test_va_table_wins_in_extract_fleet_and_names_its_basis():
+    fleet = dcf.extract_fleet(va("74232_table.txt"))
+    assert fleet["method"] == "equipment table"
+    assert round(dcf.sum_fleet(fleet["units"]), 3) == 142.588
+    assert dcf.classify(dcf.sum_fleet(fleet["units"]), 50, True) == "at_threshold"
+
+
+def test_va_table_ignores_text_without_a_table():
+    assert dcf.parse_va_equipment_table("Each engine shall operate at 300 ekW (electrical kilowatt) output.") == []
+
+
+def _va_sum(name):
+    units = dcf.parse_va_equipment_table(va(name))
+    return sum(u["count"] for u in units), round(dcf.sum_fleet(units), 2), units
+
+
+def test_va_table_alternative_models_are_one_row():
+    # Aligned IAD03: "(48) Caterpillar C175-16 and/or Caterpillar 3516E", two 3,000 ekW ratings for one row
+    assert _va_sum("74247_alternate_models.txt")[:2] == (50, 146.0)
+
+
+def test_va_table_row_without_rating_takes_the_row_above():
+    # Scout: "Thirty-six (36) Cummins ... with SCR controls" has no rating cell of its own
+    n, mw, units = _va_sum("52629_inherited_row.txt")
+    assert (n, mw) == (92, 272.0)
+    assert [u["count"] for u in units if u.get("uncertain")] == [36]
+
+
+def test_va_table_spaced_hyphen_count_words():
+    # Vantage VA16: "Twenty- two (22)" over "EG-01 through EG-22"
+    assert _va_sum("74287_split_words.txt")[:2] == (22, 60.5)
+
+
+def test_va_table_rating_split_over_lines_and_mwe_turbines():
+    # Vantage VA2: "2,750" and "ekW" on separate lines; eight 16.5 MWe gas turbines
+    n, mw, units = _va_sum("74242_split_units_mwe.txt")
+    assert (n, mw) == (59, 272.25)
+    assert (8, 16500.0) in [(u["count"], u["kw_each"]) for u in units]
+
+
+def test_va_table_plain_kw_in_previously_permitted_table():
+    # Amazon DCA-51: older rows are rated "2,000 kW (each unit)"
+    assert _va_sum("74198_plain_kw.txt")[:2] == (17, 44.5)
+
+
+def test_va_table_count_goes_to_its_own_row():
+    # Microsoft AVC43: "Forty (40) ... 3,100 kWe, each" then "Two (2) ... 500 kWe, each"
+    assert _va_sum("53071_counts_by_row.txt")[:2] == (42, 125.0)
+
+
+def test_va_table_fire_pumps_never_take_a_count_or_rating():
+    # Microsoft Manassas: one 750 ekW gen-set, twenty 3,100 ekW, two 110 bhp fire pumps
+    assert _va_sum("74237_fire_pumps.txt")[:2] == (21, 62.75)
+
+
+def test_va_table_either_size_row_takes_the_larger_rating():
+    # QTS Richmond V: 247 sets at "2,500 kW each Or, 2,250 kW each", plus eight 1,250 kW house sets
+    assert _va_sum("53259_or_sizes.txt")[:2] == (255, 627.5)
+    # QTS Richmond: twelve rows; the 99-engine row allows 2,500 kW or 2,250 kW
+    assert _va_sum("51232_or_sizes_large.txt")[:2] == (544, 1331.15)
+
+
+def test_va_table_derated_figure_is_not_a_second_engine():
+    # CyrusOne Northern Virginia: "1,500 ekW (de-rated to 1,125 ekW)" is one set at nameplate
+    assert _va_sum("74164_derated.txt")[:2] == (21, 49.5)
+
+
+# Virginia sweep, 2026-12-01: the batch agents recounted these permits by hand (batches/us-va/shards/_state.parts,
+# dc_group1, dc_group2, dc_group3 and dc_group6). Where a figure differs from the agent's, the permit gives a
+# de-rated or limited figure and GEM records nameplate (M603).
+
+def test_va_table_regulation_and_or_is_not_a_model_choice():
+    # RagingWire VA1: two rows of 2,000 kW engines (7 and 12 units); "9 VAC 5-50-410 and/or 9 VAC 5-60-100"
+    # in the requirements column does not make them alternatives
+    assert _va_sum("73954_vac_and_or.txt")[:2] == (19, 38.0)
+
+
+def test_va_table_count_after_the_reference_column():
+    # Amazon IAD-169: "7, 9, 11, 13,   (24) Caterpillar Model" and "1 through 6,   (12) Caterpillar"
+    assert _va_sum("74244_counts_after_refs.txt")[:2] == (40, 95.2)
+
+
+def test_va_table_conditions_after_the_table_are_not_rows():
+    # CyrusOne Kincora: "the one hundred two (102) emergency diesel engine gen-sets" and a stack test at
+    # "(1687.5 ekW)" sit in the conditions; "MTU ... and/or Caterpillar 3516C" ten lines apart is one row
+    assert _va_sum("74114_conditions_after_table.txt")[:2] == (102, 229.0)
+
+
+def test_va_table_rating_above_its_count():
+    # Amazon IAD-55: each row's "2,500 kW" sits one line above "Three (3) Caterpillar model ..."
+    assert _va_sum("74052_rating_above_count.txt")[:2] == (93, 211.85)
+
+
+def test_va_table_second_maker_further_down_is_one_row():
+    # Aligned UUNET: "Forty (40) ... Caterpillar Model 3516E and/or Caterpillar Model C175", 3,000 ekW each
+    assert _va_sum("74169_maker_alternate.txt")[:2] == (110, 276.0)
+
+
+def test_va_table_ends_at_flush_left_prose():
+    # Amazon IAD-12: "The facility previously operated a different unit using Ref. No. 24 ... rated at 2,500 ekW"
+    assert _va_sum("73860_prose_after_table.txt")[:2] == (95, 240.75)
+
+
+def test_va_table_engines_being_replaced_are_left_out():
+    # Amazon IAD-6: "Equipment Being Replaced at IAD-6" lists two 1,825 kW engines that are leaving
+    n, mw, units = _va_sum("73355_replaced_table.txt")
+    assert (n, mw) == (41, 97.83)
+    assert sum(u["count"] for u in units if u["kw_each"] == 1825.0) == 1   # the one that stays
+
+
+def test_va_table_derated_from_counts_one_engine_at_nameplate():
+    # Vantage: "750 ekW (de-rated from 1,000 ekW)" is one engine at 1,000 ekW (the agent used 750: 233.85)
+    assert _va_sum("74171_derated_from.txt")[:2] == (91, 234.1)
+    # Amazon IAD-180: "1,000 ekW (de-rated from 1,250 ekW)", two sets (the agent used 1,000: 134 and 352.85)
+    assert _va_sum("74323_derated_from_two.txt")[:2] == (134, 353.35)
+
+
+def test_va_table_derated_to_in_a_lower_cell():
+    # Amazon IAD-870: "1,000 ekW", then "de-rated to" and "750 ekW" two lines down: two sets at 1,000 ekW
+    assert _va_sum("74329_derated_to_below.txt")[:2] == (196, 531.8)
+    # Stack NVA06A: "1,600 ekW de-rated to 1,765 bhp / 1,200 ekW" (the agent used the limited figures: 128.1)
+    assert _va_sum("74269_derated_to_beside.txt")[:2] == (44, 128.85)
+
+
+def test_va_table_scanned_capacity_header():
+    # Amazon IAD-146: the scan reads the column header as "Capacil"
+    assert _va_sum("74181_ocr_header.txt")[:2] == (46, 114.0)
+
+
+def test_va_table_fire_pump_ratings_are_not_rows():
+    # Darab Ventures: "Two (2) Clarke ... fire pump diesel engine 48 kW" under the 131-engine row; the pump's
+    # rating must not take the 131 (16 x 4,000 + 131 x 3,100 + 11 x 4,000 + 90 x 3,000 ekW)
+    assert _va_sum("74234_fire_pump_ratings.txt")[:2] == (248, 784.1)
+    # Hayden: "55 ekW" six lines under "One (1) Clarke Fire Pump"
+    assert _va_sum("74163_fire_pump_far_above.txt")[:2] == (253, 390.5)
+
+
+def test_va_table_andor_sizes_and_derating_note_of_the_next_row():
+    # QTS Manassas: "(103) MTU 16V4000G84S and/or Caterpillar 3516C" at 2,250 or 2,500 ekW is one row at 2,500;
+    # Gen53 "1,600 ekW (de-rated from 2,561 bhp 1,750 ekW)" is one engine at 1,750; the 2,500 ekW row above
+    # it keeps its own count (the agent used 1,600: 387.85)
+    assert _va_sum("74161_andor_sizes_and_derating.txt")[:2] == (159, 388.0)
+
+
+def test_va_table_either_model_row_and_long_tables():
+    # Stack 74224: "(21) ... consisting of either Caterpillar C175-16 and/or Kohler KD3000", 3,000 ekW each
+    assert _va_sum("74224_either_models.txt")[:2] == (44, 128.25)
+    # Digital Loudoun 73670: building tables run over several pages with no end marker
+    assert _va_sum("73670_long_table.txt")[:2] == (143, 283.18)

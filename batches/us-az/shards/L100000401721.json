@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "plant_id": "L100000401721",
+  "plant_name": "Arlington Valley energy facility",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:36:46-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401867",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) was read from the Operating sheet at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.\n\nStatus:\n- Plant 55282, generators CTG1, CTG2 and STG1, all show status \"(OP) Operating\", with no planned retirement year and no entry on the Retired sheet.\n\nOwner:\n- The entity name on all three rows is \"Arlington Valley LLC\", the same as GEM's owner. No change of owner was found."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The EIA-860M Operating sheet lists the three generators under sector \"IPP Non-CHP\", which is an independent power producer selling to the grid. Sector does not name backup service, so the table does not say outright that the unit is not backup power.\n- The unit is a 713 MW combined cycle plant with a 2002 start, so it supplies routine power. The value \"no\" stays."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA table for October 2026 still lists all three generators operating. Nameplate capacity adds to 713 MW (198 + 198 + 317), matching GEM. No retirement, mothballing or owner change was found in that table. A web search on December 1, 2026 found no news of a retirement or sale. Capital Power's Arlington Valley page at https://www.capitalpower.com/operations/arlington-valley/ still describes the plant as running and selling its power to Arizona Public Service."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401867",
+   "concern_type": "Capacity (MW)",
+   "question": "Should the 20 MW uprate planned for March 2027 be noted?",
+   "finding": "The EIA-860M table for October 2026 lists a planned uprate of 20 MW of summer capacity on generator CTG1 in March 2027.",
+   "recommendation": "Leave capacity at 713 MW, which is nameplate. Add a line to Notes if the team tracks uprates.",
+   "note": "Source: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55282, generator CTG1, columns Planned Uprate Year 2027, Planned Uprate Month 3 and Planned Uprate of Summer Capacity 20.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read with pandas."
+  }
+ ]
+}

@@ -1,0 +1,3371 @@
+{
+ "meta": {
+  "task": "Arizona statewide merge of the scope-wide parts",
+  "state": "Arizona",
+  "kind": "statewide",
+  "generated": "2026-12-01T15:10:33-05:00",
+  "done": true,
+  "searched": [
+   "Read the harvested Arizona Corporation Commission docket list, batches/us-az/harvest/psc_dockets.json, 506 dockets.",
+   "Read the full document lists for the Sunridge, Saguaro, Steele and Eagle Eye dockets through the eDocket service at efiling.azcc.gov.",
+   "L-21424A-26-0431-00271 Steele Energy Center: 1,420 MW gas combined cycle in Pinal County, added as a new plant.",
+   "L-21419A-26-0314-00266 Sunridge Power: 1,360 MW gas combined cycle in Pinal County, added as a new plant.",
+   "L-00000D-26-0441 Arizona Public Service Saguaro expansion: two 360 MW gas turbines, added as GT3 and GT4 at the GEM Saguaro plant.",
+   "L-21418A-26-0282 Eagle Eye: up to 700 MW of LM6000 gas turbines near Wenden, certificate granted, added as a new plant.",
+   "L-00000B-26-0375-00268 Marigold Thermal Plant: three 7F.05 turbines of 225 MW, 675 MW, already in GEM as L100001083391; no change.",
+   "L-00000B-26-0363 Salt River Project 230 kilovolt lines to the new Marigold substation: lines serving solar and batteries, no plant.",
+   "L-21323A-26-0244 Mariposa: a power line for solar and batteries, no gas.",
+   "L-21422A-26-0416 Pegasus: solar, no gas.",
+   "L-21314A-24-0144-00233 Project Bella: matches the GEM plant Cazador del Sol, L100001026094; no change.",
+   "UNS Electric Black Mountain dockets ending 0056 and 0270: the new units are already in GEM as units 3 to 6; the plant check covers them.",
+   "Harquahala dockets 24-0098 and 25-0169: power lines for solar and batteries, no gas.",
+   "ALS-00000A-22-0320, ALS-00000A-23-0063 and RLS-00000A-23-0251: Siting Committee rules and policy, no plant.",
+   "E-01345A-24-0185: accounting for the Cholla closure; Cholla is in GEM as retired.",
+   "E-01345A-84-0303, 86-0062, 86-0105 and 91-0188: Palo Verde nuclear plant, out of scope.",
+   "E-01933A-80-0270, 81-0343 and 82-0259: Tucson Electric Power financing and accounting, no new plant.",
+   "L-00000A, B, D, 21308A and 21309A-75-0127-00022: the Palo Verde nuclear certificate, out of scope.",
+   "L-00000A-77-0036 and L-00000A-80-0281: Southern California Edison power lines, no plant.",
+   "L-00000A-83-0336: a Nevada Power 345 kilovolt line, no plant.",
+   "L-00000C-83-0335: a Tucson Electric Power certificate for a power line, no plant.",
+   "L-00000D-24-0156-00234: Redhawk expansion with eight LM6000 units of 49.6 MW, already in GEM as Red Hawk unit GT, 396.8 MW, under construction.",
+   "L-00000D-73-0000-00007: the Cholla coal units, with a later gas conversion mention; Cholla is retired in GEM.",
+   "L-00000D-79-0006: Cholla unit 5, coal, 1979, out of scope.",
+   "L-00000D-81-0443 and L-00000D-82-0409: Arizona Public Service and San Diego Gas and Electric power lines, no plant.",
+   "L-00000J-99-0092: West Phoenix units CC4 and CC5, built and in GEM as CC1 and CC2.",
+   "L-00000J-99-0095: four 530 MW combined cycle units near Wintersburg, which became Redhawk; two were built and the rest were dropped well before 2020, outside GEM's window.",
+   "L-00000N-99-0097: Morenci Water and Electric; despite the title it is a 345 kilovolt line and the Copper Verde substation, amended in 2023 by Decision 78998; no plant.",
+   "L-00000Z-83-0334: a 161 kilovolt line, no plant.",
+   "L-21185A-22-0072 and L-21185A-22-0273: power line for the HV Sunrise solar project, no gas.",
+   "L-21206A-22-0243: Maricopa Energy Center, 550 MW of solar, no gas.",
+   "L-21229A-23-0050: Centennial Flats, a line for solar and storage, no gas.",
+   "L-21234A-23-0076: Belmont, solar, no gas.",
+   "L-21254A-23-0184: Aurora Solar, no gas.",
+   "L-21282A-23-0326: Wilmot, solar and storage, no gas.",
+   "L-21284A-23-0335: Sundog, solar, no gas.",
+   "L-21322A-24-0208: Atlas North, solar, no gas.",
+   "L-21324A-24-0210: Selma, 150 MW of solar, no gas.",
+   "L-21344A-24-0273: Ranegras Plains, a 500 kilovolt line, no plant.",
+   "L-21375A-25-0252: Eloy Valley III, 400 MW of solar and storage, no gas.",
+   "L-21381A-26-0001: Vulcan Solar, no gas.",
+   "L-21390A-26-0045: Silver King Solar, no gas.",
+   "Tried the Arizona business entity search three ways for Steele Energy Center LLC, Sunridge Power LLC and EAGL LLC: the old ecorp address redirects to arizonabusinesscenter.azcc.gov, that page needs a Cloudflare Turnstile check, and its search service at api-azbusinessconnectonline.azcc.gov returns 401 Authentication Failed.",
+   "Ran entity_lookup.py on Steele Energy Center, Southwestern Power Group, Sunridge Power, Kindle Energy, EAGL, BNC DEVCO and BrightNight; only Kindle Energy and BrightNight Power Marketing exist in GEM, and neither is the named applicant.",
+   "Berkeley Lab queue file 2025 edition, every Arizona row for APS, SRP, TEP and WAPA",
+   "interconnection.fyi project pages for each of the 78 requests",
+   "OATI OASIS queue pages for APS, SRP and TEP",
+   "EIA-860M October 2026 Operating and Planned sheets for plants 6088 and 69595",
+   "TEP 2026 resource plan, Appendix H",
+   "web search: Arizona natural gas power plant 2025 2026 announced",
+   "web search: Arizona data center natural gas generation 2026",
+   "web search: Copia Power Belmont Energy Center gas Tonopah",
+   "web search: Saddleback Generation Station Copia",
+   "web search: Invenergy Arizona gas plants Tallgrass",
+   "web search: APS Cholla conversion natural gas",
+   "web search: Steele Energy Center Arizona; Sunridge Power Arizona; Buckeye gas plant",
+   "web search: Casa Grande data center natural gas",
+   "EPA Clean Air Markets 2026 facility file, every Arizona unit",
+   "EPA Clean Air Markets facilities API (rate limited with the demo key)",
+   "EPA RBLC: old cfpub.epa.gov address, the new cdxoarapps.epa.gov app and its script bundle",
+   "Read the Arizona Public Service 2026 plan in full for gas.",
+   "Arizona Public Service gas in 2030 to 2037, from the 2026 plan: Cholla Unit 1 116 MW in 2029 and Unit 3 271 MW in 2030; Saguaro Future CT 1 and 2, 355 MW each, 2030 in Table 7-1 and 2031 in Attachment D.1(A)(1); Desert Sun Future CC 1 619 MW in 2032 and CC 2 619 MW in 2033; Future CT 3 and 4, 355 MW each, 2033; Future CT 5 and 6, 355 MW each, 2036; Future CT 7 and 8 in 2038 and two 307 MW tolls in 2039 fall after 2037. Diesel microgrid contracts of 32 to 45 MW run 2028 to 2031. The 2023 and 2024 requests for proposals contracted 8,460 MW, pages 78 and 133, and name no gas winner; the 2025 request of April 2026 is in negotiation. Nothing matches the seven 2023 placeholders, L100001081907 to L100001081913, at 512 MW 2032, 448 MW 2033, 486 MW 2035, 80 MW 2030, 863 MW 2031, 206 MW 2036 and 79 MW 2037. No edit is staged on them.",
+   "Coronado conversion: the SRP packet of April 24, 2025, pages 23 to 32, makes the coal to gas case, with an online target of December 2029 on page 31. The SRP progress report, page 8, says the board approved it on June 24, 2025 for late 2029. The 2023 plan, page 27, gives Coronado as 773 MW. The February 2026 packet, page 70, budgets $73 million for it. The June 2026 packet, page 8, lists a closed session on a GE Steam Power contract for Coronado.",
+   "Springerville conversion: the Tucson Electric Power 2026 plan, pages 9, 20 to 22 and 85, converts Units 1 and 2 from 734 MW of coal to 730 MW of gas in 2030, work starting 2029. SRP's Unit 4 conversion is budgeted at $64 million in the February 2026 packet, page 70; the progress report, page 9, says options are still being studied. The 2023 plan, page 27, gives Unit 4 as 415 MW.",
+   "Black Mountain: the UNS Electric 2026 plan, pages 8, 55 and 70, gives four 49 MW turbines, 196 MW, in 2030. GEM has units 3 to 6 at 50 MW each for 2028. This is for the plant task.",
+   "Marigold: the SRP June 18, 2026 packet, page 16, gives 675 MW in service in the second quarter of 2032, target May 2032. GEM has 2033. This is for the plant task.",
+   "Cholla: the plant has no brief, so the two gas conversion units are added here. A July 2026 commission news item on a Cholla reopening was seen in a search; the coal side is for the coal tracker.",
+   "Read the Mesa 2024 plan in full; only a 3 MW microgrid generator is named.",
+   "Searched for the eight cooperatives and Safford: commission dockets by web search, each home page, AEPCO's 2026 annual progress report, Rural Utilities Service reviews, news. No plan was found for any of them.",
+   "The Navopache request page returned not found; the Wayback Machine was offline for a lookup on December 1, 2026.",
+   "The SRP fiscal 2026 annual report returned a web page in place of the PDF and has no saved copy; it was not read.",
+   "Searched for SRP's gas tolling sellers from the 2024 request; none is named anywhere found.",
+   "Owner Arkansas Electric Cooperative Corp: A planner with its own plan in Arkansas. Its Arizona link is a share in Apache and Mohave Energy Park, which AEPCO plans; no Arkansas plan is needed for Arizona.",
+   "Owner Capital Power Corp: A merchant generator. It owns Arlington Valley and Harquahala and sells under contracts; it files no resource plan.",
+   "Owner Seguro Energy Partners LLC: A project developer for Cazador del Sol; not a planner.",
+   "Owner Seguro Energy Partners: The same developer as Seguro Energy Partners LLC; not a planner.",
+   "Owner Gila Bend Power Partners LLC: A project company for the Gila Bend plant; not a planner.",
+   "Owner Sammons Power Development Inc: A merchant developer behind Gila Bend; not a planner.",
+   "Owner Copia Power Devco LLC: A merchant developer for the Griffin Energy Project; not a planner.",
+   "Owner Griffith Energy LLC: The project company for the Griffith plant; not a planner.",
+   "Owner ArcLight Capital Partners LLC: An investment firm that owns Griffith; not a planner.",
+   "Owner Mesquite Power LLC: The project company for the Mesquite plant; not a planner.",
+   "Owner Onward Energy Parent LLC: A merchant owner of Mesquite; not a planner.",
+   "Owner Los Angeles Department of Water & Power: A planner with its own plan in California. Its Arizona link is a share of a coal plant outside GOGPT; its plan names no Arizona gas plant.",
+   "Owner Nevada Power Co: A planner with its own plan in Nevada. Its Arizona link is the same shared plant; its plan names no Arizona gas plant.",
+   "Owner Novo Biopower LLC: A biomass project company; not a planner and not gas.",
+   "Owner South Point Energy Center LLC: The project company for South Point; not a planner.",
+   "Owner Constellation Energy Corp: A merchant generator that owns South Point; not a planner.",
+   "Owner Falcon Power Operating Co: A merchant operator; not a planner.",
+   "Unmatched 1, Lhoist Douglas Lime Manufacturing Plant: a lime plant, not a power plant.",
+   "Unmatched 2, Ehrenberg Compressor Station: a North Baja gas pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 3, El Paso Natural Gas Seligman Compressor Station: a pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 4, BrightNight Power Plant, ADEQ Class I application 114112: this is the Eagle Eye Energy Center, 350 megawatts in La Paz County, added by the docket task as us-az:new:eagle-eye-energy-center.",
+   "Unmatched 5, Valencia Power Plant Nogales in AZURITE: GEM plant Valencia, L100000402345, under another name.",
+   "Unmatched 6, Powell Substation Diesel Project, Page Utility Enterprises, Page: a Class II minor source renewal, application 116037. It is not in the EIA monthly generator file, and Page is a small city served by a 15 megavolt ampere transformer. Under the 50 megawatt bar.",
+   "Unmatched 7, Cholla Generating Station in AZURITE: GEM plant Cholla, L100000103788, a coal plant, under another name.",
+   "Unmatched 8, Gowan Milling herbicide plant, Yuma: a chemical plant, not a power plant.",
+   "Unmatched 9, Casa Grande St. Anthony Lift Station: a sewage lift station, not a power plant.",
+   "Unmatched 10, Casa Grande Compressor Station, Pinal County permit: a pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 11, Oracle Compressor Station, Pinal County permit: a pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 12, APS Fairview Generating Station, Douglas, in ECHO: this is the Arizona Public Service Douglas plant, EIA plant 114, one 26.1 megawatt petroleum liquids unit in the October 2026 EIA monthly generator file. Under the 50 megawatt bar.",
+   "Unmatched 13, APS West Phoenix Power Plant in ECHO: GEM plant West Phoenix, L100000401714, under another name.",
+   "Unmatched 14, Cholla Generating Station in ECHO: GEM plant Cholla, L100000103788, under another name.",
+   "Unmatched 15, Coolidge Generating Station in ECHO: GEM plant Coolidge, L100000401832, under another name.",
+   "Unmatched 16, El Paso Natural Gas Mojave Topock Compressor Station in ECHO: a pipeline compressor station, mechanical drive, not a power plant.",
+   "Unmatched 17, Griffith Power Plant in ECHO: GEM plant Griffith, L100000402304, under another name.",
+   "Unmatched 18, Mesquite Generating Station in ECHO: GEM plants Mesquite, L100000402264 and L100000402078, under another name.",
+   "Unmatched 19, Novo BioPower, Snowflake, in ECHO: a biomass plant, out of scope for GOGPT; GEM's bioenergy tracker has it as Snowflake White Mountain, L100001047605.",
+   "Unmatched 20, Palo Verde Nuclear Generating Station in ECHO: a nuclear plant, out of scope.",
+   "Unmatched 21, Topock LNG Plant 1 cooling water blowdown pond in ECHO: a wastewater pond at the Topock compressor site, not a power plant.",
+   "Unmatched 22, Tri-Cities Energy Landfill power plant, Scottsdale, in ECHO: landfill gas engines, out of scope as landfill gas.",
+   "Unmatched 23, Tucson Electric Power Irvington in ECHO: GEM plant H. Wilson Sundt, L100000103790, the plant's other name.",
+   "Unmatched 24, Valencia Power Plant in ECHO: GEM plant Valencia, L100000402345, under another name.",
+   "Read the Maricopa County hearing notice, application, proposed permit and technical support document for ME-PHX Tech Campus LLC, facility F057422; added as a data center plant.",
+   "Read the Wayback Machine saved copies of the Maricopa County draft permit for Iron Mountain Data Centers, F002655, and the technical support document for LMK-PHX, F003678.",
+   "Read the El Mirage City Council packet of December 3, 2024 for Microsoft PHX83; added as a data center plant.",
+   "Read the Pinal County technical support document for the Grande Valley Data Center, draft permit C31530.000; 16 megawatts of diesel generators, under the bar.",
+   "Read the KJZZ story of September 7, 2026 and the azfamily story of January 9, 2026 on Project Blue; added as a data center plant with capacity blank.",
+   "Read the stopbaccara.com permit analysis and the Maricopa County Planning and Zoning minutes of April 9, 2026 and packet of May 6, 2026 for Project Baccara; both describe the 18 turbine plant GEM already has.",
+   "Read the Maricopa County Planning and Zoning agenda of November 5, 2026. Painted Rock Energy Center, case CPA260011, is a Strata Clean Energy solar and battery project per its staff report at https://www.maricopa.gov/AgendaCenter/ViewFile/Item/10600?fileID=103346, and the Northeast case CPA260012 staff report at https://www.maricopa.gov/AgendaCenter/ViewFile/Item/10601?fileID=103347 also describes solar and battery storage. Neither is gas. Desert Sun on the same agenda is in GEM.",
+   "Read the Maricopa County Planning and Zoning packet of February 11, 2026, cases CPA250009 and Z250027: a 638 acre data center, solar and battery campus in the Harquahala Valley next to an Arizona Public Service gas plant. It names no generator fleet or count, so it is answered as nothing found under data centers.",
+   "Mesa Ellsworth I and II Energy Center, Salt River Project and NextEra, in Mesa council records: battery storage, not gas.",
+   "Pima County Solace Energy Center on Wilmot Road, Mission Clean Energy: solar and battery storage in the county records, not gas.",
+   "Retried Pima County Board of Supervisors events 1746, February 18, 2025, and 1713, December 17, 2024: all four agenda and minutes files opened in full with fetch.py. None mentions a power plant, generators, a data center or natural gas.",
+   "Ran the fetch ladder on air.azdeq.gov: plain curl answered 403; fetch.py passed with the Chrome fingerprint and a clearance cookie. Read the home page, the air permits page and the public notices list; the current air notices are for the Marine Corps Air Station Yuma, South32 Hermosa, CalPortland Rillito and the Maricopa dust general permit. None is a power plant or data center.",
+   "Read the 607 local records in batches/us-az/local_records.md for gas plants and data center generators GEM lacks. Nine bodies post nothing a script can read; each is listed with its clerk under local-planning-records."
+  ],
+  "irp_summary": {},
+  "local_harvest_running": false
+ },
+ "newplants": [
+  {
+   "plant_name": "Steele Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Pinal",
+    "City": "Coolidge",
+    "Latitude": "32.8805",
+    "Longitude": "-111.4572",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Steele Energy Center LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://docket.images.azcc.gov/E000054997.pdf"
+    ],
+    "Owners Data Source": [
+     "https://docket.images.azcc.gov/E000054997.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000054997.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Steele Energy Center LLC application for a Certificate of Environmental Compatibility, filed October 15, 2026. The text says the net nameplate capacity of the project is 1,420 megawatts from two one-on-one combined cycle blocks with GE Vernova 7HA.03 turbines. It names Southwestern Power Group as the parent, gives commercial operation in the fourth quarter of 2032, and the air permit form inside gives 32 degrees 52 minutes 49.81 seconds north. The verifier passed on 1,420, 7HA.03, Southwestern Power Group, fourth quarter of, 2032 and the coordinate."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://docket.images.azcc.gov/E000054997.pdf"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "Steele Energy Center LLC filed for a Certificate of Environmental Compatibility with the Arizona Corporation Commission on October 15, 2026. The docket is L-21424A-26-0431-00271. The application is at https://docket.images.azcc.gov/E000054997.pdf. It says the net nameplate capacity of the project is 1,420 megawatts. The plant is two one-on-one combined cycle blocks with GE Vernova 7HA.03 turbines burning natural gas. The application names the applicant as an affiliate of Southwestern Power Group II, LLC. Neither name is in the GEM entity list, so the owner is the project company. Commercial operation is planned for the fourth quarter of 2032, with construction to start by the fourth quarter of 2029. The site is in Section 19, Township 6 South, Range 9 East, southeast of Coolidge in Pinal County, about 0.3 miles east of East Steele Road and Wheeler Road. The point comes from the air permit form inside the application, which gives 32 degrees 52 minutes 49.81 seconds north and 111 degrees 27 minutes 25.97 seconds west. No satellite comparison was made, so accuracy is approximate. Siting Committee hearings were set for November 30 to December 4, 2026, and the docket was still pending on December 1, 2026. The Arizona business entity search needs a person to pass its Cloudflare check, so the company filing record is listed for a person in the drafts file.",
+   "action": "Create the Steele Energy Center plant in Pinal County, Arizona, with the two combined cycle unit rows below.",
+   "units": [
+    {
+     "unit_name": "CC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "710.0",
+      "Equipment Manufacturer/Model": "GE Vernova 7HA.03",
+      "Start year": "2032"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000054997.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Steele Energy Center LLC application for a Certificate of Environmental Compatibility, filed October 15, 2026. The text says the net nameplate capacity of the project is 1,420 megawatts from two one-on-one combined cycle blocks with GE Vernova 7HA.03 turbines. It names Southwestern Power Group as the parent, gives commercial operation in the fourth quarter of 2032, and the air permit form inside gives 32 degrees 52 minutes 49.81 seconds north. The verifier passed on 1,420, 7HA.03, Southwestern Power Group, fourth quarter of, 2032 and the coordinate."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://docket.images.azcc.gov/E000054997.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "CC1 is one of the two one-on-one combined cycle blocks in the application of October 15, 2026. The application gives 1,420 MW net nameplate for the plant, so each block is 710 MW. The turbine model GE Vernova 7HA.03 and natural gas fuel are in the project description section. Commercial operation is planned for the fourth quarter of 2032. The application does not split dates by block, so both blocks carry 2032."
+    },
+    {
+     "unit_name": "CC2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "710.0",
+      "Equipment Manufacturer/Model": "GE Vernova 7HA.03",
+      "Start year": "2032"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000054997.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Steele Energy Center LLC application for a Certificate of Environmental Compatibility, filed October 15, 2026. The text says the net nameplate capacity of the project is 1,420 megawatts from two one-on-one combined cycle blocks with GE Vernova 7HA.03 turbines. It names Southwestern Power Group as the parent, gives commercial operation in the fourth quarter of 2032, and the air permit form inside gives 32 degrees 52 minutes 49.81 seconds north. The verifier passed on 1,420, 7HA.03, Southwestern Power Group, fourth quarter of, 2032 and the coordinate."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://docket.images.azcc.gov/E000054997.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "CC2 is one of the two one-on-one combined cycle blocks in the application of October 15, 2026. The application gives 1,420 MW net nameplate for the plant, so each block is 710 MW. The turbine model GE Vernova 7HA.03 and natural gas fuel are in the project description section. Commercial operation is planned for the fourth quarter of 2032. The application does not split dates by block, so both blocks carry 2032."
+    }
+   ],
+   "record_id": "us-az:new:steele-energy-center",
+   "source_task": "az-dockets"
+  },
+  {
+   "plant_name": "Sunridge Power",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Pinal",
+    "City": "Red Rock",
+    "Latitude": "32.55311",
+    "Longitude": "-111.391885",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Sunridge Power LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://docket.images.azcc.gov/E000055535.pdf"
+    ],
+    "Owners Data Source": [
+     "https://docket.images.azcc.gov/E000053373.pdf",
+     "https://docket.images.azcc.gov/E000055535.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000053373.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of hearing for the Sunridge Power application, Arizona Corporation Commission docket L-21419A-26-0314-00266. It describes a 1,360 megawatt natural gas combined cycle plant in Pinal County. The verifier passed on 1,360 and Sunridge Power."
+    },
+    {
+     "url": "https://docket.images.azcc.gov/E000055535.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Proposed Certificate of Environmental Compatibility for Sunridge Power. It describes two 680 MW GE Vernova 7HA.03 combined cycle units on land north and south of Sasco Road and names Kindle Energy. The verifier passed on 680 MW GE Vernova, 7HA.03, Sasco Road and Kindle Energy."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "July",
+     "sources": [
+      "https://docket.images.azcc.gov/E000053373.pdf"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "Sunridge Power LLC filed for a Certificate of Environmental Compatibility on July 24, 2026. The docket is L-21419A-26-0314-00266. The notice of hearing at https://docket.images.azcc.gov/E000053373.pdf describes a 1,360 MW natural gas combined cycle plant. The proposed certificate at https://docket.images.azcc.gov/E000055535.pdf describes two 680 MW GE Vernova 7HA.03 units north and south of Sasco Road, about 0.6 miles west of Hollis Road. That is about 3 to 4 miles southwest of Red Rock in Pinal County, in Section 14, Township 10 South, Range 9 East, on about 87 acres. The point 32.55311, -111.391885 is from the Pinal County air permit form on page 43 of the scanned application at https://docket.images.azcc.gov/E000053294.pdf. The Kindle Energy cover letter of February 7, 2026 is on page 42. That file is a large scan the checker cannot read, so the proposed certificate is cited for the location. Accuracy is approximate. The applicant mails through Kindle Energy LLC of Princeton, New Jersey. A hearing exhibit calls Kindle Energy Blackstone's United States power platform. GEM has a Kindle Energy entity, but the documents name Sunridge Power LLC as the applicant, so the owner is the project company. Gas comes from the El Paso Natural Gas pipeline. Power goes out on a 5 mile 500 kilovolt line to the Saguaro substation area, under an arrangement with the Arizona Electric Power Cooperative. Hearings were held September 8 to 11 and November 12 to 13, 2026. The case was still before the Siting Committee on December 1, 2026. The Arizona business entity search could not be read without a person.",
+   "action": "Create the Sunridge Power plant in Pinal County, Arizona, with the two combined cycle unit rows below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "680.0",
+      "Equipment Manufacturer/Model": "GE Vernova 7HA.03",
+      "Start year": "2032"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000053373.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000053373.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://docket.images.azcc.gov/E000054106.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000053373.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of hearing for the Sunridge Power application, Arizona Corporation Commission docket L-21419A-26-0314-00266. It describes a 1,360 megawatt natural gas combined cycle plant in Pinal County. The verifier passed on 1,360 and Sunridge Power."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/E000055535.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Proposed Certificate of Environmental Compatibility for Sunridge Power. It describes two 680 MW GE Vernova 7HA.03 combined cycle units on land north and south of Sasco Road and names Kindle Energy. The verifier passed on 680 MW GE Vernova, 7HA.03, Sasco Road and Kindle Energy."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/E000054106.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Sunridge Power hearing exhibit, a Kindle Energy slide deck. One slide reads Unit 1 expected operational by 2032 and Unit 2 within 18 months. The verifier passed on that sentence."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://docket.images.azcc.gov/E000053373.pdf"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "Unit 1 is one of the two 680 MW GE Vernova 7HA.03 combined cycle units in the proposed certificate. The notice of hearing gives natural gas fuel and the 1,360 MW plant total. The Kindle Energy hearing exhibit says Unit 1 expected operational by 2032."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "680.0",
+      "Equipment Manufacturer/Model": "GE Vernova 7HA.03"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000053373.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000053373.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000053373.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of hearing for the Sunridge Power application, Arizona Corporation Commission docket L-21419A-26-0314-00266. It describes a 1,360 megawatt natural gas combined cycle plant in Pinal County. The verifier passed on 1,360 and Sunridge Power."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/E000055535.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Proposed Certificate of Environmental Compatibility for Sunridge Power. It describes two 680 MW GE Vernova 7HA.03 combined cycle units on land north and south of Sasco Road and names Kindle Energy. The verifier passed on 680 MW GE Vernova, 7HA.03, Sasco Road and Kindle Energy."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://docket.images.azcc.gov/E000053373.pdf"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "Searched the application, the proposed certificate and the hearing exhibits; the exhibit says only that Unit 2 follows Unit 1 within 18 months, and the proposed certificate ties Unit 2 to a long-term offtake agreement, so no year is given."
+     },
+     "researcher_notes": "Unit 2 is one of the two 680 MW GE Vernova 7HA.03 combined cycle units in the proposed certificate. The notice of hearing gives natural gas fuel and the 1,360 MW plant total. Unit 2 is built only once a long-term offtake agreement is signed, per the proposed certificate."
+    }
+   ],
+   "record_id": "us-az:new:sunridge-power",
+   "source_task": "az-dockets"
+  },
+  {
+   "plant_name": "Eagle Eye Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "La Paz",
+    "City": "Wenden",
+    "Other Name(s)": "Eagle Eye Thermal Plant",
+    "Latitude": "33.8773",
+    "Longitude": "-113.4980",
+    "Location accuracy": "approximate",
+    "Owner(s)": "EAGL LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://docket.images.azcc.gov/E000053762.pdf"
+    ],
+    "Owners Data Source": [
+     "https://docket.images.azcc.gov/E000053762.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000053762.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Siting Committee Certificate of Environmental Compatibility for the Eagle Eye project, August 17, 2026. It names the applicant EAGL, LLC, the Eagle Eye Thermal Plant of up to 700 MW with GE LM6000 turbines, and the site near Wenden in La Paz County. The verifier passed on EAGL, LLC, Eagle Eye Thermal Plant, 700, LM6000 and Wenden."
+    },
+    {
+     "url": "https://docket.images.azcc.gov/0000217557.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Arizona Corporation Commission Decision No. 82192 of October 14, 2026, approving the Eagle Eye certificate. The verifier passed on LM6000, Wenden and 700."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "June",
+     "sources": [
+      "https://docket.images.azcc.gov/E000053762.pdf"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "EAGL, LLC applied on June 16, 2026 for a Certificate of Environmental Compatibility for the Eagle Eye project. The docket is L-21418A-26-0282. The Siting Committee granted the certificate on August 17, 2026, at https://docket.images.azcc.gov/E000053762.pdf. The Arizona Corporation Commission approved it in Decision No. 82192 of October 14, 2026, at https://docket.images.azcc.gov/0000217557.pdf. The certificate runs 10 years. It covers the Eagle Eye Thermal Plant of up to 700 MW, from up to fourteen GE LM6000 simple cycle turbines of about 50 MW each. The scanned application at https://docket.images.azcc.gov/E000052281.pdf adds up to three spare turbines, for up to 17, but the cap stays 700 MW. Fuel is natural gas from a new lateral to the El Paso Havasu Crossover pipeline, with ultra low sulfur diesel as a possible backup. Page 13 of that application says EAGL is a subsidiary of BNC DEVCO, LLC, with BrightNight as lead developer. GEM has a BrightNight Power Marketing entity at a Utah plant, but no EAGL entity, so the owner is the project company. The site is in Section 10, Township 6 North, Range 12 West, about two miles north of Wenden in La Paz County. The point 33.8773, -113.4980 is the plant substation at the start of the power line, from page 23 of the scanned application. No satellite comparison was made, so accuracy is approximate. Page 22 of the application puts construction as early as the third quarter of 2027 and the first unit as early as the first quarter of 2029. The project also has 400 MW of solar and 400 MW of batteries, which are outside this record. The Arizona business entity search could not be read without a person.",
+   "action": "Create the Eagle Eye Energy Center plant in La Paz County, Arizona, with the two gas turbine unit rows below.",
+   "units": [
+    {
+     "unit_name": "GT1-7",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "7",
+      "Capacity Per Engine": "50.0",
+      "Capacity (MW)": "350.0",
+      "Equipment Manufacturer/Model": "GE LM6000"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000053762.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Siting Committee Certificate of Environmental Compatibility for the Eagle Eye project, August 17, 2026. It names the applicant EAGL, LLC, the Eagle Eye Thermal Plant of up to 700 MW with GE LM6000 turbines, and the site near Wenden in La Paz County. The verifier passed on EAGL, LLC, Eagle Eye Thermal Plant, 700, LM6000 and Wenden."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/0000217557.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Arizona Corporation Commission Decision No. 82192 of October 14, 2026, approving the Eagle Eye certificate. The verifier passed on LM6000, Wenden and 700."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://docket.images.azcc.gov/E000053762.pdf"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "Searched the certificate, the commission decision and the scanned application; only the scanned application gives dates, on page 22, with the first unit as early as the first quarter of 2029 and the last online by the fourth quarter of 2030, and the checker cannot read that scan."
+     },
+     "researcher_notes": "GT1-7 is half of the up to fourteen GE LM6000 simple cycle turbines of about 50 MW each in the certificate, which caps the plant at 700 MW. The split into two groups of seven follows the pending state air permit application for a first phase of 350 MW, described in the scanned application."
+    },
+    {
+     "unit_name": "GT8-14",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "7",
+      "Capacity Per Engine": "50.0",
+      "Capacity (MW)": "350.0",
+      "Equipment Manufacturer/Model": "GE LM6000"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000053762.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Siting Committee Certificate of Environmental Compatibility for the Eagle Eye project, August 17, 2026. It names the applicant EAGL, LLC, the Eagle Eye Thermal Plant of up to 700 MW with GE LM6000 turbines, and the site near Wenden in La Paz County. The verifier passed on EAGL, LLC, Eagle Eye Thermal Plant, 700, LM6000 and Wenden."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/0000217557.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Arizona Corporation Commission Decision No. 82192 of October 14, 2026, approving the Eagle Eye certificate. The verifier passed on LM6000, Wenden and 700."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://docket.images.azcc.gov/E000053762.pdf"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "Searched the certificate, the commission decision and the scanned application; only the scanned application gives dates, on page 22, with the first unit as early as the first quarter of 2029 and the last online by the fourth quarter of 2030, and the checker cannot read that scan."
+     },
+     "researcher_notes": "GT8-14 is half of the up to fourteen GE LM6000 simple cycle turbines of about 50 MW each in the certificate, which caps the plant at 700 MW. The split into two groups of seven follows the pending state air permit application for a first phase of 350 MW, described in the scanned application."
+    }
+   ],
+   "record_id": "us-az:new:eagle-eye-energy-center",
+   "source_task": "az-dockets"
+  },
+  {
+   "plant_name": "North Loop power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "record_id": "us-az:new:north-loop-power-station",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Pima County",
+    "City": "",
+    "Latitude": "32.401",
+    "Longitude": "-111.1262",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Tucson Electric Power [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.google.com/maps?q=32.401,-111.1262"
+    ],
+    "Owners Data Source": [
+     "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "values": [
+      "North Loop",
+      "Tucson Electric Power",
+      "26.8"
+     ],
+     "ok": true,
+     "note": "Operating sheet, rows for plant 6088."
+    },
+    {
+     "url": "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+     "values": [
+      "North Loop Unit 1",
+      "North Loop Unit 4"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.401,-111.1262",
+     "values": [
+      "32.401,-111.1262"
+     ],
+     "ok": true,
+     "note": "The pin is at 32.401, -111.1262, the point EIA gives for the plant."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": [
+    "City: EIA gives no city and TEP names none. The point sits north of Tucson near Marana in Pima County.",
+    "Exact point: no satellite comparison was made for the EIA point."
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in the full export is named North Loop or carries EIA plant ID 6088. The nearest Tucson Electric Power gas plants in GEM are H. Wilson Sundt and Irvington, both in Tucson and more than 25 kilometers away."
+   },
+   "researcher_notes": "North Loop is an operating Tucson Electric Power gas turbine plant that GEM does not have. The EIA-860M file for October 2026 lists it on the Operating sheet as plant 6088, rows 6022 to 6025. Generators 1, 2 and 3 are 27 MW each and started in December 1972. Generator 4 is 26.8 MW and started in July 2001. All four are natural gas combustion turbines in Pima County, at latitude 32.401 and longitude -111.1262. TEP's 2026 resource plan lists North Loop Units 1 to 4 in Appendix H, Table 12, on pages 164 and 165, and says the combustion turbines are 100 percent owned by TEP. The plant total is 107.8 MW. Each unit is under 50 MW, but the plant total is over the bar, so it is added.",
+   "action": "Add North Loop power station as a new plant with four gas turbine units owned by Tucson Electric Power.",
+   "units": [
+    {
+     "unit_name": "Unit 1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "27",
+      "Start year": "1972"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "North Loop"
+       ],
+       "ok": true,
+       "note": "Operating sheet, plant 6088, generator 1."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1972,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Operating sheet for October 2026, plant 6088 generator 1, gives 27 MW, Natural Gas Fired Combustion Turbine, prime mover GT, operating since December 1972. TEP's 2026 resource plan lists North Loop Unit 1 in Appendix H, Table 12."
+    },
+    {
+     "unit_name": "Unit 2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "27",
+      "Start year": "1972"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "North Loop"
+       ],
+       "ok": true,
+       "note": "Operating sheet, plant 6088, generator 2."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1972,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Operating sheet for October 2026, plant 6088 generator 2, gives 27 MW, Natural Gas Fired Combustion Turbine, prime mover GT, operating since December 1972. TEP's 2026 resource plan lists North Loop Unit 2 in Appendix H, Table 12."
+    },
+    {
+     "unit_name": "Unit 3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "27",
+      "Start year": "1972"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "North Loop"
+       ],
+       "ok": true,
+       "note": "Operating sheet, plant 6088, generator 3."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1972,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Operating sheet for October 2026, plant 6088 generator 3, gives 27 MW, Natural Gas Fired Combustion Turbine, prime mover GT, operating since December 1972. TEP's 2026 resource plan lists North Loop Unit 3 in Appendix H, Table 12."
+    },
+    {
+     "unit_name": "Unit 4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "26.8",
+      "Start year": "2001"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "North Loop",
+        "26.8"
+       ],
+       "ok": true,
+       "note": "Operating sheet, plant 6088, generator 4."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2001,
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Operating sheet for October 2026, plant 6088 generator 4, gives 26.8 MW, Natural Gas Fired Combustion Turbine, prime mover GT, operating since July 2001. TEP's 2026 resource plan lists North Loop Unit 4 in Appendix H, Table 12."
+    }
+   ],
+   "source_task": "az-federal"
+  },
+  {
+   "plant_name": "Saddleback Generation Station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "record_id": "us-az:new:saddleback-generation-station",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa County",
+    "City": "Tonopah",
+    "Latitude": "33.410034",
+    "Longitude": "-113.1694",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Copia Power Devco [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.google.com/maps?q=33.410034,-113.1694"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.abc15.com/news/business/copia-power-seeks-rezoning-for-3-100-acre-solar-and-data-center-project-near-phoenix"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "values": [
+      "Saddleback Generation Station",
+      "Copia Power"
+     ],
+     "ok": true,
+     "note": "Planned sheet, plant 69595."
+    },
+    {
+     "url": "https://www.google.com/maps?q=33.410034,-113.1694",
+     "values": [
+      "33.410034,-113.1694"
+     ],
+     "ok": true,
+     "note": "The pin is at 33.410034, -113.1694, the point EIA gives for the plant."
+    },
+    {
+     "url": "https://www.abc15.com/news/business/copia-power-seeks-rezoning-for-3-100-acre-solar-and-data-center-project-near-phoenix",
+     "values": [
+      "gas generation facility",
+      "Tonopah",
+      "Copia"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.connectcre.com/stories/w-valley-data-center-developer-building-massive-energy-system/",
+     "values": [
+      "gas generation facility",
+      "Copia"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.energy-storage.news/nextera-brightnight-and-cordelio-seek-gen-tie-permits-for-550mw-of-arizona-solar-plus-bess/",
+     "values": [
+      "Delaney substation",
+      "Belmont"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+     "values": [
+      "Delaney 500kV"
+     ],
+     "ok": true,
+     "note": ""
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": 2026,
+     "period": "",
+     "period_note": "Only the year is known.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": [
+    "Exact point: EIA gives one point and no site plan was found. No satellite comparison was made for the point.",
+    "Air permit: no Maricopa County or ADEQ permit for Saddleback was found in these searches."
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant is named Saddleback or carries EIA plant ID 69595. Desert Sun power station in GEM has the same point, but APS's own Title V permit application of 2026-05-14 puts Desert Sun near Painted Rock Road and West Powerline Road in Gila Bend, a different site with a different owner; a question on Desert Sun asks for its point to be moved. Harquahala generating project is about 9 kilometers away and is an operating plant. Griffin Energy Project, another Copia gas project in GEM, has no point and is 500 MW, so it does not match."
+   },
+   "researcher_notes": "Saddleback Generation Station is a planned Copia Power combined cycle gas plant near Tonopah in Maricopa County. The EIA-860M file for October 2026 lists it on the Planned sheet as plant 69595, rows 2128 to 2131: two gas turbines of 375 MW and two steam turbines of 250 MW, 1250 MW in all, planned for December 2030, at latitude 33.410034 and longitude -113.1694. EIA names the operator as Copia Power; the GEM entity is Copia Power Devco. ABC15 and ConnectCRE reported in 2026 that Copia's Belmont Energy Center campus near Tonopah includes a gas generation facility, and Energy-Storage.news says the Belmont project connects at the Delaney substation. The APS queue requests Q474 and Q567 at Delaney 500kV include gas. Saddleback may be the gas part of the Belmont campus, but no source ties the two names together.",
+   "action": "Add Saddleback Generation Station as a new plant with two combined cycle blocks of 625 MW owned by Copia Power Devco.",
+   "units": [
+    {
+     "unit_name": "CC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "625",
+      "Start year": "2030"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "Saddleback Generation Station",
+        "GTGN2",
+        "STGN2",
+        "Natural Gas Fired Combined Cycle"
+       ],
+       "ok": true,
+       "note": "Planned sheet, plant 69595."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "",
+       "period_note": "Only the year is known. The plant first appears in the 2026 EIA-860M Planned sheet.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Planned sheet for October 2026, plant 69595, lists gas turbine GTGEN at 375 MW and steam turbine STGEN at 250 MW, Natural Gas Fired Combined Cycle, planned for December 2030, status planned with regulatory approvals not started. One gas turbine and its steam turbine make one combined cycle block of 625 MW."
+    },
+    {
+     "unit_name": "CC2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "625",
+      "Start year": "2030"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "Saddleback Generation Station",
+        "GTGN2",
+        "STGN2",
+        "Natural Gas Fired Combined Cycle"
+       ],
+       "ok": true,
+       "note": "Planned sheet, plant 69595."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "",
+       "period_note": "Only the year is known. The plant first appears in the 2026 EIA-860M Planned sheet.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Planned sheet for October 2026, plant 69595, lists gas turbine GTGN2 at 375 MW and steam turbine STGN2 at 250 MW, Natural Gas Fired Combined Cycle, planned for December 2030, status planned with regulatory approvals not started. One gas turbine and its steam turbine make one combined cycle block of 625 MW."
+    }
+   ],
+   "source_task": "az-federal"
+  },
+  {
+   "plant_name": "ME-PHX Tech Campus Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa",
+    "City": "Phoenix",
+    "Other Name(s)": "MD-PHX1",
+    "Latitude": "33.31327",
+    "Longitude": "-111.97685",
+    "Location accuracy": "approximate",
+    "Owner(s)": "ME-PHX Tech Campus LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=33.31327,-111.97685&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Maricopa County Air Quality Department public hearing notice for ME-PHX Tech Campus LLC, facility F057422. It gives the site as 4801 East Thistle Landing Drive in Phoenix and sets the hearing for December 14, 2026. The verifier passed on the name, 4801 and December 14."
+    },
+    {
+     "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The ME-PHX Tech Campus LLC air permit application to the Maricopa County Air Quality Department, facility F057422. The engine table lists Caterpillar C175-16 diesel engines rated 4,423 brake horsepower and 3,000 kilowatts each. The text gives the address 4801 East Thistle Landing Drive and the commercial operation dates by building: Building 1 in the second quarter of 2027, the second building in the first quarter of 2028, Building 3 in the third quarter of 2028. The verifier passed on C175-16, 3,000, 4801 East Thistle Landing and Q2 2027."
+    },
+    {
+     "url": "https://www.maricopa.gov/DocumentCenter/View/124802",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The proposed Maricopa County permit for ME-PHX Tech Campus LLC. The equipment list names Caterpillar C175-16 Tier 2 emergency engines. The verifier passed on C175-16 and Tier 2."
+    },
+    {
+     "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Maricopa County technical support document for ME-PHX Tech Campus LLC. It describes the site as a data center with 72 Caterpillar C175-16 emergency diesel generators. The verifier passed on C175-16, 72 and data center."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=33.31327,-111.97685&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 33.31327, -111.97685, the Census geocoder point for 4801 East Thistle Landing Drive, Phoenix, Arizona 85044. No comparison with the buildings in satellite images was made, so accuracy is approximate."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period_note": "The application and the December 14, 2026 hearing notice are from 2026. Neither gives the month the application was filed.",
+     "sources": [
+      "https://www.maricopa.gov/DocumentCenter/View/124799"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "ME-PHX Tech Campus LLC applied to the Maricopa County Air Quality Department for a non Title V permit for a data center campus at 4801 East Thistle Landing Drive in Phoenix. The facility number is F057422 and the proposed permit is P0015353. The hearing notice at https://www.maricopa.gov/DocumentCenter/View/124799 sets a public hearing for December 14, 2026. The application at https://www.maricopa.gov/DocumentCenter/View/124800 lists Caterpillar C175-16 diesel engines in its engine table, each 4,423 brake horsepower and 3,000 kilowatts. The technical support document at https://www.maricopa.gov/DocumentCenter/View/124803 gives 72 engines in all. That is 216 megawatts for the three buildings now in the permit. The application describes a five building campus with a 257 megawatt utility substation and an IT load of 180 megawatts. It says there is no onsite power generation for base load. Buildings 4 and 5 are not in this permit. The application calls the campus MD-PHX1. Its contact is in Menlo Park, California, with a Menlo Equities email address. Neither ME-PHX Tech Campus LLC nor Menlo Equities is in the GEM entity list, so the owner is the permit applicant. The point is the Census geocoder point for the street address.",
+   "action": "Create the ME-PHX Tech Campus Data Center power station in Phoenix, Maricopa County, Arizona, with the three backup generator unit rows below.",
+   "units": [
+    {
+     "unit_name": "B1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Equipment Manufacturer/Model": "Caterpillar C175-16",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "72.0",
+      "Start year": "2027",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Status Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124799"
+      ],
+      "Capacity Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Start Year Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Captive Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Backup Power Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Maricopa County Air Quality Department public hearing notice for ME-PHX Tech Campus LLC, facility F057422. It gives the site as 4801 East Thistle Landing Drive in Phoenix and sets the hearing for December 14, 2026. The verifier passed on the name, 4801 and December 14."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ME-PHX Tech Campus LLC air permit application to the Maricopa County Air Quality Department, facility F057422. The engine table lists Caterpillar C175-16 diesel engines rated 4,423 brake horsepower and 3,000 kilowatts each. The text gives the address 4801 East Thistle Landing Drive and the commercial operation dates by building: Building 1 in the second quarter of 2027, the second building in the first quarter of 2028, Building 3 in the third quarter of 2028. The verifier passed on C175-16, 3,000, 4801 East Thistle Landing and Q2 2027."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Maricopa County technical support document for ME-PHX Tech Campus LLC. It describes the site as a data center with 72 Caterpillar C175-16 emergency diesel generators. The verifier passed on C175-16, 72 and data center."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period_note": "The application and the December 14, 2026 hearing notice are from 2026. Neither gives the month the application was filed.",
+       "sources": [
+        "https://www.maricopa.gov/DocumentCenter/View/124799"
+       ]
+      }
+     ],
+     "researcher_notes": "B1 is the group of 24 Caterpillar C175-16 diesel generators for one data center building. The application engine table gives 3,000 kilowatts each, so 24 times 3.0 is 72.0 megawatts. The application gives commercial operation in the second quarter of 2027. The technical support document gives the 72 engine total for the three buildings."
+    },
+    {
+     "unit_name": "B2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Equipment Manufacturer/Model": "Caterpillar C175-16",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "72.0",
+      "Start year": "2028",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Status Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124799"
+      ],
+      "Capacity Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Start Year Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Captive Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Backup Power Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Maricopa County Air Quality Department public hearing notice for ME-PHX Tech Campus LLC, facility F057422. It gives the site as 4801 East Thistle Landing Drive in Phoenix and sets the hearing for December 14, 2026. The verifier passed on the name, 4801 and December 14."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ME-PHX Tech Campus LLC air permit application to the Maricopa County Air Quality Department, facility F057422. The engine table lists Caterpillar C175-16 diesel engines rated 4,423 brake horsepower and 3,000 kilowatts each. The text gives the address 4801 East Thistle Landing Drive and the commercial operation dates by building: Building 1 in the second quarter of 2027, the second building in the first quarter of 2028, Building 3 in the third quarter of 2028. The verifier passed on C175-16, 3,000, 4801 East Thistle Landing and Q2 2027."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Maricopa County technical support document for ME-PHX Tech Campus LLC. It describes the site as a data center with 72 Caterpillar C175-16 emergency diesel generators. The verifier passed on C175-16, 72 and data center."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period_note": "The application and the December 14, 2026 hearing notice are from 2026. Neither gives the month the application was filed.",
+       "sources": [
+        "https://www.maricopa.gov/DocumentCenter/View/124799"
+       ]
+      }
+     ],
+     "researcher_notes": "B2 is the group of 24 Caterpillar C175-16 diesel generators for one data center building. The application engine table gives 3,000 kilowatts each, so 24 times 3.0 is 72.0 megawatts. The application gives commercial operation in the first quarter of 2028. The technical support document gives the 72 engine total for the three buildings."
+    },
+    {
+     "unit_name": "B3",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Equipment Manufacturer/Model": "Caterpillar C175-16",
+      "Number Of Engines": "24",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "72.0",
+      "Start year": "2028",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Status Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124799"
+      ],
+      "Capacity Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Start Year Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF"
+      ],
+      "Captive Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ],
+      "Backup Power Data Source": [
+       "https://www.maricopa.gov/DocumentCenter/View/124803"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Maricopa County Air Quality Department public hearing notice for ME-PHX Tech Campus LLC, facility F057422. It gives the site as 4801 East Thistle Landing Drive in Phoenix and sets the hearing for December 14, 2026. The verifier passed on the name, 4801 and December 14."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The ME-PHX Tech Campus LLC air permit application to the Maricopa County Air Quality Department, facility F057422. The engine table lists Caterpillar C175-16 diesel engines rated 4,423 brake horsepower and 3,000 kilowatts each. The text gives the address 4801 East Thistle Landing Drive and the commercial operation dates by building: Building 1 in the second quarter of 2027, the second building in the first quarter of 2028, Building 3 in the third quarter of 2028. The verifier passed on C175-16, 3,000, 4801 East Thistle Landing and Q2 2027."
+      },
+      {
+       "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Maricopa County technical support document for ME-PHX Tech Campus LLC. It describes the site as a data center with 72 Caterpillar C175-16 emergency diesel generators. The verifier passed on C175-16, 72 and data center."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period_note": "The application and the December 14, 2026 hearing notice are from 2026. Neither gives the month the application was filed.",
+       "sources": [
+        "https://www.maricopa.gov/DocumentCenter/View/124799"
+       ]
+      }
+     ],
+     "researcher_notes": "B3 is the group of 24 Caterpillar C175-16 diesel generators for one data center building. The application engine table gives 3,000 kilowatts each, so 24 times 3.0 is 72.0 megawatts. The application gives commercial operation in the third quarter of 2028. The technical support document gives the 72 engine total for the three buildings."
+    }
+   ],
+   "record_id": "us-az:new:me-phx-tech-campus-data-center-power-station",
+   "source_task": "az-records"
+  },
+  {
+   "plant_name": "Iron Mountain Phoenix Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa",
+    "City": "Phoenix",
+    "Latitude": "33.45414",
+    "Longitude": "-111.97838",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Iron Mountain Data Centers LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=33.45414,-111.97838&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A saved copy of October 14, 2021 of the Maricopa County Air Quality Department draft permit revision for Iron Mountain Data Centers, LLC, facility F002655, permit P0008382, at 615 North 48th Street, Phoenix. The equipment list on page 3 gives Caterpillar 3516C 3,634 brake horsepower installed 2019, 4 units; MTU DS2500/LS 3,674 brake horsepower installed 2019, 1 unit; MTU DS3000 4,680 brake horsepower installed 2019, 3 units; MTU DS3000 installed 2021, 5 units; MTU DS3000 G94S installed 2021 or later, 22 units; Caterpillar C175-16 4,423 brake horsepower installed 2021, 1 unit. The verifier passed on Iron Mountain Data Centers, 615 N 48TH, MTU DS3000 and 22 units."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=33.45414,-111.97838&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 33.45414, -111.97838, the Census geocoder point for 615 North 48th Street, Phoenix, Arizona 85008. No satellite comparison was made, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2019",
+     "period_note": "The draft permit says installed 2019 and gives no month.",
+     "sources": [
+      "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "The draft permit gives each engine in brake horsepower only. Searched the permit, its technical support document list and the Maricopa County permit pages for a kilowatt rating; none gives one. The engines sum to about 163,000 brake horsepower, roughly 115 megawatts electrical by estimate, so the fleet is well over 50 megawatts."
+   },
+   "researcher_notes": "Iron Mountain Data Centers, LLC holds Maricopa County Air Quality Department permit P0008382 for facility F002655 at 615 North 48th Street in Phoenix. The draft permit revision was posted for comment in 2021. The live county address is gone, so the citation is the Wayback Machine saved copy of October 14, 2021. Page 3 lists 36 emergency diesel generator engines. Fourteen were installed in 2019 and 2021, and 22 MTU DS3000 G94S engines were added by the revision. The permit gives brake horsepower, not kilowatts, so capacity is left blank. The engines sum to about 163,000 brake horsepower, roughly 115 megawatts electrical, well over the 50 megawatt bar. The GEM entity list has Iron Mountain Information Management, the parent company, but not the data center subsidiary, so the owner is the permit holder.",
+   "action": "Create the Iron Mountain Phoenix Data Center power station at 615 North 48th Street, Phoenix, Maricopa County, Arizona, with the two backup generator unit rows below. Before saving, check the current Maricopa County permit P0008382 for whether the 22 added engines are installed.",
+   "units": [
+    {
+     "unit_name": "EG1-14",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "14",
+      "Start year": "2019",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Status Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Capacity Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Start Year Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Captive Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Backup Power Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A saved copy of October 14, 2021 of the Maricopa County Air Quality Department draft permit revision for Iron Mountain Data Centers, LLC, facility F002655, permit P0008382, at 615 North 48th Street, Phoenix. The equipment list on page 3 gives Caterpillar 3516C 3,634 brake horsepower installed 2019, 4 units; MTU DS2500/LS 3,674 brake horsepower installed 2019, 1 unit; MTU DS3000 4,680 brake horsepower installed 2019, 3 units; MTU DS3000 installed 2021, 5 units; MTU DS3000 G94S installed 2021 or later, 22 units; Caterpillar C175-16 4,423 brake horsepower installed 2021, 1 unit. The verifier passed on Iron Mountain Data Centers, 615 N 48TH, MTU DS3000 and 22 units."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2019",
+       "period_note": "The draft permit says installed 2019 for the first engines and gives no month. Searched the permit for a month.",
+       "sources": [
+        "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The draft permit gives each engine in brake horsepower only. Searched the permit, its technical support document list and the Maricopa County permit pages for a kilowatt rating; none gives one. The engines sum to about 163,000 brake horsepower, roughly 115 megawatts electrical by estimate, so the fleet is well over 50 megawatts."
+     },
+     "researcher_notes": "EG1-14 is the 14 engines the draft permit lists as installed in 2019 and 2021: four Caterpillar 3516C, one MTU DS2500, eight MTU DS3000 and one Caterpillar C175-16. They are on page 3 of the draft permit. Start year 2019 is the first installation year the permit gives."
+    },
+    {
+     "unit_name": "EG15-36",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Equipment Manufacturer/Model": "MTU DS3000 G94S",
+      "Number Of Engines": "22",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Status Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Capacity Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Captive Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ],
+      "Backup Power Data Source": [
+       "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A saved copy of October 14, 2021 of the Maricopa County Air Quality Department draft permit revision for Iron Mountain Data Centers, LLC, facility F002655, permit P0008382, at 615 North 48th Street, Phoenix. The equipment list on page 3 gives Caterpillar 3516C 3,634 brake horsepower installed 2019, 4 units; MTU DS2500/LS 3,674 brake horsepower installed 2019, 1 unit; MTU DS3000 4,680 brake horsepower installed 2019, 3 units; MTU DS3000 installed 2021, 5 units; MTU DS3000 G94S installed 2021 or later, 22 units; Caterpillar C175-16 4,423 brake horsepower installed 2021, 1 unit. The verifier passed on Iron Mountain Data Centers, 615 N 48TH, MTU DS3000 and 22 units."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2021",
+       "period": "October",
+       "sources": [
+        "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The draft permit gives each engine in brake horsepower only. Searched the permit, its technical support document list and the Maricopa County permit pages for a kilowatt rating; none gives one. The engines sum to about 163,000 brake horsepower, roughly 115 megawatts electrical by estimate, so the fleet is well over 50 megawatts."
+     },
+     "researcher_notes": "EG15-36 is the 22 MTU DS3000 G94S engines the draft permit revision adds, listed on page 3 as installed 2021 or later. The saved copy of the draft is from October 14, 2021. No later permit or inspection record was found that says they were installed, so the status is the permit stage."
+    }
+   ],
+   "record_id": "us-az:new:iron-mountain-phoenix-data-center-power-station",
+   "source_task": "az-records"
+  },
+  {
+   "plant_name": "Microsoft El Mirage Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa",
+    "City": "El Mirage",
+    "Latitude": "33.56561",
+    "Longitude": "-112.34174",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Microsoft Corp [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=33.56561,-112.34174&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The site plan narrative for Microsoft PHX83, case SPA24-09-01, in the El Mirage City Council packet for December 3, 2024. It places the building on Microsoft's 150.52 acre site at the southeast corner of West Olive Avenue and North Dysart Road. It says 21 diesel-fueled emergency generators will be installed for PHX83, 20 for the data halls and 1 for the administration area, and that PHX80 is built and PHX81 and PHX82 are permitted and under construction. The verifier passed on diesel-fueled emergency generators, PHX83 and Dysart."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=33.56561,-112.34174&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 33.56561, -112.34174, near the southeast corner of West Olive Avenue and North Dysart Road in El Mirage. No satellite comparison was made, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2024",
+     "period": "December",
+     "sources": [
+      "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "The site plan narrative gives the generator count but no kilowatt rating. Searched the El Mirage packet, the Maricopa County Air Quality Department permit lists and notices for Microsoft El Mirage, and news; none gives a rating.",
+    "Start year": "Searched the site plan narrative and the council packet; neither gives a date for PHX83 to start."
+   },
+   "researcher_notes": "Microsoft's El Mirage data center campus sits on a 150.52 acre site at the southeast corner of West Olive Avenue and North Dysart Road in El Mirage, Maricopa County. The site plan narrative for the fourth building, PHX83, case SPA24-09-01, is in the El Mirage City Council packet for December 3, 2024. It says 21 diesel-fueled emergency generators will be installed for PHX83: 20 for the data halls and 1 for the administration area. It gives no kilowatt rating, so capacity is blank. Data center generators of this kind are usually 2 to 3 megawatts each, which would put this one building near or above 50 megawatts. The narrative says PHX80 is built and PHX81 and PHX82 are under construction. No generator count was found for those three buildings, so they are not given unit rows. The owner is Microsoft, the existing GEM entity Microsoft Corp.",
+   "action": "Create the Microsoft El Mirage Data Center power station in El Mirage, Maricopa County, Arizona, with the backup generator unit row below.",
+   "units": [
+    {
+     "unit_name": "PHX83",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "21",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Status Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Captive Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The site plan narrative for Microsoft PHX83, case SPA24-09-01, in the El Mirage City Council packet for December 3, 2024. It places the building on Microsoft's 150.52 acre site at the southeast corner of West Olive Avenue and North Dysart Road. It says 21 diesel-fueled emergency generators will be installed for PHX83, 20 for the data halls and 1 for the administration area, and that PHX80 is built and PHX81 and PHX82 are permitted and under construction. The verifier passed on diesel-fueled emergency generators, PHX83 and Dysart."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "December",
+       "sources": [
+        "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "The site plan narrative gives the generator count but no kilowatt rating. Searched the El Mirage packet, the Maricopa County Air Quality Department permit lists and notices for Microsoft El Mirage, and news; none gives a rating.",
+      "Start year": "Searched the site plan narrative and the council packet; neither gives a date for PHX83 to start."
+     },
+     "researcher_notes": "PHX83 is the group the site plan narrative describes as 21 diesel-fueled emergency generators for the PHX83 building, in the utilities section of the narrative. Technology is internal combustion because these are diesel generator sets."
+    }
+   ],
+   "record_id": "us-az:new:microsoft-el-mirage-data-center-power-station",
+   "source_task": "az-records"
+  },
+  {
+   "plant_name": "Beale Infrastructure Tucson Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Pima",
+    "City": "Tucson",
+    "Other Name(s)": "Project Blue",
+    "Latitude": "32.04851",
+    "Longitude": "-110.77389",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Beale Infrastructure [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study",
+     "https://www.google.com/maps/@?api=1&map_action=map&center=32.04851,-110.77389&zoom=17&basemap=satellite"
+    ],
+    "Owners Data Source": [
+     "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A KJZZ news story of September 7, 2026 about Project Blue. It says the 300 acre project on unincorporated county land near the Pima County Fairgrounds will include 10 data center buildings powered by Tucson Electric Power and a fleet of heavy-duty diesel backup generators, and that the first phase is expected to use 286 megawatts. It names Beale Infrastructure. The verifier passed on Project Blue, diesel backup generators, 286 megawatts, Pima County Fairgrounds and Beale."
+    },
+    {
+     "url": "https://www.google.com/maps/@?api=1&map_action=map&center=32.04851,-110.77389&zoom=17&basemap=satellite",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps satellite view at 32.04851, -110.77389, the geocoder point for the Pima County Fairgrounds, 11300 South Houghton Road, Tucson. The news story places the site near the fairgrounds; the exact parcel was not found, so accuracy is approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Pima County Department of Environmental Quality permit lists and comment notices in the harvest, the Pima County Board of Supervisors records and news; none gives a generator count or rating. A 286 megawatt first phase needs a backup fleet far above 50 megawatts.",
+    "Number Of Engines": "No source gives a count. A Marana council member said hundreds of generators would be needed, which is an opinion, not a permit figure.",
+    "Start year": "Searched the news and county records; none gives a date for the generators to start."
+   },
+   "researcher_notes": "Project Blue is a Beale Infrastructure data center campus on about 300 acres of unincorporated Pima County land near the Pima County Fairgrounds, southeast of Tucson. Pima County approved the land deal in 2025. A KJZZ story of September 7, 2026 says the campus will have 10 data center buildings powered by Tucson Electric Power and a fleet of heavy-duty diesel backup generators, and that the first phase will use 286 megawatts. It says the project is moving through permitting. No air permit, generator count or rating was found, so capacity is blank. The status is pre-construction because the land is secured and the project is in permitting. Beale Infrastructure is not in the GEM entity list.",
+   "action": "Create the Beale Infrastructure Tucson Data Center power station, also called Project Blue, in Pima County, Arizona, with the backup generator unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ],
+      "Status Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ],
+      "Captive Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ],
+      "Backup Power Data Source": [
+       "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A KJZZ news story of September 7, 2026 about Project Blue. It says the 300 acre project on unincorporated county land near the Pima County Fairgrounds will include 10 data center buildings powered by Tucson Electric Power and a fleet of heavy-duty diesel backup generators, and that the first phase is expected to use 286 megawatts. It names Beale Infrastructure. The verifier passed on Project Blue, diesel backup generators, 286 megawatts, Pima County Fairgrounds and Beale."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the Pima County Department of Environmental Quality permit lists and comment notices in the harvest, the Pima County Board of Supervisors records and news; none gives a generator count or rating. A 286 megawatt first phase needs a backup fleet far above 50 megawatts.",
+      "Number Of Engines": "No source gives a count. A Marana council member said hundreds of generators would be needed, which is an opinion, not a permit figure.",
+      "Start year": "Searched the news and county records; none gives a date for the generators to start."
+     },
+     "researcher_notes": "Unit 1 is the fleet the KJZZ story describes as heavy-duty diesel backup generators, in its third paragraph. Technology is internal combustion because these are diesel generator sets."
+    }
+   ],
+   "record_id": "us-az:new:beale-infrastructure-tucson-data-center-power-station",
+   "source_task": "az-records"
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000401712",
+   "plant_name": "Saguaro (AZ) power station",
+   "unit_name": "GT3",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "pre-construction",
+    "Turbine/Engine Technology": "gas turbine",
+    "Capacity (MW)": "360.0",
+    "Equipment Manufacturer/Model": "GE Vernova 7HA.02"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://docket.images.azcc.gov/E000055416.pdf"
+    ],
+    "Status Data Source": [
+     "https://docket.images.azcc.gov/E000055416.pdf"
+    ],
+    "Capacity Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000055416.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of hearing for the Arizona Public Service application to expand the Saguaro plant. It describes about 720 MW of new gas turbines at Saguaro. The verifier passed on 720, Saguaro and Arizona Public Service."
+    },
+    {
+     "url": "https://docket.images.azcc.gov/E000055942.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Proposed Certificate of Environmental Compatibility for the Saguaro expansion. It reads two simple cycle GE Vernova Model 7HA.02 gas turbines units capable of producing 360 megawatts (MW) each. The verifier passed on 360 megawatts, 7HA.02 and Saguaro."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://docket.images.azcc.gov/E000055416.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the notice of hearing, the proposed certificate and the scanned application; only the scanned application, on pages 9 and 15, gives operation in the fourth quarter of 2030 with construction starting in 2028, and the checker cannot read that scan."
+   },
+   "researcher_notes": "GT3 is one of two simple cycle GE Vernova Model 7HA.02 gas turbines capable of producing 360 megawatts each, from the proposed certificate at https://docket.images.azcc.gov/E000055942.pdf. The notice of hearing at https://docket.images.azcc.gov/E000055416.pdf gives about 720 MW in total and names Arizona Public Service. Arizona Public Service filed the application on October 27, 2026, at https://docket.images.azcc.gov/E000055265.pdf. Arizona Public Service has not named the new units, so GT3 and GT4 follow on from the existing GT1 and GT2. The units go on about 210 acres in the northwest part of the site, Sections 14 and 15, Township 10 South, Range 10 East, at 25044 East Camino Adelante Road. Gas comes from a new lateral off the Transwestern pipeline. The hearing was set for December 7 to 11, 2026. These units may overlap one of the seven placeholder stations from the Arizona Public Service 2023 resource plan already in GEM, though none of those is at Saguaro. The resource plan review should settle that.",
+   "source_task": "az-dockets"
+  },
+  {
+   "gem_plant_id": "L100000401712",
+   "plant_name": "Saguaro (AZ) power station",
+   "unit_name": "GT4",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "pre-construction",
+    "Turbine/Engine Technology": "gas turbine",
+    "Capacity (MW)": "360.0",
+    "Equipment Manufacturer/Model": "GE Vernova 7HA.02"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://docket.images.azcc.gov/E000055416.pdf"
+    ],
+    "Status Data Source": [
+     "https://docket.images.azcc.gov/E000055416.pdf"
+    ],
+    "Capacity Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000055416.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of hearing for the Arizona Public Service application to expand the Saguaro plant. It describes about 720 MW of new gas turbines at Saguaro. The verifier passed on 720, Saguaro and Arizona Public Service."
+    },
+    {
+     "url": "https://docket.images.azcc.gov/E000055942.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Proposed Certificate of Environmental Compatibility for the Saguaro expansion. It reads two simple cycle GE Vernova Model 7HA.02 gas turbines units capable of producing 360 megawatts (MW) each. The verifier passed on 360 megawatts, 7HA.02 and Saguaro."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://docket.images.azcc.gov/E000055416.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the notice of hearing, the proposed certificate and the scanned application; only the scanned application, on pages 9 and 15, gives operation in the fourth quarter of 2030 with construction starting in 2028, and the checker cannot read that scan."
+   },
+   "researcher_notes": "GT4 is one of two simple cycle GE Vernova Model 7HA.02 gas turbines capable of producing 360 megawatts each, from the proposed certificate at https://docket.images.azcc.gov/E000055942.pdf. The notice of hearing at https://docket.images.azcc.gov/E000055416.pdf gives about 720 MW in total and names Arizona Public Service. Arizona Public Service filed the application on October 27, 2026, at https://docket.images.azcc.gov/E000055265.pdf. Arizona Public Service has not named the new units, so GT3 and GT4 follow on from the existing GT1 and GT2. The units go on about 210 acres in the northwest part of the site, Sections 14 and 15, Township 10 South, Range 10 East, at 25044 East Camino Adelante Road. Gas comes from a new lateral off the Transwestern pipeline. The hearing was set for December 7 to 11, 2026. These units may overlap one of the seven placeholder stations from the Arizona Public Service 2023 resource plan already in GEM, though none of those is at Saguaro. The resource plan review should settle that.",
+   "source_task": "az-dockets"
+  },
+  {
+   "gem_plant_id": "L100000103788",
+   "plant_name": "Cholla Generating Station",
+   "unit_name": "Unit 1 timepoint 2",
+   "record_id": "L100000103788:new:unit-1-timepoint-2",
+   "irp": true,
+   "checks": [
+    34
+   ],
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Capacity (MW)": "116",
+    "Status": "announced",
+    "Turbine/Engine Technology": "steam turbine",
+    "Start year": "2029",
+    "Owner(s)": "Arizona Public Service Co [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion"
+    ],
+    "Capacity Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ],
+    "Status Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ],
+    "Start Year Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+    ],
+    "Owners Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Arizona Public Service 2026 Integrated Resource Plan, filed October 30, 2026. Table 7-1 on PDF page 130 lists Cholla Re-Power Unit 1 at 116 MW for 2029 and Unit 3 at 271 MW for 2030, both marked announced. Attachment D.1(A)(1) on PDF pages 237 to 240 lists Cholla Gas Repower Unit 1 at 116 MW in 2029 and Unit 3 at 271 MW in 2030 as steam units. Page 51 says construction starts in 2028. The verifier found Cholla Gas Repower, 116 and 271 in the document."
+    },
+    {
+     "url": "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "values": [
+      "380",
+      "Cholla",
+      "2029",
+      "boiler"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/",
+     "values": [
+      "380 MW",
+      "Cholla",
+      "2029"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://api.epa.gov/easey/bulk-files/facility/facility-2026.csv",
+     "values": [
+      "Cholla"
+     ],
+     "ok": true,
+     "note": "EPA Clean Air Markets facility file for 2026 still lists Cholla units 1 and 3."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "Arizona Public Service plans to convert coal Unit 1 at Cholla to burn natural gas. Its 2026 resource plan, filed October 30, 2026, lists the gas unit at 116 MW starting in 2029. Table 7-1 on PDF page 130 gives the size, the year and the status announced. Attachment D.1(A)(1) on PDF pages 237 to 240 lists it as Cholla Gas Repower Unit 1, a steam unit, 116 MW, 2029. Page 51 says the work on Units 1 and 3 begins in 2028. Page 11 counts the Cholla repower, 387 MW in total, in the plan's new gas. GEM has coal Unit 1 at 113.6 MW, retired in 2025. This is a coal to gas conversion. In the web form, rename the coal unit to Unit 1, timepoint 1, clone it, name the clone Unit 1, timepoint 2, and pick the coal unit in the converted from box. The name here has no comma only because the staging check does not allow one. The milestone is the plan filing in October 2026. Arizona Public Service is entity 100000002459 in the entity system, the owner already on the coal units. The plan gives no turbine maker for the converted boilers. Unit 2 and Unit 4 are not converted in the plan.",
+   "action": "Add the gas unit Unit 1, timepoint 2 to Cholla Generating Station as a conversion of coal Unit 1, then tick the IRP box.",
+   "source_task": "az-plans"
+  },
+  {
+   "gem_plant_id": "L100000103788",
+   "plant_name": "Cholla Generating Station",
+   "unit_name": "Unit 3 timepoint 2",
+   "record_id": "L100000103788:new:unit-3-timepoint-2",
+   "irp": true,
+   "checks": [
+    34
+   ],
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Capacity (MW)": "271",
+    "Status": "announced",
+    "Turbine/Engine Technology": "steam turbine",
+    "Start year": "2030",
+    "Owner(s)": "Arizona Public Service Co [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion"
+    ],
+    "Capacity Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ],
+    "Status Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ],
+    "Start Year Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+    ],
+    "Owners Data Source": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Arizona Public Service 2026 Integrated Resource Plan, filed October 30, 2026. Table 7-1 on PDF page 130 lists Cholla Re-Power Unit 1 at 116 MW for 2029 and Unit 3 at 271 MW for 2030, both marked announced. Attachment D.1(A)(1) on PDF pages 237 to 240 lists Cholla Gas Repower Unit 1 at 116 MW in 2029 and Unit 3 at 271 MW in 2030 as steam units. Page 51 says construction starts in 2028. The verifier found Cholla Gas Repower, 116 and 271 in the document."
+    },
+    {
+     "url": "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "values": [
+      "380",
+      "Cholla",
+      "2029",
+      "boiler"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/",
+     "values": [
+      "380 MW",
+      "Cholla",
+      "2029"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://api.epa.gov/easey/bulk-files/facility/facility-2026.csv",
+     "values": [
+      "Cholla"
+     ],
+     "ok": true,
+     "note": "EPA Clean Air Markets facility file for 2026 still lists Cholla units 1 and 3."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "Arizona Public Service plans to convert coal Unit 3 at Cholla to burn natural gas. Its 2026 resource plan, filed October 30, 2026, lists the gas unit at 271 MW starting in 2030. Table 7-1 on PDF page 130 gives the size, the year and the status announced. Attachment D.1(A)(1) on PDF pages 237 to 240 lists it as Cholla Gas Repower Unit 3, a steam unit, 271 MW, 2030. Page 51 says the work on Units 1 and 3 begins in 2028. Page 11 counts the Cholla repower, 387 MW in total, in the plan's new gas. GEM has coal Unit 3 at 312.3 MW, retired in 2025. This is a coal to gas conversion. In the web form, rename the coal unit to Unit 3, timepoint 1, clone it, name the clone Unit 3, timepoint 2, and pick the coal unit in the converted from box. The name here has no comma only because the staging check does not allow one. The milestone is the plan filing in October 2026. Arizona Public Service is entity 100000002459 in the entity system, the owner already on the coal units. The plan gives no turbine maker for the converted boilers. Unit 2 and Unit 4 are not converted in the plan.",
+   "action": "Add the gas unit Unit 3, timepoint 2 to Cholla Generating Station as a conversion of coal Unit 3, then tick the IRP box.",
+   "source_task": "az-plans"
+  }
+ ],
+ "monitor": [
+  {
+   "plant_name": "Invenergy Arizona gas plants",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Invenergy",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/",
+     "values": [
+      "Invenergy",
+      "three"
+     ],
+     "ok": true,
+     "note": ""
+    }
+   ],
+   "researcher_notes": "POWER magazine reported that Invenergy signed a supply deal for three new gas plants in Arizona, with gas from Tallgrass, in Maricopa and Yuma counties. The article names no plant, site, unit or capacity. Check again for an air permit, a siting application or a queue entry. The Maricopa County Board of Supervisors and Planning and Zoning Commission agendas and packets (121 files listed by the county AgendaCenter, 133 text copies read December 1, 2026) name no Invenergy gas plant, rezoning or use permit. Yuma County posts its board agendas as loose uploaded files with no dated index; they were not read and are listed for a person in the drafts file.",
+   "source_task": "az-federal",
+   "record_id": "us-az:watch:invenergy-arizona-gas-plants"
+  },
+  {
+   "plant_name": "Casa Grande Grande Valley data center power station",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "LKY Development",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.kjzz.org/business/2026-10-02/as-casa-grande-commission-approves-massive-data-center-residents-ask-why-are-we-here"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.kjzz.org/business/2026-10-02/as-casa-grande-commission-approves-massive-data-center-residents-ask-why-are-we-here",
+     "values": [
+      "natural gas",
+      "Casa Grande"
+     ],
+     "ok": true,
+     "note": ""
+    }
+   ],
+   "researcher_notes": "KJZZ reported on 2026-10-02 that the Casa Grande planning commission approved a 954 acre data center campus by LKY Development with natural gas power on site. The article gives no generator type, count or capacity, and it may be fuel cells, which GEM does not track. Check the city council record and Pinal County air permits for a generator fleet.",
+   "source_task": "az-federal",
+   "record_id": "us-az:watch:casa-grande-grande-valley-data-center-power-station"
+  },
+  {
+   "plant_name": "APS 2026 IRP future combustion turbines",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-10",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "Arizona Public Service Co",
+   "capacity_mw": "2130",
+   "refs": {
+    "links": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Attachment D.1(A)(1), PDF pages 237 to 240, lists Future CT 3 and 4 at 355 MW each in 2033, Future CT 5 and 6 at 355 MW each in 2036, and Future CT 7 and 8 at 355 MW each in 2038. The verifier found Future CT 8."
+    }
+   ],
+   "researcher_notes": "The Arizona Public Service 2026 resource plan adds six more owned combustion turbines with no site. Attachment D.1(A)(1) on PDF pages 237 to 240 lists Future CT 3 and 4 in 2033, 5 and 6 in 2036 and 7 and 8 in 2038, each 355 MW. That is 2,130 MW. Future CT 1 and 2 are the Saguaro pair, which the Saguaro plant task covers. No document names a site, a project or a request winner for these six. Recheck when the next plan or a site announcement names them.",
+   "source_task": "az-plans",
+   "record_id": "us-az:watch:aps-2026-irp-future-combustion-turbines"
+  },
+  {
+   "plant_name": "APS 2026 IRP future combustion turbine tolls",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-10",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "",
+   "capacity_mw": "614",
+   "refs": {
+    "links": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Attachment D.1(A)(1), PDF pages 237 to 240, lists Future CT Toll # 1 and Future CT Toll # 2 at 307 MW each starting 2039. The verifier found Future CT Toll # 1."
+    }
+   ],
+   "researcher_notes": "The Arizona Public Service 2026 resource plan buys the output of two more combustion turbines from other owners from 2039. Attachment D.1(A)(1) on PDF pages 237 to 240 lists Future CT Toll # 1 and # 2 at 307 MW each. No plant, seller or site is named. Recheck after the next request for proposals.",
+   "source_task": "az-plans",
+   "record_id": "us-az:watch:aps-2026-irp-future-combustion-turbine-tolls"
+  },
+  {
+   "plant_name": "APS 2026 IRP future microgrid diesel generation",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-10",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "",
+   "capacity_mw": "320",
+   "refs": {
+    "links": [
+     "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Attachment D.1(A)(1), PDF pages 237 to 240, lists a Future Microgrid diesel generator set of 42 MW in 2027 and Future Microgrid PPA #1 to #5 of 139, 32, 40, 45 and 22 MW from 2027 to 2031. The verifier found Future Microgrid PPA #1."
+    }
+   ],
+   "researcher_notes": "The Arizona Public Service 2026 resource plan lists diesel microgrid supply with no site. Attachment D.1(A)(1) on PDF pages 237 to 240 lists one owned diesel set of 42 MW in 2027 and five purchase contracts of 139 MW in 2027, 32 MW in 2028, 40 MW in 2029, 45 MW in 2030 and 22 MW in 2031. That is 320 MW. No customer, site or seller is named. Most may be backup engines at large customers. Recheck when a contract or site is named.",
+   "source_task": "az-plans",
+   "record_id": "us-az:watch:aps-2026-irp-future-microgrid-diesel-generation"
+  },
+  {
+   "plant_name": "TEP 2026 IRP new combined cycle",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-10",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "Tucson Electric Power Co",
+   "capacity_mw": "300",
+   "refs": {
+    "links": [
+     "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Tucson Electric Power 2026 Integrated Resource Plan, filed October 30, 2026. The preferred portfolio on pages 2, 9, 63, 77 and 78 adds 300 MW of new natural gas combined cycle in 2031. The verifier found 300 MW and 730 MW."
+    }
+   ],
+   "researcher_notes": "Tucson Electric Power's 2026 resource plan picks a portfolio that adds 300 MW of new natural gas combined cycle in 2031. Pages 2, 9, 63, 77 and 78 give it. No site, project name or request winner is given. The other 730 MW of gas in the plan is the Springerville Units 1 and 2 conversion, a plant task. Recheck when the utility names a site or a request result.",
+   "source_task": "az-plans",
+   "record_id": "us-az:watch:tep-2026-irp-new-combined-cycle"
+  },
+  {
+   "plant_name": "UNS Electric 2026 IRP new combined cycle",
+   "gem_plant_id": "",
+   "watch_case": "not_committed",
+   "recheck_by": "2027-10",
+   "monitor_kind": "new_to_tracker",
+   "irp": true,
+   "owner": "UNS Electric Inc",
+   "capacity_mw": "125",
+   "refs": {
+    "links": [
+     "https://docs.uesaz.com/wp-content/uploads/UniSource-2026-IRP-Report.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docs.uesaz.com/wp-content/uploads/UniSource-2026-IRP-Report.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "UniSource Energy Services 2026 Integrated Resource Plan, 188 pages. Page 55 says the model selected 125 MW of new combined cycle in 2031. Pages 8, 69 and 70 give 321 MW of new gas in the preferred portfolio. The verifier found 196 MW and 125 MW."
+    }
+   ],
+   "researcher_notes": "UNS Electric's 2026 resource plan picks a portfolio with 321 MW of new gas. 196 MW of it is the Black Mountain expansion, a plant task. The other 125 MW is a new combined cycle in 2031 with no site, on page 55. Recheck when the utility names a site or a request result.",
+   "source_task": "az-plans",
+   "record_id": "us-az:watch:uns-electric-2026-irp-new-combined-cycle"
+  },
+  {
+   "plant_name": "Aligned Data Centers Phoenix Union Hills Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-02",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Aligned Data Centers",
+   "capacity_mw": "",
+   "refs": {
+    "links": []
+   },
+   "verifications": [],
+   "researcher_notes": "The Maricopa County Air Quality Department public notice list of June 24, 2026 names Aligned Data Centers at 2500 West Union Hills Drive, Phoenix, facility F004209, permit P0013535. The notice documents did not open, so no generator count or rating was read and nothing passed the verifier. A campus of this kind usually has a backup fleet over 50 megawatts. Next step: open the permit and technical support document for P0013535 on the county permit pages or by request to the county.",
+   "source_task": "az-records",
+   "record_id": "us-az:watch:aligned-data-centers-phoenix-union-hills-data-center-power-s"
+  },
+  {
+   "plant_name": "EdgeCore Mesa Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "unverified",
+   "recheck_by": "2027-02",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "MECP1 Mesa 1 LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": []
+   },
+   "verifications": [],
+   "researcher_notes": "The Wayback Machine list of Maricopa County documents has a draft permit for MECP1 Mesa 1 LLC, facility F004157, at DocumentCenter View 99673. MECP1 is the EdgeCore campus in Mesa. The saved copy could not be read because the Wayback Machine answered with rate limit errors on three tries. Next step: read the draft permit and count the generators.",
+   "source_task": "az-records",
+   "record_id": "us-az:watch:edgecore-mesa-data-center-power-station"
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001064399",
+   "plant_name": "Desert Sun power station",
+   "concern_type": "location",
+   "question": "Is the point for Desert Sun power station the Saddleback Generation Station point rather than the Desert Sun site in Gila Bend?",
+   "finding": "GEM gives Desert Sun the point 33.410034, -113.1694, which is the exact point EIA gives for Copia Power's Saddleback Generation Station near Tonopah. APS's own Title V permit application for Desert Sun, signed 2026-05-14, places the plant near Painted Rock Road and West Powerline Road in Gila Bend.",
+   "recommendation": "Move the Desert Sun point to the Gila Bend site named in the APS permit application and set accuracy to approximate until the site is seen in satellite images.",
+   "researcher_notes": "The APS permit application is on the APS Desert Sun page; the site description names Painted Rock Road and the Desert Sun name. Saddleback is added as its own plant because it has a different owner and site.",
+   "refs": [
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en",
+     "values": [
+      "Painted Rock Road",
+      "Desert Sun"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "values": [
+      "Saddleback Generation Station"
+     ],
+     "ok": true,
+     "note": ""
+    }
+   ],
+   "source_task": "az-federal"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "SRP gas tolling contracts from the 2024 all-source request",
+   "concern_type": "existence",
+   "irp": true,
+   "question": "Which plants supply the 1,455 MW of gas tolling contracts SRP signed from its 2024 all-source request for proposals?",
+   "finding": "An SRP board packet of February 19, 2026 says the 2023 and 2024 requests gave 1,455 MW of gas tolling contracts, on page 78. An SRP packet of April 24, 2025 shows 0 MW of gas tolls from the 2023 request and 1,455 MW from the 2024 request, on page 40. Neither names the plants.",
+   "recommendation": "Ask SRP or search the Arizona plant list for merchant gas plants that started SRP contracts in 2025 to 2028, and add or update each one found. Until then leave the existing Arizona merchant plants as they are.",
+   "researcher_notes": "SRP's 2025 progress report, page 7, says the 2024 request selected more than 1,400 MW of gas. A web search for the sellers named no plant. The Coolidge expansion and Marigold are SRP owned and already in GEM. The merchant plants that could hold these contracts include Gila River, Mesquite, Griffith, Arlington Valley and South Point.",
+   "refs": [
+    "https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20260219_Power_packet.pdf",
+    "http://web.archive.org/web/20250830040751/https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20250424_Power_packet.pdf",
+    "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltd708f9227acdf57e/SRP-2025-ISP-Actions-Progress-Report.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20260219_Power_packet.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "SRP Power board packet of February 19, 2026, page 78: the 2023 and 2024 requests gave 1,455 MW of gas tolls. The verifier found 1,455."
+    },
+    {
+     "url": "http://web.archive.org/web/20250830040751/https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20250424_Power_packet.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Saved copy of the SRP Power board packet of April 24, 2025, page 40: natural gas tolls 0 MW in 2023 and 1,455 MW in 2024. The verifier found Coronado in the same packet."
+    },
+    {
+     "url": "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltd708f9227acdf57e/SRP-2025-ISP-Actions-Progress-Report.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "SRP 2025 Integrated System Plan actions progress report, page 7: the 2024 request selected more than 1,400 MW of gas. The verifier found Coronado and Coolidge."
+    }
+   ],
+   "source_task": "az-plans"
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://docket.images.azcc.gov/E000054997.pdf",
+   "used_for": [
+    "Steele Energy Center"
+   ],
+   "outcome": "verified",
+   "note": "Application of October 15, 2026; capacity, turbines, owner, schedule and point."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000053373.pdf",
+   "used_for": [
+    "Sunridge Power"
+   ],
+   "outcome": "verified",
+   "note": "Notice of hearing; 1,360 MW gas combined cycle."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055535.pdf",
+   "used_for": [
+    "Sunridge Power"
+   ],
+   "outcome": "verified",
+   "note": "Proposed certificate; two 680 MW 7HA.03 units, Sasco Road site, Kindle Energy."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000054106.pdf",
+   "used_for": [
+    "Sunridge Power"
+   ],
+   "outcome": "verified",
+   "note": "Hearing exhibit; Unit 1 expected operational by 2032."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000053294.pdf",
+   "used_for": [
+    "Sunridge Power"
+   ],
+   "outcome": "failed",
+   "note": "Scanned application read with text recognition; page 43 gives the point. Too large a scan for the checker, so not cited."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000053762.pdf",
+   "used_for": [
+    "Eagle Eye Energy Center"
+   ],
+   "outcome": "verified",
+   "note": "Siting Committee certificate of August 17, 2026."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/0000217557.pdf",
+   "used_for": [
+    "Eagle Eye Energy Center"
+   ],
+   "outcome": "verified",
+   "note": "Decision No. 82192 of October 14, 2026. A check for the spelling Eagl, LLC failed because the scan reads EAGL. LLC; the certificate was checked for the name instead."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000052281.pdf",
+   "used_for": [
+    "Eagle Eye Energy Center"
+   ],
+   "outcome": "failed",
+   "note": "Scanned application read with text recognition; pages 13, 22 and 23 give the parent, the schedule and the point. Not cited."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055416.pdf",
+   "used_for": [
+    "Saguaro GT3",
+    "Saguaro GT4"
+   ],
+   "outcome": "verified",
+   "note": "Notice of hearing; about 720 MW, Arizona Public Service."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055942.pdf",
+   "used_for": [
+    "Saguaro GT3",
+    "Saguaro GT4"
+   ],
+   "outcome": "verified",
+   "note": "Proposed certificate; two 7HA.02 turbines of 360 MW."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055265.pdf",
+   "used_for": [
+    "Saguaro GT3",
+    "Saguaro GT4"
+   ],
+   "outcome": "failed",
+   "note": "Scanned application read with text recognition; pages 9 and 15 give operation in the fourth quarter of 2030. Not cited."
+  },
+  {
+   "url": "https://api-azbusinessconnectonline.azcc.gov/api/businesssearch/get",
+   "used_for": [
+    "owner check"
+   ],
+   "outcome": "blocked",
+   "note": "Returns 401 Authentication Failed without the Turnstile check."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": "Saddleback Generation Station, Copia Power",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": "North Loop, Tucson Electric Power",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+   "used_for": "North Loop Unit 4, North Loop Unit 1, seven combustion turbine units",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.uesaz.com/black-mountain/",
+   "used_for": "Griffith Substation, 200",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.capitalpower.com/operations/arlington-valley/",
+   "used_for": "625",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.capitalpower.com/operations/harquahala/",
+   "used_for": "975",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.abc15.com/news/business/copia-power-seeks-rezoning-for-3-100-acre-solar-and-data-center-project-near-phoenix",
+   "used_for": "gas generation facility, Tonopah, Copia",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.energy-storage.news/nextera-brightnight-and-cordelio-seek-gen-tie-permits-for-550mw-of-arizona-solar-plus-bess/",
+   "used_for": "Delaney substation, Belmont",
+   "outcome": "verified",
+   "note": "OK (via cf_impersonate)"
+  },
+  {
+   "url": "https://www.aztechcouncil.org/salt-river-project-greenlights-massive-pinal-county-energy-center-with-solar-gas-and-storage/",
+   "used_for": "Marigold, 675 megawatts",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q474",
+   "used_for": "Delaney, Gas",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q567",
+   "used_for": "Delaney, Gas",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q591",
+   "used_for": "Baccara",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.google.com/maps?q=32.401,-111.1262",
+   "used_for": "32.401",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.google.com/maps?q=33.410034,-113.1694",
+   "used_for": "33.410034",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en",
+   "used_for": "Painted Rock Road, Desert Sun",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-174",
+   "used_for": "Irvington, 800",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": "Irvington 138kV Substation, Southpoint Switchyard 230kV, Pinal Central-Duke 500 kV Line, Delaney 500kV",
+   "outcome": "verified",
+   "note": "OK (via cf_impersonate)"
+  },
+  {
+   "url": "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/",
+   "used_for": "Invenergy, three",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.kjzz.org/business/2026-10-02/as-casa-grande-commission-approves-massive-data-center-residents-ask-why-are-we-here",
+   "used_for": "natural gas, Casa Grande",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/",
+   "used_for": "380 MW, Cholla, 2029",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+   "used_for": "380, Cholla, 2029, boiler",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.connectcre.com/stories/w-valley-data-center-developer-building-massive-energy-system/",
+   "used_for": "gas generation facility, Copia",
+   "outcome": "verified",
+   "note": "OK (via cf_impersonate)"
+  },
+  {
+   "url": "https://api.epa.gov/easey/bulk-files/facility/facility-2026.csv",
+   "used_for": "Irvington Generating Station, Cholla",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": "Saddleback Generation Station, GTGN2, STGN2, Natural Gas Fired Combined Cycle, 26.8, North Loop",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q519",
+   "used_for": "(Q519), Gas",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q548",
+   "used_for": "(Q548), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q553",
+   "used_for": "(Q553), Wind",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q554",
+   "used_for": "(Q554), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q557",
+   "used_for": "(Q557), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q558",
+   "used_for": "(Q558), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q559",
+   "used_for": "(Q559), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q560",
+   "used_for": "(Q560), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q561",
+   "used_for": "(Q561), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q564",
+   "used_for": "(Q564), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q565",
+   "used_for": "(Q565), Wind",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q568",
+   "used_for": "(Q568), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q570",
+   "used_for": "(Q570), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q573",
+   "used_for": "(Q573), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q574",
+   "used_for": "(Q574), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q578",
+   "used_for": "(Q578), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q580",
+   "used_for": "(Q580), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q581",
+   "used_for": "(Q581), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q582",
+   "used_for": "(Q582), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q585",
+   "used_for": "(Q585), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q586",
+   "used_for": "(Q586), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q587",
+   "used_for": "(Q587), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q588",
+   "used_for": "(Q588), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q589",
+   "used_for": "(Q589), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q590",
+   "used_for": "(Q590), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q592",
+   "used_for": "(Q592), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q593",
+   "used_for": "(Q593), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q594",
+   "used_for": "(Q594), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q595",
+   "used_for": "(Q595), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q596",
+   "used_for": "(Q596), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q597",
+   "used_for": "(Q597), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q598",
+   "used_for": "(Q598), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q599",
+   "used_for": "(Q599), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q603",
+   "used_for": "(Q603), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q604",
+   "used_for": "(Q604), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q605",
+   "used_for": "(Q605), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q606",
+   "used_for": "(Q606), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q607",
+   "used_for": "(Q607), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q608",
+   "used_for": "(Q608), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q609",
+   "used_for": "(Q609), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q612",
+   "used_for": "(Q612), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q614",
+   "used_for": "(Q614), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q615",
+   "used_for": "(Q615), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q616",
+   "used_for": "(Q616), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q617",
+   "used_for": "(Q617), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q618",
+   "used_for": "(Q618), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-100",
+   "used_for": "(100), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-103",
+   "used_for": "(103), Wind",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-106",
+   "used_for": "(106), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-107",
+   "used_for": "(107), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-108",
+   "used_for": "(108), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-109",
+   "used_for": "(109), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-110",
+   "used_for": "(110), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-112",
+   "used_for": "(112), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-115",
+   "used_for": "(115), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-116",
+   "used_for": "(116), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-62",
+   "used_for": "(62), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-72",
+   "used_for": "(72), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-77",
+   "used_for": "(77), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-78",
+   "used_for": "(78), Wind",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-86",
+   "used_for": "(86), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-87",
+   "used_for": "(87), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-95",
+   "used_for": "(95), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-98",
+   "used_for": "(98), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://cfpub.epa.gov/rblc/",
+   "used_for": "EPA RBLC search",
+   "outcome": "blocked",
+   "note": "Attempt 1: the old address returns 404."
+  },
+  {
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/?tabIndex=0",
+   "used_for": "EPA RBLC search",
+   "outcome": "not relevant",
+   "note": "The dashboard loads now through fetch.py's real-Chrome route but holds no Arizona records in its readable text. The Arizona air permits it summarizes were read directly from the state and county permit record systems for this batch."
+  },
+  {
+   "url": "https://api.epa.gov/easey/facilities-mgmt/facilities?stateCode=AZ",
+   "used_for": "EPA Clean Air Markets facility list",
+   "outcome": "failed",
+   "note": "The demo key hit its rate limit (429). The bulk facility file was read instead."
+  },
+  {
+   "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+   "used_for": [
+    "Cholla new units",
+    "APS watch items",
+    "APS plan answer"
+   ],
+   "outcome": "verified",
+   "note": "2026 plan, PDF pages 11, 51, 130 and 237 to 240."
+  },
+  {
+   "url": "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+   "used_for": [
+    "TEP watch item",
+    "TEP plan answer"
+   ],
+   "outcome": "verified",
+   "note": "2026 plan, 227 pages."
+  },
+  {
+   "url": "https://docs.uesaz.com/wp-content/uploads/UniSource-2026-IRP-Report.pdf",
+   "used_for": [
+    "UNS watch item",
+    "UNS plan answer"
+   ],
+   "outcome": "verified",
+   "note": "2026 plan, 188 pages."
+  },
+  {
+   "url": "https://www.uesaz.com/2026-irp/",
+   "used_for": [
+    "UNS newer plan check"
+   ],
+   "outcome": "verified",
+   "note": "2026 plan page."
+  },
+  {
+   "url": "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltbadf8fd7923f3abe/SRP-2023-Integrated-System-Plan-Report.pdf",
+   "used_for": [
+    "SRP plan answer"
+   ],
+   "outcome": "verified",
+   "note": "2023 Integrated System Plan."
+  },
+  {
+   "url": "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltd708f9227acdf57e/SRP-2025-ISP-Actions-Progress-Report.pdf",
+   "used_for": [
+    "SRP plan answer",
+    "SRP question"
+   ],
+   "outcome": "verified",
+   "note": "2025 progress report."
+  },
+  {
+   "url": "https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20260219_Power_packet.pdf",
+   "used_for": [
+    "SRP question"
+   ],
+   "outcome": "verified",
+   "note": "February 2026 board packet, pages 70, 78 and 79."
+  },
+  {
+   "url": "http://web.archive.org/web/20250830040751/https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20250424_Power_packet.pdf",
+   "used_for": [
+    "SRP question",
+    "Coronado"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the April 2025 packet."
+  },
+  {
+   "url": "http://web.archive.org/web/20260714123812/https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20260618_Power_packet.pdf",
+   "used_for": [
+    "Marigold"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the June 2026 packet."
+  },
+  {
+   "url": "https://www.mesaaz.gov/files/assets/public/v/1/utilities/energy/city-of-mesa-2024-2029-irp-final.pdf",
+   "used_for": [
+    "Mesa plan answer"
+   ],
+   "outcome": "verified",
+   "note": "2024 plan, loaded through the browser fingerprint route."
+  },
+  {
+   "url": "https://www.mesaaz.gov/Utilities/Energy/Energy-Supply-Conservation/Integrated-Resource-Planning",
+   "used_for": [
+    "Mesa plan answer"
+   ],
+   "outcome": "verified",
+   "note": "City planning page."
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-12/pdf/2024-26162.pdf",
+   "used_for": [
+    "WAPA plan answer"
+   ],
+   "outcome": "verified",
+   "note": "Federal Register notice."
+  },
+  {
+   "url": "https://www.wecc.org/sites/default/files/documents/progress_report/2026/AEPCO%202026%20APR.pdf",
+   "used_for": [
+    "AEPCO plan answer"
+   ],
+   "outcome": "verified",
+   "note": "2026 annual progress report."
+  },
+  {
+   "url": "https://tristate.coop/resource-planning",
+   "used_for": [
+    "Tri-State plan answer"
+   ],
+   "outcome": "verified",
+   "note": "Planning page."
+  },
+  {
+   "url": "https://www.utilitydive.com/press-release/20250429-navopache-electric-cooperative-request-for-proposals-for-power-supply",
+   "used_for": [
+    "Navopache plan answer"
+   ],
+   "outcome": "verified",
+   "note": "Press release on the 2025 request."
+  },
+  {
+   "url": "https://www.mohaveelectric.com/",
+   "used_for": [
+    "Mohave Electric plan answer"
+   ],
+   "outcome": "verified",
+   "note": "Home page naming Mohave Energy Park."
+  },
+  {
+   "url": "https://guernsey.us/nec2025rfp",
+   "used_for": [
+    "Navopache"
+   ],
+   "outcome": "blocked",
+   "note": "Returned not found through fetch.py; Wayback lookup failed because the archive was offline."
+  },
+  {
+   "url": "https://www.srpnet.com/assets/srpnet/pdf/about/investors/FY26AnnualReport.pdf",
+   "used_for": [
+    "SRP"
+   ],
+   "outcome": "blocked",
+   "note": "curl and fetch.py returned a web page; no Wayback copy."
+  },
+  {
+   "url": "https://www.aepco.coop/",
+   "used_for": [
+    "AEPCO"
+   ],
+   "outcome": "blocked",
+   "note": "No response through fetch.py; azgt.coop loaded and named no plan."
+  },
+  {
+   "url": "https://pinal.gov/DocumentCenter/View/31837/C31530TSD?bidId=",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://web.archive.org/web/20211014024723/https://www.maricopa.gov/DocumentCenter/View/71091/F003678-LMK-PHX-TSD-DRAFT-PDF",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.kjzz.org/fronteras-desk/2026-09-07/1-year-after-approving-project-blue-pima-county-releases-data-center-health-impact-study",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.kold.com/2026/01/09/two-southern-arizona-data-centers-move-forward-so-do-fights-over-power-water-growth/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "failed",
+   "note": "first try missed a value; see the verifier log"
+  },
+  {
+   "url": "https://www.maricopa.gov/DocumentCenter/View/124799",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.maricopa.gov/DocumentCenter/View/124802",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  },
+  {
+   "url": "https://www.maricopa.gov/DocumentCenter/View/124803",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "verified with the claimed values"
+  }
+ ]
+}

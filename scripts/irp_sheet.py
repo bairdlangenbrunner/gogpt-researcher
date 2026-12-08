@@ -101,6 +101,8 @@ ALIASES = {
     "grda": ["grand river dam authority"],
     "ompa": ["oklahoma municipal power authority"],
     "aeci": ["associated electric cooperative"],
+    "tuscon electric power": ["tucson electric power"],    # misspelled on the IRP tab
+    "unisource energy services": ["uns electric", "unisource energy"],
 }
 SUFFIXES = {"co", "corp", "inc", "llc", "lp", "ltd", "plc", "company", "corporation",
             "incorporated", "limited", "the"}

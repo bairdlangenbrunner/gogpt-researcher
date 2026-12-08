@@ -1,0 +1,1926 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Arizona",
+      "postal": "az",
+      "kind": "state",
+      "slug": "arizona",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-01T15:13:56-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 84
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100000402429",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated record of when GT3 was mothballed?",
+      "finding": "I looked for a date when GT3 became mothballed and found none. The EIA monthly generator tables list GT3 as Standby/Backup in every file from December 2016 through October 2026, so the table gives no change date.",
+      "recommendation": "Leave the mothballed step undated unless the cooperative can give a date. I looked in the EIA monthly tables and the cooperative's generation page and found no mothball notice.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx",
+          "https://www.azgt.coop/our-services/generation/"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "GT3",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 160, shows GT3 with status 'Standby/Backup: available for service but not normally used'.\n- The EIA table for December 2016 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx, plant 160, shows the same status, so the unit was already on standby before GEM tracks mothballing, which starts in 2020.\n- The cooperative's generation page at https://www.azgt.coop/our-services/generation/ lists the legacy units but says nothing about a mothball date.",
+      "record_id": "L100000103787:G100000402429:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000402429",
+      "concern_type": "other",
+      "question": "Should Backup Power for GT3 stay 'no' when EIA calls it standby?",
+      "finding": "No document I found states Backup Power for GT3. The EIA table for October 2026 describes the unit as 'Standby/Backup: available for service but not normally used', which is the grid operator sense of standby and not a data center backup engine.",
+      "recommendation": "Leave Backup Power as no, and leave the Backup Power Data Source empty unless a reviewer wants the EIA table cited for it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "GT3",
+      "fields": {},
+      "researcher_notes": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, the row for this generator, column Status. No document says the unit is a backup engine for a site.",
+      "record_id": "L100000103787:G100000402429:qa-backup-power-2",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100000402430",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated record of when GT4 was mothballed?",
+      "finding": "I looked for a date when GT4 became mothballed and found none. The EIA monthly generator tables list GT4 as Standby/Backup in every file from December 2016 through October 2026, so the table gives no change date.",
+      "recommendation": "Leave the mothballed step undated unless the cooperative can give a date. I looked in the EIA monthly tables and the cooperative's generation page and found no mothball notice.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx",
+          "https://www.azgt.coop/our-services/generation/"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "GT4",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 160, shows GT4 with status 'Standby/Backup: available for service but not normally used'.\n- The EIA table for December 2016 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx, plant 160, shows the same status, so the unit was already on standby before GEM tracks mothballing, which starts in 2020.\n- The cooperative's generation page at https://www.azgt.coop/our-services/generation/ lists the legacy units but says nothing about a mothball date.",
+      "record_id": "L100000103787:G100000402430:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000402430",
+      "concern_type": "other",
+      "question": "Should Backup Power for GT4 stay 'no' when EIA calls it standby?",
+      "finding": "No document I found states Backup Power for GT4. The EIA table for October 2026 describes the unit as 'Standby/Backup: available for service but not normally used', which is the grid operator sense of standby and not a data center backup engine.",
+      "recommendation": "Leave Backup Power as no, and leave the Backup Power Data Source empty unless a reviewer wants the EIA table cited for it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "GT4",
+      "fields": {},
+      "researcher_notes": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, the row for this generator, column Status. No document says the unit is a backup engine for a site.",
+      "record_id": "L100000103787:G100000402430:qa-backup-power-4",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100000402431",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated record of when ST1 was mothballed?",
+      "finding": "I looked for a date when ST1 became mothballed and found none. The EIA monthly generator tables list ST1 as Standby/Backup in every file from December 2016 through October 2026, so the table gives no change date.",
+      "recommendation": "Leave the mothballed step undated unless the cooperative can give a date. I looked in the EIA monthly tables and the cooperative's generation page and found no mothball notice.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx",
+          "https://www.azgt.coop/our-services/generation/"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "ST1",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n\n- The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 160, shows ST1 with status 'Standby/Backup: available for service but not normally used'.\n- The EIA table for December 2016 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx, plant 160, shows the same status, so the unit was already on standby before GEM tracks mothballing, which starts in 2020.\n- The cooperative's generation page at https://www.azgt.coop/our-services/generation/ lists the legacy units but says nothing about a mothball date.",
+      "record_id": "L100000103787:G100000402431:qa-validation-5"
+    },
+    {
+      "gem_unit_id": "G100000402431",
+      "concern_type": "other",
+      "question": "Should Backup Power for ST1 stay 'no' when EIA calls it standby?",
+      "finding": "No document I found states Backup Power for ST1. The EIA table for October 2026 describes the unit as 'Standby/Backup: available for service but not normally used', which is the grid operator sense of standby and not a data center backup engine.",
+      "recommendation": "Leave Backup Power as no, and leave the Backup Power Data Source empty unless a reviewer wants the EIA table cited for it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "ST1",
+      "fields": {},
+      "researcher_notes": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, the row for this generator, column Status. No document says the unit is a backup engine for a site.",
+      "record_id": "L100000103787:G100000402431:qa-backup-power-6",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001094252",
+      "concern_type": "Status",
+      "question": "Should GT7/8 be changed now that EIA lists GT7 and GT8 as canceled or postponed?",
+      "finding": "The EIA table for October 2026 puts Apache GT7 and GT8, 51.1 MW each, on its Canceled or Postponed sheet. The cooperative's generation page lists only the 2025 turbines and says nothing of a second pair.",
+      "recommendation": "Ask the cooperative or check the Arizona Corporation Commission and the air permit docket before changing the status. Leave it as pre-construction for now, since one source cannot move a status.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.azgt.coop/our-services/generation/",
+          "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Status": "shelved"
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "GT7/8",
+      "fields": {},
+      "researcher_notes": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Canceled or Postponed', plant 160, generators GT7 and GT8. The sheet does not say which of cancelled or postponed applies. The cooperative page at https://www.azgt.coop/our-services/generation/ says 'In 2025, AEPCO commissioned two additional LM6000 natural gas turbines totaling 84 MW', which are GT5 and GT6 and not these. The USDA assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf still describes GT7 and GT8 as a proposal. I could not find a recent statement on their schedule.",
+      "record_id": "L100000103787:G100001094252:qa-status-7",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001018028",
+      "concern_type": "Start year",
+      "question": "Is 2018 the right start year for Unit 2 timepoint 2 when EIA shows 1979?",
+      "finding": "The EIA table for October 2026 gives an operating date of January 1979 for generator ST2. That is the date the original coal unit started. The 2018 year in GEM would be the year the gas conversion finished, and no document I found gives that year.",
+      "recommendation": "Keep 2018 as the conversion year if a source for it can be found. Otherwise ask the cooperative when the unit began burning gas.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.azgt.coop/our-services/generation/"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 2, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, generator ST2: operating month 1, operating year 1979. The cooperative page at https://www.azgt.coop/our-services/generation/ says only '195 MW Steam, Natural Gas (converted)' and gives no year. EIA keeps the unit's original date after a fuel conversion, so the two values do not conflict.",
+      "record_id": "L100000103787:G100001018028:qa-start-year-8",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001048382",
+      "concern_type": "Status",
+      "question": "Is the Unit 3 gas conversion still planned for 2027?",
+      "finding": "In 2026 the Department of Energy gave $21 million to modernize the plant's remaining coal turbine, and a June 2026 news story says the cooperative did not answer whether this changes its plan to move to gas. The EIA table for October 2026 still lists generator ST3 as operating on coal.",
+      "recommendation": "Leave the unit as announced with start year 2027 and check again in the first quarter of 2027. Add a note that the coal modernization funding may delay the conversion.",
+      "refs": {
+        "links": [
+          "https://www.kold.com/2026/10/06/department-energy-awards-21-million-southern-arizona-coal-plant/",
+          "https://azcapitoltimes.com/news/2026/06/12/arizonas-coal-future-winding-down-or-full-steam-ahead/",
+          "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Sources:\n\n- A KOLD news story from October 2026 at https://www.kold.com/2026/10/06/department-energy-awards-21-million-southern-arizona-coal-plant/ says the Department of Energy 'awarded $21 million in funding to the Apache Generating Station to modernize the plant's remaining coal turbine'.\n- An Arizona Capitol Times story from June 2026 at https://azcapitoltimes.com/news/2026/06/12/arizonas-coal-future-winding-down-or-full-steam-ahead/ says the cooperative 'did not respond' about whether the funding changes its September 2024 commitment to move to natural gas.\n- The USDA assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf has a figure note that limits Apache unit 3 starting in 2028.\n- The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 160, generator ST3, shows technology Conventional Steam Coal.",
+      "record_id": "L100000103787:G100001048382:qa-status-9",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001048382",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state whether Unit 3 timepoint 2 has carbon capture?",
+      "finding": "I looked for a document on carbon capture at the Apache unit 3 conversion and found none. The articles and the environmental assessment do not mention carbon capture.",
+      "recommendation": "Leave the carbon capture value as no. No document states it, so there is nothing to cite.",
+      "refs": {
+        "links": [
+          "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/",
+          "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf",
+          "https://www.azgt.coop/our-services/generation/"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Opened the azcentral article at https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/, the USDA assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf, and the cooperative page at https://www.azgt.coop/our-services/generation/. None mention carbon capture or CCS.",
+      "record_id": "L100000103787:G100001048382:qa-validation-10"
+    },
+    {
+      "gem_unit_id": "G100001048382",
+      "concern_type": "other",
+      "question": "Is there any document that states Backup Power for Unit 3 timepoint 2?",
+      "finding": "I found no document that states Backup Power for this unit. It is a planned conversion of a baseload steam unit and not a backup engine.",
+      "recommendation": "Leave Backup Power as no with no source.",
+      "refs": {
+        "links": [
+          "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/",
+          "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "I read the azcentral article at https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/ and the USDA assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf. Neither mentions backup use.",
+      "record_id": "L100000103787:G100001048382:qa-backup-power-11",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001092228",
+      "concern_type": "existence",
+      "question": "Should the 512 MW APS 2023 placeholder stay now that the 2026 plan has replaced it?",
+      "finding": "The 2023 plan lists a generic 512 MW gas resource for 2032. The 2026 plan filed October 30, 2026 names different gas additions: 710 MW at Saguaro in 2031, the 1,238 MW Desert Sun plant in 2032 and about 2,700 MW of new turbines from 2033 to 2041.",
+      "recommendation": "Leave this placeholder as it is for now and never delete it. Ask the project manager whether to restate it against the Saguaro and Desert Sun entries once the all-source request for proposals results are public.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001081907",
+      "plant_name": "APS 2023 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf (PDF page 258, Attachment F.1(A)(9)) lists this resource as Future Resources row 31, Combined Cycle, which goes from 0 MW in 2031 to 512 MW in 2032.\n\nWhat the newest plan says:\n- Open the 2026 plan filed October 30, 2026 at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. On PDF page 94 the paragraph on the Base Case says 'a total of over 4,500 MW of new natural gas capacity, including 710 MW of new combustion turbines at Saguaro supporting 2031 needs, the 1,238 MW Desert Sun combined cycle (2032), and an addition of roughly 2,700 MW of new combustion turbines between 2033 and 2041'.\n- On PDF page 126 the Preferred Plan lists 'Additions of 1,107 MW of new combustion turbines at existing sites of APS-owned natural gas power plants and uprates to existing tolling units'.\n- On PDF page 51 the plan names the Saguaro expansion as two units of 359 MW each, and Desert Sun as a planned plant.\n- The 2026 plan does not list a 512 MW resource in 2032. So it neither confirms nor removes this placeholder.\n\nSite and city:\n- Neither plan names a site for this resource, so I could not fill City or find a better point. I did not run the satellite look because there is no site to look at.\n\nBackup power:\n- Neither plan states whether this resource is backup power, so Backup Power has no source.",
+      "record_id": "L100001081907:G100001092228:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001092229",
+      "concern_type": "existence",
+      "question": "Should the 448 MW APS 2023 placeholder stay now that the 2026 plan has replaced it?",
+      "finding": "The 2023 plan lists a generic 448 MW gas resource for 2033. The 2026 plan filed October 30, 2026 names different gas additions: 710 MW at Saguaro in 2031, the 1,238 MW Desert Sun plant in 2032 and about 2,700 MW of new turbines from 2033 to 2041.",
+      "recommendation": "Leave this placeholder as it is for now and never delete it. Ask the project manager whether to restate it against the Saguaro and Desert Sun entries once the all-source request for proposals results are public.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001081908",
+      "plant_name": "APS 2023 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf (PDF page 258, Attachment F.1(A)(9)) lists this resource as Future Resources row 31, Combined Cycle, which goes from 512 MW in 2032 to 960 MW in 2033, an increase of 448 MW.\n\nWhat the newest plan says:\n- Open the 2026 plan filed October 30, 2026 at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. On PDF page 94 the paragraph on the Base Case says 'a total of over 4,500 MW of new natural gas capacity, including 710 MW of new combustion turbines at Saguaro supporting 2031 needs, the 1,238 MW Desert Sun combined cycle (2032), and an addition of roughly 2,700 MW of new combustion turbines between 2033 and 2041'.\n- On PDF page 126 the Preferred Plan lists 'Additions of 1,107 MW of new combustion turbines at existing sites of APS-owned natural gas power plants and uprates to existing tolling units'.\n- On PDF page 51 the plan names the Saguaro expansion as two units of 359 MW each, and Desert Sun as a planned plant.\n- The 2026 plan does not list a 448 MW resource in 2033. So it neither confirms nor removes this placeholder.\n\nSite and city:\n- Neither plan names a site for this resource, so I could not fill City or find a better point. I did not run the satellite look because there is no site to look at.\n\nBackup power:\n- Neither plan states whether this resource is backup power, so Backup Power has no source.",
+      "record_id": "L100001081908:G100001092229:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001092230",
+      "concern_type": "existence",
+      "question": "Should the 486 MW APS 2023 placeholder stay now that the 2026 plan has replaced it?",
+      "finding": "The 2023 plan lists a generic 486 MW gas resource for 2035. The 2026 plan filed October 30, 2026 names different gas additions: 710 MW at Saguaro in 2031, the 1,238 MW Desert Sun plant in 2032 and about 2,700 MW of new turbines from 2033 to 2041.",
+      "recommendation": "Leave this placeholder as it is for now and never delete it. Ask the project manager whether to restate it against the Saguaro and Desert Sun entries once the all-source request for proposals results are public.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001081909",
+      "plant_name": "APS 2023 IRP power station 3",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf (PDF page 258, Attachment F.1(A)(9)) lists this resource as Future Resources row 31, Combined Cycle, which goes from 960 MW in 2034 to 1,446 MW in 2035, an increase of 486 MW.\n\nWhat the newest plan says:\n- Open the 2026 plan filed October 30, 2026 at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. On PDF page 94 the paragraph on the Base Case says 'a total of over 4,500 MW of new natural gas capacity, including 710 MW of new combustion turbines at Saguaro supporting 2031 needs, the 1,238 MW Desert Sun combined cycle (2032), and an addition of roughly 2,700 MW of new combustion turbines between 2033 and 2041'.\n- On PDF page 126 the Preferred Plan lists 'Additions of 1,107 MW of new combustion turbines at existing sites of APS-owned natural gas power plants and uprates to existing tolling units'.\n- On PDF page 51 the plan names the Saguaro expansion as two units of 359 MW each, and Desert Sun as a planned plant.\n- The 2026 plan does not list a 486 MW resource in 2035. So it neither confirms nor removes this placeholder.\n\nSite and city:\n- Neither plan names a site for this resource, so I could not fill City or find a better point. I did not run the satellite look because there is no site to look at.\n\nBackup power:\n- Neither plan states whether this resource is backup power, so Backup Power has no source.",
+      "record_id": "L100001081909:G100001092230:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001092231",
+      "concern_type": "existence",
+      "question": "Should the 80 MW APS 2023 placeholder stay now that the 2026 plan has replaced it?",
+      "finding": "The 2023 plan lists a generic 80 MW gas resource for 2030. The 2026 plan filed October 30, 2026 names different gas additions: 710 MW at Saguaro in 2031, the 1,238 MW Desert Sun plant in 2032 and about 2,700 MW of new turbines from 2033 to 2041.",
+      "recommendation": "Leave this placeholder as it is for now and never delete it. Ask the project manager whether to restate it against the Saguaro and Desert Sun entries once the all-source request for proposals results are public.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001081910",
+      "plant_name": "APS 2023 IRP power station 4",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf (PDF page 258, Attachment F.1(A)(9)) lists this resource as Future Resources row 32, Combustion Turbines, which goes from 359 MW in 2029 to 439 MW in 2030, an increase of 80 MW.\n\nWhat the newest plan says:\n- Open the 2026 plan filed October 30, 2026 at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. On PDF page 94 the paragraph on the Base Case says 'a total of over 4,500 MW of new natural gas capacity, including 710 MW of new combustion turbines at Saguaro supporting 2031 needs, the 1,238 MW Desert Sun combined cycle (2032), and an addition of roughly 2,700 MW of new combustion turbines between 2033 and 2041'.\n- On PDF page 126 the Preferred Plan lists 'Additions of 1,107 MW of new combustion turbines at existing sites of APS-owned natural gas power plants and uprates to existing tolling units'.\n- On PDF page 51 the plan names the Saguaro expansion as two units of 359 MW each, and Desert Sun as a planned plant.\n- The 2026 plan does not list a 80 MW resource in 2030. So it neither confirms nor removes this placeholder.\n\nSite and city:\n- Neither plan names a site for this resource, so I could not fill City or find a better point. I did not run the satellite look because there is no site to look at.\n\nBackup power:\n- Neither plan states whether this resource is backup power, so Backup Power has no source.",
+      "record_id": "L100001081910:G100001092231:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001092232",
+      "concern_type": "existence",
+      "question": "Should the 863 MW APS 2023 placeholder stay now that the 2026 plan has replaced it?",
+      "finding": "The 2023 plan lists a generic 863 MW gas resource for 2031. The 2026 plan filed October 30, 2026 names different gas additions: 710 MW at Saguaro in 2031, the 1,238 MW Desert Sun plant in 2032 and about 2,700 MW of new turbines from 2033 to 2041.",
+      "recommendation": "Leave this placeholder as it is for now and never delete it. Ask the project manager whether to restate it against the Saguaro and Desert Sun entries once the all-source request for proposals results are public.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001081911",
+      "plant_name": "APS 2023 IRP power station 5",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "The 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf (PDF page 258, Attachment F.1(A)(9)) lists this resource as Future Resources row 32, Combustion Turbines, which goes from 439 MW in 2030 to 1,302 MW in 2031, an increase of 863 MW.\n\nWhat the newest plan says:\n- Open the 2026 plan filed October 30, 2026 at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. On PDF page 94 the paragraph on the Base Case says 'a total of over 4,500 MW of new natural gas capacity, including 710 MW of new combustion turbines at Saguaro supporting 2031 needs, the 1,238 MW Desert Sun combined cycle (2032), and an addition of roughly 2,700 MW of new combustion turbines between 2033 and 2041'.\n- On PDF page 126 the Preferred Plan lists 'Additions of 1,107 MW of new combustion turbines at existing sites of APS-owned natural gas power plants and uprates to existing tolling units'.\n- On PDF page 51 the plan names the Saguaro expansion as two units of 359 MW each, and Desert Sun as a planned plant.\n- The 2026 plan does not list a 863 MW resource in 2031. So it neither confirms nor removes this placeholder.\n\nSite and city:\n- Neither plan names a site for this resource, so I could not fill City or find a better point. I did not run the satellite look because there is no site to look at.\n\nBackup power:\n- Neither plan states whether this resource is backup power, so Backup Power has no source.",
+      "record_id": "L100001081911:G100001092232:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001092233",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the 206 MW placeholder stay now that APS filed its 2026 plan?",
+      "finding": "The 2023 APS plan lists a 206 MW combustion turbine step in 2036. The 2026 APS plan filed on October 30, 2026 lists different gas blocks, such as 355 MW 'Future CT' units in 2031, 2033, 2036 and 2038, and combined cycle units in 2032 and 2033. None is 206 MW.",
+      "recommendation": "Keep the unit for now with its 2023 plan source, or ask the project manager whether to restate the placeholder as the 2026 plan's gas blocks. Do not delete it.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001081912",
+      "plant_name": "APS 2023 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. Use the generator table near the end, where rows read 'Future CT 1' to 'Future CT 8' and 'Future CC 1' and 'Future CC 2', each with an in-service year. Also see the preferred portfolio table on PDF page 298, row 'Combustion Turbines' under Future Resources, which reads 1,309 MW in 2031 and 2,625 MW in 2036. The 2023 plan is at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf, PDF page 258. I did not find the results of the APS all-source request for proposals in the time available, so no site or developer is known for this unit.",
+      "record_id": "L100001081912:G100001092233:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001092233",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for this placeholder unit?",
+      "finding": "I searched the 2023 APS plan for the word backup and found only references to customer backup generators and microgrids. Nothing says whether this gas turbine placeholder is backup power.",
+      "recommendation": "Leave Backup Power as no. A planned peaking turbine for the grid is not a backup unit, and no source gives a different value.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "gem_plant_id": "L100001081912",
+      "plant_name": "APS 2023 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched the 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf and the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0 for 'backup'. Neither ties it to this unit.",
+      "record_id": "L100001081912:G100001092233:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092233",
+      "concern_type": "location",
+      "question": "Where is this APS placeholder unit located?",
+      "finding": "Neither APS plan names a site for a 206 MW block, so I could not place it. The point GEM holds (34.18412, -114.21935) is a stand-in.",
+      "recommendation": "Leave the point approximate and City blank until APS names a site, for example through its all-source request for proposals.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "gem_plant_id": "L100001081912",
+      "plant_name": "APS 2023 IRP power station 6",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched the 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf and the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. No address, parcel or city appears for this block.",
+      "record_id": "L100001081912:G100001092233:qa-location-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092234",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the 79 MW placeholder stay now that APS filed its 2026 plan?",
+      "finding": "The 2023 APS plan lists a 79 MW combustion turbine step in 2037. The 2026 APS plan filed on October 30, 2026 lists different gas blocks, such as 355 MW 'Future CT' units in 2031, 2033, 2036 and 2038, and combined cycle units in 2032 and 2033. None is 79 MW.",
+      "recommendation": "Keep the unit for now with its 2023 plan source, or ask the project manager whether to restate the placeholder as the 2026 plan's gas blocks. Do not delete it.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "irp": true,
+      "gem_plant_id": "L100001081913",
+      "plant_name": "APS 2023 IRP power station 7",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Open the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. Use the generator table near the end, where rows read 'Future CT 1' to 'Future CT 8' and 'Future CC 1' and 'Future CC 2', each with an in-service year. Also see the preferred portfolio table on PDF page 298, row 'Combustion Turbines' under Future Resources, which reads 1,309 MW in 2031 and 2,625 MW in 2036. The 2023 plan is at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf, PDF page 258. I did not find the results of the APS all-source request for proposals in the time available, so no site or developer is known for this unit.",
+      "record_id": "L100001081913:G100001092234:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001092234",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for this placeholder unit?",
+      "finding": "I searched the 2023 APS plan for the word backup and found only references to customer backup generators and microgrids. Nothing says whether this gas turbine placeholder is backup power.",
+      "recommendation": "Leave Backup Power as no. A planned peaking turbine for the grid is not a backup unit, and no source gives a different value.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "gem_plant_id": "L100001081913",
+      "plant_name": "APS 2023 IRP power station 7",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched the 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf and the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0 for 'backup'. Neither ties it to this unit.",
+      "record_id": "L100001081913:G100001092234:qa-validation-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092234",
+      "concern_type": "location",
+      "question": "Where is this APS placeholder unit located?",
+      "finding": "Neither APS plan names a site for a 79 MW block, so I could not place it. The point GEM holds (34.59233, -112.30823) is a stand-in.",
+      "recommendation": "Leave the point approximate and City blank until APS names a site, for example through its all-source request for proposals.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "gem_plant_id": "L100001081913",
+      "plant_name": "APS 2023 IRP power station 7",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Searched the 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf and the 2026 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. No address, parcel or city appears for this block.",
+      "record_id": "L100001081913:G100001092234:qa-location-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403707",
+      "concern_type": "other",
+      "question": "Is Black Mountain a backup plant for Backup Power?",
+      "finding": "The Arizona Department of Environmental Quality technical support document calls the station an 'existing peaking/back-up electric generating facility' on page 1 of https://static.azdeq.gov/pn/aq_bmgs_tsd.pdf. It also says the new turbines supply the grid.",
+      "recommendation": "Leave Backup Power as no on every unit, because the plant sells to the utility grid and does not back up one site.",
+      "refs": {
+        "links": [
+          "https://static.azdeq.gov/pn/aq_bmgs_tsd.pdf",
+          "https://www.uesaz.com/black-mountain/"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000402344",
+      "plant_name": "Black Mountain generating station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The utility's web page at https://www.uesaz.com/black-mountain/ says the new turbines would give 'around-the-clock reliability for customers', which also points to grid supply.",
+      "record_id": "L100000402344:G100000403707:qa-backup-power-1",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001030720",
+      "concern_type": "existence",
+      "question": "Does the Black Mountain expansion still need a siting certificate?",
+      "finding": "The KJZZ article of October 21, 2025 at https://www.kjzz.org/politics/2025-10-21/judge-overrides-regulators-approval-of-mohave-county-gas-power-plant-expansion says a Maricopa County Superior Court judge reversed the Corporation Commission's June 2024 exemption. I found no report of an appeal or a new certificate application. The air permit comment period ended May 4, 2026.",
+      "recommendation": "Keep units 3 to 6 as pre-construction and check the Corporation Commission docket L-00000F-24-0056-00230 again at the next update.",
+      "refs": {
+        "links": [
+          "https://www.kjzz.org/politics/2025-10-21/judge-overrides-regulators-approval-of-mohave-county-gas-power-plant-expansion"
+        ]
+      },
+      "gem_plant_id": "L100000402344",
+      "plant_name": "Black Mountain generating station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "The docket list is at https://efiling.azcc.gov/docket/28124. I did not find a 2026 filing there from the pre-sweep harvest.",
+      "record_id": "L100000402344:G100001030720:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100000403707",
+      "concern_type": "Capacity (MW)",
+      "question": "Should units 1 and 2 be 45 MW instead of 61 MW?",
+      "finding": "The technical support document at https://static.azdeq.gov/pn/aq_bmgs_tsd.pdf page 1 lists two 45 MW GE LM 6000PC SPRINT turbines. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists 60.5 MW nameplate each.",
+      "recommendation": "Leave 61 MW, which is the EIA nameplate. Optionally add GE Vernova LM6000 as the model on units 1 and 2.",
+      "refs": {
+        "links": [
+          "https://static.azdeq.gov/pn/aq_bmgs_tsd.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402344",
+      "plant_name": "Black Mountain generating station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The 45 MW figure is probably a site rating at design conditions.",
+      "record_id": "L100000402344:G100000403707:qa-capacity-mw-3"
+    },
+    {
+      "gem_unit_id": "G100001031362",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner change to Bella Operating Company, LLC?",
+      "finding": "The Pinal County air permit was transferred from Seguro Energy Partners to Project Bella Holdings in December 2025 and to Bella Operating Company, LLC on September 21, 2026. Section 2 of https://pinal.gov/DocumentCenter/View/32889/V20700A3tsd?bidId= lists both transfers. A permit transfer is not a sale of the plant, and I found no second source.",
+      "recommendation": "Leave the owner as Seguro Energy Partners LLC for now. Look for a press release or filing that confirms the sale before changing it.",
+      "refs": {
+        "links": [
+          "https://pinal.gov/DocumentCenter/View/32889/V20700A3tsd?bidId="
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Bella Operating Company LLC [100%]"
+      },
+      "gem_plant_id": "L100001026094",
+      "plant_name": "Cazador del Sol power plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The same table is also why the operator could change. Nothing else names Bella Operating Company.",
+      "record_id": "L100001026094:G100001031362:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001031362",
+      "concern_type": "Start year",
+      "question": "Is the 2028 start year still current?",
+      "finding": "The commission application says full commercial operation by June 2028, with construction to start by September 2026. I found no report of construction starting.",
+      "recommendation": "Leave 2028 as is and check for a construction start at the next update.",
+      "refs": {
+        "links": [
+          "https://docket.images.azcc.gov/0000211709.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001026094",
+      "plant_name": "Cazador del Sol power plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The Casa Grande Dispatch article at https://www.pinalcentral.com/casa_grande_dispatch/area_news/power-plant-okd-south-of-casa-grande/article_5aae51c3-7679-4d39-8cdc-76879b992fb7.html expects operation in spring 2028.",
+      "record_id": "L100001026094:G100001031362:qa-start-year-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100000410570",
+      "concern_type": "identity",
+      "question": "Which EIA generators belong to cancelled units 2-13 to 2-16?",
+      "finding": "EIA lists COE13 to COE24 as twelve real 49.5 MW units, six operating and six under construction (October 2026 EIA-860M, plant 56948). That matches the approved 12-unit project, so none of the EIA generators look like the four cancelled 51 MW units.",
+      "recommendation": "Leave units 2-13 to 2-16 cancelled and give them no EIA generator id.",
+      "refs": {
+        "links": [
+          "https://www.utilitydive.com/news/arizona-regulators-acc-approve-575-mw-salt-river-gas-expansion/653617/",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401832",
+      "plant_name": "Coolidge generation station",
+      "country": "United States",
+      "unit_name": "2-13",
+      "fields": {},
+      "researcher_notes": "The 2022 Arizona Corporation Commission denial and the 2023 approval that cut the project from 16 to 12 turbines are described at https://www.utilitydive.com/news/arizona-regulators-acc-approve-575-mw-salt-river-gas-expansion/653617/. The cancelled four are the turbines dropped from 16. The brief's suggestion that COE13 to COE16 are the cancelled units is not supported, because those four are operating.",
+      "record_id": "L100000401832:G100000410570:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100000402646",
+      "concern_type": "Status",
+      "question": "Is the EIP listing of Coolidge as under construction about the new units only?",
+      "finding": "EIA shows the 12 old turbines operating since 2011 and the new ones partly operating. The EIP page could not be read because it is built by scripts.",
+      "recommendation": "Leave unit 1 as operating. No change to the status.",
+      "refs": {},
+      "gem_plant_id": "L100000401832",
+      "plant_name": "Coolidge generation station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "EIP page tried: https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1eng. It loaded as an empty shell.",
+      "record_id": "L100000401832:G100000402646:qa-status-2",
+      "checks": [
+        37,
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000410582",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did construction start on units COE19 to COE24?",
+      "finding": "I searched the EIA table, the SRP project page https://srpnet.com/electric/transmission/projects/Coolidge/default.aspx, the 2025 SRP progress report and a Utility Dive article and found no start of work date.",
+      "recommendation": "No date found, so the Status Detail line stays undated. Check SRP news releases or a Pinal County building permit for the date.",
+      "refs": {
+        "links": [
+          "https://www.srpnet.com/assets/srpnet/pdf/grid-water-management/grid-management/isp/SRP-2025-ISP-Actions-Progress-Report.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401832",
+      "plant_name": "Coolidge generation station",
+      "country": "United States",
+      "unit_name": "COE19-24",
+      "fields": {},
+      "researcher_notes": "Searched: SRP project page, SRP 2025 progress report, EIA-860M, Utility Dive. The report says only that construction is underway.",
+      "record_id": "L100000401832:G100000410582:qa-validation-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000402646",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the plant record show 12 old turbines at 726 MW?",
+      "finding": "EIA shows 12 turbines at 60.5 MW, so 726 MW. GEM shows 576 MW.",
+      "recommendation": "Change capacity to 726 MW and capacity per engine to 60.5. Confirm with SRP if possible, as the LM6000 nameplate is often near 48 MW.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401832",
+      "plant_name": "Coolidge generation station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "See the capacity finding on unit 1.",
+      "record_id": "L100000401832:G100000402646:qa-capacity-mw-4",
+      "checks": [
+        37,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055018",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Coronado capacity stay at 410.9 MW per unit or become 395 MW?",
+      "finding": "The SRP application to the commission says the conversion keeps the nameplate of two 395 MW units, 790 MW in total. The EIA table gives 410.9 MW per unit.",
+      "recommendation": "Leave 410.9 MW, which is EIA's nameplate for the same units. Ask the project manager whether SRP's 395 MW is a different basis such as gross output.",
+      "refs": {
+        "links": [
+          "https://docket.images.azcc.gov/E000048622.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "395"
+      },
+      "gem_plant_id": "L100000103789",
+      "plant_name": "Coronado Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Open https://docket.images.azcc.gov/E000048622.pdf page 90, section 'Number and size of proposed units'. It reads 'CGS has constructed and operated two 395 MW units with a total nameplate capacity of 790 MWs'. Page 3 says the net capacity would rise from 762 MW to possibly 812 MW. EIA-860M for October 2026 lists plant 6177 generators CO1 and CO2 at 410.9 MW. I did not change the value because the two sources use different figures for the same nameplate.",
+      "record_id": "L100000103789:G100001055018:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055019",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Coronado unit 2 capacity stay at 410.9 MW or become 395 MW?",
+      "finding": "The SRP commission application gives 395 MW for each unit. EIA gives 410.9 MW.",
+      "recommendation": "Treat this the same as unit 1. Leave 410.9 MW unless the project manager decides SRP's figure should win.",
+      "refs": {
+        "links": [
+          "https://docket.images.azcc.gov/E000048622.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "395"
+      },
+      "gem_plant_id": "L100000103789",
+      "plant_name": "Coronado Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 2, timepoint 2",
+      "fields": {},
+      "researcher_notes": "See the unit 1 question for pages and quotes. Source: https://docket.images.azcc.gov/E000048622.pdf page 90.",
+      "record_id": "L100000103789:G100001055019:qa-capacity-mw-2",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096469",
+      "concern_type": "Capacity (MW)",
+      "question": "Is Desert Sun Phase 2 at 738 MW still planned at this site?",
+      "finding": "APS now says the Desert Sun site would add around 1,280 MW. The two permitted units already total 1,262 MW. Phase 1 was moved to the Saguaro plant in Pinal County.",
+      "recommendation": "Ask the project manager whether to cancel Phase 2 or keep it as announced only. Do not change it until APS names a Phase 2 plan.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/desertsun",
+          "https://www.pinnaclewest.com/newsroom/company-news/news-release-details/2025/APS-Uses-Growth-Pays-For-Growth-Model-to-Develop-New-Natural-Gas-Plant/default.aspx",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en"
+        ]
+      },
+      "gem_plant_id": "L100001064399",
+      "plant_name": "Desert Sun power station",
+      "country": "United States",
+      "unit_name": "Phase 2",
+      "fields": {},
+      "researcher_notes": "Open https://www.aps.com/desertsun and read the section 'How has the project changed since it was announced in October 2025?'. The October 2025 release at https://www.pinnaclewest.com/newsroom/company-news/news-release-details/2025/APS-Uses-Growth-Pays-For-Growth-Model-to-Develop-New-Natural-Gas-Plant/default.aspx said up to 2,000 MW in two phases, and that Phase 2 'operation date will be determined'. The air permit application at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en page 8 covers only CT1 and CT2 at 532 MW unfired and 631 MW with duct firing.",
+      "record_id": "L100001064399:G100001096469:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074090",
+      "concern_type": "duplicate",
+      "question": "Is EIA's Saddleback Generation Station the same project as Desert Sun?",
+      "finding": "EIA plant 69595 Saddleback, owned by Copia Power, sits at GEM's old Desert Sun point. Desert Sun's real site is about 55 km away, so the two are not the same location.",
+      "recommendation": "Treat Saddleback as a separate plant. Add it as its own project if a document confirms it, and do not merge it into Desert Sun.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en"
+        ]
+      },
+      "gem_plant_id": "L100001064399",
+      "plant_name": "Desert Sun power station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "The EIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 69595 with generators GTGEN and GTGN2 at 375 MW and STGEN and STGN2 at 250 MW, all planned. The owner is Copia Power, not APS. Desert Sun's permit application at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en page 110 puts the stacks near 32.946, -112.954. I found no primary document for Saddleback in a search, only data sites.",
+      "record_id": "L100001064399:G100001074090:qa-duplicate-2"
+    },
+    {
+      "gem_unit_id": "G100001074090",
+      "concern_type": "other",
+      "question": "Does the APS 2023 resource plan name Desert Sun?",
+      "finding": "I searched the 2023 APS plan for Desert Sun, Gila Bend and Hassayampa and found no unit for this plant. The plan holds only unnamed gas placeholders.",
+      "recommendation": "Leave the IRP box alone for these units and settle the placeholders against the newest APS plan.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001064399",
+      "plant_name": "Desert Sun power station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "Searched https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf by text. The plan was written before the October 2025 announcement.",
+      "record_id": "L100001064399:G100001074090:qa-other-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000402405",
+      "concern_type": "other",
+      "question": "Should the Gila Bend plant stay announced at 845 MW when the federal EIA table lists it as cancelled or postponed at 900 MW?",
+      "finding": "The October 2026 EIA table lists the plant on its Canceled or Postponed sheet with three 170 MW turbines and one 390 MW steam unit, 900 MW in all. The commission extended the siting certificate to 2032 in September 2025, and the company says it plans to build.",
+      "recommendation": "Keep the status as announced and the capacity at 845 MW, which the commission record and two news reports support. Leave the EIA 900 MW figure as a note and look again when the company files an air permit application.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.kjzz.org/politics/2025-09-17/regulators-green-light-power-plant-near-gila-bend-first-approved-in-2001-critics-say-thats-a-problem",
+          "https://westernresourceadvocates.org/news/acc-reauthorizes-environmental-certificate-for-large-new-gas-plant-without-community-input/"
+        ]
+      },
+      "gem_plant_id": "L100000402405",
+      "plant_name": "Gila Bend power generation station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 55507, Canceled or Postponed sheet: generators 1 to 3 are 170 MW each and generator 4 is 390 MW.\n- KJZZ at https://www.kjzz.org/politics/2025-09-17/regulators-green-light-power-plant-near-gila-bend-first-approved-in-2001-critics-say-thats-a-problem quotes the company attorney saying it plans to build.\n- The Western Resource Advocates statement at https://westernresourceadvocates.org/news/acc-reauthorizes-environmental-certificate-for-large-new-gas-plant-without-community-input/ gives 845 MW.",
+      "record_id": "L100000402405:G100000402405:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100000402405",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated record of the month the Gila Bend plant was first announced?",
+      "finding": "The commission first approved the siting certificate in 2001, and the docket numbers L-00000V-00-0106 and L-00000V-01-0109 point to filings in 2000 and 2001. I did not find a month.",
+      "recommendation": "Date the announced step to 2001 and leave the month blank unless the commission's docket index shows the filing date.",
+      "refs": {
+        "links": [
+          "https://azcc.granicus.com/DocumentViewer.php?file=azcc_637c0b5f050a01cd4a3b78f8b7bfee67.pdf&view=1",
+          "https://www.kjzz.org/politics/2025-09-17/regulators-green-light-power-plant-near-gila-bend-first-approved-in-2001-critics-say-thats-a-problem"
+        ]
+      },
+      "gem_plant_id": "L100000402405",
+      "plant_name": "Gila Bend power generation station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The commission agenda at https://azcc.granicus.com/DocumentViewer.php?file=azcc_637c0b5f050a01cd4a3b78f8b7bfee67.pdf&view=1 lists both dockets.\n- KJZZ at https://www.kjzz.org/politics/2025-09-17/regulators-green-light-power-plant-near-gila-bend-first-approved-in-2001-critics-say-thats-a-problem says the certificate was first approved in 2001.",
+      "record_id": "L100000402405:G100000402405:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001094249",
+      "concern_type": "location",
+      "question": "Where exactly is the Griffin gas plant site?",
+      "finding": "The county approved a 2,685 acre site on both sides of Interstate 8 between Santa Rosa Wash and Greene Wash, next to the ED3 Caywood substation. No document I read gives a coordinate, a street address or a parcel number for the gas plant itself.",
+      "recommendation": "Keep the approximate point at 32.83, -111.92 and open the Pinal County case file for the Griffin Energy plan amendment (PZ-PA-014-25), which lists parcel numbers, to place the 50 acre gas area.",
+      "refs": {
+        "links": [
+          "https://pinalpost.com/supervisors-approve-griffin-energy-solar-gas-and-battery-project-for-data-center/",
+          "https://pinalpost.com/proposed-2685-acre-solar-gas-battery-complex-faces-flooding-concerns-at-pinal-county-planning-session/"
+        ]
+      },
+      "gem_plant_id": "L100001083390",
+      "plant_name": "Griffin Energy Project power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked: https://pinalpost.com/supervisors-approve-griffin-energy-solar-gas-and-battery-project-for-data-center/ and https://pinalpost.com/proposed-2685-acre-solar-gas-battery-complex-faces-flooding-concerns-at-pinal-county-planning-session/ describe the site only in words. The October 16, 2025 county packet covered a different data center case on the same agenda.",
+      "record_id": "L100001083390:G100001094249:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001094249",
+      "concern_type": "Status",
+      "question": "Has an air permit application been filed for the Griffin gas plant?",
+      "finding": "The data center permit harvest found no permit for this plant, and my search found no Pinal County air permit for it. Reports give up to 500 MW of gas, matching GEM.",
+      "recommendation": "Leave the status as announced and check the Pinal County air quality permit list again after the county rezoning.",
+      "refs": {
+        "links": [
+          "https://azbex.com/planning-development/pinal-pz-advances-energy-project-for-data-center/"
+        ]
+      },
+      "gem_plant_id": "L100001083390",
+      "plant_name": "Griffin Energy Project power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked: the permit harvest list for Arizona data centers, and https://azbex.com/planning-development/pinal-pz-advances-energy-project-for-data-center/, which gives up to 500 MW of gas.",
+      "record_id": "L100001083390:G100001094249:qa-permit-2",
+      "concern_type_raw": "permit",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001083391",
+      "concern_type": "other",
+      "question": "Do the solar and battery parts of the Marigold Energy Center need their own records?",
+      "finding": "The SRP release says the energy center has 600 MW of solar, 400 MW of eight hour battery storage and 675 MW of gas. GEM tracks only the gas plant.",
+      "recommendation": "Leave the solar and battery parts to the other trackers and keep this record for the 675 MW gas plant.",
+      "refs": {
+        "links": [
+          "https://media.srpnet.com/srp-board-approves-marigold-energy-center"
+        ]
+      },
+      "gem_plant_id": "L100001083391",
+      "plant_name": "Marigold Energy Center power station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Where I looked: https://media.srpnet.com/srp-board-approves-marigold-energy-center gives the three parts.",
+      "record_id": "L100001083391:G100001083391:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100001030408",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the Mohave plant be 196 MW as four units of 49 MW, or 242 MW as four units of 60.5 MW?",
+      "finding": "The owner and the federal assessment give 49 MW per turbine at the site's elevation, about 195 MW in all. The EIA planned-plant table lists four turbines at 60.5 MW nameplate each, with 43 MW net winter capacity.",
+      "recommendation": "Keep 196 MW as four units of 49 MW because two project documents agree on it. Ask the cooperative or the air permit file for the nameplate rating if the 60.5 MW figure needs settling.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.rd.usda.gov/media/file/download/rus-mohave-energy-park-ea.pdf",
+          "https://www.mohaveenergypark.com/"
+        ]
+      },
+      "gem_plant_id": "L100001025638",
+      "plant_name": "Mohave Energy Park",
+      "country": "United States",
+      "unit_name": "GT1-4",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 69773, Planned sheet: four generators at 60.5 MW nameplate.\n- Assessment at https://www.rd.usda.gov/media/file/download/rus-mohave-energy-park-ea.pdf: about 195 MW total.\n- Owner site at https://www.mohaveenergypark.com/: each unit up to 49 MW at site elevation.",
+      "record_id": "L100001025638:G100001030408:qa-capacity-1",
+      "concern_type_raw": "capacity",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030408",
+      "concern_type": "other",
+      "question": "Should the City for the Mohave plant be Mohave Valley instead of Mohave County?",
+      "finding": "GEM has Mohave County in the City field. The air permit notice gives the site address as 2897 E. King Street, Mohave Valley, AZ 86440.",
+      "recommendation": "Change the City to Mohave Valley, using the air permit notice at https://static.azdeq.gov/pn/aq_aepc_pn.pdf as the source.",
+      "refs": {
+        "links": [
+          "https://static.azdeq.gov/pn/aq_aepc_pn.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001025638",
+      "plant_name": "Mohave Energy Park",
+      "country": "United States",
+      "unit_name": "GT1-4",
+      "fields": {},
+      "researcher_notes": "Where I looked: the notice at https://static.azdeq.gov/pn/aq_aepc_pn.pdf gives the site address.",
+      "record_id": "L100001025638:G100001030408:qa-other-2"
+    },
+    {
+      "gem_unit_id": "G100001074193",
+      "concern_type": "Status",
+      "question": "Has the Maricopa County air permit for Project Baccara been issued?",
+      "finding": "The data center permit harvest found no permit for this plant. The air permit application is Exhibit B-1 of the commission application, and the county permit was still pending at the June 2026 supervisors vote.",
+      "recommendation": "Leave the fleet at 18 engines and 38.9 MW each and check the Maricopa County air permit list again before the next batch.",
+      "refs": {
+        "links": [
+          "https://docket.images.azcc.gov/E000047060.pdf",
+          "https://docket.images.azcc.gov/0000216171.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001064458",
+      "plant_name": "Project Baccara power station",
+      "country": "United States",
+      "unit_name": "Unit 1",
+      "fields": {},
+      "researcher_notes": "Where I looked: https://docket.images.azcc.gov/E000047060.pdf for the fleet and the https://docket.images.azcc.gov/0000216171.pdf decision. The fleet matches GEM at 18 engines.",
+      "record_id": "L100001064458:G100001074193:qa-permit-1",
+      "concern_type_raw": "permit",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055734",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated start of construction for the Red Hawk GT unit?",
+      "finding": "I searched APS's project page, the EIA-860M tables and news. The EIA table for October 2026 says the unit is more than 50 percent complete, but no document gives the month work began.",
+      "recommendation": "Leave the construction step undated for now. Ask APS or check the Maricopa County air permit file for a start of work date.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Redhawk-Expansion-Project"
+        ]
+      },
+      "gem_plant_id": "L100000401711",
+      "plant_name": "Red Hawk power station",
+      "country": "United States",
+      "unit_name": "GT",
+      "fields": {},
+      "researcher_notes": "Looked at https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Redhawk-Expansion-Project (says 'we expect construction to begin in 2026' pending the air permit) and https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Searched news for a groundbreaking and found none. The Maricopa County permit application link in the database is dead and no replacement or saved copy was found. Also: the EIA table lists 8 x 49.0 = 392 MW, GEM has 396.8 MW and APS says up to 397 MW, so GEM's figure matches APS.",
+      "record_id": "L100000401711:G100001055734:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001055734",
+      "concern_type": "Status",
+      "question": "Should the EIP Oil and Gas Watch proposed status for Red Hawk be ignored?",
+      "finding": "EIA's October 2026 table says under construction, more than 50 percent complete, and APS targets fall 2027.",
+      "recommendation": "Leave GEM status as construction. Tell the EIP team their entry looks out of date.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Redhawk-Expansion-Project"
+        ]
+      },
+      "gem_plant_id": "L100000401711",
+      "plant_name": "Red Hawk power station",
+      "country": "United States",
+      "unit_name": "GT",
+      "fields": {},
+      "researcher_notes": "I could not read the EIP page because it is drawn by scripts.",
+      "record_id": "L100000401711:G100001055734:qa-status-2",
+      "checks": [
+        10,
+        37,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073481",
+      "concern_type": "Unit name",
+      "question": "What should the name of Unit 1, Timepoint 2 be under the timepoint form?",
+      "finding": "The name 'Unit 1, Timepoint 2' puts the unit number before the word timepoint, which the naming form allows only as '<name>, timepoint N'. I found no document that suggests another name.",
+      "recommendation": "Rename it to 'Springerville Unit 1, timepoint 2' if the conversion row should follow the form, or leave as is.",
+      "refs": {
+        "links": [
+          "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+        ]
+      },
+      "gem_plant_id": "L100000103792",
+      "plant_name": "Springerville power station",
+      "country": "United States",
+      "unit_name": "Unit 1, Timepoint 2",
+      "fields": {},
+      "researcher_notes": "Naming question only. Open the SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project for how the owners name the units: 'SGS Unit 4' and 'units 1 and 2'.",
+      "record_id": "L100000103792:G100001073481:qa-unit-name-1"
+    },
+    {
+      "gem_unit_id": "G100001073482",
+      "concern_type": "Unit name",
+      "question": "What should the name of Unit 2, Timepoint 2 be under the timepoint form?",
+      "finding": "The name 'Unit 2, Timepoint 2' puts the unit number before the word timepoint, which the naming form allows only as '<name>, timepoint N'. I found no document that suggests another name.",
+      "recommendation": "Rename it to 'Springerville Unit 2, timepoint 2' if the conversion row should follow the form, or leave as is.",
+      "refs": {
+        "links": [
+          "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+        ]
+      },
+      "gem_plant_id": "L100000103792",
+      "plant_name": "Springerville power station",
+      "country": "United States",
+      "unit_name": "Unit 2, Timepoint 2",
+      "fields": {},
+      "researcher_notes": "Naming question only. Open the SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project for how the owners name the units: 'SGS Unit 4' and 'units 1 and 2'.",
+      "record_id": "L100000103792:G100001073482:qa-unit-name-2"
+    },
+    {
+      "gem_unit_id": "G100001094251",
+      "concern_type": "Unit name",
+      "question": "What should the name of Unit 4, Timepoint 2 be under the timepoint form?",
+      "finding": "The name 'Unit 4, Timepoint 2' puts the unit number before the word timepoint, which the naming form allows only as '<name>, timepoint N'. I found no document that suggests another name.",
+      "recommendation": "Rename it to 'Springerville Unit 4, timepoint 2' if the conversion row should follow the form, or leave as is.",
+      "refs": {
+        "links": [
+          "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+        ]
+      },
+      "gem_plant_id": "L100000103792",
+      "plant_name": "Springerville power station",
+      "country": "United States",
+      "unit_name": "Unit 4, Timepoint 2",
+      "fields": {},
+      "researcher_notes": "Naming question only. Open the SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project for how the owners name the units: 'SGS Unit 4' and 'units 1 and 2'.",
+      "record_id": "L100000103792:G100001094251:qa-unit-name-3"
+    },
+    {
+      "gem_unit_id": "G100001094251",
+      "concern_type": "Owner(s)",
+      "question": "Is Unit 4 still owned fully by Salt River Project?",
+      "finding": "The TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/ says Unit 4 is a 400 MW unit owned by Salt River Project, and TEP operates it. The SRP page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project calls it SRP's unit.",
+      "recommendation": "Leave the owner as is. Consider adding Tucson Electric Power as operator, since the TEP release says it operates all four units.",
+      "refs": {
+        "links": [
+          "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+        ]
+      },
+      "gem_plant_id": "L100000103792",
+      "plant_name": "Springerville power station",
+      "country": "United States",
+      "unit_name": "Unit 4, Timepoint 2",
+      "fields": {},
+      "researcher_notes": "Operator field is blank in all three rows. I did not fill it because operator needs a separate review.",
+      "record_id": "L100000103792:G100001094251:qa-owner-s-4",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073483",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a date for the pre-construction step of CT11-12?",
+      "finding": "The Pinal County permit history shows revision V20690.R02, a significant revision for two new turbines, issued 9 May 2024. The application date is not in the documents I opened.",
+      "recommendation": "Leave the undated step as is unless a person can get the application date from Pinal County. The unit now moves to operating in November 2025.",
+      "refs": {
+        "links": [
+          "https://www.pinal.gov/DocumentCenter/View/31133"
+        ]
+      },
+      "gem_plant_id": "L100000401713",
+      "plant_name": "Sundance power station",
+      "country": "United States",
+      "unit_name": "CT11-12",
+      "fields": {},
+      "researcher_notes": "Where I looked: the Technical Support Document at https://www.pinal.gov/DocumentCenter/View/31133, the permit history table in section 1, and the Title V permit text at https://www.pinal.gov/DocumentCenter/View/31132. The table gives the issue date only. The Arizona Corporation Commission and the APS project page were not searched further. I did not find an application date.",
+      "record_id": "L100000401713:G100001073483:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001073483",
+      "concern_type": "Capacity (MW)",
+      "question": "Should CT11-12 stay at 99.2 MW when EIA lists 45 MW each?",
+      "finding": "The Pinal County permit gives 49.6 MW per turbine, so 99.2 MW. The EIA-860M table for October 2026 gives 45.0 MW per turbine, 90 MW.",
+      "recommendation": "Leave 99.2 MW, the permit equipment rating. EIA may be using a site rating.",
+      "refs": {
+        "links": [
+          "https://www.pinal.gov/DocumentCenter/View/31133",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "99.2"
+      },
+      "gem_plant_id": "L100000401713",
+      "plant_name": "Sundance power station",
+      "country": "United States",
+      "unit_name": "CT11-12",
+      "fields": {},
+      "researcher_notes": "Sources: https://www.pinal.gov/DocumentCenter/View/31133 section 3, and https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx Operating sheet, plant 55522.",
+      "record_id": "L100000401713:G100001073483:qa-capacity-mw-2",
+      "checks": [
+        10,
+        37,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001073483",
+      "concern_type": "scope",
+      "question": "Should CT11 and CT12 stay merged as one unit CT11-12?",
+      "finding": "The GEM note says to combine them because they are aeroderivative turbines. EIA lists CT11 and CT12 as two generators and the permit names two turbines, Units 11 and 12.",
+      "recommendation": "Keep the merged unit as the existing note directs, since the number of engines is 2 at 49.6 MW each.",
+      "refs": {
+        "links": [
+          "https://www.pinal.gov/DocumentCenter/View/31133",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401713",
+      "plant_name": "Sundance power station",
+      "country": "United States",
+      "unit_name": "CT11-12",
+      "fields": {},
+      "researcher_notes": "The existing ten units CT1 to CT10 are 60.5 MW each in EIA and are listed as 'ten quick-start units' on page 35 of the APS 2023 integrated resource plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf. The permit says the new turbines are 'very similar to the existing CTs'. Power Technology's plant profile at https://www.power-technology.com/data-insights/power-plant-profile-sundance-power-station-us/ says the original ten units are LM6000 turbines. That is a trade profile, not a company document.",
+      "record_id": "L100000401713:G100001073483:qa-scope-3"
+    },
+    {
+      "gem_unit_id": "G100000402443",
+      "concern_type": "other",
+      "question": "Does the APS 2023 resource plan change anything at Sundance?",
+      "finding": "Page 35 of the plan, in the existing resources list, says 'Sundance Generating Station (420 MW)' with ten quick-start units and chillers being installed before summer 2024. I did not find a retirement or conversion for the plant. The 2,674 MW of new gas on page 247 was not tied to Sundance by name in my search of the plan text.",
+      "recommendation": "Make no change from the plan. Check the 2026 resource plan and the all-source request for proposals results for a Sundance expansion.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000401713",
+      "plant_name": "Sundance power station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "Plan: https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf. I searched the extracted text for Sundance and read each hit. Hits are the existing-plant lists, gas supply notes and the capacity tables. The Saguaro expansion docket and the seven APS placeholder plants listed in the brief were not worked in this pass because of the fetch budget.",
+      "record_id": "L100000401713:G100000402443:qa-other-4",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001073483",
+      "concern_type": "other",
+      "question": "Do the other tasks on the brief, such as the Saguaro, Steele and Sunridge dockets, belong to this plant?",
+      "finding": "No. They belong to other plants and scope-wide work. I did not open them for Sundance.",
+      "recommendation": "Handle them in the scope-wide pass.",
+      "refs": {},
+      "gem_plant_id": "L100000401713",
+      "plant_name": "Sundance power station",
+      "country": "United States",
+      "unit_name": "CT11-12",
+      "fields": {},
+      "researcher_notes": "The queue entries listed for Sundance in the brief are all withdrawn or are other sites except WAPA 2023-G2 at Coolidge to Sundance 230 kV, 90 MW gas, active. That could be a new project near the plant. I did not open the queue file.",
+      "record_id": "L100000401713:G100001073483:qa-other-5"
+    },
+    {
+      "gem_unit_id": "G100001094027",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity drop from 2,000 MW to the 500 MW plan after the rezoning denial?",
+      "finding": "A KJZZ article from August 26, 2026 says the revised plan had one 500-megawatt natural gas plant. GEM shows 2,000 MW from the original plan, and the Pinal Post column says on-site gas would reach 2,000 MW.",
+      "recommendation": "Change capacity to 500 MW if the reviewer accepts the revised plan as the latest word, and keep 2,000 MW in Status Detail history. Otherwise leave it as is until the developer refiles.",
+      "refs": {
+        "links": [
+          "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects",
+          "https://www.kjzz.org/fronteras-desk/2026-05-28/largest-proposed-data-center-in-arizona-to-be-scaled-back-80-after-opposition",
+          "https://pinalpost.com/la-osa-data-center-where-does-the-power-come-from/"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "500"
+      },
+      "gem_plant_id": "L100001083285",
+      "plant_name": "Vermaland La Osa power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources: https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects (sentence starting 'The developer, Vermaland, had plans to build 11 data center buildings, a 500-megawatt natural gas plant') and https://www.kjzz.org/fronteras-desk/2026-05-28/largest-proposed-data-center-in-arizona-to-be-scaled-back-80-after-opposition (project cut by about 80 percent in May 2026). The project was denied, so no plant is approved at either size.",
+      "record_id": "L100001083285:G100001094027:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094027",
+      "concern_type": "Status",
+      "question": "Does the denied rezoning mean this unit should be shelved or cancelled?",
+      "finding": "Pinal County supervisors denied the rezoning 4-1 on August 26, 2026. No source says the developer cancelled the project, appealed, or refiled.",
+      "recommendation": "Leave the status as announced and recheck by March 2027 for an appeal or new filing. If the developer drops the project, change the status to cancelled.",
+      "refs": {
+        "links": [
+          "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects",
+          "https://www.azfamily.com/2026/09/08/pinal-county-rejects-data-center-despite-developers-concessions/"
+        ]
+      },
+      "gem_plant_id": "L100001083285",
+      "plant_name": "Vermaland La Osa power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources: https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects and https://www.azfamily.com/2026/09/08/pinal-county-rejects-data-center-despite-developers-concessions/. Bisnow reports the county may amend its zoning code, but I did not open that article.",
+      "record_id": "L100001083285:G100001094027:qa-status-2",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094027",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Was a newer air permit found for the La Osa fleet?",
+      "finding": "No air permit or permit application for La Osa turned up. The permit harvest had no match and the project has no built plant.",
+      "recommendation": "Leave the fleet as it is. Search the Pinal County air quality permit list again if the developer refiles.",
+      "refs": {
+        "links": [
+          "https://www.kjzz.org/politics/2026-08-26/pinal-county-rejects-massive-la-osa-data-center-residents-want-more-rules-for-future-projects"
+        ]
+      },
+      "gem_plant_id": "L100001083285",
+      "plant_name": "Vermaland La Osa power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I searched the news coverage listed above and the harvested permit index, which has no file for this plant. I did not open the Pinal County air permit portal in this pass.",
+      "record_id": "L100001083285:G100001094027:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100001094027",
+      "concern_type": "location",
+      "question": "Is the approximate point south of Eloy close enough for this site?",
+      "finding": "The Data Center Dynamics article places the site on 3,300 acres south of Eloy along the Greene Canal. GEM's point at 32.68000, -111.55000 sits about 8 km south of Eloy and fits that description.",
+      "recommendation": "Leave the point and accuracy as they are. No address, parcel or coordinates were found in the sources read.",
+      "refs": {
+        "links": [
+          "https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/"
+        ]
+      },
+      "gem_plant_id": "L100001083285",
+      "plant_name": "Vermaland La Osa power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Geocoding 'Greene Canal Eloy Arizona' returned no candidates, so no satellite check was made. Source: https://www.datacenterdynamics.com/en/news/land-developer-vermaland-plans-33bn-data-center-in-arizona/.",
+      "record_id": "L100001083285:G100001094027:qa-location-4"
+    },
+    {
+      "gem_unit_id": "G100000401867",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the 20 MW uprate planned for March 2027 be noted?",
+      "finding": "The EIA-860M table for October 2026 lists a planned uprate of 20 MW of summer capacity on generator CTG1 in March 2027.",
+      "recommendation": "Leave capacity at 713 MW, which is nameplate. Add a line to Notes if the team tracks uprates.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401721",
+      "plant_name": "Arlington Valley energy facility",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Source: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55282, generator CTG1, columns Planned Uprate Year 2027, Planned Uprate Month 3 and Planned Uprate of Summer Capacity 20.",
+      "record_id": "L100000401721:G100000401867:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000403800",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for the nine cancelled CCGS units?",
+      "finding": "I searched the Pinal County Title V permit and its technical support document, the Salt River Project board release, the EIA-860M cancelled sheet and a web search. None names units CCGS1 to CCGS9 or says anything about backup power for them.",
+      "recommendation": "Leave Backup Power as no on units CCGS1 to CCGS9. The units were cancelled and the project was grid peaking capacity, so no change is needed.",
+      "refs": {
+        "links": [
+          "https://www.pinal.gov/DocumentCenter/View/11909",
+          "https://www.pinal.gov/DocumentCenter/View/11908",
+          "https://media.srpnet.com/srp-board-approves-continued-resource-development-at-copper-crossing/",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402398",
+      "plant_name": "Copper Crossing energy center",
+      "country": "United States",
+      "unit_name": "CCGS1",
+      "fields": {},
+      "researcher_notes": "Places opened:\n- Technical support document at https://www.pinal.gov/DocumentCenter/View/11909\n- Title V permit at https://www.pinal.gov/DocumentCenter/View/11908\n- SRP board release at https://media.srpnet.com/srp-board-approves-continued-resource-development-at-copper-crossing/ (first phase only, two turbines under 100 MW)\n- EIA-860M October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Canceled or Postponed, which lists CCGS1 to CCGS9 with no backup power information.\nNothing was found that states a value for these cancelled units.",
+      "record_id": "L100000402398:G100000403800:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001055020",
+      "concern_type": "identity",
+      "question": "Does EIA generator CXGT1 belong to unit CXGT1?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 58413, has generators CXGT1 and CXGT2, each 49.5 MW, natural gas fired combustion turbine, operating since 2024.",
+      "recommendation": "Record EIA generator id CXGT1 in Other IDs (unit) for unit CXGT1.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.pinal.gov/DocumentCenter/View/11909"
+        ]
+      },
+      "gem_plant_id": "L100000402398",
+      "plant_name": "Copper Crossing energy center",
+      "country": "United States",
+      "unit_name": "CXGT1",
+      "fields": {},
+      "researcher_notes": "The Pinal County technical support document at https://www.pinal.gov/DocumentCenter/View/11909 describes two identical LM6000PC turbines of about 49.5 MW each, which matches the two EIA rows. GEM shows 49.9 MW for each unit and EIA shows 49.5 MW. This was not changed.",
+      "record_id": "L100000402398:G100001055020:qa-identity-2"
+    },
+    {
+      "gem_unit_id": "G100001055021",
+      "concern_type": "identity",
+      "question": "Does EIA generator CXGT2 belong to unit CXGT2?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 58413, has generators CXGT1 and CXGT2, each 49.5 MW, natural gas fired combustion turbine, operating since 2024.",
+      "recommendation": "Record EIA generator id CXGT2 in Other IDs (unit) for unit CXGT2.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.pinal.gov/DocumentCenter/View/11909"
+        ]
+      },
+      "gem_plant_id": "L100000402398",
+      "plant_name": "Copper Crossing energy center",
+      "country": "United States",
+      "unit_name": "CXGT2",
+      "fields": {},
+      "researcher_notes": "The Pinal County technical support document at https://www.pinal.gov/DocumentCenter/View/11909 describes two identical LM6000PC turbines of about 49.5 MW each, which matches the two EIA rows. GEM shows 49.9 MW for each unit and EIA shows 49.5 MW. This was not changed.",
+      "record_id": "L100000402398:G100001055021:qa-identity-3"
+    },
+    {
+      "gem_unit_id": "G100000403658",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for GT2 at Demoss Petrie power station?",
+      "finding": "The EIA-860M table for October 2026 has no backup power column, so it cannot show this value. I found no other document that states it.",
+      "recommendation": "Leave Backup Power as no. It is a plain gas plant that sells to the grid.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402331",
+      "plant_name": "Demoss Petrie power station",
+      "country": "United States",
+      "unit_name": "GT2",
+      "fields": {},
+      "researcher_notes": "I opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and read the Operating sheet rows for EIA plant 124. Those rows list status, nameplate capacity, technology and fuel only. I did not find a utility, permit or news document that speaks of backup power for this unit. No document that states the value was found, so the source box stays empty.",
+      "record_id": "L100000402331:G100000403658:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000411227",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for CTG4 at Desert Basin power station?",
+      "finding": "The EIA-860M table for October 2026 has no backup power column, so it cannot show this value. I found no other document that states it.",
+      "recommendation": "Leave Backup Power as no. It is a plain gas plant that sells to the grid.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402259",
+      "plant_name": "Desert Basin power station",
+      "country": "United States",
+      "unit_name": "CTG4",
+      "fields": {},
+      "researcher_notes": "I opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and read the Operating sheet rows for EIA plant 55129. Those rows list status, nameplate capacity, technology and fuel only. I did not find a utility, permit or news document that speaks of backup power for this unit. No document that states the value was found, so the source box stays empty.",
+      "record_id": "L100000402259:G100000411227:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000411226",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for CTG5 at Desert Basin power station?",
+      "finding": "The EIA-860M table for October 2026 has no backup power column, so it cannot show this value. I found no other document that states it.",
+      "recommendation": "Leave Backup Power as no. It is a plain gas plant that sells to the grid.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402259",
+      "plant_name": "Desert Basin power station",
+      "country": "United States",
+      "unit_name": "CTG5",
+      "fields": {},
+      "researcher_notes": "I opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and read the Operating sheet rows for EIA plant 55129. Those rows list status, nameplate capacity, technology and fuel only. I did not find a utility, permit or news document that speaks of backup power for this unit. No document that states the value was found, so the source box stays empty.",
+      "record_id": "L100000402259:G100000411226:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000401807",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for STG3 at Desert Basin power station?",
+      "finding": "The EIA-860M table for October 2026 has no backup power column, so it cannot show this value. I found no other document that states it.",
+      "recommendation": "Leave Backup Power as no. It is a plain gas plant that sells to the grid.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402259",
+      "plant_name": "Desert Basin power station",
+      "country": "United States",
+      "unit_name": "STG3",
+      "fields": {},
+      "researcher_notes": "I opened the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and read the Operating sheet rows for EIA plant 55129. Those rows list status, nameplate capacity, technology and fuel only. I did not find a utility, permit or news document that speaks of backup power for this unit. No document that states the value was found, so the source box stays empty.",
+      "record_id": "L100000402259:G100000401807:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000414262",
+      "concern_type": "validation",
+      "question": "Is there a document stating Backup Power for Sundt IC?",
+      "finding": "I looked at the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. It lists the unit as an electric utility generator and has no backup power column. I found no other document that states it, and no source describes the unit as a backup fleet.",
+      "recommendation": "Leave Backup Power as no. Nothing found makes it yes, and no document states the value either way.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000103790",
+      "plant_name": "H. Wilson Sundt Generating Station",
+      "country": "United States",
+      "unit_name": "IC",
+      "fields": {},
+      "researcher_notes": "Searched: the EIA-860M Operating sheet for plant 126, and a web search for the plant and Tucson Electric Power. The plant serves the grid and is not at a data center.",
+      "record_id": "L100000103790:G100000414262:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000414262",
+      "concern_type": "location",
+      "question": "Is there a document stating the Location source for Sundt IC?",
+      "finding": "The EIA-860M table gives the plant point as 32.16, -110.9047, which matches GEM's point.",
+      "recommendation": "Add the EIA-860M table for October 2026 as the Location Data Source. The Location findings cover this.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000103790",
+      "plant_name": "H. Wilson Sundt Generating Station",
+      "country": "United States",
+      "unit_name": "IC",
+      "fields": {},
+      "researcher_notes": "See the plant-level location finding.",
+      "record_id": "L100000103790:G100000414262:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100000403662",
+      "concern_type": "validation",
+      "question": "Is there a document stating Backup Power for Sundt ST3?",
+      "finding": "I looked at the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. It lists the unit as an electric utility generator and has no backup power column. I found no other document that states it, and no source describes the unit as a backup fleet.",
+      "recommendation": "Leave Backup Power as no. Nothing found makes it yes, and no document states the value either way.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000103790",
+      "plant_name": "H. Wilson Sundt Generating Station",
+      "country": "United States",
+      "unit_name": "ST3",
+      "fields": {},
+      "researcher_notes": "Searched: the EIA-860M Operating sheet for plant 126, and a web search for the plant and Tucson Electric Power. The plant serves the grid and is not at a data center.",
+      "record_id": "L100000103790:G100000403662:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000403662",
+      "concern_type": "location",
+      "question": "Is there a document stating the Location source for Sundt ST3?",
+      "finding": "The EIA-860M table gives the plant point as 32.16, -110.9047, which matches GEM's point.",
+      "recommendation": "Add the EIA-860M table for October 2026 as the Location Data Source. The Location findings cover this.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000103790",
+      "plant_name": "H. Wilson Sundt Generating Station",
+      "country": "United States",
+      "unit_name": "ST3",
+      "fields": {},
+      "researcher_notes": "See the plant-level location finding.",
+      "record_id": "L100000103790:G100000403662:qa-location-4"
+    },
+    {
+      "gem_unit_id": "G100001017944",
+      "concern_type": "validation",
+      "question": "Is there a document stating Backup Power for Sundt Unit 4?",
+      "finding": "I looked at the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. It lists the unit as an electric utility generator and has no backup power column. I found no other document that states it, and no source describes the unit as a backup fleet.",
+      "recommendation": "Leave Backup Power as no. Nothing found makes it yes, and no document states the value either way.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000103790",
+      "plant_name": "H. Wilson Sundt Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 4, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Searched: the EIA-860M Operating sheet for plant 126, and a web search for the plant and Tucson Electric Power. The plant serves the grid and is not at a data center.",
+      "record_id": "L100000103790:G100001017944:qa-validation-5"
+    },
+    {
+      "gem_unit_id": "G100001017944",
+      "concern_type": "location",
+      "question": "Is there a document stating the Location source for Sundt Unit 4?",
+      "finding": "The EIA-860M table gives the plant point as 32.16, -110.9047, which matches GEM's point.",
+      "recommendation": "Add the EIA-860M table for October 2026 as the Location Data Source. The Location findings cover this.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000103790",
+      "plant_name": "H. Wilson Sundt Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 4, timepoint 2",
+      "fields": {},
+      "researcher_notes": "See the plant-level location finding.",
+      "record_id": "L100000103790:G100001017944:qa-location-6"
+    },
+    {
+      "gem_unit_id": "G100001017944",
+      "concern_type": "validation",
+      "question": "Is there a document stating CCS for Sundt Unit 4?",
+      "finding": "I opened the 2015 Power Engineering article at https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/ and the EIA-860M table. Neither mentions carbon capture. No source says the unit has it.",
+      "recommendation": "Leave CCS attachment as no. No document found states it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "checks": [
+        7
+      ],
+      "gem_plant_id": "L100000103790",
+      "plant_name": "H. Wilson Sundt Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 4, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Searched the EIA table, the 2015 article and a general web search. Nothing found.",
+      "record_id": "L100000103790:G100001017944:qa-validation-7"
+    },
+    {
+      "gem_unit_id": "G100001017944",
+      "concern_type": "Start year",
+      "question": "Should timepoint 2 keep start year 2015 against EIA's 1967?",
+      "finding": "EIA lists generator 4 with operating year 1967, the original unit. The Power Engineering article at https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/ shows the conversion to gas in August 2015.",
+      "recommendation": "Keep 2015 for the timepoint 2 row. Leave 1967 on the earlier unit row for the original coal boiler.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2015"
+      },
+      "gem_plant_id": "L100000103790",
+      "plant_name": "H. Wilson Sundt Generating Station",
+      "country": "United States",
+      "unit_name": "Unit 4, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The EIA table does not track the conversion, so it keeps the original year.",
+      "record_id": "L100000103790:G100001017944:qa-start-year-8",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403477",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Can the mothball date for Kyrene unit KY2 be found anywhere?",
+      "finding": "The EIA-860M tables from July 2021 and October 2026 list KY2 as out of service and not expected to return. A 2018 SRP filing says the two Kyrene steam units are off-line. None gives the date the unit stopped running.",
+      "recommendation": "Leave the status as mothballed with no date. Ask SRP or check an older EIA-860 annual file for the first year KY2 was reported out of service.",
+      "refs": {
+        "links": [
+          "https://www.wapa.gov/wp-content/uploads/2023/04/SRP2018-1.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402263",
+      "plant_name": "Kyrene power station",
+      "country": "United States",
+      "unit_name": "KY2",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The 2018 SRP filing at https://www.wapa.gov/wp-content/uploads/2023/04/SRP2018-1.pdf, section on existing resources.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.\n- SRP's 2025 progress report on its system plan, which does not mention Kyrene.\n- Web searches for a retirement or mothball announcement found nothing.\n\nBackup Power:\n- No document states a Backup Power value for any Kyrene unit, so the value stays no with no source.",
+      "record_id": "L100000402263:G100000403477:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403477",
+      "concern_type": "existence",
+      "question": "Should Kyrene unit KY1, a 34.5 MW steam unit, be added to the tracker?",
+      "finding": "The EIA-860M table for October 2026 lists generator KY1 at plant 147 with 34.5 MW, natural gas steam turbine, operating year 1952, out of service. GEM has no KY1 unit.",
+      "recommendation": "Check whether KY1 was retired before 2020. If it is still listed as out of service, add it as mothballed.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.wapa.gov/wp-content/uploads/2023/04/SRP2018-1.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402263",
+      "plant_name": "Kyrene power station",
+      "country": "United States",
+      "unit_name": "KY2",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 147, generator KY1. The status reads 'Out of service and NOT expected to return to service in next calendar year'. The 2018 SRP filing at https://www.wapa.gov/wp-content/uploads/2023/04/SRP2018-1.pdf says both Kyrene steam units are off-line.",
+      "record_id": "L100000402263:G100000403477:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100000402066",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state whether this unit is a backup power unit?",
+      "finding": "I looked for a document that says whether the unit serves as backup power. The EIA-860M table for October 2026 lists it as a base combined cycle block and says nothing about backup use. SRP's page of generating stations at https://www.srpnet.com/grid-water-management/grid-management/power-generation-stations did not mention Mesquite.",
+      "recommendation": "Leave Backup Power as no. No document found states it either way, so no source link can be added from this search.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000402264",
+      "plant_name": "Mesquite generating station block 1",
+      "country": "United States",
+      "unit_name": "BLK1",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 58557. It has no backup power column.\n- SRP's power generation stations page, which has no Mesquite entry.\n\nBackup power matters mainly for data center engines. This is a three-turbine combined cycle block that has run since 2003.",
+      "record_id": "L100000402264:G100000402066:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401942",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document state whether this unit is a backup power unit?",
+      "finding": "I looked for a document that says whether the unit serves as backup power. The EIA-860M table for October 2026 lists it as a base combined cycle block and says nothing about backup use. SRP's page of generating stations at https://www.srpnet.com/grid-water-management/grid-management/power-generation-stations did not mention Mesquite.",
+      "recommendation": "Leave Backup Power as no. No document found states it either way, so no source link can be added from this search.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Backup Power": "no"
+      },
+      "gem_plant_id": "L100000402078",
+      "plant_name": "Mesquite generating station block 2",
+      "country": "United States",
+      "unit_name": "BLK2",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55481. It has no backup power column.\n- SRP's power generation stations page, which has no Mesquite entry.\n\nBackup power matters mainly for data center engines. This is a three-turbine combined cycle block that has run since 2003.",
+      "record_id": "L100000402078:G100000401942:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000402435",
+      "concern_type": "Capacity (MW)",
+      "question": "Should GT3 to GT7 capacity be 140 MW, the EIA nameplate, instead of 162 MW?",
+      "finding": "The EIA-860M table for October 2026 gives 140 MW nameplate for each of GT3 to GT7. The air permit application and Power Technology give 102 MW net each.",
+      "recommendation": "Change GT3 to GT7 from 162 MW to 140 MW, citing the EIA-860M file for October 2026.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "140.0"
+      },
+      "gem_plant_id": "L100000401710",
+      "plant_name": "Ocotillo power station",
+      "country": "United States",
+      "unit_name": "GT3",
+      "fields": {},
+      "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Power Technology: https://www.power-technology.com/?p=171869. I did not find a manufacturer document giving a nameplate. The commission siting dockets, queue entries, missing plants and resource plans for Arizona were searched by the statewide agents, whose answers are in the batch coverage file.",
+      "record_id": "L100000401710:G100000402435:qa-capacity-mw-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403709",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the 54 MW rating for Valencia GT4 right, given the permit says under 25 MW?",
+      "finding": "The Arizona Department of Environmental Quality technical review at https://legacy.azdeq.gov/environ/air/permits/title_v/32961/epasupport.pdf describes a fourth unit, a General Electric LM2500 or equivalent rated at less than 25 MW. The EIA-860M table for October 2026 lists GT4 at 54.0 MW, which matches GEM.",
+      "recommendation": "Leave 54 MW as it is. EIA is the newer source, and the permit review is from about 2006 and may describe a different or planned unit.",
+      "refs": {
+        "links": [
+          "https://legacy.azdeq.gov/environ/air/permits/title_v/32961/epasupport.pdf"
+        ]
+      },
+      "gem_plant_id": "L100000402345",
+      "plant_name": "Valencia power station",
+      "country": "United States",
+      "unit_name": "GT4",
+      "fields": {},
+      "researcher_notes": "Open the PDF and search for 'LM2500'. The sentence reads 'one General Electric LM2500 or equivalent rated at less than'. Nothing was changed.",
+      "record_id": "L100000402345:G100000403709:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000402458",
+      "concern_type": "Capacity (MW)",
+      "question": "Should GT3 capacity change from 72.0 MW to 72.4 MW?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator GT3 at plant 120 with nameplate capacity 72.4 MW. GEM shows 72.0 MW.",
+      "recommendation": "Change GT3 capacity to 72.4 MW if the reviewer agrees, citing the EIA table.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "72.4"
+      },
+      "gem_plant_id": "L100000401526",
+      "plant_name": "Yucca power station",
+      "country": "United States",
+      "unit_name": "GT3",
+      "fields": {},
+      "researcher_notes": "Found while checking status. The difference is small and may be rounding.",
+      "record_id": "L100000401526:G100000402458:qa-capacity-mw-1"
+    },
+    {
+      "gem_plant_id": "L100001064399",
+      "plant_name": "Desert Sun power station",
+      "concern_type": "location",
+      "question": "Is the point for Desert Sun power station the Saddleback Generation Station point rather than the Desert Sun site in Gila Bend?",
+      "finding": "GEM gives Desert Sun the point 33.410034, -113.1694, which is the exact point EIA gives for Copia Power's Saddleback Generation Station near Tonopah. APS's own Title V permit application for Desert Sun, signed 2026-05-14, places the plant near Painted Rock Road and West Powerline Road in Gila Bend.",
+      "recommendation": "Move the Desert Sun point to the Gila Bend site named in the APS permit application and set accuracy to approximate until the site is seen in satellite images.",
+      "researcher_notes": "The APS permit application is on the APS Desert Sun page; the site description names Painted Rock Road and the Desert Sun name. Saddleback is added as its own plant because it has a different owner and site.",
+      "refs": {
+        "links": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en",
+          "values": [
+            "Painted Rock Road",
+            "Desert Sun"
+          ],
+          "ok": true,
+          "note": ""
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "values": [
+            "Saddleback Generation Station"
+          ],
+          "ok": true,
+          "note": ""
+        }
+      ],
+      "source_task": "az-federal",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-az:plant:qa-location-1"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "SRP gas tolling contracts from the 2024 all-source request",
+      "concern_type": "existence",
+      "irp": true,
+      "question": "Which plants supply the 1,455 MW of gas tolling contracts SRP signed from its 2024 all-source request for proposals?",
+      "finding": "An SRP board packet of February 19, 2026 says the 2023 and 2024 requests gave 1,455 MW of gas tolling contracts, on page 78. An SRP packet of April 24, 2025 shows 0 MW of gas tolls from the 2023 request and 1,455 MW from the 2024 request, on page 40. Neither names the plants.",
+      "recommendation": "Ask SRP or search the Arizona plant list for merchant gas plants that started SRP contracts in 2025 to 2028, and add or update each one found. Until then leave the existing Arizona merchant plants as they are.",
+      "researcher_notes": "SRP's 2025 progress report, page 7, says the 2024 request selected more than 1,400 MW of gas. A web search for the sellers named no plant. The Coolidge expansion and Marigold are SRP owned and already in GEM. The merchant plants that could hold these contracts include Gila River, Mesquite, Griffith, Arlington Valley and South Point.",
+      "refs": {
+        "links": [
+          "https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20260219_Power_packet.pdf",
+          "http://web.archive.org/web/20250830040751/https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20250424_Power_packet.pdf",
+          "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltd708f9227acdf57e/SRP-2025-ISP-Actions-Progress-Report.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20260219_Power_packet.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "SRP Power board packet of February 19, 2026, page 78: the 2023 and 2024 requests gave 1,455 MW of gas tolls. The verifier found 1,455."
+        },
+        {
+          "url": "http://web.archive.org/web/20250830040751/https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20250424_Power_packet.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Saved copy of the SRP Power board packet of April 24, 2025, page 40: natural gas tolls 0 MW in 2023 and 1,455 MW in 2024. The verifier found Coronado in the same packet."
+        },
+        {
+          "url": "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltd708f9227acdf57e/SRP-2025-ISP-Actions-Progress-Report.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "SRP 2025 Integrated System Plan actions progress report, page 7: the 2024 request selected more than 1,400 MW of gas. The verifier found Coronado and Coolidge."
+        }
+      ],
+      "source_task": "az-plans",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-az:plant:qa-existence-2"
+    }
+  ]
+}

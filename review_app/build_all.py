@@ -98,7 +98,8 @@ def main(argv=None):
     def build_page(pg, args):
         dirs = [ROOT / d for d in pg.get("dirs", [])]
         html, data, pictures = build_static.build(dirs, pg.get("reviewer", ""), str(EXPORT) if EXPORT.exists() else None,
-                                                  pg.get("title"), cfg=state.get("cfg"), artifact=pg.get("url") or "")
+                                                  pg.get("title"), cfg=state.get("cfg"), artifact=pg.get("url") or "",
+                                                  sandbox=bool(pg.get("sandbox")))
         out = paths.work_dir() / f"gogpt_review_{pg['name']}_{state['stamp']}_ET.html"
         out.write_text(html, encoding="utf-8")
         build_static.write_pictures(pictures_file(pg["name"]), pictures)
