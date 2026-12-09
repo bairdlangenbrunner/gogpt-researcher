@@ -1,0 +1,566 @@
+{
+  "meta": {
+    "lane": "newplants",
+    "scope": {
+      "country": "United States",
+      "state": "Massachusetts",
+      "postal": "ma",
+      "kind": "state",
+      "slug": "massachusetts",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T16:42:57-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 2
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Markley Group Lowell Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Massachusetts",
+        "Local area (taluk, county)": "Middlesex",
+        "City": "Lowell",
+        "Other Name(s)": "Markley Lowell data center",
+        "Latitude": "42.63069",
+        "Longitude": "-71.30652",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Markley Group, LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=42.63069,-71.30652"
+        ],
+        "Owners Data Source": [
+          "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download"
+        ],
+        "links": [
+          "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+          "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+          "https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The state's recommended decision names the applicant as The Markley Group, LLC and the site as its telecommunications and data center facility in Lowell (page 1)."
+        },
+        {
+          "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Names the Markley Group data center at 2 Prince Avenue, now 1 Markley Way, Lowell (the history of the site section)."
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=42.63069,-71.30652",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "A Google Maps pin at 42.63069, -71.30652, the geocoded point for 1 Markley Way, Lowell. The complaint (paragraph 30) puts Tanner Street one third of a mile west of the data center, and 2 Tanner Street geocodes 0.5 km west, so the point is consistent. The point is approximate, not seen in imagery."
+        },
+        {
+          "url": "https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A saved copy in the Wayback Machine (February 28, 2025) of the MassDEP environmental justice fact sheet for The Markley Group at 1 Markley Way, Lowell. It says approval NE-22-016 covers eleven emergency engine generators, seven of them installed, and that Markley proposes eight more."
+        }
+      ],
+      "tier": "high",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "2016",
+          "period_note": "Opened after the 2016 site plan approval; no month given.",
+          "sources": [
+            "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the appeal, the complaint and the state decisions. The data center opened after a 2016 site plan approval but no document gives a start year for the generator fleet as a whole."
+      },
+      "researcher_notes": "This is a data center backup fleet of 27 diesel generators at the Markley Group data center, 1 Markley Way, Lowell, the former Prince Pasta factory at 2 Prince Avenue. The state's recommended final decision of December 23, 2025 (page 1) says the July 3, 2025 approval brings the site to 27 generators. The Yale clinic's appeal of July 24, 2025 (page 9) and the court complaint of April 2026 (paragraphs 4, 34 and 35) say 20 of them are 3,000 kilowatt Caterpillar units: four from approval NE-22-016, eight from NE-24-014 and eight from NE-25-002. That is 60 MW for those 20, so the fleet is at least 60 MW, above the 50 MW threshold. The size of the first seven is not stated anywhere, so their unit has a blank capacity. The generators were counted from these sentences because no permit equipment table is online. The MassDEP fact sheet address https://www.mass.gov/doc/markley-fact-sheet-english-0/download answers 404 (page not found) when fetched on December 9, 2026, and the Wayback Machine has no copy of that exact address. The Wayback Machine does hold the February 2025 English fact sheet at its earlier address (https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download): it confirms seven installed generators, eleven approved under NE-22-016 and eight more proposed, but gives no kilowatt sizes. This is not the retired Tanner Street Generation plant (GEM L100000401745). That plant is at 2 Tanner Street, a separate parcel one third of a mile west of the data center (complaint, paragraph 30). A Markley-linked company bought the Tanner Street parcel in December 2025, and the Lowell Planning Board minutes of April 6, 2026 (https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_04062026-3865) show it asking only to split the lot, with no use named. The Markley Group is not in the GEM entity database, so the owner is proposed as a new entity.",
+      "action": "Create the Markley Group Lowell Data Center power station with the four unit rows below. The capacity of unit 1 is blank because no source gives it.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Turbine/Engine Technology": "internal combustion",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes",
+            "Status": "operating",
+            "Number Of Engines": "7"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Status Data Source": [
+              "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+              "https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Captive Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Page 9, the sentence: At the time of its Application, the Markley Group asserted that it had installed seven diesel backup generators at the Facility."
+            },
+            {
+              "url": "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Paragraph 34: Markley installed and operated seven diesel generators as a backup power source; the 2016 site plan approval is in paragraph 3."
+            },
+            {
+              "url": "https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Saved copy of the February 2025 MassDEP fact sheet: approval NE-22-016 covers eleven emergency engine generators, seven installed; Markley proposes eight more."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2016",
+              "period_note": "The complaint says the seven generators were installed when the data center opened after the city's 2016 site plan approval. Searched the court papers and the state decision for a month and found none.",
+              "sources": [
+                "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "The first seven diesel generators. The Yale clinic's appeal of July 24, 2025 says that when it applied the company said it had installed seven diesel backup generators, three on the north side and four on the south side (page 9 of the appeal, the sentence that begins At the time of its Application). The court complaint of April 2026 says the company installed seven generators as the backup source when it opened in 2016 (paragraph 34). No document gives the size of these seven.",
+          "not_found": {
+            "Capacity (MW)": "Searched the appeal, the complaint, the state's recommended decision and its final decision. None gives the size of the original seven generators, so the capacity is blank.",
+            "Capacity Per Engine": "Searched the same four documents. The size of the original seven is not stated anywhere.",
+            "Start year": "The complaint dates the installation to the 2016 site plan approval but no document gives an exact start year for each generator."
+          }
+        },
+        {
+          "unit_name": "2",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Turbine/Engine Technology": "internal combustion",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes",
+            "Status": "construction",
+            "Number Of Engines": "4",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "12.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Status Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+              "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+              "https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Captive Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Page 9: NE-22-016, issued on November 3, 2023, allowed Markley Group to install and operate four additional diesel generators, for a total of eleven."
+            },
+            {
+              "url": "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Paragraph 35: four additional 3,000 kW diesel generators, a total of 11."
+            },
+            {
+              "url": "https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Saved copy of the February 2025 MassDEP fact sheet: approval NE-22-016 covers eleven emergency engine generators, seven installed; Markley proposes eight more."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "construction",
+              "year": "2023",
+              "period": "November",
+              "sources": [
+                "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "The four generators approved by Plan Approval NE-22-016, issued on November 3, 2023 (appeal page 9). The complaint, paragraph 35, says it allowed four additional 3,000 kilowatt diesel generators, for 11 in all. The status is construction because the approval is final and the generators were being installed by 2025, but the papers do not say which groups are running.",
+          "not_found": {
+            "Start year": "Searched the appeal, the complaint and the state decisions. They give the approval date but no date for when each group started running."
+          }
+        },
+        {
+          "unit_name": "3",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Turbine/Engine Technology": "internal combustion",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes",
+            "Status": "construction",
+            "Number Of Engines": "8",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "24.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Status Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+              "https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Captive Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Page 9: NE-24-014 (issued March 25, 2025) allowed Markley Group to install and operate eight more 3,000 kilowatt (kW) diesel generators, for a total of nineteen."
+            },
+            {
+              "url": "https://web.archive.org/web/20250228000740/https://www.mass.gov/doc/markley-fact-sheet-english/download",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Saved copy of the February 2025 MassDEP fact sheet: approval NE-22-016 covers eleven emergency engine generators, seven installed; Markley proposes eight more."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "construction",
+              "year": "2025",
+              "period": "March",
+              "sources": [
+                "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "The eight generators approved by Plan Approval NE-24-014, issued March 25, 2025. The appeal on page 9 says it allowed eight more 3,000 kilowatt diesel generators, for a total of nineteen. The company told the state in its application that these had not yet been installed, but drone footage from June 9, 2025 showed 21 generators on site (appeal page 9).",
+          "not_found": {
+            "Start year": "Searched the appeal, the complaint and the state decisions. They give the approval date but no date for when each group started running."
+          }
+        },
+        {
+          "unit_name": "4",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Turbine/Engine Technology": "internal combustion",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes",
+            "Status": "construction",
+            "Number Of Engines": "8",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "24.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Status Data Source": [
+              "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download"
+            ],
+            "Capacity Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+              "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Captive Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Page 1: eight (8) diesel powered emergency generators, bringing the total number of such generators at the Facility to 27; the approval was issued on July 3, 2025."
+            },
+            {
+              "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Page 9: an additional eight Caterpillar 3516E 3,000 kW generators, bringing the total to twenty-seven."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "construction",
+              "year": "2025",
+              "period": "July",
+              "sources": [
+                "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download"
+              ]
+            }
+          ],
+          "researcher_notes": "The eight generators approved by Plan Approval NE-25-002, issued July 3, 2025, which brings the site to 27 diesel generators. The state's recommended final decision of December 23, 2025 says the approval covers eight diesel powered emergency generators for a total of 27 (page 1). The Yale clinic's appeal says they are Caterpillar 3,000 kilowatt units (page 9). The state's final decision of March 2026 affirmed the permit. A court case is pending in Middlesex Superior Court, and a consent order let four be installed meanwhile.",
+          "not_found": {
+            "Start year": "Searched the appeal, the complaint and the state decisions. They give the approval date but no date for when each group started running."
+          }
+        }
+      ],
+      "record_id": "us-ma:new:markley-group-lowell-data-center-power-station"
+    },
+    {
+      "plant_name": "Servistar Westfield Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Massachusetts",
+        "Local area (taluk, county)": "Hampden",
+        "City": "Westfield",
+        "Other Name(s)": "Westfield Data Center Campus",
+        "Latitude": "42.15823",
+        "Longitude": "-72.74103",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Servistar Realties, LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps/search/?api=1&query=42.15823,-72.74103",
+          "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf"
+        ],
+        "Owners Data Source": [
+          "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf"
+        ],
+        "links": [
+          "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf",
+          "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project",
+          "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
+          "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Minutes/_10132026-8701"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Servistar Realties' application of August 4, 2021 to the state housing department, section 3, The Project: the Westfield Data Center Campus at 199 Servistar Industrial Way, with Accessory Building 1 holding natural gas emergency generation resources and site work including emergency generators."
+        },
+        {
+          "url": "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "GBH News, October 15, 2026: the Westfield Planning Board voted unanimously on Tuesday, October 13, 2026 to deny extending Servistar's special permit, and the project is no more."
+        },
+        {
+          "url": "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Shoestring, December 30, 2025: the plans include 2N redundant natural gas generators in accessory buildings and backup diesel generators beside each building; Servistar's company was administratively dissolved at the end of 2024."
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=42.15823,-72.74103",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "A Google Maps pin at 42.15823, -72.74103, the geocoded point for 199 Servistar Industrial Way, Westfield. Approximate, not seen in imagery."
+        },
+        {
+          "url": "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Minutes/_10132026-8701",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Westfield Planning Board minutes, special meeting of October 13, 2026: the request by Servistar Realties LLC for a permit extension for a data center off Ampad Road and Servistar Industrial Way, first granted October 19, 2021; Member Bowen moved to deny the request and the roll call vote followed."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2021",
+          "period": "August",
+          "sources": [
+            "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf"
+          ]
+        },
+        {
+          "status": "cancelled",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Minutes/_10132026-8701",
+            "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Not filled for a cancelled project."
+      },
+      "researcher_notes": "A proposed 10 building data center campus at 199 Servistar Industrial Way, Westfield, by Servistar Realties, LLC. Its application of August 4, 2021 to the state housing department (https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf, section 3, items xi and xiii) puts natural gas emergency generation in Accessory Building 1 and emergency generators across the site. The Shoestring of December 30, 2025 (https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/) describes 2N redundant natural gas generators and backup diesel generators beside each building. No source gives a number of generators, a size or an engine or turbine type, so capacity is blank and the technology is unknown. A data center generator fleet with unknown capacity is added with a blank capacity under the repo's data center rule. The project is cancelled: GBH News of October 15, 2026 (https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project) reports the Westfield Planning Board voted unanimously on October 13, 2026 to deny extending the special permit, which ran out at the end of October, and The Shoestring reports the company was administratively dissolved at the end of 2024. City records: the Westfield Planning Board minutes of the special meeting of October 13, 2026 (https://www.cityofwestfield.org/AgendaCenter/ViewFile/Minutes/_10132026-8701) record the extension request for the data center off Ampad Road and Servistar Industrial Way, first granted October 19, 2021, and the motion to deny it. The minutes name Westfield Gas and Electric extending natural gas to the site but give no generator count or size. Servistar Realties is not in the GEM entity database, so the owner is proposed as a new entity.",
+      "action": "Create the Servistar Westfield Data Center power station as a cancelled plant with one unit and a blank capacity.",
+      "record_id": "us-ma:new:servistar-westfield-data-center-power-station",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Turbine/Engine Technology": "unknown",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes",
+            "Status": "cancelled"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf",
+              "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/"
+            ],
+            "Status Data Source": [
+              "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Minutes/_10132026-8701",
+              "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf"
+            ],
+            "Captive Data Source": [
+              "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Servistar Realties' application of August 4, 2021 to the state housing department, section 3, The Project: the Westfield Data Center Campus at 199 Servistar Industrial Way, with Accessory Building 1 holding natural gas emergency generation resources and site work including emergency generators."
+            },
+            {
+              "url": "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "GBH News, October 15, 2026: the Westfield Planning Board voted unanimously on Tuesday, October 13, 2026 to deny extending Servistar's special permit, and the project is no more."
+            },
+            {
+              "url": "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Shoestring, December 30, 2025: the plans include 2N redundant natural gas generators in accessory buildings and backup diesel generators beside each building; Servistar's company was administratively dissolved at the end of 2024."
+            },
+            {
+              "url": "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Minutes/_10132026-8701",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Westfield Planning Board minutes, special meeting of October 13, 2026: the request by Servistar Realties LLC for a permit extension for a data center off Ampad Road and Servistar Industrial Way, first granted October 19, 2021; Member Bowen moved to deny the request and the roll call vote followed."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2021",
+              "period": "August",
+              "sources": [
+                "https://thewestfieldnews.com/wp-content/uploads/2021/08/DHCD-121A-Application_AMENDED-20210804.pdf"
+              ]
+            },
+            {
+              "status": "cancelled",
+              "year": "2026",
+              "period": "October",
+              "sources": [
+                "https://www.cityofwestfield.org/AgendaCenter/ViewFile/Minutes/_10132026-8701",
+                "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project"
+              ]
+            }
+          ],
+          "researcher_notes": "The natural gas emergency generation in Accessory Building 1 of the 2021 application, section 3, item xi. Cancelled after the Planning Board denied the permit extension on October 13, 2026, as GBH News reports.",
+          "not_found": {
+            "Capacity (MW)": "Searched the 2021 application, The Shoestring article, the GBH article and the Wayback copy of the city agenda center. None gives a generator count or size, so the capacity is blank.",
+            "Turbine/Engine Technology": "Searched the same documents and the ISO New England queue file, where the project has no gas request. None says engine or turbine, so the technology is unknown.",
+            "Start year": "Not filled for a cancelled unit."
+          }
+        }
+      ]
+    }
+  ]
+}

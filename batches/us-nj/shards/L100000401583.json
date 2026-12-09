@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "plant_id": "L100000401583",
+  "plant_name": "NAEA Ocean Peaking power station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:03-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402301",
+   "unit_name": "OPP3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nWhere to find it:\n- https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55938, generator OPP3, status OP, nameplate 198.9 MW, operating May 2003, no planned retirement date shown.\n- This is the same as GEM's current status, so this re-verifies it with a source not already cited."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no planned retirement. The EIA table shows 198.9 MW nameplate and GEM shows 192 MW, which is noted in a question. Backup Power: I could not find a document that states whether this unit is a backup or routine power unit. The EIA table lists no such field. The value stays no and nothing is reported."
+  },
+  {
+   "gem_unit_id": "G100000402302",
+   "unit_name": "OPP4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nWhere to find it:\n- https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55938, generator OPP4, status OP, nameplate 198.9 MW, operating May 2003, no planned retirement date shown.\n- This is the same as GEM's current status, so this re-verifies it with a source not already cited."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no planned retirement. The EIA table shows 198.9 MW nameplate and GEM shows 192 MW, which is noted in a question. Backup Power: I could not find a document that states whether this unit is a backup or routine power unit. The EIA table lists no such field. The value stays no and nothing is reported."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402301",
+   "concern_type": "Owner(s)",
+   "question": "Should the NAEA Ocean Peaking owner stay NAEA Ocean Peaking Power LLC, with the Essential Power group as its parent?",
+   "finding": "The EIA-860 file for 2025 lists NAEA Ocean Peaking Power LLC as owner and Essential Power Operating Company as operator. A FERC order of November 21, 2024 calls the owner Essential Power OPP, LLC and approves the sale of the Essential Power group from Carlyle funds to Q-Generation; no closing was found.",
+   "recommendation": "Keep the owner as NAEA Ocean Peaking Power LLC. Add the Essential Power group and the approved Q-Generation sale to Notes.",
+   "note": "Sources: the EIA-860 annual file for 2025, https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip, owner workbook in the zip, plant 55938, units OPP3 and OPP4: NAEA Ocean Peaking Power LLC at 100 percent, utility Essential Power Operating Company, LLC. FERC order EC24-114-000, https://www.ferc.gov/sites/default/files/2024-11/EC24-114-000.pdf, paragraph 12 and footnote 3, says Essential Power OPP, LLC owns the 383 MW simple cycle plant at Lakewood, and authorizes Q-Generation to buy the group. Searched FERC and the Federal Register for a closing notice and found none. The state registry names the site Nautilus Power LLC, another group company. This answers the open database comment on the Ocean Peaking owner.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+    "https://www.ferc.gov/sites/default/files/2024-11/EC24-114-000.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402301",
+   "concern_type": "Capacity (MW)",
+   "question": "Should the Ocean Peaking turbines be 198.9 MW each instead of 192 MW?",
+   "finding": "The EIA table for October 2026 lists OPP3 and OPP4 at 198.9 MW nameplate each. GEM shows 192 MW for OPP3.",
+   "recommendation": "Change Capacity to 198.9 MW on both units with the EIA file as the source.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55938, generators OPP3 and OPP4, column Nameplate Capacity (MW). GEM's 192 MW may be a summer or net figure. The two figures differ by more than rounding, so the change is put to the reviewer as a question with the EIA nameplate as the proposed value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "198.9"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  }
+ ]
+}

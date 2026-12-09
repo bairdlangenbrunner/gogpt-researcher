@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "plant_id": "L100000401585",
+  "plant_name": "Newark energy center",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:03-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402058",
+   "unit_name": "CCST",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nWhere to find it:\n- https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 58079, generators GT-1, GT-2 and STG-1, status OP, operating September 2015, no planned retirement date."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating with no retirement planned. Backup Power: I could not find a document that states whether this unit is a backup or routine power unit. The EIA table lists no such field. The value stays no and nothing is reported."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Hartree Partners [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+    "https://www.davispolk.com/experience/newark-energy-center-acquisition-hartree-partners"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.davispolk.com/experience/newark-energy-center-acquisition-hartree-partners",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "Hartree Partners now owns the plant, not Ares.\n\nSources:\n- EIA-860 annual file for 2025, https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip, the plant workbook in the zip, row for plant code 58079, Newark Energy Center: Utility ID 66103, Utility Name 'Hartree Partners LP'. The plant has no row in the owner workbook in the zip, which EIA fills only when someone other than the reporting company owns a share, so Hartree holds all of it.\n- A Davis Polk deal page, https://www.davispolk.com/experience/newark-energy-center-acquisition-hartree-partners, says the firm advised the lenders of EIF-NEC LLC on the acquisition of the 705 MW Newark Energy Center by Hartree Partners.\nGEM's current owner, Ares EIF Management LLC, is the seller. Hartree Partners is an existing GEM entity, 100002008598. No closing date was found, so no month is given."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860 2025 plant file, plant 58079, utility Hartree Partners LP."
+  },
+  {
+   "url": "https://www.davispolk.com/experience/newark-energy-center-acquisition-hartree-partners",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Davis Polk deal page on Hartree's purchase of Newark Energy Center."
+  }
+ ]
+}

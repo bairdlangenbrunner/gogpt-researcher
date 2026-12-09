@@ -1,0 +1,171 @@
+[
+ {
+  "id": "njdep-registry",
+  "role": "permit_record",
+  "name": "NJDEP air permit record: Air Program Interest registry (ArcGIS layer 15, every air facility with its program interest ID, address, SIC code, permit type and coordinates)",
+  "url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Environmental_NJEMS/MapServer/15/query?where=1%3D1&outFields=*&resultRecordCount=1&f=json",
+  "what": "Use scopes/us-nj/work/permits/<plant_id>.md and _unmatched.md from scopes/us-nj/harvest_permits.py. It pages the whole layer (16,985 rows on 2026-12-09), matches each GEM plant by its program interest ID and by name, lists every power or data center row that matches no GEM plant, and writes batches/us-nj/harvest/facilities.json for data_center_fleets.py. The registry names the facility and its permit class only. It holds no permit text and no equipment list.",
+  "proof": {
+   "kind": "json",
+   "expect": "features"
+  }
+ },
+ {
+  "id": "njdep-dataminer",
+  "role": "permit_record",
+  "name": "NJDEP DataMiner and NJEMS: the permit documents and equipment lists (Air Permit and Application search at njems.nj.gov/DataMiner)",
+  "url": "https://njems.nj.gov/DataMiner/",
+  "what": "The pages open (the home page answers with a cleared cookie) but every search is a POST that the bot wall refuses on every route we tried (plain requests, browser-impersonating requests, a cleared Chrome cookie, a query string on GET). A person runs the search by program interest ID for each GEM plant and each data center in _unmatched.md and saves the permit and statement of basis PDFs.",
+  "proof": {
+   "kind": "html",
+   "expect": "DataMiner"
+  },
+  "human_wall": "A person opens njems.nj.gov/DataMiner in a browser, chooses Air Permits and Applications, searches by program interest ID (listed in work/permits/<plant_id>.md and _unmatched.md) or by facility name, and downloads the permit and application PDFs. No script signs in or solves the challenge."
+ },
+ {
+  "id": "njdep-notices",
+  "role": "permit_notices",
+  "name": "NJDEP air permit public notices (Air Quality Permitting notices of proposed permits, public hearings and comment periods)",
+  "url": "https://www.nj.gov/dep/aqpp/",
+  "what": "No script can read the notice pages: www.nj.gov/dep/aqpp and dep.nj.gov answer the bot wall, and the newest Wayback copy is from 2023. The agent reads the New Jersey Register notices of proposed permits and the DEP news releases through a web search and records what it found (the harvest file _notices.md says so). A data center or plant that applied recently is most likely to show here.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person opens www.nj.gov/dep/aqpp (Public Notices and Hearings) in a browser and copies the open notices for any gas or oil plant or engine fleet. No script reads this site."
+ },
+ {
+  "id": "echo",
+  "name": "EPA ECHO air facility list and detailed facility reports for New Jersey electric power facilities (cross-check, never a citation for a plant value)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=NJ&p_sic=4911&p_act=Y",
+  "what": "harvest_permits.py reads this anonymous service (49 facilities on 2026-12-09) and attaches each row to its plant by the permit ID or name. It is a cross-check of the registry.",
+  "proof": {
+   "kind": "json",
+   "expect": "Success"
+  }
+ },
+ {
+  "id": "bpu-dockets",
+  "name": "New Jersey Board of Public Utilities Public Access: case search, case pages and filed documents (publicaccess.bpu.state.nj.us)",
+  "url": "https://publicaccess.bpu.state.nj.us/",
+  "what": "Use batches/us-nj/harvest/psc_dockets.json and .md from scopes/us-nj/harvest_psc.py. It posts the keyword search for every GEM plant, owner and lead term, opens each case, reads its filed PDFs and lists generation dockets that match no plant under unmatched_generation. The site needs a browser-impersonating session (plain requests are refused). New Jersey's utilities do not own most plants, so few dockets name a plant: the useful ones are the resource adequacy case, the data center cases and any PSE&G or Vineland filing.",
+  "proof": {
+   "kind": "html",
+   "expect": "BPU"
+  }
+ },
+ {
+  "id": "bpu-resource-adequacy",
+  "name": "BPU resource adequacy proceeding QO25060358 (technical conference 2025-08-05) and the BPU capacity market investigation report",
+  "url": "https://www.nj.gov/bpu/pdf/reports/AN_INVESTIGATION_OF_PJMs_CAPACITY_MARKET_FINAL_8.12.26.pdf",
+  "what": "Read for state support of new gas generation, any list of plants or projects, and the Energy Master Plan's treatment of gas. A lead source for the plant list, not a citation for a plant value.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "pinelands-highlands",
+  "name": "Pinelands Commission and Highlands Council (planning areas where a plant cannot go without approval)",
+  "url": "https://www.nj.gov/pinelands/",
+  "what": "Read the Pinelands Commission meeting minutes and public notices (nj.gov/pinelands/home/meetings) and the Highlands Council's applicability determinations for any plant or generator application in Burlington, Atlantic, Camden, Gloucester, Ocean, Cumberland, Salem or Cape May County, and Warren, Hunterdon, Morris, Somerset, Sussex, Bergen or Passaic County. A gas plant or an engine fleet proposed inside a protected area needs their approval.",
+  "proof": {
+   "kind": "html",
+   "expect": "Pinelands"
+  }
+ },
+ {
+  "id": "queues-pjm",
+  "name": "PJM generator interconnection queue (all of New Jersey is in PJM: PSE&G, JCP&L, Atlantic City Electric and Rockland Electric zones)",
+  "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+  "what": "Use batches/us-nj/harvest/queues.json from pull_queues.py --state NJ (293 New Jersey rows on 2026-12-09, 10 needing an answer before the seeded patterns). Answer every live gas, oil or fuel-not-shown request that is 50 MW or of unknown size and not an in-service request already matched to a GEM plant. The settings and the hand-set matching patterns are in scopes/us-nj/queues.json.",
+  "proof": {
+   "kind": "html",
+   "expect": "Service Request"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "New Jersey resource plans: the Board of Public Utilities Energy Master Plan, the resource adequacy investigation, and the one municipal generator's own pages",
+  "url": "https://www.nj.gov/emp/",
+  "what": "Use scopes/us-nj/irp_plans.json. New Jersey's electric utilities are wires companies and file no resource plans, so the state plan, the BPU investigation, PJM's own planning documents and Vineland's municipal utility are what exist. Read each in full and answer each in coverage.json under irp_plans.",
+  "proof": {
+   "kind": "html",
+   "expect": "Energy Master Plan"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for New Jersey in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM lacks. The EIA planned sheet is the best list of PSE&G, LS Power and Calpine projects.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "pjm-deactivations",
+  "name": "PJM generation deactivation list and the Reliability Resource Initiative selections (uprates and new gas in New Jersey)",
+  "url": "https://www.pjm.com/planning/service-requests/gen-deactivations",
+  "what": "Read the New Jersey rows for a retirement, a delay or a uprate (the 2025 initiative picked 309 MW at Linden and 53 MW at Bergen). A status change from a PJM deactivation or uprate notice is a finding; confirm it in a second source.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "New Jersey data center gas generation and backup fleets",
+  "url": "https://www.nj.gov/bpu/",
+  "what": "Use work/permits/_data_centers.md from data_center_fleets.py --state 'New Jersey', then the Vineland DataOne site (about 62 gas generators of 1.98 MW each, the NJDEP fine of 2026-09-22, the Bloom fuel cell plan for 300 MW), and every registry row in _unmatched.md with a data center or computer services code. A fleet at 50 MW summed nameplate is an add.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "industrial-cogeneration",
+  "name": "Industrial cogeneration and captive plants in New Jersey (refineries, chemical, pharmaceutical, hospitals, universities)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "From the EIA-860M operating sheet and the registry rows with a Title V permit class and a refinery, chemical or paper code, list every site with gas or oil generators at 50 MW summed nameplate that GEM lacks (the unfiltered export keeps retired ones).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "captive-lng-sheet",
+  "name": "Captive LNG workbook rows for New Jersey",
+  "url": "https://www.eia.gov/",
+  "what": "Use work/captive_us-new-jersey.json from captive_lng.py --state 'New Jersey'.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "business-registry",
+  "name": "New Jersey Business Records Service (owners of new project companies)",
+  "url": "https://www.njportal.com/DOR/BusinessNameSearch/",
+  "what": "Entity search for a project company. Open it by hand for each new owner name.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person opens the New Jersey business name search in a browser and searches the project company name if the script read of the page is blocked."
+ },
+ {
+  "id": "local-records",
+  "role": "local_records",
+  "name": "City, county and township planning records (agendas, packets, minutes, rezonings, site plans, variances, redevelopment plans, tax abatements)",
+  "url": "https://www.millvillenj.gov/agendacenter",
+  "what": "Use batches/us-nj/harvest/local_records.md from scopes/us-nj/harvest_local.py: Vineland council, planning board and zoning board, Monroe Township, Millville, Sayreville, Camden, Lakewood and Bayonne agenda centers, newest files first with a cap on files per body. Bodies the script cannot read are listed in the harvest file as not scripted with the reason and the address a person opens. These records are opened for every lead and every in-development plant in the scope, by the harvest where it reaches the town and by hand where it does not.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Woodbridge, Kearny, Linden, Newark, West Deptford, Pennsville, Burlington, Elmwood Park and the Gloucester County planning board post agendas only in a viewer or on pages that refuse a script. A person opens each (addresses in the harvest file's not scripted list) and searches the last two years of agendas for a plant, data center, generator, turbine or cogeneration."
+ },
+ {
+  "id": "state-news",
+  "name": "New Jersey news for power plant and data center announcements (NJ Spotlight News, NJ.com, NJ Business, Utility Dive, Floodlight, WHYY)",
+  "url": "https://www.njspotlightnews.org/?s=data+center+gas",
+  "what": "Search each for gas plant, power plant, peaker, combined cycle, generators and data center since 2024-01-01, and chase every story to the primary document.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

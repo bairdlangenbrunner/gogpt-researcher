@@ -1,0 +1,812 @@
+{
+ "meta": {
+  "task": "ma-all",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-09T17:30:00-05:00",
+  "done": true,
+  "urls_attempted": 18,
+  "urls_verified": 15,
+  "searched": [
+   "Downloaded the ISO New England public interconnection queue file dated December 9, 2026 and read all 1,757 rows: 21 Massachusetts battery requests, one Massachusetts gas turbine request (C2026-L-045 at Canal) and one transmission upgrade; no oil request and no row with the fuel left out.",
+   "Read the older IRTT queue report page (about 1,750 historical rows) for Massachusetts requests that are still active: 19, all batteries, offshore wind, or transmission; none is gas or oil.",
+   "Read the February 2026 Decarbonizing the Peak report from the Clean Peak Coalition (28 pages) and the state working group's summary (43 pages) and core findings (3 pages).",
+   "Opened the three Clean Energy and Climate Plan documents (495 pages): read the electricity chapters in full and searched every page for gas, oil and plant words, opening each hit.",
+   "Searched MMWEC, Braintree Electric Light, Taunton Municipal Lighting Plant, Peabody and other light plants for a resource plan; found none; read MMWEC's Winter 2026 and Summer 2025 newsletters and Braintree's May 19, 2026 minutes.",
+   "Read the federal monthly generator file for October 2026 for Massachusetts: no planned gas or oil unit; cancelled or postponed list is Canal UN2R, Stony Brook 3A and CT4 and two small campus units; operating plants not in GEM are Exelon Framingham (42.6 MW, three oil turbines), the MIT cogeneration plant (43.4 MW) and the Medical Area Total Energy Plant (94.8 MW).",
+   "Read the MassDEP operating permits for the Medical Area Total Energy Plant, Chicopee Electric Light, Hudson Light and Power, Marblehead Wilkins Station, Shrewsbury Electric, Plainville Generating, MM Taunton Energy and CommonWealth New Bedford Energy: all engines or turbines well under 50 MW or landfill gas.",
+   "Read the MEPA Environmental Monitor through its public service (the page's own data address) for 25 search terms with submittals since January 2025: 35 projects, none a gas or oil plant.",
+   "Read the MassDEP public hearings and comment page: no open air permit notice.",
+   "Read the court record on the Markley Group data center in Lowell (state recommended decision, final decision, the Yale clinic's appeal, its summary decision opposition and the April 2026 court complaint) and counted its generators.",
+   "Searched news for 2025 and 2026 gas, oil and data center power projects: found Westfield (dead), Sutton (no application filed, no generator named) and Lowell.",
+   "Searched for plans at Brayton Point, Mount Tom, Somerset and Salem Harbor coal units: no gas conversion or new gas unit found; the 132 MW Somerset repower stays cancelled.",
+   "Searched the DPU docket list entries by title: EFSB 22-01, D.P.U. 23-22 and 24-135 are transmission and substation petitions; D.P.U. 23-PL-21 is the Northeast Energy Center LNG petition at Charlton; EFSB 26-01 and 26-02 are batteries; D.P.U. 26-DC and 26-164 are data center and large load rate policy dockets. None is a gas or oil generating project."
+  ],
+  "irp_summary": {
+   "Massachusetts Department of Energy Resources": "The Decarbonizing the Peak report and the state working group summary list existing peakers and propose retiring them by 2050; neither plan names a new gas or oil plant.",
+   "Clean Energy and Climate Plan": "The 2025 and 2030 plan and the 2050 plan are policy plans that model capacity by fuel and name no gas or oil plant to build; the only plant named is the closed Brayton Point coal plant.",
+   "MMWEC": "No resource plan is posted; the newsletter confirms Stony Brook's 354 MW intermediate and 172 MW peaking units, already in GEM.",
+   "Municipal light plants": "No plans are filed or posted; Braintree and Taunton records name no new gas or oil unit."
+  }
+ },
+ "newplants": [
+  {
+   "plant_name": "Markley Group Lowell Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Massachusetts",
+    "Local area (taluk, county)": "Middlesex",
+    "City": "Lowell",
+    "Other Name(s)": "Markley Lowell data center",
+    "Latitude": "42.63069",
+    "Longitude": "-71.30652",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Markley Group, LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=42.63069,-71.30652"
+    ],
+    "Owners Data Source": [
+     "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download"
+    ],
+    "links": [
+     "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+     "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The state's recommended decision names the applicant as The Markley Group, LLC and the site as its telecommunications and data center facility in Lowell (page 1)."
+    },
+    {
+     "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Names the Markley Group data center at 2 Prince Avenue, now 1 Markley Way, Lowell (the history of the site section)."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=42.63069,-71.30652",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "A Google Maps pin at 42.63069, -71.30652, the geocoded point for 1 Markley Way, Lowell. The complaint (paragraph 30) puts Tanner Street one third of a mile west of the data center, and 2 Tanner Street geocodes 0.5 km west, so the point is consistent. The point is approximate, not seen in imagery."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2016",
+     "period_note": "Opened after the 2016 site plan approval; no month given.",
+     "sources": [
+      "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the appeal, the complaint and the state decisions. The data center opened after a 2016 site plan approval but no document gives a start year for the generator fleet as a whole."
+   },
+   "researcher_notes": "This is a data center backup fleet of 27 diesel generators at the Markley Group data center in Lowell. The state's recommended decision of December 23, 2025 (page 1) says the July 3, 2025 approval brings the site to 27 generators. The Yale clinic's appeal (page 9) and the court complaint of April 2026 (paragraphs 4, 34 and 35) say 20 of them are 3,000 kilowatt units: four from approval NE-22-016, eight from NE-24-014 and eight from NE-25-002. That is 60 MW for the 20 and at least 60 MW in all, which is above the 50 MW threshold. The size of the original seven is not stated, so the plant total is 60 MW or more. I counted generators from the documents' sentences, not a permit equipment table, because the MassDEP fact sheet and approval pages no longer load (the fact sheet addresses answer 404); the state decision and two court filings agree on the counts. This site was not in the permit harvest. The Markley Group is not an existing owner record in the entity database.",
+   "action": "Create the Markley Group Lowell Data Center power station with the four unit rows below. The capacity of unit 1 is blank because no source gives it.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Status": "operating",
+      "Number Of Engines": "7"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Captive Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Page 9, the sentence: At the time of its Application, the Markley Group asserted that it had installed seven diesel backup generators at the Facility."
+      },
+      {
+       "url": "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Paragraph 34: Markley installed and operated seven diesel generators as a backup power source; the 2016 site plan approval is in paragraph 3."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2016",
+       "period_note": "The complaint says the seven generators were installed when the data center opened after the city's 2016 site plan approval. Searched the court papers and the state decision for a month and found none.",
+       "sources": [
+        "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The first seven diesel generators. The Yale clinic's appeal of July 24, 2025 says that when it applied the company said it had installed seven diesel backup generators, three on the north side and four on the south side (page 9 of the appeal, the sentence that begins At the time of its Application). The court complaint of April 2026 says the company installed seven generators as the backup source when it opened in 2016 (paragraph 34). No document gives the size of these seven.",
+     "not_found": {
+      "Capacity (MW)": "Searched the appeal, the complaint, the state's recommended decision and its final decision. None gives the size of the original seven generators, so the capacity is blank.",
+      "Capacity Per Engine": "Searched the same four documents. The size of the original seven is not stated anywhere.",
+      "Start year": "The complaint dates the installation to the 2016 site plan approval but no document gives an exact start year for each generator."
+     }
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Status": "construction",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "12.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Status Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+       "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Captive Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Page 9: NE-22-016, issued on November 3, 2023, allowed Markley Group to install and operate four additional diesel generators, for a total of eleven."
+      },
+      {
+       "url": "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Paragraph 35: four additional 3,000 kW diesel generators, a total of 11."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2023",
+       "period": "November",
+       "sources": [
+        "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The four generators approved by Plan Approval NE-22-016, issued on November 3, 2023 (appeal page 9). The complaint, paragraph 35, says it allowed four additional 3,000 kilowatt diesel generators, for 11 in all. The status is construction because the approval is final and the generators were being installed by 2025, but the papers do not say which groups are running.",
+     "not_found": {
+      "Start year": "Searched the appeal, the complaint and the state decisions. They give the approval date but no date for when each group started running; the company's chief executive said in July 2026 that 23 generators were on site and two were not yet wired."
+     }
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Status": "construction",
+      "Number Of Engines": "8",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "24.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Status Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Captive Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Page 9: NE-24-014 (issued March 25, 2025) allowed Markley Group to install and operate eight more 3,000 kilowatt (kW) diesel generators, for a total of nineteen."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2025",
+       "period": "March",
+       "sources": [
+        "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The eight generators approved by Plan Approval NE-24-014, issued March 25, 2025. The appeal on page 9 says it allowed eight more 3,000 kilowatt diesel generators, for a total of nineteen. The company told the state in its application that these had not yet been installed, but drone footage from June 9, 2025 showed 21 generators on site (appeal page 9).",
+     "not_found": {
+      "Start year": "Searched the appeal, the complaint and the state decisions. They give the approval date but no date for when each group started running; the company's chief executive said in July 2026 that 23 generators were on site and two were not yet wired."
+     }
+    },
+    {
+     "unit_name": "4",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes",
+      "Status": "construction",
+      "Number Of Engines": "8",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "24.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download"
+      ],
+      "Capacity Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+       "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Captive Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Page 1: eight (8) diesel powered emergency generators, bringing the total number of such generators at the Facility to 27; the approval was issued on July 3, 2025."
+      },
+      {
+       "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Page 9: an additional eight Caterpillar 3516E 3,000 kW generators, bringing the total to twenty-seven."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "construction",
+       "year": "2025",
+       "period": "July",
+       "sources": [
+        "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download"
+       ]
+      }
+     ],
+     "researcher_notes": "The eight generators approved by Plan Approval NE-25-002, issued July 3, 2025, which brings the site to 27 diesel generators. The state's recommended final decision of December 23, 2025 says the approval covers eight diesel powered emergency generators for a total of 27 (page 1). The Yale clinic's appeal says they are Caterpillar 3,000 kilowatt units (page 9). The state's final decision of March 2026 affirmed the permit. A court case is pending in Middlesex Superior Court, and a consent order let four be installed meanwhile.",
+     "not_found": {
+      "Start year": "Searched the appeal, the complaint and the state decisions. They give the approval date but no date for when each group started running; the company's chief executive said in July 2026 that 23 generators were on site and two were not yet wired."
+     }
+    }
+   ],
+   "record_id": "us-ma:new:markley-group-lowell-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Medical Area Total Energy Plant",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "MATEP",
+   "capacity_mw": "38.8",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Operating, plant 10883: CT1 12.5 MW, CT2 12.5 MW, CT3 13.8 MW natural gas combustion turbines; STG2 and STG3 11 MW steam turbines; DEG1 to DEG5 6.8 MW diesel sets, standby."
+    },
+    {
+     "url": "https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Title V operating permit for the Medical Area Total Energy Plant at 474 Brookline Avenue, Boston: page 3 says the combined cycle combustion turbines CTG-1 and CTG-2 with heat recovery steam generators HRSG-100 and HRSG-200; CTG-3 was added by plan approval NE-14-013."
+    }
+   ],
+   "researcher_notes": "A hospital district cogeneration plant in Boston that GEM does not hold. The federal monthly generator file for October 2026 (sheet Operating, plant 10883) lists three gas combustion turbines of 12.5, 12.5 and 13.8 MW (38.8 MW), two 11 MW steam turbines and five 6.8 MW standby diesel sets, 94.8 MW in all. The state operating permit says the turbines are combined cycle with heat recovery steam generators. No turbine unit reaches 50 MW and the gas turbines sum to 38.8 MW. If the two steam turbines are counted as part of a combined cycle block the block is 60.8 MW, but no document says the steam turbines run from the turbine exhaust only, since the plant also has three steam boilers. A Sierra Club list entry for a planned 55 MW combined cycle here was not cited and no source for it was found. Recheck the block size against the plant's next permit or an ENGIE North America release."
+  },
+  {
+   "plant_name": "Servistar Westfield Data Center power plant",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Servistar Realties LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project",
+     "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Westfield Planning Board denied the developer Servistar Realties a special permit extension in October 2026, which ends the project."
+    },
+    {
+     "url": "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The campus plan has accessory buildings for 2N redundant natural gas generators and backup diesel generators on each building; no count or size is given."
+    }
+   ],
+   "researcher_notes": "A proposed 10 building data center campus in Westfield, listed by The Shoestring in December 2025 and by news reports in October 2026. The reported plan has accessory buildings for natural gas generators in a 2N redundant layout and backup diesel generators on each building, but no source gives a number of generators or a megawatt size. The planning board denied the special permit extension on October 14, 2026 and the company is administratively dissolved, so the project is probably dead. Not added because no generator count or size exists. Recheck in mid 2027 in case a new developer files."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100000401745",
+   "plant_name": "Tanner Street Generation power station",
+   "concern_type": "owner_change",
+   "question": "Should the owner of the retired Tanner Street Generation plant be changed to Tanner Street Investco, LLC?",
+   "finding": "A court complaint of April 2026 says a quit claim deed dated December 2, 2025 moved the parcel at 2 Tanner Street, Lowell to Tanner Street Investco, LLC, whose sole member is the chief executive of the Markley Group, and that the company went to the Lowell Planning Board on April 6, 2026 for a preliminary subdivision approval. The plant closed in 2024. No document says it will run again.",
+   "recommendation": "Add a Notes line to the plant that the site was sold in December 2025 to Tanner Street Investco, LLC and keep the status retired; change the owner only if the plant's agent finds a deed or Lowell record that names the buyer as the plant's owner.",
+   "researcher_notes": "The complaint is paragraph 30 of the court filing at the clf.org address (the sentence beginning On information and belief, in December 2025, Markley acquired). It says the plant was an 85 MW peaker run by a gas turbine with diesel as a second fuel. The statement of the deed is the complaint's own, made on information and belief, and was not checked in the Registry of Deeds.",
+   "refs": [
+    "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Paragraph 30: retired power generation plant at 2 Tanner Street, quit claim deed dated December 2, 2025 to Tanner Street Investco, LLC; planning board April 6, 2026."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402142",
+   "plant_name": "Canal power station",
+   "concern_type": "queue_uprate",
+   "question": "Is ISO New England request C2026-L-045 an increase of the Canal 3 unit from 330 MW to 350 MW?",
+   "finding": "The public interconnection queue file lists C2026-L-045 as a gas turbine in Barnstable County at the Eversource 345 kV Canal Substation, 350 MW summer and 370 MW winter, an increase of 17 MW with no change in capacity rights, in service October 1, 2028, in the customer engagement window since November 12, 2026. The federal monthly generator file also lists a cancelled or postponed 330 MW unit UN2R at Canal.",
+   "recommendation": "Do not add a unit. Add a Notes line on Canal 3 that a 2026 queue request asks for 350 MW and keep the capacity at 330 MW until a study or filing says the unit was changed.",
+   "researcher_notes": "Queue file sheet Public Queue, row with queue position C2026-L-045, columns Generating Facility Type GT, Fuel Type NG, Requested Net Summer 350, Net Change Summer 17, In Service Date 2028-10-01. The federal file, sheet Canceled or Postponed, shows Canal generator UN2R, natural gas combustion turbine, 330 MW. Searched news and found no 2026 project at Canal beyond this entry.",
+   "refs": [
+    "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Public Queue, queue position C2026-L-045, Interconnection Location Eversource 345 kV Canal Substation."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Canceled or Postponed, plant 1599 Canal, generator UN2R, 330 MW."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000407410",
+   "plant_name": "MMWEC Simple Cycle Gas Turbine power station",
+   "concern_type": "other_name",
+   "question": "Is the Northeast Reliability Center in Peabody the same plant as the MMWEC Simple Cycle Gas Turbine power station?",
+   "finding": "The state working group's summary lists a Northeast Reliability Center in Peabody, 60 MW gas, as a recently commissioned peaking resource. GEM holds a 65 MW gas turbine at Peabody commissioned in 2024 under the MMWEC name, and the federal file lists it as MMWEC Simple Cycle Gas Turbine, 65 MW, 2024.",
+   "recommendation": "Add Northeast Reliability Center to the plant's Other Name(s) with the working group summary as the source, unless the plant's agent finds a second turbine at Peabody.",
+   "researcher_notes": "Working group summary, page 13, table row Northeast Reliability Center, Peabody, 60, Gas, and page 14 where it is named as a recently commissioned peaking resource. The federal file lists one Peabody unit of this type, plant 63559, 65 MW. The 5 MW gap is probably summer versus nameplate.",
+   "refs": [
+    "https://www.mass.gov/doc/summary-of-working-group-status-decarbonizing-the-peak-focus-area-working-group/download"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.mass.gov/doc/summary-of-working-group-status-decarbonizing-the-peak-focus-area-working-group/download",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page 13 table row: Northeast Reliability Center Peabody 60 Gas; page 14: recent commissioning of new peaking resources like the Peabody-based Northeast Reliability Center."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "massdep-operating": {
+    "status": "searched",
+    "how": "Searched the facilities file of 119 entries (28 matched, 91 unmatched) and opened the Title V permit text for every unmatched entry that could hold a gas or oil generator.",
+    "found": "The harvester's name rules had left real GEM plants unmatched (Berkshire Power, Masspower, Pittsfield, Salem Harbor, Milford, Millennium, ANP Bellingham and Blackstone, Fore River, Stony Brook, Canal, Taunton Cleary Flood appear in the ECHO list), and I confirmed each by town, owner and capacity against the federal file before treating it as in GEM. Unmatched non-GEM entries with generators: Medical Area Total Energy Plant (CTs 38.8 MW, watch item), Chicopee Electric Light (three diesel engines, under 50 MW), Hudson Light and Power (five engines), Marblehead Wilkins Station, Shrewsbury Electric (five diesel sets), Plainville and MM Taunton and CommonWealth New Bedford (landfill gas engines), Exelon Framingham (three oil turbines, 42.6 MW). None reaches the threshold. Markley Group Lowell was not in the harvest and is an add found through court records.",
+    "read": [
+     "batches/us-ma/harvest/facilities.json",
+     "scopes/us-ma/work/permits/docs/boston-medical-area-total-energy-plant-inc.txt",
+     "scopes/us-ma/work/permits/docs/chicopee-chicopee-electric-light.txt",
+     "scopes/us-ma/work/permits/docs/hudson-hudson-light-power.txt",
+     "scopes/us-ma/work/permits/docs/marblehead-marblehead-municipal-light-department-wilkins-station.txt",
+     "scopes/us-ma/work/permits/docs/shrewsbury-shrewsbury-electric-cable-operations-0.txt",
+     "scopes/us-ma/work/permits/docs/plainville-plainville-generating-co-llc.txt",
+     "scopes/us-ma/work/permits/docs/taunton-mm-taunton-energy-llc.txt",
+     "scopes/us-ma/work/permits/docs/dartmouth-commonwealth-new-bedford-energy-llc.txt"
+    ],
+    "date": "2026-12-09"
+   },
+   "massdep-notices": {
+    "status": "searched",
+    "how": "Read the MassDEP public hearings page (no open permit notice) and the MEPA Environmental Monitor through its own data service with the page's public key, searching 25 terms for submittals since January 2025.",
+    "found": "35 projects listed; none is a gas or oil generator or data center power plant. Trimount Energy Storage in Everett is a battery.",
+    "read": [
+     "https://www.mass.gov/info-details/massdep-public-hearings-comment-opportunities",
+     "https://eeaonline.eea.state.ma.us/EEA/MEPA-eMonitor/home"
+    ],
+    "date": "2026-12-09"
+   },
+   "dpu-efsb-dockets": {
+    "status": "searched",
+    "how": "Read the eight unmatched dockets' titles, applicants and dates in the harvest file and searched the web for each docket.",
+    "found": "EFSB 22-01, D.P.U. 23-22 and 24-135 are transmission or substation petitions; 23-PL-21 is the Northeast Energy Center LNG docket at Charlton; EFSB 26-01 and 26-02 are batteries; 26-DC and 26-164 concern data center interconnection and large loads. None names a gas or oil generating project. The three matched dockets (22-18 and 22-02 for Medway, 25-05 Mystic) are for the plant agents. The filings inside the dockets could not be downloaded (see the Fileroom wall), so the answers rest on the dockets' titles and applicants.",
+    "read": [
+     "batches/us-ma/harvest/psc_dockets.json",
+     "https://eeaonline.eea.state.ma.us/dpu/fileroom/"
+    ],
+    "date": "2026-12-09"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Read the 39 ECHO power facility rows in the facilities file against the federal generator file.",
+    "found": "No ECHO facility without a GEM plant is a gas or oil plant of 50 MW or more.",
+    "read": [
+     "batches/us-ma/harvest/facilities.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "local-planning-records": {
+    "status": "searched",
+    "how": "Read the harvest's 67 records and tried every town the script could not read: Bellingham, Dighton, West Springfield, Ludlow, Peabody, Medway, Everett and Springfield now load through scripts/fetch.py; Milford does not answer by any of three routes (fetch ladder, plain curl, Wayback has no recent copy). Searched news for each lead and the data center towns.",
+    "found": "The harvest's hits are mostly the word speaker and a Braintree data center bylaw moratorium; no generator application. Lowell's Markley data center and the Tanner Street sale came from the court record, not from the agendas. Westfield's data center died at the planning board on October 14, 2026.",
+    "read": [
+     "batches/us-ma/harvest/local_records.json",
+     "batches/us-ma/harvest/local_records.md"
+    ],
+    "date": "2026-12-09"
+   },
+   "market ISO-NE": {
+    "status": "searched",
+    "how": "Downloaded the public queue file and the IRTT report and read every Massachusetts row.",
+    "found": "See queues. One gas request, C2026-L-045.",
+    "read": [
+     "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+     "https://irtt.iso-ne.com/reports/external"
+    ],
+    "date": "2026-12-09"
+   },
+   "eia-860m": {
+    "status": "searched",
+    "how": "Read the October 2026 file's Operating, Planned, Canceled or Postponed and Retired sheets for Massachusetts.",
+    "found": "No planned gas or oil unit. Canal UN2R (330 MW), Stony Brook 3A and CT4 are cancelled or postponed. Plant 10883 is a watch item.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-09"
+   },
+   "data-centers": {
+    "status": "searched",
+    "how": "The permit harvest listed no site. Searched news and court records for Massachusetts data centers with generators.",
+    "found": "Markley Group Lowell is an add (27 diesel generators, at least 60 MW). Westfield is a watch item. Sutton has no filed application or named generator.",
+    "read": [
+     "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+     "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+     "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+     "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project"
+    ],
+    "date": "2026-12-09"
+   },
+   "irp-plans": {
+    "status": "searched",
+    "how": "See irp_plans.",
+    "found": "No plan names a new gas or oil plant.",
+    "read": [
+     "scopes/us-ma/irp_plans.json"
+    ],
+    "date": "2026-12-09"
+   }
+  },
+  "permit_record": {
+   "massdep-operating": {
+    "status": "searched",
+    "how": "Searched by name for every GEM plant and every non-GEM facility with generators.",
+    "found": "See sources.massdep-operating.",
+    "date": "2026-12-09"
+   }
+  },
+  "local_records": {
+   "local-planning-records": {
+    "status": "searched",
+    "how": "See sources.local-planning-records.",
+    "found": "See sources.local-planning-records.",
+    "date": "2026-12-09"
+   }
+  },
+  "queues": {
+   "market ISO-NE": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402142",
+    "evidence": "The public queue file was downloaded on 2026-12-09 (requests through November 19, 2026) and every Massachusetts row read: 21 batteries, one gas turbine request and one transmission upgrade. The IRTT report has no active gas or oil request. The gas request is C2026-L-045, answered below."
+   },
+   "ISO-NE C2026-L-045": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402142",
+    "evidence": "Gas turbine, Barnstable County, Eversource 345 kV Canal Substation, 350 MW summer, plus 17 MW net change and no change in capacity rights, in service October 2028. It is an increase at the existing Canal site (Canal 3 is 330 MW), so no new unit; a question is staged."
+   }
+  },
+  "ids_followup": {
+   "10883": {
+    "decision": "below_threshold",
+    "evidence": "Medical Area Total Energy Plant: three gas turbines of 12.5, 12.5 and 13.8 MW (38.8 MW), two 11 MW steam turbines and five 6.8 MW standby diesel sets in the October 2026 federal file. No unit reaches 50 MW. Staged as a watch item (under_threshold) because the turbines plus steam turbines are 60.8 MW if counted as one combined cycle block.",
+    "gem_plant_id": ""
+   }
+  },
+  "data_centers": {
+   "markley-group-lowell": {
+    "decision": "add",
+    "record_id": "us-ma:new:markley-group-lowell-data-center-power-station",
+    "plant_id": "",
+    "note": "27 diesel generators, 20 of them 3,000 kW (60 MW), counted from the state decision, the Yale appeal and the court complaint.",
+    "checked": "2026-12-09"
+   },
+   "westfield-servistar": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Special permit extension denied October 14, 2026; no generator count or size anywhere; watch item staged.",
+    "checked": "2026-12-09"
+   },
+   "sutton-kraft": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Reported as up to ten hyperscale buildings with no filed application and no generator named; nothing to cite.",
+    "checked": "2026-12-09"
+   }
+  },
+  "irp_plans": {
+   "plan Massachusetts Department of Energy Resources": {
+    "status": "read",
+    "documents": [
+     "https://www.cleanegroup.org/wp-content/uploads/Decarbonizing-the-Peak-Report.pdf",
+     "https://www.mass.gov/doc/summary-of-working-group-status-decarbonizing-the-peak-focus-area-working-group/download",
+     "https://mass.gov/doc/decarbonizing-the-peak-dtp-focus-area-work-group-fawg-core-strategic-findings/download"
+    ],
+    "pages": 74,
+    "gas_resources": "The report and the working group name existing peakers (Canal, Salem Harbor, Stony Brook, Medway, Masspower, Milford, Potter, Dighton, Pittsfield, Waters River, Northeast Reliability Center) and propose retiring them; no new gas or oil plant.",
+    "date": "2026-12-09"
+   },
+   "plan Executive Office of Energy and Environmental Affairs (Clean Energy and Climate Plan)": {
+    "status": "read",
+    "documents": [
+     "https://www.mass.gov/doc/clean-energy-and-climate-plan-for-2025-and-2030/download",
+     "https://www.mass.gov/doc/2050-clean-energy-and-climate-plan/download",
+     "https://www.mass.gov/doc/appendices-to-the-clean-energy-and-climate-plan-for-2025-and-2030/download"
+    ],
+    "pages": 495,
+    "gas_resources": "Policy plans with no gas or oil plant named to build; electricity chapters read in full, other pages searched and hits opened.",
+    "date": "2026-12-09"
+   },
+   "plan Massachusetts Municipal Wholesale Electric Company": {
+    "status": "read",
+    "documents": [
+     "https://www.mmwec.org/wp-content/uploads/Joint-Action-News-Winter-2026.pdf",
+     "https://www.mmwec.org/wp-content/uploads/Joint-Action-News-Summer-2025.pdf"
+    ],
+    "pages": 0,
+    "gas_resources": "No resource plan posted; Stony Brook is 354 MW intermediate and 172 MW peaking, in GEM.",
+    "date": "2026-12-09"
+   },
+   "plan Municipal light plants (Braintree Electric Light, Taunton Municipal Lighting Plant, Peabody, Holyoke, Westfield and others that own or buy from a plant in the export)": {
+    "status": "read",
+    "documents": [
+     "https://www.beld.com/wp-content/uploads/2026/06/2026-5-19-Open-Session-Minutes.pdf"
+    ],
+    "pages": 0,
+    "gas_resources": "No plan found or filed; no new gas or oil unit named.",
+    "date": "2026-12-09"
+   }
+  },
+  "dedup": {
+   "us-ma:new:markley-group-lowell-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked the unfiltered export for Lowell and Middlesex County: the only GEM plant in Lowell is Tanner Street Generation (L100000401745, retired 85 MW), at 2 Tanner Street, 0.5 km west and a different facility. No other add in this part is in Middlesex County."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.mass.gov/doc/markley-group-llc-recommended-final-decision-2025-022/download",
+   "used_for": [
+    "Markley generator count",
+    "owner"
+   ],
+   "outcome": "verified",
+   "note": "fetch.py with browser fingerprint."
+  },
+  {
+   "url": "https://law.yale.edu/sites/default/files/documents/documents/pdf/Clinics/2025-07-24_filed_appeal_redacted.pdf",
+   "used_for": [
+    "Markley kilowatt ratings",
+    "approval dates"
+   ],
+   "outcome": "verified",
+   "note": "Yale clinic appeal PDF."
+  },
+  {
+   "url": "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+   "used_for": [
+    "Markley, Tanner Street sale"
+   ],
+   "outcome": "verified",
+   "note": "Court complaint PDF."
+  },
+  {
+   "url": "https://www.mass.gov/doc/markley-fact-sheet-english-0/download",
+   "used_for": [
+    "Markley fact sheet"
+   ],
+   "outcome": "dead",
+   "note": "Answers 404 through fetch.py and the verifier; no Wayback copy; three routes tried (fetch ladder, verifier, other forms of the address)."
+  },
+  {
+   "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+   "used_for": [
+    "queue"
+   ],
+   "outcome": "verified",
+   "note": "Read 1,757 rows."
+  },
+  {
+   "url": "https://irtt.iso-ne.com/reports/external",
+   "used_for": [
+    "older queue"
+   ],
+   "outcome": "verified",
+   "note": "Loaded with curl on December 9, 2026 and the full table of older requests was read. The only Massachusetts gas request is C2026-L-045 at Canal."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "federal generator file"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download",
+   "used_for": [
+    "MATEP"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.wgbh.org/news/local/2026-10-15/westfield-planning-board-denies-permit-extension-for-hyperscale-data-center-project",
+   "used_for": [
+    "Westfield"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
+   "used_for": [
+    "Westfield generators"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.mass.gov/doc/summary-of-working-group-status-decarbonizing-the-peak-focus-area-working-group/download",
+   "used_for": [
+    "peaker table"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.milfordma.com/",
+   "used_for": [
+    "Milford agendas"
+   ],
+   "outcome": "blocked",
+   "note": "No answer from fetch.py (status 000), plain curl, or Wayback."
+  }
+ ]
+}

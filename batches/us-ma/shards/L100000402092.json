@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "plant_id": "L100000402092",
+  "plant_name": "Millennium power station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401793",
+   "unit_name": "CC01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet the row reads: Plant 55079 Millennium Power, generators CT01 295.2 MW and ST01 132.3 MW (total 427.5), status OP, combined cycle, operating April 2001, sector IPP Non-CHP, no planned retirement. The plant is still listed as operating with no retirement planned.\n- The MassDEP operating permit for Millennium Power Company at https://www.mass.gov/doc/charlton-millennium-power-company-llc/download lists the Charlton facility as an air permit holder, which shows it is still in business.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2001,
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA lists the operating month as April 2001"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "428.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. The rows read: Plant 55079 Millennium Power, generators CT01 295.2 MW and ST01 132.3 MW (total 427.5), status OP, combined cycle, operating April 2001, sector IPP Non-CHP, no planned retirement. The summed nameplate rounds to 428.0 MW, the value GEM already holds."
+    },
+    "Start year": {
+     "value": "2001",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, columns Operating Month and Operating Year. They read April 2001 for this plant, which matches GEM."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, column Sector for plant 55079. It reads a grid-selling sector, not a backup role. The table has no backup power column, so this only implies the value."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still listed as operating in the newest EIA table and no retirement, mothballing or sale was found. Owner conflict is raised as a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401793",
+   "concern_type": "Owner(s)",
+   "question": "Is Millennium Power Company LLC still the right owner, or is it Talen?",
+   "finding": "Wikipedia names Talen Energy as owner. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55079, names Millennium Power Company, LLC as the entity, which matches GEM.",
+   "recommendation": "Leave the owner as it is. Wikipedia is only a lead, so change it only on a dated, closed sale from two publishers.",
+   "note": "I found no document dated after 2020 that shows a sale. The pre-sweep local agendas listed for this plant in the brief are Pittsfield City Council agendas that do not mention Millennium, so I did not use them.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read the rows with python."
+  },
+  {
+   "url": "https://www.mass.gov/doc/charlton-millennium-power-company-llc/download",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Air permit loaded through the fetch ladder."
+  }
+ ]
+}

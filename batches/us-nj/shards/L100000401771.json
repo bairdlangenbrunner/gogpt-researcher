@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "plant_id": "L100000401771",
+  "plant_name": "Mickleton Station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:57:46-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402551",
+   "unit_name": "MICK",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power for this unit:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Retired sheet. The row reads: plant 8008, generator MICK, Calpine New Jersey Generation LLC, sector IPP Non-CHP, balancing authority PJM, nameplate 71.2 MW, retired June 2024.\n- The table has no column that says whether a unit is standby power. The row shows a grid-connected independent power producer unit in the PJM balancing authority, not a data center or a site standby engine.\n- So the value stays no. This is an inference, not a stated fact, and no document found says it in words."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Backup Power check was asked for. The EIA table agrees with GEM on status, capacity and retirement year, so nothing else changes. The 15 PJM queue entries in the brief name the Mickleton 230 kV substation as the grid connection point, not this plant. Entry C01-1397 (44 MW, active, developer West Deptford Energy, LLC) belongs to the West Deptford Energy Station, which GEM already lists as L100000402367. The other Mickleton entries are withdrawn or already in service at West Deptford, so none adds a unit here. EIA lists only unit MICK at this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [
+  {
+   "gem_unit_id": "G100000402551",
+   "monitor_kind": "new_to_tracker",
+   "monitor_reason": "A 20 MW gas and oil request at the Valero Paulsboro refinery is under the 50 MW bar and no engine count is known.",
+   "recheck_by": "2027-06",
+   "watch_case": "under_threshold",
+   "capacity_mw": 20,
+   "note": "The queue list in the brief has entry AH1-701 (moved to transition cycle 2), natural gas and oil, 20 MW, status Active, queued April 2025, point of interconnection Valero 69 kV. It is in the PJM queue file at https://www.pjm.com/planning/service-requests/serial-service-request-status. It is not at the Mickleton plant. Nothing found says it is an engine set that sums to 50 MW. Local records: Gloucester County's commissioner agendas and minutes for 2026, 137 files, and West Deptford Township's 54 planning and council files were read for the batch and name no generator project at the Valero refinery.",
+   "refs": []
+  }
+ ],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Excel file loaded; row read from the downloaded copy. Retired sheet, plant 8008, generator MICK, Calpine New Jersey Generation LLC, sector IPP Non-CHP, balancing authority PJM, nameplate 71.2 MW, retired June 2024"
+  }
+ ]
+}

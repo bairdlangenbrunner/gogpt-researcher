@@ -1,0 +1,116 @@
+[
+  {
+    "id": "massdep-operating",
+    "role": "permit_record",
+    "name": "MassDEP operating permit facilities list (permit PDFs by town and company)",
+    "url": "https://www.mass.gov/lists/massachusetts-operating-permit-facilities",
+    "what": "scopes/us-ma/harvest_permits.py reads all 92 entries (permits, draft permits and public notices), and the Project Fact Sheet repository (https://www.mass.gov/lists/project-fact-sheet-repository-massdep-air-permit-applications, 60 entries), matches each to a GEM plant by town and company, and reads the PDFs. Searched by name for every GEM plant. Output is batches/us-ma/harvest/facilities.json and scopes/us-ma/work/permits/<plant id>.md.",
+    "proof": {
+      "kind": "html",
+      "expect": "Operating Permit"
+    },
+    "human_wall": "mass.gov answers 403 to a plain request and needs the browser fingerprint step of scripts/fetch.py, which the harvester uses. Plan approvals (the permit for a new engine fleet that is not a Title V source) are in ePLACE (https://eplace.eea.mass.gov/CitizenAccess/), an Accela portal with a search form that a script does not drive yet. A person (or the Chrome step) searches ePLACE by facility name and town for every lead."
+  },
+  {
+    "id": "massdep-notices",
+    "role": "permit_notices",
+    "name": "MassDEP public hearings and comment opportunities, and the MEPA Environmental Monitor",
+    "url": "https://www.mass.gov/info-details/massdep-public-hearings-comment-opportunities",
+    "what": "Open the MassDEP page (its notices sit in accordions the harvester does not expand) and the MEPA Environmental Monitor (https://eeaonline.eea.state.ma.us/EEA/MEPA-eMonitor/home), which lists every project under review with its town, and search each for a generator, turbine, engine fleet or data center. The public notices in the operating permit list are read by the permit harvester.",
+    "proof": {
+      "kind": "html",
+      "expect": "MassDEP"
+    },
+    "human_wall": "The Environmental Monitor is a single page application with no listed address for its data, so it is not scripted. A person (or the Chrome step) reads the current and last twelve issues by hand."
+  },
+  {
+    "id": "dpu-efsb-dockets",
+    "name": "Massachusetts Department of Public Utilities and Energy Facilities Siting Board docket list (Fileroom)",
+    "url": "https://eeaonline.eea.state.ma.us/dpu/fileroom/api/dockets/GetAll",
+    "what": "scopes/us-ma/harvest_psc.py downloads the full docket list (11,650 dockets) from the Fileroom service with the public key the page's own JavaScript sends (an x-api-key header, no sign-in), keeps the generation, siting and data center dockets, and matches each to a GEM plant. Output is batches/us-ma/harvest/psc_dockets.json. The Fileroom page is https://eeaonline.eea.state.ma.us/dpu/fileroom/.",
+    "proof": {
+      "kind": "json",
+      "expect": "Number"
+    },
+    "human_wall": "The docket list is scripted but the filings and documents inside a docket are not: the filing routes answer through an Angular page, and file downloads need a session. A person (or the Chrome step) opens each kept docket on the Fileroom page and reads the petition and the orders."
+  },
+  {
+    "id": "epa-echo",
+    "name": "EPA ECHO air facility list for Massachusetts, as a cross-check",
+    "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities",
+    "what": "harvest_permits.py reads the Massachusetts power facility list (Clean Air Act programs, registry id and permit numbers) and the detailed facility report for each GEM plant. A cross-check on the state record, never the only record. Cite the report address.",
+    "proof": {
+      "kind": "json",
+      "expect": "Results"
+    }
+  },
+  {
+    "id": "local-planning-records",
+    "role": "local_records",
+    "name": "Town and city planning records for Massachusetts (agendas, packets, minutes, zoning and site plan applications, special permits, tax agreements)",
+    "url": "https://www.pittsfieldma.gov/AgendaCenter",
+    "what": "scopes/us-ma/harvest_local.py reads every agenda, packet and minutes file since 2024-01-01 from the CivicPlus Agenda Center bodies (Blackstone, Agawam, Sandwich, Taunton, Dartmouth, Weymouth, Charlton, Pittsfield, Braintree, Salem, Lowell, Tewksbury) and searches each for every GEM plant and lead name and the power and data center terms. Output is batches/us-ma/harvest/local_records.md. Opened for every lead and every in-development plant. Leads to open by hand: Everett and Boston (the Mystic site), Tewksbury (Hillman) and Medway.",
+    "proof": {
+      "kind": "html",
+      "expect": "Agenda"
+    },
+    "human_wall": "Bellingham, Dighton, West Springfield, Milford and Ludlow did not answer (timeouts, connection errors, 403), Peabody, Everett and Medway answer 404 on /AgendaCenter, and Boston, Cambridge and Springfield use their own meeting pages. A person or the Chrome step opens each and searches it."
+  },
+  {
+    "id": "market ISO-NE",
+    "name": "ISO New England interconnection request queue (public queue file and the older IRTT report)",
+    "url": "https://www.iso-ne.com/system-planning/interconnection-service/interconnection-request-queue/",
+    "what": "No reader is built for ISO New England, so it is read by hand. The public queue file downloads without a sign-in from https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx (sheet Public Queue, header on row 3, about 47 rows on 2026-12-09, columns include status, fuel type, county, state and interconnection location). Read every Massachusetts row that is gas, oil or fuel not shown and answer each in coverage.json under queues as 'market ISO-NE'. Older requests are in the IRTT report at https://irtt.iso-ne.com/reports/external. How to read the file: https://askiso.iso-ne.com/s/article/How-do-I-read-the-public-version-of-the-ISO-Queue. Batteries are never staged.",
+    "proof": {
+      "kind": "html",
+      "expect": "Interconnection"
+    }
+  },
+  {
+    "id": "eia-860m",
+    "name": "EIA-860M monthly generator inventory",
+    "url": "https://www.eia.gov/electricity/data/eia860m/",
+    "what": "match_ids.py joins the newest monthly file to the export and lists EIA plants GEM lacks (gate ids_followup).",
+    "proof": {
+      "kind": "html",
+      "expect": "860M"
+    }
+  },
+  {
+    "id": "data-centers",
+    "name": "Data center backup generator fleets and on-site gas",
+    "url": "https://www.mass.gov/info-details/massdep-public-hearings-comment-opportunities",
+    "what": "data_center_fleets.py --state Massachusetts lists every data center site from the permit harvest, ECHO and the local records, with its summed backup engine nameplate. A site at 50 MW or more, or with generators and an unknown size, is an add and is answered in coverage.json under data_centers.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "captive-lng",
+    "name": "Captive LNG workbook and the LNG tracker download",
+    "url": "https://globalenergymonitor.org/projects/global-gas-infrastructure-tracker/",
+    "what": "captive_lng.py --state Massachusetts joins the LNG team's workbook (work profile, cached a week) to Massachusetts plants and writes work/captive_ma.json. Do not cite the tracker page.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "irp-plans",
+    "name": "Massachusetts resource plans",
+    "url": "https://www.mass.gov/info-details/massachusetts-clean-energy-and-climate-plan-for-2025-and-2030",
+    "what": "Use scopes/us-ma/irp_plans.json, read in full by irp_plans.py with every alternative portfolio. Gaps are listed in the file.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "business-registry",
+    "name": "Secretary of the Commonwealth business search",
+    "url": "https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx",
+    "what": "Owner names and project company officers for a new project. Not scripted.",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "The search is a form with a verification step. A person looks up each project company a lead names."
+  }
+]

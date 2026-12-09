@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Massachusetts",
+      "postal": "ma",
+      "kind": "state",
+      "slug": "massachusetts",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T16:42:57-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 1
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100001047433",
+      "plant_name": "Waters River power station",
+      "unit_name": "EU1",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "retired",
+        "Capacity (MW)": "21.3",
+        "Turbine/Engine Technology": "gas turbine",
+        "Start year": "1971",
+        "Retired year": "2026",
+        "Owner(s)": "City of Peabody [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Capacity Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Retired Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Sheet Retired, plant 1678 Waters River, generator 1, 21.3 MW, Natural Gas Fired Combustion Turbine, operating December 1971, retired June 2026, City of Peabody."
+        },
+        {
+          "url": "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Equipment table: EU1, a Pratt and Whitney FT4 combustion turbine of 21.25 MW."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "1971",
+          "period": "December",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ]
+        },
+        {
+          "status": "retired",
+          "year": "2026",
+          "period": "June",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ]
+        }
+      ],
+      "not_found": {},
+      "researcher_notes": "GEM holds only the 43.6 MW turbine at Waters River. The federal monthly generator file for October 2026, sheet Retired, plant 1678, generator 1, lists a 21.3 MW natural gas combustion turbine that ran from December 1971 to June 2026, owned by the City of Peabody. The MassDEP permit at https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download calls it EU1, a 21.25 MW Pratt and Whitney FT4 turbine, in its equipment table. It retired in 2026, inside the tracking window, so it is added as a retired unit named EU1.",
+      "action": "Add unit EU1 to Waters River power station as a retired 21.3 MW gas turbine, 1971 to 2026.",
+      "country": "United States",
+      "record_id": "L100001047433:new:eu1"
+    }
+  ]
+}

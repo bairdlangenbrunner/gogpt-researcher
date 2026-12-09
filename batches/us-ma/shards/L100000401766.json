@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "plant_id": "L100000401766",
+  "plant_name": "Fore River generating station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:01-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401880",
+   "unit_name": "G942",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists this unit as operating. Row: Plant 55317, generators GT11 (278.6 MW), GT12 (278.6 MW) and ST15 (315.0 MW), all status OP, operating 8/2003, Calpine Fore River Energy Center, LLC. No planned retirement year is shown for it. "
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. A January 2026 US Department of Energy emergency order also lists the plant, which shows it is in service. No retirement or owner change found. The three EIA rows sum to 872.2 MW, matching GEM. Backup Power: I searched the web for a document that states whether this unit is backup power and found none that does. The unit sells to the grid, so the value no is left as it stands. The plant-wide tasks about Waters River power station, MMWEC Simple Cycle Gas Turbine power station and Exelon Medway LLC power station (the validation item) concern other plants and are handled with those plants. ISO New England queue: the brief says it shows only batteries for Massachusetts, which are not tracked, so nothing was added for this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 55317 rows."
+  },
+  {
+   "url": "https://www.calpine.com/fore-river-energy-center",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "dead",
+   "note": "The live page answers 404. Read the Wayback Machine copy of September 13, 2024 instead (https://web.archive.org/web/20240913090634/https://www.calpine.com/fore-river-energy-center): a 731 MW combined cycle plant selling all its energy into the ISO New England wholesale markets, which supports Backup Power no."
+  },
+  {
+   "url": "https://web.archive.org/web/20240913090634/https://www.calpine.com/fore-river-energy-center",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Calpine plant page, September 13, 2024: all energy, capacity and ancillary services are sold into the ISO New England wholesale markets."
+  }
+ ]
+}

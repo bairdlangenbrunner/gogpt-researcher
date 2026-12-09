@@ -1,0 +1,518 @@
+{
+ "sources": {
+  "irp-plans": {
+   "status": "searched",
+   "how": "Downloaded and read the New Jersey 2024 Energy Master Plan and its appendix, the Board of Public Utilities August 2026 resource adequacy report, and searched for a Vineland Municipal Electric Utility plan. Gave all 23 unlisted owners a not_planners reason.",
+   "found": "No plan names a gas plant. The state plan holds gas capacity flat, the Board report recommends bring-your-own-capacity and long-term procurement, and Vineland has no plan. Partial read, recorded for the report: of the 174 pages in the two state documents (the 90 page Energy Master Plan and the 84 page resource adequacy report), about 40 were read by hand and the rest were searched page by page for gas, combustion, turbine, megawatts, every New Jersey gas plant name and every owner. The appendix was searched the same way.",
+   "read": [
+    "https://nj.gov/emp/pdf/2024NJEMP.pdf",
+    "https://nj.gov/emp/docs/2024-NJEMP_Integrated-Energy-Plan_%20Appendix.pdf",
+    "https://www.nj.gov/bpu/pdf/reports/AN_INVESTIGATION_OF_PJMs_CAPACITY_MARKET_FINAL_8.12.26.pdf"
+   ],
+   "date": "2026-12-09",
+   "partial_read": {
+    "pages_total": 174,
+    "pages_read_by_hand": 40,
+    "rest": "searched for gas, combustion, turbine, megawatts, plant and owner names"
+   }
+  },
+  "bpu-resource-adequacy": {
+   "status": "searched",
+   "how": "Read the Board report and the filed comments in QO25060358, including the Power Providers Group plant list (document 1394035) and AlphaGen's comments (document 1391458).",
+   "found": "Every plant on the Power Providers list matches an existing GEM plant. No new gas project is named. The Linden 309 MW and Bergen 53 MW uprates appear in the AlphaGen comments.",
+   "read": [
+    "https://www.nj.gov/bpu/pdf/reports/AN_INVESTIGATION_OF_PJMs_CAPACITY_MARKET_FINAL_8.12.26.pdf",
+    "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1394035",
+    "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1391458"
+   ],
+   "date": "2026-12-09"
+  },
+  "bpu-dockets": {
+   "status": "searched",
+   "how": "Settled all 21 unmatched docket entries in the harvest and read 152 documents in QO25060358, EO26080463, QO26030099 and QO25040202.",
+   "found": "No docket names a new gas or oil plant. Eleven are solar, nuclear, basic generation service, distributed energy, virtual power plant or gas utility plan dockets. GO13010059 (Red Oak gas service), GO20010091 and GW22050359 (Ocean Peaking), GR14060537, GR23060348 and GR24060372 (gas sales at Sayreville and Forked River) and EM21121253 (Chambers and Logan coal end) concern plants already in GEM, and Forked River is covered by the add or retirement note. EO26080463 and QO25040202 name no gas project; QO26030099 is a virtual power plant order.",
+   "read": [
+    "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1394035"
+   ],
+   "date": "2026-12-09"
+  },
+  "queues-pjm": {
+   "status": "searched",
+   "how": "Read batches/us-nj/harvest/queues.json from pull_queues.py --state NJ: PJM's serial queue XML (283 New Jersey gas or oil rows) and the cycle queue XML (10 rows), then PJM's Reliability Resource Initiative list and AlphaGen's release for the uprates.",
+   "found": "Ten live requests needed an answer. The Bergen and Linden uprates are already in GEM. Staged: C01-1086 and C01-1495 as new units at Sewaren and Linden, and C01-1075 as the JVS Energy Parlin plant. Entries C01-1493 (45.2 MW at Sewaren), C01-1397 (44 MW at Mickleton) and AH1-701 (20 MW at Valero Paulsboro) are under the 50 MW bar. The 45 withdrawn or tiny unmatched rows in the brief are all withdrawn, in service under 12 MW, or deactivated.",
+   "read": [
+    "batches/us-nj/harvest/queues.json",
+    "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+    "https://www.pjm.com/planning/m/cycle-service-request-status",
+    "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf",
+    "https://www.prnewswire.com/news-releases/alphagen-projects-selected-by-pjm-for-expedited-interconnection-302449180.html"
+   ],
+   "date": "2026-12-09"
+  },
+  "pjm-deactivations": {
+   "status": "searched",
+   "how": "Read PJM's generator deactivation notices page and the mothballed list, then every Forked River notice.",
+   "found": "Forked River Power LLC revised its deactivation to May 12, 2026. The mothballed list has no New Jersey unit. Mantua Creek and Lawnside are batteries.",
+   "read": [
+    "https://www.pjm.com/planning/service-requests/gen-deactivations/generator-deactivation-notices",
+    "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+    "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-unit-2-pjm-response.pdf"
+   ],
+   "date": "2026-12-09"
+  },
+  "pinelands-highlands": {
+   "status": "searched",
+   "how": "Searched the Pinelands Commission monthly reports and presentation on data centers and searched for Highlands Council actions.",
+   "found": "The Pinelands Commission has the Hexa Builders data center application in Monroe Township, but no generator fleet or gas plant is named. The Highlands search found nothing.",
+   "read": [
+    "https://www.nj.gov/pinelands/infor/online/Sept_2026_Mgt_Rpt_FINAL.pdf",
+    "https://www.nj.gov/pinelands/home/presentations/2026.03.27_P_I_DataCenters.pdf"
+   ],
+   "date": "2026-12-09"
+  },
+  "local-records": {
+   "status": "searched",
+   "how": "Opened local records by hand for the bodies the harvest did not read. Read the Vineland planning board approval of August 17, 2026 as reported by ENR and WHYY, the Monroe Township entries in the local records harvest, and the Vineland city council entry.",
+   "found": "Vineland, Sayreville and Monroe are the useful records. Vineland replaced a planned gas engine plant with fuel cells (not staged here, the data center task owns it). Sayreville gave one status question. Pennsville and Monroe passed ordinances banning data centers. Vineland approved an amended site plan with Bloom fuel cell areas and a liquefied natural gas tank. The harvest holds no document with a generator count for any other data center. Monroe Township banned data centers.",
+   "read": [
+    "https://www.vinelandcity.org/Archive/Planning%20Board/Minutes/2026/Minutes%208-5-2026%20(Special%20Meeting).pdf",
+    "https://www.vinelandcity.org/Archive/Planning%20Board/Agendas/2026/Agenda%208-17-26%20(Special%20Meeting).pdf",
+    "https://www.sayreville.com/uppages/SERA/SERA%20Minutes%202026_10_08%20-%20FINAL.pdf",
+    "https://monroetownshipnj.org/wp-content/uploads/2026/10/2026-05-12-PB-Special-Minutes.pdf",
+    "https://www.pennsville.org/AgendaCenter/ViewFile/Minutes/_05212026-55",
+    "batches/us-nj/harvest/local_records.md",
+    "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+    "https://whyy.org/articles/vineland-data-center-stop-work-orders/"
+   ],
+   "date": "2026-12-09",
+   "human_wall": "Woodbridge Township's site twp.woodbridge.nj.us returned no response through fetch.py or curl on https and http, and the Wayback copy ends in 2023. A person must ask the Woodbridge Township Clerk for the Township Committee and Planning Board agendas and minutes for 2026. Newark council pages open (newarknj.gov AgendaCenter lists agendas for December 2026) but the planning board agendas for 2026 are not posted; the news reports say Newark adopted ordinance 26-1504 banning new fossil fuel plants, so no plant application is likely. A person must ask the Newark City Clerk for the Central Planning Board agendas. Linden's document pages list files only from 2020 and 2021 and no 2026 agendas are posted. A person must ask the Linden City Clerk for 2026 council and planning board agendas. Burlington City posts agendas only for December 1, 2026 at burlingtonnj.us and the older address burlington-nj.com did not open. A person must ask the Burlington City Clerk for the earlier 2026 agendas.",
+   "bodies_read_by_hand": {
+    "west-deptford": "54 files read, ordinance 2026-10 prohibits data centers",
+    "kearny": "15 council minutes January to July 2026, only utility road permits",
+    "monroe": "Hexa Builders site plan 562-SP deemed incomplete on May 12, 2026; no generator fleet named",
+    "gloucester-county": "Gloucester County's commissioner agendas and minutes for 2026 (137 files) were read and name no plant or data center.",
+    "elmwood-park": "Seven 2026 Mayor and Council agendas were read and name no plant or data center. The minutes page has no files.",
+    "pennsville": "106 2026 files from the Pennsville Agenda Center were read. They hold the data center prohibition ordinance A-13-2026 and a generator for the Office of Emergency Management, no plant.",
+    "vineland": "planning board minutes of August 5 and agenda of August 17, 2026, fuel cells replace the gas engine plant",
+    "sayreville": "agency minutes of October 8, 2026"
+   }
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Read the state order and the Sustain SJ notice for the Vineland site, counted the engines by group, searched Equinix and CyrusOne generator sheets, and searched news for other New Jersey data center power plans.",
+   "found": "One add at Vineland of 122.9 megawatts, one Equinix campus add of 65.0 megawatts, two Equinix buildings below the threshold, and two CyrusOne sites with no generator figure. The Microsoft campus is the Vineland site. The fuel cells are not staged. A first plan for thirty-two Bergen gas engines was withdrawn in May 2026.",
+   "read": [
+    "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+    "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+    "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+    "https://whyy.org/articles/vineland-data-center-stop-work-orders/",
+    "https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf",
+    "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-ny4/specs/",
+    "https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs",
+    "https://static.datacentermap.com/company/equinix/datacenter1050/NY-ibx_ny1_en.pdf",
+    "https://static.datacentermap.com/company/equinix/datacenter1046/NY-ibx_ny2_en.pdf",
+    "https://static.datacentermap.com/company/equinix/datacenter1677/NY-ibx_ny7_en.pdf",
+    "scopes/us-nj/work/permits/_data_centers.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "njdep-registry": {
+   "status": "searched",
+   "how": "Read the 226 unmatched registry and EPA rows in the harvest list, kept power, gas and data center rows, and checked each against the EIA generator file.",
+   "found": "Only Forked River and Paulsboro Refinery are gas or oil plants of 50 megawatts or more that GEM lacks. The Kenilworth, Haworth, Princeton and Trenton rows are 28.8 megawatts or less in the EIA file. Rows for PSE&G, Jersey Central Power and Light, Atlantic Electric and Bloomfield are substations, gas pipeline stations, offices and unrelated businesses.",
+   "read": [
+    "batches/us-nj/harvest/facilities.json",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-09"
+  },
+  "njdep-dataminer": {
+   "status": "blocked",
+   "how": "The DataMiner home page opens with a cleared cookie, but every permit search is a POST that the bot wall refuses. The access probe of 2026-12-09 tried plain requests, browser-impersonating requests, a cleared Chrome cookie and a query string on GET, and the data center task tried the home page again. A Wayback lookup for the search address finds only the home page, which holds no permit text.",
+   "access": "fetch.py ladder: curl, browser fingerprint, real-Chrome clearance and a full Chrome page load all reach the home page only; every search POST is refused. Wayback lookup for https://njems.nj.gov/DataMiner/ returns home page copies only.",
+   "found": "No permit text was read from DataMiner. The registry layer, the state's enforcement order for DataOne and the operators' own sheets were used instead.",
+   "human_wall": "A person opens njems.nj.gov/DataMiner in a browser, chooses Air Permits and Applications, and searches by program interest ID for each GEM plant and each data center site, then saves the permit and statement of basis PDFs.",
+   "read": [
+    "https://njems.nj.gov/DataMiner/"
+   ],
+   "date": "2026-12-09"
+  },
+  "njdep-notices": {
+   "status": "blocked",
+   "how": "The notice page at www.nj.gov/dep/aqpp returned a 521 byte script challenge through the fetch.py ladder on 2026-12-09. The newest Wayback copy is from 2023. New Jersey Register notices and state news releases were searched on the web instead, and the governor's release of September 22, 2026 on DataOne was read.",
+   "access": "fetch.py ladder returned the script challenge on every step; the Wayback lookup for https://www.nj.gov/dep/aqpp/ gives a 2023 copy only.",
+   "found": "No live notice read. The DataOne order was found through the governor's release and the news, and no other gas plant or engine fleet notice turned up in the web search.",
+   "human_wall": "A person opens www.nj.gov/dep/aqpp, Public Notices and Hearings, in a browser and copies the open notices for any gas or oil plant or engine fleet.",
+   "read": [
+    "https://www.nj.gov/dep/aqpp/",
+    "https://www.nj.gov/governor/news/2026/approved/20260922a.shtml"
+   ],
+   "date": "2026-12-09"
+  },
+  "eia-860m": {
+   "status": "searched",
+   "how": "Read the Operating, Planned and Canceled sheets for New Jersey and the Retired sheet since 2019 in the October 2026 file.",
+   "found": "The Planned sheet holds no New Jersey gas or oil unit. Operating plants GEM lacks are Forked River and Paulsboro Refinery. A retired plant GEM lacks is Carlls Corner. The Canceled sheet rows are older than 2020 and are not added.",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-09"
+  },
+  "industrial-cogeneration": {
+   "status": "searched",
+   "how": "Listed every New Jersey plant in the Operating sheet with gas or oil units from 8 to 45 megawatts.",
+   "found": "All below 50 megawatts: Kenilworth Energy Facility 28.8, Princeton University 32.1, Merck Rahway 20.8, Haworth 16.0, and smaller ones. Paulsboro Refinery is a watch item.",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-09"
+  },
+  "state-news": {
+   "status": "searched",
+   "how": "Searched the web for 2025 and 2026 New Jersey gas plant and data center power stories and chased the Vineland and Newark stories to primary documents.",
+   "found": "The Vineland engines and fuel cells, the Passaic Valley Sewerage Commission gas plant of 84 megawatts, bills for 1.1 gigawatts of new gas, and a Monroe Township data center ban with no power plan found.",
+   "read": [
+    "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+    "https://whyy.org/articles/vineland-data-center-stop-work-orders/",
+    "https://www.enr.com/articles/60503-local-opposition-again-tables-180m-newark-nj-gas-plant",
+    "https://earthjustice.org/press/2025/defying-logic-new-jersey-green-lights-yet-another-gas-power-plant-in-newark"
+   ],
+   "date": "2026-12-09"
+  },
+  "echo": {
+   "status": "searched",
+   "how": "scopes/us-nj/harvest_permits.py read the EPA ECHO air facility service for New Jersey electric power facilities (49 rows on 2026-12-09) and attached each row to a GEM plant by permit ID or name. The rows with no match were read one by one in scopes/us-nj/work/permits/_unmatched.md.",
+   "found": "ECHO lists the Forked River combustion turbine site and the Carlls Corner station, both added in this batch from the EIA file. The other unmatched rows are landfill gas plants, a nuclear station, Logan, which is a coal plant GEM has, the Howard Down and Vineland utility plants GEM has, and offices or businesses. ECHO is a cross-check and is cited for nothing.",
+   "read": [
+    "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=NJ&p_sic=4911&p_act=Y",
+    "scopes/us-nj/work/permits/_unmatched.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "captive-lng-sheet": {
+   "status": "searched",
+   "how": "Read work/captive_us-new-jersey.json from captive_lng.py --state 'New Jersey' (the LNG team's workbook and the LNG tracker, read 2026-12-08) and the captive block in briefs/_captive.md.",
+   "found": "The workbook has no New Jersey row and the LNG tracker matched no New Jersey terminal to a GEM plant. No LNG terminal power plant was found in the EIA file or the registry for New Jersey.",
+   "read": [
+    "work/captive_us-new-jersey.json",
+    "batches/us-nj/briefs/_captive.md"
+   ],
+   "date": "2026-12-09"
+  },
+  "business-registry": {
+   "status": "blocked",
+   "how": "The New Jersey business name search is a form at njportal.com. The access probe of 2026-12-09 reached the page but not its search results.",
+   "access": "fetch.py reaches the search page only; the results come from a form post the scripts do not send. Wayback has no copy of a results page.",
+   "found": "No owner was taken from the business register. The owners staged come from the documents named in each record.",
+   "human_wall": "A person opens the New Jersey business name search in a browser and searches DataOne Vineland LLC and JVS Energy LLC.",
+   "read": [
+    "https://www.njportal.com/DOR/BusinessNameSearch/"
+   ],
+   "date": "2026-12-09"
+  }
+ },
+ "queues": {
+  "PJM AB2-092": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402212",
+   "evidence": "Bergen Generating Station, 51.1 MW, partially in service under construction, in service 2027-06-01 at Bergen 138kV. This is an earlier 51.1 MW uprate of the existing Bergen plant, matched to GEM Bergen generating station L100000402212 by name and point of interconnection. No new unit."
+  },
+  "PJM AH1-703": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402212",
+   "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Bergen 230kV, Bergen County, owner zone PSEG, natural gas uprate, 51.254 MW. AlphaGen's release says 53 MW at Bergen from new gas path parts and a steam turbine upgrade inside the existing plant. An uprate of the existing units, not a new unit; GEM's capacity changes only when the work is done."
+  },
+  "PJM AH1-703 - moved to TC2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402212",
+   "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Bergen 230kV, Bergen County, owner zone PSEG, natural gas uprate, 51.254 MW. AlphaGen's release says 53 MW at Bergen from new gas path parts and a steam turbine upgrade inside the existing plant. An uprate of the existing units, not a new unit; GEM's capacity changes only when the work is done."
+  },
+  "PJM AH1-715": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402216",
+   "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Linden 230kV, Union County, natural gas uprate. AH1-715 (149.369 MW) and AH1-722 (158.1 MW) together are 307.5 MW, the 309 MW Linden uprate in AlphaGen's release of May 2025 and its BPU comments (document 1391458). An uprate of existing units; GEM's capacity changes only when the work is done."
+  },
+  "PJM AH1-715 - moved to TC2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402216",
+   "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Linden 230kV, Union County, natural gas uprate. AH1-715 (149.369 MW) and AH1-722 (158.1 MW) together are 307.5 MW, the 309 MW Linden uprate in AlphaGen's release of May 2025 and its BPU comments (document 1391458). An uprate of existing units; GEM's capacity changes only when the work is done."
+  },
+  "PJM AH1-722": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402216",
+   "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Linden 230kV, Union County, natural gas uprate. AH1-715 (149.369 MW) and AH1-722 (158.1 MW) together are 307.5 MW, the 309 MW Linden uprate in AlphaGen's release of May 2025 and its BPU comments (document 1391458). An uprate of existing units; GEM's capacity changes only when the work is done."
+  },
+  "PJM AH1-722 - moved to TC2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402216",
+   "evidence": "PJM's Reliability Resource Initiative list of May 6, 2025 lists Linden 230kV, Union County, natural gas uprate. AH1-715 (149.369 MW) and AH1-722 (158.1 MW) together are 307.5 MW, the 309 MW Linden uprate in AlphaGen's release of May 2025 and its BPU comments (document 1391458). An uprate of existing units; GEM's capacity changes only when the work is done."
+  },
+  "PJM C01-1086": {
+   "decision": "add",
+   "record_id": "L100000402217:new:c01-1086",
+   "plant_id": "L100000402217",
+   "evidence": "1,389 MW gas at Sewaren 230 kV, developer PSEG Energy Holdings, active, in service 2032-12-31 in PJM's cycle queue. Entered as a new unit at PSEG Sewaren generating station. It is not Sewaren 7, which is Z2-089 and AA2-099, in service since 2018."
+  },
+  "PJM C01-1495": {
+   "decision": "add",
+   "record_id": "L100000402216:new:c01-1495",
+   "plant_id": "L100000402216",
+   "evidence": "750 MW gas at Linden 345 kV, developer Parkway Generation Operating, active, in service 2031-04-15 in PJM's cycle queue. Entered as a new unit at PSEG Linden generating station. It is not the 309 MW uprate, which is AH1-715 and AH1-722."
+  },
+  "PJM C01-1075": {
+   "decision": "add",
+   "record_id": "us-nj:new:jvs-energy-parlin-power-station",
+   "plant_id": "",
+   "evidence": "102 MW gas at Parlin 230 kV, developer JVS Energy LLC, active, in service 2027-06-30 in PJM's cycle queue. Staged as the new JVS Energy Parlin power station beside the retired Parlin power plant L100000401655."
+  }
+ },
+ "ids_followup": {
+  "7138": {
+   "decision": "add",
+   "evidence": "EIA plant 7138, Forked River, two 38.4 MW gas turbines, staged as the new Forked River power station, retired May 2026 on the owner's letter to PJM.",
+   "gem_plant_id": "",
+   "record_id": "us-nj:new:forked-river-power-station"
+  },
+  "50628": {
+   "decision": "below_threshold",
+   "evidence": "EIA plant 50628, Paulsboro Refinery: a 30.5 MW gas turbine, two 15 MW steam turbines on refinery gas and an 18 MW petroleum coke unit out of service. Every unit is under 50 MW and they are not one set. Kept as a watch item, under_threshold, recheck 2027-03.",
+   "gem_plant_id": "",
+   "record_id": "us-nj:watch:paulsboro-refinery-power-station"
+  },
+  "2379": {
+   "decision": "add",
+   "evidence": "EIA plant 2379, Carlls Corner, two 41.9 MW gas turbines retired June 2024, staged as the new Carlls Corner power station.",
+   "gem_plant_id": "",
+   "record_id": "us-nj:new:carlls-corner-power-station"
+  },
+  "50094": {
+   "decision": "below_threshold",
+   "evidence": "EIA plant 50094, Vicinity Energy Trenton, 6 megawatts operating, below 50 megawatts.",
+   "gem_plant_id": ""
+  }
+ },
+ "data_centers": {
+  "vineland-dataone": {
+   "decision": "add",
+   "record_id": "us-nj:new:dataone-vineland-data-center-power-station",
+   "plant_id": "",
+   "note": "The state order of September 22, 2026 and the Sustain SJ notice give sixty-two Caterpillar G3516H engines of 1,982 kilowatts, 122.9 megawatts, at 3963 South Lincoln Avenue. Added as a new plant with three units.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 122.9
+  },
+  "equinix-nwronj-newark-city": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "This is Equinix NY1 at 165 Halsey Street. The Equinix NY1 sheet, https://static.datacentermap.com/company/equinix/datacenter1050/NY-ibx_ny1_en.pdf, lists 4 diesel generators of 750 kilowatts, 3.0 megawatts. The state permit could not be opened.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 3.0
+  },
+  "equinix-north-bergen-twp": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "This is Equinix NY7 at 5851 West Side Avenue. The Equinix NY7 sheet, https://static.datacentermap.com/company/equinix/datacenter1677/NY-ibx_ny7_en.pdf, lists 8 generators of 2,000 kilowatts and 1 of 2,500 kilowatts, 18.5 megawatts. The state permit could not be opened.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 18.5
+  },
+  "equinix-secaucus-town": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Equinix NY4 at 755 Secaucus Road. The Equinix specification sheet, https://static.datacentermap.com/company/equinix/datacenter2886/NY-ibx_ny4_en.pdf, Facilities table, lists 18 diesel generators of 2,500 kilowatts, 45.0 MW. NY5 at 800 Secaucus Road is a separate building at another address with its own state air permit facility, program interest ID 13123 against 12708 here, so the two are not summed. The state permit itself sits behind the DataMiner search, which scripts cannot run.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 45.0
+  },
+  "equinix-llc-secaucus-town": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Equinix NY5 at 800 Secaucus Road. Equinix's own NY5 specification sheet of 2017, https://cdn.baxtel.com/data-center/equinix-secaucus-ny2-ny4-ny5-ny6/files/NY5_IBX_Site_Sec_US-Letter-11.pdf, technical table, lists 5 diesel generators of 2,500 kilowatts, 12.5 MW, and a Data Center Map listing, https://www.datacentermap.com/usa/new-jersey/secaucus/equinix-secaucus/specs, gives 8 of 2,500 kilowatts, 20.0 MW. The higher figure is used. Equinix's NY5 page, https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny5, and NY4 page, https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny4, give separate addresses, 800 and 755 Secaucus Road, and no Equinix document calls them one campus. They are also separate state air permit facilities, so the two are not summed. Even summed, 45.0 and 20.0 MW make 65 MW; that question is put to the reviewer as a card on whether GEM should treat the Secaucus buildings as one site.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 20.0
+  },
+  "cyrusone-totowa-boro": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Listings for CyrusOne NYM2 at 50 Madison Road give 16 MW of power capacity, with generators in an N+1 arrangement. That points to a generator total near the 16 MW load, well under 50 MW, but no document gives the generator nameplate itself. The CyrusOne specification sheet address returned 404 and no archived copy was found. Town planning records: searched the web for Totowa Borough planning board agendas and minutes naming the address or operator; a December 12, 2024 Totowa planning board minutes file (totowanj.org) turned up for 1000 Cloud Drive, which is a different address and names a 32 generator noise test; no record for this address was found. Listings put the whole site at about 16 MW, so the generators are taken as well under 50 MW.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 16.0
+  },
+  "cyrusone-paterson-city": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The registry point for 29 Commerce Way (40.90902, -74.23511) lies next to the Totowa campus at 50 Madison Road, so it is probably the same CyrusOne campus under a Paterson mailing address. No separate generator figure was found for it in the CyrusOne searches; the Totowa listings give 16 MW capacity for the campus. Town planning records: searched the web for Totowa Borough planning board agendas and minutes naming the address or operator; a December 12, 2024 Totowa planning board minutes file (totowanj.org) turned up for 1000 Cloud Drive, which is a different address and names a 32 generator noise test; no record for this address was found.",
+   "checked": "2026-12-09"
+  },
+  "201-main-ave-data-center-clifton-city": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "No operator, specification sheet or news item was found for a data center at 201 Main Ave in Clifton in the searches run for this batch. No Clifton planning board record was found. The registry lists it as a minor source, which fits a small installation, but no figure was found.",
+   "checked": "2026-12-09"
+  },
+  "205-minnisink-road-data-center-totowa-boro": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "A CyrusOne site document shows Minnisink Road beside Madison Road, so this may be part of the CyrusOne campus. No generator figure was found for 205 Minnisink Road. Town planning records: searched the web for Totowa Borough planning board agendas and minutes naming the address or operator; a December 12, 2024 Totowa planning board minutes file (totowanj.org) turned up for 1000 Cloud Drive, which is a different address and names a 32 generator noise test; no record for this address was found.",
+   "checked": "2026-12-09"
+  },
+  "365-data-centers-bridgewater-twp": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Data Center Map specification page for 365 Data Centers at 999 Frontier Road gives about 2.3 MW of live power, with about 20 MW possible for expansion. The operator cut sheet describes 2N generators with a 13,000 gallon fuel tank and no generator rating. Even the expansion figure is under 50 MW. Bridgewater Township planning board records were not found for this address in two searches.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 20.0
+  },
+  "365-data-centers-carlstadt-boro": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The search for 365 Data Centers in Carlstadt at 410 Commerce Blvd returned only the Bridgewater site (2.3 MW live). No Carlstadt figure and no Carlstadt planning board record were found.",
+   "checked": "2026-12-09"
+  },
+  "barclays-capital-data-center-cranford-twp": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Interconnection.fyi lists a Barclays Capital Data Center as operational and under 10 MW, but the page does not give the street address, so the match to 27 Commerce Drive in Cranford is not certain. No generator rating was found. No Cranford planning board record was found in the searches.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 10.0
+  },
+  "bloomberg-data-center-south-brunswick-twp": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The registry address is 431 Ridge Road, South Brunswick. No generator figures for that address were found in the state's public notice page of November 17, 2026 or in news. The Bloomberg data center reported in the news is a different building at 4405 Route 1, the state's PN-DC1, whose draft permit covers twelve 3,620 kW diesel generators, 43.4 MW. The South Brunswick Township Planning Board minutes of May 28, 2025 record its final site plan approval and name no generators. That site is a watch item because it is under 50 MW unless the 20 generators residents describe are built.",
+   "checked": "2026-12-09"
+  },
+  "bloomberg-piscataway-data-ctr-piscataway-twp": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The registry address 1115 Centennial Ave is listed as a Digital Realty site, retrofitted for about 6 MW of critical power per one listing. Bloomberg is not named there. No generator rating and no Piscataway planning board record were found.",
+   "checked": "2026-12-09"
+  },
+  "bloomberg-totowa-data-center-totowa-boro": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "No generator figure was found for 701 Union Blvd. Town planning records: searched the web for Totowa Borough planning board agendas and minutes naming the address or operator; a December 12, 2024 Totowa planning board minutes file (totowanj.org) turned up for 1000 Cloud Drive, which is a different address and names a 32 generator noise test; no record for this address was found.",
+   "checked": "2026-12-09"
+  },
+  "east-green-aig-data-center-livingston-twp": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "No source for AIG generators at 2 Peachtree Hill, Livingston was found. No Livingston planning board record was found.",
+   "checked": "2026-12-09"
+  },
+  "ernst-young-data-center-secaucus-town": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "No source for Ernst and Young generators at 700 Plaza Drive, Secaucus was found. No Secaucus planning board record was found.",
+   "checked": "2026-12-09"
+  },
+  "market-halsey-street-telecom-and-data-center-newark-city": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "165 Halsey Street houses Equinix NY1 on the eighth floor of a leased building. No generator figure for the building was found. The only Equinix generator sheet found was for another site. No Newark planning board record was found.",
+   "checked": "2026-12-09"
+  },
+  "morgan-stanley-data-center-franklin-twp": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "A Baxtel listing shows Morgan Stanley Somerset as operational. The listing page did not repeat the street address, and no generator rating was found. The Franklin Township planning board page and a web search showed no application for 665 Howard Ave.",
+   "checked": "2026-12-09"
+  },
+  "njfx-data-center-wall-twp": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "NJFX announced a 10 MW AI data hall plan in December 2025 and Interconnection.fyi lists the site as operational and under 10 MW. No generator rating was found, but all stated figures are well under 50 MW. No Wall Township board record was found in the searches.",
+   "checked": "2026-12-09",
+   "summed_nameplate_mw": 10.0
+  },
+  "phoenix-data-center-leasehold-llc-jersey-city": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The registry address 210 Hudson St Suite 802 is an office suite in Jersey City. No generator figure and no Jersey City planning board record were found.",
+   "checked": "2026-12-09"
+  }
+ },
+ "irp_plans": {
+  "plan New Jersey Board of Public Utilities and Governor's office (state plan)": {
+   "evidence": "New Jersey 2024 Energy Master Plan (90 PDF pages) and its Integrated Energy Plan appendix, filed November 24, 2025 in case QO24020126. The plan holds gas generating capacity at today's level in every scenario (Table 5, page 65), meets up to 10 gigawatts of firm capacity need in 2050 with nuclear and eight-hour storage (page 69) and tests a 10 gigawatt clean fuel combustion option only as a sensitivity (page 72). It names no plant, site or megawatt figure for any new gas project. The appendix says oil units retire by 2040 and describes the EPA limit on new gas plants. Nothing in either document adds, moves or cancels a GEM plant.",
+   "read_by_hand": "Read from the extracted text on 2026-12-09. The main plan pages listed above were read start to finish. The remaining pages and the appendix were searched with the names of every GEM New Jersey gas plant and every owner, with no plant hit.",
+   "newer_checked": "The plan is the newest state document. The Board's August 12, 2026 resource adequacy report is a separate document read under its own key. The next plan is not due before 2028.",
+   "names_checked": "No plant named in either document. Gas capacity is held at existing levels, so no GEM plant gains or loses a unit because of this plan.",
+   "pages": "2024 Energy Master Plan (90 PDF pages): Read by hand: 1 to 12, 65, 66, 69, 72. Searched page by page for gas, combustion, turbine, plant names and megawatts: all other pages.; Integrated Energy Plan appendix: Searched for gas, combustion, retire, turbine and every New Jersey plant name; read the sections on gas capacity and the EPA rule.",
+   "status": "read",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-09",
+   "partial_read": "About 40 of the 174 pages in the two state documents were read by hand; the rest were searched for gas, plant and owner names."
+  },
+  "plan New Jersey Board of Public Utilities (resource adequacy investigation)": {
+   "evidence": "Board of Public Utilities report An Investigation of PJM's Capacity Market, August 12, 2026 (84 PDF pages), case QO25060358. It lists no plant, site or megawatt figure for new gas. It recommends that data centers bring their own new capacity, that the state direct long-term procurement, and it cites law P.L.2026 chapter 32. It describes PJM's Reliability Resource Initiative and its Reliability Backstop Procurement with a 6.8 gigawatt shortfall and central results due in December 2026. Plant lists the report leaves out were found in the filed comments instead: the PJM Power Providers Group list of August 19, 2025 (document 1394035) matches every plant to an existing GEM plant, and the AlphaGen comments (document 1391458) name the 309 MW Linden and 53 MW Bergen uprates.",
+   "read_by_hand": "Read from the extracted text on 2026-12-09.",
+   "newer_checked": "The report of August 12, 2026 is the newest. Executive order case EO26080463 (data center fair share) has comments only and names no gas project.",
+   "names_checked": "Power Providers Group list: Bergen 1,245, Burlington 168, Kearny 456, Linden 1,639, Sewaren 538 (Alpha Generation); Cumberland 191 and Sherman Avenue 92 (Calpine); Lakewood 280 and Ocean Peaking 374 (Cogentrix); Woodbridge 725 (CPV); Linden 980 (JERA); West Deptford 738 (LS Power); Red Oak 832; Sayreville combined cycle 349 (Vistra). Each matches an existing GEM plant.",
+   "pages": "Board report (84 PDF pages): Read by hand: 1 to 4, 50 to 54, 58 to 60, 72 to 74, 76, 77, 80 to 84. Searched every other page for gas, turbine, combined cycle, plant names, megawatts and RRI.; Comments in the case: Opened the Power Providers Group list (document 1394035) and the AlphaGen comments (document 1391458) in full; searched 150 filed documents in cases QO25060358, EO26080463, QO26030099 and QO25040202 for new gas project names.",
+   "status": "read",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-09",
+   "partial_read": "About 40 of the 174 pages in the two state documents were read by hand; the rest were searched for gas, plant and owner names."
+  },
+  "plan Vineland Municipal Electric Utility": {
+   "evidence": "No resource plan was found. Searched the utility's own site, the 2026 city council agendas and minutes, the Board of Public Utilities case list and PJM filings. The utility owns Howard Down unit 11 and Clayville unit 1. The 2026 council items about the plants are service contracts with Siemens (resolutions 2026-137 and 2026-140) and a capital appropriation, not a plan.",
+   "read_by_hand": "No plan document exists to read.",
+   "newer_checked": "Checked the utility site, council packets for 2026 and the Board case list; none holds a plan.",
+   "names_checked": "Howard Down and Clayville are existing GEM plants; nothing in the council items changes their status.",
+   "pages": "Council 2026 agendas and minutes: Searched for plan, integrated resource, capacity and each plant name.",
+   "status": "none_exists",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-09"
+  }
+ },
+ "dedup": {
+  "us-nj:new:dataone-vineland-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's nearby Vineland plants are Clayville, Howard Down and Sherman Avenue, all grid power stations in other parts of the city. No GEM plant is at 3963 South Lincoln Avenue and no other add is in Cumberland County for this site."
+  },
+  "us-nj:new:passaic-valley-sewerage-commission-standby-power-plant": {
+   "decision": "not_a_duplicate",
+   "evidence": "GEM's Newark plants are Newark energy center, PSEG Essex, Newark Bay cogeneration and Covanta Essex, none at 600 Wilson Avenue. The commission plant is a different site."
+  },
+  "us-nj:new:forked-river-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant within 6 kilometers, none named Forked River or placed in Lacey Township, and no GEM plant carrying EIA plant 7138, in the gas and oil list or the coal and bioenergy list. NAEA Lakewood and NAEA Ocean Peaking are in Lakewood, about 25 kilometers north."
+  },
+  "us-nj:new:carlls-corner-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant within 6 kilometers, none named Carlls Corner or placed in Upper Deerfield, and no GEM plant carrying EIA plant 2379, in the gas and oil list or the coal and bioenergy list. GEM's Cumberland County plants are Cumberland, Sherman Avenue, Clayville and Howard Down, all in Millville or Vineland."
+  },
+  "us-nj:new:jvs-energy-parlin-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked GEM's Middlesex County plants: Parlin power plant L100000401655 at the same substation, retired in October 2023 under EFS Parlin Holdings, 135 MW; Sayreville power station, Sayreville cogeneration, Red Oak and Middlesex energy center, all 2 to 3 kilometers away and other owners. JVS Energy is a different developer with a different size, so it is a new plant beside Parlin."
+  }
+ }
+}

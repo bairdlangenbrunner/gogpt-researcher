@@ -1,0 +1,122 @@
+{
+ "meta": {
+  "plant_id": "L100000401939",
+  "plant_name": "Exelon West Medway II power station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:01-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402889",
+   "unit_name": "4",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists this unit as operating. Row: Plant 59882, generator 4, status OP, nameplate 131.8 MW, operating 3/2019, Entity Constellation Power, Inc. No planned retirement year is shown for it. "
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.constellationenergy.com/our-company/locations/location-sites/west-medway-generating-station-ii.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.constellationenergy.com/our-company/locations/location-sites/west-medway-generating-station-ii.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Constellation page for West Medway Generating Station II at https://www.constellationenergy.com/our-company/locations/location-sites/west-medway-generating-station-ii.html describes a two-unit, 192-megawatt simple-cycle, dual-fuel electric generation facility in commercial operation since 2019. It does not use the words backup power, and it describes a plant that serves the grid. So the value no is kept, and the page only implies it."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table. No retirement, mothballing or owner change found. The plant-wide tasks about Waters River power station, MMWEC Simple Cycle Gas Turbine power station and Exelon Medway LLC power station (the validation item) concern other plants and are handled with those plants. ISO New England queue: the brief says it shows only batteries for Massachusetts, which are not tracked, so nothing was added for this plant."
+  },
+  {
+   "gem_unit_id": "G100000402890",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists this unit as operating. Row: Plant 59882, generator 5, status OP, nameplate 131.8 MW, operating 5/2019, Entity Constellation Power, Inc. No planned retirement year is shown for it. "
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.constellationenergy.com/our-company/locations/location-sites/west-medway-generating-station-ii.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.constellationenergy.com/our-company/locations/location-sites/west-medway-generating-station-ii.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Constellation page for West Medway Generating Station II at https://www.constellationenergy.com/our-company/locations/location-sites/west-medway-generating-station-ii.html describes a two-unit, 192-megawatt simple-cycle, dual-fuel electric generation facility in commercial operation since 2019. It does not use the words backup power, and it describes a plant that serves the grid. So the value no is kept, and the page only implies it."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table. No retirement, mothballing or owner change found. The plant-wide tasks about Waters River power station, MMWEC Simple Cycle Gas Turbine power station and Exelon Medway LLC power station (the validation item) concern other plants and are handled with those plants. ISO New England queue: the brief says it shows only batteries for Massachusetts, which are not tracked, so nothing was added for this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 59882 rows in the Operating sheet."
+  },
+  {
+   "url": "https://www.constellationenergy.com/our-company/locations/location-sites/west-medway-generating-station-ii.html",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Page loaded and names the plant."
+  }
+ ]
+}

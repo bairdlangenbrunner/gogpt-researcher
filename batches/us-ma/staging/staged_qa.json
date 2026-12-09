@@ -1,0 +1,399 @@
+{
+ "meta": {
+  "lane": "qa",
+  "scope": {
+   "country": "United States",
+   "state": "Massachusetts",
+   "postal": "ma",
+   "kind": "state",
+   "slug": "massachusetts",
+   "quarter": "q4-2026",
+   "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+  },
+  "generated": "2026-12-09T16:42:57-05:00",
+  "mode": "update",
+  "counts": {
+   "records": 16
+  }
+ },
+ "records": [
+  {
+   "gem_unit_id": "G100000414186",
+   "concern_type": "Status",
+   "question": "Should the shelved 120 MW unit CC_set at Stony Brook become cancelled?",
+   "finding": "The federal monthly generator file for October 2026 lists generator CT4, 120.0 MW, petroleum, on its Canceled or Postponed sheet. No MMWEC document found names this unit or gives a date of last activity, so the four year rule cannot be applied.",
+   "recommendation": "Keep the status shelved and add a Notes line that the federal file lists CT4 as canceled or postponed; set cancelled - inferred 4 y when a dated MMWEC report on the unit is found.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "gem_plant_id": "L100000407387",
+   "plant_name": "Stony Brook power station",
+   "country": "United States",
+   "unit_name": "CC_set",
+   "fields": {},
+   "researcher_notes": "Federal file https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Canceled or Postponed, plant 6081, generator CT4. Searched the MMWEC 2015 history at https://www.mmwec.org/wp-content/uploads/mmwec-5-2015-FINAL.pdf, the Winter 2012 newsletter at https://archives.lib.state.ma.us/server/api/core/bitstreams/27f611d0-c2a0-4b7c-adf7-df9c103e1ac1/content (it covers Unit 3 only), MMWEC's 2025 and 2026 newsletters and news; none names CT4. The Pittsfield agenda lead of December 8, 2026 does not mention Stony Brook, Ludlow or MMWEC. The ISO New England public queue file of December 9, 2026 was read in full by the statewide search. Its only Massachusetts gas or oil request is C2026-L-045, a gas turbine at the Canal Substation, so no request touches this plant.",
+   "record_id": "L100000407387:G100000414186:qa-status-1",
+   "checks": [
+    24
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401631",
+   "concern_type": "other",
+   "question": "Should the four Taunton diesel engines be tracked?",
+   "finding": "A December 2021 MassDEP fact sheet at https://www.mass.gov/doc/taunton-taunton-municipal-light-plant-english-december-2021/download describes four diesel engine generators of 2.495 MW each, installed in 2016, at 500 West Water Street. That is about 10 MW in total.",
+   "recommendation": "Leave them out. The total is under the 50 MW threshold.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "gem_plant_id": "L100000401542",
+   "plant_name": "Cleary Flood power station",
+   "country": "United States",
+   "unit_name": "CC1",
+   "fields": {},
+   "researcher_notes": "I could not confirm they sit on the Cleary Flood site. The permit for the plant lists only boilers 8 and 9 and turbine 9A.",
+   "record_id": "L100000401542:G100000401631:qa-other-1"
+  },
+  {
+   "gem_unit_id": "G100000402677",
+   "concern_type": "Capacity (MW)",
+   "question": "Keep 200 MW for Dighton, or use the permit's 180 MW?",
+   "finding": "The EIA-860M table lists nameplate 200.0 MW. The state air permit says the combustion turbine has a nominal capacity of 180 MW.",
+   "recommendation": "Leave the capacity at 200 MW, which is the nameplate figure the EIA table gives.",
+   "refs": {
+    "links": [
+     "https://www.mass.gov/doc/dighton-dighton-power-llc/download",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "proposed_value": {
+    "Capacity (MW)": "200"
+   },
+   "gem_plant_id": "L100000401846",
+   "plant_name": "Dighton power plant",
+   "country": "United States",
+   "unit_name": "UNT1",
+   "fields": {},
+   "researcher_notes": "The EIA-860M table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55026, generator UNT1, nameplate 200.0 MW. The permit is at https://www.mass.gov/doc/dighton-dighton-power-llc/download, section A, which says 'a nominal capacity of 180 MW'. The permit figure is the turbine rating, the EIA figure includes the steam part of the combined cycle.",
+   "record_id": "L100000401846:G100000402677:qa-capacity-mw-1"
+  },
+  {
+   "gem_unit_id": "G100001053970",
+   "gem_plant_id": "L100001047425",
+   "plant_name": "Exelon Medway LLC  power  station",
+   "unit_name": "GT 1",
+   "country": "United States",
+   "record_id": "L100001047425:plant:qa-location",
+   "concern_type": "location",
+   "recommendation": "Fill City with Medway on all three units and leave the point and its accuracy as they are.",
+   "fields": {},
+   "refs": {
+    "Location Data Source": [
+     "https://www.mass.gov/doc/medway-exelon-west-medway-llc/download",
+     "https://www.google.com/maps/search/?api=1&query=42.14003,-71.44644"
+    ]
+   },
+   "proposed_value": {
+    "Latitude": "42.14003",
+    "Longitude": "-71.44644",
+    "Location accuracy": "exact",
+    "City": "Medway"
+   },
+   "current": {
+    "Latitude": "42.1400300",
+    "Longitude": "-71.4464400",
+    "Location accuracy": "exact",
+    "City": ""
+   },
+   "researcher_notes": "The research places the plant at 42.14003, -71.44644, about 0 m from GEM's point. City. - The older operating permit for Exelon West Medway LLC (https://www.mass.gov/doc/medway-exelon-west-medway-llc/download), page 1, gives the address as West Medway, MA 02053. Its text on equipment places Exelon West Medway, LLC at 9 Summer Street. - West Medway is a village inside the town of Medway, so the nearest city or town is Medway. Operating status re-checked. The state permit pairs its Rolls-Royce turbines in its equipment table, so no model is assigned to this single unit.",
+   "applies_to_all_units": true,
+   "sibling_unit_ids": [
+    "G100001053973",
+    "G100001053974"
+   ],
+   "checks": [
+    26
+   ],
+   "question": "Should the blank City box at Exelon Medway be filled with Medway?",
+   "finding": "The state operating permit for Exelon West Medway LLC gives the address as 9 Summer Street, West Medway, MA 02053, on page 1. West Medway is a village inside the town of Medway. The point GEM holds is the same as the one found, so only the City box is blank."
+  },
+  {
+   "gem_unit_id": "G100001053970",
+   "concern_type": "identity",
+   "question": "Which EIA generator ids belong to GEM units GT 1, GT 2 and GT 3 at Medway?",
+   "finding": "The EIA-860M October 2026 table lists GT1 (1970), GT2 (1971) and GT3 (1970), all 45.0 MW, distillate fuel oil, at plant 1592. GEM has GT 1 (1970), GT 2 (1970) and GT 3 (1971) with EIA unit ids G1, G2 and G3.",
+   "recommendation": "Keep GT 1, GT 2 and GT 3 matched to federal generators GT1, GT2 and GT3, and swap the start years so GT 2 reads 1971 and GT 3 reads 1970.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "gem_plant_id": "L100001047425",
+   "plant_name": "Exelon Medway LLC  power  station",
+   "country": "United States",
+   "unit_name": "GT 1",
+   "fields": {},
+   "researcher_notes": "Federal monthly generator file https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 1592: GT1 July 1970, GT2 March 1971, GT3 July 1970, all 45.0 MW, distillate fuel oil. GEM's Other IDs carry G1, G2 and G3, which the federal file no longer uses. The three units are the same size and fuel, so only the start years separate them.",
+   "record_id": "L100001047425:G100001053970:qa-identity-1"
+  },
+  {
+   "gem_unit_id": "G100001053970",
+   "concern_type": "attribution",
+   "question": "Is the owner of Exelon Medway the permit holder Constellation West Medway, LLC, with Constellation Power, Inc as operator?",
+   "finding": "The state air permit is issued to Constellation West Medway, LLC and West Medway II, LLC, formerly Exelon West Medway LLC. The federal plant file names Constellation Power, Inc as the operating utility, and the federal owner schedule has no separate owner row for this plant.",
+   "recommendation": "Accept Constellation West Medway, LLC [100%] as owner, created as a new entity with Constellation Power as its parent, and Constellation Power Inc as operator, as proposed.",
+   "refs": {
+    "links": [
+     "https://www.mass.gov/doc/medway-constellation-west-medway-llc-and-west-medway-ii-llc/download",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "gem_plant_id": "L100001047425",
+   "plant_name": "Exelon Medway LLC  power  station",
+   "country": "United States",
+   "unit_name": "GT 1",
+   "fields": {},
+   "researcher_notes": "Permit https://www.mass.gov/doc/medway-constellation-west-medway-llc-and-west-medway-ii-llc/download, page 1 and section A. Federal plant file https://www.eia.gov/electricity/data/eia860/xls/eia8602024.zip, plant schedule (file 2, Plant, 2024), plant 1592, column Utility Name. The entity lookup found no record named Constellation West Medway; Constellation Power exists.",
+   "record_id": "L100001047425:G100001053970:qa-attribution-2"
+  },
+  {
+   "gem_unit_id": "G100000401628",
+   "concern_type": "existence",
+   "question": "Is the 21.3 MW jet turbine JET1 at Kendall Square a unit GEM should add?",
+   "finding": "The EIA table for October 2026, sheet Operating, plant 1595, generator JET1, lists a 21.3 MW operating petroleum liquids unit from September 1970. GEM has only CC1 at this plant.",
+   "recommendation": "Leave it out, because 21.3 MW is under the 50 MW threshold.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "proposed_value": {},
+   "gem_plant_id": "L100000402463",
+   "plant_name": "Kendall Square power station",
+   "country": "United States",
+   "unit_name": "CC1",
+   "fields": {},
+   "researcher_notes": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "record_id": "L100000402463:G100000401628:qa-existence-1"
+  },
+  {
+   "gem_unit_id": "G100000401606",
+   "concern_type": "CHP",
+   "question": "Should Masspower's CHP value stay yes when EIA calls it non-CHP?",
+   "finding": "GEM shows CHP yes for unit G321. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 10726, lists the sector as 'IPP Non-CHP'.",
+   "recommendation": "Keep CHP as yes and add a Notes line that the 2026 federal file lists the plant as a non cogeneration independent producer; change CHP to no only when a document says the plant no longer sells steam.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "proposed_value": {},
+   "gem_plant_id": "L100000402477",
+   "plant_name": "Masspower power station",
+   "country": "United States",
+   "unit_name": "G321",
+   "fields": {},
+   "researcher_notes": "I found no document that states steam sales either way. The EIA sector label is the only evidence for no, and 'no' needs a dataset that says so explicitly.",
+   "record_id": "L100000402477:G100000401606:qa-chp-1"
+  },
+  {
+   "gem_unit_id": "G100000401769",
+   "concern_type": "Owner(s)",
+   "question": "Who owns Milford Power today, Lotus alone or Lotus with JERA?",
+   "finding": "GEM shows Lotus Infrastructure Partners LP at 100 percent. The federal EIA-860 owner schedule for 2024 lists generator GT-1 as owned 100 percent by Jera Energy America, LLC and generator ST-1 as owned 100 percent by Starwood Energy Group Global. A federal greenhouse gas facility record seen in a web search lists JERA and Lotus at 50 percent each.",
+   "recommendation": "Keep Lotus Infrastructure Partners LP [100%] for now and add a Notes line that the 2024 federal owner schedule names JERA Energy America and Starwood Energy Group; change the owner only when a dated sale or joint venture announcement confirms the split.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860/xls/eia8602024.zip",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "proposed_value": {},
+   "gem_plant_id": "L100000401579",
+   "plant_name": "Milford power station",
+   "country": "United States",
+   "unit_name": "ST-1",
+   "fields": {},
+   "researcher_notes": "EIA-860 2024 file https://www.eia.gov/electricity/data/eia860/xls/eia8602024.zip, owner schedule (file 4, Owner, 2024), plant 54805 Milford Power LP, rows GT-1 and ST-1, column Owner Name. The two rows name different owners for the two halves of one combined cycle block, which looks like a reporting error, so the shares cannot be set from it. Searched news for a Milford Power sale after 2020 and found no closing announcement.",
+   "record_id": "L100000401579:G100000401769:qa-owner-s-1",
+   "checks": [
+    43,
+    50
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401793",
+   "concern_type": "Owner(s)",
+   "question": "Is Millennium Power Company LLC still the right owner, or is it Talen?",
+   "finding": "Wikipedia names Talen Energy as owner. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55079, names Millennium Power Company, LLC as the entity, which matches GEM.",
+   "recommendation": "Leave the owner as it is. Wikipedia is only a lead, so change it only on a dated, closed sale from two publishers.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "proposed_value": {},
+   "gem_plant_id": "L100000402092",
+   "plant_name": "Millennium power station",
+   "country": "United States",
+   "unit_name": "CC01",
+   "fields": {},
+   "researcher_notes": "I found no document dated after 2020 that shows a sale. The pre-sweep local agendas listed for this plant in the brief are Pittsfield City Council agendas that do not mention Millennium, so I did not use them.",
+   "record_id": "L100000402092:G100000401793:qa-owner-s-1",
+   "checks": [
+    43,
+    50
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402355",
+   "concern_type": "identity",
+   "question": "Is Sierra Club's Thomas A. Watson unit 3 a project GEM should hold?",
+   "finding": "The Sierra Club list has a terminated 64 MW unit 3 at Thomas A. Watson Generating Station. The EIA table for October 2026 lists only WAT1 and WAT2 at plant 1660, at 58.0 MW each, and the Braintree air permit describes two Watson turbines.",
+   "recommendation": "Leave GEM as is. Only add a cancelled unit if a document dated 2020 or later names a third Watson turbine.",
+   "refs": {},
+   "gem_plant_id": "L100000401629",
+   "plant_name": "Potter Station 2 power station",
+   "country": "United States",
+   "unit_name": "WAT1",
+   "fields": {},
+   "researcher_notes": "I found no filing or news that names a third Watson unit. The Sierra Club list is a lead only and is not cited. Permit read: https://www.mass.gov/doc/braintree-braintree-electric-light-department/download, section describing Watson Station.",
+   "record_id": "L100000401629:G100000402355:qa-identity-1"
+  },
+  {
+   "gem_unit_id": "G100000402102",
+   "concern_type": "conversion-link",
+   "question": "Which old Salem Harbor unit should combined cycle block 1 point to as the unit it replaced?",
+   "finding": "The Salem Harbor air permit says coal boiler units 1 and 2 were taken out of service by 2011 and that coal unit 3 and oil unit 4 were to stop when the new gas plant started. The new plant replaced the old station as a whole, and no document ties one new block to one old unit. GEM holds coal units 1, 2 and 3 but no record for oil unit 4.",
+   "recommendation": "Set the replacement link on this block to coal Unit 3, GEM unit G100000108744, the last coal unit to run before the new plant opened. Do not leave the link pointing at unit ID 0.",
+   "refs": {
+    "links": [
+     "https://www.mass.gov/doc/salem-footprint-power-salem-harbor-development-lp/download"
+    ]
+   },
+   "gem_plant_id": "L100000103971",
+   "plant_name": "Salem Harbor Station",
+   "country": "United States",
+   "unit_name": "1",
+   "fields": {},
+   "researcher_notes": "Searched the air permit at https://www.mass.gov/doc/salem-footprint-power-salem-harbor-development-lp/download, project background section, and the federal monthly generator file for October 2026, plant 1626 retired rows and plant 60903. No document found names which old unit each new block replaced. The three GEM coal records are G100000108742 (Unit 1), G100000108743 (Unit 2) and G100000108744 (Unit 3).",
+   "record_id": "L100000103971:G100000402102:qa-conversion-link-1"
+  },
+  {
+   "gem_unit_id": "G100000402103",
+   "concern_type": "conversion-link",
+   "question": "Which old Salem Harbor unit should combined cycle block 2 point to as the unit it replaced?",
+   "finding": "The Salem Harbor air permit says coal boiler units 1 and 2 were taken out of service by 2011 and that coal unit 3 and oil unit 4 were to stop when the new gas plant started. The new plant replaced the old station as a whole, and no document ties one new block to one old unit. GEM holds coal units 1, 2 and 3 but no record for oil unit 4.",
+   "recommendation": "Set the replacement link on this block to coal Unit 3, GEM unit G100000108744, the last coal unit to run before the new plant opened. Do not leave the link pointing at unit ID 0.",
+   "refs": {
+    "links": [
+     "https://www.mass.gov/doc/salem-footprint-power-salem-harbor-development-lp/download"
+    ]
+   },
+   "gem_plant_id": "L100000103971",
+   "plant_name": "Salem Harbor Station",
+   "country": "United States",
+   "unit_name": "2",
+   "fields": {},
+   "researcher_notes": "Searched the air permit at https://www.mass.gov/doc/salem-footprint-power-salem-harbor-development-lp/download, project background section, and the federal monthly generator file for October 2026, plant 1626 retired rows and plant 60903. No document found names which old unit each new block replaced. The three GEM coal records are G100000108742 (Unit 1), G100000108743 (Unit 2) and G100000108744 (Unit 3).",
+   "record_id": "L100000103971:G100000402103:qa-conversion-link-2"
+  },
+  {
+   "gem_unit_id": "G100001053980",
+   "concern_type": "identity",
+   "question": "Should the Waters River unit now named 1 be renamed 2 to match the federal generator number?",
+   "finding": "The federal file calls the 43.6 MW turbine generator 2 and the retired 21.3 MW turbine generator 1. GEM names the 43.6 MW unit 1 and carries EIA: 2 as its unit ID. The retired turbine is proposed as a new unit named EU1, the permit's label, so the two names do not clash.",
+   "recommendation": "Rename unit 1 to 2, then rename the new unit EU1 to 1, so both follow the federal generator numbers.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "gem_plant_id": "L100001047433",
+   "plant_name": "Waters River power station",
+   "country": "United States",
+   "unit_name": "1",
+   "fields": {},
+   "researcher_notes": "Federal file https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheets Operating and Retired, plant 1678. Permit https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download, equipment table, EU1 and EU2.",
+   "record_id": "L100001047433:G100001053980:qa-identity-1"
+  },
+  {
+   "gem_plant_id": "L100000401745",
+   "plant_name": "Tanner Street Generation power station",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner of the retired Tanner Street Generation plant be changed to Tanner Street Investco, LLC?",
+   "finding": "A court complaint of April 2026 says a quit claim deed dated December 2, 2025 moved the parcel at 2 Tanner Street, Lowell to Tanner Street Investco, LLC, whose sole member is the chief executive of the Markley Group. The Lowell Planning Board minutes of April 6, 2026 record Tanner Street Investco asking to split the lot into two lots and a road, with no use named. The plant closed in 2024 and no document says it will run again.",
+   "recommendation": "Keep the owner and the retired status, and add a Notes line that the site was sold in December 2025 to Tanner Street Investco, LLC, a company of the Markley Group's chief executive.",
+   "researcher_notes": "The complaint is paragraph 30 of the court filing at the clf.org address, the sentence beginning On information and belief, in December 2025, Markley acquired. It calls the plant an 85 MW peaker run by a gas turbine with diesel as a second fuel. The Lowell Planning Board minutes are at https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_04062026-3865, item Preliminary Subdivision, 2 Tanner Street; the applicant's engineer said he could not speak to the proposed use. GEM keeps the last owner of a retired plant, and the deed itself is known only from the complaint. The Markley data center fleet is proposed as its own new plant at 1 Markley Way, a separate parcel.",
+   "refs": {
+    "links": [
+     "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+     "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_04062026-3865"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.clf.org/wp-content/uploads/2026/04/2026-04-26-HFL-Complaint_Stamped.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Paragraph 30: retired power generation plant at 2 Tanner Street, quit claim deed dated December 2, 2025 to Tanner Street Investco, LLC; planning board April 6, 2026."
+    },
+    {
+     "url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_04062026-3865",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Lowell Planning Board minutes, April 6, 2026: Tanner Street Investco, LLC applied for a preliminary subdivision of 2 Tanner Street; a resident says Markley bought the property through a different company."
+    }
+   ],
+   "gem_unit_id": "G100000401757",
+   "country": "United States",
+   "unit_name": "CC1",
+   "fields": {},
+   "record_id": "us-ma:G100000401757:qa-owner-change-1",
+   "concern_type_raw": "owner_change"
+  },
+  {
+   "gem_plant_id": "L100000402142",
+   "plant_name": "Canal power station",
+   "concern_type": "Capacity (MW)",
+   "question": "Is ISO New England request C2026-L-045 an uprate of Canal unit 3 from 330 MW to 350 MW?",
+   "finding": "The public interconnection queue file lists C2026-L-045 as a gas turbine in Barnstable County at the Eversource 345 kV Canal Substation, 350 MW summer and 370 MW winter, an increase of 17 MW with no change in capacity rights, in service October 1, 2028, in the customer engagement window since November 12, 2026. The federal monthly generator file also lists a cancelled or postponed 330 MW unit UN2R at Canal.",
+   "recommendation": "Do not add a unit and keep Canal 3 at 330 MW; add a Notes line on Canal 3 that queue request C2026-L-045 of November 2026 asks for 350 MW summer and 370 MW winter at the Canal Substation, in service October 2028.",
+   "researcher_notes": "Queue file sheet Public Queue, row with queue position C2026-L-045, columns Generating Facility Type GT, Fuel Type NG, Requested Net Summer 350, Net Change Summer 17, In Service Date 2028-10-01. The federal file, sheet Canceled or Postponed, shows Canal generator UN2R, natural gas combustion turbine, 330 MW. Searched news and found no 2026 project at Canal beyond this entry. The request adds 17 MW of summer output with no change in capacity rights, which fits an uprate of the 2019 peaking turbine, Canal 3, rather than a new unit. No study, filing or press release gives the uprated nameplate, so the capacity is not changed. The federal file's cancelled or postponed unit UN2R is an older second peaker plan, not this request.",
+   "refs": {
+    "links": [
+     "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Public Queue, queue position C2026-L-045, Interconnection Location Eversource 345 kV Canal Substation."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Canceled or Postponed, plant 1599 Canal, generator UN2R, 330 MW."
+    }
+   ],
+   "gem_unit_id": "G100000403260",
+   "country": "United States",
+   "unit_name": "3",
+   "fields": {},
+   "record_id": "us-ma:G100000403260:qa-capacity-2",
+   "concern_type_raw": "capacity"
+  }
+ ]
+}

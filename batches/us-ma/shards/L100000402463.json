@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "plant_id": "L100000402463",
+  "plant_name": "Kendall Square power station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:10-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401628",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 (released November 24, 2026) at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists this unit as operating. Row: Plant 1595, generators 3 (27.2 MW) and GEN4 (186.2 MW), status OP, Kendall Green Energy, LLC. No planned retirement year is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No retirement or owner change found. Web results mention a 42 MW electric boiler and heat pump plans, which do not retire this unit. Backup Power: I searched the web for a document that states whether this unit is backup power and found none that does, so the value no is left as it stands. The plant-wide tasks about Waters River, MMWEC Simple Cycle Gas Turbine and Exelon Medway LLC power stations concern other plants. The ISO New England queue shows only batteries, which are not tracked."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401628",
+   "concern_type": "existence",
+   "question": "Is the 21.3 MW jet turbine JET1 at Kendall Square a unit GEM should add?",
+   "finding": "The EIA table for October 2026, sheet Operating, plant 1595, generator JET1, lists a 21.3 MW operating petroleum liquids unit from September 1970. GEM has only CC1 at this plant.",
+   "recommendation": "Leave it out, because 21.3 MW is under the 50 MW threshold.",
+   "note": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 1595 rows."
+  }
+ ]
+}

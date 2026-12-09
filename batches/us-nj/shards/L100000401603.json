@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "plant_id": "L100000401603",
+  "plant_name": "Red Oak power station",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:53:56-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401858",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 55239, generators 0001 to 0004, unit code CC1, status OP, nameplate 180.2 MW three times and 280.5 MW, operating 2002.\n- No planned retirement year is shown, and the plant is not on the Retired sheet for this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table. The owner sale announced in July 2025 is covered in the question on owners. I did not find a document stating backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401858",
+   "concern_type": "Owner(s)",
+   "question": "Did the sale of Red Oak to Strategic Value Partners funds close?",
+   "finding": "Strategic Value Partners and Morgan Stanley Infrastructure Partners announced the sale in July 2025, with closing expected in late 2025. The EIA-860 file for 2025 still lists Red Oak Power, LLC as owner, and no closing release or FERC order was found.",
+   "recommendation": "Keep the owner as Red Oak Power LLC and add the agreed sale to Notes. Change the owner once a closing release or a FERC approval is found.",
+   "note": "Searched for a closing: the Strategic Value Partners release of July 8, 2025, https://www.prnewswire.com/news-releases/strategic-value-partners-announces-acquisition-of-red-oak-power-302500233.html, first paragraph, says its funds agreed to acquire the 831 MW plant. The Morgan Stanley release, https://www.morganstanley.com/press-releases/msip-agrees-to-sell-red-oak-power-facility, says the same. FERC eLibrary and the Federal Register were searched for a section 203 order on Red Oak Power and none was found. The EIA-860 annual file for 2025, https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip, owner file, plant 55239, lists Red Oak Power, LLC at 100 percent. Only a deal tracker calls the sale complete, and it is not a primary source. This answers the open database comment on the Red Oak owner.",
+   "refs": [
+    "https://www.prnewswire.com/news-releases/strategic-value-partners-announces-acquisition-of-red-oak-power-302500233.html",
+    "https://www.morganstanley.com/press-releases/msip-agrees-to-sell-red-oak-power-facility",
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401858",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there any document that states whether Red Oak power station has backup power?",
+   "finding": "The database shows Backup Power as no, but its data source box is empty. I searched the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and found no backup power field. I found no other document that states it.",
+   "recommendation": "Leave Backup Power as no. No document was found that states it, so the source box stays empty unless a person finds one.",
+   "note": "Where I looked:\n- The EIA-860M table for October 2026, rows for this plant. It lists status, nameplate and technology only.\n- A web search for the plant's owner pages. Nothing on backup power turned up.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 55239 rows."
+  },
+  {
+   "url": "https://www.morganstanley.com/press-releases/msip-agrees-to-sell-red-oak-power-facility",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Press release of the agreed sale; closing not found."
+  }
+ ]
+}

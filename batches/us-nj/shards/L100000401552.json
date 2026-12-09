@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100000401552",
+  "plant_name": "Eagle Point power generation",
+  "state": "New Jersey",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:07-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401717",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "This unit is still listed as operating and no retirement is planned.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 50561, generators GTG1 90.0 MW, GTG2 90.0 MW, STG1 45.0 MW and STG2 26.8 MW, all status Operating, no planned retirement year. The four add up to 251.8 MW, which matches the 252.0 MW GEM shows.\n- The file has no planned retirement or mothballing entry for this unit. I found no news of a retirement or sale since the last update."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The database shows Backup Power as no and has no source for it.\n\nBackup Power:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The plant's sector is listed as an independent power producer or electric utility selling to the grid, not an emergency or backup unit.\n- No document says the word backup. The table only implies that the unit supplies the grid, so the value no is supported by implication only."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating status re-checked against the October 2026 EIA-860M table. Nothing else was researched, as the brief asks."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Newest monthly EIA table on disk, read with python. Rows quoted in the findings."
+  },
+  {
+   "url": "https://rocklandcapital.com/natural-gas-combined-cycle/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing owner source. The page loads and names Eagle Point. Owner left unchanged."
+  },
+  {
+   "url": "https://www.nj.gov/bpu/pdf/boardorders/2025/20251121/2H ORDER PSE&G Eagle Point CSG Contract.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Board of Public Utilities order of November 2025 on the Eagle Point transportation contract. The verifier got HTTP 000 and no Wayback copy. Not cited."
+  },
+  {
+   "url": "scopes/us-nj/plan.md known leads",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The Vineland DataOne engine fleet is staged in this batch as its own new plant, DataOne Vineland Data Center power station. The Red Oak and NAEA Ocean Peaking owner comments are answered on those two plants' own records. The live PJM request at this substation, AH1-701, is 20 MW of gas and oil at the Valero Paulsboro refinery and is under the 50 MW bar."
+  }
+ ]
+}

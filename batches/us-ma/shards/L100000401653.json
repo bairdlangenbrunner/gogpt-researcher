@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "plant_id": "L100000401653",
+  "plant_name": "Pittsfield Generating power station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401697",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet the row reads: Plant 50002 Pittsfield Generating LP, generators GEN1 to GEN3 at 40.7 MW and GEN4 at 53.4 MW (total 175.5), status OP, combined cycle, operating July 1990, sector IPP CHP, no planned retirement. The plant is still listed as operating with no retirement planned.\n- The MassDEP operating permit for Pittsfield Generating Co. LP at https://www.mass.gov/doc/pittsfield-pittsfield-generating-co-lp/download describes combustion turbines EU1, EU2 and EU3 with steam injection and a heat input rating of 430.25 million British thermal units per hour.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1990,
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA lists the operating month as July 1990"
+      }
+     ]
+    },
+    "Capacity (MW)": {
+     "value": "176.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. The rows read: Plant 50002 Pittsfield Generating LP, generators GEN1 to GEN3 at 40.7 MW and GEN4 at 53.4 MW (total 175.5), status OP, combined cycle, operating July 1990, sector IPP CHP, no planned retirement. The summed nameplate rounds to 176.0 MW, the value GEM already holds."
+    },
+    "Start year": {
+     "value": "1990",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, columns Operating Month and Operating Year. They read July 1990 for this plant, which matches GEM."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, column Sector for plant 50002. It reads a grid-selling sector, not a backup role. The table has no backup power column, so this only implies the value."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still listed as operating in the newest EIA table and no retirement, mothballing or sale was found. Owner conflict is raised as a question."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Hull Street Energy LLC [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860/xls/eia8602024.zip",
+    "https://www.manatt.com/insights/news/2017/hull-street-energy-acquires-maxim-power-assets"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602024.zip",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Read the owner schedule (file 4, Owner, 2024) inside the zip: plant 50002 Pittsfield Generating LP, generators GEN1 to GEN4, owner Hull Street Energy, LLC, Bethesda, percent owned 1, that is 100 percent. The verifier cannot read a zip; the rows were read with Python."
+    },
+    {
+     "url": "https://www.manatt.com/insights/news/2017/hull-street-energy-acquires-maxim-power-assets",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "A 2017 Manatt law firm news item saying Hull Street Energy acquired Maxim Power's assets. It does not name Pittsfield."
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The federal EIA-860 file for 2024 (https://www.eia.gov/electricity/data/eia860/xls/eia8602024.zip), owner schedule (file 4, Owner, 2024), lists plant 50002 Pittsfield Generating LP, generators GEN1, GEN2, GEN3 and GEN4, each owned 100 percent by Hull Street Energy, LLC of Bethesda. GEM shows Hull Street Energy at 75 percent and Maxim Power (USA) at 25 percent. A 2017 Manatt law firm news item says Hull Street Energy bought Maxim Power's United States assets, which explains why the 25 percent share is gone. Hull Street Energy is an existing entity in the GEM entity system."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read the rows with python."
+  },
+  {
+   "url": "https://www.mass.gov/doc/pittsfield-pittsfield-generating-co-lp/download",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Air permit loaded through the fetch ladder."
+  }
+ ]
+}

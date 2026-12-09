@@ -1,0 +1,230 @@
+{
+ "meta": {
+  "plant_id": "L100001047433",
+  "plant_name": "Waters River power station",
+  "state": "Massachusetts",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:55:18-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001053980",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- EIA October 2026 table, Operating sheet, plant 1678, generator 2, 43.6 MW, status '(OP) Operating', operating year 1990.\n- No retirement notice was found for this generator."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- The permit at https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download says on page 3 that the plant operates two simple cycle turbines 'to generate electrical power during periods of peak demand'. That is peaking power for the grid, not backup for a site.\n- EIA lists the sector as Electric Utility. No document says 'backup' outright, so the value no is implied."
+    }
+   },
+   "not_found": [
+    "Planned retire"
+   ],
+   "notes": "Operating per EIA October 2026. Capacity 43.6 MW and the 1990 start year match the table."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "City of Peabody [100%]",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Owner:\n- EIA October 2026 table, Operating sheet, plant 1678, the entity name column reads 'City of Peabody - (MA)'.\n- The MassDEP operating permit at https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download is issued to 'Peabody Municipal Light Plant', for 'Waters River Station'. That is the city's own municipal light department.\n- Neither document says 'owner' in words, so I record the city. The entity City of Peabody already exists in the entity system."
+  },
+  "City": {
+   "value": "Peabody",
+   "refs": [
+    "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "City:\n- The permit at https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download gives the facility location on page 1 as 'Waters River Station, 58 Rear Pulaski Street, Peabody, MA 01960'."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001053980",
+   "concern_type": "identity",
+   "question": "Should the Waters River unit now named 1 be renamed 2 to match the federal generator number?",
+   "finding": "The federal file calls the 43.6 MW turbine generator 2 and the retired 21.3 MW turbine generator 1. GEM names the 43.6 MW unit 1 and carries EIA: 2 as its unit ID. The retired turbine is proposed as a new unit named EU1, the permit's label, so the two names do not clash.",
+   "recommendation": "Rename unit 1 to 2, then rename the new unit EU1 to 1, so both follow the federal generator numbers.",
+   "note": "Federal file https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheets Operating and Retired, plant 1678. Permit https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download, equipment table, EU1 and EU2.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [
+  {
+   "gem_plant_id": "L100001047433",
+   "plant_name": "Waters River power station",
+   "unit_name": "EU1",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "retired",
+    "Capacity (MW)": "21.3",
+    "Turbine/Engine Technology": "gas turbine",
+    "Start year": "1971",
+    "Retired year": "2026",
+    "Owner(s)": "City of Peabody [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Retired Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sheet Retired, plant 1678 Waters River, generator 1, 21.3 MW, Natural Gas Fired Combustion Turbine, operating December 1971, retired June 2026, City of Peabody."
+    },
+    {
+     "url": "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Equipment table: EU1, a Pratt and Whitney FT4 combustion turbine of 21.25 MW."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1971",
+     "period": "December",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    },
+    {
+     "status": "retired",
+     "year": "2026",
+     "period": "June",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "GEM holds only the 43.6 MW turbine at Waters River. The federal monthly generator file for October 2026, sheet Retired, plant 1678, generator 1, lists a 21.3 MW natural gas combustion turbine that ran from December 1971 to June 2026, owned by the City of Peabody. The MassDEP permit at https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download calls it EU1, a 21.25 MW Pratt and Whitney FT4 turbine, in its equipment table. It retired in 2026, inside the tracking window, so it is added as a retired unit named EU1.",
+   "action": "Add unit EU1 to Waters River power station as a retired 21.3 MW gas turbine, 1971 to 2026."
+  }
+ ],
+ "entities": [
+  {
+   "entity_name": "City of Peabody",
+   "role": "owner",
+   "lookup_result": "Bare lookup then --pg lookup: entity exists in the entity system. Peabody Municipal Light Plant was not found."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Owner(s)",
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Plant 1678 rows."
+  },
+  {
+   "url": "https://www.mass.gov/doc/peabody-peabody-municipal-light-plant/download",
+   "used_for": [
+    "City",
+    "Owner(s)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Air operating permit for Waters River Station, 58 Rear Pulaski Street, Peabody."
+  }
+ ]
+}
