@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "plant_id": "L100000409280",
+  "plant_name": "Bob Glanzer Generating Station",
+  "state": "South Dakota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T21:38:08-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414300",
+   "unit_name": "IC",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the last check on an operating unit, and the unit is still operating.\n\nStatus and backup use:\n- Open the EIA monthly generator inventory for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 65295, generators HG1 to HG6, each status OP operating, 11.5 MW nameplate, natural gas internal combustion engine, operating April 2022, no planned retirement year.\n- The status code is OP, which means operating. The sheet does not list the unit on its Planned, Retired or Canceled or Postponed sheets, and it shows no planned retirement year.\n- Standby or backup units carry the code SB in this table. This unit does not, so Backup Power stays no. I read the file myself and found the plant name and the row there; the file is a spreadsheet, so the page check only proved it loads.\n\nWhat was not found:\n- I found no news of a retirement, a mothballing or a sale. I did not search beyond the EIA table for those, as the task asked only for a last check."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no planned retirement. Backup Power no is supported by the operating status code OP."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Huron",
+   "refs": [
+    "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004600500002",
+    "https://northwesternenergy.com/about-us/news-articles-events/2022/06/03/northwestern-energy-s-new-58-megawatt-bob-glanzer-generating-station-providing-reliable-affordable-energy-to-our-south-dakota-customers"
+   ],
+   "verifications": [
+    {
+     "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004600500002",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://northwesternenergy.com/about-us/news-articles-events/2022/06/03/northwestern-energy-s-new-58-megawatt-bob-glanzer-generating-station-providing-reliable-affordable-energy-to-our-south-dakota-customers",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "The plant is at Huron, so the city is Huron.\n\nCity:\n- Open the South Dakota air permit at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004600500002. On the first pages the address block reads 'Huron, South Dakota 57350' for NorthWestern Energy at 40209 East Hwy 14.\n- A NorthWestern Energy news release from June 2022 at https://northwesternenergy.com/about-us/news-articles-events/2022/06/03/northwestern-energy-s-new-58-megawatt-bob-glanzer-generating-station-providing-reliable-affordable-energy-to-our-south-dakota-customers also places the Bob Glanzer Generating Station in Huron.\n\nMajor area:\n- Major area is left blank because no source gives a district that is not a county. The nearest city is Huron."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000414300",
+   "concern_type": "other",
+   "question": "Were the state-wide lead and registry tasks answered elsewhere?",
+   "finding": "The task list repeated state-wide tasks: the known leads, the unmatched registry sites, the Western Area Power queue, Missouri River Energy Services and the Deer Creek permit. I did not research these in this plant's pass.",
+   "recommendation": "Answer these in the scope-wide pass and not on this plant.",
+   "note": "Only this plant's own checks were done: operating status and the Backup Power source.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 65295, generators HG1 to HG6, each status OP operating, 11.5 MW nameplate, natural gas internal combustion engine, operating April 2022, no planned retirement year"
+  },
+  {
+   "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004600500002",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Permit address block names Huron."
+  },
+  {
+   "url": "https://northwesternenergy.com/about-us/news-articles-events/2022/06/03/northwestern-energy-s-new-58-megawatt-bob-glanzer-generating-station-providing-reliable-affordable-energy-to-our-south-dakota-customers",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "News release names Huron."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/turbines/cat-gas-fired-gensets-pegged-for-revamped-fast-start-sd-plant/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Loaded; not used for any value in this task."
+  }
+ ]
+}

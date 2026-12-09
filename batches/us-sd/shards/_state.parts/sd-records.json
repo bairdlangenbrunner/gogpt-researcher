@@ -1,0 +1,1059 @@
+{
+ "meta": {
+  "task": "sd-records",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-08T21:44:30",
+  "done": true,
+  "urls_attempted": 30,
+  "urls_verified": 27,
+  "searched": [
+   "Read the 18 commission dockets that match no GEM plant, the filed documents on disk and the commission minutes of November 4, 2026.",
+   "Read the 2026 ten-year plans of Black Hills, Otter Tail, Xcel and Montana-Dakota for planned plants and retirements.",
+   "Read the Hub City Energy Park application, docket EL26-031. It is three turbines, nominal 131 MW gross, mid-2030, and matches Aberdeen unit 3 so no unit edit is made here.",
+   "Read the Lange II application and ten-year plan, which give 99.6 MW against GEM's 100.8 MW.",
+   "Read the withdrawal of the Toronto permit application and the motion of June 30, 2026.",
+   "Read the 40 unmatched power-like facilities in the registry list and the inspection reports for those with documents. Used the EIA-860M file for October 2026 for the sums at sites without documents.",
+   "Read all 20 queue requests that need answers and searched the Western Area Power Administration page and the web for its Upper Great Plains requests.",
+   "Read local records from Aberdeen, Brookings County, Watertown, Pennington County, Rapid City, Minnehaha County and Brown County, and searched by name for the bodies a script cannot read.",
+   "Searched the web for South Dakota gas, oil, data center and crypto mining power projects of 2025 and 2026, including Leola, Gemini in Sioux Falls, Applied Digital in Deuel County and Madison.",
+   "Read the Leola Data Center conditional use permit and checked the Cleanview list of 14 planned gas plants, which are the queue requests above. Cleanview is a lead site and is not cited for any value.",
+   "Black Hills Ben French decommissioning in 2027 is confirmed by the ten-year plan and the Black Hills blockchain page. The Ben French row needs no separate decommission record."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Ben French power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "South Dakota",
+    "Local area (taluk, county)": "Pennington",
+    "City": "Rapid City",
+    "Latitude": "44.08825",
+    "Longitude": "-103.26228",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Black Hills Power Inc [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+    ],
+    "Owners Data Source": [
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf"
+    ],
+    "links": [
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Department of Agriculture and Natural Resources inspection report dated October 28, 2026 for the Ben French Title V permit. The Description of Source on page 1 says 'Black Hills Power operates four combustion turbines and five diesel generators' and 'The turbines, producing 25 megawatts each'. Table 1-1 on pages 2 and 3 lists the units. The site address 409 Deadwood Avenue, Rapid City is on page 1."
+    },
+    {
+     "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Black Hills Power ten-year plan filed with the South Dakota Public Utilities Commission in July 2026. Section 20:10:21:04, item 1 on page 3, gives the table of 4 combustion turbines at 25 MW each and 5 diesel engines at 2 MW each, total 110 MW. The paragraph that starts 'The Ben French units, both the combustion turbines and the internal combustion diesels' says they are 'planned to be retired in 2027'."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "1977",
+     "period_note": "First turbines date from 1977. No month is given in the inspection report or the ten-year plan.",
+     "sources": [
+      "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+     ]
+    }
+   ],
+   "not_found": {
+    "Latitude": "The state air facility registry gives the point 44.08825, -103.26228 for this facility. No document seen in imagery or placed on a parcel was found, so the accuracy stays approximate."
+   },
+   "researcher_notes": "This is an operating Black Hills Power peaking plant in Rapid City that GEM does not have. It has four gas and fuel oil turbines of 25 MW each and five diesel generators of 2 MW each, 110 MW in total. Black Hills plans to retire all of it in 2027 and is building Lange II to replace it.\n\nPlant identity\n- The inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection names the facility 'Black Hills Power, Inc. - Ben French' at 409 Deadwood Avenue, Rapid City, page 1.\n- The EIA-860M file for October 2026 lists plant 3325 Ben French in Pennington County, 110 MW, operating. That is a spreadsheet; the sheet is Operating and the nine rows for plant 3325 hold the generators.\n\nOwner\n- The ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf is filed by Black Hills Power, Inc., and describes Ben French as its own plant. The owner name matches the entity GEM already has for Black Hills Power.\n\nNot found\n- I found no start month for any unit, and no source that places the point more exactly than the state registry point 44.08825, -103.26228.\n- I did not find a retirement date change. The plan filed in July 2026 still says 2027.",
+   "action": "Create the plant Ben French power station in Pennington County, South Dakota, owned by Black Hills Power Inc at 100 percent, with the five unit rows below. Set planned retire to 2027 on every unit and add the links to the source boxes.",
+   "units": [
+    {
+     "unit_name": "CT1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+      "Status": "operating",
+      "Capacity (MW)": "25.0",
+      "Turbine/Engine Technology": "gas turbine",
+      "Start year": "1977",
+      "Planned retire": "2027"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Status Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Capacity Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Start Year Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Planned Retire Data Source": [
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "https://www.blackhillsenergy.com/sd-blockchain"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Department of Agriculture and Natural Resources inspection report dated October 28, 2026 for the Ben French Title V permit. The Description of Source on page 1 says 'Black Hills Power operates four combustion turbines and five diesel generators' and 'The turbines, producing 25 megawatts each'. Table 1-1 on pages 2 and 3 lists the units. The site address 409 Deadwood Avenue, Rapid City is on page 1."
+      },
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Black Hills Power ten-year plan filed with the South Dakota Public Utilities Commission in July 2026. Section 20:10:21:04, item 1 on page 3, gives the table of 4 combustion turbines at 25 MW each and 5 diesel engines at 2 MW each, total 110 MW. The paragraph that starts 'The Ben French units, both the combustion turbines and the internal combustion diesels' says they are 'planned to be retired in 2027'."
+      },
+      {
+       "url": "https://www.blackhillsenergy.com/sd-blockchain",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Black Hills Energy web page about its South Dakota blockchain tariff. It says the Ben French gas generators in Rapid City are scheduled for decommissioning in 2027."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1977",
+       "period_note": "The permit table gives the model year of the turbine only. The inspection report and the ten-year plan give no month. Searched both documents.",
+       "sources": [
+        "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+       ]
+      }
+     ],
+     "researcher_notes": "Open the inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection and go to Table 1-1 on pages 2 and 3.\n\n- The row for CT #1 reads '1977 General Electric Frame 5 simple cycle combustion turbine' and says the unit is fired with natural gas and distillate oil.\n- Page 1 says the turbines produce 25 megawatts each.\n- The ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf, page 3, gives 25 MW generator rating and 20 MW net rating for each of the 4 turbines. We record the 25 MW nameplate.\n- The same plan says the Ben French units are planned to be retired in 2027, so planned retire is 2027. https://www.blackhillsenergy.com/sd-blockchain says the same."
+    },
+    {
+     "unit_name": "CT2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+      "Status": "operating",
+      "Capacity (MW)": "25.0",
+      "Turbine/Engine Technology": "gas turbine",
+      "Start year": "1977",
+      "Planned retire": "2027"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Status Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Capacity Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Start Year Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Planned Retire Data Source": [
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "https://www.blackhillsenergy.com/sd-blockchain"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Department of Agriculture and Natural Resources inspection report dated October 28, 2026 for the Ben French Title V permit. The Description of Source on page 1 says 'Black Hills Power operates four combustion turbines and five diesel generators' and 'The turbines, producing 25 megawatts each'. Table 1-1 on pages 2 and 3 lists the units. The site address 409 Deadwood Avenue, Rapid City is on page 1."
+      },
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Black Hills Power ten-year plan filed with the South Dakota Public Utilities Commission in July 2026. Section 20:10:21:04, item 1 on page 3, gives the table of 4 combustion turbines at 25 MW each and 5 diesel engines at 2 MW each, total 110 MW. The paragraph that starts 'The Ben French units, both the combustion turbines and the internal combustion diesels' says they are 'planned to be retired in 2027'."
+      },
+      {
+       "url": "https://www.blackhillsenergy.com/sd-blockchain",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Black Hills Energy web page about its South Dakota blockchain tariff. It says the Ben French gas generators in Rapid City are scheduled for decommissioning in 2027."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1977",
+       "period_note": "The permit table gives the model year of the turbine only. The inspection report and the ten-year plan give no month. Searched both documents.",
+       "sources": [
+        "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+       ]
+      }
+     ],
+     "researcher_notes": "Open the inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection and go to Table 1-1 on pages 2 and 3.\n\n- The row for CT #2 reads '1977 General Electric Frame 5 simple cycle combustion turbine' and says the unit is fired with natural gas and distillate oil.\n- Page 1 says the turbines produce 25 megawatts each.\n- The ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf, page 3, gives 25 MW generator rating and 20 MW net rating for each of the 4 turbines. We record the 25 MW nameplate.\n- The same plan says the Ben French units are planned to be retired in 2027, so planned retire is 2027. https://www.blackhillsenergy.com/sd-blockchain says the same."
+    },
+    {
+     "unit_name": "CT3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+      "Status": "operating",
+      "Capacity (MW)": "25.0",
+      "Turbine/Engine Technology": "gas turbine",
+      "Start year": "1978",
+      "Planned retire": "2027"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Status Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Capacity Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Start Year Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Planned Retire Data Source": [
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "https://www.blackhillsenergy.com/sd-blockchain"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Department of Agriculture and Natural Resources inspection report dated October 28, 2026 for the Ben French Title V permit. The Description of Source on page 1 says 'Black Hills Power operates four combustion turbines and five diesel generators' and 'The turbines, producing 25 megawatts each'. Table 1-1 on pages 2 and 3 lists the units. The site address 409 Deadwood Avenue, Rapid City is on page 1."
+      },
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Black Hills Power ten-year plan filed with the South Dakota Public Utilities Commission in July 2026. Section 20:10:21:04, item 1 on page 3, gives the table of 4 combustion turbines at 25 MW each and 5 diesel engines at 2 MW each, total 110 MW. The paragraph that starts 'The Ben French units, both the combustion turbines and the internal combustion diesels' says they are 'planned to be retired in 2027'."
+      },
+      {
+       "url": "https://www.blackhillsenergy.com/sd-blockchain",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Black Hills Energy web page about its South Dakota blockchain tariff. It says the Ben French gas generators in Rapid City are scheduled for decommissioning in 2027."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1978",
+       "period_note": "The permit table gives the model year of the turbine only. The inspection report and the ten-year plan give no month. Searched both documents.",
+       "sources": [
+        "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+       ]
+      }
+     ],
+     "researcher_notes": "Open the inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection and go to Table 1-1 on pages 2 and 3.\n\n- The row for CT #3 reads '1978 General Electric Frame 5 simple cycle combustion turbine' and says the unit is fired with natural gas and distillate oil.\n- Page 1 says the turbines produce 25 megawatts each.\n- The ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf, page 3, gives 25 MW generator rating and 20 MW net rating for each of the 4 turbines. We record the 25 MW nameplate.\n- The same plan says the Ben French units are planned to be retired in 2027, so planned retire is 2027. https://www.blackhillsenergy.com/sd-blockchain says the same."
+    },
+    {
+     "unit_name": "CT4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+      "Status": "operating",
+      "Capacity (MW)": "25.0",
+      "Turbine/Engine Technology": "gas turbine",
+      "Start year": "1979",
+      "Planned retire": "2027"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Status Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Capacity Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Start Year Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Planned Retire Data Source": [
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "https://www.blackhillsenergy.com/sd-blockchain"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Department of Agriculture and Natural Resources inspection report dated October 28, 2026 for the Ben French Title V permit. The Description of Source on page 1 says 'Black Hills Power operates four combustion turbines and five diesel generators' and 'The turbines, producing 25 megawatts each'. Table 1-1 on pages 2 and 3 lists the units. The site address 409 Deadwood Avenue, Rapid City is on page 1."
+      },
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Black Hills Power ten-year plan filed with the South Dakota Public Utilities Commission in July 2026. Section 20:10:21:04, item 1 on page 3, gives the table of 4 combustion turbines at 25 MW each and 5 diesel engines at 2 MW each, total 110 MW. The paragraph that starts 'The Ben French units, both the combustion turbines and the internal combustion diesels' says they are 'planned to be retired in 2027'."
+      },
+      {
+       "url": "https://www.blackhillsenergy.com/sd-blockchain",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Black Hills Energy web page about its South Dakota blockchain tariff. It says the Ben French gas generators in Rapid City are scheduled for decommissioning in 2027."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1979",
+       "period_note": "The permit table gives the model year of the turbine only. The inspection report and the ten-year plan give no month. Searched both documents.",
+       "sources": [
+        "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+       ]
+      }
+     ],
+     "researcher_notes": "Open the inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection and go to Table 1-1 on pages 2 and 3.\n\n- The row for CT #4 reads '1979 General Electric Frame 5 simple cycle combustion turbine' and says the unit is fired with natural gas and distillate oil.\n- Page 1 says the turbines produce 25 megawatts each.\n- The ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf, page 3, gives 25 MW generator rating and 20 MW net rating for each of the 4 turbines. We record the 25 MW nameplate.\n- The same plan says the Ben French units are planned to be retired in 2027, so planned retire is 2027. https://www.blackhillsenergy.com/sd-blockchain says the same."
+    },
+    {
+     "unit_name": "IC1",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Status": "operating",
+      "Number Of Engines": "5",
+      "Capacity Per Engine": "2.0",
+      "Capacity (MW)": "10.0",
+      "Turbine/Engine Technology": "internal combustion",
+      "Start year": "1966",
+      "Planned retire": "2027"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Status Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Capacity Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Start Year Data Source": [
+       "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+      ],
+      "Planned Retire Data Source": [
+       "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "https://www.blackhillsenergy.com/sd-blockchain"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Department of Agriculture and Natural Resources inspection report dated October 28, 2026 for the Ben French Title V permit. The Description of Source on page 1 says 'Black Hills Power operates four combustion turbines and five diesel generators' and 'The turbines, producing 25 megawatts each'. Table 1-1 on pages 2 and 3 lists the units. The site address 409 Deadwood Avenue, Rapid City is on page 1."
+      },
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Black Hills Power ten-year plan filed with the South Dakota Public Utilities Commission in July 2026. Section 20:10:21:04, item 1 on page 3, gives the table of 4 combustion turbines at 25 MW each and 5 diesel engines at 2 MW each, total 110 MW. The paragraph that starts 'The Ben French units, both the combustion turbines and the internal combustion diesels' says they are 'planned to be retired in 2027'."
+      },
+      {
+       "url": "https://www.blackhillsenergy.com/sd-blockchain",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "A Black Hills Energy web page about its South Dakota blockchain tariff. It says the Ben French gas generators in Rapid City are scheduled for decommissioning in 2027."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1966",
+       "period_note": "The permit table gives the model year only. The inspection report and the ten-year plan give no month. Searched both documents.",
+       "sources": [
+        "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection"
+       ]
+      }
+     ],
+     "researcher_notes": "This unit is the group of five diesel generators. Open the inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection, Table 1-1 on pages 2 and 3.\n\n- Rows Diesel Generator #1 to #5 each read '1966 General Motors Corporation diesel generator, model number MP36A', fired with distillate oil.\n- Page 1 says the five diesel generators are capable of producing two megawatts each, so 5 engines at 2.0 MW make 10.0 MW.\n- The ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf, page 3, lists 5 internal combustion diesels at 2 MW each.\n- The plan also says all Ben French units are planned to be retired in 2027."
+    }
+   ],
+   "record_id": "us-sd:new:ben-french-power-station"
+  },
+  {
+   "plant_name": "Astoria 345kV substation power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "South Dakota",
+    "Local area (taluk, county)": "Deuel",
+    "City": "Astoria",
+    "Other Name(s)": "MISO J3941",
+    "Latitude": "44.574965",
+    "Longitude": "-96.55942",
+    "Location accuracy": "approximate"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ],
+    "links": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Midcontinent Independent System Operator queue file in JSON. The row with projectNumber J3941 reads: South Dakota, Deuel County, Gas, Combustion Turbine (Simple Cycle), 1144 MW, Active, DPP-2025 Phase 1, queue date 2025-03-26, in service 2030-05-01, point of interconnection Astoria 345kV substation."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2025",
+     "period": "March",
+     "sources": [
+      "https://www.misoenergy.org/api/giqueue/getprojects"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "Searched the queue row, the Otter Tail Power ten-year plan, the South Dakota Public Utilities Commission dockets for 2025 and 2026, and news about Deuel County. The queue row names Otter Tail Power only as the transmission owner at the connection point. No source names the company that wants to build the plant.",
+    "Turbine/Engine Equipment": "The queue row gives no turbine make or model, and no other document was found."
+   },
+   "researcher_notes": "This is a large gas project that exists only as a queue request. It is new to GEM and is not the existing Astoria plant.\n\nWhat the queue says\n- Open the queue file at https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J3941. It reads Gas, Combustion Turbine (Simple Cycle), 1144 MW, Deuel County, Astoria 345kV substation, in service 2030-05-01, queued 2025-03-26.\n- The existing Astoria plant is 349 MW (GEM) and is a different request. J3400 is a separate 142.2 MW request at the same substation and is held as a watch item.\n\nWhat I could not find\n- No owner, developer or name. The Otter Tail Power ten-year plan filed in July 2026 says Otter Tail has no energy conversion facilities proposed under South Dakota law, so the request is probably not Otter Tail's own plant.\n- A data center developer named Applied Digital had planned a campus near Toronto in Deuel County. Reporting at https://www.newsfromthestates.com/article/one-data-center-project-unchanged-while-another-doesnt-make-sense-after-rejected-incentives says it dropped that project. No source ties J3941 to any data center.\n- The point is set at the existing Astoria plant, which is where the substation sits. Accuracy is approximate.\n\nThe unit is one simple cycle turbine row with the full 1,144 MW because the queue does not split it.",
+   "action": "Create the plant Astoria 345kV substation power station in Deuel County, South Dakota with the one unit row below, status announced. Leave the owner blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "1144.0",
+      "Start year": "2030"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Status Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Capacity Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ],
+      "Start Year Data Source": [
+       "https://www.misoenergy.org/api/giqueue/getprojects"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The Midcontinent Independent System Operator queue file in JSON. The row with projectNumber J3941 reads: South Dakota, Deuel County, Gas, Combustion Turbine (Simple Cycle), 1144 MW, Active, DPP-2025 Phase 1, queue date 2025-03-26, in service 2030-05-01, point of interconnection Astoria 345kV substation."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2025",
+       "period": "March",
+       "sources": [
+        "https://www.misoenergy.org/api/giqueue/getprojects"
+       ]
+      }
+     ],
+     "researcher_notes": "Open https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J3941. Fuel reads Gas, facility type Combustion Turbine (Simple Cycle), size 1144 MW, queue date 2025-03-26 and in service date 2030-05-01. The start year 2030 is the queue's planned in service date, not a confirmed date."
+    }
+   ],
+   "record_id": "us-sd:new:astoria-345kv-substation-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Astoria 345kV substation hybrid request J3400",
+   "gem_plant_id": "",
+   "watch_case": "duplicate_check",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "",
+   "capacity_mw": "142.2",
+   "refs": {
+    "links": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The queue file row projectNumber J3400 reads South Dakota, Deuel County, Hybrid, Combustion Turbine (Simple Cycle), 142.2 MW, Active, DPP-2023 Phase 2, in service 2028-04-19, Astoria 345kV substation."
+    }
+   ],
+   "researcher_notes": "This is a 142.2 MW request at the Astoria substation in Deuel County. Open https://www.misoenergy.org/api/giqueue/getprojects and find projectNumber J3400. The queue lists the fuel as Hybrid and the type as a simple cycle combustion turbine, so it may be gas with a battery.\n\nI cannot tell if it is an addition to the existing Astoria plant, a plant at the Toronto site that Missouri River Energy Services withdrew its permit for, or a separate project. The Otter Tail Power ten-year plan filed in July 2026 lists no gas plant under construction or proposed. I found no document that names an owner, a fuel mix or a site. Check again when MISO moves it to the next study phase."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001025778",
+   "plant_name": "MRES Toronto Power Plant",
+   "concern_type": "status",
+   "question": "Is the Toronto plant still planned after its state permit application was withdrawn?",
+   "finding": "The South Dakota Public Utilities Commission granted the applicants' motion to withdraw the permit application on November 4, 2026. The applicants said in June 2026 that they are considering other sites, including outside Deuel County, after voters defeated the rezoning on June 2, 2026.",
+   "recommendation": "Keep the plant as pre-construction for now and add a note that the Deuel County permit application was withdrawn on November 4, 2026. Move it to cancelled if the agencies announce no new site by the next update.",
+   "researcher_notes": "Sources and where to find the facts\n- The commission minutes for November 4, 2026 are at https://puc.sd.gov/minutes/2026/1104.aspx. Under Electric, item 4, Mr. Drew Driesen representing Missouri River Energy Services asked to withdraw the application and the motion carried 3-0. The docket page says Docket Closed 11/09/26.\n- The motion to extend the decision deadline is at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf. Paragraph 5 says the rezoning ordinance was defeated in the June 2, 2026 referendum. Paragraph 9 says the applicants are 'presently considering other sites for the proposed power plant, including outside Deuel County'.\n- Paragraph 6 says Deuel County passed a one year moratorium on power plants effective March 23, 2026.\n\nOther facts\n- The EIA-860M file for October 2026 lists plant 69102 Toronto Power Plant in Deuel County with four 36.3 MW gas turbines, 145.2 MW in total, planned for 2029. GEM has one unit of 145.2 MW. EIA splits it into four generators U1 to U4.\n- I found no announcement of a new site.",
+   "refs": [
+    "https://puc.sd.gov/minutes/2026/1104.aspx",
+    "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://puc.sd.gov/minutes/2026/1104.aspx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Commission minutes of November 4, 2026. Electric item 4 for EL25-028 records the granted motion to withdraw the application."
+    },
+    {
+     "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Motion to extend the decision deadline in EL25-028. Paragraph 9 says the applicants are considering other sites."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001047892",
+   "plant_name": "Lange Generating Station",
+   "concern_type": "capacity",
+   "question": "Should Lange II be 99.6 MW instead of 100.8 MW?",
+   "finding": "Black Hills Power's filings say Lange II is six dual-fuel engines of 16.6 MW each, 99.6 MW of nameplate capacity and 97.4 MW net. GEM has 100.8 MW for the construction unit.",
+   "recommendation": "Change the capacity of the Lange II unit to 99.6 MW and cite the commission application. The engine count is six and the capacity per engine is 16.6 MW.",
+   "researcher_notes": "The Phase In Plan application filed in 2026 is at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Application.pdf. The Introduction on page 1 says 'a total of 97.4 MW net capacity (99.6 MW of nameplate capacity)' and 'six, 16.6 MW dual-fuel (natural gas and diesel) Reciprocating Internal Combustion Engines'. The Black Hills Power ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf, Section 20:10:21:05, item 2, also says six 16.6 MW engines, nameplate 99.6 MW. The EIA-860M file for October 2026 lists plant 55478 with six planned generators totaling 99.6 MW.\n\nThe application says Lange II is to be placed in service by the date of the final order on December 1, 2026. I did not find a later date. The state air permit for Lange II is listed in the registry but its documents are not online, so I could not read it. The per-plant researcher for Lange owns the unit edit.",
+   "refs": [
+    "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Application.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Application.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Black Hills Power application in docket EL26-024. Page 1 gives 99.6 MW of nameplate capacity and six 16.6 MW engines."
+    },
+    {
+     "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Ten-year plan, Section 20:10:21:05 item 2: six 16.6 MW dual-fuel engines, nameplate 99.6 MW."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "danr-registry": {
+    "status": "searched",
+    "how": "Read the harvest of all 2,277 registry rows and the list of 40 power-like facilities that match no GEM plant. Opened the inspection reports on disk and the one for Ben French. Added EIA-860M sums for plants without documents.",
+    "found": "One missing plant, Ben French (110 MW, an add). Faulkton 2.75 MW, Lake Preston 28 MW, Wessington Springs two 2 MW engines, Lennox one 755 horsepower engine, Clark 2.7 MW, Yankton 13.4 MW and Ft. Pierre 6.0 MW are all under 50 MW. The Southeastern Electric Cooperative and West River Electric sites, the Black Hills operations centers, the biogas, ethanol and store sites have no document online or list engines of a few hundred kilowatts, and none appears in EIA-860M, which lists generators of 1 MW or more. Big Stone Energy Storage is a battery. Remuda and Highwire in Harding County have no documents online.",
+    "read": [
+     "https://sdgis.sd.gov/host/rest/services/Facilities_NR34/MapServer/0/query",
+     "batches/us-sd/harvest/facilities.json",
+     "scopes/us-sd/work/permits/_unmatched.md"
+    ],
+    "date": "2026-12-08"
+   },
+   "danr-documents": {
+    "status": "searched",
+    "how": "Read the inspection reports for Ben French, Faulkton, Lake Preston, Lennox, Wessington Springs and Lange. Asked for the others in the registry and got the notice that the department must be contacted.",
+    "found": "Ben French inspection gives the unit table. Lange permits and statements of basis, and the files for Remuda, Highwire, Big Stone Energy Storage and several others, are not served by the site. A person must ask the department for them.",
+    "read": [
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004607700010&Document=Inspection"
+    ],
+    "date": "2026-12-08"
+   },
+   "danr-notices": {
+    "status": "searched",
+    "how": "Read the notice feed harvest dated December 8, 2026.",
+    "found": "Seven open notices, none for a power plant, engine fleet or data center.",
+    "read": [
+     "batches/us-sd/harvest/facilities.json",
+     "scopes/us-sd/work/permits/_notices.md"
+    ],
+    "date": "2026-12-08"
+   },
+   "puc-dockets": {
+    "status": "searched",
+    "how": "Settled the 18 dockets that match no GEM plant. Tariff and rate dockets EL24-002, EL24-022, EL25-002, EL25-022, EL25-025, EL26-001, EL26-016, EL26-020 are not about plants. EL24-027 and EL24-028 are the Leola data center service dockets with no generator. EL25-015 is a service agreement for Big Stone South Energy Storage, a battery. EL25-030 is a 230 kV line in Haakon County. EL26-008 is the Black Hills blockchain service agreement. EL26-013 is the retirement accounting of Glen Ullin Station 6, which is in North Dakota. EL26-021 is a very large customer class for Otter Tail. The three ten-year plans for Montana-Dakota, Otter Tail and Xcel list no new South Dakota gas plant.",
+    "found": "No new gas plant from the unmatched dockets. Toronto docket EL25-028 was withdrawn on November 4, 2026.",
+    "read": [
+     "batches/us-sd/harvest/psc_dockets.json",
+     "https://puc.sd.gov/minutes/2026/1104.aspx"
+    ],
+    "date": "2026-12-08"
+   },
+   "puc-ten-year-plans": {
+    "status": "searched",
+    "how": "Read the Otter Tail, Xcel and Montana-Dakota 2026 plans and the Black Hills plan for Ben French and Lange.",
+    "found": "Black Hills plans to retire Ben French in 2027. Otter Tail lists no gas plant proposed. Xcel's one self-build in the expedited process is the Lyon County turbine in Minnesota. Montana-Dakota lists no South Dakota gas plant.",
+    "read": [
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/mdu2026.pdf"
+    ],
+    "date": "2026-12-08"
+   },
+   "puc-siting": {
+    "status": "searched",
+    "how": "Read Hub City Energy Park docket EL26-031, Toronto docket EL25-028 and its minutes, and the Lange II application.",
+    "found": "Hub City is three turbines, nominal 131 MW gross, in service mid-2030, which matches Aberdeen unit 3. Toronto was withdrawn. Lange II is 99.6 MW.",
+    "read": [
+     "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+     "https://puc.sd.gov/minutes/2026/1104.aspx",
+     "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf",
+     "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Application.pdf"
+    ],
+    "date": "2026-12-08"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Compared the 22 ECHO facilities with the registry and EIA.",
+    "found": "Ben French is the only gas or oil plant of 50 MW or more missing from GEM. Fort Pierre, Madison, Redfield, Clark and Yankton are small engine plants.",
+    "read": [
+     "scopes/us-sd/work/permits/_unmatched.md"
+    ],
+    "date": "2026-12-08"
+   },
+   "queues-miso": {
+    "status": "searched",
+    "how": "Answered all 19 MISO rows in needs_answer.",
+    "found": "J3941 is an add. J3400 is a watch item. The rest hide their fuel and no document names them as gas or oil.",
+    "read": [
+     "https://www.misoenergy.org/api/giqueue/getprojects"
+    ],
+    "date": "2026-12-08"
+   },
+   "queues-spp": {
+    "status": "searched",
+    "how": "Answered ERAS-2025-035.",
+    "found": "It is Hub City Energy Park, already in GEM as Aberdeen unit 3.",
+    "read": [
+     "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+    ],
+    "date": "2026-12-08"
+   },
+   "queues-wapa-ugp": {
+    "status": "searched",
+    "how": "Opened the Western Area Power Administration Interconnection Projects page and searched the web.",
+    "found": "No public gas or oil request. The queue file needs a registered OASIS login, which no script uses.",
+    "read": [
+     "https://www.wapa.gov/transmission/interconnection/interconnection-projects/"
+    ],
+    "date": "2026-12-08"
+   },
+   "local-records": {
+    "status": "searched",
+    "how": "Read local_records.md in full, including every lead and the other power or data center mentions. Searched the bodies a script cannot read by name in a web search.",
+    "found": "Aberdeen council records show the Hub City local review committee vote, the data center moratorium and a draft ban. Brookings County and Watertown mention East River only for unrelated items and a one gigawatt solar project. No record names a generator fleet, a gas plant or a data center with generators. Sioux Falls, Brown County commission, Deuel, Beadle and Huron, Codington, Clay and Vermillion records could not be opened by script. A web search for gas plants and generators in those places found nothing beyond the Deuel moratorium and the Toronto referendum.",
+    "read": [
+     "batches/us-sd/harvest/local_records.md",
+     "https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_12072026-1502",
+     "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf"
+    ],
+    "date": "2026-12-08"
+   }
+  },
+  "queues": {
+   "MISO J3400": {
+    "decision": "watch",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "Hybrid combustion turbine, 142.2 MW, Deuel County, Astoria 345kV substation. Held as a watch item for a duplicate check."
+   },
+   "MISO J4479": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 320 MW, Otter Tail Power as transmission owner, no county or connection point shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4492": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 1,200 MW at Coyote Switchyard Center 345kV for Montana-Dakota Utilities. Coyote Station and Center are in North Dakota, not South Dakota. The Montana-Dakota ten-year plan lists no South Dakota gas plant."
+   },
+   "MISO J4375": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 250 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4453": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 200 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4374": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 250 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4422": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 350 MW at Greenwood-Rapson 345kV in Clinton County. There is no Clinton County in South Dakota. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4240": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 250 MW at Big Stone South 345 kV in Grant County. The queue site interconnection.fyi lists it as active with no size or fuel. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4311": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 200 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4335": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 343 MW for Missouri River Energy Services at Alexandria-Bison 345kV in Clay County. That line runs from Alexandria, Minnesota to Bison, North Dakota, so the county is the Minnesota one. No Missouri River Energy Services plan names a South Dakota gas plant here."
+   },
+   "MISO J4366": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 343 MW for Missouri River Energy Services at Alexandria-Bison 345kV in Clay County, same site as J4335 and not in South Dakota."
+   },
+   "MISO S1160": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. No size shown, no cycle, Otter Tail Power as transmission owner. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO R1000": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "103.1 MW at R.M. Heskett Station in Morton County for Montana-Dakota Utilities, status Done and in service 2022-10-01. Heskett Station is in Mandan, North Dakota. Not a South Dakota plant."
+   },
+   "MISO J3941": {
+    "decision": "add",
+    "record_id": "us-sd:new:astoria-345kv-substation-power-station",
+    "plant_id": "",
+    "evidence": "1,144 MW simple cycle gas turbine request at the Astoria 345kV substation in Deuel County, in service 2030-05-01."
+   },
+   "MISO J4297": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 200 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4280": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 245.8 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO J4300": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 238.7 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO S1047": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 120 MW at Big Stone South 230kV in Codington County, no cycle, in service date 2026-11-01. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "MISO S1046": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "MISO hides the fuel for this request. 120 MW at Big Stone South 230kV in Codington County, status Done. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added. "
+   },
+   "SPP ERAS-2025-035": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402140",
+    "evidence": "127.7 MW combustion turbine for NorthWestern at the Siebrecht 115 kV substation near Aberdeen. It is Hub City Energy Park, which GEM holds as Aberdeen unit 3 (131.1 MW). The commission application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf says three simple cycle turbines of a nominal 131 MW gross, in service mid-2030."
+   },
+   "market WAPA UGP": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Western Area Power Administration Interconnection Projects page at https://www.wapa.gov/transmission/interconnection/interconnection-projects/ lists Upper Great Plains projects with South Dakota environmental reviews: Big Stone II, Deer Creek, Groton, East Side Peaking and several wind farms, last modified April 28, 2025. None is a new gas or oil project. The queue file itself sits behind a registered login on OASIS, which no script uses. A 2026 web search found no gas or oil request for South Dakota on a Western queue."
+   }
+  },
+  "ids_followup": {
+   "3325": {
+    "decision": "add",
+    "evidence": "Ben French, Pennington County, 110 MW operating in the EIA-860M file for October 2026. Added as a new plant.",
+    "gem_plant_id": "",
+    "record_id": "us-sd:new:ben-french-power-station"
+   },
+   "69102": {
+    "decision": "already_in_gem",
+    "evidence": "Toronto Power Plant, four 36.3 MW turbines, 145.2 MW. GEM holds it as MRES Toronto Power Plant. See the status question.",
+    "gem_plant_id": "L100001025778"
+   },
+   "3338": {
+    "decision": "already_in_gem",
+    "evidence": "Aberdeen CT, 111 MW operating plus 32 MW planned in the EIA-860M file for October 2026. GEM holds Aberdeen power station. The Hub City Energy Park is the 131 MW project. The 32 MW planned rows belong to the per-plant researcher.",
+    "gem_plant_id": "L100000402140"
+   },
+   "3341": {
+    "decision": "below_threshold",
+    "evidence": "Clark, Clark County, 2.7 MW in the EIA-860M file for October 2026.",
+    "gem_plant_id": ""
+   },
+   "3342": {
+    "decision": "below_threshold",
+    "evidence": "Faulkton, 2.7 MW. The inspection at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004604900001&Document=Inspection lists one 1968 Fairbanks Morse diesel of 2,750 kilowatts.",
+    "gem_plant_id": ""
+   },
+   "3352": {
+    "decision": "below_threshold",
+    "evidence": "Lake Preston, Otter Tail Power, 24.1 MW in EIA and 28 MW maximum in the inspection at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004607700010&Document=Inspection, which says 'Actual capacity is 26 MW during winter months'.",
+    "gem_plant_id": ""
+   },
+   "8034": {
+    "decision": "below_threshold",
+    "evidence": "Yankton, NorthWestern, 4 generators totaling 13.4 MW in the EIA-860M file for October 2026.",
+    "gem_plant_id": ""
+   },
+   "56148": {
+    "decision": "below_threshold",
+    "evidence": "Ft. Pierre, 3 generators totaling 6.0 MW in the EIA-860M file for October 2026.",
+    "gem_plant_id": ""
+   },
+   "Sierra Club: Xcel MISO ERAS Brookings CT": {
+    "decision": "nothing_found",
+    "evidence": "Listed on a reference-only Sierra Club sheet at 250 MW, planned. I searched the Xcel ten-year plan (its one Expedited Resource Addition self-build is the Lyon County CT in Minnesota), the South Dakota commission dockets and the MISO queue. The only Xcel gas request in South Dakota is J4032, 442 MW at Astoria-Brookings County 345 kV, status Withdrawn. No document names a Brookings combustion turbine at 250 MW.",
+    "gem_plant_id": ""
+   }
+  },
+  "data_centers": {
+   "leola-data-center": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Leola Data Center LLC is a 50 MW data center on about 2 acres next to the Montana-Dakota substation in McPherson County. The county conditional use permit at https://puc.sd.gov/commission/dockets/electric/2024/EL24-027/CondUsePermit.pdf says Montana-Dakota would serve its full electric needs up to 50 MW. No filing in docket EL24-027 names a generator, backup engine or on-site plant. The state air registry has no facility for it. Docket closed September 11, 2026.",
+    "checked": "2026-12-08"
+   },
+   "applied-digital-toronto": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Applied Digital proposed a 430 MW campus near Toronto in Deuel County and then dropped it for lack of tax incentives, per https://www.newsfromthestates.com/article/one-data-center-project-unchanged-while-another-doesnt-make-sense-after-rejected-incentives. No air permit or generator list exists for it.",
+    "checked": "2026-12-08"
+   },
+   "gemini-sioux-falls": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Gemini Data Center SD LLC plans a campus of up to 500 MW northeast of Sioux Falls supplied through Xcel Energy's transmission system, with earliest energization in late 2028. I found no air permit, generator list or on-site plant in the registry, the commission dockets or news. The Sioux Falls council and planning records cannot be read by a script and no filing on generators turned up in a web search.",
+    "checked": "2026-12-08"
+   },
+   "aberdeen-data-center-moratorium": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Aberdeen has a data center moratorium extended to July 1, 2027 and a draft ordinance banning data centers and crypto mining, referred to the planning commission on December 7, 2026. The council agendas name no data center developer with generators, though Applied Digital appears on the October 19, 2026 agenda in the moratorium discussion.",
+    "checked": "2026-12-08"
+   },
+   "black-hills-blockchain-and-flexible-load": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Black Hills tariff docket EL26-008 and the page at https://www.blackhillsenergy.com/sd-blockchain cover interruptible service to blockchain loads on the grid. No customer with on-site generation is named.",
+    "checked": "2026-12-08"
+   },
+   "madison-and-harding-county-crypto-mining": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The Madison digital currency mining plan uses city electric service. The Harding County crypto operation that burned well gas folded in January 2023 according to a news report. The registry rows for Remuda Energy Development and Highwire Energy Partners in Harding County have no documents online, so no generator count is known.",
+    "checked": "2026-12-08"
+   }
+  },
+  "irp_plans": {},
+  "dedup": {
+   "us-sd:new:ben-french-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearby GEM plant is Lange Generating Station L100001047892 in Rapid City, a 40 MW turbine and the six engine Lange II. Ben French is a separate site at 409 Deadwood Avenue with its own air facility ID. EIA lists it as plant 3325 and Lange as 55478. No other add is in Pennington County."
+   },
+   "us-sd:new:astoria-345kv-substation-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearby GEM plants are Astoria (Otter Tail) power station L100000402392, 349 MW, and MRES Toronto Power Plant L100001025778, 145.2 MW, both in Deuel County. J3941 is a different queue request at 1,144 MW and neither source ties it to either plant. No other add in this batch is in Deuel County."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+   "used_for": [
+    "Ben French units, capacity, start years, address"
+   ],
+   "outcome": "verified",
+   "note": "Passed with the facts quoted in the records."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+   "used_for": [
+    "Ben French retirement 2027",
+    "Lange II engines"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://www.blackhillsenergy.com/sd-blockchain",
+   "used_for": [
+    "Ben French decommission 2027"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://www.misoenergy.org/api/giqueue/getprojects",
+   "used_for": [
+    "J3941, J3400, J4032"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
+   "used_for": [
+    "ERAS-2025-035"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://puc.sd.gov/minutes/2026/1104.aspx",
+   "used_for": [
+    "Toronto withdrawal"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf",
+   "used_for": [
+    "Toronto other sites"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Application.pdf",
+   "used_for": [
+    "Lange II 99.6 MW"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2024/EL24-027/CondUsePermit.pdf",
+   "used_for": [
+    "Leola 50 MW load"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+   "used_for": [
+    "Hub City 131 MW"
+   ],
+   "outcome": "verified",
+   "note": "Passed."
+  },
+  {
+   "url": "https://www.newsfromthestates.com/article/one-data-center-project-unchanged-while-another-doesnt-make-sense-after-rejected-incentives",
+   "used_for": [
+    "Applied Digital dropped Deuel County"
+   ],
+   "outcome": "verified",
+   "note": "Passed via browser impersonation."
+  },
+  {
+   "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001",
+   "used_for": [
+    "Ben French permit"
+   ],
+   "outcome": "failed",
+   "note": "The permit PDF loaded but did not contain the words Ben French. The inspection report is cited instead."
+  }
+ ]
+}

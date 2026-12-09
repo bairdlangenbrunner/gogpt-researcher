@@ -1,0 +1,277 @@
+{
+ "meta": {
+  "plant_id": "L100000402135",
+  "plant_name": "Angus Anson power station",
+  "state": "South Dakota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T21:40:43-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403250",
+   "unit_name": "1",
+   "findings": {
+    "Planned retire": {
+     "value": "2041",
+     "refs": [
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Planned retirement:\n- Open https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf and go to page 6, Table 1, row 6 Projected Retirement Date. For Angus Anson it reads 'Unit 2 & 3: 2041' and 'Unit 4: 2045'. Xcel numbers the units differently from the export, so the match of Unit 2 & 3 is implied.\n- The export shows 2025 for units 1 and 2 and none for unit 4. The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7237, generator 1, planned retirement December 2040, nameplate 119.7 MW. The utility's own filing differs from the EIA date, and the utility's own date is the one proposed here.\n- The human adds a new scheduled retirement event, never changes the old one."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- The EIA monthly file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, generator 1, status OP, nameplate 119.7 MW, operating year 1994. The unit is still operating."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection"
+     ],
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection page 1, Description of Source. It says the turbines generate electricity 'during peak usage'. That is a peaking plant, not a backup unit. The text does not use the words backup power, so this is implied."
+    }
+   },
+   "not_found": [
+    "Retirement notice: none found",
+    "Mothballing or owner change: none found"
+   ],
+   "notes": "The unit is still operating. Retirement plans come from the Xcel ten-year plan."
+  },
+  {
+   "gem_unit_id": "G100000403251",
+   "unit_name": "2",
+   "findings": {
+    "Planned retire": {
+     "value": "2041",
+     "refs": [
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Planned retirement:\n- Open https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf and go to page 6, Table 1, row 6 Projected Retirement Date. For Angus Anson it reads 'Unit 2 & 3: 2041' and 'Unit 4: 2045'. Xcel numbers the units differently from the export, so the match of Unit 2 & 3 is implied.\n- The export shows 2025 for units 1 and 2 and none for unit 4. The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7237, generator 2, planned retirement December 2040, nameplate 119.7 MW. The utility's own filing differs from the EIA date, and the utility's own date is the one proposed here.\n- The human adds a new scheduled retirement event, never changes the old one."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- The EIA monthly file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, generator 2, status OP, nameplate 119.7 MW, operating year 1994. The unit is still operating."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection"
+     ],
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection page 1, Description of Source. It says the turbines generate electricity 'during peak usage'. That is a peaking plant, not a backup unit. The text does not use the words backup power, so this is implied."
+    }
+   },
+   "not_found": [
+    "Retirement notice: none found",
+    "Mothballing or owner change: none found"
+   ],
+   "notes": "The unit is still operating. Retirement plans come from the Xcel ten-year plan."
+  },
+  {
+   "gem_unit_id": "G100000403252",
+   "unit_name": "4",
+   "findings": {
+    "Planned retire": {
+     "value": "2045",
+     "refs": [
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Planned retirement:\n- Open https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf and go to page 6, Table 1, row 6 Projected Retirement Date. For Angus Anson it reads 'Unit 2 & 3: 2041' and 'Unit 4: 2045'. Xcel numbers the units differently from the export, so the match of Unit 4 is implied.\n- The export shows 2025 for units 1 and 2 and none for unit 4. The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7237, generator 4, planned retirement December 2029, nameplate 166.3 MW. The utility's own filing differs from the EIA date, and the utility's own date is the one proposed here.\n- The human adds a new scheduled retirement event, never changes the old one."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- The EIA monthly file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, generator 4, status OP, nameplate 166.3 MW, operating year 2005. The unit is still operating."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection"
+     ],
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection page 1, Description of Source. It says the turbines generate electricity 'during peak usage'. That is a peaking plant, not a backup unit. The text does not use the words backup power, so this is implied."
+    }
+   },
+   "not_found": [
+    "Retirement notice: none found",
+    "Mothballing or owner change: none found"
+   ],
+   "notes": "The unit is still operating. Retirement plans come from the Xcel ten-year plan."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403252",
+   "concern_type": "Planned retire",
+   "question": "Should unit 4 planned retirement be 2045 or the EIA year 2029?",
+   "finding": "Xcel's 2026 South Dakota ten-year plan gives 2045 for unit 4 and 2041 for the two older units. The EIA October 2026 file gives 2029 for unit 4 and 2040 for the older units.",
+   "recommendation": "Use the Xcel years 2041 and 2045 because they come from the owner's own filing. Ask the project manager to confirm.",
+   "note": "Where to find it:\n- https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf page 6, Table 1, Projected Retirement Date row.\n- https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, Planned Retirement Year column.\n- Xcel calls the units 2, 3 and 4 while the export calls them 1, 2 and 4, so the match of units is implied.",
+   "proposed_value": {
+    "Planned retire": "2045"
+   },
+   "refs": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "",
+   "concern_type": "identity",
+   "question": "Should the Angus Anson units 1, 2 and 4 be renamed and resized to Xcel's units 2, 3 and 4?",
+   "finding": "Xcel Energy's 2026 South Dakota ten-year plan names the three turbines units 2, 3 and 4 at 109, 109 and 168 MW. GEM names them 1, 2 and 4 at 120, 120 and 166 MW. The federal monthly table for October 2026 numbers them 1, 2 and 4 at 119.7, 119.7 and 166.3 MW.",
+   "recommendation": "Leave the unit names and capacities as they are, since they follow the federal table's nameplates. Use the plan's numbering only to match the retirement years proposed for these units.",
+   "note": "Where the figures sit\n- Xcel's ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf, page 5, Table 1, a table saved as a picture and read by eye, lists units 2 and 3 at 109 MW and unit 4 at 168 MW. Page 6 gives retirement years of 2041 for units 2 and 3 and 2045 for unit 4.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, lists generators 1 and 2 at 119.7 MW from 1994 and generator 4 at 166.3 MW from 2005.\n\nWhy I suggest no change\n- The plan's figures read as net ratings, and the federal table gives the generator nameplate, which GEM records. The two older units in the plan match GEM units 1 and 2 by age, so the retirement year of 2041 goes on those.",
+   "refs": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true,
+     "note": "Xcel Energy's 2026 South Dakota ten-year plan. Page 5 (a table saved as a picture, read by eye) lists the Angus Anson plant with simple cycle units 2 and 3 at 109 MW each and unit 4 at 168 MW. Page 6 gives retirement dates of 2041 for units 2 and 3 and 2045 for unit 4. Page 7 lists the Lyon County combustion turbine, 420 MW, in Minnesota. The checker could not read the picture tables, so it passes only the names."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "October 2026 table, Operating sheet, plant 7237, generators 1, 2 and 4."
+    }
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Page 6 read."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Read with python."
+  },
+  {
+   "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "State inspection report read."
+  }
+ ]
+}

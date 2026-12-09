@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100000402392",
+  "plant_name": "Astoria (Otter Tail) power station",
+  "state": "South Dakota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T21:38:08-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403789",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the last check on an operating unit, and the unit is still operating.\n\nStatus and backup use:\n- Open the EIA monthly generator inventory for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 61144, generator 1, status OP operating, nameplate 349.0 MW, natural gas combustion turbine, operating April 2021, no planned retirement year.\n- The status code is OP, which means operating. The sheet does not list the unit on its Planned, Retired or Canceled or Postponed sheets, and it shows no planned retirement year.\n- Standby or backup units carry the code SB in this table. This unit does not, so Backup Power stays no. I read the file myself and found the plant name and the row there; the file is a spreadsheet, so the page check only proved it loads.\n\nWhat was not found:\n- I found no news of a retirement, a mothballing or a sale. I did not search beyond the EIA table for those, as the task asked only for a last check."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no planned retirement. Backup Power no is supported by the operating status code OP.\n\nThe statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403789",
+   "concern_type": "capacity",
+   "question": "Should Astoria stay at 349.0 MW when Otter Tail's plans give 245 to 286 MW?",
+   "finding": "The federal monthly generator table for October 2026 gives a nameplate of 349.0 MW for Astoria Station. Otter Tail's 2027 to 2041 resource plan gives a summer rating of 245 MW and a 286 MW limit at the grid connection in cold weather, and its 2026 South Dakota ten-year plan lists 248 MW.",
+   "recommendation": "Leave the capacity at 349.0 MW, the generator nameplate. The Otter Tail figures are seasonal ratings and a grid limit, not the nameplate.",
+   "note": "The federal table and the owner's plans give different kinds of numbers for the same turbine.\n\nFederal nameplate\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 61144 Astoria Station, generator 1, reads nameplate 349.0 MW, natural gas combustion turbine, operating April 2021.\n\nOwner's figures\n- Appendix C of Otter Tail's resource plan filed in Minnesota on May 15, 2026, at https://efiling.web.commerce.state.mn.us/documents/%7B30DA2C9E-0000-CE96-B999-B1EEFB1BB29D%7D/download?contentSequence=0&rowIndex=8&r=5, page 5, says Astoria Station is a Mitsubishi 501GAC combustion turbine with a summer rating of 245 MW that can reach its 286 MW interconnection limit in cold weather.\n- Otter Tail's 2026 South Dakota ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Table 3 on page 6, lists Astoria Station at 248 MW of natural gas.\n\nWhy I suggest no change\n- GEM records nameplate capacity. Neither Otter Tail document calls its figure a nameplate, and no document gives a nameplate other than 349 MW.",
+   "refs": [
+    "https://efiling.web.commerce.state.mn.us/documents/%7B30DA2C9E-0000-CE96-B999-B1EEFB1BB29D%7D/download?contentSequence=0&rowIndex=8&r=5",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://efiling.web.commerce.state.mn.us/documents/%7B30DA2C9E-0000-CE96-B999-B1EEFB1BB29D%7D/download?contentSequence=0&rowIndex=8&r=5",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Appendix C, existing resources, of the same Otter Tail Power filing. Page 5 says Astoria Station, a Mitsubishi 501GAC combustion turbine near Astoria, South Dakota placed in service in 2021, has a summer rating of 245 MW and can reach its 286 MW interconnection limit in cold weather. The verifier loaded the saved copy of this address."
+    },
+    {
+     "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Otter Tail Power's 2026 South Dakota ten-year plan. Table 3 on page 6 lists Astoria Station at 248 MW of natural gas and Lake Preston at 20.4 MW of fuel oil."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "October 2026 table, Operating sheet, plant 61144, generator 1, nameplate 349.0 MW."
+    }
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 61144, generator 1, status OP operating, nameplate 349.0 MW, natural gas combustion turbine, operating April 2021, no planned retirement year"
+  }
+ ]
+}

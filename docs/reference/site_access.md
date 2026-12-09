@@ -173,6 +173,15 @@ What this covers: permits and applications that went on public notice. A permit 
 - The Application Enhancer needs a sign-in (DEP posts a shared guest login; no script uses it). The old DEP project folders answer 401 to a listing.
 - The Public Service Commission case search is a GET to `viewCaseForWebList.cfm`; filed documents open at `ViewDocument.cfm`. `ViewText.cfm` fails and the site root answers 403.
 
+## South Dakota (probed 2026-12-08)
+
+- The Department of Agriculture and Natural Resources facility registry is the ArcGIS layer `Facilities_NR34/MapServer/0` at sdgis.sd.gov. It needs no key.
+- The department's public notice feed is a Caspio embed. Its reply is a script that holds an escaped HTML table.
+- Public Utilities Commission docket pages are static.
+- EPA ECHO `get_facilities` answers "Working" while `get_qid` still returns rows, so page through `get_qid`.
+- Brookings and the other South Dakota Legistar sites answer 403 to the Legistar API.
+- The Lange permit documents are listed in the registry but not served; ask the department for them.
+
 ## Archive tips
 
 - The archive's index (CDX) lists every saved copy: `http://web.archive.org/cdx/search/cdx?url=<address>&filter=statuscode:200&collapse=digest&fl=timestamp,original`. Add `&matchType=prefix` to list every saved page under a folder, which finds moved or renamed documents on a dead site.

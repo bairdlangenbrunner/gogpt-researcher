@@ -239,15 +239,11 @@ def read_bay_notices(net, facs, keys, cap):
 # ------------------------------------------------------------ South Coast ---
 
 def parse_find_search(html):
-    """[{id, name, address, status}] from a FacilitySearch answer."""
-    out = []
-    for blk in re.split(r'(?=<div[^>]*class="[^"]*facilityDetail)', html)[1:] or [html]:
-        t = clean(blk)
-        m = re.search(r"\b(\d{4,7})\s+Facility Name\s+(.*?)\s+Facility Address:\s+(.*?)\s+Status:\s+(\w+)", t)
-        if m:
-            out.append({"id": m.group(1), "name": m.group(2), "address": m.group(3), "status": m.group(4)})
-    if not out:
-        for m in re.finditer(r"\b(\d{4,7})\s+Facility Name\s+(.*?)\s+Facility Address:\s+(.*?)\s+Status:\s+(\w+)", clean(html)):
+    """[{id, name, address, status}] from a FacilitySearch answer: every facility on the page, not only the first."""
+    out, seen = [], set()
+    for m in re.finditer(r"\b(\d{4,7})\s+Facility Name\s+(.*?)\s+Facility Address:\s+(.*?)\s+Status:\s+(\w+)", clean(html)):
+        if m.group(1) not in seen:
+            seen.add(m.group(1))
             out.append({"id": m.group(1), "name": m.group(2), "address": m.group(3), "status": m.group(4)})
     return out
 

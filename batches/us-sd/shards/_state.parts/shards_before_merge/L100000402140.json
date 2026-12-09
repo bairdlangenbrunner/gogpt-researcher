@@ -1,0 +1,507 @@
+{
+ "meta": {
+  "plant_id": "L100000402140",
+  "plant_name": "Aberdeen power station",
+  "state": "South Dakota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T21:45:49-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 8
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403256",
+   "unit_name": "2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is about whether unit 2 is a backup power source. GEM shows no, and the Backup Power source box is empty.\n\nSource:\n- Open the DANR statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis and read Table 1-1.\n- Units 2A and 2B are listed as the two Pratt and Whitney FT8-3 combustion turbines. The separate small Kohler and Cummins engines, units 3 and 4, are the ones labeled \"emergency\" generators.\n- The same document says each turbine is rated at 30 MWe and the plant sells power to the utility grid.\n\nWhat this means:\n- The document treats the turbines as regular grid generating units and calls only the small engines emergency units. So Backup Power stays no. The document implies the value but does not state it in those words.",
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    }
+   },
+   "not_found": [],
+   "notes": "Is it still operating? Yes. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3338 Aberdeen CT, generator 2, shows status Operating, nameplate 82.2 MW, natural gas fired combustion turbine, operating month 4 and year 2013. No retirement date, no mothballing and no owner change is listed. The DANR Title V permit with effective date July 9, 2025 still lists turbines 2A and 2B and raises their allowed use once the old unit 1 is taken out of service. I found no announcement of a change of owner or a retirement."
+  },
+  {
+   "gem_unit_id": "G100001093568",
+   "unit_name": "3",
+   "findings": {
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf"
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a re-check that unit 3, the Hub City Energy Park, is still in the pre-construction stage. It is. The value does not change.\n\nWhere to find it:\n- Open the South Dakota Public Utilities Commission docket page at https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx. It shows docket EL26-031 filed 10/02/26 and still Pending.\n- Open the application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf. Section 26.1 says the plant is planned for service in the second quarter of 2030. The schedule table says plant construction starts in Q4 2027 or Q1 2028.\n\nWhy it stays pre-construction:\n- A permit application has been filed and no work has begun. The application says construction would start in late 2027 or early 2028.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2026,
+       "period": "October",
+       "sources": [
+        "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+        "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf"
+       ],
+       "note": "NorthWestern Energy filed its application for an energy conversion facility permit with the state commission on October 2, 2026. The docket page lists Date Filed 10/02/26. The earlier notice of intent was filed on October 31, 2025 in docket EL25-038, but a notice of intent is not the application."
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "October 2, 2026: NorthWestern Energy filed its application with the South Dakota Public Utilities Commission for a permit to build the Hub City Energy Park near Aberdeen. It is three Solar Titan 350 simple cycle gas turbines of about 131 MW. Construction is expected to start in late 2027 or early 2028, with service in the second quarter of 2030.",
+     "refs": [
+      "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf"
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the new line for Status Detail, which also answers the validation report item that the pre-construction step has no date.\n\nWhere to find it:\n- The docket page at https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx says Date Filed 10/02/26.\n- The company letter at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf is dated October 2, 2026 and is headed as a letter regarding the application.\n- The application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, executive summary and section 26.1, gives the three turbines, the construction start and the second quarter 2030 service date.\n\nDate choice:\n- The pre-construction step is dated by the application filing, which is October 2, 2026. The notice of intent from October 31, 2025 came first but is not the application.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2026,
+       "period": "October",
+       "sources": [
+        "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+        "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf"
+       ],
+       "note": "Application for the energy conversion facility permit filed October 2, 2026."
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The planned start year of 2030 is confirmed. This is a projected date, so the human adds a new scheduled event with Event Year 2030 and Source Year 2026, and does not change an existing event.\n\nWhere to find it:\n- The application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, section 26.1, says 'The Project is planned to be placed into service in the second quarter of 2030'.\n- The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, section on Aberdeen 3, says the plant is expected 'when completed in the 2030 timeframe'.",
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Solar Turbines: Titan 350",
+     "refs": [
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+      "https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf"
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The brief shows no turbine make or model. Both company filings name it.\n\nWhere to find it:\n- The application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, the section on project need says NorthWestern 'secured three Solar Turbines Titan 350 CTs'. Here CT means combustion turbine.\n- The notice of intent at https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf says 'three Solar Titan 350 simple-cycle combustion turbines, each with a nameplate capacity of 43.7 megawatts'.",
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf"
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The value gas turbine is confirmed. The application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, executive summary says 'The Project is configured as a simple cycle CT facility'. There is no steam turbine and no combined cycle.",
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Backup Power value stays no. The plant serves the grid, not a data center or a single customer.\n\nWhere to find it:\n- Open the 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf and read the Aberdeen 3 section on page 1. It calls the plant 'a proposed simple cycle natural gas-fired generation facility being developed to address growing electricity demand and to improve the reliability of the grid'. It is expected to give about 91 MW of accredited capacity in the Southwest Power Pool.\n- The plan implies the value but does not use the words backup power.",
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Operator(s)",
+    "CHP",
+    "Latest Activity"
+   ],
+   "notes": "This is the Hub City Energy Park, called Aberdeen 3 in the ten-year plan. It matches the Southwest Power Pool request ERAS-2025-035 for 127.7 MW and the docket EL26-031. The capacity in GEM of 131.1 MW is three turbines of 43.7 MW. The company filings say about 131 MW gross and 131.2 MW nameplate, so the value is left as it is. Latest Activity is left alone because the project is moving, with an application filed in October 2026 and a public input meeting on November 23, 2026. The application says NorthWestern will own, operate and maintain the plant, but GEM's operator box is blank and I did not look up a new entity for it. CHP was not found in any dataset."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001093568",
+   "concern_type": "Owner(s)",
+   "question": "Is NorthWestern Energy Group Inc the right owner of Aberdeen?",
+   "finding": "The commission application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, executive summary says the plant will be owned and operated by NorthWestern Energy Public Service Corporation doing business as NorthWestern Energy. GEM shows NorthWestern Energy Group Inc.",
+   "recommendation": "Ask the project manager whether the holding company or the utility should be the owner. Leave the value as it is until then.",
+   "note": "GEM's owner came from an EIA table in 2018. The EIA table for October 2026 names the entity NorthWestern Energy - (SD). A search of the entity list found no entity named NorthWestern Energy Public Service Corporation, and I did not search the full entity system.",
+   "refs": [
+    "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf"
+   ],
+   "proposed_value": {
+    "Owner(s)": "NorthWestern Energy Public Service Corporation [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100001093568",
+   "concern_type": "identity",
+   "question": "Should unit 3 be renamed since EIA uses 3 and 4 for the new turbines?",
+   "finding": "EIA lists generators 3 and 4 at Aberdeen as the two new 16 MW turbines due in December 2026. GEM's unit 3 is the Hub City Energy Park of 131.1 MW due in 2030.",
+   "recommendation": "Keep GEM unit 3 for the Hub City Energy Park and add the new turbines as units 5A and 5B as staged. Check the ID match when the other IDs are typed in.",
+   "note": "The Hub City Energy Park is the Southwest Power Pool request ERAS-2025-035 and docket EL26-031. It does not match EIA generators 3 and 4, which belong to the replacement of unit 1.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001093568",
+   "concern_type": "Status",
+   "question": "Should the pre-construction date use the October 2025 notice of intent instead?",
+   "finding": "The notice of intent was filed on October 31, 2025 in docket EL25-038 and the application on October 2, 2026 in docket EL26-031.",
+   "recommendation": "Use October 2026 as staged, because the manual dates pre-construction by the permit application.",
+   "note": "The two dockets are at https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf and https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx.",
+   "refs": [
+    "https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf",
+    "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000402140",
+   "plant_name": "Aberdeen power station",
+   "unit_name": "5A and 5B",
+   "fields": {
+    "Unit name": "5A and 5B",
+    "Fuel": "fossil gas: natural gas",
+    "Capacity (MW)": "33.1",
+    "Number Of Engines": "2",
+    "Capacity Per Engine": "16.5",
+    "Status": "construction",
+    "Turbine/Engine Technology": "gas turbine",
+    "Equipment Manufacturer/Model": "Solar Turbines: Titan 130",
+    "Start year": "2026",
+    "Owner(s)": "NorthWestern Energy Group Inc [100%]",
+    "Conversion/replacement?": "replacement"
+   },
+   "refs": {
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+    ],
+    "Capacity Data Source": [
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+    ],
+    "Fuel Data Source": [
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "tier": "medium",
+   "independent": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": 2024,
+     "period": "August",
+     "sources": [
+      "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+     ],
+     "note": "The state air quality program received the construction permit application for the two new turbines on August 14, 2024."
+    },
+    {
+     "status": "construction",
+     "year": 2026,
+     "period": "",
+     "period_note": "No construction start date was found. The October 2026 EIA table says the units are more than 50 percent complete and the 2026 ten-year plan says the work is under way. 2026 is the earliest report of work under way that I found.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+     ],
+     "note": "The EIA-860M table for October 2026 lists generators 3 and 4 as under construction, more than 50 percent complete."
+    }
+   ],
+   "researcher_notes": "This is a pair of new gas turbines at the Aberdeen Generating Station that GEM does not list. They replace the old unit 1.\n\nWhere to find it:\n- The DANR statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis, Table 1-2, lists units 5A and 5B as 'Solar Turbines, Model Titan 130 PG, simple cycle combustion turbine fired on natural gas' at 16.530 megawatts each. The background section says the application was received on August 14, 2024. The same document says the old unit 1 must be made inoperable.\n- The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, in the section on changes in status of facilities on page 8, says 'The existing AGS unit #1 will be replaced with two natural gas turbines for a total of 33MW'. It says the work is expected to be complete by the end of 2026.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 3338 Aberdeen CT, generators 3 and 4: 16.0 MW each, natural gas fired combustion turbines, status 'Under construction, more than 50 percent complete', planned operation December 2026.\n\nWhy the numbers differ:\n- EIA shows 16.0 MW each. The air permit shows 16.53 MW each. I used the permit, which gives 33.1 MW in total.\n\nName:\n- EIA calls these generators 3 and 4, which clashes with GEM's unit 3 for the Hub City Energy Park. I used the permit names 5A and 5B.",
+   "verifications": [
+    {
+     "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402140",
+   "plant_name": "Aberdeen power station",
+   "unit_name": "1",
+   "fields": {
+    "Unit name": "1",
+    "Fuel": "fossil liquids: fuel oil",
+    "Capacity (MW)": "28.8",
+    "Status": "operating",
+    "Turbine/Engine Technology": "gas turbine",
+    "Start year": "1978",
+    "Owner(s)": "NorthWestern Energy Group Inc [100%]"
+   },
+   "refs": {
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Capacity Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+    ],
+    "Fuel Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "tier": "high",
+   "independent": true,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": 1978,
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "The EIA-860M table gives operating month 5 and year 1978 for generator GT1."
+    }
+   ],
+   "researcher_notes": "This is the old oil-fired turbine at the Aberdeen Generating Station, which GEM does not list. It is still listed as operating and is to be replaced by the two new turbines.\n\nWhere to find it:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3338 Aberdeen CT, generator GT1: 28.8 MW, status Operating, technology Petroleum Liquids, energy source DFO which means distillate fuel oil, operating month 5 and year 1978.\n- The DANR statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis, Table 1-1 on page 3, lists unit 1 as a 'General Electric combustion turbine ... fired on distillate oil' at 28,800 kilowatts. It says it was built in 1976. EIA gives 1978 for the start of operation, which I used.\n- The 2026 ten-year plan says unit 1 will be replaced by the end of 2026. The statement of basis says it must be made inoperable within 180 days after the new turbines run. I did not set a retirement year because no source gives one.",
+   "verifications": [
+    {
+     "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "entity_name": "NorthWestern Energy Group Inc",
+   "role": "owner",
+   "lookup_result": "Entity 'NorthWestern Energy Group Inc' appears on 14 units in the United States. Reuse the existing entity."
+  },
+  {
+   "entity_name": "NorthWestern Energy Public Service Corporation",
+   "role": "owner",
+   "lookup_result": "Local lookup found nothing. The full entity system was not searched. Raised as a question, not staged."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 3338 on the Operating and Planned sheets."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+   "used_for": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Hub City Energy Park application, read in full."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Notice of intent."
+  },
+  {
+   "url": "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Docket page."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Company letter of October 2, 2026."
+  },
+  {
+   "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+   "used_for": [
+    "Backup Power",
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "Air permit statement of basis."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+   "used_for": [
+    "Start year",
+    "newunits"
+   ],
+   "outcome": "verified",
+   "note": "2026 ten-year plan."
+  },
+  {
+   "url": "https://northwesternenergy.com/about-us/our-projects/aberdeen-iii-natural-gas-plant",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "fetch.py returned HTTP 404 for this address on December 8, 2026. A search result lists it, so it may be a redirect problem. Not cited."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/july_generator2021.xlsx",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing source kept as is. Not reopened."
+  },
+  {
+   "url": "https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_12072026-1502",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "Council agenda lists participation in the Local Review Committee for the commission docket. Not needed for a value."
+  }
+ ]
+}

@@ -102,3 +102,10 @@ def test_outputs_and_contract(tmp_path, monkeypatch):
     assert (tmp_path / "permits" / "L1.md").exists() and "Amazon SSJ1" in (tmp_path / "permits" / "_unmatched.md").read_text()
     for f in on_disk["matched"] + on_disk["unmatched"]:
         assert {"key", "name", "source", "permits", "applications", "docs", "equipment"} <= set(f)
+
+
+def test_find_search_keeps_every_facility_on_the_page():
+    html = ("<div><span>182345</span> Facility Name <b>CORESITE REAL ESTATE 900 N ALAMEDA</b> Facility Address: 900 N ALAMEDA ST, LOS ANGELES, CA 90012 Status: Active</div>"
+            "<div><span>190001</span> Facility Name <b>CORESITE REAL ESTATE 624 S GRAND</b> Facility Address: 624 S GRAND AVE, LOS ANGELES, CA 90017 Status: Active</div>")
+    hits = h.parse_find_search(html)
+    assert [x["id"] for x in hits] == ["182345", "190001"]

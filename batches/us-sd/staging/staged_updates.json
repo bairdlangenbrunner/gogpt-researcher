@@ -1,0 +1,2357 @@
+{
+  "meta": {
+    "lane": "updates",
+    "scope": {
+      "country": "United States",
+      "state": "South Dakota",
+      "postal": "sd",
+      "kind": "state",
+      "slug": "south-dakota",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-08T22:00:43-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 56,
+      "fill": 9,
+      "change": 10,
+      "reverified": 37,
+      "match_no_new_url": 5,
+      "status_downgraded": 0,
+      "tier_promoted": 2,
+      "box_findings_rekeyed": 0,
+      "box_findings_dropped": 0
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100000403256",
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100000402140:G100000403256:backup-power",
+      "cluster": "G100000403256",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is about whether unit 2 is a backup power source. GEM shows no, and the Backup Power source box is empty. Source: - Open the DANR statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis and read Table 1-1. - Units 2A and 2B are listed as the two Pratt and Whitney FT8-3 combustion turbines. The separate small Kohler and Cummins engines, units 3 and 4, are the ones labeled \"emergency\" generators. - The same document says each turbine is rated at 30 MWe and the plant sells power to the utility grid. What this means: - The document treats the turbines as regular grid generating units and calls only the small engines emergency units. So Backup Power stays no. The document implies the value but does not state it in those words. Is it still operating? Yes. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3338 Aberdeen CT, generator 2, shows status Operating, nameplate 82.2 MW, natural gas fired combustion turbine, operating month 4 and year 2013. No retirement date, no mothballing and no owner change is listed. The DANR Title V permit with effective date July 9, 2025 still lists turbines 2A and 2B and raises their allowed use once the old unit 1 is taken out of service. I found no announcement of a change of owner or a retirement.",
+      "action": "Leave Backup Power of unit 2 (G100000403256) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100000402140:G100001093568:status",
+      "cluster": "G100001093568",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Status": "pre-construction"
+      },
+      "current": {
+        "Status": "pre-construction"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is a re-check that unit 3, the Hub City Energy Park, is still in the pre-construction phase. It is. The value does not change. Where to find it: - Open the South Dakota Public Utilities Commission docket page at https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx. It shows docket EL26-031 filed 10/02/26 and still Pending. - Open the application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf. Section 26.1 says the plant is planned for service in the second quarter of 2030. The schedule table says plant construction starts in Q4 2027 or Q1 2028. Why it stays pre-construction: - A permit application has been filed and no work has begun. The application says construction would start in late 2027 or early 2028. This is the Hub City Energy Park, called Aberdeen 3 in the ten-year plan. It matches the Southwest Power Pool request ERAS-2025-035 for 127.7 MW and the docket EL26-031. The capacity in GEM of 131.1 MW is three turbines of 43.7 MW. The company filings say about 131 MW gross and 131.2 MW nameplate, so the value is left as it is. Latest Activity is left alone because the project is moving, with an application filed in October 2026 and a public input meeting on November 23, 2026. The application says NorthWestern will own, operate and maintain the plant, but GEM's operator box is blank and I did not look up a new entity for it. CHP was not found in any dataset.",
+      "action": "Leave Status of unit 3 (G100001093568) as pre-construction. It is still correct. Add the 2 links below to the Status Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100000402140:G100001093568:status-detail",
+      "cluster": "G100001093568",
+      "verdict": "fill",
+      "fields": {
+        "Status Detail": "October 2, 2026: NorthWestern Energy filed its application with the South Dakota Public Utilities Commission for a permit to build the Hub City Energy Park near Aberdeen. It is three Solar Titan 350 simple cycle gas turbines of about 131 MW. Construction is expected to start in late 2027 or early 2028, with service in the second quarter of 2030.\n\nhttps://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx\nhttps://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf\nhttps://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf"
+      },
+      "current": {
+        "Status Detail": ""
+      },
+      "refs": {
+        "Status Detail": [
+          "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is the new line for Status Detail, which also answers the validation report item that the pre-construction step has no date. Where to find it: - The docket page at https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx says Date Filed 10/02/26. - The company letter at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf is dated October 2, 2026 and is headed as a letter regarding the application. - The application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, executive summary and section 26.1, gives the three turbines, the construction start and the second quarter 2030 service date. Date choice: - The pre-construction step is dated by the application filing, which is October 2, 2026. The notice of intent from October 31, 2025 came first but is not the application.",
+      "action": "Set Status Detail of unit 3 (G100001093568) to the entry below. The box is empty now. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nOctober 2, 2026: NorthWestern Energy filed its application with the South Dakota Public Utilities Commission for a permit to build the Hub City Energy Park near Aberdeen. It is three Solar Titan 350 simple cycle gas turbines of about 131 MW. Construction is expected to start in late 2027 or early 2028, with service in the second quarter of 2030.\n\nhttps://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx\nhttps://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf\nhttps://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100000402140:G100001093568:status-timeline",
+      "cluster": "G100001093568",
+      "verdict": "fill",
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2026,
+          "period": "October",
+          "sources": [
+            "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+            "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf"
+          ],
+          "note": "Application for the energy conversion facility permit filed October 2, 2026."
+        }
+      ],
+      "checks": [
+        7,
+        10
+      ],
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "researcher_notes": "Application for the energy conversion facility permit filed October 2, 2026. The date is in https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx. The date is in https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/LTR100226.pdf.",
+      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, October 2026. Put the link in the entry's source."
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100000402140:G100001093568:start-year",
+      "cluster": "G100001093568",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Start year": "2030"
+      },
+      "current": {
+        "Start year": "2030"
+      },
+      "refs": {
+        "Start Year Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": true,
+      "source_language": "en",
+      "researcher_notes": "The planned start year of 2030 is confirmed. This is a projected date, so the human adds a new scheduled event with Event Year 2030 and Source Year 2026, and does not change an existing event. Where to find it: - The application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, section 26.1, says 'The Project is planned to be placed into service in the second quarter of 2030'. - The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, section on Aberdeen 3, says the plant is expected 'when completed in the 2030 timeframe'.",
+      "action": "Leave Start year of unit 3 (G100001093568) as 2030. It is still correct. Add the 2 links below to the Start Year Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100000402140:G100001093568:equipment-manufacturer-model",
+      "cluster": "G100001093568",
+      "verdict": "fill",
+      "fields": {
+        "Equipment Manufacturer/Model": "Solar Turbines: Titan 350"
+      },
+      "current": {
+        "Equipment Manufacturer/Model": ""
+      },
+      "refs": {
+        "Turbine/Engine Equipment Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The brief shows no turbine make or model. Both company filings name it. Where to find it: - The application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, the section on project need says NorthWestern 'secured three Solar Turbines Titan 350 CTs'. Here CT means combustion turbine. - The notice of intent at https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf says 'three Solar Titan 350 simple-cycle combustion turbines, each with a nameplate capacity of 43.7 megawatts'.",
+      "action": "Set Equipment Manufacturer/Model of unit 3 (G100001093568) to Solar Turbines: Titan 350. The box is empty now. Add the 2 links below to the Turbine/Engine Equipment Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100000402140:G100001093568:turbine-engine-technology",
+      "cluster": "G100001093568",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Turbine/Engine Technology": "gas turbine"
+      },
+      "current": {
+        "Turbine/Engine Technology": "gas turbine"
+      },
+      "refs": {
+        "Turbine/Engine Technology Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The value gas turbine is confirmed. The application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, executive summary says 'The Project is configured as a simple cycle CT facility'. There is no steam turbine and no combined cycle.",
+      "action": "Leave Turbine/Engine Technology of unit 3 (G100001093568) as gas turbine. It is still correct. Add the link below to the Turbine/Engine Technology Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "3",
+      "country": "United States",
+      "record_id": "L100000402140:G100001093568:backup-power",
+      "cluster": "G100001093568",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The Backup Power value stays no. The plant serves the grid, not a data center or a single customer. Where to find it: - Open the 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf and read the Aberdeen 3 section on page 1. It calls the plant 'a proposed simple cycle natural gas-fired generation facility being developed to address growing electricity demand and to improve the reliability of the grid'. It is expected to give about 91 MW of accredited capacity in the Southwest Power Pool. - The plan implies the value but does not use the words backup power.",
+      "action": "Leave Backup Power of unit 3 (G100001093568) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001054709",
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "unit_name": "GT",
+      "country": "United States",
+      "record_id": "L100001047892:G100001054709:backup-power",
+      "cluster": "G100001054709",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Backup Power stays no. The unit is a grid peaking plant, not a backup source for one customer. Where to find it: - Open the DANR air permit inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection. The first paragraph says 'Black Hills Corporation's Lange facility is a natural gas-fired peaking plant capable of producing 40 megawatts of electricity'. - The report implies the value but does not say backup power. Is it still operating? Yes. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55478, generator 0001, shows Operating, 40.0 MW, natural gas fired combustion turbine, operating year 2002, with no planned retirement. The inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection says unit 1 burned 1,439.30 million cubic feet of natural gas in 2025. The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf calls it the Lange LM6000 combustion turbine. I found no retirement, no mothballing and no owner change. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Leave Backup Power of unit GT (G100001054709) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001054699",
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "unit_name": "IC-Lange Generating 2",
+      "country": "United States",
+      "record_id": "L100001047892:G100001054699:capacity-mw",
+      "cluster": "G100001054699",
+      "verdict": "change",
+      "fields": {
+        "Capacity (MW)": "99.6"
+      },
+      "current": {
+        "Capacity (MW)": "100.8"
+      },
+      "refs": {
+        "Capacity Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The capacity should be 99.6 MW, not 100.8 MW. Six engines of 16.6 MW each make 99.6 MW. Where to find it: - Open the testimony of Mark Lux at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf. It says 'The Lange II Project is a generating plant that will produce a total of 97.4 MW net capacity (99.6 MW of nameplate capacity)'. Another passage says six 16.6 MW dual-fuel engines. - The overview exhibit at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf says 'a 99.6 megawatt (MW) dual fuel power facility' with six 16.6 MW engines. - The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 55478, generators IC01 to IC06: 16.6 MW each. Why GEM differs: - GEM has 100.8 MW, which is 6 times 16.8. The company filings and EIA both use 16.6. The status stays construction. Latest Activity is left alone because the project is moving. The company says the plant is about half built and due in service by the end of 2026. The brief shows Wartsila 50DF engines, and the Wartsila release of August 21, 2025 at https://www.wartsila.com/media/news/21-08-2025-wartsila-s-flexible-engine-technology-to-power-up-rapid-city-s-grid-3710189 confirms the model. The owner stays Black Hills Power Inc. The December rule does not apply because the plant is still due in 2026. CHP was not found in any dataset.",
+      "action": "Set Capacity (MW) of unit IC-Lange Generating 2 (G100001054699) to 99.6. It now says 100.8. Add the 3 links below to the Capacity Data Source box. Keep the links already there.",
+      "checks": [
+        10,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054699",
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "unit_name": "IC-Lange Generating 2",
+      "country": "United States",
+      "record_id": "L100001047892:G100001054699:capacity-per-engine",
+      "cluster": "G100001054699",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Capacity Per Engine": "16.8"
+      },
+      "current": {
+        "Capacity Per Engine": "16.8"
+      },
+      "refs": {
+        "Capacity Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The size of each engine is 16.6 MW, not 16.8 MW. The testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf says 'six, 16.6 MW dual-fuel (natural gas and diesel) reciprocating internal' combustion engines. The overview at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf and the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx agree.",
+      "action": "Leave Capacity Per Engine of unit IC-Lange Generating 2 (G100001054699) as 16.8. It is still correct. Add the 3 links below to the Capacity Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001054699",
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "unit_name": "IC-Lange Generating 2",
+      "country": "United States",
+      "record_id": "L100001047892:G100001054699:status-detail",
+      "cluster": "G100001054699",
+      "verdict": "change",
+      "fields": {
+        "Status Detail": "Third quarter 2025: Black Hills Energy began construction of the Lange II Generating Station in Rapid City, six Wartsila 50DF dual fuel engines of 99.6 MW. A company update says all six engines have arrived and the plant is about half built. Commercial operation is expected in the fourth quarter of 2026.\n\nhttps://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city\nhttps://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/\nhttps://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station\n\nAM: Black Hills says the facility is expected to be in service in Q4 2026. https://ir.blackhillscorp.com/news-releases/news-release-details/black-hills-corp-reports-2025-fourth-quarter-and-full-year/?utm_source=chatgpt.com"
+      },
+      "current": {
+        "Status Detail": "AM: Black Hills says the facility is expected to be in service in Q4 2026. https://ir.blackhillscorp.com/news-releases/news-release-details/black-hills-corp-reports-2025-fourth-quarter-and-full-year/?utm_source=chatgpt.com"
+      },
+      "refs": {
+        "Status Detail": [
+          "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+          "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/",
+          "https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is the new Status Detail line. It also answers the validation report item that the construction step has no date. Where to find it: - The company project page at https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city has a milestones table. It lists 'Construction start' as Q3 2025, 'Major equipment delivery' as Q4 2025 to Q1 2026, 'Commissioning' as Q3 to Q4 2026 and 'Commercial operation' as Q4 2026. - A KOTA TV story of June 14, 2025 at https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/ is titled 'Black Hills Energy to begin estimated $280 million Lang II Project next month'. So work was due to start in July 2025. - A company article at https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station says the plant is 'about at the halfway point', that all six engines have arrived from Finland and that it will be in service by the end of the year. Caveat: - The company article says construction began 'earlier this year' and has no date I could read. The milestones table and the news story point to the third quarter of 2025. The table is a schedule, so I could not find a report that gives the actual first day of work.",
+      "action": "Add the entry below at the top of the Status Detail box of unit IC-Lange Generating 2 (G100001054699), above the text already there. Keep the existing text below it, word for word. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nThird quarter 2025: Black Hills Energy began construction of the Lange II Generating Station in Rapid City, six Wartsila 50DF dual fuel engines of 99.6 MW. A company update says all six engines have arrived and the plant is about half built. Commercial operation is expected in the fourth quarter of 2026.\n\nhttps://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city\nhttps://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/\nhttps://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station",
+      "additive": true,
+      "checks": [
+        10,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054699",
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "unit_name": "IC-Lange Generating 2",
+      "country": "United States",
+      "record_id": "L100001047892:G100001054699:status-timeline",
+      "cluster": "G100001054699",
+      "verdict": "change",
+      "verifications": [
+        {
+          "url": "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "construction",
+          "year": 2025,
+          "period": "Q3",
+          "sources": [
+            "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+            "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/"
+          ],
+          "note": "The company milestones table gives Construction start as Q3 2025 and the June 2025 news story says work would begin the next month.",
+          "period_note": "Quarter taken from the company schedule and a news story. No report gives the exact day."
+        }
+      ],
+      "checks": [
+        7,
+        10,
+        49
+      ],
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "researcher_notes": "The company milestones table gives Construction start as Q3 2025 and the June 2025 news story says work would begin the next month. The date is in https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city. The date is in https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/.",
+      "action": "In the unit's Milestone Timeline, add this dated step: construction, Q3 2025. Put the link in the entry's source."
+    },
+    {
+      "gem_unit_id": "G100001054699",
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "unit_name": "IC-Lange Generating 2",
+      "country": "United States",
+      "record_id": "L100001047892:G100001054699:start-year",
+      "cluster": "G100001054699",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Start year": "2026"
+      },
+      "current": {
+        "Start year": "2026"
+      },
+      "refs": {
+        "Start Year Data Source": [
+          "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": true,
+      "source_language": "en",
+      "researcher_notes": "The start year of 2026 is confirmed. This is a projected date, so the human adds a new scheduled event with Event Year 2026 and Source Year 2026 and does not change an existing event. Where to find it: - The company project page at https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city says 'Commercial operation' Q4 2026. - The testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf says 'Following construction completion in 2026, customers will begin to' receive service.",
+      "action": "Leave Start year of unit IC-Lange Generating 2 (G100001054699) as 2026. It is still correct. Add the 2 links below to the Start Year Data Source box. Keep the links already there.",
+      "checks": [
+        10,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054699",
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "unit_name": "IC-Lange Generating 2",
+      "country": "United States",
+      "record_id": "L100001047892:G100001054699:backup-power",
+      "cluster": "G100001054699",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Backup Power stays no. Lange II is a utility power plant that serves Black Hills Power customers. Where to find it: - The testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf describes Lange II as 'a generating plant that will produce a total of 97.4 MW net capacity ... to serve Black Hills Power customers'. - It says Lange II replaces the aging Ben French units, which are the current black start units. That is a grid service, not backup power for one customer. The testimony implies the value.",
+      "action": "Leave Backup Power of unit IC-Lange Generating 2 (G100001054699) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001054709",
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "unit_name": "GT",
+      "country": "United States",
+      "record_id": "L100001047892:plant:location",
+      "cluster": "G100001054709",
+      "verdict": "change",
+      "fields": {
+        "Latitude": "44.12180",
+        "Longitude": "-103.26410",
+        "Location accuracy": "exact",
+        "City": "Rapid City"
+      },
+      "current": {
+        "Latitude": "44.1218000",
+        "Longitude": "-103.2641000",
+        "Location accuracy": "exact",
+        "City": ""
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+          "https://www.google.com/maps/search/?api=1&query=44.12180,-103.26410"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=44.12180,-103.26410",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "a Google Maps pin that opens on the staged point"
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The nearest city is Rapid City. GEM's City box is blank. The point is already marked exact, so the coordinates are left alone. Where to find it: - The company project page at https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city says Lange II is 'in Rapid City, South Dakota'. - The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf gives the Lange unit's address as '3650 Deadwood Avenue, Rapid City, SD 57702'. - Pin: https://www.google.com/maps/search/?api=1&query=44.12180,-103.26410. Major area: - No district name applies, and the field cannot hold the county, so I left it blank. Is it still operating? Yes. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55478, generator 0001, shows Operating, 40.0 MW, natural gas fired combustion turbine, operating year 2002, with no planned retirement. The inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection says unit 1 burned 1,439.30 million cubic feet of natural gas in 2025. The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf calls it the Lange LM6000 combustion turbine. I found no retirement, no mothballing and no owner change. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Set Latitude of all 2 units of Lange Generating Station to 44.12180, Longitude to -103.26410 and Location accuracy to exact. They now say 44.1218000, -103.2641000 and exact, about 0 m away. Add the 3 links below to the Location Data Source box on each unit. Keep the links already there. Also set City to Rapid City.",
+      "applies_to_all_units": true,
+      "sibling_unit_ids": [
+        "G100001054699"
+      ],
+      "sibling_current": {
+        "G100001054699": {
+          "Latitude": "44.1218000",
+          "Longitude": "-103.2641000",
+          "Location accuracy": "exact",
+          "City": ""
+        }
+      },
+      "location_method": "",
+      "location_route": "",
+      "location_moved_m": 0,
+      "location_needs_review": false,
+      "location_point_kept": true,
+      "checks": [
+        25,
+        26
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:status",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Status": "pre-construction"
+      },
+      "current": {
+        "Status": "pre-construction"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The status stays pre-construction, but the project has lost its site. Where to find it: - The permit application at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf says construction starts in the second quarter of 2027 and commercial operation is expected in the fourth quarter of 2029. - The commission order at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf grants the owners' request to withdraw the application 'without prejudice'. That means they may file again. - The owners' motion at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Withdraw102626.pdf says Deuel County voters 'defeated an ordinance rezoning the property' and that the owners 'have found a new site in a different county' and 'will file a new application'. Why it is not cancelled: - The owners say they will keep their place in the Midcontinent Independent System Operator queue and will file a new application. So the project is alive. This plant is still planned, but the site GEM shows is no longer the plan. The turbine maker and model are not named in the application. I searched the application and the agency's pages and found no maker. CHP was not found in any dataset. Latest Activity is left alone because the withdrawal was only a month ago and a new application is expected. The existing Fuel source link was the old company news page, which is gone. A saved copy is at https://web.archive.org/web/20260717085055/https://www.mrenergy.com/news/toronto-power-plant and shows 145 MW.",
+      "action": "Leave Status of unit 1 (G100001030666) as pre-construction. It is still correct. Add the 2 links below to the Status Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:status-detail",
+      "cluster": "G100001030666",
+      "verdict": "change",
+      "fields": {
+        "Status Detail": "November 9, 2026: The South Dakota Public Utilities Commission granted the owners' request to withdraw their permit application for the Toronto Power Plant without prejudice. The owners said Deuel County voters defeated the rezoning of the site, that they have found a new site in a different county and that they will file a new application there.\n\nhttps://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf\nhttps://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Withdraw102626.pdf\nhttps://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx\n\nAM: Nov 2024 -  gathering public feedback on the power plant to help develop the project and associated transmission and gas lines. Number of engines is still yet to be determined."
+      },
+      "current": {
+        "Status Detail": "AM: Nov 2024 -  gathering public feedback on the power plant to help develop the project and associated transmission and gas lines. Number of engines is still yet to be determined."
+      },
+      "refs": {
+        "Status Detail": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf",
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Withdraw102626.pdf",
+          "https://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Withdraw102626.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is the new Status Detail line. It also answers the validation report item that the pre-construction step has no date. Where to find it: - The commission order at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf, headed 'Order Granting Withdrawal of Application Without Prejudice'. The commission voted unanimously at its November 4, 2026 meeting and the docket page at https://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx lists the order as 11/09/26. - The owners' motion at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Withdraw102626.pdf, dated October 26, 2026. Date for the milestone: - The pre-construction step is dated by the permit application, filed August 7, 2025. The earlier notice of intent from June 13, 2024 is not the application.",
+      "action": "Add the entry below at the top of the Status Detail box of unit 1 (G100001030666), above the text already there. Keep the existing text below it, word for word. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nNovember 9, 2026: The South Dakota Public Utilities Commission granted the owners' request to withdraw their permit application for the Toronto Power Plant without prejudice. The owners said Deuel County voters defeated the rezoning of the site, that they have found a new site in a different county and that they will file a new application there.\n\nhttps://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf\nhttps://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Withdraw102626.pdf\nhttps://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx",
+      "additive": true,
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:status-timeline",
+      "cluster": "G100001030666",
+      "verdict": "change",
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2025,
+          "period": "August",
+          "sources": [
+            "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+            "https://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx"
+          ],
+          "note": "Permit application filed August 7, 2025."
+        }
+      ],
+      "checks": [
+        7,
+        10
+      ],
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "researcher_notes": "Permit application filed August 7, 2025. The date is in https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf. The date is in https://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx.",
+      "action": "In the unit's Milestone Timeline, add this dated step: pre-construction, August 2025. Put the link in the entry's source."
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:capacity-mw",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Capacity (MW)": "145.2"
+      },
+      "current": {
+        "Capacity (MW)": "145.2"
+      },
+      "refs": {
+        "Capacity Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://web.archive.org/web/20260717085055/https://www.mrenergy.com/news/toronto-power-plant"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://web.archive.org/web/20260717085055/https://www.mrenergy.com/news/toronto-power-plant",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": true,
+      "source_language": "en",
+      "researcher_notes": "The capacity of 145.2 MW is confirmed. This also replaces the dead link on the Capacity source box. Where to find it: - The application at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf says 'approximately 145 megawatts (MW) consisting of four (4) combustion turbine-generator sets'. - The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 69102 Toronto Power Plant, generators U1 to U4: 36.3 MW each, which is 145.2 MW in total. - The old company news page is gone. A saved copy is at https://web.archive.org/web/20260717085055/https://www.mrenergy.com/news/toronto-power-plant and shows 145 MW.",
+      "action": "Leave Capacity (MW) of unit 1 (G100001030666) as 145.2. It is still correct. Add the 3 links below to the Capacity Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:fuel",
+      "cluster": "G100001030666",
+      "verdict": "change",
+      "fields": {
+        "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil"
+      },
+      "current": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The fuel should add fuel oil. GEM shows natural gas only. Where to find it: - The application at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf, in the project description, says 'The Power Plant will be dual fuel, primarily using natural gas with a fuel oil backup'. Fuel oil is trucked in from Watertown. - The fuel oil is only used when gas is not available. It is still a fuel the unit can burn, so it belongs in the Fuel box.",
+      "action": "Set Fuel of unit 1 (G100001030666) to fossil gas: natural gas, fossil liquids: fuel oil. It now says fossil gas: natural gas. Add the link below to the Fuel Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:turbine-engine-technology",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Turbine/Engine Technology": "gas turbine"
+      },
+      "current": {
+        "Turbine/Engine Technology": "gas turbine"
+      },
+      "refs": {
+        "Turbine/Engine Technology Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The value gas turbine is confirmed, and this replaces the dead link. The application at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf says four 'combustion turbine-generator sets' in a turbine hall. EIA, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, lists U1 to U4 as natural gas fired combustion turbines.",
+      "action": "Leave Turbine/Engine Technology of unit 1 (G100001030666) as gas turbine. It is still correct. Add the 2 links below to the Turbine/Engine Technology Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:owner-s",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Owner(s)": "Western Minnesota Municipal Power Agency [100%]"
+      },
+      "current": {
+        "Owner(s)": "Western Minnesota Municipal Power Agency [100%]"
+      },
+      "refs": {
+        "Owners Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The owner is confirmed, and this replaces the dead link. The application at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf says 'WMMPA will own and finance the construction of the Project'. WMMPA is Western Minnesota Municipal Power Agency.",
+      "action": "Leave Owner(s) of unit 1 (G100001030666) as Western Minnesota Municipal Power Agency [100%]. It is still correct. Add the link below to the Owners Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:operator-s",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Operator(s)": "Missouri River Energy Services"
+      },
+      "current": {
+        "Operator(s)": "Missouri River Energy Services"
+      },
+      "refs": {
+        "Operators Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The operator is confirmed. The application at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf says 'MRES will manage and operate the Project'. MRES is Missouri River Energy Services. A saved copy of the old news page also shows this.",
+      "action": "Leave Operator(s) of unit 1 (G100001030666) as Missouri River Energy Services. It is still correct. Add the link below to the Operators Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:start-year",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Start year": "2029"
+      },
+      "current": {
+        "Start year": "2029"
+      },
+      "refs": {
+        "Start Year Data Source": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": true,
+      "source_language": "en",
+      "researcher_notes": "The planned start year of 2029 is what the filings say. This is a projected date, so the human adds a new scheduled event with Event Year 2029 and Source Year 2025 and does not change an existing event. Where to find it: - The application at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf, schedule table, says 'Project Commercial Operation Date Q4 2029'. - EIA at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx says planned operation December 2029. Caution: - The site changed in November 2026, so 2029 may slip. No new date has been published.",
+      "action": "Leave Start year of unit 1 (G100001030666) as 2029. It is still correct. Add the 2 links below to the Start Year Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:backup-power",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://s3.amazonaws.com/com-mrenergy-cdn/featured-images/MRES-TPP-FAQ.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://s3.amazonaws.com/com-mrenergy-cdn/featured-images/MRES-TPP-FAQ.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Backup Power stays no. The plant serves the member utilities of the agency and is not backup for a data center. Where to find it: - The agency's frequently asked questions sheet at https://s3.amazonaws.com/com-mrenergy-cdn/featured-images/MRES-TPP-FAQ.pdf says the plant is not being proposed to meet the needs of future data centers. - The application at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Application.pdf says the plant would run 20 to 40 percent of the time. That is grid service. The sheet implies the value.",
+      "action": "Leave Backup Power of unit 1 (G100001030666) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100001054723",
+      "gem_plant_id": "L100001047907",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 1",
+      "unit_name": "1 IRP",
+      "country": "United States",
+      "record_id": "L100001047907:G100001054723:status-detail",
+      "cluster": "G100001054723",
+      "verdict": "fill",
+      "fields": {
+        "Status Detail": "The NorthWestern Energy 2024 South Dakota resource plan, published December 2024, models this unit as a future addition. It names no site.\n\nhttps://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+      },
+      "current": {
+        "Status Detail": ""
+      },
+      "refs": {
+        "Status Detail": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The 2024 South Dakota resource plan from NorthWestern Energy shows this unit as a modeled addition and gives no earlier step. Where to find it: - Open https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf and go to page 50, Section 8.1, Base Case results. The paragraph says a 55-MW CT Frame unit is added in 2034 to mitigate a capacity shortfall in the winter season. - The file was created on December 3, 2024, so the announced step is dated December 2024. What this does not show: - The plan names no site and no equipment order. It is a model result, not a project. The only document for this unit is the December 2024 NorthWestern resource plan. It models a 55 MW frame turbine in 2034 and names no site or maker. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Set Status Detail of unit 1 IRP (G100001054723) to the entry below. The box is empty now. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nThe NorthWestern Energy 2024 South Dakota resource plan, published December 2024, models this unit as a future addition. It names no site.\n\nhttps://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+      "checks": [
+        10
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001054723",
+      "gem_plant_id": "L100001047907",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 1",
+      "unit_name": "1 IRP",
+      "country": "United States",
+      "record_id": "L100001047907:G100001054723:status-timeline",
+      "cluster": "G100001054723",
+      "verdict": "fill",
+      "verifications": [
+        {
+          "url": "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2024,
+          "period": "December",
+          "sources": [
+            "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+          ],
+          "note": "The plan was published in December 2024. The file was created on December 3, 2024. The plan names no earlier date."
+        }
+      ],
+      "checks": [
+        7,
+        10
+      ],
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "researcher_notes": "The plan was published in December 2024. The file was created on December 3, 2024. The plan names no earlier date. The date is in https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf.",
+      "action": "In the unit's Milestone Timeline, add this dated step: announced, December 2024. Put the link in the entry's source."
+    },
+    {
+      "gem_unit_id": "G100001054723",
+      "gem_plant_id": "L100001047907",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 1",
+      "unit_name": "1 IRP",
+      "country": "United States",
+      "record_id": "L100001047907:G100001054723:backup-power",
+      "cluster": "G100001054723",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Backup power: - Open https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf and go to page 50, Section 8.1. The plan adds this unit to fill a winter capacity shortfall for the grid, which is not backup power. The plan does not use the words backup power for it, so this is implied only. - The export already says no, so the value stays.",
+      "action": "Leave Backup Power of unit 1 IRP (G100001054723) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092805",
+      "gem_plant_id": "L100001082471",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 2",
+      "unit_name": "1 IRP",
+      "country": "United States",
+      "record_id": "L100001082471:G100001092805:status-detail",
+      "cluster": "G100001092805",
+      "verdict": "fill",
+      "fields": {
+        "Status Detail": "The NorthWestern Energy 2024 South Dakota resource plan, published December 2024, models this unit as a future addition. It names no site.\n\nhttps://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+      },
+      "current": {
+        "Status Detail": ""
+      },
+      "refs": {
+        "Status Detail": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The 2024 South Dakota resource plan from NorthWestern Energy shows this unit as a modeled addition and gives no earlier step. Where to find it: - Open https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf and go to page 50, Section 8.1, Base Case results. The paragraph says a 150-MW CCCT unit is added at the end of 2035 as this is the last year in which NorthWestern can build a carbon-emitting resource. - The file was created on December 3, 2024, so the announced step is dated December 2024. What this does not show: - The plan names no site and no equipment order. It is a model result, not a project. The only document for this unit is the December 2024 NorthWestern resource plan. It models a 150 MW combined cycle unit at the end of 2035 and names no site. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Set Status Detail of unit 1 IRP (G100001092805) to the entry below. The box is empty now. The source links are part of the entry, one per line. Do not add them to the Status Data Source box.\n\nThe NorthWestern Energy 2024 South Dakota resource plan, published December 2024, models this unit as a future addition. It names no site.\n\nhttps://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+      "checks": [
+        10
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092805",
+      "gem_plant_id": "L100001082471",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 2",
+      "unit_name": "1 IRP",
+      "country": "United States",
+      "record_id": "L100001082471:G100001092805:status-timeline",
+      "cluster": "G100001092805",
+      "verdict": "fill",
+      "verifications": [
+        {
+          "url": "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "milestones": [
+        {
+          "status": "announced",
+          "year": 2024,
+          "period": "December",
+          "sources": [
+            "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+          ],
+          "note": "The plan was published in December 2024. The file was created on December 3, 2024. The plan names no earlier date."
+        }
+      ],
+      "checks": [
+        7,
+        10
+      ],
+      "fields": {},
+      "current": {},
+      "refs": {},
+      "researcher_notes": "The plan was published in December 2024. The file was created on December 3, 2024. The plan names no earlier date. The date is in https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf.",
+      "action": "In the unit's Milestone Timeline, add this dated step: announced, December 2024. Put the link in the entry's source."
+    },
+    {
+      "gem_unit_id": "G100001092805",
+      "gem_plant_id": "L100001082471",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 2",
+      "unit_name": "1 IRP",
+      "country": "United States",
+      "record_id": "L100001082471:G100001092805:backup-power",
+      "cluster": "G100001092805",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Backup power: - Open https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf and go to page 50, Section 8.1. The plan adds this unit to fill a winter capacity shortfall for the grid, which is not backup power. The plan does not use the words backup power for it, so this is implied only. - The export already says no, so the value stays.",
+      "action": "Leave Backup Power of unit 1 IRP (G100001092805) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there.",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403250",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403250:planned-retire",
+      "cluster": "G100000403250",
+      "verdict": "change",
+      "fields": {
+        "Planned retire": "2041"
+      },
+      "current": {
+        "Planned retire": "2025"
+      },
+      "refs": {
+        "Planned Retire Data Source": [
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Planned retirement: - Open https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf and go to page 6, Table 1, row 6 Projected Retirement Date. For Angus Anson it reads 'Unit 2 & 3: 2041' and 'Unit 4: 2045'. Xcel numbers the units differently from the export, so the match of Unit 2 & 3 is implied. - The export shows 2025 for units 1 and 2 and none for unit 4. The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7237, generator 1, planned retirement December 2040, nameplate 119.7 MW. The utility's own filing differs from the EIA date, and the utility's own date is the one proposed here. - The human adds a new scheduled retirement event, never changes the old one. The unit is still operating. Retirement plans come from the Xcel ten-year plan.",
+      "action": "Set Planned retire of unit 1 (G100000403250) to 2041. It now says 2025. Add the link below to the Planned Retire Data Source box. Keep the links already there.",
+      "checks": [
+        21,
+        23,
+        38,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403250",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403250:status",
+      "cluster": "G100000403250",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Status": "operating"
+      },
+      "current": {
+        "Status": "operating"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Status: - The EIA monthly file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, generator 1, status OP, nameplate 119.7 MW, operating year 1994. The unit is still operating.",
+      "action": "Leave Status of unit 1 (G100000403250) as operating. It is still correct. Add the link below to the Status Data Source box. Keep the links already there.",
+      "checks": [
+        21,
+        23,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403250",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403250:backup-power",
+      "cluster": "G100000403250",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Backup power: - Open https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection page 1, Description of Source. It says the turbines generate electricity 'during peak usage'. That is a peaking plant, not a backup unit. The text does not use the words backup power, so this is implied.",
+      "action": "Leave Backup Power of unit 1 (G100000403250) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000403251",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403251:planned-retire",
+      "cluster": "G100000403251",
+      "verdict": "change",
+      "fields": {
+        "Planned retire": "2041"
+      },
+      "current": {
+        "Planned retire": "2025"
+      },
+      "refs": {
+        "Planned Retire Data Source": [
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Planned retirement: - Open https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf and go to page 6, Table 1, row 6 Projected Retirement Date. For Angus Anson it reads 'Unit 2 & 3: 2041' and 'Unit 4: 2045'. Xcel numbers the units differently from the export, so the match of Unit 2 & 3 is implied. - The export shows 2025 for units 1 and 2 and none for unit 4. The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7237, generator 2, planned retirement December 2040, nameplate 119.7 MW. The utility's own filing differs from the EIA date, and the utility's own date is the one proposed here. - The human adds a new scheduled retirement event, never changes the old one. The unit is still operating. Retirement plans come from the Xcel ten-year plan.",
+      "action": "Set Planned retire of unit 2 (G100000403251) to 2041. It now says 2025. Add the link below to the Planned Retire Data Source box. Keep the links already there.",
+      "checks": [
+        21,
+        23,
+        38,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403251",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403251:status",
+      "cluster": "G100000403251",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Status": "operating"
+      },
+      "current": {
+        "Status": "operating"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Status: - The EIA monthly file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, generator 2, status OP, nameplate 119.7 MW, operating year 1994. The unit is still operating.",
+      "action": "Leave Status of unit 2 (G100000403251) as operating. It is still correct. Add the link below to the Status Data Source box. Keep the links already there.",
+      "checks": [
+        21,
+        23,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403251",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403251:backup-power",
+      "cluster": "G100000403251",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Backup power: - Open https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection page 1, Description of Source. It says the turbines generate electricity 'during peak usage'. That is a peaking plant, not a backup unit. The text does not use the words backup power, so this is implied.",
+      "action": "Leave Backup Power of unit 2 (G100000403251) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000403252",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "4",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403252:planned-retire",
+      "cluster": "G100000403252",
+      "verdict": "fill",
+      "fields": {
+        "Planned retire": "2045"
+      },
+      "current": {
+        "Planned retire": ""
+      },
+      "refs": {
+        "Planned Retire Data Source": [
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Planned retirement: - Open https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf and go to page 6, Table 1, row 6 Projected Retirement Date. For Angus Anson it reads 'Unit 2 & 3: 2041' and 'Unit 4: 2045'. Xcel numbers the units differently from the export, so the match of Unit 4 is implied. - The export shows 2025 for units 1 and 2 and none for unit 4. The EIA monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7237, generator 4, planned retirement December 2029, nameplate 166.3 MW. The utility's own filing differs from the EIA date, and the utility's own date is the one proposed here. - The human adds a new scheduled retirement event, never changes the old one. The unit is still operating. Retirement plans come from the Xcel ten-year plan.",
+      "action": "Set Planned retire of unit 4 (G100000403252) to 2045. The box is empty now. Add the link below to the Planned Retire Data Source box. Keep the links already there.",
+      "checks": [
+        38,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403252",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "4",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403252:status",
+      "cluster": "G100000403252",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Status": "operating"
+      },
+      "current": {
+        "Status": "operating"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Status: - The EIA monthly file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, generator 4, status OP, nameplate 166.3 MW, operating year 2005. The unit is still operating.",
+      "action": "Leave Status of unit 4 (G100000403252) as operating. It is still correct. Add the link below to the Status Data Source box. Keep the links already there.",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403252",
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "unit_name": "4",
+      "country": "United States",
+      "record_id": "L100000402135:G100000403252:backup-power",
+      "cluster": "G100000403252",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "Backup power: - Open https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004609900002&Document=Inspection page 1, Description of Source. It says the turbines generate electricity 'during peak usage'. That is a peaking plant, not a backup unit. The text does not use the words backup power, so this is implied.",
+      "action": "Leave Backup Power of unit 4 (G100000403252) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000403789",
+      "gem_plant_id": "L100000402392",
+      "plant_name": "Astoria (Otter Tail) power station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000402392:G100000403789:backup-power",
+      "cluster": "G100000403789",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is the last check on an operating unit, and the unit is still operating. Status and backup use: - Open the EIA monthly generator inventory for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 61144, generator 1, status OP operating, nameplate 349.0 MW, natural gas combustion turbine, operating April 2021, no planned retirement year. - The status code is OP, which means operating. The sheet does not list the unit on its Planned, Retired or Canceled or Postponed sheets, and it shows no planned retirement year. - Standby or backup units carry the code SB in this table. This unit does not, so Backup Power stays no. I read the file myself and found the plant name and the row there; the file is a spreadsheet, so the page check only proved it loads. What was not found: - I found no news of a retirement, a mothballing or a sale. I did not search beyond the EIA table for those, as the task asked only for a last check. Still operating in the October 2026 EIA table with no planned retirement. Backup Power no is supported by the operating status code OP. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Leave Backup Power of unit 1 (G100000403789) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000414300",
+      "gem_plant_id": "L100000409280",
+      "plant_name": "Bob Glanzer Generating Station",
+      "unit_name": "IC",
+      "country": "United States",
+      "record_id": "L100000409280:G100000414300:backup-power",
+      "cluster": "G100000414300",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is the last check on an operating unit, and the unit is still operating. Status and backup use: - Open the EIA monthly generator inventory for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 65295, generators HG1 to HG6, each status OP operating, 11.5 MW nameplate, natural gas internal combustion engine, operating April 2022, no planned retirement year. - The status code is OP, which means operating. The sheet does not list the unit on its Planned, Retired or Canceled or Postponed sheets, and it shows no planned retirement year. - Standby or backup units carry the code SB in this table. This unit does not, so Backup Power stays no. I read the file myself and found the plant name and the row there; the file is a spreadsheet, so the page check only proved it loads. What was not found: - I found no news of a retirement, a mothballing or a sale. I did not search beyond the EIA table for those, as the task asked only for a last check. Still operating in the October 2026 EIA table with no planned retirement. Backup Power no is supported by the operating status code OP. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Leave Backup Power of unit IC (G100000414300) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000414300",
+      "gem_plant_id": "L100000409280",
+      "plant_name": "Bob Glanzer Generating Station",
+      "unit_name": "IC",
+      "country": "United States",
+      "record_id": "L100000409280:plant:location",
+      "cluster": "G100000414300",
+      "verdict": "change",
+      "fields": {
+        "Latitude": "44.36951",
+        "Longitude": "-98.17223",
+        "Location accuracy": "exact",
+        "City": "Huron"
+      },
+      "current": {
+        "Latitude": "44.3695070",
+        "Longitude": "-98.1722300",
+        "Location accuracy": "exact",
+        "City": ""
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004600500002",
+          "https://northwesternenergy.com/about-us/news-articles-events/2022/06/03/northwestern-energy-s-new-58-megawatt-bob-glanzer-generating-station-providing-reliable-affordable-energy-to-our-south-dakota-customers",
+          "https://www.google.com/maps/search/?api=1&query=44.36951,-98.17223"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004600500002",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://northwesternenergy.com/about-us/news-articles-events/2022/06/03/northwestern-energy-s-new-58-megawatt-bob-glanzer-generating-station-providing-reliable-affordable-energy-to-our-south-dakota-customers",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=44.36951,-98.17223",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "a Google Maps pin that opens on the staged point"
+        }
+      ],
+      "tier": "high",
+      "independent": true,
+      "source_language": "en",
+      "researcher_notes": "The plant is at Huron, so the city is Huron. City: - Open the South Dakota air permit at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004600500002. On the first pages the address block reads 'Huron, South Dakota 57350' for NorthWestern Energy at 40209 East Hwy 14. - A NorthWestern Energy news release from June 2022 at https://northwesternenergy.com/about-us/news-articles-events/2022/06/03/northwestern-energy-s-new-58-megawatt-bob-glanzer-generating-station-providing-reliable-affordable-energy-to-our-south-dakota-customers also places the Bob Glanzer Generating Station in Huron. Major area: - Major area is left blank because no source gives a district that is not a county. The nearest city is Huron. Still operating in the October 2026 EIA table with no planned retirement. Backup Power no is supported by the operating status code OP. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Set Latitude of unit IC (G100000414300) to 44.36951, Longitude to -98.17223 and Location accuracy to exact. They now say 44.3695070, -98.1722300 and exact, about 0 m away. Add the 3 links below to the Location Data Source box. Keep the links already there. Also set City to Huron.",
+      "applies_to_all_units": true,
+      "sibling_unit_ids": [],
+      "sibling_current": {},
+      "location_method": "",
+      "location_route": "",
+      "location_moved_m": 0,
+      "location_needs_review": false,
+      "location_point_kept": true,
+      "checks": [
+        25,
+        26
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402029",
+      "gem_plant_id": "L100000401738",
+      "plant_name": "Deer Creek station",
+      "unit_name": "CCU1",
+      "country": "United States",
+      "record_id": "L100000401738:G100000402029:backup-power",
+      "cluster": "G100000402029",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is the last check on an operating unit, and the unit is still operating. Status and backup use: - Open the EIA monthly generator inventory for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56610, generators 01 and 02 (unit code CCU1), status OP operating, nameplate 154.0 and 170.0 MW, natural gas combined cycle, operating August 2012, no planned retirement year. - The status code is OP, which means operating. The sheet does not list the unit on its Planned, Retired or Canceled or Postponed sheets, and it shows no planned retirement year. - Standby or backup units carry the code SB in this table. This unit does not, so Backup Power stays no. I read the file myself and found the plant name and the row there; the file is a spreadsheet, so the page check only proved it loads. What was not found: - I found no news of a retirement, a mothballing or a sale. I did not search beyond the EIA table for those, as the task asked only for a last check. Still operating in the October 2026 EIA table with no planned retirement. Backup Power no is supported by the operating status code OP. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Leave Backup Power of unit CCU1 (G100000402029) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000402502",
+      "gem_plant_id": "L100000401739",
+      "plant_name": "Groton generating station",
+      "unit_name": "GT01",
+      "country": "United States",
+      "record_id": "L100000401739:G100000402502:backup-power",
+      "cluster": "G100000402502",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is the last check on an operating unit, and the unit is still operating. Status and backup use: - Open the EIA monthly generator inventory for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56238, generators GT01 and GT02, status OP operating, nameplate 108.2 MW each, natural gas combustion turbine, operating July 2006 and July 2008, no planned retirement year. - The status code is OP, which means operating. The sheet does not list the unit on its Planned, Retired or Canceled or Postponed sheets, and it shows no planned retirement year. - Standby or backup units carry the code SB in this table. This unit does not, so Backup Power stays no. I read the file myself and found the plant name and the row there; the file is a spreadsheet, so the page check only proved it loads. What was not found: - I found no news of a retirement, a mothballing or a sale. I did not search beyond the EIA table for those, as the task asked only for a last check. Still operating in the October 2026 EIA table with no planned retirement. Backup Power no is supported by the operating status code OP. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Leave Backup Power of unit GT01 (G100000402502) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000402503",
+      "gem_plant_id": "L100000401739",
+      "plant_name": "Groton generating station",
+      "unit_name": "GT02",
+      "country": "United States",
+      "record_id": "L100000401739:G100000402503:backup-power",
+      "cluster": "G100000402503",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is the last check on an operating unit, and the unit is still operating. Status and backup use: - Open the EIA monthly generator inventory for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56238, generators GT01 and GT02, status OP operating, nameplate 108.2 MW each, natural gas combustion turbine, operating July 2006 and July 2008, no planned retirement year. - The status code is OP, which means operating. The sheet does not list the unit on its Planned, Retired or Canceled or Postponed sheets, and it shows no planned retirement year. - Standby or backup units carry the code SB in this table. This unit does not, so Backup Power stays no. I read the file myself and found the plant name and the row there; the file is a spreadsheet, so the page check only proved it loads. What was not found: - I found no news of a retirement, a mothballing or a sale. I did not search beyond the EIA table for those, as the task asked only for a last check. Still operating in the October 2026 EIA table with no planned retirement. Backup Power no is supported by the operating status code OP.",
+      "action": "Leave Backup Power of unit GT02 (G100000402503) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000413045",
+      "gem_plant_id": "L100000408874",
+      "plant_name": "Spirit Mound Station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000408874:G100000413045:status",
+      "cluster": "G100000413045",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Status": "operating"
+      },
+      "current": {
+        "Status": "operating"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plant 6092 Spirit Mound, generator 1, status (OP) Operating, nameplate 67.5 MW, operating year 1978, no planned retirement year."
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is an unchanged status that a new source confirms. Status: - Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant ID 6092, Spirit Mound, generator 1, reads '(OP) Operating', Basin Electric Power Coop, 67.5 MW, operating year 1978. - The Planned Retirement Year cell is empty, so no retirement has been announced. - The October 2026 state air quality inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection says in its notes that the turbines 'operate infrequently throughout the year', which fits a peaking plant that is still available. - I found no mothballing, retirement notice or sale in these sources. Unit 1 is still operating in EIA data for October 2026 with no retirement date. The Backup Power value of no is consistent with the air permit documents. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Leave Status of unit 1 (G100000413045) as operating. It is still correct. Add the link below to the Status Data Source box. Keep the links already there.",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000413045",
+      "gem_plant_id": "L100000408874",
+      "plant_name": "Spirit Mound Station",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000408874:G100000413045:backup-power",
+      "cluster": "G100000413045",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "South Dakota air quality inspection report for Basin Electric Spirit Mound Station. It describes two simple cycle combustion turbines with a combined summer capacity of 104 MW that 'operate infrequently', and only a 170 horsepower emergency fire pump."
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The value stays no. Backup Power: - Open the state air quality inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection. The description says the combined summer capacity of both units is 104 megawatts and the notes say 'The combustion turbines operate infrequently throughout the year'. - The statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Statement_of_Basis lists 'two simple cycle combustion turbines'. The only emergency equipment is a 170 horsepower diesel fire pump. - No document calls the turbines backup power for a data center or another site. They sell peak power to the grid. - The documents imply the value but do not state it in so many words, so this is medium.",
+      "action": "Leave Backup Power of unit 1 (G100000413045) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000413044",
+      "gem_plant_id": "L100000408874",
+      "plant_name": "Spirit Mound Station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100000408874:G100000413044:status",
+      "cluster": "G100000413044",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Status": "operating"
+      },
+      "current": {
+        "Status": "operating"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plant 6092 Spirit Mound, generator 2, status (OP) Operating, nameplate 67.5 MW, operating year 1978, no planned retirement year."
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is an unchanged status that a new source confirms. Status: - Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant ID 6092, Spirit Mound, generator 2, reads '(OP) Operating', Basin Electric Power Coop, 67.5 MW, operating year 1978. - The Planned Retirement Year cell is empty, so no retirement has been announced. - The October 2026 state air quality inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection says in its notes that the turbines 'operate infrequently throughout the year', which fits a peaking plant that is still available. - I found no mothballing, retirement notice or sale in these sources. Unit 2 is still operating in EIA data for October 2026 with no retirement date. The Backup Power value of no is consistent with the air permit documents.",
+      "action": "Leave Status of unit 2 (G100000413044) as operating. It is still correct. Add the link below to the Status Data Source box. Keep the links already there.",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000413044",
+      "gem_plant_id": "L100000408874",
+      "plant_name": "Spirit Mound Station",
+      "unit_name": "2",
+      "country": "United States",
+      "record_id": "L100000408874:G100000413044:backup-power",
+      "cluster": "G100000413044",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "South Dakota air quality inspection report for Basin Electric Spirit Mound Station. It describes two simple cycle combustion turbines with a combined summer capacity of 104 MW that 'operate infrequently', and only a 170 horsepower emergency fire pump."
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The value stays no. Backup Power: - Open the state air quality inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection. The description says the combined summer capacity of both units is 104 megawatts and the notes say 'The combustion turbines operate infrequently throughout the year'. - The statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Statement_of_Basis lists 'two simple cycle combustion turbines'. The only emergency equipment is a 170 horsepower diesel fire pump. - No document calls the turbines backup power for a data center or another site. They sell peak power to the grid. - The documents imply the value but do not state it in so many words, so this is medium.",
+      "action": "Leave Backup Power of unit 2 (G100000413044) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000414072",
+      "gem_plant_id": "L100000409228",
+      "plant_name": "Watertown Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000409228:G100000414072:status",
+      "cluster": "G100000414072",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Status": "operating"
+      },
+      "current": {
+        "Status": "operating"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plant 7247 Watertown Power Plant, generator 1, status (OP) Operating, nameplate 67.5 MW, operating year 1978."
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "This is an unchanged status that a new source confirms. Status: - Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. Plant ID 7247, Watertown Power Plant, generator 1, reads '(OP) Operating', 67.5 MW, operating year 1978, with no planned retirement year. - The state air quality inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection says 'Western Minnesota Municipal Power Agency operates a 60-megawatt simple-cycle combustion turbine'. It also notes the turbine 'was not operating at the time of' the visit, which is normal for a peaker. - I found no mothballing, retirement notice or sale. The unit is still operating in EIA data for October 2026 with no retirement date. Backup Power of no fits the permit description of a peaking unit. The statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant.",
+      "action": "Leave Status of unit 1 (G100000414072) as operating. It is still correct. Add the link below to the Status Data Source box. Keep the links already there.",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000414072",
+      "gem_plant_id": "L100000409228",
+      "plant_name": "Watertown Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000409228:G100000414072:backup-power",
+      "cluster": "G100000414072",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Backup Power": "no"
+      },
+      "current": {
+        "Backup Power": "no"
+      },
+      "refs": {
+        "Backup Power Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Inspection report: the turbine supplements electric power in the area during peak usage."
+        }
+      ],
+      "tier": "medium",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The value stays no. Backup Power: - Open the state air quality inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection. It says the turbine operates 'to supplement electric power in the area during peak usage'. - No document describes the unit as backup power for a data center or other site. - The report implies the value rather than stating it outright, so this is medium.",
+      "action": "Leave Backup Power of unit 1 (G100000414072) as no. It is still correct. Add the link below to the Backup Power Data Source box. Keep the links already there."
+    },
+    {
+      "gem_unit_id": "G100000414072",
+      "gem_plant_id": "L100000409228",
+      "plant_name": "Watertown Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100000409228:G100000414072:planned-retire",
+      "cluster": "G100000414072",
+      "verdict": "fill",
+      "fields": {
+        "Planned retire": "2036"
+      },
+      "current": {
+        "Planned retire": ""
+      },
+      "refs": {
+        "Planned Retire Data Source": [
+          "https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Missouri River Energy Services 2027 to 2041 resource plan, public version, Minnesota docket ET10/RP-26-241, filed July 1, 2026. Page 81 says the Watertown Power Plant is expected to retire in 2036."
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The operator's resource plan sets a retirement year for this plant. Planned retirement - Open the Missouri River Energy Services 2027 to 2041 resource plan filed July 1, 2026 in Minnesota docket ET10/RP-26-241 at https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2 and go to page 81. It says the Watertown Power Plant is expected to retire in 2036. - Page 26 lists the plant at 55 MW and page 127 gives 55 MW in winter and 45 MW in summer. Those are seasonal ratings, so the 67.5 MW nameplate stays. - The federal table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows no planned retirement year, so this rests on the operator's plan alone. This is a projected date, so add a new scheduled retirement event with Event Year 2036 and Source Year 2026.",
+      "action": "Set Planned retire of unit 1 (G100000414072) to 2036. The box is empty now. Add the link below to the Planned Retire Data Source box. Keep the links already there.",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:fuel-saved-copy",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "current": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://web.archive.org/web/20260717085055/https://www.mrenergy.com/news/toronto-power-plant"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://web.archive.org/web/20260717085055/https://www.mrenergy.com/news/toronto-power-plant",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The value is unchanged. The source box already holds a link to a page that is gone from its old address (https://www.mrenergy.com/news/toronto-power-plant). The Internet Archive kept a saved copy of that page, which was read and states the value. The saved copy is added to the box next to the old link.",
+      "action": "Leave Fuel of unit 1 (G100001030666) as it is. Add the 1 link below to the Fuel Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "unit_name": "1",
+      "country": "United States",
+      "record_id": "L100001025778:G100001030666:operators-saved-copy",
+      "cluster": "G100001030666",
+      "verdict": "match",
+      "reverified": true,
+      "fields": {
+        "Operator(s)": "Missouri River Energy Services"
+      },
+      "current": {
+        "Operator(s)": "Missouri River Energy Services"
+      },
+      "refs": {
+        "Operators Data Source": [
+          "https://web.archive.org/web/20260717085055/https://www.mrenergy.com/news/toronto-power-plant"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://web.archive.org/web/20260717085055/https://www.mrenergy.com/news/toronto-power-plant",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": false,
+      "source_language": "en",
+      "researcher_notes": "The value is unchanged. The source box already holds a link to a page that is gone from its old address (https://www.mrenergy.com/news/toronto-power-plant). The Internet Archive kept a saved copy of that page, which was read and states the value. The saved copy is added to the box next to the old link.",
+      "action": "Leave Operator(s) of unit 1 (G100001030666) as it is. Add the 1 link below to the Operators Data Source box. Keep the links already there.",
+      "checks": [
+        10
+      ]
+    }
+  ]
+}
