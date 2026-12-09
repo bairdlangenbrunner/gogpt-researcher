@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Idaho",
+      "postal": "id",
+      "kind": "state",
+      "slug": "idaho",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T17:52:21-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 18
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001055602",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the Bennett Mountain expansion capacity change from 169.2 MW?",
+      "finding": "Warda Ajaz set 169.2 MW, nine engines of 18.8 MW, on December 4, 2026. The air permit lists nine engines of 18 MW each, 162 MW, and Idaho Power's quarterly report and its study report for queue request 758 both give 167 MW.",
+      "recommendation": "Keep 169.2 MW and 18.8 MW per engine, Warda Ajaz's values, and ask the project manager whether the Wartsila 18V50SG-D is rated 18.8 MW; if not, change Capacity to 162 MW and Capacity Per Engine to 18.",
+      "refs": {
+        "links": [
+          "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9246",
+          "https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm",
+          "https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR758.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "162"
+      },
+      "gem_plant_id": "L100000402007",
+      "plant_name": "Bennett Mountain power station",
+      "country": "United States",
+      "unit_name": "Expansion",
+      "fields": {},
+      "researcher_notes": "Permit P-2025.0035 at https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9246 says 'Power Generation Capacity: 18 MW each' in Table 1 on page 6 of the file. The quarterly report at https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm says '167 MW of natural gas-fueled generating capacity next to the existing Bennett Mountain power plant'. I did not find a document that states 18.8 MW per engine. The 167 MW may be a net figure, which is not what we record.\n\nStudy report 758 at https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR758.pdf describes a 167 MW reciprocating engine group at the Bennett Mountain 230 kilovolt substation in Elmore County. None of the three documents states 18.8 MW per engine.",
+      "record_id": "L100000402007:G100001055602:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055602",
+      "concern_type": "identity",
+      "question": "Which EIA generator id belongs to the Bennett Mountain expansion?",
+      "finding": "None does yet. The EIA-860M file for October 2026 lists plant 55733 with operating generator 1 and two canceled generators, FT01 at 170 MW and FT03 at 50 MW, which are older gas turbine plans.",
+      "recommendation": "Leave Other IDs (unit) blank for the expansion until EIA lists the engines. Do not assign FT01 or FT03.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402007",
+      "plant_name": "Bennett Mountain power station",
+      "country": "United States",
+      "unit_name": "Expansion",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and look at the Canceled or Postponed sheet, plant 55733. Both rows are natural gas combustion turbines, not engines. The Planned sheet has no row for this plant.",
+      "record_id": "L100000402007:G100001055602:qa-identity-2"
+    },
+    {
+      "gem_unit_id": "G100001055602",
+      "concern_type": "Status",
+      "question": "Is the Bennett Mountain expansion under construction or only proposed?",
+      "finding": "It is under construction. Idaho Power's quarterly report says construction commenced in May 2026. The Environmental Integrity Project and Sierra Club lists that show proposed or planned are older than that report.",
+      "recommendation": "Leave the status as construction.",
+      "refs": {
+        "links": [
+          "https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm"
+        ]
+      },
+      "gem_plant_id": "L100000402007",
+      "plant_name": "Bennett Mountain power station",
+      "country": "United States",
+      "unit_name": "Expansion",
+      "fields": {},
+      "researcher_notes": "Open https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm and search for 'Construction commenced at the Bennett Mountain power plant in May 2026'. I could not read the Environmental Integrity Project page, because it is drawn by scripts and showed no text. The Sierra Club list is reference only and is not cited.",
+      "record_id": "L100000402007:G100001055602:qa-status-3",
+      "checks": [
+        10,
+        37,
+        38,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074415",
+      "concern_type": "Start year",
+      "question": "Should unit 3 start in 2029 when the plan puts its 100 MW in 2041 and 2043?",
+      "finding": "The 2025 resource plan adds 100 MW of new gas in later years, 50 MW in 2041 and 50 MW in 2043. GEM shows 100 MW starting in 2029.",
+      "recommendation": "Change the start year to 2041, or split the unit into two 50 MW units for 2041 and 2043. Ask the project manager which is preferred.",
+      "refs": {
+        "links": [
+          "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2041"
+      },
+      "gem_plant_id": "L100001064649",
+      "plant_name": "Idaho Power 2025 IRP power stations",
+      "country": "United States",
+      "unit_name": "Unit 3 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf and go to Table 11.1 on page 138 of the file, rows 2041 and 2043, column New Gas. The text on page 139 says '100 MW in later years'. Warda Ajaz set 2029 on December 4, 2026. Her source was Table 11.6 on page 147, which is the Constrained Markets comparison, and it is a different case from the Preferred Portfolio. This was left unchanged because the start year for a plan with 50 MW steps needs a person to decide.",
+      "record_id": "L100001064649:G100001074415:qa-start-year-1",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001074414",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit 2 be 300 MW, since the Bridger conversion is not a new plant here?",
+      "finding": "The 650 MW for 2030 is 300 MW of new gas plus 350 MW from converting Jim Bridger units 3 and 4, which are in Wyoming.",
+      "recommendation": "Change Capacity to 300 MW, or remove the placeholder once the Peregrine plant covers 2030. Ask the project manager.",
+      "refs": {
+        "links": [
+          "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+          "https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "300"
+      },
+      "gem_plant_id": "L100001064649",
+      "plant_name": "Idaho Power 2025 IRP power stations",
+      "country": "United States",
+      "unit_name": "Unit 2 IRP",
+      "fields": {},
+      "researcher_notes": "Open https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf and go to page 139 of the file. The bullet reads 'The conversion of Bridger units 3 and 4 (a combined 350 MW) is shown as a coal exit and a gas addition in 2030.' The quarterly report at https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm says Idaho Power's Peregrine Power Plant is a 430 MW natural gas plant for 2030.",
+      "record_id": "L100001064649:G100001074414:qa-capacity-mw-2",
+      "checks": [
+        10,
+        37
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001074413",
+      "concern_type": "duplicate",
+      "question": "Should the three Idaho Power plan placeholder units be cut back now that South Hills and Peregrine are filed?",
+      "finding": "The 2025 plan's preferred portfolio adds 150 MW of new gas in 2029, 300 MW in 2030 and 50 MW each in 2041 and 2043. Idaho Power has since filed South Hills, 222 MW for 2029, and Peregrine, 430 MW for 2030, in case IPC-E-26-04, and GEM tracks both as their own plants. Warda Ajaz's placeholder units are 150, 650 and 100 MW, all for 2029.",
+      "recommendation": "Mark Unit 1 IRP and Unit 2 IRP as covered by South Hills and Peregrine and cancel them in the web form, and keep Unit 3 IRP only for the 2041 and 2043 additions.",
+      "refs": {
+        "links": [
+          "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+          "https://lf-puc.idaho.gov/WebLink/ElectronicFile.aspx?docid=156095&dbid=0",
+          "https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm"
+        ]
+      },
+      "gem_plant_id": "L100001064649",
+      "plant_name": "Idaho Power 2025 IRP power stations",
+      "country": "United States",
+      "unit_name": "Unit 1 IRP",
+      "fields": {},
+      "researcher_notes": "Plan: https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf, Table 1.1 on PDF page 19 and Table 11.1 on PDF page 138. Application: https://lf-puc.idaho.gov/WebLink/ElectronicFile.aspx?docid=156095&dbid=0, PDF page 12, paragraphs 13 and 14, which say South Hills replaced a planned 2029 battery step. Quarterly report: https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm, search 'South Hills Power Plant, a 222 MW' and 'Peregrine Power Plant, a 430 MW'. Unit 2's 650 MW also counts the 350 MW Jim Bridger 3 and 4 gas conversion, which is a Wyoming plant. The South Hills and Peregrine files raised the same question and are answered here.",
+      "record_id": "L100001064649:G100001074413:qa-duplicate-3",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001074413",
+      "concern_type": "Turbine/Engine Technology",
+      "question": "Is there any site or turbine type for Unit 1 IRP and Unit 3 IRP?",
+      "finding": "No. The 2025 plan names no site for its new gas and does not say which technology fills the 150 MW step in 2029 or the 50 MW steps in 2041 and 2043. Its resource options are a 300 MW combined cycle, a 150 MW simple cycle turbine and 50 MW reciprocating engines, all assumed in the West Idaho cluster, which matches the sizes but is a modeling assumption, not a choice.",
+      "recommendation": "Leave Technology unknown and the approximate point as it is on Unit 1 IRP and Unit 3 IRP, and move them only if they are merged with South Hills.",
+      "refs": {
+        "links": [
+          "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+          "https://lf-puc.idaho.gov/WebLink/ElectronicFile.aspx?docid=156095&dbid=0"
+        ]
+      },
+      "gem_plant_id": "L100001064649",
+      "plant_name": "Idaho Power 2025 IRP power stations",
+      "country": "United States",
+      "unit_name": "Unit 1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked: the whole plan at https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf, including the resource options in Table 7.4 on the transmission assumptions page, the preferred portfolio in Table 11.1 on PDF page 138, and the Forced SCCT 2030 test on PDF page 122, which says a combined cycle was chosen for 2030. I also read case IPC-E-26-04 at https://lf-puc.idaho.gov/WebLink/ElectronicFile.aspx?docid=156095&dbid=0, which names South Hills and Peregrine but not these later steps. GEM's point 44.35090, -114.61300 is in remote central Idaho and no document places these units.",
+      "record_id": "L100001064649:G100001074413:qa-turbine-engine-technology-4",
+      "checks": [
+        10,
+        17
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001093646",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Peregrine stay at 430 MW when Idaho Power's two interconnection requests each list a 447.1 MW turbine?",
+      "finding": "Warda Ajaz's value is 430 MW, and Idaho Power's certificate application says Peregrine will provide 430 MW of nameplate generation. Idaho Power's study reports for queue requests 759 and 760 each describe one 447.1 MW simple cycle turbine on the Danskin to Pleasant Valley Solar 230 kilovolt line.",
+      "recommendation": "Keep 430 MW, and add a Notes line that queue requests 759 and 760 are Peregrine's interconnection requests.",
+      "refs": {
+        "links": [
+          "https://lf-puc.idaho.gov/WebLink/ElectronicFile.aspx?docid=156095&dbid=0",
+          "https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR759.pdf",
+          "https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR760.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001083007",
+      "plant_name": "Peregrine Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Application: https://lf-puc.idaho.gov/WebLink/ElectronicFile.aspx?docid=156095&dbid=0, PDF page 12, paragraph 14, 'Peregrine will provide 430 MW of nameplate generation'. Study reports: https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR759.pdf and https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR760.pdf, project description table on the first pages, 447.1 MW in each. The two requests sit at the same line and look like two requests for one turbine. An interconnection request is often sized above nameplate, so the application figure is kept.",
+      "record_id": "L100001083007:G100001093646:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094050",
+      "concern_type": "Status",
+      "question": "Should this unit be announced for 2032 rather than Warda Ajaz's pre-construction?",
+      "finding": "Warda Ajaz set pre-construction on December 4, 2026. The only dated event found is the April 23, 2026 announcement by PNGC Power and Kindle Energy, and no permit application, land purchase or interconnection agreement was found.",
+      "recommendation": "Change the status to announced with an April 2026 announced step, unless the reviewer has a permit application or signed interconnection agreement that supports pre-construction.",
+      "refs": {
+        "links": [
+          "https://www.pngcpower.com/news-releases/pngc-power-and-kindle-energy-announce-partnership-to-develop-state-of-the-art-power-plant"
+        ]
+      },
+      "proposed_value": {
+        "Status": "announced"
+      },
+      "gem_plant_id": "L100001083295",
+      "plant_name": "PNGC - Kindle Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked: the Department of Environmental Quality issued permits table and public notices, Kootenai County agendas and the Rathdrum city pages, the Idaho Public Utilities Commission case list, the Berkeley Lab queue file, and the two Avista queue requests at Rathdrum, CS25-04 and CS25-05. Those two requests are 101.5 MW each for 2027 and 2029 and match Avista's upgrade of its own turbines, not this plant. Announcement: https://www.pngcpower.com/news-releases/pngc-power-and-kindle-energy-announce-partnership-to-develop-state-of-the-art-power-plant, dated April 23, 2026. The 2032 date is a separate start year change from the electric.coop article and the Daily Inter Lake story.",
+      "record_id": "L100001083295:G100001094050:qa-status-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094050",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a dated pre-construction step for this unit?",
+      "finding": "I searched and found no document that dates a pre-construction step.",
+      "recommendation": "Leave the pre-construction step undated, or change the status to announced as the status question suggests.",
+      "refs": {
+        "links": [
+          "https://www.pngcpower.com/news-releases/pngc-power-and-kindle-energy-announce-partnership-to-develop-state-of-the-art-power-plant",
+          "https://www.kec.com/news-releases/kec-secures-long-term-power-supply-through-new-power-project/"
+        ]
+      },
+      "gem_plant_id": "L100001083295",
+      "plant_name": "PNGC - Kindle Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched the PNGC Power and Kindle Energy releases, the Kootenai Electric release, news from May 2026, the Idaho air permit list and the Avista queue requests. None shows a permit application or a similar step. The only dated event is the April 23, 2026 announcement.",
+      "record_id": "L100001083295:G100001094050:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001094050",
+      "concern_type": "Owner(s)",
+      "question": "Is Pacific NorthWest LNG LP really a 50% owner of this plant?",
+      "finding": "Warda Ajaz entered Kindle Energy LLC and Pacific NorthWest LNG LP at 50 percent each. The PNGC Power release names PNGC Power, the Oregon power cooperative, and Kindle Energy as the partners, and names no shares.",
+      "recommendation": "Replace Pacific NorthWest LNG LP with PNGC Power as a new entity and keep Kindle Energy LLC. Keep the 50 percent split until a document gives the shares.",
+      "refs": {
+        "links": [
+          "https://www.pngcpower.com/news-releases/pngc-power-and-kindle-energy-announce-partnership-to-develop-state-of-the-art-power-plant"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Kindle Energy LLC [50%]; PNGC Power [50%]"
+      },
+      "gem_plant_id": "L100001083295",
+      "plant_name": "PNGC - Kindle Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked: the PNGC Power release at https://www.pngcpower.com/news-releases/pngc-power-and-kindle-energy-announce-partnership-to-develop-state-of-the-art-power-plant, the Kootenai Electric Cooperative release at https://www.kec.com/news-releases/kec-secures-long-term-power-supply-through-new-power-project/ and the electric.coop article. None names Pacific NorthWest LNG, which is a different company, or gives shares. The entity system has Kindle Energy LLC. A live lookup for PNGC Power and for Pacific Northwest Generating Cooperative found nothing, so PNGC Power is proposed as a new entity.",
+      "record_id": "L100001083295:G100001094050:qa-owner-s-3",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094050",
+      "concern_type": "location",
+      "question": "Can the Rathdrum site be placed more exactly?",
+      "finding": "Public documents say only that the plant is in Rathdrum, in the Kootenai Electric Cooperative service area near its existing transmission. No address, parcel or permit map was found.",
+      "recommendation": "Leave the approximate point and recheck once an air permit or county application appears.",
+      "refs": {
+        "links": [
+          "https://www.kec.com/news-releases/kec-secures-long-term-power-supply-through-new-power-project/"
+        ]
+      },
+      "gem_plant_id": "L100001083295",
+      "plant_name": "PNGC - Kindle Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where I looked: the PNGC Power and Kootenai Electric releases, Kootenai County agendas and the Rathdrum city pages, the Department of Environmental Quality permit table and the commission case list. None gives an address, a parcel or a site map.",
+      "record_id": "L100001083295:G100001094050:qa-location-4"
+    },
+    {
+      "gem_unit_id": "G100001054507",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the Power County plant 360, 364 or 380 MW?",
+      "finding": "The old project page says 360 MW. The 2025 annual report at https://www.uamps.com/documents/annual/2025-uamps-annual-report.pdf says 364 MW on page 11 and about 380 megawatts of continuous baseload power on page 4.",
+      "recommendation": "Keep 360 MW until the owner publishes a nameplate figure. Recheck when a permit application names the turbine.",
+      "refs": {
+        "links": [
+          "https://www.uamps.com/documents/annual/2025-uamps-annual-report.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "364"
+      },
+      "gem_plant_id": "L100001047789",
+      "plant_name": "Power County Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The 380 MW figure may be output after cooling losses or duct firing.",
+      "record_id": "L100001047789:G100001054507:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054507",
+      "concern_type": "duplicate",
+      "question": "Is PacifiCorp queue request T2-040 the interconnection request for this plant?",
+      "finding": "The Berkeley Lab queue file lists T2-040 as 400 MW of gas in Power County, requested September 10, 2025, in service October 1, 2031. A Bountiful City Power Commission staff report of November 21, 2024 says the Utah Associated Municipal Power Systems project in Power County is a 360 MW combined cycle plant for 2031 and needs a PacifiCorp transmission deposit.",
+      "recommendation": "Keep 360 MW and add a Notes line that PacifiCorp request T2-040 is this plant's interconnection request.",
+      "refs": {
+        "links": [
+          "https://www.utah.gov/pmn/files/1197923.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047789",
+      "plant_name": "Power County Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Queue file: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx, PacifiCorp rows, T2-040 and the withdrawn C4-030. Staff report: https://www.utah.gov/pmn/files/1197923.pdf, page 2, 'The project is a 360 MW combined Cyle gas fired turbine that is anticipated to on commercial operation in 2031'. PacifiCorp's own queue page loads only in a browser session and was opened by plain fetch and real Chrome without success, so the Berkeley Lab file is the record read. The queue size is a request size, not nameplate.",
+      "record_id": "L100001047789:G100001054507:qa-duplicate-2"
+    },
+    {
+      "gem_unit_id": "G100001054507",
+      "concern_type": "location",
+      "question": "Where is the Power County plant site?",
+      "finding": "The annual report at https://www.uamps.com/documents/annual/2025-uamps-annual-report.pdf page 4 says the site 'is identified and under review'. No address, parcel or county record was found, and the Power County minutes read do not mention it. No document names a city either, so City stays blank.",
+      "recommendation": "Leave the approximate point and the blank City. Recheck when a county permit or air permit names the site.",
+      "refs": {
+        "links": [
+          "https://www.uamps.com/documents/annual/2025-uamps-annual-report.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047789",
+      "plant_name": "Power County Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Searched the owner's project pages and saved copies, the 2025 annual report, the board reports, the Power County commissioners' agendas and minutes from the local records harvest, and the Idaho air permit list. None gives an address, a parcel or a city.",
+      "record_id": "L100001047789:G100001054507:qa-location-3"
+    },
+    {
+      "gem_unit_id": "G100001054507",
+      "concern_type": "Owner(s)",
+      "question": "Should the Utah Municipal Power Agency be added as a co-owner of the Power County Plant?",
+      "finding": "Warda Ajaz's value is Utah Associated Municipal Power Systems at 100 percent. A Bountiful City Power Commission staff report of November 21, 2024 says the project will be a joint venture between that agency and the Utah Municipal Power Agency, but no document gives the shares.",
+      "recommendation": "Keep Utah Associated Municipal Power Systems at 100 percent for now, and add the Utah Municipal Power Agency, an existing entity, when a document gives its share.",
+      "refs": {
+        "links": [
+          "https://www.utah.gov/pmn/files/1197923.pdf",
+          "https://www.uamps.com/documents/annual/2025-uamps-annual-report.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047789",
+      "plant_name": "Power County Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Staff report: https://www.utah.gov/pmn/files/1197923.pdf, page 2, 'This project will be a joint venture between UAMPS and Utah Municipal Power association (UMPA)'. The 2025 annual report at https://www.uamps.com/documents/annual/2025-uamps-annual-report.pdf names only Utah Associated Municipal Power Systems. The entity lookup found Utah Municipal Power Agency, entity 100001001068.",
+      "record_id": "L100001047789:G100001054507:qa-owner-s-4",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074411",
+      "concern_type": "existence",
+      "question": "Should the 90 MW CT3 IRP unit stay announced after Avista's 2025 request for proposals chose only a 14 MW upgrade of its existing turbines?",
+      "finding": "Warda Ajaz kept CT3 as an announced 90 MW turbine for 2030, as Avista's 2025 plan lists it. Avista's release of January 26, 2026 says the request for proposals chose a self-build upgrade of its existing north Idaho gas turbines adding 14 MW, and no new turbine. No document cancels CT3.",
+      "recommendation": "Keep CT3 announced for 2030, and add a Notes line on units 1 and 2 about the 14 MW upgrade planned in two stages for 2027 and 2029.",
+      "refs": {
+        "links": [
+          "https://www.barchart.com/story/news/37235772/avista-selects-projects-for-new-energy-and-capacity-resources-along-with-demand-response",
+          "https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2025/2025-avista-electric-irp.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000401736",
+      "plant_name": "Rathdrum power station",
+      "country": "United States",
+      "unit_name": "CT3 IRP",
+      "fields": {},
+      "researcher_notes": "Open the press release at https://www.barchart.com/story/news/37235772/avista-selects-projects-for-new-energy-and-capacity-resources-along-with-demand-response and read the first bullet under 'Avista will begin contract negotiations': 'A self-build upgrade of Avista's existing Natural Gas Combustion Turbines in north Idaho to add 14 MW of capacity'. The plan is at https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2025/2025-avista-electric-irp.pdf, Table 2.4 on PDF page 59. The plan also says on page 58 that the RFP result may differ from the plan. The Rathdrum site is an assumption of the plan, which says it models the unit as a third unit at the Rathdrum CT site. I did not find a filing that names the 14 MW upgrade site. The upgrade is not a new unit so I did not add one.\n\nThe two Avista queue requests at the Rathdrum 115 kilovolt substation, CS25-04 and CS25-05, are 101.5 MW of gas each with in-service dates of May 30, 2027 and May 30, 2029. Those dates match the two stages of the upgrade, so they are read as the upgrade of the existing turbines, not as CT3. They are listed in the Berkeley Lab queue file, https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx. The Department of Environmental Quality issued permits table shows no new permit for a third turbine at Rathdrum.",
+      "record_id": "L100000401736:G100001074411:qa-existence-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001054367",
+      "concern_type": "Status",
+      "question": "Is Evander Andrews generator 2 still operating?",
+      "finding": "The EIA-860M table for October 2026 lists generator 2 as out of service and not expected to return in the next calendar year. Generator 3 is operating. GEM treats both as one unit of 91.8 MW.",
+      "recommendation": "Check the next EIA-860M file and the owner. If generator 2 stays out of service, split it from unit 2 and mark it mothballed, otherwise leave as is.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402008",
+      "plant_name": "Evander Andrews power Complex",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 7953, generator 2, status column. The 2025 resource plan at https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf still counts two 39 MW turbines on PDF page 52. The air permit statement at https://www2.deq.idaho.gov/admin/LEIA/api/document/download/9258 lists both CT2 and CT3. I found no owner notice of a retirement.",
+      "record_id": "L100000402008:G100001054367:qa-status-1",
+      "checks": [
+        43,
+        50
+      ]
+    }
+  ]
+}

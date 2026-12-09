@@ -204,6 +204,21 @@ What this covers: permits and applications that went on public notice. A permit 
 - The Connecticut Siting Council docket and petition lists are static pages. The Public Utilities Regulatory Authority search is an XPages app capped at 100 results and is not scripted.
 - Connecticut posts minor-source air permits nowhere online; only Title V permits and New Source Review PDFs for some sources are on the Department of Energy and Environmental Protection site.
 
+## Idaho and Alaska (probed 2026-12-09)
+
+- Alaska's Department of Environmental Conservation (dec.alaska.gov) and the Regulatory Commission of Alaska (rca.alaska.gov) sit behind DataDome. One real-Chrome clearance (`cf_clearance` in `fetch.py`) earns a cookie that curl_cffi then reuses; plain requests are refused, and GET requests must not carry `X-Requested-With` or `Origin` headers. The Alaska harvesters open a background Chrome for the clearance, so they take the shared Chrome lock.
+- Anchorage meeting documents (meetings.muni.org) download only through `/DownloadFileBytes/`; agenda packets run to about 170 MB each, so the harvester lists them rather than reading them.
+- Idaho's Department of Environmental Quality permit system (www2.deq.idaho.gov/admin/LEIA/) answers JSON only with a session cookie plus the token from `api/Security/GetSecurityModel`. Ada County's file browser (apps.adacounty.id.gov/AdaFileBrowse/) embeds its file tree as JSON; files open at `Home/OpenDocument?papp=<app>&doc=<path>&puid=null`.
+- Idaho Power's and PacifiCorp's own interconnection queues are on OATI OASIS, which needs a browser; the Berkeley Lab queue file is the scripted cross-check, and the utility pages are read by hand.
+
+## Nevada (probed 2026-12-09)
+
+- The Division of Environmental Protection (ndep-onbase.nv.gov) and the Public Utilities Commission (puc-onbase.nv.gov) both run an open OnBase JSON API with no sign-in; `scopes/us-nv/harvest_permits.py` and `harvest_psc.py` read it in full. Data center permits share the prefix `AP7374`.
+- ndep.nv.gov itself timed out on every route on 2026-12-09; its notices come from Wayback, which can lag by days. The commission moved to www.puc.nv.gov, so old puc.nv.gov document addresses return 404.
+- Washoe County air quality moved to nnph.org (Northern Nevada Public Health); its permit files sit behind Accela. Clark County minor-source permit files are by records request only.
+- lyon-county.org answers only without a browser User-Agent (`no_ua_retry`); cityofhenderson.com and cityofnorthlasvegas.com need TLS impersonation (`cf_impersonate`). The Legistar tenants are `clark` and `washoe-nv`.
+- NV Energy's own interconnection queue is on OASIS and not scripted; the Berkeley Lab queue file is the cross-check.
+
 ## Archive tips
 
 - The archive's index (CDX) lists every saved copy: `http://web.archive.org/cdx/search/cdx?url=<address>&filter=statuscode:200&collapse=digest&fl=timestamp,original`. Add `&matchType=prefix` to list every saved page under a folder, which finds moved or renamed documents on a dead site.

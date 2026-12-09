@@ -1,0 +1,3735 @@
+{
+  "state": "Idaho",
+  "postal": "id",
+  "where": {
+    "kind": "state",
+    "name": "Idaho",
+    "slug": "idaho",
+    "country": "United States",
+    "postal": "id"
+  },
+  "mode": "update",
+  "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv",
+  "scope": "all",
+  "focus": null,
+  "generated": "2026-12-09T17:15:57-05:00",
+  "plants": [
+    {
+      "plant_id": "L100000402007",
+      "plant_name": "Bennett Mountain power station",
+      "brief_path": "batches/us-id/briefs/L100000402007.md",
+      "unit_ids": [
+        "G100000402999",
+        "G100001055602"
+      ],
+      "n_units": 2,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/Bennett_Mountain_power_station",
+      "n_tasks": 44,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402999": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100001055602": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10,
+              49
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"pre-construction\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          },
+          {
+            "text": "This unit has no EIA generator id. The EIA-860M file for October 2026 lists at plant 55733: generator FT01, 170 MW, natural gas fired combustion turbine, canceled or postponed. Say in a question which generator id or ids belong to this unit; do not report them as values.",
+            "fields": [],
+            "checks": [
+              38
+            ]
+          },
+          {
+            "text": "The EIP Oil & Gas Watch data of 2026-07-28 lists \"Bennett Mountain Power Station\" as proposed (https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1ed0), while GEM says construction. Check which is right and report the status with a public source; EIP's own source documents are a good start.",
+            "fields": [
+              "Status",
+              "Status Detail"
+            ],
+            "checks": [
+              38
+            ]
+          },
+          {
+            "text": "The Sierra Club list (April '26, reference only, never cited) shows this unit as planned, while GEM says construction. Find a public source that settles the status; never cite the Sierra Club data.",
+            "fields": [
+              "Status",
+              "Status Detail"
+            ],
+            "checks": [
+              38
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "This plant belongs to Idaho Power, whose integrated resource plan (listed on the US IRPs tab as \"2025 IRP\") is at https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf. Read the plan's preferred or recommended portfolio and check whether it names this plant: a new unit, a conversion, a retirement date, a capacity or start year that differs from GEM. Report any such value with the plan page it appears on as the source, and mark every finding that comes from the plan with irp true. The IRP box is not ticked on any of the 2 units. The newest note on the US IRPs tab says: The IRP and related company materials indicate plans to add new natural-gas generation starting in 2028.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Start year",
+            "Planned retire",
+            "Retired year",
+            "Status Detail"
+          ],
+          "checks": [
+            37
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-25-29 (IDAHO POWER COMPANY, filed 2025-09-19): IDAHO POWER COMPANY -- APPLICATION FOR A CERTIFICATE OF PUBLIC CONVENIENCE AND NECESSITY FOR THE BENNETT GAS EXPANSION PROJECT AND FOR AN ASSOCIATED ACCOUNTING ORDER. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 137; Gas; 99.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 138; Gas; 196.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 139; Gas; 124.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 140; Gas; 100.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 141; Gas; 124.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 205; Gas; 325.0 MW; withdrawn; queued 2007-09-17; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 213; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 217; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 218; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 223; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 227; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 228; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 230; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 231; Gas; 100.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 238; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 249; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 250; Gas; 325.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 253; Gas; 325.0 MW; withdrawn; queued 2008-05-09; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 254; Gas; 650.0 MW; withdrawn; queued 2008-05-09; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 265; Gas; 340.0 MW; withdrawn; queued 2008-08-18; in service 2012-06-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 267; Gas; 125.0 MW; withdrawn; queued 2008-08-19; in service 2012-05-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 269; Gas; 300.0 MW; withdrawn; queued 2008-09-24; in service 2012-05-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 270; Gas; 210.0 MW; operational; queued 2008-10-20; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 758; Gas; 167.0 MW; active; queued 2025-03-26; in service 2028-10-01; point of interconnection Bennett Mountain Switchyard 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 759; Gas; 526.0 MW; active; queued 2025-04-04; in service 2030-04-01; point of interconnection DNPR-PVSR Line 723. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 760; Gas; 526.0 MW; active; queued 2025-04-04; in service 2030-04-01; point of interconnection DNPR-PVSR Line 723. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 796; Gas; 19.26 MW; active; queued 2025-09-22; in service 2031-04-01; point of interconnection Mayfield Substation 230kV Breaker. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 97; Gas; 162.0 MW; operational; queued 2003-10-07; in service 2005-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001064649",
+      "plant_name": "Idaho Power 2025 IRP power stations",
+      "brief_path": "batches/us-id/briefs/L100001064649.md",
+      "unit_ids": [
+        "G100001074413",
+        "G100001074414",
+        "G100001074415"
+      ],
+      "n_units": 3,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/Idaho_Power_2025_IRP_power_stations",
+      "n_tasks": 32,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City"
+      ],
+      "tasks": {
+        "G100001074413": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Turbine/Engine Technology is unknown. Find the technology.",
+            "fields": [
+              "Turbine/Engine Technology"
+            ],
+            "checks": [
+              17
+            ]
+          },
+          {
+            "text": "City is blank. Fill it from a source that places the plant; the source goes in Location Data Source.",
+            "fields": [
+              "City"
+            ],
+            "checks": [
+              26
+            ]
+          },
+          {
+            "text": "Turbine/Engine Technology (currently unknown): the value is present but Turbine/Engine Technology Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Turbine/Engine Technology"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ],
+        "G100001074414": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Turbine/Engine Technology is unknown. Find the technology.",
+            "fields": [
+              "Turbine/Engine Technology"
+            ],
+            "checks": [
+              17
+            ]
+          },
+          {
+            "text": "City is blank. Fill it from a source that places the plant; the source goes in Location Data Source.",
+            "fields": [
+              "City"
+            ],
+            "checks": [
+              26
+            ]
+          },
+          {
+            "text": "Turbine/Engine Technology (currently unknown): the value is present but Turbine/Engine Technology Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Turbine/Engine Technology"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ],
+        "G100001074415": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Turbine/Engine Technology is unknown. Find the technology.",
+            "fields": [
+              "Turbine/Engine Technology"
+            ],
+            "checks": [
+              17
+            ]
+          },
+          {
+            "text": "City is blank. Fill it from a source that places the plant; the source goes in Location Data Source.",
+            "fields": [
+              "City"
+            ],
+            "checks": [
+              26
+            ]
+          },
+          {
+            "text": "Turbine/Engine Technology (currently unknown): the value is present but Turbine/Engine Technology Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Turbine/Engine Technology"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "This plant belongs to Idaho Power, whose integrated resource plan (listed on the US IRPs tab as \"2025 IRP\") is at https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf. Read the plan's preferred or recommended portfolio and check whether it names this plant: a new unit, a conversion, a retirement date, a capacity or start year that differs from GEM. Report any such value with the plan page it appears on as the source, and mark every finding that comes from the plan with irp true. The IRP box is already ticked on 3 of 3 units. The newest note on the US IRPs tab says: The IRP and related company materials indicate plans to add new natural-gas generation starting in 2028.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Start year",
+            "Planned retire",
+            "Retired year",
+            "Status Detail"
+          ],
+          "checks": [
+            37
+          ]
+        },
+        {
+          "text": "Location accuracy is approximate. GEM's point is 44.35090, -114.61300. Find the plant's address or a sentence that places the site in a primary document, turn it into a point, and check it in satellite imagery. No EIA or permit point is available. Stage new coordinates only when the point moves more than 500 m, fills a blank, or becomes exact. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.35090,-114.61300&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=44.35090,-114.61300). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            25
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-24-23 (IDAHO POWER COMPANY, filed 2024-05-30): IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF AMENDMENTS TO THE ENERGY SERVICES AGREEMENTS WITH MICRON AND BRISBIE AND REQUEST FOR UPDATED PRICING ELEMENTS BASED ON 2023 IRP. Match: resource or ten-year plan of the plant's utility; the plan placeholder plants stand for its planned units.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-24-40 (IDAHO POWER COMPANY, filed 2024-10-15): IDAHO POWER COMPANY -- ANNUAL COMPLIANCE FILING TO UPDATE THE LOAD AND GAS FORECASTS IN THE INCREMENTAL COST INTEGRATED RESOURCE PLAN AVOIDED COST MODEL. Match: resource or ten-year plan of the plant's utility; the plan placeholder plants stand for its planned units.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-25-23 (IDAHO POWER COMPANY, filed 2025-06-27): IDAHO POWER COMPANY -- 2025 INTEGRATED RESOURCE PLAN. Match: resource or ten-year plan of the plant's utility; the plan placeholder plants stand for its planned units.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-25-25 (IDAHO POWER COMPANY, filed 2025-07-25): IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF THE CAPACITY DEFICIENCY TO BE UTILIZED FOR AVOIDED COST CALCULATIONS. Match: resource or ten-year plan of the plant's utility; the plan placeholder plants stand for its planned units.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-25-33 (IDAHO POWER COMPANY, filed 2025-10-15): IDAHO POWER COMPANY -- ANNUAL COMPLIANCE FILING TO UPDATE THE LOAD AND GAS FORECASTS IN THE INCREMENTAL COST INTEGRATED RESOURCE PLAN AVOIDED COST MODEL. Match: resource or ten-year plan of the plant's utility; the plan placeholder plants stand for its planned units.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-26-30 (IDAHO POWER COMPANY, filed 2026-10-14): IDAHO POWER COMPANY -- Annual Compliance Filing to Update the Load and Gas Forecast in the Incremental Cost Integrated Resource Plan Avoided Cost Model. Match: resource or ten-year plan of the plant's utility; the plan placeholder plants stand for its planned units.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001083007",
+      "plant_name": "Peregrine Energy Center",
+      "brief_path": "batches/us-id/briefs/L100001083007.md",
+      "unit_ids": [
+        "G100001093646"
+      ],
+      "n_units": 1,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/Peregrine_Energy_Center",
+      "n_tasks": 43,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City"
+      ],
+      "tasks": {
+        "G100001093646": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "City is blank. Fill it from a source that places the plant; the source goes in Location Data Source.",
+            "fields": [
+              "City"
+            ],
+            "checks": [
+              26
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "This plant belongs to Idaho Power, whose integrated resource plan (listed on the US IRPs tab as \"2025 IRP\") is at https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf. Read the plan's preferred or recommended portfolio and check whether it names this plant: a new unit, a conversion, a retirement date, a capacity or start year that differs from GEM. Report any such value with the plan page it appears on as the source, and mark every finding that comes from the plan with irp true. The IRP box is not ticked on any of the 1 units. The newest note on the US IRPs tab says: The IRP and related company materials indicate plans to add new natural-gas generation starting in 2028.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Start year",
+            "Planned retire",
+            "Retired year",
+            "Status Detail"
+          ],
+          "checks": [
+            37
+          ]
+        },
+        {
+          "text": "Location accuracy is approximate. GEM's point is 43.12000, -115.78000. Find the plant's address or a sentence that places the site in a primary document, turn it into a point, and check it in satellite imagery. No EIA or permit point is available. Stage new coordinates only when the point moves more than 500 m, fills a blank, or becomes exact. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=43.12000,-115.78000&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=43.12000,-115.78000). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            25
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-26-04 (IDAHO POWER COMPANY, filed 2026-03-11): IDAHO POWER COMPANY -- APPLICATION FOR CERTIFICATES OF PUBLIC CONVENIENCE AND NECESSITY FOR THE SOUTH HILLS AND PEREGRINE POWER PLANTS AND FOR AN ASSOCIATED ACCOUNTING ORDER. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 137; Gas; 99.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 138; Gas; 196.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 139; Gas; 124.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 140; Gas; 100.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 141; Gas; 124.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 205; Gas; 325.0 MW; withdrawn; queued 2007-09-17; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 213; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 217; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 218; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 223; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 227; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 228; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 230; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 231; Gas; 100.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 238; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 249; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 250; Gas; 325.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 253; Gas; 325.0 MW; withdrawn; queued 2008-05-09; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 254; Gas; 650.0 MW; withdrawn; queued 2008-05-09; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 265; Gas; 340.0 MW; withdrawn; queued 2008-08-18; in service 2012-06-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 267; Gas; 125.0 MW; withdrawn; queued 2008-08-19; in service 2012-05-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 269; Gas; 300.0 MW; withdrawn; queued 2008-09-24; in service 2012-05-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 270; Gas; 210.0 MW; operational; queued 2008-10-20; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 759; Gas; 526.0 MW; active; queued 2025-04-04; in service 2030-04-01; point of interconnection DNPR-PVSR Line 723. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 760; Gas; 526.0 MW; active; queued 2025-04-04; in service 2030-04-01; point of interconnection DNPR-PVSR Line 723. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 796; Gas; 19.26 MW; active; queued 2025-09-22; in service 2031-04-01; point of interconnection Mayfield Substation 230kV Breaker. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 97; Gas; 162.0 MW; operational; queued 2003-10-07; in service 2005-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Elmore County planning and zoning agendas, date not shown agenda: January 22nd. \"CUP-2025-32 with Master Site Plan and VAR‑2026‑04 for Idaho Power Company to construct, operate, and maintain a natural‑gas‑fired power plant called Peregrine Gas Plant within Simco Road District PUBLIC HEARING – ACTION ITEMS: 1.\" A local record is a lead. Open it and cite it at https://elmorecounty.org/wp-content/uploads/PZ-Agenda-22JAN26-Final.pdf",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Elmore County planning and zoning agendas, date not shown agenda: April 2nd (March rescheduled). \"Conditional Use Permit, CUP-2025-32, with Master Site Plan for Idaho Power Company to construct, operate, and maintain a natural‑gas‑fired power plant called Peregrine Gas Plant within Simco Road District. 3.\" \"VAR‑2026‑05 to allow the exhaust stacks and inlet filter plenum for the power plant to exceed the maximum height permitted in the M-2 Zoning District, as specified in Table 7-2- 27(B) and VAR-2026-06 to exceed ambient sound level at 750 fee\" A local record is a lead. Open it and cite it at https://elmorecounty.org/wp-content/uploads/Apr-2-2026-PZ-Agenda-FINAL.pdf",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Elmore County planning and zoning agendas, date not shown agenda: April 30th. \"Conditional Use Permit, CUP-2025-29, with a Master Site Plan for Soles Rest Solar to construct, operate and maintain a commercial solar generation facility in western Elmore County.\" \"Findings of Fact, Conclusions of Law, and Order - CUP-2025-32 Idaho Power - Peregrine Natural Gas Plant 7.\" A local record is a lead. Open it and cite it at https://elmorecounty.org/wp-content/uploads/Agenda_Apr-30-2026_FINAL.pdf",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001083295",
+      "plant_name": "PNGC - Kindle Energy power station",
+      "brief_path": "batches/us-id/briefs/L100001083295.md",
+      "unit_ids": [
+        "G100001094050"
+      ],
+      "n_units": 1,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/PNGC_-_Kindle_Energy_power_station",
+      "n_tasks": 11,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100001094050": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"pre-construction\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Location accuracy is approximate. GEM's point is 47.81200, -116.89600. Find the plant's address or a sentence that places the site in a primary document, turn it into a point, and check it in satellite imagery. No EIA or permit point is available. Stage new coordinates only when the point moves more than 500 m, fills a blank, or becomes exact. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=47.81200,-116.89600&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=47.81200,-116.89600). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            25
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: BPA queue entry G16; Gas; 500.0 MW; withdrawn; queued 2000-12-22; in service 2004-12-01; point of interconnection BPA's Taft-Bell 500 kV line in the vicinity of Kootenaid County, ID. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001047789",
+      "plant_name": "Power County Plant",
+      "brief_path": "batches/us-id/briefs/L100001047789.md",
+      "unit_ids": [
+        "G100001054507"
+      ],
+      "n_units": 1,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/Power_County_Plant",
+      "n_tasks": 14,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City"
+      ],
+      "tasks": {
+        "G100001054507": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "City is blank. Fill it from a source that places the plant; the source goes in Location Data Source.",
+            "fields": [
+              "City"
+            ],
+            "checks": [
+              26
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Location accuracy is approximate. GEM's point is 42.65658, -112.83094. Find the plant's address or a sentence that places the site in a primary document, turn it into a point, and check it in satellite imagery. No EIA or permit point is available. Stage new coordinates only when the point moves more than 500 m, fills a blank, or becomes exact. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=42.65658,-112.83094&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=42.65658,-112.83094). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            25
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PACE queue entry C4-030; Gas; 400.0 MW; withdrawn; queued 2024-05-13; in service 2030-10-01; point of interconnection Borah Populus transmission line. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PACE queue entry T2-040; Gas; 400.0 MW; active; queued 2025-09-10; in service 2031-10-01; point of interconnection Borah - Populus transmission line. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Power County commissioners (Power County Plant, American Falls), 2025-12-22 minutes: County Commissioners Regular Meeting Agenda. \"A motion to adjourn as the Power County Ambulance District Board and reconvene as the Power County POWER COUNTY COMMISSION Page 5 of 10 REGULAR SESSION MINUTES Monday, December 22, 2025 Commissioners was presented by Commissioner Povey with\" A local record is a lead. Open it and cite it at https://www.powercounty.gov/AgendaCenter/ViewFile/Minutes/_12222025-268",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401736",
+      "plant_name": "Rathdrum power station",
+      "brief_path": "batches/us-id/briefs/L100000401736.md",
+      "unit_ids": [
+        "G100000402499",
+        "G100000402500",
+        "G100000401830",
+        "G100001074411",
+        "G100001096013",
+        "G100001096014"
+      ],
+      "n_units": 6,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/Rathdrum_power_station",
+      "n_tasks": 31,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402499": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000402500": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000401830": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100001074411": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Owner(s) is blank. Find it.",
+            "fields": [
+              "Owner(s)"
+            ],
+            "checks": [
+              8,
+              19
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ],
+        "G100001096013": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Owner(s) is blank. Find it.",
+            "fields": [
+              "Owner(s)"
+            ],
+            "checks": [
+              8,
+              19
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ],
+        "G100001096014": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Owner(s) is blank. Find it.",
+            "fields": [
+              "Owner(s)"
+            ],
+            "checks": [
+              8,
+              19
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: AVA queue entry 109; Gas; 200.0 MW; withdrawn; queued 2020-11-09; in service 2026-01-01; point of interconnection Rathdrum 230kV Station. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: AVA queue entry CS23-07; Other; 12.1 MW; withdrawn; queued 2023-04-27; in service 2025-07-31; point of interconnection Pine St. - Rathdrum 115kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: AVA queue entry CS24-05; Gas; 203.0 MW; withdrawn; queued 2024-04-24; in service 2027-10-29; point of interconnection Rathdrum 230/115kV Station. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: AVA queue entry CS25-04; Gas; 101.5 MW; active; queued 2025-04-16; in service 2027-05-30; point of interconnection Rathdrum 115kV Station. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: AVA queue entry CS25-05; Gas; 101.5 MW; active; queued 2025-04-16; in service 2029-05-30; point of interconnection Rathdrum 115kV Station. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: AVA queue entry TCS-13; Gas; 200.0 MW; withdrawn; queued 2020-11-09; in service 2026-01-01; point of interconnection Rathdrum 230kV Station. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: BPA queue entry G16; Gas; 500.0 MW; withdrawn; queued 2000-12-22; in service 2004-12-01; point of interconnection BPA's Taft-Bell 500 kV line in the vicinity of Kootenaid County, ID. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001084612",
+      "plant_name": "South Hills Power Plant",
+      "brief_path": "batches/us-id/briefs/L100001084612.md",
+      "unit_ids": [
+        "G100001096072"
+      ],
+      "n_units": 1,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/South_Hills_Power_Plant",
+      "n_tasks": 16,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City"
+      ],
+      "tasks": {
+        "G100001096072": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "City is blank. Fill it from a source that places the plant; the source goes in Location Data Source.",
+            "fields": [
+              "City"
+            ],
+            "checks": [
+              26
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "This plant belongs to Idaho Power, whose integrated resource plan (listed on the US IRPs tab as \"2025 IRP\") is at https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf. Read the plan's preferred or recommended portfolio and check whether it names this plant: a new unit, a conversion, a retirement date, a capacity or start year that differs from GEM. Report any such value with the plan page it appears on as the source, and mark every finding that comes from the plan with irp true. The IRP box is not ticked on any of the 1 units. The newest note on the US IRPs tab says: The IRP and related company materials indicate plans to add new natural-gas generation starting in 2028.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Start year",
+            "Planned retire",
+            "Retired year",
+            "Status Detail"
+          ],
+          "checks": [
+            37
+          ]
+        },
+        {
+          "text": "Location accuracy is approximate. GEM's point is 42.51948, -114.01636. Find the plant's address or a sentence that places the site in a primary document, turn it into a point, and check it in satellite imagery. No EIA or permit point is available. Stage new coordinates only when the point moves more than 500 m, fills a blank, or becomes exact. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=42.51948,-114.01636&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=42.51948,-114.01636). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            25
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket IPC-E-26-04 (IDAHO POWER COMPANY, filed 2026-03-11): IDAHO POWER COMPANY -- APPLICATION FOR CERTIFICATES OF PUBLIC CONVENIENCE AND NECESSITY FOR THE SOUTH HILLS AND PEREGRINE POWER PLANTS AND FOR AN ASSOCIATED ACCOUNTING ORDER. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 22; Gas; 100.0 MW; withdrawn; queued 2001-04-16; in service 2001-08-01; point of interconnection undefined. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 29; Diesel; 28.0 MW; withdrawn; queued 2001-05-04; in service 2001-11-01; point of interconnection undefined. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 529; Gas; 0.56 MW; operational; queued 2018-04-02; in service 2018-11-01; point of interconnection Distribution Feeder. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 797; Gas; 19.26 MW; active; queued 2025-09-22; in service 2029-04-01; point of interconnection Milner Substation - 138kV Breaker. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000402008",
+      "plant_name": "Evander Andrews power Complex",
+      "brief_path": "batches/us-id/briefs/L100000402008.md",
+      "unit_ids": [
+        "G100000403000",
+        "G100001054367"
+      ],
+      "n_units": 2,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Evander_Andrews_power_Complex",
+      "n_tasks": 42,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000403000": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100001054367": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The EIA-860M file for October 2026 (plant 7953) gives operating year 2001, while GEM's start year is 2008. Check which is right.",
+            "fields": [
+              "Start year"
+            ],
+            "checks": [
+              38
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 137; Gas; 99.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 138; Gas; 196.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 139; Gas; 124.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 140; Gas; 100.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 141; Gas; 124.0 MW; withdrawn; queued 2005-07-08; in service 2007-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 148; Gas; 100.0 MW; withdrawn; queued 2005-08-10; in service 2007-04-01; point of interconnection Danskin Substation. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 205; Gas; 325.0 MW; withdrawn; queued 2007-09-17; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 213; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 217; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 218; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 223; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 227; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 228; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 230; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 231; Gas; 100.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 238; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 249; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 250; Gas; 325.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 253; Gas; 325.0 MW; withdrawn; queued 2008-05-09; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 254; Gas; 650.0 MW; withdrawn; queued 2008-05-09; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 265; Gas; 340.0 MW; withdrawn; queued 2008-08-18; in service 2012-06-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 267; Gas; 125.0 MW; withdrawn; queued 2008-08-19; in service 2012-05-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 269; Gas; 300.0 MW; withdrawn; queued 2008-09-24; in service 2012-05-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 270; Gas; 210.0 MW; operational; queued 2008-10-20; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 621; Gas; 7.0 MW; operational; queued 2021-10-18; in service 2023-11-30; point of interconnection Danskin 230kV Switchyard. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 759; Gas; 526.0 MW; active; queued 2025-04-04; in service 2030-04-01; point of interconnection DNPR-PVSR Line 723. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 760; Gas; 526.0 MW; active; queued 2025-04-04; in service 2030-04-01; point of interconnection DNPR-PVSR Line 723. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 796; Gas; 19.26 MW; active; queued 2025-09-22; in service 2031-04-01; point of interconnection Mayfield Substation 230kV Breaker. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 88; Gas; 200.0 MW; operational; queued 2003-04-21; in service 2008-09-15; point of interconnection Danskin Substation. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 97; Gas; 162.0 MW; operational; queued 2003-10-07; in service 2005-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Ada County public hearing agendas (Development Services), 2026-12-02 agenda: 5-PZC-202601987-STAFF_REPORT.pdf. \"The transmission line starts from the Micron Substation in Ada County to the Mayfield Substation in Elmore County, consisting of about 11 miles within Ada County jurisdiction;\" \"Contour Maps Idaho Power Exhibit No. 6, Page 1 of 4 202601987-CU-MSP Micron-Mayfield Transmission Line Upgrade Project Contours 59A 59B 59 84 7/2/2026 0.5 mile buffer.kml Normal Index Contours USGS The National Map: 3D Elevation Program.\" A local record is a lead. Open it and cite it at https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C5-PZC-202601987-STAFF_REPORT.pdf&puid=null",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000402009",
+      "plant_name": "Langley Gulch power plant",
+      "brief_path": "batches/us-id/briefs/L100000402009.md",
+      "unit_ids": [
+        "G100000402039"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Langley_Gulch_power_plant",
+      "n_tasks": 27,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402039": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 211; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-01; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 216; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 219; Gas; 650.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 221; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 226; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 229; Gas; 325.0 MW; withdrawn; queued 2007-12-05; in service 2012-04-12; point of interconnection tbd. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 239; Gas; 345.0 MW; operational; queued 2008-04-11; in service 2012-06-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 240; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 241; Gas; 325.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 242; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 245; Gas; 325.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 246; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 247; Gas; 650.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 248; Gas; 325.0 MW; withdrawn; queued 2008-04-11; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 260; Gas; 325.0 MW; withdrawn; queued 2008-06-25; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 261; Gas; 650.0 MW; withdrawn; queued 2008-06-26; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 262; Gas; 306.0 MW; withdrawn; queued 2008-06-30; in service 2012-04-01; point of interconnection 230kV. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 35; Diesel; 28.0 MW; withdrawn; queued 2001-05-04; in service 2001-07-02; point of interconnection undefined. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: IPCO queue entry 610; Gas; 20.0 MW; operational; queued 2021-06-29; in service 2022-11-15; point of interconnection Langley Gulch 230kV Switchyard. A queue entry is a lead, not proof. Cite the queue page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Idaho done for Q4 and edited these rows on 2026-12-04: Bennett Mountain Expansion, the three Idaho Power 2025 IRP units, PNGC Kindle Energy, Peregrine Energy Center, Power County Plant, Rathdrum CT3 to CT5 and South Hills IC 1. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-id/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Idaho Power: South Hills and Peregrine certificates (commission case IPC-E-26-04, filed 2026-03-11, no final order found); the three placeholder units of the 2025 plan (IPC-E-25-23); the Bennett Mountain expansion permit P-2025.0035 issued 2026-06-26 for nine 18 MW gas engines (162 MW against GEM's 169.2 MW). Avista's Rathdrum turbines CT3 to CT5 and the 14 MW upgrade (AVU-E-24-13). PacifiCorp queue row T2-040 (400 MW gas, Power County, active) against the UAMPS Power County Plant.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ],
+  "not_tasked": [],
+  "promoted_new": [],
+  "irp": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/irp_us-idaho.json",
+    "brief_path": "batches/us-id/briefs/_irp.md",
+    "read": "2026-12-09",
+    "skipped": false,
+    "utilities": [
+      {
+        "utility": "Idaho Power",
+        "irp_year": "2025 IRP",
+        "is_draft": false,
+        "links": [
+          "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf"
+        ],
+        "next_irp_due": "",
+        "plant_ids": [
+          "L100000402007",
+          "L100000402008",
+          "L100001064649",
+          "L100000402009",
+          "L100001083007",
+          "L100001084612"
+        ]
+      },
+      {
+        "utility": "Avista Electric",
+        "irp_year": "2025 IRP",
+        "is_draft": false,
+        "links": [
+          "https://web.archive.org/web/20250117132508/https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2025/2025-avista-electric-irp.pdf"
+        ],
+        "next_irp_due": "",
+        "plant_ids": []
+      },
+      {
+        "utility": "Pacificorp",
+        "irp_year": "2025 IRP",
+        "is_draft": false,
+        "links": [
+          "https://web.archive.org/web/20250716134254/https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf"
+        ],
+        "next_irp_due": "",
+        "plant_ids": []
+      },
+      {
+        "utility": "Grant PUD",
+        "irp_year": "2026 Integrated Resource Plan",
+        "is_draft": false,
+        "links": [
+          "https://www.grantpud.org/media/attachments/2026/08/28/2026-irp-for-review-v2-redesign-final.pdf"
+        ],
+        "next_irp_due": "",
+        "plant_ids": []
+      }
+    ],
+    "links": [
+      "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Final.pdf",
+      "https://web.archive.org/web/20250117132508/https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2025/2025-avista-electric-irp.pdf",
+      "https://web.archive.org/web/20250716134254/https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf",
+      "https://www.grantpud.org/media/attachments/2026/08/28/2026-irp-for-review-v2-redesign-final.pdf",
+      "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20A.pdf",
+      "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf",
+      "https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20D.pdf",
+      "https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2025/2025-avista-electric-irp.pdf",
+      "https://myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2025/appendix-m.pdf",
+      "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf",
+      "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_2.pdf",
+      "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf"
+    ],
+    "irp_box_units": [
+      "G100001074413",
+      "G100001074414",
+      "G100001074415",
+      "G100001074411",
+      "G100001096013",
+      "G100001096014"
+    ],
+    "plans": {
+      "file": "batches/us-id/harvest/irp_plans.json",
+      "generated": "2026-12-09",
+      "needs_answer": [
+        "plan Idaho Power Company",
+        "plan Avista Corporation",
+        "plan PacifiCorp (Rocky Mountain Power)"
+      ]
+    }
+  },
+  "captive": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/captive_us-idaho.json",
+    "brief_path": "batches/us-id/briefs/_captive.md",
+    "read": "2026-12-08",
+    "threshold_mw": 50,
+    "terminals": [],
+    "new_candidates": [],
+    "gem_only": [],
+    "data_center": true
+  },
+  "harvest": {
+    "folder": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/batches/us-id/harvest",
+    "plant_tasks": 132,
+    "unmatched_dockets": [
+      "AVU-E-24-10",
+      "AVU-E-24-13",
+      "AVU-E-25-02",
+      "AVU-E-25-13",
+      "AVU-E-26-03",
+      "AVU-E-26-12",
+      "AVU-E-26-13",
+      "IPC-E-24-01",
+      "IPC-E-24-14",
+      "IPC-E-24-20",
+      "IPC-E-24-27",
+      "IPC-E-24-41",
+      "IPC-E-24-42",
+      "IPC-E-24-43",
+      "IPC-E-25-03",
+      "IPC-E-25-04",
+      "IPC-E-25-06",
+      "IPC-E-25-08",
+      "IPC-E-25-15",
+      "IPC-E-25-22",
+      "IPC-E-25-27",
+      "IPC-E-25-28",
+      "IPC-E-26-03",
+      "IPC-E-26-22",
+      "IPC-E-26-23",
+      "PAC-E-24-01",
+      "PAC-E-24-08",
+      "PAC-E-24-12",
+      "PAC-E-24-13",
+      "PAC-E-25-02",
+      "PAC-E-25-07",
+      "PAC-E-25-08",
+      "PAC-E-25-12",
+      "PAC-E-25-19",
+      "PAC-E-26-07",
+      "PAC-E-26-14"
+    ],
+    "unmatched_queue_entries": [
+      "12",
+      "13",
+      "14",
+      "142",
+      "143",
+      "144",
+      "145",
+      "15",
+      "16",
+      "20",
+      "210",
+      "212",
+      "214",
+      "220",
+      "222",
+      "224",
+      "24",
+      "243",
+      "244",
+      "25",
+      "26",
+      "264",
+      "266",
+      "27",
+      "28",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "36",
+      "37",
+      "38",
+      "389",
+      "39",
+      "41",
+      "44",
+      "45",
+      "46",
+      "47",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "531",
+      "6",
+      "61",
+      "659",
+      "660",
+      "68",
+      "69",
+      "702",
+      "72",
+      "75",
+      "80",
+      "82",
+      "442",
+      "29",
+      "CS24-06",
+      "G0503",
+      "G61"
+    ]
+  },
+  "data_centers": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scopes/us-id/work/permits/_data_centers.json",
+    "brief_path": "batches/us-id/briefs/_data_centers.md",
+    "threshold_mw": 50.0,
+    "answer_sites": [
+      "qlevr-data-centers-boise-boise"
+    ],
+    "plant_tasks": 0
+  },
+  "location": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/location_us-id.json",
+    "read": "2026-12-09T16:02:30-05:00",
+    "sources": {
+      "eia860m": "october_generator2026.xlsx",
+      "eia860": "eia8602024.zip"
+    },
+    "plants_checked": 9,
+    "candidates": [
+      "L100001047789",
+      "L100001064649",
+      "L100001083007",
+      "L100001083295",
+      "L100001084612"
+    ]
+  },
+  "ids_followup": [],
+  "coverage_list": "scopes/us-id/coverage.json",
+  "coverage_ids": [
+    "deq-issued-permits",
+    "deq-leia-documents",
+    "deq-notices",
+    "ipuc-cases",
+    "ipuc-case-files",
+    "epa-echo",
+    "queues-lbnl",
+    "queues-idaho-power",
+    "queues-pacificorp",
+    "irp-plans",
+    "local-planning-records",
+    "eia-860m",
+    "data-centers",
+    "state-news"
+  ]
+}

@@ -73,6 +73,8 @@ STATE_FIXES = {"noth carolina": "north carolina", "conneticut": "connecticut"}
 # per company is enough; subsidiaries with the same first words match too.
 ALIASES = {
     "tva": ["tennessee valley authority"],
+    "nevada energy": ["nv energy", "nevada power", "sierra pacific power"],
+    "nv energy": ["nv energy", "nevada power", "sierra pacific power"],
     "lg&e": ["louisville gas & electric"],
     "lge": ["louisville gas & electric"],
     "ku": ["kentucky utilities"],

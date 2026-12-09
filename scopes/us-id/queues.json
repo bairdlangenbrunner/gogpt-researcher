@@ -1,0 +1,55 @@
+{
+ "_about": "Queue settings for pull_queues.py --state ID. name is the State/Province value in the GEM export. Idaho has no regional transmission organization market: Idaho Power (balancing area in southern Idaho and eastern Oregon), PacifiCorp (Rocky Mountain Power, eastern Idaho), Avista (northern Idaho) and Bonneville each run their own queue. The Berkeley Lab file reads them through the end of 2025 (entities IP for Idaho Power with 674 Idaho rows, PacifiCorp with 126, Avista with 24 and BPA with 35); requests filed after that are missing, so Idaho Power's and PacifiCorp's own queues on OATI OASIS (no reader in pull_queues.py; the pages are script shells) are read by hand and answered as market Idaho Power and market PacifiCorp (see coverage.json queues-idaho-power and queues-pacificorp). owner, shared_owner and pjm_states are empty because they only matter for MISO and PJM. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check. Two Berkeley Lab rows are county-only matches to the Power County Plant lead and must be answered as leads, not read as that plant: PacifiCorp T2-040 (Power County, 400 MW gas, active, queued 2025-09-10) and C4-030 (Power County, 400 MW gas, withdrawn, queued 2024-05-13). Idaho Power's gas requests for Peregrine and South Hills are its own resources and may not appear in its public queue.",
+ "state": "ID",
+ "name": "Idaho",
+ "markets": [
+  "IPCO",
+  "PACE",
+  "AVA",
+  "BPA"
+ ],
+ "lbnl_entities": {
+  "IPCO": "IP",
+  "PACE": "PacifiCorp",
+  "AVA": "Avista",
+  "BPA": "BPA"
+ },
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [],
+ "known": {
+  "L100000402007": [
+   "bennett mountain"
+  ],
+  "L100000402008": [
+   "danskin",
+   "evander andrews"
+  ],
+  "L100000402009": [
+   "langley gulch"
+  ],
+  "L100001083007": [
+   "peregrine"
+  ],
+  "L100001084612": [
+   "south hills"
+  ],
+  "L100000401736": [
+   "rathdrum"
+  ],
+  "L100001083295": [
+   "kindle",
+   "pngc"
+  ]
+ },
+ "known_set": "2026-12-09, from the Berkeley Lab file read that day (no row names a GEM plant yet); the first run that reads the rows fills in what each pattern matched",
+ "known_names": {
+  "L100000402007": "Bennett Mountain power station",
+  "L100000402008": "Evander Andrews power Complex",
+  "L100000402009": "Langley Gulch power plant",
+  "L100001083007": "Peregrine Energy Center",
+  "L100001084612": "South Hills Power Plant",
+  "L100000401736": "Rathdrum power station",
+  "L100001083295": "PNGC - Kindle Energy power station"
+ }
+}

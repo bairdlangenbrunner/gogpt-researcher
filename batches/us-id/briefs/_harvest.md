@@ -1,0 +1,262 @@
+# Pre-sweep harvest: items that match no GEM plant
+
+These are leads for new plants, uprates or retirements. A queue entry or a docket title is not proof. Read the source, then stage a new plant, a monitor item or nothing, and say which.
+
+## Public Service Commission dockets
+
+- Docket AVU-E-24-10, AVISTA UTILITIES, INC, filed 2024-09-13: AVISTA - ANNUAL COMPLIANCE FILING TO UPDATE THE LOAD FORECAST, NATURAL GAS FORECAST, AND CONTRACT INFORMATION COMPONENTS OF THE INCREMENTAL COST INTEGRATED RESOURCE PLAN AVOIDED COST METHODOLOGY
+- Docket AVU-E-24-13, AVISTA UTILITIES, INC, filed 2024-12-30: AVISTA -- 2025 ELECTRIC INTEGRATED RESOURCE PLAN (IRP)
+- Docket AVU-E-25-02, AVISTA UTILITIES, INC, filed 2025-01-29: AVISTA -- COMPLIANCE FILING TO UPDATE AND ESTABLISH ITS CAPACITY DEFICIENCY PERIOD TO BE USED FOR AVOIDED COST CALCULATIONS
+- Docket AVU-E-25-13, AVISTA UTILITIES, INC, filed 2025-09-15: AVISTA -- ANNUAL COMPLIANCE FILING TO UPDATE THE LOAD FORECAST, NATURAL GAS FORECAST, AND CONTRACT INFORMATION COMPONENTS OF THE INCREMENTAL COST INTEGRATED RESOURCE PLAN AVOIDED COST METHODOLOGY
+- Docket AVU-E-26-03, AVISTA UTILITIES, INC, filed 2026-03-30: AVISTA -- APPLICATION FOR APPROVAL OF POWER PURCHASE AGREEMENT
+- Docket AVU-E-26-12, AVISTA UTILITIES, INC, filed 2026-09-15: AVISTA -- ANNUAL COMPLIANCE FILING TO UPDATE THE LOAD AND GAS FORECASTS IN THE INCREMENTAL COST INTEGRATED RESOURCE PLAN AVOIDED COST MODEL TO BE USED FOR AVOIDED COST CALCULATIONS
+- Docket AVU-E-26-13, AVISTA UTILITIES, INC, filed 2026-10-02: AVISTA - JOINT PETITION OF AVISTA CORPORATION AND CLEARWATER PAPER CORPORATION FOR APPROVAL OF A POWER PURCHASE AGREEMENT
+- Docket IPC-E-24-01, IDAHO POWER COMPANY, filed 2024-01-03: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF A POWER PURCHASE AGREEMENT WITH PVS 2, LLC
+- Docket IPC-E-24-14, IDAHO POWER COMPANY, filed 2024-03-29: IDAHO POWER COMPANY -- APPLICATION FOR AN ORDER AUTHORIZING INCLUSION IN THE BRIDGER BALANCING ACCOUNT OF ALL NON-FUEL OPERATIONS AND MAINTENANCE EXPENSES ASSOCIATED WITH PLANT OPERATIONS
+- Docket IPC-E-24-20, IDAHO POWER COMPANY, filed 2024-05-16: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF FIRST AMENDMENT TO POWER PURCHASE AGREEMENT
+- Docket IPC-E-24-27, IDAHO POWER COMPANY, filed 2024-07-01: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF A SECOND AMENDMENT TO THE ENERGY SALES AGREEMENT FOR THE SALE AND PURCHASE OF ELECTRIC ENERGY FROM THE HEAD OF U CANAL PROJECT.
+- Docket IPC-E-24-41, IDAHO POWER COMPANY, filed 2024-11-05: IDAHO POWER COMPANY -- APPLICATION FOR AN ORDER APPROVING THE TRANSFER OF CERTAIN ASSETS ASSOCIATED WITH TRANSMISSION PLANT HELD FOR FUTURE USE
+- Docket IPC-E-24-42, IDAHO POWER COMPANY, filed 2024-11-08: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF A POWER PURCHASE AGREEMENT WITH BLACKS CREEK ENERGY CENTER, LLC
+- Docket IPC-E-24-43, IDAHO POWER COMPANY, filed 2024-11-12: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF AN ENERGY SALES AGREEMENT WITH J.R. SIMPLOT COMPANY - POCATELLO CSPP PROJECT
+- Docket IPC-E-25-03, IDAHO POWER COMPANY, filed 2025-01-31: IDAHO POWER COMPANY -- IN THE MATTER OF THE APPLICATION OF IDAHO POWER COMPANY FOR APPROVAL OF THE NORTH VALMY POWER PLANT NATURAL GAS CONVERSION AGREEMENT WITH NV ENERGY
+- Docket IPC-E-25-04, IDAHO POWER COMPANY, filed 2025-02-11: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF AN ENERGY SALES AGREEMENT WITH THE CITY OF HAILEY, FOR THE SALE AND PURCHASE OF ELECTRIC ENERGY FROM THE HAILEY CSPP PROJECT
+- Docket IPC-E-25-06, IDAHO POWER COMPANY, filed 2025-02-28: IDAHO POWER COMPANY -- APPLICATION TO MODIFY SCHEDULE 72, GENERATOR INTERCONNECTIONS TO PURPA QUALIFYING FACILITY SELLERS, IN CONFORMANCE WITH FERC ORDERS 2023/2023-A.
+- Docket IPC-E-25-08, IDAHO POWER COMPANY, filed 2025-03-07: IDAHO POWER COMPANY -- APPLICATION FOR A CERTIFICATE OF PUBLIC CONVENIENCE AND NECESSITY FOR AN OWNERSHIP INTEREST IN THE SOUTHWEST INTERTIE PROJECT - NORTH 500-KV TRANSMISSION LINE AND APPROVAL OF THE UTILIZATION OF CAPACITY ON THE LINE
+- Docket IPC-E-25-15, IDAHO POWER COMPANY, filed 2025-04-01: IDAHO POWER COMPANY -- APPLICATION FOR ITS FIRST ANNUAL UPDATE TO THE EXPORT CREDIT RATE FOR NON-LEGACY ON-SITE GENERATION CUSTOMERS FROM JUNE 1, 2025 THROUGH MAY 31, 2026, IN COMPLIANCE WITH ORDER NO. 36048
+- Docket IPC-E-25-22, IDAHO POWER COMPANY, filed 2025-05-08: IDAHO POWER COMPANY -- APPLICATION FOR AUTHORITY TO UPDATE ITS OPERATION AND MAINTENANCE CHARGES APPLICABLE TO SCHEDULE 72, GENERATOR INTERCONNECTIONS TO PURPA QUALIFYING FACILITY SELLERS
+- Docket IPC-E-25-27, IDAHO POWER COMPANY, filed 2025-09-05: IDAHO POWER COMPANY -- APPLICATION OF IDAHO POWER COMPANY FOR APPROVAL OF A POWER PURCHASE AGREEMENT WITH BLACKS CREEK ENERGY CENTER, LLC
+- Docket IPC-E-25-28, IDAHO POWER COMPANY, filed 2025-09-19: IDAHO POWER COMPANY -- PETITION TO WITHDRAW CERTIFICATE NO. 559, INCLUSIVE OF THE BUILD TRANSFER AGREEMENT AND POWER PURCHASE AGREEMENT FOR THE JACKALOPE WIND PROJECT APPROVED BY ORDER NO. 36659
+- Docket IPC-E-26-03, IDAHO POWER COMPANY, filed 2026-02-20: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF THE 2032 ALL-SOURCE REQUEST FOR PROPOSALS TO MEET CAPACITY RESOURCE NEEDS IN AS EARLY AS 2031
+- Docket IPC-E-26-22, IDAHO POWER COMPANY, filed 2026-07-06: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF THE FIRST AMENDMENT TO THE ENERGY SALES AGREEMENT BETWEEN IDAHO POWER AND PICO ENERGY LLC
+- Docket IPC-E-26-23, IDAHO POWER COMPANY, filed 2026-08-19: IDAHO POWER COMPANY -- APPLICATION FOR APPROVAL OF REVISED DEPRECIATION RATES FOR ELECTRIC PLANT-IN-SERVICE AND REQUEST FOR ACCOUNTING ORDER
+- Docket PAC-E-24-01, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2024-01-19: PACIFICORP -- APPLICATION FOR APPROVAL OF A CAPACITY DEFICIENCY PERIOD TO BE USED FOR AVOIDED COST CALCULATIONS
+- Docket PAC-E-24-08, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2024-04-12: PACIFICORP - APPLICATION REQUESTING APPROVAL OF THE ANNUAL REVISION TO QF VARIABLE ENERGY PRICES PURSUANT TO TERMS OF THE 1992 AMENDMENTS TO POWER PURCHASE AGREEMENTS BETWEEN PACIFICORP AND IDAHO QFs
+- Docket PAC-E-24-12, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2024-10-15: PACIFICORP -- APPLICATION TO UPDATE LOAD AND GAS FORECASTS USED IN THE INTEGRATED RESOURCE PLAN AVOIDED COST MODEL
+- Docket PAC-E-24-13, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2024-12-31: PACIFICORP -- 2025 ELECTRIC INTEGRATED RESOURCE PLAN (IRP)
+- Docket PAC-E-25-02, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2025-02-07: PACIFICORP -- APPLICATION FOR AUTHORITY TO IMPLEMENT CHANGES TO NON-LEGACY CUSTOMER GENERATORS
+- Docket PAC-E-25-07, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2025-04-17: PACIFICORP -- APPLICATION REQUESTING APPROVAL OF UPDATED VARIABLE ENERGY PRICES FOR QFS SUBJECT TO TERMS OF THE 1992 AMENDMENTS TO CERTAIN POWER PURCHASE AGREEMENTS
+- Docket PAC-E-25-08, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2025-04-30: PACIFICORP -- APPLICATION FOR APPROVAL OF A CAPACITY DEFICIENCY PERIOD TO BE USED FOR AVOIDED COST CALCULATIONS
+- Docket PAC-E-25-12, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2025-05-06: PACIFICORP -- 2025 ELECTRIC INTERGRATED RESOURCE PLAN (IRP)
+- Docket PAC-E-25-19, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2025-10-15: PACIFICORP -- APPLICATION TO UPDATE LOAD AND GAS FORECASTS USED IN THE INTEGRATED RESOURCE PLAN AVOIDED COST MODEL
+- Docket PAC-E-26-07, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2026-04-16: PACIFICORP -- APPLICATION REQUESTING APPROVAL OF UPDATED VARIABLE ENERGY PRICES FOR QFS SUBJECT TO TERMS OF THE 1992 AMENDMENTS TO CERTAIN POWER PURCHASE AGREEMENTS
+- Docket PAC-E-26-14, PACIFICORP DBA ROCKY MOUNTAIN POWER, filed 2026-10-15: PACIFICORP -- APPLICATION TO UPDATE LOAD AND GAS FORECASTS USED IN THE INTEGRATED RESOURCE PLAN AVOIDED COST MODEL (IRP)
+
+## Interconnection queue entries, gas and oil
+
+- IPCO 12: no project name; Diesel; 6.0 MW; withdrawn; Cassia; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 13: no project name; Diesel; 6.0 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 14: no project name; Diesel; 6.0 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 142: no project name; Gas; 200.0 MW; withdrawn; Canyon; point of interconnection 230kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 143: no project name; Gas; 94.0 MW; withdrawn; Canyon; point of interconnection 230kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 144: no project name; Other; 1.5 MW; withdrawn; Jefferson; point of interconnection HPS 12 circuit; Iberdrola Renewables, Inc.. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 145: no project name; Gas; 85.0 MW; withdrawn; Ada; point of interconnection 230kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 15: no project name; Wind; 120.0 MW; withdrawn; Idaho; point of interconnection Grangeville 115 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 16: no project name; Diesel; 6.0 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 20: no project name; Diesel; 6.0 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 210: no project name; Gas; 650.0 MW; withdrawn; Canyon; point of interconnection tbd; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 212: no project name; Gas; 650.0 MW; withdrawn; Ada; point of interconnection tbd; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 214: no project name; Gas; 650.0 MW; withdrawn; Canyon; point of interconnection tbd; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 220: no project name; Gas; 325.0 MW; withdrawn; Canyon; point of interconnection tbd; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 222: no project name; Gas; 325.0 MW; withdrawn; Ada; point of interconnection tbd; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 224: no project name; Gas; 325.0 MW; withdrawn; Canyon; point of interconnection tbd; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 24: no project name; Gas; 15.0 MW; withdrawn; Gem; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 243: no project name; Wind; 64.8 MW; withdrawn; Bonneville; point of interconnection Line to existing Wolverine Creek Goshen substation phase II; Ridgeline Alternative Energy, LLC. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 244: no project name; Gas; 325.0 MW; withdrawn; Gem; point of interconnection 230kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 25: no project name; Other; 65.0 MW; withdrawn; Latah; point of interconnection Deary 115 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 26: no project name; Diesel; 3.0 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 264: no project name; Gas; 340.0 MW; withdrawn; Gem; point of interconnection Emmett Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 266: no project name; Gas; 200.0 MW; withdrawn; Ada; point of interconnection 230kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 27: no project name; Diesel; 28.0 MW; withdrawn; Jerome; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 28: no project name; Wind; 102.0 MW; withdrawn; Idaho; point of interconnection Grangeville-Nez Perce 115 kV line near Grangeville; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 30: no project name; Diesel; 28.0 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 31: no project name; Diesel; 28.0 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 32: no project name; Diesel; 28.0 MW; withdrawn; Cassia; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 33: no project name; Diesel; 28.0 MW; withdrawn; Cassia; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 34: no project name; Diesel; 28.0 MW; withdrawn; Cassia; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 36: no project name; Diesel; 28.0 MW; withdrawn; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 37: no project name; Diesel; 28.0 MW; withdrawn; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 38: no project name; Wind; 150.0 MW; withdrawn; Power; point of interconnection Lauray - Treasureton Line; N/A. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 389: no project name; Gas; 5.5 MW; withdrawn; Minidoka; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 39: no project name; Diesel; 28.0 MW; withdrawn; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 41: no project name; Diesel; 18.0 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 44: no project name; Diesel; 28.0 MW; withdrawn; Cassia; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 45: no project name; Diesel; 28.0 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 46: no project name; Diesel; 1.75 MW; withdrawn; Owyhee; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 47: no project name; Wind; 19.5 MW; withdrawn; Bonneville; point of interconnection Goshen - Rigby Line; Schwendiman Wind, LLC. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 49: no project name; Gas; 0.99 MW; withdrawn; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 5: no project name; Diesel; 3.0 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 50: no project name; Gas; 0.2 MW; withdrawn; Jerome; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 51: no project name; Gas; 0.5 MW; withdrawn; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 52: no project name; Gas; 0.4 MW; withdrawn; Jerome; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 531: no project name; Gas; 6.0 MW; withdrawn; Minidoka; point of interconnection SUGR 34.5kV Feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 6: no project name; Diesel; 50.0 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 61: no project name; Gas; 10.0 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 659: no project name; Solar+Gas+Battery; 1650.0 MW; suspended; Jerome; point of interconnection Midpoint 500kV Substation; Sawtooth DevCo, LLC. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 660: no project name; Solar+Gas+Battery; 1650.0 MW; suspended; Owyhee; point of interconnection Hemingway 500kV Substation; Sawtooth DevCo, LLC. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 68: no project name; Gas; 0.375 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 69: no project name; Gas; 0.375 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 702: no project name; Gas; 4.8 MW; operational; Canyon; point of interconnection Distribution Feeder; City of Nampa‚ÄîWastewater Division. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 72: no project name; Gas; 2.0 MW; withdrawn; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 75: no project name; Gas; 0.0025 MW; withdrawn; Canyon; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 80: no project name; Gas; 0.75 MW; withdrawn; Jerome; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 82: no project name; Gas; 20.0 MW; withdrawn; Canyon; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 442: no project name; Gas; 5.6 MW; operational; Madison; point of interconnection Rigby-Rexburg Transmission Tap to Webster; Brigham Young University - Idaho. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 29: no project name; Gas; 6.0 MW; withdrawn; Bonner; point of interconnection Oldtown 115 kV Substation at 13 kV or 24 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA CS24-06: no project name; Gas; 120.0 MW; withdrawn; Bonner; point of interconnection Bronx 115kV Station; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- BPA G0503: no project name; Gas; 10.0 MW; withdrawn; Bonner; point of interconnection Samuels, ID Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- BPA G61: Black Hills Energy; Gas; 55.0 MW; withdrawn; Minidoka; point of interconnection Hay Mill 138 kV Substation; Black Hills Energy Capital Inc. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 1: no project name; Other; 273.0 MW; withdrawn; Canyon; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 10: no project name; Wind; 100.0 MW; withdrawn; Idaho; point of interconnection Grangeville-Nez Perce 115 kV line near Grangeville; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 11: no project name; Other; 3.0 MW; operational; Twin Falls; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 114: no project name; Other; 10.0 MW; withdrawn; Gooding; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 133: no project name; Other; 3.2 MW; operational; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 168: no project name; Other; 3.2 MW; withdrawn; Canyon; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 169: no project name; Other; 3.2 MW; withdrawn; Jerome; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 17: no project name; Other; 275.0 MW; withdrawn; Washington; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 18: no project name; Other; 275.0 MW; withdrawn; Payette; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 19: no project name; Other; 65.0 MW; withdrawn; Latah; point of interconnection Potlatch 115 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 192: no project name; Other; 1.5 MW; operational; Gooding; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 194: no project name; Other; 2.25 MW; withdrawn; Twin Falls; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 2: no project name; Other; 90.0 MW; operational; Elmore; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 204: no project name; Other; 4.5 MW; withdrawn; Lincoln; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 206: no project name; Other; 1.08 MW; withdrawn; Jerome; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 207: no project name; Other; 2.13 MW; operational; Gooding; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 21: no project name; Other; 13.0 MW; withdrawn; Shoshone; point of interconnection Pine Creek 115 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 234: no project name; Other; 3.2 MW; withdrawn; Minidoka; point of interconnection Heyburn substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 236: no project name; Other; 3.5 MW; withdrawn; Canyon; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 268: no project name; Other; 1.2 MW; withdrawn; Twin Falls; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 271: no project name; Other; 1.5 MW; withdrawn; Canyon; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 273: no project name; Other; 13.0 MW; withdrawn; Boise; point of interconnection 69kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 284: no project name; Other; 1.0 MW; withdrawn; Ada; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 291: no project name; Other; 3.2 MW; withdrawn; Ada; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 295: no project name; Other; 20.0 MW; withdrawn; Gem; point of interconnection 69kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 3: no project name; Other; 86.0 MW; withdrawn; Elmore; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 304: no project name; Other; 10.0 MW; withdrawn; Adams; point of interconnection 138kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 307: no project name; Other; 0.8 MW; withdrawn; Twin Falls; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 308: no project name; Other; 1.2 MW; withdrawn; Cassia; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 309: no project name; Other; 2.4 MW; operational; Twin Falls; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 315: no project name; Wind; 160.0 MW; withdrawn; Power; point of interconnection Brady-Treasureton 230kV line; N/A. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 329: no project name; Other; 1.6 MW; operational; Twin Falls; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 344: no project name; Hydro; 3.6 MW; withdrawn; Fremont; point of interconnection Circuit STA13, out of St. Anthony substation; N/A. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 348: no project name; Other; 4.5 MW; operational; Lincoln; point of interconnection 69kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 363: no project name; Other; 4.3 MW; withdrawn; Ada; point of interconnection 138kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 364: no project name; Other; 0.8 MW; withdrawn; Twin Falls; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 365: no project name; Other; 0.8 MW; withdrawn; Cassia; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 372: no project name; Other; 1.1 MW; withdrawn; Ada; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 379: no project name; Other; 4.3 MW; withdrawn; Ada; point of interconnection 138kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 380: no project name; Other; 3.2 MW; operational; Bannock; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 383: no project name; Other; 1.2 MW; withdrawn; Twin Falls; point of interconnection 12.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 390: no project name; Other; 2.4 MW; withdrawn; Twin Falls; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 398: no project name; Other; 2.0 MW; withdrawn; Ada; point of interconnection 138kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 4: no project name; Other; 30.0 MW; withdrawn; Elmore; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 40: no project name; Other; 200.0 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 42: no project name; Other; 0.075 MW; withdrawn; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 43: no project name; Other; 0.07 MW; withdrawn; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 501: no project name; Other; 5.0 MW; operational; Cassia; point of interconnection BKHN 34.5kV Feeder; CAFCo Idaho Refuse Management LLC. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 528: no project name; Other; 6.25 MW; operational; Adams; point of interconnection Distribution Feeder; Evergreen Energy Inc. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 53: no project name; Other; 600.0 MW; withdrawn; Payette; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 554: no project name; Other; 10.0 MW; withdrawn; Ada; point of interconnection JPLN 34.5kV Feeders; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 576: no project name; Other; 3.2 MW; operational; Gooding; point of interconnection DALE 34.5kV Feeder; West Point RNG LLC. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 577: no project name; Other; 6.4 MW; withdrawn; Ada; point of interconnection GARY 12.47kV Feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 592: no project name; Other; 0.3 MW; operational; Bannock; point of interconnection Distribution Feeder; City of Pocatello. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 63: no project name; Hydro; 26.0 MW; active; Kootenai; point of interconnection Post Falls Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 65: no project name; Other; 778.0 MW; withdrawn; Power; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 66: no project name; Other; 778.0 MW; withdrawn; Power; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 7: no project name; Wind; 60.0 MW; withdrawn; Idaho; point of interconnection Grangeville-Nez Perce 115 kV line near Grangeville; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 9: no project name; Other; 15.0 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 98: no project name; Other; 17.5 MW; withdrawn; Gem; point of interconnection 69kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO 99: no project name; Other; 0.41 MW; withdrawn; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO AMALNAM: no project name; Other; 2.0 MW; operational; Canyon; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO BADM: no project name; Other; 4.14 MW; operational; Ada; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO BKC3: no project name; Other; 0.139 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO BLCY: no project name; Other; 1.5 MW; operational; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO BRCK: no project name; Other; 0.051 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO BRCR: no project name; Other; 0.6 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO BXCN: no project name; Other; 0.366 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO CLSP: no project name; Other; 0.52 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO CYCT: no project name; Other; 0.222 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO ELKC: no project name; Other; 2.0 MW; operational; Idaho; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO FALK: no project name; Other; 0.87 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO FDPT: no project name; Other; 0.275 MW; operational; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO FLRV: no project name; Other; 9.1 MW; operational; Fremont; point of interconnection 161kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO GOB2: no project name; Other; 0.927 MW; operational; Lincoln; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO HBTP: no project name; Other; 7.6 MW; operational; Jerome; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q10: no project name; Other; 1.55 MW; operational; Twin Falls; point of interconnection 46kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q13: no project name; Other; 2.44 MW; operational; Twin Falls; point of interconnection 46kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q15: no project name; Other; 4.5 MW; operational; Jerome; point of interconnection 46kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q17: no project name; Other; 15.0 MW; suspended; Gem; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q25: no project name; Other; 3.2 MW; operational; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q36: no project name; Other; 7.97 MW; operational; Twin Falls; point of interconnection 46kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q38: no project name; Other; 10.0 MW; operational; Minidoka; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q39: no project name; Other; 10.0 MW; operational; Elmore; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q41: no project name; Other; 1.2 MW; operational; Jerome; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q44: no project name; Other; 0.52 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q45: no project name; Other; 0.218 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q53: no project name; Other; 0.2 MW; operational; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q62: no project name; Other; 15.9 MW; operational; Power; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q63: no project name; Other; 0.07 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q64: no project name; Other; 0.54 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q65: no project name; Other; 0.11 MW; operational; Lemhi; point of interconnection 34.5kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q72: no project name; Other; 0.18 MW; operational; Ada; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q8: no project name; Other; 9.96 MW; operational; Jerome; point of interconnection 138kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO hist_q9: no project name; Other; 0.13 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO HLYC: no project name; Other; 0.062 MW; operational; Blaine; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO JKNT: no project name; Other; 0.34 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO KOYL: no project name; Other; 1.25 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO KSWS: no project name; Other; 0.9 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO LMOY: no project name; Other; 0.075 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO LOL2: no project name; Other; 2.79 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO LT10: no project name; Other; 1.6 MW; operational; Twin Falls; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO LWRA: no project name; Other; 2.4 MW; operational; Blaine; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO MDRR: no project name; Other; 0.62 MW; operational; Gooding; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO MGRV: no project name; Other; 9.07 MW; operational; Blaine; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO MI28: no project name; Other; 1.5 MW; operational; Jerome; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO PGJN: no project name; Other; 1.89 MW; operational; Twin Falls; point of interconnection 46kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO POWW: no project name; Other; 0.46 MW; operational; Bannock; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO RCK2: no project name; Other; 1.9 MW; operational; Twin Falls; point of interconnection 46kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO RKCK: no project name; Other; 2.05 MW; operational; Twin Falls; point of interconnection 46kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO RYIR: no project name; Other; 0.26 MW; operational; Canyon; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO SGBR: no project name; Other; 0.433 MW; operational; Lincoln; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO SHCK: no project name; Other; 0.22 MW; operational; county not shown; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO SHCS: no project name; Other; 0.382 MW; operational; Lincoln; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO SHS2: no project name; Other; 0.58 MW; operational; Lincoln; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO TCTP: no project name; Other; 5.0 MW; operational; Adams; point of interconnection undefined; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO TRCO: no project name; Other; 0.238 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IPCO WWRA: no project name; Other; 0.16 MW; operational; Gooding; point of interconnection dist feeder; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 144: no project name; Other; 1.5 MW; withdrawn; Jefferson; point of interconnection HPS 12 circuit; Iberdrola Renewables, Inc.. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 256: no project name; Other; 1.696 MW; operational; Jefferson; point of interconnection HPS 12 circuit; Cargill Environmental Finance. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 322: no project name; Other; 15.6 MW; withdrawn; Clark; point of interconnection Jefferson-Dubois Line; N/A. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE 453: no project name; Other; 1.6 MW; withdrawn; Franklin; point of interconnection Circuit CLF11 out of Clifton substation; REUT Origination, LLC. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PACE C3-145: no project name; Other; 5.384 MW; withdrawn; Bonneville; point of interconnection Circuit HPS 12 out of Hoopes substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 19: no project name; Other; 65.0 MW; withdrawn; Latah; point of interconnection Potlatch 115 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 21: no project name; Other; 13.0 MW; withdrawn; Shoshone; point of interconnection Pine Creek 115 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA 25: no project name; Other; 65.0 MW; withdrawn; Latah; point of interconnection Deary 115 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- AVA CS23-07: no project name; Other; 12.1 MW; withdrawn; Kootenai; point of interconnection Pine St. - Rathdrum 115kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- BPA G0372: no project name; Other; 65.0 MW; withdrawn; Latah; point of interconnection TBA; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- BPA G0731: no project name; Other; 10.0 MW; withdrawn; Bonner; point of interconnection Northern Lights 12.47 KV distribution near Samuels Substation.; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+
+## Local planning and fiscal court records
+
+Read local_records.md in the harvest folder in full. Each lead it names, and each power or data center project it mentions with no GEM plant, is answered: a new plant, a monitor item or nothing, with the reason. Bodies with no posted minutes are listed there too; say what a person must do to read them.
+- 2026-08-03, power-county: leads rhea. https://www.powercounty.gov/AgendaCenter/ViewFile/Minutes/_08032026-322
+- 2026-04-13, power-county: leads rhea. https://www.powercounty.gov/AgendaCenter/ViewFile/Minutes/_04132026-298
+- 2026-02-03, power-county: leads rhea. https://www.powercounty.gov/AgendaCenter/ViewFile/Minutes/_02032026-272
+- date not shown, bannock-meetings: leads rhea. https://www.bannockcounty.gov/wp-content/uploads/2026/12/20261208-BOCC-Business-Meeting-Information-Packet.pdf
+- date not shown, bannock-meetings: leads rhea. https://www.bannockcounty.gov/wp-content/uploads/2026/12/20261210-BOCC-Work-Session-Information-Packet-4.pdf
+- date not shown, bannock-meetings: leads rhea. https://www.bannockcounty.gov/wp-content/uploads/2026/06/FY27-Department-Requests.pdf
+- date not shown, bannock-meetings: leads rhea. https://www.bannockcounty.gov/wp-content/uploads/2026/07/FY27-Clerk-Recommendation-1.pdf
+- date not shown, bannock-meetings: leads rhea. https://www.bannockcounty.gov/wp-content/uploads/2026/08/FY27-Commission-proposed.pdf
+- date not shown, bannock-meetings: leads Rhea, rhea. https://www.bannockcounty.gov/wp-content/uploads/2026/02/20260219-BOCC-Work-Session-Information-Packet-1.pdf
+- 2026-11-24, ada-boc-agendas: leads rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&doc=%5C2026%5C11%20November%5C11-24-26_Open_Business_Mtg.pdf&puid=null
+- 2026-12-04, ada-hearings: leads Micron. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C12.10.2026-PZC_AGENDA.pdf&puid=null
+- 2026-12-03, ada-hearings: leads rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CBOCC%5C3-202602113-V-BOCC_Report.pdf&puid=null
+- 2026-12-03, ada-hearings: leads micron. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CBOCC%5C4-202601317-A-BOCC_Report.pdf&puid=null
+- 2026-12-03, ada-hearings: leads rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C4-202601786-PUD-S-MSP-DRAFT_FINDINGS.pdf&puid=null
+- 2026-12-03, ada-hearings: leads Micron, Rhea, rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C4-202601786-PUD-S-MSP-STAFF_REPORT.pdf&puid=null
+- 2026-12-03, ada-hearings: leads Micron. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C7-PZC-202602012-CU-MSP-STAFF_REPORT.pdf&puid=null
+- 2026-12-02, ada-hearings: leads Micron, rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C3-PZC-202600035-ZC-DA-AC-PBA-STAFF_REPORT.pdf&puid=null
+- 2026-12-02, ada-hearings: leads Micron. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C5-PZC-202601987-CU-MSP-FINDINGS.pdf&puid=null
+- 2026-12-02, ada-hearings: leads Micron, Rhea, rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C8-PZC-202601939-CU-MSP-STAFF_REPORT.pdf&puid=null
+- 2026-11-30, ada-hearings: leads Micron, Rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C12-December%5CPZC%5C6-PZC-202601753-CU-MSP-HD-STAFF_REPORT.pdf&puid=null
+- 2026-11-10, ada-hearings: leads rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C11-November%5CBOCC%5C2-BOCC-202301250-S-PR-TE-REPORT.pdf&puid=null
+- 2026-11-10, ada-hearings: leads rhea. https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=DS_Agendas&doc=%5C2026%5C11-November%5CBOCC%5C3-BOCC-202600934-S-PR-AC-PBA-V-FINDINGS.pdf&puid=null

@@ -1,0 +1,827 @@
+{
+ "meta": {
+  "task": "id-all",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-09T17:38:09",
+  "done": true,
+  "urls_attempted": 40,
+  "urls_verified": 40,
+  "irp_summary": "Idaho Power's 2025 plan adds gas that is now South Hills and Peregrine (placeholder plant question raised); Avista's plan matches its Rathdrum CT3, CT4 and CT5; PacifiCorp's plan adds only proxy gas with no Idaho site. The seven unlisted plan cases were added to irp_plans.json as avoided cost and compliance filings. Grant PUD is a Washington district, already listed as a non planner, a question for the tab owner.",
+  "searched": [
+   "Read three resource plans in full with appendices and the PacifiCorp update.",
+   "Answered the nine queue rows from the study reports, the UAMPS board packet and the Lassen filing.",
+   "Tried Idaho Power and PacifiCorp OASIS queue pages by fetch, Chrome and frame address.",
+   "Read DEQ permits and statements of basis for the named facilities.",
+   "Searched county pages for Cassia, Kootenai, Canyon, Bingham, Bonneville and Idaho Falls.",
+   "Read the TerraVolt quarterly report, press release and news; Rhea Data stories.",
+   "Searched news for 2025 and 2026 Idaho gas, oil and data center power projects."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Rhea Data Blacks Creek Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Idaho",
+    "Local area (taluk, county)": "Ada",
+    "Other Name(s)": "Rhea Data Blacks Creek campus power plant",
+    "Latitude": "43.46",
+    "Longitude": "-116.14",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Rhea Data [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://boisedev.com/news/2026/09/21/large-scale-data-center-that-could-dwarf-metas-proposed-on-federal-land-south-of-boise/"
+    ],
+    "Owners Data Source": [
+     "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho"
+    ],
+    "links": [
+     "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho",
+     "https://www.spokesman.com/stories/2026/sep/21/data-center-5-times-bigger-than-metas-is-planned-f/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Field & Stream story quoting the Bureau of Land Management Four Rivers field manager: the gas plant could generate up to 450 megawatts for a 600 megawatt data center."
+    },
+    {
+     "url": "https://www.spokesman.com/stories/2026/sep/21/data-center-5-times-bigger-than-metas-is-planned-f/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Spokesman-Review story of September 21, 2026 that names the natural-gas power plant planned with the data center."
+    },
+    {
+     "url": "https://boisedev.com/news/2026/09/21/large-scale-data-center-that-could-dwarf-metas-proposed-on-federal-land-south-of-boise/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "BoiseDev story of September 21, 2026 naming the Blacks Creek site on federal land south of Boise and Rhea Data."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Bureau of Land Management statements, BoiseDev, the Spokesman-Review, Field & Stream, Ada and Elmore County records and the Idaho Department of Environmental Quality permit table; none gives a start year.",
+    "Turbine/Engine Technology": "Searched the same sources; none says whether the 450 megawatt plant uses turbines or engines. A turbine or engine type is not stated and BoiseDev says the agency could not confirm the generation parts.",
+    "Latitude": "Searched the same sources for an address or parcel; only the Blacks Creek exit on Interstate 84 is named, so the point is an approximate place near that exit."
+   },
+   "researcher_notes": "Rhea Data is a subsidiary of Arevia Power and plans a data center of 600 megawatts on federal land near the Blacks Creek exit of Interstate 84 in Ada County, with a corridor toward Elmore County. The Bureau of Land Management Four Rivers field manager is quoted in the Field & Stream story saying the accompanying gas plant could generate up to 450 megawatts. The project is before the environmental review stage, so no application document is posted yet. The 450 megawatt figure is the top of the stated range. The coordinates are an approximate point near the Blacks Creek exit. Prime power for the data center, so Backup Power is no. Owner Rhea Data is not yet in the entity system and entity_lookup.py --pg for Rhea Data and Arevia Power returned nothing, so the merge should create the owner or choose the parent. Duplicate check: the nearest GEM plants are Peregrine Energy Center in Elmore County, which is a 430 megawatt Idaho Power turbine, and Bennett Mountain; neither is a data center plant.",
+   "action": "Create the plant Rhea Data Blacks Creek Data Center power station with the one unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Capacity (MW)": "450.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho"
+      ],
+      "Status Data Source": [
+       "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho"
+      ],
+      "Capacity Data Source": [
+       "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho"
+      ],
+      "Captive Data Source": [
+       "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Field & Stream story quoting the Bureau of Land Management Four Rivers field manager: the gas plant could generate up to 450 megawatts for a 600 megawatt data center."
+      },
+      {
+       "url": "https://www.spokesman.com/stories/2026/sep/21/data-center-5-times-bigger-than-metas-is-planned-f/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Spokesman-Review story of September 21, 2026 that names the natural-gas power plant planned with the data center."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho"
+       ]
+      }
+     ],
+     "researcher_notes": "Field & Stream quotes the Bureau of Land Management field manager: the accompanying gas plant could generate up to 450 megawatts. The Spokesman-Review names a natural-gas power plant. Status is announced because only the company and agency statements exist."
+    }
+   ],
+   "record_id": "us-id:new:rhea-data-blacks-creek-data-center-power-station"
+  },
+  {
+   "plant_name": "TerraVolt Declo Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Idaho",
+    "Local area (taluk, county)": "Cassia",
+    "City": "Declo",
+    "Other Name(s)": "TerraVolt Cassia County campus power plant",
+    "Latitude": "42.52",
+    "Longitude": "-113.62",
+    "Location accuracy": "approximate",
+    "Owner(s)": "TerraVolt Holdings, Inc. [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.sec.gov/Archives/edgar/data/0001174891/000149315226052029/form10-q.htm"
+    ],
+    "Owners Data Source": [
+     "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas"
+    ],
+    "links": [
+     "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas",
+     "https://www.sec.gov/Archives/edgar/data/0001174891/000149315226052029/form10-q.htm"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TerraVolt press release of October 30, 2026: options on 1,077 acres outside Declo and an initial 240 megawatts of on-site power generation."
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001174891/000149315226052029/form10-q.htm",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "TerraVolt Holdings quarterly report for the period ended September 30, 2026, plan of operations: 55,000 MMBtu per day gas supply agreement, options on about 1,077 acres near Declo, and a land use filing still to come."
+    },
+    {
+     "url": "https://pgjonline.com/news/2026/may/terravolt-taps-northwest-pipeline-for-idaho-ai-data-center-project",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pipeline and Gas Journal story of May 2026 on the Northwest Pipeline gas supply of 55,000 MMBtu per day."
+    },
+    {
+     "url": "https://www.kivitv.com/twin-falls/proposed-data-center-near-declo-idaho-sparks-mixed-reactions-among-residents-in-rural-farming-town",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "KIVI story: a data center is not listed as a permitted use in Cassia County."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "May",
+     "sources": [
+      "https://pgjonline.com/news/2026/may/terravolt-taps-northwest-pipeline-for-idaho-ai-data-center-project"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the press release, the quarterly report, the Pipeline and Gas Journal story, KIVI and the Cassia County meeting calendar; none gives a start year.",
+    "Turbine/Engine Technology": "The quarterly report says only that onsite power uses natural gas turbines and reciprocating engines are both allowed; no source picks one. Searched the press release, the quarterly report and the news stories.",
+    "Latitude": "Searched the press release and the report for a parcel or address; they give only the area outside Declo along State Highway 81 near Interstate 84, so the point is approximate."
+   },
+   "researcher_notes": "TerraVolt Holdings, formerly CalEthos, took options on about 1,077 acres outside Declo in Cassia County and plans an initial 240 megawatts of dedicated on-site power backed by a firm supply of 55,000 million British thermal units a day from the Northwest Pipeline. The press release of October 30, 2026 gives the 240 megawatts and the acreage. The quarterly report says the land use plans go to the Cassia County planning office in a few weeks and the power plant air permit has not been applied for. KIVI reports a data center is not a listed use in the county. The point is approximate: the Declo town center area along State Highway 81. Prime power, so Backup Power is no. The owner is not in the entity system (entity_lookup.py --pg for TerraVolt and CalEthos returned nothing). Duplicate check: no GEM plant in Cassia County.",
+   "action": "Create the plant TerraVolt Declo Data Center power station with the one unit row below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Capacity (MW)": "240.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.sec.gov/Archives/edgar/data/0001174891/000149315226052029/form10-q.htm"
+      ],
+      "Status Data Source": [
+       "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas"
+      ],
+      "Capacity Data Source": [
+       "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas"
+      ],
+      "Captive Data Source": [
+       "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "TerraVolt press release of October 30, 2026: options on 1,077 acres outside Declo and an initial 240 megawatts of on-site power generation."
+      },
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/0001174891/000149315226052029/form10-q.htm",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "TerraVolt Holdings quarterly report for the period ended September 30, 2026, plan of operations: 55,000 MMBtu per day gas supply agreement, options on about 1,077 acres near Declo, and a land use filing still to come."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "May",
+       "sources": [
+        "https://pgjonline.com/news/2026/may/terravolt-taps-northwest-pipeline-for-idaho-ai-data-center-project"
+       ]
+      }
+     ],
+     "researcher_notes": "The press release says an initial 240 megawatts of dedicated on-site power generation. The quarterly report names the 55,000 million British thermal units a day gas supply. Status is announced because only options on land exist and no permit application has been filed."
+    }
+   ],
+   "record_id": "us-id:new:terravolt-declo-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Gemstone Technology Park Kuna",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Diode Ventures",
+   "capacity_mw": null,
+   "refs": {
+    "links": [
+     "https://www.diodeventures.com/gemstone-project-updates"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.diodeventures.com/gemstone-project-updates",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Diode Ventures' project page for Gemstone in Kuna mentions only that generators may create noise; it names no on-site power plant."
+    }
+   ],
+   "researcher_notes": "The Gemstone campus in Kuna is a 600 to 800 megawatt load. Diode Ventures' project updates page and the news say tenants would buy power from Idaho Power and name no turbine or engine fleet. Recheck in March 2027 for a Division of Air Quality permit or a county filing."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001084612",
+   "plant_name": "South Hills Power Plant",
+   "concern_type": "capacity",
+   "question": "Should South Hills be 222 MW on pipeline gas rather than 122.4 MW with LNG?",
+   "finding": "Idaho Power's application in case IPC-E-26-04 describes South Hills as 12 natural gas reciprocating engines of up to 222 MW at Milner in Twin Falls County, with an in-service date of June 1, 2029, supplied by pipeline gas.",
+   "recommendation": "Change the capacity to 222 and the fuel supply to pipeline gas if the Peregrine and South Hills application document is the source the per-plant agent verified.",
+   "researcher_notes": "Source is Idaho Public Utilities Commission case IPC-E-26-04, the application and testimony. The per-plant agent owns the unit edit; this note records the plan-level fact. Where it sits: the application's project description.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100001083007",
+   "plant_name": "Peregrine Energy Center",
+   "concern_type": "capacity",
+   "question": "Is Peregrine a single 430 MW simple-cycle turbine starting June 1, 2030?",
+   "finding": "Case IPC-E-26-04 describes Peregrine as an H-frame simple-cycle turbine of 430 MW on a 160-acre site in Elmore County with an in-service date of June 1, 2030. Idaho Power's study reports 759 and 760 each list a 447.1 MW simple-cycle turbine on the Danskin to Pleasant Valley Solar 230 kilovolt line.",
+   "recommendation": "Keep 430 MW and 2030 and record the two queue rows as the same project in the notes.",
+   "researcher_notes": "The two study reports at docs.idahopower.com RedactedFSR759 and RedactedFSR760 look like two requests for one turbine. Where it sits: the project table of each report.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100001064649",
+   "plant_name": "Idaho Power 2025 IRP power stations",
+   "concern_type": "duplicate",
+   "question": "Should the three Idaho Power plan placeholder units be removed now that South Hills and Peregrine are filed?",
+   "finding": "The 2025 plan's preferred portfolio adds 150 MW of gas in 2029, 300 MW in 2030, and 50 MW each in 2041 and 2043 (Table 1.1, PDF page 19), plus Bridger 3 and 4 gas conversions of 350 MW in Wyoming. GEM carries units of 150, 650 and 100 MW all dated 2029. South Hills (222 MW, 2029) and Peregrine (430 MW, 2030) now cover the 2029 and 2030 needs.",
+   "recommendation": "Replace unit 2 with the 2041 and 2043 additions only if the unit is kept, and mark the 2029 and 2030 placeholders as covered by South Hills and Peregrine; the 650 MW unit includes the Wyoming conversion, which belongs in Wyoming.",
+   "researcher_notes": "The unit 2 size of 650 MW looks like 300 MW new gas plus 350 MW of Bridger. The plan is the Idaho Power 2025 resource plan, case IPC-E-25-23, Table 1.1 on PDF page 19 (printed page 5).",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100001083295",
+   "plant_name": "PNGC - Kindle Energy power station",
+   "concern_type": "status",
+   "question": "Is Kindle Energy's Rathdrum plant announced for 2032 rather than pre-construction for 2030?",
+   "finding": "The April 23, 2026 announcements by PNGC Power and Kootenai Electric Cooperative say a combined cycle plant of nearly 600 MW (590 MW) in Rathdrum will be online by 2032, with Kootenai Electric taking 60 MW. No county, city or air permit record has been found.",
+   "recommendation": "Set status to announced and start year to 2032 unless a land use or air permit record is found.",
+   "researcher_notes": "Sources: the electric.coop release and the Kootenai Electric release. Searched Kootenai County agendas, the Division of Air Quality permit table and web news; none shows a filing.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100001047789",
+   "plant_name": "Power County Plant",
+   "concern_type": "owner",
+   "question": "Is the Power County Plant owned by the Utah Associated Municipal Power Systems alone, or with the Utah Municipal Power Agency?",
+   "finding": "A Utah Associated Municipal Power Systems board resolution calls it a 360 MW combined cycle plant in Power County, Idaho with operation expected in 2031. A Lassen Municipal Utility District filing gives July 1, 2031 as the operation date. PacifiCorp queue row T2-040 (400 MW, Power County, requested 2025-09-10, in service 2031-10-01) matches it. A web result names Power County Generation LLC as developer with the Utah Municipal Power Agency.",
+   "recommendation": "Keep 360 MW and 2031, add the Utah Municipal Power Agency as an owner if the per-plant agent finds a source for shares, and note T2-040 as the interconnection request.",
+   "researcher_notes": "The 2025 association annual report gives about 380 MW in one place and 364 MW in another. Idaho has no air permit or county record for it yet.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100000201363",
+   "plant_name": "Lewiston Pulp Mill power station",
+   "concern_type": "capacity",
+   "question": "Is the nameplate of the four Lewiston units 132.2 MVA rather than 113.8 MW?",
+   "finding": "Commission case AVU-E-26-13 describes a power purchase agreement with Avista for four thermal units at the Lewiston mill with 132.2 MVA of combined nameplate. GEM has 10, 10, 28.8 and 65 MW, 113.8 MW in all.",
+   "recommendation": "Leave capacity in MW as is; apparent power in MVA is not electrical MW. Add the agreement to the notes.",
+   "researcher_notes": "Source: case AVU-E-26-13 at the Idaho Public Utilities Commission. The unit-by-unit MW rating was not stated.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100000402007",
+   "plant_name": "Bennett Mountain power station",
+   "concern_type": "capacity",
+   "question": "Is the Bennett Mountain expansion 162 MW rather than 169.2 MW?",
+   "finding": "Idaho Power's study report 758 describes a 167 MW reciprocating engine group at Bennett Mountain 230 kilovolts in Elmore County. The expansion is nine engines of 18 MW, 162 MW. GEM has 169.2 MW.",
+   "recommendation": "Keep 169.2 MW unless the per-plant agent finds the engine rating; note the study report values of 167 MW.",
+   "researcher_notes": "Source: RedactedFSR758.pdf at docs.idahopower.com. The EIA monthly file lists the canceled Bennett Mountain units FT01 at 170 MW and FT03 at 50 MW.",
+   "refs": [],
+   "verifications": []
+  },
+  {
+   "gem_plant_id": "L100000402008",
+   "plant_name": "Evander Andrews power Complex",
+   "concern_type": "capacity",
+   "question": "Is Evander Andrews unit 2 two 45.9 MW units from 2001 rather than 91.8 MW from 2008?",
+   "finding": "The EIA monthly generator file lists Evander Andrews units 2 and 3 at 45.9 MW each with an operating year of 2001. GEM has unit 2 at 91.8 MW and start year 2008.",
+   "recommendation": "Check the EIA rows and the Idaho Power fleet page; if they match, split or relabel the unit and fix the start year.",
+   "researcher_notes": "Source: work/eia/october_generator2026.xlsx, Idaho rows. GEM unit 1 is 179 MW from 2008.",
+   "refs": [],
+   "verifications": []
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "deq-issued-permits": {
+    "status": "searched",
+    "how": "Opened the Idaho Department of Environmental Quality issued permits table and searched it by name for every unmatched facility in the harvest, then read the LEIA permit and statement of basis for each gas, oil, engine or data center facility.",
+    "found": "No new gas or oil power plant at 50 MW. Brisbie LLC (Meta Kuna data center), permit P-2022.0030: six Cummins QSK95 diesel engines of 3,212.5 kW and three QST30 engines of 1,000 kW, about 22.3 MW, under the threshold. QLEVR Boise P-2026.0025: seven emergency diesel engines, under the threshold. Idaho Falls Power P-2023.0039: eight spark-ignition engines of 3,030 horsepower, the 17.5 MW peaker. Micron T2-2024.0054: diesel emergency generators, no fleet near 50 MW found in the permit. Pico P-2010.0050, Jerome Resources and Kootenai Electric Hayden are landfill or biogas engines under 3 MW. Rupert Cogeneration P-2008.0141 is a retired 10.4 MW cogeneration plant per EIA. Southeast Idaho Energy P-2008.0066 and P-2009.0127 are an ethanol plant with 2 MW and 500 kW emergency generators. Raft River is geothermal. Gas transmission, Intermountain Gas, Holly Energy and Schweitzer permits are compressor, terminal or emergency generator sites.",
+    "read": [
+     "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/17307",
+     "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/17308",
+     "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/25565",
+     "scopes/us-id/work/permits/_unmatched.md",
+     "batches/us-id/harvest/facilities.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "deq-leia-documents": {
+    "status": "searched",
+    "how": "Downloaded the permit and statement of basis for each gas, oil, engine or data center facility straight from the LEIA download address, used OCR for scanned permits, and counted engines from the equipment tables.",
+    "found": "Brisbie 6 engines of 3,212.5 kW and 3 of 1,000 kW (permit table); QLEVR seven emergency engines; Micron equipment list sheet 1 lists diesel emergency generators with 4 installed rows of 4,750 kW in the statement of basis and a larger group marked not installed. Nothing reaches 50 MW of backup engines as installed in the sources read.",
+    "read": [
+     "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/17307",
+     "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/17308",
+     "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/25565"
+    ],
+    "date": "2026-12-09"
+   },
+   "deq-notices": {
+    "status": "searched",
+    "how": "Read the harvest of the Idaho Department of Environmental Quality public comment notices and checked each draft permit that mentions engines, turbines or generators.",
+    "found": "No notice for a gas or oil power plant at 50 MW.",
+    "read": [
+     "batches/us-id/harvest/facilities.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "ipuc-cases": {
+    "status": "searched",
+    "how": "Read the harvest of 36 unmatched commission cases and checked each title for generation. Opened the filings for the gas related ones.",
+    "found": "AVU-E-26-13 Lewiston mill agreement (132.2 MVA, question raised). IPC-E-26-03 is Idaho Power's 2032 all-source request for proposals, no named gas project yet. IPC-E-26-22 Pico Energy cogeneration is 1.138 MW. IPC-E-24-43 Simplot Pocatello cogeneration is 15.9 MW. IPC-E-25-03 North Valmy conversion is in Nevada. Remaining cases are avoided cost, tariff, solar or hydro cases.",
+    "read": [
+     "batches/us-id/harvest/psc_dockets.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "ipuc-case-files": {
+    "status": "searched",
+    "how": "Opened filed documents for IPC-E-26-04 and AVU-E-26-13 and the plan dockets.",
+    "found": "South Hills and Peregrine details recorded as qa.",
+    "read": [
+     "batches/us-id/harvest/psc_dockets.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "epa-echo": {
+    "status": "searched",
+    "how": "Checked the ECHO list against the DEQ facilities.",
+    "found": "AgPower Jerome, Avista Rathdrum, Idaho Power Salmon Substation, Jerome Resources, Pico and Raft River are all under the threshold or already in GEM.",
+    "read": [
+     "batches/us-id/harvest/facilities.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "queues-lbnl": {
+    "status": "searched",
+    "how": "Read the Berkeley Lab queue harvest in full and answered each needs-answer row by opening Idaho Power's study reports and the UAMPS and Lassen filings.",
+    "found": "Nine rows answered below.",
+    "read": [
+     "batches/us-id/harvest/queues.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "queues-idaho-power": {
+    "status": "searched",
+    "how": "Opened https://www.oasis.oati.com/ipco/ by plain fetch, by the real Chrome route and by the home page address inside its frame. The page loads only a script shell that needs a login-free session to the OASIS application; the study reports at docs.idahopower.com were read instead (758, 759, 760).",
+    "found": "Study reports show Bennett expansion 167 MW and Peregrine 447.1 MW twice. Reports 796 and 797 (19.26 MW) are not posted. Nothing else gas in the reports read.",
+    "read": [
+     "https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR758.pdf",
+     "https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR759.pdf",
+     "https://docs.idahopower.com/pdfs/AboutUs/businessToBusiness/GIReports/RedactedFSR760.pdf"
+    ],
+    "date": "2026-12-09"
+   },
+   "queues-pacificorp": {
+    "status": "searched",
+    "how": "Opened https://www.oasis.oati.com/PPW/ by plain fetch and by the real Chrome route (timed out at 120 seconds), and the frame address. The queue grid loads through scripts. T2-040 was matched using the UAMPS board packet and the Lassen Municipal Utility District filing at the California Energy Commission instead.",
+    "found": "T2-040 is the Power County Power Project, 360 MW combined cycle, operation July 1, 2031.",
+    "read": [
+     "https://www.utah.gov/pmn/files/1197923.pdf"
+    ],
+    "date": "2026-12-09"
+   },
+   "irp-plans": {
+    "status": "searched",
+    "how": "Read all three plans start to end with their appendices.",
+    "found": "See irp_plans answers.",
+    "read": [
+     "scopes/us-id/work/irp"
+    ],
+    "date": "2026-12-09"
+   },
+   "local-planning-records": {
+    "status": "searched",
+    "how": "Used local_records.json (40 bodies) and searched Canyon, Kootenai, Bingham and Cassia County pages by hand. Bonneville County's own site did not answer by plain fetch, Chrome or a saved copy (status 000), but its meeting portal on CivicClerk loads and the news search found no data center or gas plant in Bonneville County.",
+    "found": "No local land use record for Rhea, TerraVolt, Gemstone or Kindle. TerraVolt has not yet filed its land use plans (quarterly report). Cassia County's meetings calendar lists no TerraVolt item.",
+    "read": [
+     "https://www.cassia.gov/meetings",
+     "https://www.cassia.gov/meetingdashboard",
+     "https://bonnevillecountyid.civicclerk.com/",
+     "https://www.kcgov.us/AgendaCenter",
+     "batches/us-id/harvest/local_records.json"
+    ],
+    "date": "2026-12-09"
+   },
+   "eia-860m": {
+    "status": "searched",
+    "how": "Read the Idaho rows of the October 2026 EIA monthly file, including the Planned sheet.",
+    "found": "The Planned sheet has five Idaho rows, none gas or oil. Evander Andrews and Bennett Mountain notes raised as questions.",
+    "read": [
+     "work/eia/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-09"
+   },
+   "data-centers": {
+    "status": "searched",
+    "how": "Read the Rhea, TerraVolt, Gemstone, QLEVR and Meta Kuna sources and the Division of Air Quality permits.",
+    "found": "Two adds (Rhea 450 MW, TerraVolt 240 MW), one watch item (Gemstone), two sites under the threshold.",
+    "read": [
+     "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho",
+     "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas",
+     "https://www.sec.gov/Archives/edgar/data/0001174891/000149315226052029/form10-q.htm",
+     "https://www.diodeventures.com/gemstone-project-updates",
+     "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/17307"
+    ],
+    "date": "2026-12-09"
+   },
+   "state-news": {
+    "status": "searched",
+    "how": "Searched the news for 2025 and 2026 Idaho gas, oil and data center power projects.",
+    "found": "Rhea, TerraVolt, Kindle, Power County and Peregrine; nothing else new.",
+    "read": [
+     "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho",
+     "https://www.spokesman.com/stories/2026/sep/21/data-center-5-times-bigger-than-metas-is-planned-f/",
+     "https://boisedev.com/news/2026/09/21/large-scale-data-center-that-could-dwarf-metas-proposed-on-federal-land-south-of-boise/",
+     "https://www.electric.coop/pngc-power-plans-state-of-the-art-natural-gas-plant-to-meet-growing-demand",
+     "https://www.kec.com/news-releases/kec-secures-long-term-power-supply-through-new-power-project/"
+    ],
+    "date": "2026-12-09"
+   }
+  },
+  "queues": {
+   "IPCO 2": {
+    "decision": "already_in_gem",
+    "plant_id": "L100000402008",
+    "record_id": "",
+    "evidence": "Operating 90 MW fuel Other in Elmore County, queued 2001. It matches the long-running Elmore County gas plants Danskin and Evander Andrews that GEM already tracks; no new plant."
+   },
+   "IPCO 659": {
+    "decision": "not_gas_or_oil",
+    "plant_id": "",
+    "record_id": "",
+    "evidence": "Sawtooth DevCo suspended 1,650 MW solar, gas and battery hybrid at Midpoint. Web search found no source naming a gas unit, and a developer tracker lists the same sites as solar and battery. Suspended."
+   },
+   "IPCO 660": {
+    "decision": "not_gas_or_oil",
+    "plant_id": "",
+    "record_id": "",
+    "evidence": "Sawtooth DevCo suspended 1,650 MW hybrid at Hemingway in Owyhee County. No source names a gas unit. Suspended."
+   },
+   "IPCO 758": {
+    "decision": "already_in_gem",
+    "plant_id": "L100000402007",
+    "record_id": "",
+    "evidence": "Study report 758 at docs.idahopower.com: 167 MW reciprocating engines at Bennett Mountain 230 kV in Elmore County. This is the Bennett expansion, GEM unit Expansion (169.2 MW). Question raised on 162 versus 169.2."
+   },
+   "IPCO 759": {
+    "decision": "already_in_gem",
+    "plant_id": "L100001083007",
+    "record_id": "",
+    "evidence": "Study report 759: one 447.1 MW simple-cycle turbine on the Danskin to Pleasant Valley Solar 230 kV line, matches Peregrine."
+   },
+   "IPCO 760": {
+    "decision": "already_in_gem",
+    "plant_id": "L100001083007",
+    "record_id": "",
+    "evidence": "Study report 760: a second 447.1 MW request at the same line, the same turbine under a second request. Peregrine is one plant."
+   },
+   "PACE T2-040": {
+    "decision": "already_in_gem",
+    "plant_id": "L100001047789",
+    "record_id": "",
+    "evidence": "400 MW gas request in Power County queued 2025-09-10, in service 2031-10-01. The Utah Associated Municipal Power Systems resolution describes the 360 MW combined cycle Power County Power Project, operation 2031, and the Lassen Municipal Utility District filing gives July 1, 2031. This is the Power County Plant."
+   },
+   "AVA CS25-04": {
+    "decision": "already_in_gem",
+    "plant_id": "L100000401736",
+    "record_id": "",
+    "evidence": "101.5 MW gas at Rathdrum 115 kV, in service 2027-05-30. Avista's 2025 all-source bid summary shows the only north Idaho gas bid is a 14 MW upgrade of an existing plant; the 101.5 MW is unexplained, so it is the Rathdrum plant already in GEM."
+   },
+   "AVA CS25-05": {
+    "decision": "already_in_gem",
+    "plant_id": "L100000401736",
+    "record_id": "",
+    "evidence": "101.5 MW gas at Rathdrum 115 kV, in service 2029-05-30; the second step of the same Rathdrum upgrade request."
+   }
+  },
+  "ids_followup": {
+   "817": {
+    "decision": "below_threshold",
+    "evidence": "Salmon Diesel, 5 MW in EIA, under the 50 MW threshold.",
+    "gem_plant_id": ""
+   },
+   "68021": {
+    "decision": "below_threshold",
+    "evidence": "IFP Peaking Plant, seven units of 2.5 MW, 17.5 MW operating in 2026; Division of Air Quality permit P-2023.0039 lists eight engines of 3,030 horsepower.",
+    "gem_plant_id": ""
+   },
+   "54579": {
+    "decision": "below_threshold",
+    "evidence": "Rupert Cogen, 10.4 MW, retired in 2016 in EIA.",
+    "gem_plant_id": ""
+   },
+   "54578": {
+    "decision": "below_threshold",
+    "evidence": "Glenns Ferry Cogen, 10.4 MW, retired in 2016 in EIA.",
+    "gem_plant_id": ""
+   },
+   "57902": {
+    "decision": "below_threshold",
+    "evidence": "Fighting Creek landfill gas, 3.2 MW.",
+    "gem_plant_id": ""
+   }
+  },
+  "data_centers": {
+   "qlevr-data-centers-boise-boise": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permit P-2026.0025 lists seven emergency diesel engines in the 750 kW to 2.5 MW class, well under 50 MW (statement of basis at LEIA download 25565).",
+    "checked": "2026-12-09"
+   },
+   "brisbie-meta-kuna": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Meta's Kuna data center, Brisbie LLC permit P-2022.0030: six Cummins QSK95 engines of 3,212.5 kW and three QST30 engines of 1,000 kW, about 22.3 MW summed (permit table, LEIA downloads 17307 and 17308).",
+    "checked": "2026-12-09"
+   },
+   "rhea-data-blacks-creek": {
+    "decision": "add",
+    "record_id": "us-id:new:rhea-data-blacks-creek-data-center-power-station",
+    "plant_id": "",
+    "note": "450 MW gas plant planned with the 600 MW Rhea Data campus on federal land near Blacks Creek.",
+    "checked": "2026-12-09"
+   },
+   "terravolt-declo": {
+    "decision": "add",
+    "record_id": "us-id:new:terravolt-declo-data-center-power-station",
+    "plant_id": "",
+    "note": "240 MW on-site gas plant planned for the TerraVolt campus near Declo.",
+    "checked": "2026-12-09"
+   },
+   "gemstone-kuna": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "watch_name": "Gemstone Technology Park Kuna",
+    "note": "No on-site generation is stated; on the watch list.",
+    "checked": "2026-12-09"
+   }
+  },
+  "dedup": {
+   "us-id:new:rhea-data-blacks-creek-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Ada County near Blacks Creek; the nearest are Bennett Mountain and Peregrine in Elmore County, neither a data center plant."
+   },
+   "us-id:new:terravolt-declo-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM has no plant in Cassia County; the other new record in this batch is in Ada County."
+   }
+  },
+  "irp_plans": {
+   "plan Idaho Power Company": {
+    "status": "read",
+    "how": "Read the plan text start to end and viewed table pages that are images.",
+    "found": "Read the 2025 plan main document (159 pages) and Appendices A, C and D. The preferred portfolio (Table 1.1, PDF page 19) adds 150 MW of gas in 2029, 300 MW in 2030, 50 MW in 2041 and 50 MW in 2043, an",
+    "read": [],
+    "date": "2026-12-09",
+    "evidence": "Read the 2025 plan main document (159 pages) and Appendices A, C and D. The preferred portfolio (Table 1.1, PDF page 19) adds 150 MW of gas in 2029, 300 MW in 2030, 50 MW in 2041 and 50 MW in 2043, and gas conversions of Valmy 1 and 2 (261 MW, Nevada) and Bridger 3 and 4 (350 MW, Wyoming). Alternatives and sensitivities are in Tables 10.2 to 10.4 including No Gas 2029, Forced Simple Cycle 2030 and No New Gas. Resource options (page 96) are a 300 MW combined cycle, 150 MW simple cycle and 50 MW reciprocating engines.",
+    "pages": "PDF pages 19, 96, 116 to 120, 126 to 128 and 135 of the main plan; Appendices A, C and D read through. Printed page numbers are the PDF page minus 14.",
+    "read_by_hand": "All documents loaded; the table pages that are images were rendered and read by eye.",
+    "newer_checked": "The 2025 plan is the newest. The next plan is due June 2027. The commission acknowledged it on 2026-02-17. Case IPC-E-26-04 (South Hills and Peregrine) is a later commission filing that implements the plan.",
+    "names_checked": [
+     "Valmy and Bridger are in Nevada and Wyoming, other scope.",
+     "Peregrine and South Hills are matched to GEM plants L100001083007 and L100001084612 and the placeholder plant L100001064649."
+    ],
+    "additions": [
+     {
+      "what": "150 MW gas in 2029 (South Hills 222 MW)",
+      "plant_id": "L100001084612"
+     },
+     {
+      "what": "300 MW gas in 2030 (Peregrine 430 MW)",
+      "plant_id": "L100001083007"
+     },
+     {
+      "what": "50 MW gas in 2041 and 50 MW in 2043",
+      "plant_id": "L100001064649"
+     }
+    ],
+    "options": [
+     {
+      "what": "Bridger 3 and 4 gas conversion 350 MW in 2030",
+      "why_not": "Wyoming plant, other scope, handled in the Wyoming batch."
+     },
+     {
+      "what": "Valmy 1 and 2 gas conversion 261 MW in 2026",
+      "why_not": "Nevada plant, other scope."
+     },
+     {
+      "what": "Alternative no new gas in 2029 and forced simple cycle in 2030 tests",
+      "why_not": "Validation tests of the plan, not selected resources, so nothing to add."
+     }
+    ]
+   },
+   "plan Avista Corporation": {
+    "status": "read",
+    "how": "Read the plan text start to end and viewed table pages that are images.",
+    "found": "Read the 2025 plan main document (366 pages) and Appendix M. Tables 1 and 2 (PDF pages 8 and 9) and page 58 list a 90 MW gas turbine in 2030, modeled as a third unit at the Rathdrum site, then 90 MW i",
+    "read": [],
+    "date": "2026-12-09",
+    "evidence": "Read the 2025 plan main document (366 pages) and Appendix M. Tables 1 and 2 (PDF pages 8 and 9) and page 58 list a 90 MW gas turbine in 2030, modeled as a third unit at the Rathdrum site, then 90 MW in 2040 and 95 MW in 2042. Table 4.2 (page 122) gives Rathdrum's last year of service as 2044 at 166.2 MW. Lancaster combined cycle is a tolling agreement through 2041 (page 127). Scenario tables 10.5 to 10.49 (pages 263 to 318) include portfolios with 296.5, 544.5 and 370 MW of Idaho gas.",
+    "pages": "PDF pages 8, 9, 58, 59, 122, 127, 188, 204 and 263 to 318 plus Appendix M.",
+    "read_by_hand": "All documents loaded; the table pages that are images were rendered and read by eye.",
+    "newer_checked": "The landing hint pointed to docket AVU-E-24-13, the same 2025 plan. The next plan is due December 2027.",
+    "names_checked": [
+     "Rathdrum CT3, CT4 and CT5 match the plan's 90, 90 and 95 MW additions in GEM plant L100000401736.",
+     "Lancaster is the Tyr Energy Rathdrum combined cycle CC1, already in GEM."
+    ],
+    "additions": [
+     {
+      "what": "90 MW gas turbine at Rathdrum in 2030 (CT3)",
+      "plant_id": "L100000401736"
+     },
+     {
+      "what": "90 MW in 2040 and 95 MW in 2042 (CT4, CT5)",
+      "plant_id": "L100000401736"
+     }
+    ],
+    "options": [
+     {
+      "what": "Possible new 312 MW combined cycle in the Rathdrum area (page 188)",
+      "why_not": "A cost study option with no site, owner or schedule, in no preferred portfolio. Not committed."
+     },
+     {
+      "what": "Rathdrum turbine uprates of 5 MW and 10 MW (page 204)",
+      "why_not": "Small uprate options, not new units, and under the threshold."
+     }
+    ]
+   },
+   "plan PacifiCorp (Rocky Mountain Power)": {
+    "status": "read",
+    "how": "Read the plan text start to end and viewed table pages that are images.",
+    "found": "Read Volume 1 (335 pages), Volume 2 (553 pages) and the 2025 plan Update (273 pages). The 2025 preferred portfolio adds no new gas (Table 9.16, PDF page 265); variants add 99 MW in 2042 or 496 MW in 2",
+    "read": [],
+    "date": "2026-12-09",
+    "evidence": "Read Volume 1 (335 pages), Volume 2 (553 pages) and the 2025 plan Update (273 pages). The 2025 preferred portfolio adds no new gas (Table 9.16, PDF page 265); variants add 99 MW in 2042 or 496 MW in 2045 with no state. The Update's preferred portfolio adds 1,370 MW of proxy combined cycle and 853 MW of proxy peaking gas from 2035 to 2045 (Table 7.3, Update PDF page 99), named by no site and shared among Utah, Idaho, Wyoming and California. The Update footnote on PDF page 66 says no proxy gas options exist in the Goshen Idaho area because there is no pipeline. PacifiCorp has no Idaho gas plant. No Power County or UAMPS mention appears.",
+    "pages": "Volume 1 PDF page 265 (printed 249) and the portfolio tables; Update PDF pages 66 and 99. Volume 1 printed page is PDF page minus 16.",
+    "read_by_hand": "All documents loaded; the table pages that are images were rendered and read by eye.",
+    "newer_checked": "The 2025 plan and its March 2026 Update are the newest. Next plan due March 2027.",
+    "names_checked": [
+     "No PacifiCorp gas plant in Idaho in GEM.",
+     "The Power County Plant belongs to the Utah Associated Municipal Power Systems; PacifiCorp's T2-040 queue row is its interconnection request, not its plant."
+    ],
+    "additions": [],
+    "options": [
+     {
+      "what": "Proxy combined cycle gas 1,370 MW and peaking gas 853 MW from 2035 to 2045",
+      "why_not": "Generic proxies with no site, developer or state named; not committed until the next plan in March 2027."
+     }
+    ]
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://fieldandstream.com/stories/massive-data-center-planned-for-public-land-in-idaho",
+   "used_for": [
+    "Rhea"
+   ],
+   "outcome": "verified",
+   "note": "450 MW quote"
+  },
+  {
+   "url": "https://stockhouse.com/news/press-releases/2026/10/30/terravolt-holdings-secures-option-on-1-077-acre-site-in-idaho-for-240-mw-gas",
+   "used_for": [
+    "TerraVolt"
+   ],
+   "outcome": "verified",
+   "note": "240 MW"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001174891/000149315226052029/form10-q.htm",
+   "used_for": [
+    "TerraVolt"
+   ],
+   "outcome": "verified",
+   "note": "gas supply and land options"
+  },
+  {
+   "url": "https://www.oasis.oati.com/ipco/",
+   "used_for": [
+    "queues"
+   ],
+   "outcome": "blocked",
+   "note": "script shell; Chrome route shows a certificate error; study reports used"
+  },
+  {
+   "url": "https://www.oasis.oati.com/PPW/",
+   "used_for": [
+    "queues"
+   ],
+   "outcome": "blocked",
+   "note": "script shell; Chrome route timed out"
+  }
+ ]
+}
