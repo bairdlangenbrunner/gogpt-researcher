@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000401780",
+  "plant_name": "Lake One power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402561",
+   "unit_name": "L1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status check.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Row read: Plant 7987, generator L1, status OP, nameplate 60.5 MW, operating June 2002. GEM shows 61.0 MW, the same unit rounded.\n- No planned retirement year is listed. I found no retirement, mothballing or owner change notice. The status stays operating."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. A web search found no 2026 retirement or repowering news for Lake One. No document stating Backup Power was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402561",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for Lake One unit L1?",
+   "finding": "I searched and found no document that states whether this unit is a backup unit. The EIA-860M table for October 2026 has no backup field. The web search found Burbank Water and Power items only for other assets.",
+   "recommendation": "Leave Backup Power as no. Nothing found says this unit serves as backup power, and the plant sells to the grid.",
+   "note": "Where I looked:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.\n- A web search for the plant name with backup and owner terms.\n- The California Energy Commission project page for the plant.\nNo document states the value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 7987 row L1 read."
+  },
+  {
+   "url": "https://xappprod.aqmd.gov/find/?facilityId=200745",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "not relevant",
+   "note": "The South Coast match is Lake One Capital LLC in Pasadena, a different business. Not this plant."
+  }
+ ]
+}

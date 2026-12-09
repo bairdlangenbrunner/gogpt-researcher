@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "plant_id": "L100001023563",
+  "plant_name": "Enchanted Rock Lodi power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:36:58-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001028106",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA monthly table for October 2026 lists plant 66638, Enchanted Rock Lodi, generator LODI, 48 MW, in the Operating sheet. No retirement found. Confirms current status."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating. Backup Power could not be settled from a document, see the question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001028106",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is the Lodi Enchanted Rock plant backup power or grid power?",
+   "finding": "A 2023 American Public Power Association article at https://www.publicpower.org/periodical/article/construction-starts-48-mw-power-generating-unit-lodi-california calls it a 48 MW unit by the Lodi water treatment plant. A Microgrid Knowledge article at https://www.microgridknowledge.com/microgrids/critical-services/article/55090548/enchanted-rock-delivers-148-mw-of-gas-fired-power-for-california-water-districts says Enchanted Rock supplies it as dispatchable capacity to the California Department of Water Resources.",
+   "recommendation": "Leave Backup Power as no, since the plant serves the state grid and not one site. No document states backup power in words, so no source link was added.",
+   "note": "I searched news, the EIA table and developer pages and found no document using the words backup power for this unit.",
+   "refs": [
+    "https://www.microgridknowledge.com/microgrids/critical-services/article/55090548/enchanted-rock-delivers-148-mw-of-gas-fired-power-for-california-water-districts",
+    "https://www.publicpower.org/periodical/article/construction-starts-48-mw-power-generating-unit-lodi-california"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Newest EIA monthly generator file, October 2026."
+  },
+  {
+   "url": "https://www.microgridknowledge.com/microgrids/critical-services/article/55090548/enchanted-rock-delivers-148-mw-of-gas-fired-power-for-california-water-districts",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.publicpower.org/periodical/article/construction-starts-48-mw-power-generating-unit-lodi-california",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

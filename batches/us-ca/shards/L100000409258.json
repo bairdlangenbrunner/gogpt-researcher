@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "plant_id": "L100000409258",
+  "plant_name": "SC 1 Data Center power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:45:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414192",
+   "unit_name": "IC-phase 2",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 59074, 'SC 1 Data Center, Phase 2', lists 44 generators with status '(SB) Standby/Backup: available for service but not normally used', fuel DFO (distillate fuel oil), 2.2 to 2.3 MW each. That says the engines are backup power for the data center. It is an Excel file, so the rows were read directly."
+    }
+   },
+   "not_found": [
+    "Status Detail dated mothballed step",
+    "Retired year",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The unit is the whole 44-engine fleet. The EIA table for October 2026 still lists it as standby. I found no document that dates a mothballing."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Santa Clara",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=37.36167,-121.94361"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=37.36167,-121.94361",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The point 37.36167, -121.94361 is in Santa Clara. The geocoder places the center of Santa Clara city 1.3 km away at 37.35411, -121.95517, and the EIA table gives county Santa Clara. Only the map pin was used as the source, because no permit document gave an address."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000414192",
+   "concern_type": "Status",
+   "question": "Should SC 1 Data Center stay mothballed or become operating as a backup fleet?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists all 44 generators at plant 59074 as '(SB) Standby/Backup: available for service but not normally used'. EIA retired one 2.2 MW engine, EG8A, in April 2020. No source calls the fleet mothballed.",
+   "recommendation": "Treat the fleet as operating with Backup Power yes, as GEM does for other data center backup fleets, unless a document shows the engines were taken out of service. Ask the project manager whether the mothballed status came from the EIA standby code.",
+   "note": "The status change needs two independent publishers and I found only EIA, so I did not stage it. The brief says GEM shows 97.3 MW. The EIA rows sum to 97.3 MW after removing EG8A.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Status": "operating"
+   }
+  },
+  {
+   "gem_unit_id": "G100000414192",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated document for the mothballed step of SC 1 Data Center?",
+   "finding": "I looked in the EIA-860M table for October 2026 and a web search for the owner Xeres Ventures and the site. Nothing gave a date for a mothballing.",
+   "recommendation": "Leave Status Detail as it is and ask the person who set the mothballed status for the document they used. I searched the Bay Area Air District and Energy Commission names only through a web search and found no filing for this site.",
+   "note": "The only dated event I found is the April 2020 retirement of engine EG8A in the EIA table.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000414192",
+   "concern_type": "existence",
+   "question": "Do any Bay Area Air District permits exist for the SC 1 fleet?",
+   "finding": "The Bay Area Air District permit harvest for this batch reads the district facility records by name and address. It has no match for Xeres Ventures or for the Santa Clara address.",
+   "recommendation": "Search the Bay Area Air District by the owner name Xeres Ventures and by the Santa Clara address in a follow-up pass. The EIA table lists 44 engines of 2.2 to 2.3 MW.",
+   "note": "The federal generator file lists 44 engines of 2.2 to 2.3 MW at this plant.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power",
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Operating sheet rows for plant 59074; Retired sheet row EG8A retired April 2020."
+  },
+  {
+   "url": "https://www.gem.wiki/SC_1_Data_Center_power_station",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Never cited."
+  }
+ ]
+}

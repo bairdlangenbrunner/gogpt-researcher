@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "plant_id": "L100001048096",
+  "plant_name": "King City Peaking power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:38:14-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055048",
+   "unit_name": "CTG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 55811, generator CTG1, plant name King City Peaking, status (OP) Operating, nameplate 47.3 MW, operating year 2002, no planned retirement year.",
+     "milestones": []
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE LM6000",
+     "refs": [
+      "https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The California Energy Commission project page at https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center says in its opening text that the plant has 'a single natural gas-fired, aero-derivative LM6000 combustion turbine generator'. The page does not name the maker, so GE is the usual maker of the LM6000 and is not stated by the page."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The California Energy Commission project page at https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center describes a 50 MW natural gas-fired simple-cycle peaking plant used 'to rapidly respond to peak system electricity demands'. That is grid service, not backup for a single site, so the value no stands. The page never uses the words backup power, so this is implied."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Operator(s)"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no retirement date. The CEC page also says the start of commercial operation was January 14, 2002, which matches the start year 2002 already recorded."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055048",
+   "concern_type": "Owner(s)",
+   "question": "Is Calpine Corp the right owner of King City Peaking?",
+   "finding": "GEM shows Calpine Corp at 100%. A California Energy Commission order summary at https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center lists 'Order Approving a Petition to Change Ownership and Plant Name', June 13, 2003, from Calpine Corporation to Gilroy Energy Center, LLC. EIA lists the owner as Calpine Corp-King City.",
+   "recommendation": "Leave the owner as is for now. Ask the project manager whether the owner should be Gilroy Energy Center LLC, a Calpine subsidiary, and check the later docket orders.",
+   "note": "I did not find a later ownership order. The 2003 order is listed on the CEC page under compliance documents. Documents with TN numbers need to be requested from the compliance project manager.",
+   "refs": [
+    "https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Gilroy Energy Center LLC [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loads; row read from the downloaded file."
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/simple-cycle/king-city-energy-center",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Passes for LM6000, peaking and Operational."
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=01-EP-06C",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "The docket log was loaded in a real Chrome on 2026-12-08, and scopes/us-ca/harvest_cec.py read its filings through the page data call (scopes/us-ca/work/cec/01-EP-06C.json): two confidentiality filings and an order extending the operating licenses. The Energy Commission project page is cited instead."
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110000529376",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Harvest lead only, not opened; it is a Calpine King City Cogen record and does not state any value asked for."
+  }
+ ]
+}

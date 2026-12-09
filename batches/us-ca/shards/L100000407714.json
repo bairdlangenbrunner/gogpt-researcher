@@ -1,0 +1,212 @@
+{
+ "meta": {
+  "plant_id": "L100000407714",
+  "plant_name": "Henrietta Peaker Project",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:39:02-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410150",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Open the California Energy Commission project page at https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project. The Project Status field reads 'Operational (Natural Gas-Fired)' and the text says the plant 'began commercial operation on July 1, 2002'. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 55807, generators HPP1 and HPP2, as operating (OP). I found no retirement, planned retirement, mothballing or sale announced since the last update. This matches GEM's current status.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2002,
+       "period": "July",
+       "sources": [
+        "https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project"
+       ],
+       "note": "The Energy Commission page says commercial operation began July 1, 2002."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "No document uses the words backup power for this plant. The Energy Commission page at https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project says the plant is a simple-cycle peaking facility that 'currently operates under the terms and conditions of the PG&E PPA', meaning a power purchase agreement with Pacific Gas and Electric. It sells to the grid, so it is not a backup unit. I report no with medium confidence because the source implies the value rather than stating it."
+    }
+   },
+   "not_found": [
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The unit is still operating. No retirement or sale was found. The operator listed by EIA and the Energy Commission since 2019 is MRP San Joaquin Energy LLC, while GEM names Partners Group AG as owner and has no operator. I did not change either."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "36.23970",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=36.23970,-119.90440"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=36.23970,-119.90440",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx gives plant 55807 at latitude 36.23970 and longitude -119.90440. The Energy Commission page https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project says the plant sits next to the Pacific Gas and Electric Henrietta Substation, about one mile south of Highway 198 on 25th Avenue. A Census address search for 16027 25th Avenue, Lemoore (the EIA-860 address) lands 1.6 km south at 36.22498, -119.90513, which fits the road. A satellite picture at the EIA point shows a small plant with stacks and a switchyard beside a substation, with a battery yard next to it. The imagery date is unknown. GEM's current point at 36.34918, -119.78464 is 16.2 km away."
+  },
+  "Longitude": {
+   "value": "-119.90440",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=36.23970,-119.90440"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=36.23970,-119.90440",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "Same point as the latitude finding. The EIA-860M coordinates are published by a federal agency and the satellite picture shows the plant footprint."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.google.com/maps/search/?api=1&query=36.23970,-119.90440"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=36.23970,-119.90440",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "Exact because the point is published by the Energy Information Administration and the satellite picture at that point shows the plant footprint beside the Henrietta Substation."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000410150",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Henrietta capacity change from 96 MW to 98 MW?",
+   "finding": "The EIA-860M table for October 2026 lists two units of 49.0 MW each, 98 MW in total. The Energy Commission page says nominal 95 MW. GEM shows 96.0 MW.",
+   "recommendation": "Change capacity to 98 MW, the nameplate sum in the EIA table, unless a Warda Ajaz edit from 2026-12-07 was based on a document that says 96 MW.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and find plant 55807, rows HPP1 and HPP2, column Nameplate Capacity (MW). The Energy Commission page https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project says '95 MW' in its project summary. The brief did not ask for a capacity check, so I did not stage it.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "98"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.energy.ca.gov/powerplant/simple-cycle/henrietta-peaker-project",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Energy Commission project page, status operational."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55807 rows HPP1 and HPP2 operating, 49 MW each, in service June 2002."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=36.23970,-119.90440",
+   "used_for": [
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Pin link."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The point is published by the Energy Information Administration and the satellite picture shows the plant at that point.",
+  "moved_m": 16200,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_CA/maps/L100000407714_1.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

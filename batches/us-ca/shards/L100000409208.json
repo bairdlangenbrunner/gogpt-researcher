@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "plant_id": "L100000409208",
+  "plant_name": "Humboldt Bay power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:39:02-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414260",
+   "unit_name": "IC",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The Energy Commission page at https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station shows Project Status 'Operational (Natural Gas-Fired)' and says commercial operation began October 10, 2010. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 246, engines IC1 to IC10, as operating with no planned retirement. No retirement, mothballing or sale was found. This matches GEM.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2010,
+       "period": "October",
+       "sources": [
+        "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station"
+       ],
+       "note": "The Energy Commission page says commercial operation began October 10, 2010."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "No document uses the words backup power. The Energy Commission page at https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station calls the plant a 'load following facility' of ten Wartsila engines. It supports the grid, so it is not a backup unit. I report no with medium confidence because the source implies the value."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The plant is still operating. I did not find a nearby named district to use for Major area, so it stays blank."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Eureka",
+   "refs": [
+    "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station",
+    "https://www.google.com/maps/search/?api=1&query=40.74150,-124.21030"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=40.74150,-124.21030",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "The Energy Commission page at https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station says the plant is 'located at 1000 King Salmon Avenue, Eureka, California' and lists Eureka as the city. GEM's point is exact so the coordinates stay."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.energy.ca.gov/powerplant/reciprocating-engine/humboldt-bay-generating-station",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Operational, 10 Wartsila engines."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 246 IC1 to IC10 operating."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=40.74150,-124.21030",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Pin link."
+  }
+ ]
+}

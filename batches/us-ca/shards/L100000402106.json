@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "plant_id": "L100000402106",
+  "plant_name": "Tracy Combined Cycle power plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:50:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401984",
+   "unit_name": "CC12",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has three Operating rows for plant 55933 at Tracy: generator TCC1 (167.3 MW, 2012), TPP1 (84.4 MW, 2003) and TPP2 (84.4 MW, 2003), all status (OP) Operating, owner MRP San Joaquin Energy LLC. No retirement date or planned retirement is listed. This matches GEM's current status, so it adds a current source only."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "Still operating, with no retirement or owner change in the October 2026 EIA table. The three generator ratings sum to 336.1 MW, which matches GEM's 336.0 MW. I did not find a document that states whether this unit is a backup power unit. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup column. The unit is a grid-connected generator, so the value no looks right, but no document says so."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded with the repo fetcher and read with python. Operating sheet rows for this plant quoted in the unit notes."
+  }
+ ]
+}

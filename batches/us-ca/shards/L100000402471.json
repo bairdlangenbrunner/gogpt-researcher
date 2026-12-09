@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "plant_id": "L100000402471",
+  "plant_name": "King City power plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:38:14-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401589",
+   "unit_name": "CC01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 10294, King City Power Plant, owner Calpine King City Cogen LLC, generators GTG (90.8 MW) and STG (42.4 MW), both status (OP) Operating, technology Natural Gas Fired Combined Cycle, operating year 1989, sector IPP CHP, no planned retirement year.",
+     "milestones": []
+    },
+    "Owner(s)": {
+     "value": "Calpine King City Cogen LLC [100%]",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Same EIA-860M table and plant 10294 as above. The entity name column reads Calpine King City Cogen LLC for both generators."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no planned retirement. The two generators add to 133.2 MW, which matches the 133 MW already recorded within rounding. I found no document that states Backup Power for this cogeneration plant. The California Energy Commission page for the 130 MW King City Cogeneration project could not be located at a working address, and the docket log is drawn by script."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Loads; rows read from the downloaded file."
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/combined-cycle/king-city-cogeneration-project",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "404 on the guessed address; the real page address was not found on the peaker page links."
+  }
+ ]
+}

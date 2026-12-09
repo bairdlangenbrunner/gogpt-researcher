@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "plant_id": "L100000401802",
+  "plant_name": "Riverside Energy Resource Center (CA)",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:43:23-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402593",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56143, generator 1, status OP, nameplate 50.0 MW, operating year 2006. The status column reads '(OP) Operating', not '(SB) Standby/Backup'. The table has no backup power field, so this only implies the unit supplies routine power."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA-860M table for October 2026 lists this unit as operating, so no retirement, mothballing or owner change is shown. A search for news of a retirement at Riverside found nothing."
+  },
+  {
+   "gem_unit_id": "G100000402594",
+   "unit_name": "2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56143, generator 2, status OP, nameplate 50.0 MW, operating year 2006. The status column reads '(OP) Operating', not '(SB) Standby/Backup'. The table has no backup power field, so this only implies the unit supplies routine power."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA-860M table for October 2026 lists this unit as operating, so no retirement, mothballing or owner change is shown. A search for news of a retirement at Riverside found nothing."
+  },
+  {
+   "gem_unit_id": "G100001055060",
+   "unit_name": "3",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56143, generator 3, status OP, nameplate 48.0 MW, operating year 2011. The status column reads '(OP) Operating', not '(SB) Standby/Backup'. The table has no backup power field, so this only implies the unit supplies routine power."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA-860M table for October 2026 lists this unit as operating, so no retirement, mothballing or owner change is shown. A search for news of a retirement at Riverside found nothing."
+  },
+  {
+   "gem_unit_id": "G100001055061",
+   "unit_name": "4",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56143, generator 4, status OP, nameplate 48.0 MW, operating year 2011. The status column reads '(OP) Operating', not '(SB) Standby/Backup'. The table has no backup power field, so this only implies the unit supplies routine power."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA-860M table for October 2026 lists this unit as operating, so no retirement, mothballing or owner change is shown. A search for news of a retirement at Riverside found nothing."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402593",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does a document state whether the Riverside units run as backup power?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists all four units as operating, not standby. It has no backup power field.",
+   "recommendation": "Leave Backup Power as no. The utility's resource plan or an air permit could state it, but I did not find one.",
+   "note": "I looked at the EIA-860M table and the South Coast air district harvest file, which holds only unrelated facilities named Riverside. I did not find an air permit for the city plant.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; Operating sheet rows for plant 56143 read by hand. No rows for this plant on the Planned, Retired or Canceled sheets."
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The CAISO queue entries 1194 and 1088 in the brief are withdrawn and do not name this plant. Not opened further. The other leads in the brief belong to other plants."
+  }
+ ]
+}

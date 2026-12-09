@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100000401781",
+  "plant_name": "Olive power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:42:05-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402562",
+   "unit_name": "O1",
+   "findings": {},
+   "not_found": [
+    "Status Detail mothballed date",
+    "Backup Power",
+    "Retired year"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists this unit as standby, available for service but not normally used. GEM calls that mothballed, so no status change is proposed. Plant 6013, generator O1, status SB, nameplate 50.0 MW."
+  },
+  {
+   "gem_unit_id": "G100000402563",
+   "unit_name": "O2",
+   "findings": {},
+   "not_found": [
+    "Status Detail mothballed date",
+    "Backup Power",
+    "Retired year"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists this unit as standby, available for service but not normally used. GEM calls that mothballed, so no status change is proposed. Plant 6013, generator O2, status SB, nameplate 59.7 MW."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402562",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated mothballing step for Olive unit O1?",
+   "finding": "I searched for the date Burbank Water and Power moved this unit to mothballed or standby and found no dated document. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6013, generator O1) only shows status SB, standby, with no date for the change.",
+   "recommendation": "Leave the status as mothballed and ask the Burbank team or Energy Commission staff for the date if a dated step is required. I looked at EIA data, the plant's trackers and web search results, and nothing gave a date.",
+   "note": "Sources opened: the EIA-860M October 2026 table. Web searches for Burbank Olive mothballed returned only tracker pages and one 2024 Energy Commission filing list, none stating a date.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402563",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated mothballing step for Olive unit O2?",
+   "finding": "I searched for the date Burbank Water and Power moved this unit to mothballed or standby and found no dated document. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6013, generator O2) only shows status SB, standby, with no date for the change.",
+   "recommendation": "Leave the status as mothballed and ask the Burbank team or Energy Commission staff for the date if a dated step is required. I looked at EIA data, the plant's trackers and web search results, and nothing gave a date.",
+   "note": "Sources opened: the EIA-860M October 2026 table. Web searches for Burbank Olive mothballed returned only tracker pages and one 2024 Energy Commission filing list, none stating a date.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded the file from work/eia and read the matching rows."
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "lane": "monitor",
+    "scope": {
+      "country": "United States",
+      "state": "California",
+      "postal": "ca",
+      "kind": "state",
+      "slug": "california",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-08T22:05:38-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 11
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100000409518",
+      "monitor_kind": "existing_plant",
+      "monitor_reason": "A closure of two Ivanpah units is planned from 2026 and the articles do not say whether unit 3 is one of them.",
+      "recheck_by": "2027-06",
+      "watch_case": "other",
+      "refs": {
+        "links": [
+          "https://www.enr.com/articles/60307-older-ivanpah-solar-plant-in-california-will-close-units-as-tech-shifts"
+        ]
+      },
+      "gem_plant_id": "L100000407435",
+      "plant_name": "Ivanpah 3 power station",
+      "country": "United States",
+      "unit_name": "ST1",
+      "fields": {},
+      "researcher_notes": "See the question on status for the articles.",
+      "record_id": "L100000407435:G100000409518:monitor-1"
+    },
+    {
+      "plant_name": "Walnut power plant (Turlock Irrigation District)",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Turlock Irrigation District",
+      "capacity_mw": "49.6",
+      "refs": {
+        "links": [
+          "https://efiling.energy.ca.gov/GetDocument.aspx?tn=254925"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=254925",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Turlock Irrigation District 2023 plan, PDF page 34 and Table 1 on page 31: 'The Walnut Power Plant consists of two CT generating units each with a capacity of 24.8 MW, for a total capacity of 49.6 MW.' Units came online in 1987 in Turlock."
+        },
+        {
+          "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=262651",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Energy Commission staff review of the plan, which also lists the 49.6 MW Walnut plant."
+        }
+      ],
+      "researcher_notes": "This is an existing operating gas peaker of two 24.8 MW turbines owned by Turlock Irrigation District. It is not in GEM.\n\nWhere the value sits:\n- Open https://efiling.energy.ca.gov/GetDocument.aspx?tn=254925 and go to PDF page 34. The paragraph headed Walnut Power Plant says two CT generating units each 24.8 MW, total 49.6 MW, online in 1987.\n- Table 1 on PDF page 31 lists Walnut at 49.6 MW, natural gas peaker, owner TID, life of project.\n\nIt is 0.4 MW under the 50 MW line, so it is a watch item. The plan says it mainly provides non-spinning reserve. If an air permit gives a nameplate of 50 MW or more, add it as a plant. I found no air permit figure.\n\nLocal records:\n- I searched the Stanislaus County Planning Commission staff reports and agendas for 2025 and 2026, the county notices on the state CEQA site, and the Turlock Irrigation District plant page for the Walnut Power Plant on Washington Road; none names a new turbine or an expansion of the two simple cycle turbines. Turlock Irrigation District's own page says the two turbines are 25 MW each, which sums to exactly 50 MW, so the rating used (24.8 MW or 25 MW each) decides whether this plant meets the threshold. The federal generator file lists Walnut generators 1 and 2 at 24.9 MW each, 49.8 MW in all, so the pair stays under the bar even if summed.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-1",
+      "monitor_reason": "This is an existing operating gas peaker of two 24.8 MW turbines owned by Turlock Irrigation District."
+    },
+    {
+      "plant_name": "Enchanted Rock Claribel power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "California Department of Water Resources [100%]",
+      "capacity_mw": "48.0",
+      "refs": {
+        "links": [
+          "https://ceqanet.lci.ca.gov/2023020647",
+          "https://www.publicpower.org/periodical/article/california-public-power-utilities-hosting-fast-response-generation-totaling-148-mw",
+          "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Programs/Electricity-Supply-and-Strategic-Reserve-Office/DWR-August-2025-JLBC-Report-1212.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://ceqanet.lci.ca.gov/2023020647",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "California Department of Water Resources notice of exemption posted February 27, 2023. The Document Description says DWR will install 123 natural gas generators at the Claribel Substation capable of producing up to 48 megawatts, for emergency use for 5 years, about 300 hours a year."
+        },
+        {
+          "url": "https://www.publicpower.org/periodical/article/california-public-power-utilities-hosting-fast-response-generation-totaling-148-mw",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Public power trade article on the Enchanted Rock announcement of June 4, 2024: 148 MW of fast-response power at three front-of-the-meter sites hosted by Modesto Irrigation District, the City of Lodi and Turlock Irrigation District, with Enchanted Rock running operations."
+        },
+        {
+          "url": "https://www.microgridknowledge.com/microgrids/critical-services/article/55090548/enchanted-rock-delivers-148-mw-of-gas-fired-power-for-california-water-districts",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Microgrid Knowledge article of June 21, 2024 saying Enchanted Rock is providing 148 MW from three gas-fired sets to the state Department of Water Resources at sites hosted by Modesto, Lodi and Turlock."
+        },
+        {
+          "url": "https://www.gridinfo.com/plant/erock-mid-claribel-generation-station/67380",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Grid tracker page for ERock MID Claribel Generation Station at 1762 Claribel Rd, Modesto: coordinates 37.71027, -120.96854, 48 MW, natural gas internal combustion engine, first operation April 2024. A lead site, not an official record."
+        },
+        {
+          "url": "https://www.google.com/maps?q=37.71027,-120.96854",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Google Maps pin at 37.71027, -120.96854, the coordinates the grid tracker lists. Approximate, not seen in imagery."
+        },
+        {
+          "url": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Programs/Electricity-Supply-and-Strategic-Reserve-Office/DWR-August-2025-JLBC-Report-1212.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Department of Water Resources reserve report of August 2025. PDF page 12, Table 4, lists Turlock Irrigation District and Modesto Irrigation District with their megawatts. The Modesto row gives 48 MW."
+        }
+      ],
+      "researcher_notes": "the fleet is 48.0 MW, under the 50 MW threshold. This is a fleet of 123 natural gas generators that the state Department of Water Resources installed at the Claribel Substation as part of its Strategic Reliability Reserve, hosted and operated with Enchanted Rock. Modesto Irrigation District's 2024 plan lists a gas resource called Claribel at 12 MW in 2028 rising to 48 MW in 2031 (page 43, Table 8-1, row 'Claribel Generation' at https://efiling.energy.ca.gov/GetDocument.aspx?tn=255421). That is probably the district taking over this site after the state's five year emergency term, but the plan does not say so.\n\nWhere each value sits:\n- Open https://ceqanet.lci.ca.gov/2023020647. The Document Description says DWR will install 123 natural gas generators capable of up to 48 megawatts, for emergency use for 5 years.\n- The notice location text reads: Modesto Irrigation District Claribel Substation located on Claribel Road near Roselle Avenue between the cities of Modesto and Riverbank.\n- Owner: the notice names the Department of Water Resources as the party installing the generators. The grid tracker lists it as 100 percent owner. GEM's sibling record for the Lodi site names Enchanted Rock LLC as owner, so the merge may want to match that.\n\nThreshold: 48 MW is just under the 50 MW add line. GEM already carries the Lodi site of the same program at 48 MW, so this record follows that choice. Drop it if the 50 MW line is applied strictly.\n\nWhat I could not find: the engine size and make, and an exact in-service date.\n- https://efiling.energy.ca.gov/GetDocument.aspx?tn=263805 page 17, the Energy Commission staff review, repeats the Claribel line.\n\nState reserve report:\n- The Department of Water Resources reserve report of August 2025 at https://water.ca.gov/-/media/DWR-Website/Web-Pages/Programs/Electricity-Supply-and-Strategic-Reserve-Office/DWR-August-2025-JLBC-Report-1212.pdf, PDF page 11 and Table 4 on page 12, lists the Enchanted Rock emergency generators at this irrigation district and says they are contracted to run until 2027.\n\nCompared with Lodi:\n- GEM already tracks Enchanted Rock Lodi power station at 48 MW, the third site of the same state program. A question card on the Lodi plant asks whether the three sites should be treated alike.\n\nLocal records:\n- I opened the California Department of Water Resources notice of exemption for the Claribel Substation site filed with the state clearinghouse and searched the Stanislaus County Planning Commission agendas and staff reports; the notice says 123 gas generators of up to 48 MW for emergency use for 5 years under a state exemption, and the county records show no use permit, expansion or added generators for this site.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-2",
+      "monitor_reason": "the fleet is 48.0 MW, under the 50 MW threshold."
+    },
+    {
+      "plant_name": "Enchanted Rock Marshall power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "California Department of Water Resources [100%]",
+      "capacity_mw": "47.0",
+      "refs": {
+        "links": [
+          "https://ceqanet.lci.ca.gov/2023020641",
+          "https://www.publicpower.org/periodical/article/california-public-power-utilities-hosting-fast-response-generation-totaling-148-mw",
+          "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Programs/Electricity-Supply-and-Strategic-Reserve-Office/DWR-August-2025-JLBC-Report-1212.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://ceqanet.lci.ca.gov/2023020641",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "California Department of Water Resources notice of exemption posted February 27, 2023. The Document Description says DWR will install 120 natural gas generators at the Marshall Substation capable of producing up to 47 megawatts, for emergency use for 5 years, about 300 hours a year."
+        },
+        {
+          "url": "https://www.publicpower.org/periodical/article/california-public-power-utilities-hosting-fast-response-generation-totaling-148-mw",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Public power trade article on the Enchanted Rock announcement of June 4, 2024: 148 MW of fast-response power at three front-of-the-meter sites hosted by Modesto Irrigation District, the City of Lodi and Turlock Irrigation District, with Enchanted Rock running operations."
+        },
+        {
+          "url": "https://www.microgridknowledge.com/microgrids/critical-services/article/55090548/enchanted-rock-delivers-148-mw-of-gas-fired-power-for-california-water-districts",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Microgrid Knowledge article of June 21, 2024 saying Enchanted Rock is providing 148 MW from three gas-fired sets to the state Department of Water Resources at sites hosted by Modesto, Lodi and Turlock."
+        },
+        {
+          "url": "https://www.gridinfo.com/plant/enchanted-rock-turlock-irrigation-distri/66680",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Grid tracker page for the Enchanted Rock Turlock Irrigation District plant at 1501 W Marshall Road, Patterson: coordinates 37.43585, -121.13104, 4 generators listed, first operation May 2024. A lead site, not an official record."
+        },
+        {
+          "url": "https://www.google.com/maps?q=37.43585,-121.13104",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Google Maps pin at 37.43585, -121.13104, the coordinates the grid tracker lists. Approximate, not seen in imagery."
+        },
+        {
+          "url": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Programs/Electricity-Supply-and-Strategic-Reserve-Office/DWR-August-2025-JLBC-Report-1212.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Department of Water Resources reserve report of August 2025. PDF page 12, Table 4, lists Turlock Irrigation District and Modesto Irrigation District with their megawatts. The Turlock row gives 47 MW."
+        }
+      ],
+      "researcher_notes": "the fleet is 47.0 MW, under the 50 MW threshold. This is a fleet of 120 natural gas generators that the state Department of Water Resources installed at the Marshall Substation as part of its Strategic Reliability Reserve, hosted and operated with Enchanted Rock. Turlock Irrigation District's 2023 plan does not mention these generators, because the state owns them. The grid tracker lists four generators here, while the state notice says 120. I used the state notice.\n\nWhere each value sits:\n- Open https://ceqanet.lci.ca.gov/2023020641. The Document Description says DWR will install 120 natural gas generators capable of up to 47 megawatts, for emergency use for 5 years.\n- The notice location text reads: Turlock Irrigation District Marshall Substation located on West Marshall Road near the community of Patterson in unincorporated Stanislaus County.\n- Owner: the notice names the Department of Water Resources as the party installing the generators. The grid tracker lists it as 100 percent owner. GEM's sibling record for the Lodi site names Enchanted Rock LLC as owner, so the merge may want to match that.\n\nThreshold: 47 MW is just under the 50 MW add line. GEM already carries the Lodi site of the same program at 48 MW, so this record follows that choice. Drop it if the 50 MW line is applied strictly.\n\nWhat I could not find: the engine size and make, and an exact in-service date.\n\nState reserve report:\n- The Department of Water Resources reserve report of August 2025 at https://water.ca.gov/-/media/DWR-Website/Web-Pages/Programs/Electricity-Supply-and-Strategic-Reserve-Office/DWR-August-2025-JLBC-Report-1212.pdf, PDF page 11 and Table 4 on page 12, lists the Enchanted Rock emergency generators at this irrigation district and says they are contracted to run until 2027.\n\nCompared with Lodi:\n- GEM already tracks Enchanted Rock Lodi power station at 48 MW, the third site of the same state program. A question card on the Lodi plant asks whether the three sites should be treated alike.\n\nLocal records:\n- I opened the California Department of Water Resources notice of exemption for the Marshall Substation site on West Marshall Road and searched the Stanislaus County Planning Commission agendas and staff reports; the notice says 120 gas generators of up to 47 MW for emergency use for 5 years under a state exemption, and the county records show no use permit, expansion or added generators for this site.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-3",
+      "monitor_reason": "the fleet is 47.0 MW, under the 50 MW threshold."
+    },
+    {
+      "plant_name": "Northern California Power Agency CT Project 1 Lodi unit",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Northern California Power Agency",
+      "capacity_mw": "25",
+      "refs": {
+        "links": [
+          "https://www.ncpa.com/about/generation/combustion-turbine-projects/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.ncpa.com/about/generation/combustion-turbine-projects/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "NCPA Combustion Turbine Projects page, first paragraph: 'three 25MW combustion turbines, with two units collocated in Alameda and the remaining unit in Lodi'."
+        }
+      ],
+      "researcher_notes": "The Lodi unit of NCPA Combustion Turbine Project 1 is one 25 MW gas turbine, under the 50 MW threshold on its own. It is named on the NCPA Combustion Turbine Projects page, first paragraph. Check again in mid 2027 whether GEM wants the three units of the project as one plant.\n\nLocal records:\n- I searched the City of Lodi City Council agendas and minutes from 2024 to 2026 in the city's Agenda Center for combustion turbine and found two council agendas, March 5 and September 3, 2025, whose only turbine item is a second phase agreement for the Combustion Turbine Project Number Two repower; no item names the 25 MW Project 1 unit.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-4",
+      "monitor_reason": "The Lodi unit of NCPA Combustion Turbine Project 1 is one 25 MW gas turbine, under the 50 MW threshold on its own."
+    },
+    {
+      "plant_name": "Springs Generation Facility",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2028-07",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "City of Riverside - (CA)",
+      "capacity_mw": 36,
+      "refs": {
+        "links": [
+          "https://RiversideCA.gov/utilities/sites/riversideca.gov.utilities/files/pdf/2023%20Riverside%20Public%20Utilties%20Integrated%20Resource%20Plan_Final.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://RiversideCA.gov/utilities/sites/riversideca.gov.utilities/files/pdf/2023%20Riverside%20Public%20Utilties%20Integrated%20Resource%20Plan_Final.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PDF page 56 Table 3.1.1 row 'Springs Nat.gas, daily peaking 36 n/a Owned Asset'. PDF page 58 says four GE-10 units of about 9 MW each, online 2002. PDF page 166 section 11.3 says 'the 36 MW Springs Generation Facility will be retired after 2030'."
+        }
+      ],
+      "researcher_notes": "This is an existing Riverside Public Utilities gas plant in the east of the city of Riverside that GEM does not list. The plan says it has four GE-10 peaking turbines of about 9 MW each, 36 MW in all, online since 2002. That is under the 50 MW add threshold, so it is watched and not added.\n\nOpen https://RiversideCA.gov/utilities/sites/riversideca.gov.utilities/files/pdf/2023%20Riverside%20Public%20Utilties%20Integrated%20Resource%20Plan_Final.pdf and go to PDF page 56. Table 3.1.1 has the row 'Springs Nat.gas, daily peaking 36 n/a Owned Asset'. PDF page 58 describes four GE-10 units with 9 MW net each. PDF page 166, section 11.3, says 'the 36 MW Springs Generation Facility will be retired after 2030'. PDF page 183 says repairs of three million dollars for units 1 and 3 are planned for fiscal 2028 to 2029 and a battery could replace them.\n\nWhat I could not find. The plan gives no street address or coordinates for the plant. Check the plan again when the utility files its next plan, or if the planned batteries replace the plant earlier.\n\nLocal records:\n- I searched the City of Riverside Board of Public Utilities reports and city clerk records for 2022 to 2026 for the Springs plant and found repair, control system and future replacement strategy items; none adds capacity or a fifth unit at Springs.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-5",
+      "monitor_reason": "This is an existing Riverside Public Utilities gas plant in the east of the city of Riverside that GEM does not list."
+    },
+    {
+      "plant_name": "NTT Sacramento CA2 Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "NTT Global Data Centers Americas",
+      "capacity_mw": "48",
+      "refs": {
+        "links": [
+          "https://www.energy.gov/sites/default/files/2024-08/sea-07-banc-special-environmental-analysis-2024-04-19.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.energy.gov/sites/default/files/2024-08/sea-07-banc-special-environmental-analysis-2024-04-19.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Department of Energy special environmental analysis of April 19, 2024. Page 2, section 1.1: 'Its generation capacity consists of 48 MW across 24 generators. Each generator is driven by a diesel-fueled internal combustion (IC) engine.'"
+        }
+      ],
+      "researcher_notes": "This is the NTT data center backup fleet at 1312 Striker Avenue, Sacramento. Open https://www.energy.gov/sites/default/files/2024-08/sea-07-banc-special-environmental-analysis-2024-04-19.pdf and read the first section. It says 48 MW across 24 diesel generators, known as CA2, under Sacramento Metropolitan Air Quality Management District Title V permit TV2016-20-01. 48 MW is under the 50 MW threshold. I found no second NTT building at the address and no newer permit. Recheck when the district posts a new authority to construct for NTT.\n\nLocal records:\n- I searched the City of Sacramento council and planning records in Legistar, the matters since January 2024 for Striker, NTT and data center and found none, and I read the federal Department of Energy 2024 environmental analysis, which describes 24 diesel generators totaling 48 MW at 1312 Striker Avenue under the air district's Title V permit.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-6",
+      "monitor_reason": "This is the NTT data center backup fleet at 1312 Striker Avenue, Sacramento."
+    },
+    {
+      "plant_name": "Tracy Combined-Cycle Power Plant expansion",
+      "gem_plant_id": "L100000402106",
+      "watch_case": "duplicate_check",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": "145",
+      "refs": {
+        "links": [
+          "https://www.cleanview.co/power-projects/planned/natural-gas-power-plants/california"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.cleanview.co/power-projects/planned/natural-gas-power-plants/california",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cleanview list of planned natural gas power plants in California. It lists Tracy Combined-Cycle Power Plant, San Joaquin County, expected online 2027, 145 megawatts. The check found the project name on the page."
+        }
+      ],
+      "researcher_notes": "A third party list shows a 145 megawatt Tracy project for 2027. Nothing else names it. The Energy Commission docket 08-AFC-07C for the 330 megawatt Tracy plant holds only an annual compliance report of August 2026, a gravel replacement and an ownership notice. The federal generator file of October 2026 lists planned Tracy items that are a 40 megawatt battery and a 5 megawatt biogas plant and no planned gas unit. No permit, order or queue entry for a Tracy gas expansion was found. The listing probably describes work GEM already has: Tracy Combined Cycle power plant, unit CC12, 336 MW, operating since 2012. The 145 MW Tracy figure matches the steam turbine added when the old Tracy peaker became a combined cycle plant in 2012.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-7",
+      "monitor_reason": "A third party list shows a 145 megawatt Tracy project for 2027."
+    },
+    {
+      "plant_name": "Fresno Cogeneration Expansion Project",
+      "gem_plant_id": "L100000401647",
+      "watch_case": "duplicate_check",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": "73",
+      "refs": {
+        "links": [
+          "https://www.cleanview.co/power-projects/planned/natural-gas-power-plants/california"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.cleanview.co/power-projects/planned/natural-gas-power-plants/california",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cleanview list of planned natural gas power plants in California. It lists Fresno Cogeneration Expansion Project, Fresno County, expected online 2023, 73 megawatts. The check found the project name on the page."
+        }
+      ],
+      "researcher_notes": "A third party list shows a 73 megawatt Fresno Cogeneration expansion with a 2023 date, which looks stale. The federal generator file of October 2026 lists Fresno Cogen Partners units that are already operating, including a 16 megawatt hour battery from 2023, and no planned gas unit. The Energy Commission listing has no Fresno Cogeneration case. No permit or order was found. The listing probably describes work GEM already has: Fresno cogeneration Partners power station, unit CC1, 62 MW, operating since 2004.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-8",
+      "monitor_reason": "A third party list shows a 73 megawatt Fresno Cogeneration expansion with a 2023 date, which looks stale."
+    },
+    {
+      "plant_name": "Aviation Comstock and Duran hydrogen turbine requests",
+      "gem_plant_id": "",
+      "watch_case": "drive_or_storage",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": "1099",
+      "refs": {
+        "links": [
+          "https://www.caiso.com/documents/cluster-15-interconnection-requests.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.caiso.com/documents/cluster-15-interconnection-requests.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cluster 15 and later queue report, active sheet: Aviation (queue 2349, 600 MW), Comstock (2339, 199 MW) and Duran (2351, 300 MW), San Bernardino County, Lugo 500 kV, fuel one Storage/Battery and fuel two Combustion Turbine/Hydrogen."
+        }
+      ],
+      "researcher_notes": "Three California ISO requests in the cluster 15 report pair a battery with a combustion turbine whose fuel is listed as hydrogen, at the Lugo 500 kV substation. The Berkeley Lab file calls them gas and battery. The ISO report names no developer. A news search found only battery listings for Aviation and Duran. Nothing says whether the turbine burns natural gas or hydrogen, or whether it is a real generator. Check the ISO report again and search for the developer.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-9",
+      "monitor_reason": "Three California ISO requests in the cluster 15 report pair a battery with a combustion turbine whose fuel is listed as hydrogen, at the Lugo 500 kV substation."
+    },
+    {
+      "plant_name": "Terra Green Data Center fuel cell plant",
+      "gem_plant_id": "",
+      "watch_case": "other_scope",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "",
+      "capacity_mw": "417",
+      "refs": {
+        "links": [
+          "https://www.sfchronicle.com/projects/2026/ca-data-center-map/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.sfchronicle.com/projects/2026/ca-data-center-map/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "San Francisco Chronicle data center map: the largest proposed data center in California, Terra Green Data Center in Santa Clara County, off-grid, 417 MW using fuel cells."
+        }
+      ],
+      "researcher_notes": "The San Francisco Chronicle says the proposed Terra Green Data Center in Santa Clara County would make 417 MW with fuel cells and run off the grid. Fuel cells are not combustion engines, so the project is held as outside the tracker for now. Other reporting says the fuel cells run on natural gas. Check again for a San Jose planning filing and whether any generators or turbines are also proposed. Gas fuel cells are outside this tracker under the repo rule of November 17, 2026. The other_scope case is used because the project sits outside what the tracker covers.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ca:plant:monitor-10",
+      "monitor_reason": "The San Francisco Chronicle says the proposed Terra Green Data Center in Santa Clara County would make 417 MW with fuel cells and run off the grid."
+    }
+  ]
+}

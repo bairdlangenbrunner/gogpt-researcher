@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:00:00-05:00",
+  "done": true,
+  "plant_id": "L100000402334",
+  "plant_name": "Walnut energy center",
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401998",
+   "unit_name": "WEC",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56078, generators 1, 2 and 3, status OP, nameplate 94.9, 94.9 and 110.8 MW, operating year 2006, owner Turlock Irrigation District. The file is the monthly generator inventory released November 24, 2026. No planned retirement year is shown. This re-verifies the current status."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The unit is still listed as operating in the newest EIA table, with no retirement or mothballing shown. I found no document that states whether it is a backup unit. The EIA table has no backup power field."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read in the local copy; plant rows read from the Operating sheet."
+  }
+ ]
+}

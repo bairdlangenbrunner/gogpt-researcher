@@ -1,0 +1,95 @@
+{
+ "done": true,
+ "key": "plan Redding Electric Utility",
+ "evidence": "The City of Redding 2024 Integrated Resource Plan, filed November 29, 2023 in docket 18-IRP-01, TN 253368, 191 PDF pages, text saved under the harvest folder reu. Three scenarios were studied, a Current Portfolio base case, Net-Zero Carbon 2045 and 100% Zero Carbon 2045, plus sensitivities for high load, net zero by 2035 and a diverse portfolio. The stakeholder group chose Net-Zero Carbon 2045. It keeps the Redding Power Plant for peaking, adds 340 MW of solar and 55 MW of eight-hour batteries by 2045 in the summary, 315 MW of solar in the later text, and no new gas. The 100% Zero Carbon 2045 scenario forces the plant off from 2040 and adds 25 MW of gas with carbon capture and 95 MW of hydrogen in 2041, both generic. The Diverse Portfolio adds wind, solar and geothermal and keeps the plant. The CEC docket log was checked on 2026-12-08 and shows no newer Redding plan.",
+ "pages": {
+  "2024 Redding plan, TN 253368, 191 pages": "read by hand: 4 to 6, 20 to 31, 66 to 69, 86, 111, 113, 115 to 117, 119, 123, 125, 126, 129 to 132, 134 to 136, 138, 140 and 183. Searched by keyword only: the other pages including the legislation, energy efficiency, transmission study, forecast methods, modeling appendix and the renewable procurement plan."
+ },
+ "read_by_hand": "Read from the extracted text on 2026-12-08. The executive summary, existing system chapter, scenario design, results, preferred plan, sensitivities and capacity table were read page by page. The remaining chapters were searched for gas, megawatts, retire, repower, hydrogen and carbon capture.",
+ "newer_checked": "The CEC docket log for 18-IRP-01 was read on 2026-12-08 and lists a revised standardized tables filing and a completeness letter, and no newer plan. A web search found the Commission considered the plan in May 2025.",
+ "names_checked": [
+  "Redding Power Plant combined cycle block: in GEM as unit 101, 109 MW, matches the plan 109.3 MW.",
+  "Redding Power Plant simple cycle Units 1, 2 and 3: 73.8 MW, not in GEM, added as three new units.",
+  "Generic gas with carbon capture, hydrogen and renewable gas: no site, not adds.",
+  "Whiskeytown 3.5 MW hydro and Big Horn wind: not gas."
+ ],
+ "gas_resources": [
+  {
+   "name": "Redding Power Plant combined cycle, Units 4, 5 and 6",
+   "mw": "109.3 (26.8 steam, 40 and 42.5 gas turbines)",
+   "year": "existing, Unit 4 1989, Unit 5 2002, Unit 6 2011",
+   "portfolios": "kept in Current Portfolio and Net-Zero Carbon 2045 preferred plan; forced offline from 2040 in the 100% Zero Carbon 2045 scenario",
+   "page": "PDF 24, 25, 67, 68, 116, 183",
+   "table": "Table 5-1 and capacity table 11d to 11f",
+   "quote": "The Plant is comprised of: one (1) two-on-one combined cycle power generating station with two Siemens SGT-800 gas turbines (nameplate capacities of 42.5 MW and 40 MW) coupled with a 26.8 MW nameplate capacity GE steam turbine",
+   "gem_match": "Redding power station L100000402468 unit 101, 109 MW"
+  },
+  {
+   "name": "Redding Power Plant, three GE Frame 5 simple cycle turbines, Units 1, 2 and 3",
+   "mw": "73.8",
+   "year": "existing, 1996",
+   "portfolios": "kept in all scenarios; they run almost not at all in the preferred plan energy table",
+   "page": "PDF 67, 132, 183",
+   "table": "Section 5.1, Table 8-5, capacity table 11a to 11c",
+   "quote": "and three GE Frame 5 simple cycle combustion turbines (combined nameplate capacity of 73.8 MW).",
+   "gem_match": "absent from GEM, staged as three newunits at Redding power station"
+  },
+  {
+   "name": "Natural gas with carbon capture, generic",
+   "mw": "25",
+   "year": "2041",
+   "portfolios": "100% Zero Carbon 2045 only",
+   "page": "PDF 28, 119",
+   "table": "Tables 1-4 and 8-1",
+   "quote": "Natural Gas CCS MW 2041: 25",
+   "gem_match": "generic placeholder, no site, not an add"
+  },
+  {
+   "name": "Hydrogen retrofit capacity, generic",
+   "mw": "95",
+   "year": "2041",
+   "portfolios": "100% Zero Carbon 2045 only",
+   "page": "PDF 28, 111, 119",
+   "table": "Tables 1-4, 7-3 and 8-1",
+   "quote": "Hydrogen MW 2041: 95",
+   "gem_match": "generic placeholder, no site, not an add"
+  },
+  {
+   "name": "Renewable gas tolling agreement, generic",
+   "mw": "no capacity",
+   "year": "not scheduled",
+   "portfolios": "available to the model, not selected",
+   "page": "PDF 27, 111",
+   "table": "Tables 1-3 and 7-3",
+   "quote": "Renewable Gas Assume Tolling Agreement Dispatchable Yes RPS Eligible Yes",
+   "gem_match": "no unit"
+  }
+ ],
+ "irp_summary": "The 2024 Redding plan keeps the 183.1 MW Redding Power Plant for peaking in its preferred plan, adds only solar and batteries, and forces the plant offline from 2040 only in the 100% Zero Carbon scenario.",
+ "source_log": [
+  {
+   "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=253368",
+   "used_for": [
+    "plan text"
+   ],
+   "outcome": "verified",
+   "note": "PDF verified with 73.8 MW and Frame 5 and Units 1, 2, and 3."
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=18-IRP-01",
+   "used_for": [
+    "newer plan check"
+   ],
+   "outcome": "verified",
+   "note": "No newer plan."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "per unit nameplate"
+   ],
+   "outcome": "verified",
+   "note": "EIA monthly file October 2026."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "done": true,
+ "key": "plan City of Vernon Light and Power (Vernon Public Utilities)",
+ "evidence": "The Vernon Public Utilities 2023 Integrated Resource Plan, docket 18-IRP-01, TN 253268, 200 PDF pages. Three portfolios were modeled and all share one frame: Malburg runs as a two-on-one at 139 MW until the end of 2029, then as a one-on-one at 67 MW, and stops after 2035. Portfolio 1 replaces Malburg with solar, wind and four-hour batteries and is preferred as the lowest cost. Portfolio 2 adds up to 70 MW of geothermal by January 2035. Portfolio 3 adds two 45 MW green hydrogen turbines at Malburg in January 2036. No portfolio adds new natural gas. H. Gonzales Units 1 and 2, 11.5 MW in all, stay in every portfolio. The load forecast includes two data centers that are not named, shown in Appendix D, and the distribution action plan lists data center substations and 66 kV line extensions. The CEC docket log was checked on 2026-12-08 and shows no newer Vernon plan.",
+ "pages": {
+  "2023 Vernon plan, TN 253268, 200 pages": "read by hand: 12 to 21, 29 to 32, 75 to 77, 110 to 116, 124 to 149, 153, 186 and 189 to 192. Searched by keyword only: the other pages, including policy, forecast detail, efficiency, electrification, transmission and distribution, glossary and the modeling appendix."
+ },
+ "read_by_hand": "Read from the extracted text on 2026-12-08. Executive summary, resource portfolio, market resource portfolios, capacity expansion results and action plans were read page by page. Other chapters were searched for gas, megawatts, retire, data center, diesel and hydrogen.",
+ "newer_checked": "The CEC docket log for 18-IRP-01 was read on 2026-12-08. It lists revised standardized tables, a completeness letter and staff reviews for Vernon, and no newer plan.",
+ "names_checked": [
+  "Malburg: in GEM at 130 MW, plan says 139 MW, question raised. Plan steps in 2030 and 2035 raised in a second question.",
+  "H. Gonzales Units 1 and 2: 11.5 MW, below the 50 MW threshold, no add. EIA also lists five 6 MW diesel units at Vernon plant 7436, 30 MW, also below the threshold.",
+  "Vernon data centers: the plan names no site or generators. The Energy Commission lists the Vernon Backup Generating Facility, 40 diesel generators and up to 99 MW for the Goodman Energy Park data center, docket 25-SPPE-01, under review. That is for the data center group to answer.",
+  "Hydrogen, geothermal and carbon capture options: generic, not adds."
+ ],
+ "gas_resources": [
+  {
+   "name": "Malburg Generating Station combined cycle, Vernon",
+   "mw": "139 in 2x1; 67 in 1x1 from 2030",
+   "year": "existing, started 2005; one turbine stops 2030; no generation after 2035",
+   "portfolios": "Portfolio 1 (preferred), 2 and 3 all share the same 2030 and 2035 steps",
+   "page": "PDF 14, 110, 112, 132, 134, 135, 147, 149",
+   "table": "Table 21",
+   "quote": "In 2035, the model assumes that, after 30 years of operation, MGS is planned to stop operating",
+   "gem_match": "Malburg power station L100000401525, 130 MW; question raised"
+  },
+  {
+   "name": "H. Gonzales Generating Station Units 1 and 2, two Allison 571-KA turbines",
+   "mw": "11.5, 5.75 each",
+   "year": "existing, 1988; stay in service in every portfolio",
+   "portfolios": "all",
+   "page": "PDF 15, 16, 110, 112, 137",
+   "table": "Table 21",
+   "quote": "both rated at 5.75 MW that operate solely as peaking units",
+   "gem_match": "not in GEM, below the 50 MW threshold, no add"
+  },
+  {
+   "name": "Two green hydrogen combustion turbines at Malburg",
+   "mw": "90, two of 45",
+   "year": "January 2036",
+   "portfolios": "Portfolio 3 only, not chosen",
+   "page": "PDF 135, 141",
+   "table": "Portfolio 3 text",
+   "quote": "In January 2036, two 45 MW CTs burning green hydrogen are installed at MGS to replace the existing gas-fired CTs.",
+   "gem_match": "hydrogen option, not gas, not an add"
+  },
+  {
+   "name": "Natural gas combined cycle with carbon capture to replace Malburg, generic",
+   "mw": "no capacity stated",
+   "year": "not scheduled",
+   "portfolios": "candidate resource in the model, not chosen",
+   "page": "PDF 128",
+   "table": "Candidate resources text",
+   "quote": "A natural gas combined-cycle unit with carbon capture and sequestration was included in the model with an assumption that it would replace MGS.",
+   "gem_match": "generic placeholder, no site, not an add"
+  }
+ ],
+ "irp_summary": "The 2023 Vernon plan runs Malburg as a 67 MW one-on-one from 2030, stops it after 2035 in every portfolio, and adds no new gas.",
+ "source_log": [
+  {
+   "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=253268",
+   "used_for": [
+    "plan text"
+   ],
+   "outcome": "verified",
+   "note": "PDF verified with 139.0 and Gonzales and 5.75 MW."
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=18-IRP-01",
+   "used_for": [
+    "newer plan check"
+   ],
+   "outcome": "verified",
+   "note": "No newer plan."
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf",
+   "used_for": [
+    "data center lead"
+   ],
+   "outcome": "verified",
+   "note": "Vernon Backup Generating Facility."
+  }
+ ]
+}

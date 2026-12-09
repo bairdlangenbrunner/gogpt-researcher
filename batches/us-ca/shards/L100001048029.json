@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100001048029",
+  "plant_name": "Bear Mountain Limited power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:35:22-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054938",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Status check:\n\nThe EIA-860M table for October 2026, released November 24, 2026, still lists this unit as operating. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n\n- Row found: Plant 10649, generator GEN1, status OP, nameplate 46.0 MW, operating year 1995, technology Natural Gas Fired Combustion Turbine, owner entity WCAC Operating Company.\n- No planned retirement year, no retirement and no mothballing appear for this plant in the Planned, Retired or Canceled or Postponed sheets.\n- I did not search for a change of owner beyond this table."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.gridinfo.com/plant/bear-mountain-limited/10649"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gridinfo.com/plant/bear-mountain-limited/10649",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "Backup Power:\n\n- Open https://www.gridinfo.com/plant/bear-mountain-limited/10649.\n- Bear Mountain Limited is described as a gas-fired cogeneration plant at Camino Grande Drive in Bakersfield, Kern County, selling power to the grid.\n- The page does not use the words backup power. It implies the value no because it describes a plant that sells to the grid. So the confidence is medium."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table. No retirement or owner change was found. Backup Power is no, supported by a document that describes a grid plant. No document found that names a Major area."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Bakersfield",
+   "refs": [
+    "https://www.gridinfo.com/plant/bear-mountain-limited/10649",
+    "https://www.google.com/maps/search/?api=1&query=35.41918,-118.92664"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.gridinfo.com/plant/bear-mountain-limited/10649",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "milestones": [],
+   "note": "City:\n\n- Open https://www.gridinfo.com/plant/bear-mountain-limited/10649. The page gives a Bakersfield address for the plant. A geocoder also places GEM's point on a Bakersfield street.\n- GridInfo is a lead site, so the confidence is medium. The map pin link for GEM's point is the second source."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet by plant code; no rows in the other sheets."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/bear-mountain-limited/10649",
+   "used_for": [
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Page loaded and names the plant."
+  }
+ ]
+}

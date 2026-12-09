@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "plant_id": "L100000401692",
+  "plant_name": "Huntington Beach generating station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:33:49-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402394",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 335, generator 2, status OP, nameplate 218.0 MW, operating year 1958, planned retirement month 12 and year 2026. The unit is still listed as operating."
+    },
+    "Planned retire": {
+     "value": "2026",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.waterboards.ca.gov/water_issues/programs/ocean/cwa316/saccwis/docs/2026/26saccwisrptf.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.waterboards.ca.gov/water_issues/programs/ocean/cwa316/saccwis/docs/2026/26saccwisrptf.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the State Water Board report from 2026 at https://www.waterboards.ca.gov/water_issues/programs/ocean/cwa316/saccwis/docs/2026/26saccwisrptf.pdf and find the once-through cooling table row for Huntington Beach 2. It shows a compliance date of Dec. 31, 2026 and 'Plans to comply by Dec. 31, 2026'. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx also gives planned retirement December 2026. This matches the 2026 already in GEM, so the human adds no new event and the existing 2026 stays."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with a planned retirement of December 2026. I found no document that states whether the unit is used as backup power, and no news that the retirement date moved again."
+  },
+  {
+   "gem_unit_id": "G100000402121",
+   "unit_name": "CCT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 62116, generators 1A, 1B and 1S, unit code CCT1, status OP, operating year 2020. Combined nameplate is 231.0 plus 231.0 plus 237.2 MW. No retirement planned."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating and no retirement is planned in the October 2026 EIA table. I found no document that states backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402394",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is Backup Power no correct for units 2 and CCT1, and what document says so?",
+   "finding": "I looked in the EIA-860M table for October 2026 and the State Water Board report from 2026. Neither states whether the unit serves as backup power.",
+   "recommendation": "Leave Backup Power as no. No source document was found, so ask the project manager if a different source is wanted.",
+   "note": "Searched the EIA-860M October 2026 table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and https://www.waterboards.ca.gov/water_issues/programs/ocean/cwa316/saccwis/docs/2026/26saccwisrptf.pdf and web searches on the plant. Nothing states a Backup Power value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.waterboards.ca.gov/water_issues/programs/ocean/cwa316/saccwis/docs/2026/26saccwisrptf.pdf"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read from the downloaded file."
+  },
+  {
+   "url": "https://www.waterboards.ca.gov/water_issues/programs/ocean/cwa316/saccwis/docs/2026/26saccwisrptf.pdf",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67206",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Context only."
+  },
+  {
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/AES/pressreleases/16337187/aes-announces-extension-agreement-for-southland-legacy-units-in-california/",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "HTTP 404 and no Wayback snapshot through the verifier; not cited."
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "done": true,
+ "key": "plan Northern California Power Agency",
+ "evidence": "NCPA files no integrated resource plan with the Energy Commission. The Energy Commission docket 18-IRP-01 log, which lists every filing, has no entry from NCPA. NCPA's members that exceed the 700 gigawatt-hour threshold, such as Roseville, Palo Alto and Silicon Valley Power, file their own plans. The nearest document is NCPA's Inter-Agency Resource Plan presentation of December 1, 2023, 16 slides, given to the NCPA Commission as item 29. It says it is for internal use and member discussion and is not designed for regulatory filings. Ascend modeled a long-term capacity expansion. The plan finds that members meet their obligations today and need new resources after 2026. It picks geothermal, wind, solar and storage, 4.6 gigawatts by 2045, and converts the Lodi Energy Center, Combustion Turbine Project 1 and Combustion Turbine Project 2 to hydrogen. No new gas plant is chosen. A later version was not found on the NCPA Commission meeting page.",
+ "pages": {
+  "Inter-Agency Resource Plan presentation, December 1, 2023": "16 slides, all 16 read by hand (slides 5 to 8 and 12 to 14 are charts whose axes were read from the extracted text only)",
+  "NCPA Lodi Energy Center web page": "read by hand",
+  "NCPA Combustion Turbine Projects web page": "read by hand",
+  "Energy Commission docket 18-IRP-01 log": "searched for NCPA, Northern California, Alameda, Lodi, SCPPA, Plumas and Financing, no match"
+ },
+ "read_by_hand": "Read from the extracted text on 2026-12-08. All 16 slides of the Inter-Agency Resource Plan were read.",
+ "newer_checked": "The NCPA Commission meeting page lists the December 2023 presentation as the only resource plan item. The Energy Commission docket log for 18-IRP-01 shows no NCPA plan. A web search for an NCPA integrated resource plan found only comments NCPA filed in 2017 and 2022 on the guidelines.",
+ "names_checked": [
+  "Lodi Energy Center: operating since November 1, 2012, nominal 296 MW per the Energy Commission, GEM has 289 MW, question raised.",
+  "NCPA Combustion Turbine Project 2: 49.9 MW steam injected gas turbine at Lodi, GEM has it at 50 MW, matches within rounding.",
+  "NCPA Combustion Turbine Project 1: three 25 MW turbines, two in Alameda and one in Lodi, absent from GEM, the Alameda pair added and the Lodi unit watched as under 50 MW.",
+  "The Geysers geothermal project: geothermal, out of scope.",
+  "Hydrogen conversion of the three gas plants: 60 MW in 2027, 50 MW in 2030, 50 MW in 2031 and 98 MW in 2032, 257 MW in total, not new gas."
+ ],
+ "gas_resources": [
+  {
+   "name": "Lodi Energy Center",
+   "mw": "296 nominal",
+   "year": "2012 operating; hydrogen transition planned",
+   "portfolios": "existing resources and the modeled build-out",
+   "page": "NCPA Lodi Energy Center page; plan slides 5 to 7 and 9",
+   "table": "Findings slide 9",
+   "quote": "Plan for full hydrogen conversions for LEC, CT1, and CT2",
+   "gem_match": "L100000402132 Lodi energy center, 289 MW, question raised"
+  },
+  {
+   "name": "NCPA Combustion Turbine Project 2",
+   "mw": "49.9",
+   "year": "1996",
+   "portfolios": "existing resources",
+   "page": "NCPA Combustion Turbine Projects page",
+   "table": "web page text",
+   "quote": "The project consists of a 49.9 MW steam injected gas turbine",
+   "gem_match": "L100000402131, 50 MW, matches"
+  },
+  {
+   "name": "NCPA Combustion Turbine Project 1, Alameda site",
+   "mw": "50, two units of 25",
+   "year": "1986 per a third-party listing",
+   "portfolios": "existing resources",
+   "page": "NCPA Combustion Turbine Projects page",
+   "table": "web page text",
+   "quote": "The NCPA CT1 Project consists of three 25MW combustion turbines, with two units collocated in Alameda and the remaining unit in Lodi.",
+   "gem_match": "absent from GEM, add staged"
+  },
+  {
+   "name": "NCPA Combustion Turbine Project 1, Lodi unit",
+   "mw": "25",
+   "year": "1986 per a third-party listing",
+   "portfolios": "existing resources",
+   "page": "NCPA Combustion Turbine Projects page",
+   "table": "web page text",
+   "quote": "with two units collocated in Alameda and the remaining unit in Lodi",
+   "gem_match": "absent from GEM, under 50 MW, watch item"
+  },
+  {
+   "name": "Hydrogen conversion of gas units",
+   "mw": "257 in total",
+   "year": "2027 to 2032",
+   "portfolios": "the single modeled build-out",
+   "page": "plan slides 10 and 12",
+   "table": "New Resource Buildout table, H2 Conversion row",
+   "quote": "Gas Units converted to Hydrogen by 2032",
+   "gem_match": "conversion of existing units, not a new unit"
+  }
+ ],
+ "irp_summary": "NCPA has no regulatory plan; its internal Inter-Agency Resource Plan of December 2023 adds no new gas and plans to convert the Lodi Energy Center and two combustion turbine projects to hydrogen by 2032.",
+ "source_log": [
+  {
+   "url": "https://ncpasharepointservice20161117100057.azurewebsites.net/api/document?uri=https://ncpapwr.sharepoint.com/sites/publicdocs/CommissionMeetings/Item_29_2023_NCPA_IARP.pdf",
+   "used_for": [
+    "plan text"
+   ],
+   "outcome": "verified",
+   "note": "The sharepoint address needs a sign in; the same file loads through the NCPA web service address."
+  },
+  {
+   "url": "https://www.ncpa.com/about/generation/combustion-turbine-projects/",
+   "used_for": [
+    "CT1 and CT2"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.ncpa.com/about/generation/lodi-energy-center/",
+   "used_for": [
+    "LEC"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=18-IRP-01",
+   "used_for": [
+    "no NCPA filing"
+   ],
+   "outcome": "verified",
+   "note": "Full log on one page, 349 entries."
+  }
+ ]
+}
