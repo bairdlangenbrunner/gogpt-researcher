@@ -1,0 +1,3257 @@
+{
+  "state": "Alaska",
+  "postal": "ak",
+  "where": {
+    "kind": "state",
+    "name": "Alaska",
+    "slug": "alaska",
+    "country": "United States",
+    "postal": "ak"
+  },
+  "mode": "update",
+  "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv",
+  "scope": "all",
+  "focus": null,
+  "generated": "2026-12-09T17:15:59-05:00",
+  "plants": [
+    {
+      "plant_id": "L100001084867",
+      "plant_name": "STAK Energy Campus",
+      "brief_path": "batches/us-ak/briefs/L100001084867.md",
+      "unit_ids": [
+        "G100001096424"
+      ],
+      "n_units": 1,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/STAK_Energy_Campus",
+      "n_tasks": 11,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100001096424": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The EIP Oil & Gas Watch data of 2026-07-28 expects operation in 2028 (https://oilandgaswatch.org/facility/e01e37c5-6130-44d9-abef-7337845894ea), while GEM's start year is 2030. Check which is current.",
+            "fields": [
+              "Start year"
+            ],
+            "checks": [
+              38
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "A permit harvest lists this plant's data center (STAK Energy Campus). Compare the fleet size, the phases, the Backup Power box and the engine counts with the newest permit and report each value that differs, with the permit link. Facts: at Deadhorse; 3000.0 MW summed; fuel natural gas. This is a GEM data center plant in the scope (1 unit rows, 3,000.0 MW in GEM). No permit in the harvest matched it, so the check against the newest permit is still to do. Backup Power in GEM: no.",
+          "fields": [
+            "Capacity (MW)",
+            "Status",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Backup Power",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Status Detail"
+          ],
+          "checks": [
+            39
+          ]
+        },
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401777",
+      "plant_name": "Beluga power station",
+      "brief_path": "batches/us-ak/briefs/L100000401777.md",
+      "unit_ids": [
+        "G100000402555",
+        "G100000402556",
+        "G100000402557",
+        "G100000402558"
+      ],
+      "n_units": 4,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Beluga_power_station",
+      "n_tasks": 20,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402555": [
+          {
+            "text": "This unit is mothballed. Is it still mothballed, back in operation, or retired? A status change needs two independent publishers. Never fill a retired year while the status stays mothballed.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Retired year"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"mothballed\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ],
+        "G100000402556": [
+          {
+            "text": "This unit is mothballed. Is it still mothballed, back in operation, or retired? A status change needs two independent publishers. Never fill a retired year while the status stays mothballed.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Retired year"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"mothballed\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ],
+        "G100000402557": [
+          {
+            "text": "This unit is mothballed. Is it still mothballed, back in operation, or retired? A status change needs two independent publishers. Never fill a retired year while the status stays mothballed.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Retired year"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"mothballed\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ],
+        "G100000402558": [
+          {
+            "text": "This unit is mothballed. Is it still mothballed, back in operation, or retired? A status change needs two independent publishers. Never fill a retired year while the status stays mothballed.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Retired year"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"mothballed\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket U-26-031 (Chugach, filed 2026-12-04): In The Matter of the Petion Filed by CHUGACH ELECTRIC ASSOCIATION, INC. for Approval of the Sale of its Beluga River Unit Working Interest, The Amended and Restated CEA-13 Gas Sale Agreement, and Asso. megawatts: As of FY 2025, Chugach owned 923.1 MW of installed capacity across six power plants, or 764.5 MW net of mothballed facilities, with Beluga Units 6 and 7 in pres. in service: Gas Storage Joint Venture Interest 12 Hilcorp Alaska will form a project company, initially as its wholly owned subsidiary 13 (the Gas Storage JV), to develop, . retirements: Approve the retention by Chugach of the BRU asset retirement obligation investment fund (ARO Investment Fund), approximately $55 million at June 30, 10 2026, as. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001090364",
+      "plant_name": "Bernice Lake power station",
+      "brief_path": "batches/us-ak/briefs/L100001090364.md",
+      "unit_ids": [
+        "G100001103185",
+        "G100001103186",
+        "G100001103187"
+      ],
+      "n_units": 3,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Bernice_Lake_power_station",
+      "n_tasks": 15,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City",
+        "Local area (taluk, county)",
+        "Major area (prefecture, district)"
+      ],
+      "tasks": {
+        "G100001103185": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100001103186": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100001103187": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "This plant was matched to Kenai LNG Terminal by location (1.6 km from the terminal). The captive LNG sheet (tab \"Americas - Excluded\", Terminal ID T100000130231) lists Kenai LNG Terminal as excluded: Historic mechanical-drive Frame 5 turbines (1969-era) are now mothballed and not part of the current proposed design; the current Trans-Foreland Cool Down import-conversion design adds only a 1,000-hp electric BOG booster compressor, far below the 50 MW threshold MW figure, if any: Historic: Frame 5 (not disclosed, mothballed); Current design: <1 MW electric.. GEM has 3 unit(s), operating, 76.7 MW in total, captive fields blank. Check the capacity, the status, the start year, the technology and the captive fields against the sheet's sources and against GEM's own sources, and report each value that differs with the page that states it. Captive industry use is power (or both when the plant also supplies heat) and captive industry type names LNG liquefaction; fill them when blank, with a source. The sheet's sources: none usable (only GEM pages were cited).",
+          "fields": [
+            "Capacity (MW)",
+            "Status",
+            "Start year",
+            "Turbine/Engine Technology",
+            "CHP",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Status Detail"
+          ],
+          "checks": [
+            6,
+            44
+          ]
+        },
+        {
+          "text": "GEM's point is marked exact, so leave the coordinates alone. These place fields are blank: City, Local area (taluk, county), Major area (prefecture, district). Fill them from a document or the project's location. Local area and Major area never carry the words county, township or district. Choose the one nearest city. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=60.69350,-151.38740&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=60.69350,-151.38740). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "City",
+            "Local area (taluk, county)",
+            "Major area (prefecture, district)"
+          ],
+          "checks": [
+            25,
+            26
+          ]
+        },
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000409211",
+      "plant_name": "Eklutna Generation Station",
+      "brief_path": "batches/us-ak/briefs/L100000409211.md",
+      "unit_ids": [
+        "G100000414275"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Eklutna_Generation_Station",
+      "n_tasks": 10,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City",
+        "Major area (prefecture, district)"
+      ],
+      "tasks": {
+        "G100000414275": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "GEM's point is marked exact, so leave the coordinates alone. These place fields are blank: City, Major area (prefecture, district). Fill them from a document or the project's location. Local area and Major area never carry the words county, township or district. Choose the one nearest city. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=61.45778,-149.35139&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=61.45778,-149.35139). The EIA-860M october_generator2026.xlsx point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=61.45778,-149.35140&zoom=17&basemap=satellite. The EIA-860 2024 Plant table point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=61.45778,-149.35139&zoom=17&basemap=satellite. Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "City",
+            "Major area (prefecture, district)"
+          ],
+          "checks": [
+            25,
+            26
+          ]
+        },
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401703",
+      "plant_name": "George M Sullivan Generation Plant 2",
+      "brief_path": "batches/us-ak/briefs/L100000401703.md",
+      "unit_ids": [
+        "G100000402415",
+        "G100000402130",
+        "G100000402416"
+      ],
+      "n_units": 3,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/George_M_Sullivan_Generation_Plant_2",
+      "n_tasks": 14,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402415": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000402130": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000402416": [
+          {
+            "text": "This unit is mothballed. Is it still mothballed, back in operation, or retired? A status change needs two independent publishers. Never fill a retired year while the status stays mothballed.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Retired year"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"mothballed\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001047663",
+      "plant_name": "Hank Nikkels  power plant 1",
+      "brief_path": "batches/us-ak/briefs/L100001047663.md",
+      "unit_ids": [
+        "G100001054301"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Hank_Nikkels_power_plant_1",
+      "n_tasks": 11,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City",
+        "Major area (prefecture, district)"
+      ],
+      "tasks": {
+        "G100001054301": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The EIA-860M file for October 2026 (plant 75) gives operating year 2007, while GEM's start year is 1962. Check which is right.",
+            "fields": [
+              "Start year"
+            ],
+            "checks": [
+              38
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "GEM's point is marked exact, so leave the coordinates alone. These place fields are blank: City, Major area (prefecture, district). Fill them from a document or the project's location. Local area and Major area never carry the words county, township or district. Choose the one nearest city. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=61.22210,-149.86610&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=61.22210,-149.86610). The EIA-860M october_generator2026.xlsx point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=61.22210,-149.86610&zoom=17&basemap=satellite. The EIA-860 2024 Plant table point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=61.22210,-149.86610&zoom=17&basemap=satellite. Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "City",
+            "Major area (prefecture, district)"
+          ],
+          "checks": [
+            25,
+            26
+          ]
+        },
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000402528",
+      "plant_name": "Nikiski cogenerationeration power station",
+      "brief_path": "batches/us-ak/briefs/L100000402528.md",
+      "unit_ids": [
+        "G100000401988"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Nikiski_cogenerationeration_power_station",
+      "n_tasks": 11,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000401988": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "This plant was matched to Alaska LNG Terminal by location (2.0 km from the terminal). The captive LNG sheet (tab \"Americas - Qualifying (>=50MW)\", Terminal ID T100000130206) lists Alaska LNG Terminal as qualifying at the 50 MW threshold with this equipment: On-site gas turbine generators (N+1 config), off-grid; separate mechanical-drive turbine-compressors (298,000 ISO hp, excluded from electric figure) Per unit: n/a (genset-style multi-unit config). In total: 124 MW electric. Basis given: Aggregate >=50 MW (genset/off-grid rule).. GEM has 1 unit(s), operating, 81.0 MW in total, captive fields blank. Check the capacity, the status, the start year, the technology and the captive fields against the sheet's sources and against GEM's own sources, and report each value that differs with the page that states it. Captive industry use is power (or both when the plant also supplies heat) and captive industry type names LNG liquefaction; fill them when blank, with a source. The sheet's sources: https://dec.alaska.gov/media/21764/02-general-project-info-resource-report-1.pdf.",
+          "fields": [
+            "Capacity (MW)",
+            "Status",
+            "Start year",
+            "Turbine/Engine Technology",
+            "CHP",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Status Detail"
+          ],
+          "checks": [
+            6,
+            44
+          ]
+        },
+        {
+          "text": "This plant was matched to Kenai LNG Terminal by location (0.7 km from the terminal). The captive LNG sheet (tab \"Americas - Excluded\", Terminal ID T100000130231) lists Kenai LNG Terminal as excluded: Historic mechanical-drive Frame 5 turbines (1969-era) are now mothballed and not part of the current proposed design; the current Trans-Foreland Cool Down import-conversion design adds only a 1,000-hp electric BOG booster compressor, far below the 50 MW threshold MW figure, if any: Historic: Frame 5 (not disclosed, mothballed); Current design: <1 MW electric.. GEM has 1 unit(s), operating, 81.0 MW in total, captive fields blank. Check the capacity, the status, the start year, the technology and the captive fields against the sheet's sources and against GEM's own sources, and report each value that differs with the page that states it. Captive industry use is power (or both when the plant also supplies heat) and captive industry type names LNG liquefaction; fill them when blank, with a source. The sheet's sources: none usable (only GEM pages were cited).",
+          "fields": [
+            "Capacity (MW)",
+            "Status",
+            "Start year",
+            "Turbine/Engine Technology",
+            "CHP",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Status Detail"
+          ],
+          "checks": [
+            6,
+            44
+          ]
+        },
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000409243",
+      "plant_name": "North Pole power station",
+      "brief_path": "batches/us-ak/briefs/L100000409243.md",
+      "unit_ids": [
+        "G100000414091",
+        "G100000414090",
+        "G100000414089"
+      ],
+      "n_units": 3,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/North_Pole_power_station",
+      "n_tasks": 13,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000414091": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000414090": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000414089": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000402004",
+      "plant_name": "Soldotna power station",
+      "brief_path": "batches/us-ak/briefs/L100000402004.md",
+      "unit_ids": [
+        "G100000402990"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Soldotna_power_station",
+      "n_tasks": 9,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402990": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401538",
+      "plant_name": "Southcentral power project",
+      "brief_path": "batches/us-ak/briefs/L100000401538.md",
+      "unit_ids": [
+        "G100000402040"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Southcentral_power_project",
+      "n_tasks": 9,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402040": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Warda Ajaz marked Alaska done for Q4 and edited these rows on 2026-12-07: Beluga units 3, 5, BCC8_6 and BCC8_7 (mothballed), Bernice Lake units 2 to 4, George M Sullivan unit GT8 (mothballed) and STAK Energy Campus. Her values are the baseline: a value she set changes only when a verified document disagrees, and the note must say so and name both values. Read her new Status Detail and Notes text before staging anything on those units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-ak/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Department of Environmental Conservation permits and Regulatory Commission of Alaska dockets sit behind DataDome: use the scope's harvesters (one Chrome clearance, then the cookie), never call them blocked. The Southcentral Power Project has no permit under that name in the active list: find it.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation item to fix by hand in the web UI on Hank Nikkels power plant 1 (L100001047663): the project name has a double space. Stage the name without it, tagged as the validation fix.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries and storage are never staged or asked about. The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ],
+  "not_tasked": [],
+  "promoted_new": [],
+  "irp": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/irp_us-alaska.json",
+    "brief_path": "batches/us-ak/briefs/_irp.md",
+    "read": "2026-12-09",
+    "skipped": true,
+    "utilities": [],
+    "links": [
+      "https://www.akrrc.org/irp",
+      "https://www.chugachelectric.com/",
+      "https://www.mea.coop/",
+      "https://www.gvea.com/",
+      "https://www.homerelectric.com/",
+      "https://www.cityofseward.us/departments/electric-department/sewards-energy-future/-curm-9/-cury-2026"
+    ],
+    "irp_box_units": [],
+    "plans": {
+      "file": "batches/us-ak/harvest/irp_plans.json",
+      "generated": "2026-12-09",
+      "needs_answer": [
+        "plan Alaska Railbelt Reliability Council",
+        "plan Chugach Electric Association",
+        "plan Matanuska Electric Association",
+        "plan Golden Valley Electric Association",
+        "plan Homer Electric Association",
+        "plan City of Seward Electric System"
+      ]
+    }
+  },
+  "captive": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/captive_us-alaska.json",
+    "brief_path": "batches/us-ak/briefs/_captive.md",
+    "read": "2026-12-08",
+    "threshold_mw": 50,
+    "terminals": [
+      {
+        "terminal": "Alaska LNG Terminal",
+        "terminal_id": "T100000130206",
+        "qualifying": true,
+        "mechanical_only": false,
+        "plant_ids": [
+          "L100000402528"
+        ]
+      },
+      {
+        "terminal": "Kenai LNG Terminal",
+        "terminal_id": "T100000130231",
+        "qualifying": false,
+        "mechanical_only": false,
+        "plant_ids": [
+          "L100001090364",
+          "L100000402528"
+        ]
+      }
+    ],
+    "new_candidates": [],
+    "gem_only": [],
+    "data_center": true
+  },
+  "harvest": {
+    "folder": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/batches/us-ak/harvest",
+    "plant_tasks": 1,
+    "unmatched_dockets": [
+      "U-26-030",
+      "U-26-003",
+      "P-25-007",
+      "U-25-007",
+      "U-24-044",
+      "U-24-038",
+      "U-24-032",
+      "U-24-021"
+    ],
+    "unmatched_queue_entries": []
+  },
+  "data_centers": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scopes/us-ak/work/permits/_data_centers.json",
+    "brief_path": "batches/us-ak/briefs/_data_centers.md",
+    "threshold_mw": 50.0,
+    "answer_sites": [
+      "bailey-powerhouse-bailey-powerhouse",
+      "stak-energy-corporation-deadhorse"
+    ],
+    "plant_tasks": 1
+  },
+  "location": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/location_us-ak.json",
+    "read": "2026-12-09T16:03:19-05:00",
+    "sources": {
+      "eia860m": "october_generator2026.xlsx",
+      "eia860": "eia8602024.zip"
+    },
+    "plants_checked": 10,
+    "candidates": [
+      "L100000409211",
+      "L100001047663",
+      "L100001090364"
+    ]
+  },
+  "ids_followup": [
+    {
+      "eia_id": "64",
+      "register": "EIA plant",
+      "name": "Lemon Creek",
+      "capacity_mw": 61.7,
+      "status": "operating"
+    }
+  ],
+  "coverage_list": "scopes/us-ak/coverage.json",
+  "coverage_ids": [
+    "dec-permits",
+    "dec-documents",
+    "dec-notices",
+    "dec-applications",
+    "rca-dockets",
+    "rca-documents",
+    "rca-daily-filings",
+    "aea",
+    "rrc",
+    "epa-echo",
+    "local-records",
+    "ak-public-notices",
+    "dnr-land-leases",
+    "irp-plans",
+    "eia-860m",
+    "data-centers",
+    "state-news",
+    "queues-none"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100000402528",
+  "plant_name": "Nikiski cogenerationeration power station",
+  "state": "Alaska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T17:23:04-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401988",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, and find Plant 55966, generators GT1 and ST1 (unit code CC1), status OP, 40.8 plus 40.0 MW. The Sector column reads \"Electric Utility\" and the unit serves the grid, not a data center or a single site.\n- No document states Backup Power in words. The value no fits what the table shows, so this is a medium finding."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Frame 6B MS6001B",
+     "refs": [
+      "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2"
+     ],
+     "verifications": [
+      {
+       "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Title V air permit AQ1190TVP03P at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2 and find the emission unit table. Emission unit 1 reads \"GE Frame 6B MS60001B 437.1 MMBtu/hr Natural Gas 2001\". The permit gives 2001 while GEM and EIA give 2013 for the combined cycle start, so the turbine may be older equipment moved in."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists GT1 and ST1 as operating at 80.8 MW in total, GEM shows 81.0 MW. The captive LNG sheet matches were not used. The sheet's Kenai LNG and Alaska LNG entries describe the terminals' own turbines, a separate proposed power system at Alaska LNG of 124 MW, and not this Homer Electric grid plant, so captive fields stay blank. The proposed Alaska LNG generators are a separate plant for the scope-wide captive review."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401988",
+   "concern_type": "Owner(s)",
+   "question": "Is Homer Electric or its affiliate the owner of the Nikiski plant?",
+   "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists Homer Electric Assn Inc as the entity. The DEC Title V permit at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2 names Alaska Electric and Energy Cooperative as permit holder, on the cover.",
+   "recommendation": "Leave Homer Electric Association Inc [100%] unless a transaction document shows the cooperative holds title. Ask the project manager whether the affiliate should be named.",
+   "note": "Same pattern as Bernice Lake in the state notes. I found no ownership transfer document.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000401988",
+   "concern_type": "Planned retire",
+   "question": "Is the 2028 planned repower of Nikiski unit GT1 a scheduled event?",
+   "finding": "In the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55966, generator GT1, Planned Repower Year reads 2028 and Planned Repower Month reads 8. The plant is otherwise operating.",
+   "recommendation": "Leave the unit as is. Ask the project manager whether to add a scheduled event for the repower and what it replaces.",
+   "note": "I found no news or permit that describes the repower, so no status or capacity change is staged.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 55966 rows."
+  },
+  {
+   "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit."
+  }
+ ]
+}

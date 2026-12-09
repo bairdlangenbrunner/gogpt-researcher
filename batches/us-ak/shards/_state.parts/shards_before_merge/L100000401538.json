@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "plant_id": "L100000401538",
+  "plant_name": "Southcentral power project",
+  "state": "Alaska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T17:17:54-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402040",
+   "unit_name": "CC10",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, header row 3. Plant 57036, generators 1 to 4 (unit code CC10), status OP, nameplate 48.8, 48.8, 48.8 and 57.5 MW, which total 203.9 MW, operating year 2013, fuel NG.\n- The planned retirement year and month columns are blank, and the unit is not on the Retired sheet. So the unit is still operating and no retirement is announced there.\n- Not found: a mothballing, retirement or owner change in any other document."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.powermag.com/southcentral-power-project-anchorage-alaska/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.powermag.com/southcentral-power-project-anchorage-alaska/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Power magazine profile at https://www.powermag.com/southcentral-power-project-anchorage-alaska/. It says the plant is a combined cycle plant tied to the Chugach dispatch center through SCADA with full automatic generation control, which is grid generation.\n- The profile does not say anything about backup or standby use. So the value stays no. The evidence is indirect, so confidence is medium."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table, with no planned retirement. The owner question and the missing air permit are raised as questions."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402040",
+   "concern_type": "Owner(s)",
+   "question": "Does Chugach now own all of the Southcentral Power Project?",
+   "finding": "GEM lists Chugach at 70 percent and Anchorage Municipal Light and Power at 30 percent. Chugach finished buying Anchorage Municipal Light and Power in October 2020, so the 30 percent should now sit with Chugach. No document found states the plant's current ownership.",
+   "recommendation": "Ask the project manager to confirm in the Chugach annual report, then change the owner to Chugach Electric Association Inc [100%] if it says Chugach holds the whole plant.",
+   "note": "Open an Alaska Business Magazine story at https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/. Its headline says Chugach Electric completes acquisition of ML&P. Open an Anchorage Daily News story from February 2013 at https://adn.com/alaska-news/article/southcentral-power-project-under-utility-control/2013/02/08. It gives the original 70 and 30 percent split. Neither document says who owns the plant today, and the closing is stated by one publisher here. So I did not stage an owner change.",
+   "refs": [
+    "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/",
+    "https://adn.com/alaska-news/article/southcentral-power-project-under-utility-control/2013/02/08"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Chugach Electric Association Inc [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000402040",
+   "concern_type": "source",
+   "question": "Which air permit covers the Southcentral Power Project?",
+   "finding": "The state air permit list has no source under this name. I searched the harvested active permits, public notices and applications by name, and read the Chugach International Station permit AQ0164TVP04, which does not mention the plant. A web search found no permit either.",
+   "recommendation": "Ask the Department of Environmental Conservation air permits staff which permit number covers the Southcentral Power Project, or check whether it sits under a differently named Chugach or Anchorage source.",
+   "note": "Searched: scopes/us-ak/work/permits index and unmatched list, the applications list, the International Station permit at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17031463/0SRj0yUO-dfm3jhWdjbTNg2 , and two web searches. The Regulatory Commission of Alaska dockets were not searched. The Stantec 120 MW combined cycle lead in the plan is probably an earlier sizing of this plant, but its article was not opened.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 57036 rows."
+  },
+  {
+   "url": "https://www.powermag.com/southcentral-power-project-anchorage-alaska/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Page text read through fetch.py."
+  },
+  {
+   "url": "https://www.akbizmag.com/industry/energy/chugach-electric-completes-acquisition-of-mlp/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Used in a question only."
+  },
+  {
+   "url": "https://adn.com/alaska-news/article/southcentral-power-project-under-utility-control/2013/02/08",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Used in a question only."
+  }
+ ]
+}

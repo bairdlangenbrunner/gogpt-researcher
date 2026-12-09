@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "plant_id": "L100000402528",
+  "plant_name": "Nikiski cogenerationeration power station",
+  "state": "Alaska",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T17:23:04-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401988",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, and find Plant 55966, generators GT1 and ST1 (unit code CC1), status OP, 40.8 plus 40.0 MW. The Sector column reads \"Electric Utility\" and the unit serves the grid, not a data center or a single site.\n- No document states Backup Power in words. The value no fits what the table shows, so this is a medium finding."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE Frame 6B MS6001B",
+     "refs": [
+      "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2"
+     ],
+     "verifications": [
+      {
+       "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Title V air permit AQ1190TVP03P at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2 and find the emission unit table. Emission unit 1 reads \"GE Frame 6B MS60001B 437.1 MMBtu/hr Natural Gas 2001\". The permit gives 2001 while GEM and EIA give 2013 for the combined cycle start, so the turbine may be older equipment moved in."
+    }
+   },
+   "not_found": [],
+   "notes": "The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists GT1 and ST1 as operating at 80.8 MW in total, GEM shows 81.0 MW. The captive LNG sheet matches were not used. The sheet's Kenai LNG and Alaska LNG entries describe the terminals' own turbines, a separate proposed power system at Alaska LNG of 124 MW, and not this Homer Electric grid plant, so captive fields stay blank. The proposed Alaska LNG generators are a separate plant for the scope-wide captive review."
+  }
+ ],
+ "plant_findings": {
+  "Plant name": {
+   "value": "Nikiski cogeneration power station",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Federal monthly generator table for October 2026, sheet Operating, plant 55966, named Nikiski Combined Cycle, generators GT1 and ST1."
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Name fix:\n- GEM's plant name reads 'Nikiski cogenerationeration power station', with the word cogeneration typed twice over. Change it to 'Nikiski cogeneration power station'.\n- The federal table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55966, names the plant Nikiski Combined Cycle in Nikiski."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000401988",
+   "concern_type": "Owner(s)",
+   "question": "Should the Nikiski plant name Alaska Electric and Energy Cooperative, which holds Homer Electric's generating plants?",
+   "finding": "The air permit names Alaska Electric and Energy Cooperative as permit holder, and the federal table names Homer Electric. A 2016 Peninsula Clarion story says the cooperative legally owns Homer Electric's generation and transmission and has Homer Electric as its sole member.",
+   "recommendation": "Leave the owner as Homer Electric Association Inc at 100 percent. Ask the entity team to add Alaska Electric and Energy Cooperative as a Homer Electric subsidiary if GEM wants the direct owner named.",
+   "note": "The Title V permit AQ1190TVP03P is at https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2, cover page. The federal table is at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 55966. The Peninsula Clarion story of October 30, 2016 is at https://www.peninsulaclarion.com/2016/10/30/hea-subsidiary-to-also-have-deregulation-election/. It says 'The subsidiary legally owns HEA's generation and transmission infrastructure and operates as a separate cooperative with HEA as its sole member.' HEA is Homer Electric Association. The entity system has no entry for Alaska Electric and Energy Cooperative. Bernice Lake has the same question.",
+   "refs": [
+    "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.peninsulaclarion.com/2016/10/30/hea-subsidiary-to-also-have-deregulation-election/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 55966 rows."
+  },
+  {
+   "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Home/ViewAttachment/17026532/snn8XcMcLFzSDRUGXzHPng2",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit."
+  },
+  {
+   "url": "https://www.peninsulaclarion.com/2016/10/30/hea-subsidiary-to-also-have-deregulation-election/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Merge step."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Plant name"
+   ],
+   "outcome": "verified",
+   "note": "Merge step."
+  }
+ ]
+}
