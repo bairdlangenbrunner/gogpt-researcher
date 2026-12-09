@@ -1,0 +1,200 @@
+# California Energy Commission siting and exemption cases, 2026-12-08
+
+114 cases and dockets: the Power Plant Listing plus dockets found by the number scan. Docket log and case page addresses are citable as they stand. A name match is a lead; open the case and check it is the same plant.
+
+## Matched to GEM plants
+
+- Agua Mansa power plant (L100000401551): 01-EP-05C
+- Alamitos energy center (L100000402390): 13-AFC-01C
+- Almond power plant (L100000402333): 09-AFC-02C
+- Blythe Energy power station (L100000401701): 09-AFC-06C, 09-AFC-08C, 99-AFC-08C
+- CalPeak Power Vaca Dixon Peaker Plant (L100000401534): 26-OPT-01
+- Canyon power plant (L100000401539): 07-AFC-09C
+- Carlsbad energy center (L100000401588): 07-AFC-06C
+- Carson Ice-Gen Project power station (L100000401605): 01-AFC-19C
+- Colusa generating station (L100000402183): 06-AFC-09C
+- Cosumnes power station (L100000401606): 01-AFC-19C
+- Crockett cogeneration Project power station (L100000401645): 92-AFC-01C
+- Delta energy center (L100000401845): 08-AFC-07C, 98-AFC-01C, 98-AFC-03C
+- Donald Von Raesfeld power plant (L100000401809): 02-AFC-03C
+- Dynegy Moss Landing power plant (L100000401887): 99-AFC-04C
+- El Centro power station (L100000402010): 24-OPT-01
+- Elk Hills power station (L100000401686): 99-AFC-01C
+- Escondido energy center (L100000407460): 01-AFC-24C, 01-EP-10C
+- Gateway generating station (L100000402184): 00-AFC-01C
+- Hanford Energy Park Emergency Peaker Project (L100000407715): 01-EP-07C
+- Henrietta Peaker Project (L100000407714): 01-AFC-18C, 01-EP-07C
+- High Desert power plant (L100000402105): 87-AFC-01C, 97-AFC-01C
+- Humboldt Bay power station (L100000409208): 06-AFC-07C
+- Huntington Beach generating station (L100000401692): 00-AFC-13C, 12-AFC-02C
+- Indigo energy facility (L100000407441): 01-EP-02C, 07-AFC-03C
+- Kern River cogeneration power station (L100000402439): 82-AFC-02C, 84-AFC-06C
+- King City Peaking power station (L100001048096): 01-EP-06C, 85-AFC-05C
+- King City power plant (L100000402471): 01-EP-06C, 85-AFC-05C
+- La Paloma generating plant (L100000401841): 98-AFC-02C
+- Larkspur energy facility (L100000407429): 01-EP-01C
+- Lodi energy center (L100000402132): 08-AFC-10C
+- Los Esteros Critical energy center (L100000402055): 03-AFC-02C, 19-SPPE-04
+- Los Medanos energy center (L100000402520): 98-AFC-01C
+- Magnolia power project (L100000401540): 01-AFC-06C
+- Malburg power station (L100000401525): 01-AFC-25C
+- Mariposa Energy Project (L100000407419): 09-AFC-03C
+- Marsh Landing generating station (L100000402077): 08-AFC-03C
+- McKittrick Limited power station (L100001048066): 86-SPPE-02, 98-AFC-02C
+- Metcalf energy center (L100000401761): 99-AFC-03C
+- Midway Sunset cogeneration power station (L100000401643): 85-AFC-03C
+- Mountainview generating station (L100000402278): 00-AFC-02C
+- Orange Grove peaking facility (L100000402176): 08-AFC-04C
+- Palomar Energy power station (L100000402268): 01-AFC-24C
+- Panoche energy center (L100000402194): 06-AFC-05C
+- Pastoria energy facility (L100000401762): 99-AFC-07C
+- Pio Pico energy center (L100000402202): 11-AFC-01C
+- Redding power station (L100000402468): 23-OPT-01
+- Riverside Energy Resource Center (CA) (L100000401802): 01-EP-02C, 01-EP-04C, 01-EP-05C, 07-AFC-03C, 09-AFC-06C, 09-AFC-08C, 99-AFC-08C
+- Roseville energy park (L100000401803): 03-AFC-01C, 21-TPG-01
+- Russell City energy center (L100000402257): 01-AFC-07C
+- SEGS IX power station (L100000407396): 89-AFC-01C
+- SEGS VIII power station (L100000407395): 88-AFC-01C, 89-AFC-01C
+- Sentinel energy center (L100000401547): 07-AFC-03C
+- Stanton Energy Reliability Center (L100000401641): 16-AFC-01C
+- Sunrise power station (L100000402307): 98-AFC-04C
+- Sutter energy center (L100000401764): 21-TPG-02C, 97-AFC-02C
+- Sycamore cogeneration power station (L100000402443): 84-AFC-06C
+- Walnut Creek energy park (L100000402365): 05-AFC-02C
+- Walnut energy center (L100000402334): 02-AFC-04C, 05-AFC-02C
+- Watson cogeneration power station (L100000401654): 85-AFC-01C
+- Yuba City Energy Center power station (L100001048102): 97-AFC-02C
+
+## Generation cases that match no GEM plant (possible new plants, data center backup fleets, uprates)
+
+- 01-AFC-05C: Valero Cogeneration Project (Application for Certification; Operational (Natural Gas-Fired); 51 MW; Solano County) https://www.energy.ca.gov/powerplant/simple-cycle/valero-cogeneration-project
+    - Energy Commission case page: capacity 51 MW, Application for Certification, Operational (Natural Gas-Fired).
+    - Phase I (Unit 1) of the project, a 51 MW generator, was constructed and began commercial operation in October 2002.
+- 01-EP-08C: Gilroy Energy Center (Emergency Peaker; Operational (Natural Gas-Fired); 135 MW; Santa Clara County) https://www.energy.ca.gov/powerplant/simple-cycle/gilroy-energy-center
+    - Energy Commission case page: capacity 135 MW, Emergency Peaker, Operational (Natural Gas-Fired).
+- 01-EP-14C: Border Project (Emergency Peaker; Operational (Natural Gas-Fired); 49.5 MW; San Diego County) https://www.energy.ca.gov/powerplant/simple-cycle/border-project
+    - Energy Commission case page: capacity 49.5 MW, Emergency Peaker, Operational (Natural Gas-Fired).
+    - Border is a nominal 49.5 megawatt (MW) simple-cycle, natural gas-fired peaking facility utilizing one FT8 Pratt & Whitney Twinpac gas-fired turbine system consisting of two engines connected to a common generator.
+- 06-AFC-10C: Midway Peaking Project (Application for Certification; Operational (Natural Gas-Fired); 120 MW; Fresno County) https://www.energy.ca.gov/powerplant/simple-cycle/midway-peaking-project
+    - Energy Commission case page: capacity 120 MW, Application for Certification, Operational (Natural Gas-Fired).
+    - The Starwood Power Plant project is a 120 MW simple cycle generating station power plant located in unincorporated portion of Fresno County, approximately 15 miles south of the City of Mendota.
+- 07-AFC-05C: Ivanpah Solar Electric Generating System (Application for Certification; Operational (Solar Thermal); 386 MW; San Bernardino County) https://www.energy.ca.gov/powerplant/solar-thermal/ivanpah-solar-electric-generating-system
+    - Energy Commission case page: capacity 386 MW, Application for Certification, Operational (Solar Thermal).
+    - ISEGS is a 386 megawatt (MW) project consisting of three individually certified solar concentrating thermal power plants, based on distributed power tower and heliostat mirror technology, in which heliostat (mirror) fields focus solar energ
+- 09-AFC-05C: Mojave Solar Project (Application for Certification; Operational (Solar Thermal); 250 MW; San Bernardino County) https://www.energy.ca.gov/powerplant/solar-thermal/mojave-solar-project
+    - Energy Commission case page: capacity 250 MW, Application for Certification, Operational (Solar Thermal).
+    - On September 25, 2024, the project’s owner filed an addendum to the petition requesting to update the description of the project to a 275-megawatt (MW) plant to reflect an increase of 25 MW as a result of an amended Large Generator Intercon
+- 20-SPPE-02: Lafayette Backup Generating Facility (Small Power Plant Exemption; Exempted; 99.8 MW; place not shown) https://www.energy.ca.gov/powerplant/backup-generating-system/lafayette-backup-generating-facility
+    - Energy Commission case page: capacity 99.8 MW, Small Power Plant Exemption, Exempted.
+    - Backup generation capabilities in the event of a disruption of grid power would be provided by the Lafayette Backup Generation Facility (LBGF), which would have a generation capacity of up to 99.8 MW to support the need for the LDC to provi
+- 21-AFC-02C: Willow Rock Energy Storage Center (Application for Certification; Compliance - Pre-Construction; 500 MW net; North of Dawn Road between SR 14 and Sierra Highway, unincorporated Kern County, California) https://www.energy.ca.gov/powerplant/energy-storage-system/willow-rock-energy-storage-center
+    - Energy Commission case page: capacity 500 MW net, Application for Certification, Compliance - Pre-Construction.
+    - WRESC would be a nominal 520-megawatt (MW) gross (500 MW net) and 4,160 megawatt-hour (MWh) gross (4,000 MWh net) facility using Hydrostor, Inc.’s proprietary, advanced compressed air energy storage (A-CAES) technology.
+- 21-BSS-01: Nightshade Battery Storage System (Battery Storage System; Denied; 50 MW; 4887 Bruns Road; Byron, CA 94514; Alameda County) https://www.energy.ca.gov/powerplant/energy-storage-system/nightshade-battery-storage-system
+    - Energy Commission case page: capacity 50 MW, Battery Storage System, Denied.
+    - Total Generating Facility Gross Capacity: 337.6 MVA This value equals the total installed MW capacity at unity power factor Total Generating Facility Gross Output: 36.4MW Gross output achieving desired net MW at POI described below Generati
+- 22-SPPE-01: Bowers Backup Generating Facility (Small Power Plant Exemption; Exempted; capacity not shown; place not shown) https://www.energy.ca.gov/powerplant/backup-generating-system/bowers-backup-generating-facility
+    - Expand All Collapse All Events Key Dates Small Power Plant Exemption The CEC Small Power Plant Exemption (SPPE) process allows applicants proposing thermal power plants between 50 and 100 MW to obtain an exemption from the CEC’s jurisdictio
+    - Public Resources Code section 25541 creates an exemption to this exclusive jurisdiction whereby local permitting entities would obtain jurisdiction over the approval of the site and related facility if, among other criteria, the site and re
+- 22-SPPE-02: San José Data Center 04 (Small Power Plant Exemption; Under Review; 97.8 MW; San José, California) https://www.energy.ca.gov/powerplant/backup-generating-system/san-jose-data-center-04
+    - Energy Commission case page: capacity 97.8 MW, Small Power Plant Exemption, Under Review.
+    - The Tier 4 diesel backup generating facilities with selective catalytic reduction and diesel particulate filters would consist of thirty-two 3 MW primary emergency generators, two 0.5 MW administrative emergency generators, and two 0.8 MW s
+- 22-SPPE-03: Martin Backup Generating Facility (MBGF) (Small Power Plant Exemption; Exempted; 96 MW; Santa Clara, California) https://www.energy.ca.gov/powerplant/backup-generating-system/martin-backup-generating-facility-mbgf
+    - Energy Commission case page: capacity 96 MW, Small Power Plant Exemption, Exempted.
+    - Small Power Plant Exemption The CEC Small Power Plant Exemption (SPPE) process allows applicants proposing thermal power plants between 50 and 100 MW to obtain an exemption from the CEC’s jurisdiction and proceed with local permitting rathe
+- 23-AFC-01: Morton Bay Geothermal Project (MBGP) (Application for Certification; Under Review; 140 MW (Net); Imperial County) https://www.energy.ca.gov/powerplant/steam-turbine/morton-bay-geothermal-project-mbgp
+    - Energy Commission case page: capacity 140 MW (Net), Application for Certification, Under Review.
+    - MBGP would have a maximum continuous rating of approximately 157 megawatts (MW) gross, with an expected net output of roughly 140 MW.
+- 23-AFC-02: Elmore North Geothermal Project (ENGP) (Application for Certification; Under Review; 140 MW (Net); Imperial County) https://www.energy.ca.gov/powerplant/steam-turbine/elmore-north-geothermal-project-engp
+    - Energy Commission case page: capacity 140 MW (Net), Application for Certification, Under Review.
+    - The ENGP would have a maximum continuous rating of approximately 157 megawatts (MW) gross, with an expected net output of roughly 140 MW.
+- 23-AFC-03: Black Rock Geothermal Project (BRGP) (Application for Certification; Under Review; 77 MW (Net); Imperial County) https://www.energy.ca.gov/powerplant/steam-turbine/black-rock-geothermal-project-brgp
+    - Energy Commission case page: capacity 77 MW (Net), Application for Certification, Under Review.
+    - BRGP would have a maximum continuous rating of approximately 87 megawatts (MW) gross, with an expected net output of roughly 77 MW.
+- 23-OPT-02C: Darden Clean Energy Project (Opt-In; Compliance - Construction; 1,150 megawatts (MW) PV / 4,600 MW-hours storage; Fresno County) https://www.energy.ca.gov/powerplant/solar-photovoltaic-pv-battery-energy-storage/darden-clean-energy-project
+    - Energy Commission case page: capacity 1,150 megawatts (MW) PV / 4,600 MW-hours storage, Opt-In, Compliance - Construction.
+    - The project consists of a 1,150 megawatt (MW) solar photovoltaic (PV) facility, an up to 4,600 megawatt-hour battery energy storage system (BESS), a 34.5-500 kilovolt (kV) grid step-up substation, a 15-mile 500 kV generation intertie (gen-t
+- 23-SPPE-01: STACK SVY03A Data Center Campus (Small Power Plant Exemption; Exempted; Up to 76.6 megawatts; Hayward) https://www.energy.ca.gov/powerplant/backup-generating-system/stack-svy03a-data-center-campus
+    - Energy Commission case page: capacity Up to 76.6 megawatts, Small Power Plant Exemption, Exempted.
+    - A total of 28 emergency generators would be arranged in two generation yards, with 26 2.75 MW generators and a single 1 MW generator serving the larger data center building, and a single 1.6 MW generator serving the smaller data center buil
+- 24-OPT-02: Compass Energy Storage Project (Opt-In; Withdrawn; 250 megawatts, 1,000 megawatt-hours; San Juan Capistrano) https://www.energy.ca.gov/powerplant/battery-storage-system/compass-energy-storage-project
+    - Energy Commission case page: capacity 250 megawatts, 1,000 megawatt-hours, Opt-In, Withdrawn.
+    - The BESS would be capable of storing up to 250 MW of electricity for four hours (up-to 1,000 MW hours).
+- 24-OPT-03C: Soda Mountain Solar Project (Opt-In; Compliance - Pre-Construction; 300 megawatts (MW) PV / 300 MW, 1,200 MW-hours storage; San Bernardino County) https://www.energy.ca.gov/powerplant/solar-photovoltaic-pv-battery-energy-storage/soda-mountain-solar-project
+    - Energy Commission case page: capacity 300 megawatts (MW) PV / 300 MW, 1,200 MW-hours storage, Opt-In, Compliance - Pre-Construction.
+    - The Soda Mountain Solar Project (project) would generate up to 300 megawatts (MW) of renewable energy and include up to 300 MW of battery storage.
+- 24-OPT-04C: Potentia-Viridi Battery Energy Storage System (Opt-In; Compliance - Pre-Construction; 400 megawatts, 3,200 megawatt-hours; Alameda County) https://www.energy.ca.gov/powerplant/battery-storage-system/potentia-viridi-battery-energy-storage-system
+    - Energy Commission case page: capacity 400 megawatts, 3,200 megawatt-hours, Opt-In, Compliance - Pre-Construction.
+- 24-OPT-05: Corby Battery Energy Storage System Project (Opt-In; Under Review; 300 megawatts, 1,200 megawatt-hours; Solano County, California) https://www.energy.ca.gov/powerplant/battery-storage-system/corby-battery-energy-storage-system-project
+    - Energy Commission case page: capacity 300 megawatts, 1,200 megawatt-hours, Opt-In, Under Review.
+    - Monthly data from 2019 to 2026. 383900N1219348W003 MW-15 SGMA Yes Monitoring well.
+- 24-SPPE-01: AVAIO Pittsburg Backup Generating Facility (PBGF) (Small Power Plant Exemption; Exempted; 92 MW; Pittsburg, California) https://www.energy.ca.gov/powerplant/backup-generating-system/avaio-pittsburg-backup-generating-facility-pbgf
+    - Energy Commission case page: capacity 92 MW, Small Power Plant Exemption, Exempted.
+    - The PBGF would consist of a total of thirty-seven (37) 3-megawatt (MW) diesel fired generators that would be used exclusively to provide up to 92 MW of backup emergency generation to support the AVAIO Pittsburg Data Hub (PDH).
+- 25-OPT-01: Viracocha-Hill Battery Energy Storage System Project (Opt-In; Under Review; 90.7-megawatts, 362.8 megawatt-hours; Alameda County, California) https://www.energy.ca.gov/powerplant/battery-storage-system/viracocha-hill-battery-energy-storage-system-project
+    - Energy Commission case page: capacity 90.7-megawatts, 362.8 megawatt-hours, Opt-In, Under Review.
+    - The project would be located on a 443-acre parcel (APN 99B-7300-1-5) and would consist of a 17-acre area that would include an approximately 14-acre BESS yard, which will include a 362.8 megawatt-hour (MWh) BESS facility, laydown area, subs
+- 25-OPT-02: Prairie Song Reliability Project (Opt-In; Under Review; 1,150 MW (9,200 MWh); Los Angeles County) https://www.energy.ca.gov/powerplant/battery-storage-system/prairie-song-reliability-project
+    - Energy Commission case page: capacity 1,150 MW (9,200 MWh), Opt-In, Under Review.
+    - On May 31, 2023, a thermal runaway event occurred at a small (5 MW) BESS facility in East Hampton, New York.
+- 25-SPPE-01: Vernon Backup Generating Facility (VBGF) (Small Power Plant Exemption; Under Review; 99 MW; Vernon, California) https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf
+    - Energy Commission case page: capacity 99 MW, Small Power Plant Exemption, Under Review.
+    - Thirty-eight (38) of the generators would each have a capacity of 3 MW and would provide backup of the electricity needs of the GEP’s critical operations.
+- 25-SPPE-02: NorthTown Backup Generating Facility (Small Power Plant Exemption; Under Review; 97.3 MW; San José, California) https://www.energy.ca.gov/powerplant/backup-generating-system/northtown-backup-generating-facility
+    - Energy Commission case page: capacity 97.3 MW, Small Power Plant Exemption, Under Review.
+    - Of the 42 total generators, two of the generators would each have a generating capacity of up to 1.75 MW and the remaining 40 generators would each have a gen
+- 26-OPT-02: Seahawk Battery Energy Storage System (BESS) (Opt-In; Under Review; 200 megawatts, 800 megawatt-hours; Santa Cruz County) https://www.energy.ca.gov/powerplant/battery-storage-system/seahawk-battery-energy-storage-system-bess
+    - Energy Commission case page: capacity 200 megawatts, 800 megawatt-hours, Opt-In, Under Review.
+    - The project is a proposed 200-megawatt (MW), 800 MW-hour, BESS facility in unincorporated Santa Cruz County approximately one mile north of the City of Watsonville and east of the intersection of Minto Road and Green Valley Road.
+- 26-SPPE-01: RB Inyokern Data Center (Small Power Plant Exemption; Under Review; 99 MW; Inyokern, Kern County, California) https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center
+    - Energy Commission case page: capacity 99 MW, Small Power Plant Exemption, Under Review.
+    - Each generator would have a generating capacity of 3 MW.
+- 26-SPPE-02: Silver Creek Backup Generating Facility (SCBGF) (Small Power Plant Exemption; Under Review; capacity not shown; San Jose, California) https://www.energy.ca.gov/powerplant/backup-generating-system/silver-creek-backup-generating-facility-scbgf
+    - Of the 44 generators, 42 generators would each have a generating capacity of 3 MW, and would be dedicated to replacing the electricity needs of the SCDC in case of a loss of power from Pacific Gas and Electric Company (PG&E).
+    - The remaining two generators would have a generating capacity of up to 1.5 MW each, and would be used to support general office loads along with building and life safety services during emergencies.
+- 26-SPPE-03: Charcot Avenue Backup Generating Facility (Small Power Plant Exemption; Under Review; 99 MW; San Jose, California) https://www.energy.ca.gov/powerplant/backup-generating-system/charcot-avenue-backup-generating-facility
+    - Energy Commission case page: capacity 99 MW, Small Power Plant Exemption, Under Review.
+    - Of the 44 generators, 42 generators would each have a generating capacity of 3 MW and would be dedicated to replacing the electricity needs of the CADC in case of a loss of power from Pacific Gas and Electric Company (PG&E).
+- 79-AFC-01C: Lake View Geothermal Project - Unit 17 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County) https://www.energy.ca.gov/powerplant/steam-turbine/lake-view-geothermal-project-unit-17
+    - Energy Commission case page: capacity 110 MW, Application for Certification, Operational (Geothermal).
+    - Unit 17 is a dry-steam geothermal plant that was designed to provide up to 110 MW; however, due to reduced steam pressures, the plant currently supplies about 52 megawatts of base-load electricity to northern California's power grid.
+- 79-AFC-02C: NCPA Geothermal Plant No. 1 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County) https://www.energy.ca.gov/powerplant/steam-turbine/ncpa-geothermal-plant-no-1
+    - Energy Commission case page: capacity 110 MW, Application for Certification, Operational (Geothermal).
+    - NCPA-1 includes two 55 MW steam turbine-generator units, each capable of operating separately, if necessary, during scheduled or unscheduled shutdowns.
+- 79-AFC-03C: Socrates Geothermal Project - Unit 18 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County) https://www.energy.ca.gov/powerplant/steam-turbine/socrates-geothermal-project-unit-18
+    - Energy Commission case page: capacity 110 MW, Application for Certification, Operational (Geothermal).
+    - Unit 18 is a dry-steam geothermal plant and was designed to provide up to 110 MW; however, due to reduced steam pressures, the plant currently supplies approximately 50 megawatts of base-load electricity to northern California's power grid.
+- 79-AFC-04C: Bottle Rock Geothermal Power Plant (Application for Certification; Non-Operational; 55 MW; Lake Co.) https://www.energy.ca.gov/powerplant/steam-turbine/bottle-rock-geothermal-power-plant
+    - Energy Commission case page: capacity 55 MW, Application for Certification, Non-Operational.
+    - The steam field for Bottle Rock could only produce about 15 MW instead of the licensed 55 MW capacity.
+- 79-AFC-05C: Quicksilver Geothermal Project - Unit 16 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County) https://www.energy.ca.gov/powerplant/steam-turbine/quicksilver-geothermal-project-unit-16
+    - Energy Commission case page: capacity 110 MW, Application for Certification, Operational (Geothermal).
+- 80-AFC-01C: Sonoma Geothermal Project - Unit 3 (Application for Certification; Operational (Geothermal); 72 MW; Sonoma County) https://www.energy.ca.gov/powerplant/steam-turbine/sonoma-geothermal-project-unit-3
+    - Energy Commission case page: capacity 72 MW, Application for Certification, Operational (Geothermal).
+    - Unit 03 is a dry steam geothermal power plant and was designed to provide 78 MW of electricity; however, due to reduced steam pressures, Unit 03 currently provides 35 MW of baseload power to northern California’s power grid.
+- 81-AFC-01C: Calistoga Geothermal Project - Unit 19 (Application for Certification; Operational (Geothermal); 97 MW; Lake County) https://www.energy.ca.gov/powerplant/steam-turbine/calistoga-geothermal-project-unit-19
+    - Energy Commission case page: capacity 97 MW, Application for Certification, Operational (Geothermal).
+    - Unit 19 was designed to provide 80 megawatts of base-load electricity to northern California's power grid; however, due to reduced steam pressures, Unit 19 currently (as of January 2021) provides 69 MW of baseload power.
+- 81-AFC-03C: NCPA Geothermal Plant No. 2 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County) https://www.energy.ca.gov/powerplant/steam-turbine/ncpa-geothermal-plant-no-2
+    - Energy Commission case page: capacity 110 MW, Application for Certification, Operational (Geothermal).
+    - NCPA-2 is currently a 55-megawatt (MW) generating geothermal facility consisting of one 55 MW turbine generators; multiple cell, double flow, mechanically induced draft cooling towers; a transmission switchyard, adjacent to the turbine gene
+- 82-AFC-01C: Grant Geothermal Project - Unit 20 (Application for Certification; Operational (Geothermal); 41 MW; Sonoma County) https://www.energy.ca.gov/powerplant/steam-turbine/grant-geothermal-project-unit-20
+    - Energy Commission case page: capacity 41 MW, Application for Certification, Operational (Geothermal).
+- 84-AFC-04C: Gilroy Cogeneration Project (Application for Certification; Operational (Natural Gas-Fired); 115 MW; Santa Clara County) https://www.energy.ca.gov/powerplant/cogeneration/gilroy-cogeneration-project
+    - Energy Commission case page: capacity 115 MW, Application for Certification, Operational (Natural Gas-Fired).
+- 92-AFC-02PC: SMUD Cogeneration Gas Pipeline Project (Application for Certification; Pipeline; 64 MW; Sacramento County) https://www.energy.ca.gov/powerplant/pipeline/smud-cogeneration-gas-pipeline-project
+    - Energy Commission case page: capacity 64 MW, Application for Certification, Pipeline.
+- 93-AFC-02C: Procter and Gamble Power Plant (Application for Certification; Operational (Natural Gas-Fired); 171 MW; Sacramento County) https://www.energy.ca.gov/powerplant/combined-cycle/procter-and-gamble-power-plant
+    - Energy Commission case page: capacity 171 MW, Application for Certification, Operational (Natural Gas-Fired).
+- 93-AFC-03C: Campbell Power Plant (Application for Certification; Operational (Natural Gas-Fired); 158 MW; Sacramento County) https://www.energy.ca.gov/powerplant/combined-cycle/campbell-power-plant
+    - Energy Commission case page: capacity 158 MW, Application for Certification, Operational (Natural Gas-Fired).
+- 99-AFC-05C: Otay Mesa Energy Center (Application for Certification; Operational (Natural Gas-Fired); 510 MW; San Diego County) https://www.energy.ca.gov/powerplant/combined-cycle/otay-mesa-energy-center
+    - Energy Commission case page: capacity 510 MW, Application for Certification, Operational (Natural Gas-Fired).
+    - Each power island consists of an F-class combustion turbine generator nominally rated at 170 MW, a heat recovery steam generator (HRSG), a 160-foot tall HRSG exhaust stack, and a nominally rated 90 MW steam turbine generator for each power 
+- 22-OPT-01: Fountain Wind Project (found by the docket number scan; the Power Plant Listing does not carry it) https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=22-OPT-01
+- 23-OPT-02: Darden Clean Energy Project (found by the docket number scan; the Power Plant Listing does not carry it) https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=23-OPT-02
+- 24-OPT-03: Soda Mountain Solar (found by the docket number scan; the Power Plant Listing does not carry it) https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=24-OPT-03
+- 24-OPT-04: Potentia-Viridi Battery Energy Storage System (found by the docket number scan; the Power Plant Listing does not carry it) https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=24-OPT-04
+
+## Other cases (finished or old, no GEM plant match): 0
+

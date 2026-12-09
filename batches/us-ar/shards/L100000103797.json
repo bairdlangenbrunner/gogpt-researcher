@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "plant_id": "L100000103797",
+  "plant_name": "White Bluff Generating Plant",
+  "state": "Arkansas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T18:13:20-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001103177",
+   "unit_name": "Unit 1 Timepoint 2",
+   "findings": {},
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Owner(s) data source",
+    "Location data source",
+    "Backup Power",
+    "Conversion/replacement? data source",
+    "Start year"
+   ],
+   "notes": "This unit is the planned gas conversion of White Bluff unit 1. The EIA table still lists the coal unit operating, which is the existing coal unit and not the conversion. A newer Public Service Commission docket 26-055-U for the conversion was found in the harvest but I could not open the filing text within this run."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001103177",
+   "concern_type": "Status",
+   "question": "Should the White Bluff unit 1 timepoint 2 status stay announced?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 6009 generator 1 as a 900 MW coal unit operating since August 1980. That is the coal unit, not the gas conversion. An Entergy filing says coal use ends by December 31, 2028.",
+   "recommendation": "Leave status as announced. Review docket 26-055-U for a decision and a date.",
+   "note": "Entergy Arkansas wastewater notice at https://www.entergyarkansas.com/wp-content/uploads/White-Bluff-NOPP_20251211.pdf says coal combustion stops no later than December 31, 2028. The page did not say gas, so I did not cite it for a value.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001103177",
+   "concern_type": "identity",
+   "question": "Should the name be 'Unit 1, timepoint 2'?",
+   "finding": "The name does not follow the form of a comma, a space, then timepoint N.",
+   "recommendation": "Rename the unit to 'Unit 1, timepoint 2'.",
+   "note": "This follows the repository naming rule given in the task.",
+   "refs": [],
+   "proposed_value": {
+    "Unit name": "Unit 1, timepoint 2"
+   }
+  },
+  {
+   "gem_unit_id": "G100001103177",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "What should the missing Technology value be on White Bluff unit 1 timepoint 2?",
+   "finding": "I did not find a document naming the technology. A coal to gas boiler conversion would normally be steam turbine.",
+   "recommendation": "Set Turbine/Engine Technology to steam turbine once docket 26-055-U confirms boilers burn gas.",
+   "note": "I looked at the EIA table and Entergy web pages. Docket 26-055-U was not read.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file"
+  },
+  {
+   "url": "https://www.entergyarkansas.com/wp-content/uploads/White-Bluff-NOPP_20251211.pdf",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Loads but does not state gas."
+  },
+  {
+   "url": "https://www.entergy.com/powering-the-next-generation-entergy-arkansas-modernizes-its-generation-fleet-with-new-gas-facility",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "HTTP 404, no snapshot found."
+  }
+ ]
+}

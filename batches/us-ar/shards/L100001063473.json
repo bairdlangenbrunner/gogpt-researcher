@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "plant_id": "L100001063473",
+  "plant_name": "Entergy Arkansas 2024 IRP power station 7",
+  "state": "Arkansas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T18:15:44-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001072941",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "1230",
+     "refs": [
+      "https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a placeholder in Entergy Arkansas's 2024 resource plan, not a named site.\n\nWhere to find it:\n- Open the plan at https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf and go to page 92 of the file, which is printed page 91 in chapter 6, titled 2024 IRP Preferred Resource Plan.\n- The text on that page says Portfolio 2A CC is the Preferred Portfolio.\n- The chart on that page shows an orange 2x1 CCCT bar labeled 1,230 in 2043 (CCCT means combined cycle combustion turbine).\n\nWhat it means:\n- The plan value matches the 1230 MW and 2043 start year already in the database. Warda Ajaz's value and the plan agree, so nothing changes.\n- The plan gives no site, so no owner other than Entergy Arkansas can be shown from it.",
+     "irp": true
+    },
+    "Start year": {
+     "value": "2043",
+     "refs": [
+      "https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a placeholder in Entergy Arkansas's 2024 resource plan, not a named site.\n\nWhere to find it:\n- Open the plan at https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf and go to page 92 of the file, which is printed page 91 in chapter 6, titled 2024 IRP Preferred Resource Plan.\n- The text on that page says Portfolio 2A CC is the Preferred Portfolio.\n- The chart on that page shows an orange 2x1 CCCT bar labeled 1,230 in 2043 (CCCT means combined cycle combustion turbine).\n\nWhat it means:\n- The plan value matches the 1230 MW and 2043 start year already in the database. Warda Ajaz's value and the plan agree, so nothing changes.\n- The plan gives no site, so no owner other than Entergy Arkansas can be shown from it.\n\nTimeline:\n- A projected start year is a scheduled event. The human adds a new scheduled event with Event Year 2043 and Source Year 2024, never changes an existing one.",
+     "irp": true
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a placeholder in Entergy Arkansas's 2024 resource plan, not a named site.\n\nWhere to find it:\n- Open the plan at https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf and go to page 92 of the file, which is printed page 91 in chapter 6, titled 2024 IRP Preferred Resource Plan.\n- The text on that page says Portfolio 2A CC is the Preferred Portfolio.\n- The chart on that page shows an orange 2x1 CCCT bar labeled 1,230 in 2043 (CCCT means combined cycle combustion turbine).\n\nWhat it means:\n- The plan value matches the 1230 MW and 2043 start year already in the database. Warda Ajaz's value and the plan agree, so nothing changes.\n- The plan gives no site, so no owner other than Entergy Arkansas can be shown from it.",
+     "irp": true
+    }
+   },
+   "not_found": [
+    "City",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Operator(s)"
+   ],
+   "notes": "The plan still lists this resource as announced with the same capacity, year and technology. I found no site, turbine maker, or document that states Backup Power, so those stay blank."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001072941",
+   "concern_type": "location",
+   "question": "Does the point 35.02207, -90.81567 mark a real site for this plan placeholder?",
+   "finding": "Entergy Arkansas's 2024 resource plan at https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf lists this unit as a generic addition with no site. The coordinates in the database are a placeholder near Forrest City, St. Francis County.",
+   "recommendation": "Leave the point approximate and leave City blank until Entergy names a site for this resource. Do not mark it exact.",
+   "note": "I searched the plan text for a street address or site name for this resource and found none. A reverse lookup of the pin puts it near Forrest City, St. Francis County, but a pin that no document supports is not a source for City.\n\nWhat I tried:\n- Read the preferred plan page and the resource cost table in the plan.\n- Looked for a parcel, address or county in the Entergy 2026 update note on the sheet. It names no site.",
+   "refs": [
+    "https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.entergyarkansas.com/wp-content/uploads/2024/11/EAL-IRP-2024.pdf",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Read the preferred plan page 92 of the file."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "plant_id": "L100000409228",
+  "plant_name": "Watertown Power Plant",
+  "state": "South Dakota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T21:40:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414072",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Plant 7247 Watertown Power Plant, generator 1, status (OP) Operating, nameplate 67.5 MW, operating year 1978."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is an unchanged status that a new source confirms.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. Plant ID 7247, Watertown Power Plant, generator 1, reads '(OP) Operating', 67.5 MW, operating year 1978, with no planned retirement year.\n- The state air quality inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection says 'Western Minnesota Municipal Power Agency operates a 60-megawatt simple-cycle combustion turbine'. It also notes the turbine 'was not operating at the time of' the visit, which is normal for a peaker.\n- I found no mothballing, retirement notice or sale."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection"
+     ],
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Inspection report: the turbine supplements electric power in the area during peak usage."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The value stays no.\n\nBackup Power:\n- Open the state air quality inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection. It says the turbine operates 'to supplement electric power in the area during peak usage'.\n- No document describes the unit as backup power for a data center or other site.\n- The report implies the value rather than stating it outright, so this is medium."
+    },
+    "Planned retire": {
+     "value": "2036",
+     "refs": [
+      "https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2"
+     ],
+     "verifications": [
+      {
+       "url": "https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Missouri River Energy Services 2027 to 2041 resource plan, public version, Minnesota docket ET10/RP-26-241, filed July 1, 2026. Page 81 says the Watertown Power Plant is expected to retire in 2036."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The operator's resource plan sets a retirement year for this plant.\n\nPlanned retirement\n- Open the Missouri River Energy Services 2027 to 2041 resource plan filed July 1, 2026 in Minnesota docket ET10/RP-26-241 at https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2 and go to page 81. It says the Watertown Power Plant is expected to retire in 2036.\n- Page 26 lists the plant at 55 MW and page 127 gives 55 MW in winter and 45 MW in summer. Those are seasonal ratings, so the 67.5 MW nameplate stays.\n- The federal table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows no planned retirement year, so this rests on the operator's plan alone.\n\nThis is a projected date, so add a new scheduled retirement event with Event Year 2036 and Source Year 2026."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still operating in EIA data for October 2026 with no retirement date. Backup Power of no fits the permit description of a peaking unit.\n\nThe statewide leads on this plant's task sheet were answered by the statewide search for South Dakota, not on this plant. Ben French in Rapid City and the 1,144 megawatt gas request J3941 at the Astoria substation are proposed as new plants. The 142.2 megawatt request J3400 at the same substation is the Toronto plant's place in the grid operator's line. Hub City Energy Park is already Aberdeen unit 3, Lange II is already the Lange construction unit, and the Leola data center has no generators. The Western Area Power queue page, the Missouri River Energy Services resource plan of July 2026 and the small engine sites in the state air permit list were all read, and none adds a plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414072",
+   "concern_type": "Fuel",
+   "question": "Should Watertown unit 1 list natural gas as well as fuel oil?",
+   "finding": "GEM lists fuel oil only. The state permit documents say the turbine is fired with natural gas and distillate oil.",
+   "recommendation": "Change the fuel to 'fossil gas: natural gas, fossil liquids: fuel oil'. EIA lists only DFO, so keep fuel oil in the value.",
+   "note": "Open the statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Statement_of_Basis. It says the 770 million Btu per hour distillate rating and the 809 million Btu per hour 'when fired with natural gas'. The inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection says the turbine 'is fired with natural gas and distillate oil'. EIA-860M for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), plant 7247, generator 1, lists energy source DFO only. I did not change the value because the brief limits this check to status and Backup Power.",
+   "refs": [
+    "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Statement_of_Basis",
+    "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection"
+   ],
+   "proposed_value": {
+    "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil"
+   }
+  },
+  {
+   "gem_unit_id": "G100000414072",
+   "concern_type": "attribution",
+   "question": "Who owns Watertown Power Plant: MRES, Western Minnesota Municipal Power Agency or Missouri Basin?",
+   "finding": "GEM names Missouri River Energy Services. The state air permit names Western Minnesota Municipal Power Agency as the operator and facility name. EIA lists the entity as Missouri Basin Muni Power Agny.",
+   "recommendation": "Leave the owner as Missouri River Energy Services, the working name of the Missouri Basin Municipal Power Agency that the federal table names. Change it only if an annual report or deed names Western Minnesota Municipal Power Agency as the title holder.",
+   "note": "Open the registry listing in scopes/us-sd/work/permits/L100000409228.md, which gives the facility as 'Western Minnesota Municipal Power Agency - Watertown'. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, plant 7247, entity name 'Missouri Basin Muni Power Agny'. No sale was found. I did not search ownership further.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Statement_of_Basis"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 7247."
+  },
+  {
+   "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection",
+   "used_for": [
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Air quality inspection report."
+  },
+  {
+   "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Statement_of_Basis",
+   "used_for": [
+    "Fuel question"
+   ],
+   "outcome": "verified",
+   "note": "Statement of basis, natural gas heat input."
+  }
+ ]
+}

@@ -148,6 +148,40 @@ The Kansas Register (old kssos.org links now go to rules.ks.gov, an Esper app wh
 
 What this covers: permits and applications that went on public notice. A permit issued without a notice, such as a minor construction approval, is not visible without a KEIMS login. Ask KDHE for it with a Kansas Open Records Act (KORA) request, or look it up in KEIMS signed in. Older KDHE pages (kdheks.gov/bar, 2005 to 2020) exist only in the archive and were not harvested.
 
+## Arkansas (probed 2026-12-08)
+
+- The Division of Environmental Quality Permit Data System, applications database and draft permit list take a plain form POST at `adeq.state.ar.us`, up to 100 rows per page. The server drops connections after rapid posts; wait 1.5 seconds between posts.
+- SEEK, the state's newer permit portal, serves public notices anonymously as JSON at `/ext/ncore/ss/publicnoticeslist` (gzip, browser User-Agent). Its other lists return 401 without an account.
+- The Public Service Commission docket search takes a POST to `ActionSearch.asp`; filed documents open at `/olsv2/viewdoc/pdfview.asp?document=`.
+- Jonesboro's Legistar API works. Little Rock's Legistar returns 403 on every route tried, and the Pulaski County, North Little Rock, Pine Bluff, Conway, Fayetteville and Springdale sites refused the plain fetch.
+
+## California (probed 2026-12-08)
+
+- Bay Area Air District tables load only their first rows in the page, even with `--render`. The full table comes from the site's own data call: `/en/api/admin/table/data/<page id>/<base64 data source id>/<hash>`.
+- South Coast AQMD FIND needs a valid `OrderBy` value. Without one it returns a page that says "scheduled maintenance", which is misleading.
+- San Joaquin Valley's public permits list is a DataTables table filled by POST requests; script the POST.
+- Sacramento Metropolitan AQMD notices need `fetch.py --render`.
+- The Legistar API allows four search terms per filter. A 403 for a client name usually means the city uses another platform, not a block.
+- CEQAnet's text box is a Google search. Filter by `DevelopmentType` and dates instead.
+- `kernair.org` (Eastern Kern) failed on three routes; read it by hand or call.
+
+## West Virginia (probed 2026-12-08)
+
+- Department of Environmental Protection air permit documents sit in open folders at `apps.dep.wv.gov/Documents/DAQ/NSRPermits/<id>/Draft` and `/Final`, alongside a published sheet of permits that downloads as CSV.
+- The DEP ESS public query needs a GET to `publicLogin.cfm` for the session cookie, then a POST to `ApQuery.cfm`.
+- The DEP public notice archive answers JSON at `listserv/api.cfc?method=searchArchive` (query, listID=1, startDate, endDate, offset, count).
+- The Application Enhancer needs a sign-in (DEP posts a shared guest login; no script uses it). The old DEP project folders answer 401 to a listing.
+- The Public Service Commission case search is a GET to `viewCaseForWebList.cfm`; filed documents open at `ViewDocument.cfm`. `ViewText.cfm` fails and the site root answers 403.
+
+## South Dakota (probed 2026-12-08)
+
+- The Department of Agriculture and Natural Resources facility registry is the ArcGIS layer `Facilities_NR34/MapServer/0` at sdgis.sd.gov. It needs no key.
+- The department's public notice feed is a Caspio embed. Its reply is a script that holds an escaped HTML table.
+- Public Utilities Commission docket pages are static.
+- EPA ECHO `get_facilities` answers "Working" while `get_qid` still returns rows, so page through `get_qid`.
+- Brookings and the other South Dakota Legistar sites answer 403 to the Legistar API.
+- The Lange permit documents are listed in the registry but not served; ask the department for them.
+
 ## Archive tips
 
 - The archive's index (CDX) lists every saved copy: `http://web.archive.org/cdx/search/cdx?url=<address>&filter=statuscode:200&collapse=digest&fl=timestamp,original`. Add `&matchType=prefix` to list every saved page under a folder, which finds moved or renamed documents on a dead site.

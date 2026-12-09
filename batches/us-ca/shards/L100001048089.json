@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "plant_id": "L100001048089",
+  "plant_name": "Goose Haven Energy Center power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:37:50-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055036",
+   "unit_name": "CT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M generator table for October 2026 lists this unit as operating, with no planned retirement.\n\nStatus:\n- Open the Excel file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, header on row 3.\n- The matching rows read: Plant 55627, generator CT1, status OP, nameplate 48.0 MW, technology Natural Gas Fired Combustion Turbine, operating year 2003, no planned retirement year.\n- I read this file myself. The page checker can only prove the file loads, so the value is read by hand.\n- I found no retirement, mothballing or owner change notice for this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The unit is still listed as operating. I could not find a document that states whether the unit is backup power. The EIA table does not carry that field and no owner page or permit I opened says so. The Major area box is blank and I found no document that names a region for it that is not the county."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Suisun City",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=38.22675,-121.84330"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=38.22675,-121.84330",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "City:\n- The harvested federal air facility record lists this plant at Suisun City, Solano County. That record is at https://echo.epa.gov/detailed-facility-report?fid=110013682470 but its page is drawn by scripts and the city could not be read from the page text.\n- The point in the export is at 38.22675, -121.84330, which is east of Suisun City. Suisun City is the nearest city.\n- Pin link: https://www.google.com/maps/search/?api=1&query=38.22675,-121.84330\n- Imagery was not opened."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read by hand: Plant 55627, generator CT1, status OP, nameplate 48.0 MW, technology Natural Gas Fired Combustion Turbine, operating year 2003, no planned retirement year"
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110013682470",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Loaded in a real Chrome on 2026-12-08. The EPA facility report names Goose Haven Energy Center at 3853 Goose Haven Road, Suisun City, Solano County."
+  }
+ ]
+}

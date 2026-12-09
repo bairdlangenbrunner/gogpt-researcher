@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100000407418",
+  "plant_name": "Martinez Refining power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409555",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.hydrocarbonengineering.com/refining/07012026/pbf-energy-provides-update-on-martinez-refinery-operations"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.hydrocarbonengineering.com/refining/07012026/pbf-energy-provides-update-on-martinez-refinery-operations",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\nThe EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, Plant 54912, lists generators GTG1 (40.0 MW), GTG2 (40.0 MW) and STG1 (20.0 MW), all status OP, unit code CC1, with no planned retirement. The refinery was down after a February 2025 fire. A July 2026 article from Hydrocarbon Engineering at https://www.hydrocarbonengineering.com/refining/07012026/pbf-energy-provides-update-on-martinez-refinery-operations says utility systems are in commissioning in a phased restart. The unit stays operating because EIA still lists it and no retirement was announced.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1995,
+       "period": "",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives operating dates between 1995 and 1996 for the three generators."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\nThe EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, Plant 54912, shows Sector 'Industrial CHP', a refinery cogeneration plant. The table has no backup power column, so this only implies no."
+    }
+   },
+   "not_found": [
+    "Backup Power: no document states it directly"
+   ],
+   "notes": "Still listed as operating. The refinery had a long outage in 2025 and 2026 but no retirement was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Read Operating sheet Plant 54912."
+  },
+  {
+   "url": "https://www.hydrocarbonengineering.com/refining/07012026/pbf-energy-provides-update-on-martinez-refinery-operations",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "July 2026 restart update."
+  },
+  {
+   "url": "https://www.baaqmd.gov/News-and-Events/Page-Resources/2026-News/021926-MRC-Settlement",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Live page returned 502; enforcement news only, not cited."
+  }
+ ]
+}

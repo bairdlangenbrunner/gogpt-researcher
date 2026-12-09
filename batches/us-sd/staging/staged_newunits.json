@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "South Dakota",
+      "postal": "sd",
+      "kind": "state",
+      "slug": "south-dakota",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-08T22:00:43-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 3
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "5A",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Capacity (MW)": "16.5",
+        "Status": "construction",
+        "Turbine/Engine Technology": "gas turbine",
+        "Equipment Manufacturer/Model": "Solar Turbines: Titan 130",
+        "Start year": "2026",
+        "Owner(s)": "NorthWestern Energy Group Inc [100%]"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ],
+        "Capacity Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ],
+        "Fuel Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Turbine/Engine Equipment Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2024,
+          "period": "August",
+          "sources": [
+            "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+          ],
+          "note": "The state air quality program received the construction permit application for the two new turbines on August 14, 2024."
+        },
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "",
+          "period_note": "No construction start date was found. The October 2026 EIA table says the units are more than 50 percent complete and the 2026 ten-year plan says the work is under way. 2026 is the earliest report of work under way that I found.",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+            "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+          ],
+          "note": "The EIA-860M table for October 2026 lists generators 3 and 4 as under construction, more than 50 percent complete."
+        }
+      ],
+      "researcher_notes": "Unit 5A is one of a pair of new gas turbines at the Aberdeen Generating Station that GEM does not list. They replace the old unit 1.\n\nWhere to find it:\n- The DANR statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis, Table 1-2, lists units 5A and 5B as 'Solar Turbines, Model Titan 130 PG, simple cycle combustion turbine fired on natural gas' at 16.530 megawatts each. The background section says the application was received on August 14, 2024. The same document says the old unit 1 must be made inoperable.\n- The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, in the section on changes in status of facilities on page 8, says 'The existing AGS unit #1 will be replaced with two natural gas turbines for a total of 33MW'. It says the work is expected to be complete by the end of 2026.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 3338 Aberdeen CT, generators 3 and 4: 16.0 MW each, natural gas fired combustion turbines, status 'Under construction, more than 50 percent complete', planned operation December 2026.\n\nWhy the numbers differ:\n- EIA shows 16.0 MW each. The air permit shows 16.53 MW each. I used the permit figure, 16.53 MW, rounded to 16.5 MW for each unit.\n\nName:\n- EIA calls these generators 3 and 4, which clashes with GEM's unit 3 for the Hub City Energy Park. I used the permit names 5A and 5B.\n\nReplacement\n- These two turbines replace the old unit 1, which is added in the same batch. Once both are typed in, set Conversion/replacement on this unit to replacement and point it at the new unit 1.",
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "country": "United States",
+      "record_id": "L100000402140:new:5a",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "5B",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Capacity (MW)": "16.5",
+        "Status": "construction",
+        "Turbine/Engine Technology": "gas turbine",
+        "Equipment Manufacturer/Model": "Solar Turbines: Titan 130",
+        "Start year": "2026",
+        "Owner(s)": "NorthWestern Energy Group Inc [100%]"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ],
+        "Capacity Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ],
+        "Fuel Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Turbine/Engine Equipment Data Source": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "tier": "medium",
+      "independent": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": 2024,
+          "period": "August",
+          "sources": [
+            "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+          ],
+          "note": "The state air quality program received the construction permit application for the two new turbines on August 14, 2024."
+        },
+        {
+          "status": "construction",
+          "year": 2026,
+          "period": "",
+          "period_note": "No construction start date was found. The October 2026 EIA table says the units are more than 50 percent complete and the 2026 ten-year plan says the work is under way. 2026 is the earliest report of work under way that I found.",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+            "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+          ],
+          "note": "The EIA-860M table for October 2026 lists generators 3 and 4 as under construction, more than 50 percent complete."
+        }
+      ],
+      "researcher_notes": "Unit 5B is one of a pair of new gas turbines at the Aberdeen Generating Station that GEM does not list. They replace the old unit 1.\n\nWhere to find it:\n- The DANR statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis, Table 1-2, lists units 5A and 5B as 'Solar Turbines, Model Titan 130 PG, simple cycle combustion turbine fired on natural gas' at 16.530 megawatts each. The background section says the application was received on August 14, 2024. The same document says the old unit 1 must be made inoperable.\n- The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, in the section on changes in status of facilities on page 8, says 'The existing AGS unit #1 will be replaced with two natural gas turbines for a total of 33MW'. It says the work is expected to be complete by the end of 2026.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 3338 Aberdeen CT, generators 3 and 4: 16.0 MW each, natural gas fired combustion turbines, status 'Under construction, more than 50 percent complete', planned operation December 2026.\n\nWhy the numbers differ:\n- EIA shows 16.0 MW each. The air permit shows 16.53 MW each. I used the permit figure, 16.53 MW, rounded to 16.5 MW for each unit.\n\nName:\n- EIA calls these generators 3 and 4, which clashes with GEM's unit 3 for the Hub City Energy Park. I used the permit names 5A and 5B.\n\nReplacement\n- These two turbines replace the old unit 1, which is added in the same batch. Once both are typed in, set Conversion/replacement on this unit to replacement and point it at the new unit 1.",
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "country": "United States",
+      "record_id": "L100000402140:new:5b",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "unit_name": "1",
+      "fields": {
+        "Fuel": "fossil liquids: fuel oil",
+        "Capacity (MW)": "28.8",
+        "Status": "operating",
+        "Turbine/Engine Technology": "gas turbine",
+        "Start year": "1978",
+        "Owner(s)": "NorthWestern Energy Group Inc [100%]"
+      },
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Capacity Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Fuel Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "tier": "high",
+      "independent": true,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": 1978,
+          "period": "May",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ],
+          "note": "The EIA-860M table gives operating month 5 and year 1978 for generator GT1."
+        }
+      ],
+      "researcher_notes": "This is the old oil-fired turbine at the Aberdeen Generating Station, which GEM does not list. It is still listed as operating and is to be replaced by the two new turbines.\n\nWhere to find it:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3338 Aberdeen CT, generator GT1: 28.8 MW, status Operating, technology Petroleum Liquids, energy source DFO which means distillate fuel oil, operating month 5 and year 1978.\n- The DANR statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis, Table 1-1 on page 3, lists unit 1 as a 'General Electric combustion turbine ... fired on distillate oil' at 28,800 kilowatts. It says it was built in 1976. EIA gives 1978 for the start of operation, which I used.\n- The 2026 ten-year plan says unit 1 will be replaced by the end of 2026. The statement of basis says it must be made inoperable within 180 days after the new turbines run. I did not set a retirement year because no source gives one.",
+      "verifications": [
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "country": "United States",
+      "record_id": "L100000402140:new:1"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "plant_id": "L100000402054",
+  "plant_name": "Valley (CA) power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:50:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403100",
+   "unit_name": "5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 408, generator 5, as (OP) Operating, 60.5 MW, operating August 2001, with no planned retirement."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "Still operating per the October 2026 EIA table. GEM shows 61.0 MW and the table shows 60.5 MW, which is within rounding, so I left capacity alone. I did not find a document that states whether this unit is a backup power unit. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup column. The unit is a grid-connected generator, so the value no looks right, but no document says so."
+  },
+  {
+   "gem_unit_id": "G100000401692",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 408 generators 6 (182.8 MW), 7 (182.8 MW) and 8 (264.4 MW) as (OP) Operating, operating September and November 2003, with no planned retirement. They sum to 630.0 MW, matching GEM."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "Still operating per the October 2026 EIA table. I did not find a document that states whether this unit is a backup power unit. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup column. The unit is a grid-connected generator, so the value no looks right, but no document says so."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded with the repo fetcher and read with python. Operating sheet rows for this plant quoted in the unit notes."
+  }
+ ]
+}

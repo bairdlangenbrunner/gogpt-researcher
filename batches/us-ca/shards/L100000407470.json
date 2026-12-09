@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "plant_id": "L100000407470",
+  "plant_name": "Delano energy center",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:38:20-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409508",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The row for plant 58122, generator GEN1, reads status Operating, nameplate 60.5 MW, operating year 2013, month 1, entity Wellhead Services, Inc. GEM shows 61.0 MW, which is a rounding of 60.5 MW and is left alone."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/waivers/r5-2018-0085_noas/r5-2023-0061_noas/r5-2023-0061-0014.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/waivers/r5-2018-0085_noas/r5-2023-0061_noas/r5-2023-0061-0014.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power: open the Central Valley Regional Water Board notice at https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/waivers/r5-2018-0085_noas/r5-2023-0061_noas/r5-2023-0061-0014.pdf. Its title reads 'DELANO ENERGY CENTER, LLC AND R&M CATTLE COMPANY; PEAKING POWER PLANT; TULARE COUNTY'. A peaking plant sells power to the grid in peak hours and is not a backup unit, so no is right. The document does not use the words backup power, so this is implied."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating. No retirement, planned retirement, mothballing or owner change was found in the EIA-860M table for October 2026 or in the other documents opened."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 58122 generator GEN1 operating."
+  },
+  {
+   "url": "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/waivers/r5-2018-0085_noas/r5-2023-0061_noas/r5-2023-0061-0014.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Peaking power plant order."
+  }
+ ]
+}

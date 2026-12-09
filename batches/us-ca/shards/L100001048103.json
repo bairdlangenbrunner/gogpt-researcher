@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "plant_id": "L100001048103",
+  "plant_name": "Red Bluff power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:42:59-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055141",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Open the Operating sheet and find Plant 56184, generators IC1 to IC16, status OP, 2.9 MW each, operating year 2001. The status shows operating and no planned retirement year is given, so GEM's current status stands."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit on the Operating sheet under the sector 'IPP Non-CHP', as a regular generator and not as a standby or backup unit. The table has no backup power column, so this only implies the value no. I found no document that states it outright."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The unit is still listed as operating in the October 2026 EIA-860M table. No retirement notice, mothballing or owner change was found in that file. I did not search other sources beyond the budget for this last check."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Red Bluff",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=40.15010,-122.21240"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=40.15010,-122.21240",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "milestones": [],
+   "note": "The EIA-860M table for October 2026 gives the Red Bluff plant (plant code 56184) in Tehama County at 40.15010, -122.21240. The pin link shows that point, which is just south of the city of Red Bluff. No document gave a street address, so the nearest city is chosen from the map."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001055141",
+   "concern_type": "Capacity (MW)",
+   "question": "Does Red Bluff unit 1 at 46.4 MW match its 16 engines?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists 16 engines, IC1 to IC16, at 2.9 MW each on the Operating sheet. That sums to 46.4 MW, which matches GEM.",
+   "recommendation": "Leave the capacity as it is. Consider filling Number Of Engines as 16 and Capacity Per Engine as 2.9 MW if the reviewer wants them.",
+   "note": "This is a check only. No change is proposed.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read with python; row quoted in each finding."
+  }
+ ]
+}

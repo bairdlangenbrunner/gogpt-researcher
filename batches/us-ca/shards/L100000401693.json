@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "plant_id": "L100000401693",
+  "plant_name": "Redondo Beach generation station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:44:52-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402395",
+   "unit_name": "5",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power is no. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Retired, lists 5 with sector 'IPP Non-CHP', which means an independent power producer selling to the grid, not a backup or emergency set. Row: Plant 356, generator 5, sector IPP Non-CHP, nameplate 163.2 MW, status retired. The table has no column that says Backup Power directly, so this supports the value by implication."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Backup Power task in the brief was worked. Plant-wide scope tasks such as queue readers and known leads are handled by the scope-wide agent."
+  },
+  {
+   "gem_unit_id": "G100000402396",
+   "unit_name": "6",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power is no. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Retired, lists 6 with sector 'IPP Non-CHP', which means an independent power producer selling to the grid, not a backup or emergency set. Row: Plant 356, generator 6, sector IPP Non-CHP, nameplate 163.2 MW, status retired. The table has no column that says Backup Power directly, so this supports the value by implication."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Backup Power task in the brief was worked. Plant-wide scope tasks such as queue readers and known leads are handled by the scope-wide agent."
+  },
+  {
+   "gem_unit_id": "G100000402397",
+   "unit_name": "8",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power is no. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Retired, lists 8 with sector 'IPP Non-CHP', which means an independent power producer selling to the grid, not a backup or emergency set. Row: Plant 356, generator 8, sector IPP Non-CHP, nameplate 495.0 MW, status retired. The table has no column that says Backup Power directly, so this supports the value by implication."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Backup Power task in the brief was worked. Plant-wide scope tasks such as queue readers and known leads are handled by the scope-wide agent."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and passed the check."
+  },
+  {
+   "url": "https://www.dailybreeze.com/2024/01/01/aes-power-plant-in-redondo-beach-retired-redevelopment-hangs-in-the-future/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing source loaded; not used for backup power."
+  }
+ ]
+}

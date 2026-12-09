@@ -351,6 +351,10 @@ Cite the live URL when it works. When the live page is gone or refuses every rou
 - Every URL in \`refs\` needs a passing verification. An inferred status carries the Latest Activity source in \`refs\` like any other value.
 - Hydrogen and computed columns are never reported.
 - A combined-cycle block is one unit, never split into turbines.
+- Batteries and other storage are out of scope. Never report a battery as a new plant or unit,
+  as a watch item or as a \`qa\` question, not even a question that recommends leaving it out. A
+  battery at or beside a gas plant may be mentioned in \`notes\` as background. For a hybrid
+  project, research only its gas or oil generator.
 - Capacity is electric generating MW (nameplate), not thermal, not mechanical. Give it as the
   source states it, to one decimal at most (289.0, 53.1). Rounding to the whole MW is allowed and
   never required. For a range give the high end. Use the nameplate or installed electrical

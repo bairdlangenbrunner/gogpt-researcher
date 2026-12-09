@@ -1,0 +1,981 @@
+{
+ "meta": {
+  "task": "ca-datacenters-rest",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-08T20:43:11-05:00",
+  "done": true,
+  "urls_attempted": 22,
+  "urls_verified": 19,
+  "searched": [
+   "Read the Energy Commission case files and notices of preparation for Vernon 25-SPPE-01 and RB Inyokern 26-SPPE-01.",
+   "Read the Kern County State Clearinghouse record for the Golden Valley Technology Hub.",
+   "Read the Department of Energy analysis of NTT's Sacramento generators.",
+   "Searched the South Coast district facility database by name with a corrected reader for Equinix, CoreSite, Digital, Cyxtera, Prime, Internap, Sungard, Databank, DLR, Iron Mountain, Zayo and similar operators, and read the equipment list of 23 data center facilities.",
+   "Searched the district database for CyrusOne, QTS, NTT, Stack, Sabey, Flexential, Aligned, Vantage and Switch; none has a facility in the district.",
+   "Read the San Diego County report on data centers of July 2026.",
+   "Searched the web for Imperial County data centers, California crypto mining with gas, and data center fuel cells; found only the non-binding Bloom and California Resources memorandum.",
+   "Listed every data center case in the Energy Commission listing; only Vernon and RB Inyokern are outside the Bay Area.",
+   "Found that the repo's South Coast search reader keeps only the first match on each page, so its harvest misses most facilities."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Goodman Energy Park Vernon Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "California",
+    "Local area (taluk, county)": "Los Angeles",
+    "City": "Vernon",
+    "Other Name(s)": "Vernon Backup Generating Facility; Goodman Energy Park Data Center",
+    "Latitude": "34.00558",
+    "Longitude": "-118.21822",
+    "Location accuracy": "approximate",
+    "Owner(s)": "GIC Vernon LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=34.00558,-118.21822"
+    ],
+    "Owners Data Source": [
+     "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf"
+    ],
+    "links": [
+     "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Energy Commission project page for case 25-SPPE-01. The description says forty diesel fired generators, up to 99 MW, for the Goodman Energy Park Data Center. Owner listed as GIC Vernon LLC."
+    },
+    {
+     "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of Preparation of a Draft Environmental Impact Report, August 2026. Page 3 says 'The proposed VBGF would include 40 diesel generators with 38 3-MW units for data center critical loads, and two 1-MW house generators'."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=34.00558,-118.21822",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pin at 3163 East Vernon Avenue, Building 1 address of the data center, geocoded as 34.00558, -118.21822."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Energy Commission project page and the August 2026 notice of preparation for a start year; neither gives one.",
+    "Equipment Manufacturer/Model": "Searched the project page and the notice of preparation for the generator maker; neither names it."
+   },
+   "researcher_notes": "This is a backup generator fleet for the Goodman Energy Park data center in Vernon, Los Angeles County. The owner has applied to the California Energy Commission for a small power plant exemption, case 25-SPPE-01. The fleet is diesel and sums to more than 50 MW, so it is an add.\n\nFleet size and capacity:\n- Open the Energy Commission page at https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf. The description says 'a total of forty (40) diesel fired generators' giving 'up to 99 megawatts (MW) of backup emergency generation'.\n- Open the Notice of Preparation at https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486 and go to page 3, section Project Location and Description. The sentence 'The proposed VBGF would include 40 diesel generators with 38 3-MW units for data center critical loads, and two 1-MW house generators' gives the equipment table.\n- I added the equipment myself. 38 times 3 MW is 114 MW. 2 times 1 MW is 2 MW. The sum is 116 MW. The documents cap the project at 99 MW, so the sum of the nameplates is higher than the stated limit. I staged the nameplate sum and asked a question about it.\n\nStatus:\n- An exemption application is before the Energy Commission and the notice of preparation is dated August 2026. No approval was found, so the status is pre-construction.\n\nOwner:\n- The Energy Commission page names GIC Vernon LLC as applicant. No existing owner record was found for it.\n\nLocation:\n- The notice gives the Building 1 address as 3163 East Vernon Avenue. The pin at https://www.google.com/maps/search/?api=1&query=34.00558,-118.21822 is the geocoded address. Accuracy is approximate because I did not see the point in imagery.",
+   "action": "Create the plant Goodman Energy Park Vernon Data Center power station in Los Angeles County, California, with the two unit rows below. Add the Energy Commission page and the notice of preparation to the source boxes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "38",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "114.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf"
+      ],
+      "Status Data Source": [
+       "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+      ],
+      "Captive Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf"
+      ],
+      "Backup Power Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf"
+      ],
+      "Capacity Data Source": [
+       "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Energy Commission project page for case 25-SPPE-01. The description says forty diesel fired generators, up to 99 MW, for the Goodman Energy Park Data Center. Owner listed as GIC Vernon LLC."
+      },
+      {
+       "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of Preparation of a Draft Environmental Impact Report, August 2026. Page 3 says 'The proposed VBGF would include 40 diesel generators with 38 3-MW units for data center critical loads, and two 1-MW house generators'."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the group of 38 diesel generators at 3 MW each that the notice of preparation says serve the data center critical load. Page 3 of https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486 gives the count and size."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "2",
+      "Capacity Per Engine": "1.0",
+      "Capacity (MW)": "2.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf"
+      ],
+      "Status Data Source": [
+       "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+      ],
+      "Captive Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf"
+      ],
+      "Backup Power Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf"
+      ],
+      "Capacity Data Source": [
+       "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Energy Commission project page for case 25-SPPE-01. The description says forty diesel fired generators, up to 99 MW, for the Goodman Energy Park Data Center. Owner listed as GIC Vernon LLC."
+      },
+      {
+       "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of Preparation of a Draft Environmental Impact Report, August 2026. Page 3 says 'The proposed VBGF would include 40 diesel generators with 38 3-MW units for data center critical loads, and two 1-MW house generators'."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is the two 1 MW diesel house generators for office, building and life safety loads. Page 3 of https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486 gives the count and size."
+    }
+   ],
+   "record_id": "us-ca:new:goodman-energy-park-vernon-data-center-power-station"
+  },
+  {
+   "plant_name": "RB Inyokern Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "California",
+    "Local area (taluk, county)": "Kern",
+    "City": "Inyokern",
+    "Other Name(s)": "RB Inyokern Data Center; RBIDC",
+    "Latitude": "35.6469",
+    "Longitude": "-117.81257",
+    "Location accuracy": "approximate",
+    "Owner(s)": "R&L Capital, Inc. [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=35.6469,-117.81257"
+    ],
+    "Owners Data Source": [
+     "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center"
+    ],
+    "links": [
+     "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center",
+     "https://ceqanet.lci.ca.gov/2026110610"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Energy Commission project page for case 26-SPPE-01. The description says forty diesel-fired generator sets, up to 99 MW, and 'Each generator would have a generating capacity of 3 MW'. Owner R&L Capital, Inc. (the page spells it with an ampersand entity, which the check read as R&amp;L)."
+    },
+    {
+     "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of Preparation of a Draft Environmental Impact Report dated November 18, 2026. Page 1 says 'a total of forty (40) diesel-fired generator sets' and 'up to 99 megawatts (MW)'. Page 3 says two yards of twenty units each."
+    },
+    {
+     "url": "https://ceqanet.lci.ca.gov/2026110610",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "State Clearinghouse record 2026110610 for the same project, lead agency the Energy Commission, Kern County."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=35.6469,-117.81257",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pin at the village of Inyokern, 35.6469, -117.81257. The notice gives only the corner of U.S. Highway 395 and State Route 178."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Energy Commission project page and the November 2026 notice of preparation for a start year; neither gives one.",
+    "Equipment Manufacturer/Model": "Searched the project page and the notice of preparation for the generator maker; neither names it, though a hazardous materials appendix mentions Caterpillar engine coolant."
+   },
+   "researcher_notes": "This is a backup generator fleet for the RB Inyokern Data Center near Inyokern in Kern County. The owner has applied to the California Energy Commission for a small power plant exemption, case 26-SPPE-01. The fleet is diesel and sums to more than 50 MW, so it is an add. Local groups and the China Lake naval base have opposed the data center.\n\nFleet size and capacity:\n- Open the Energy Commission page at https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center. The description says 'a total of forty (40) diesel-fired generator sets' and 'Each generator would have a generating capacity of 3 MW'.\n- Open the Notice of Preparation at https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554. Page 1 repeats the forty sets and 'up to 99 megawatts'. The Project Location and Description section says 'two secured generator yards of twenty (20) units each'.\n- 40 times 3 MW is 120 MW. The documents cap the project at 99 MW. I staged the nameplate sum and asked a question about it.\n\nStatus:\n- The notice of preparation is dated November 18, 2026. No approval was found, so the status is pre-construction.\n\nOwner:\n- The Energy Commission page names R&L Capital, Inc. as applicant. No existing owner record was found for it.\n\nLocation:\n- The notice puts the site near U.S. Highway 395 and State Route 178 on Kern County parcels 084-010-43 and 084-010-44. The pin at https://www.google.com/maps/search/?api=1&query=35.6469,-117.81257 is the center of Inyokern, so accuracy is approximate.",
+   "action": "Create the plant RB Inyokern Data Center power station in Kern County, California, with the one unit row below. Add the Energy Commission page and the notice of preparation to the source boxes.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "40",
+      "Capacity Per Engine": "3.0",
+      "Capacity (MW)": "120.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center"
+      ],
+      "Status Data Source": [
+       "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554"
+      ],
+      "Captive Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center"
+      ],
+      "Backup Power Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center"
+      ],
+      "Capacity Data Source": [
+       "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Energy Commission project page for case 26-SPPE-01. The description says forty diesel-fired generator sets, up to 99 MW, and 'Each generator would have a generating capacity of 3 MW'. Owner R&L Capital, Inc. (the page spells it with an ampersand entity, which the check read as R&amp;L)."
+      },
+      {
+       "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of Preparation of a Draft Environmental Impact Report dated November 18, 2026. Page 1 says 'a total of forty (40) diesel-fired generator sets' and 'up to 99 megawatts (MW)'. Page 3 says two yards of twenty units each."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the forty diesel generator sets. The Energy Commission page at https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center says each has a capacity of 3 MW. Page 3 of https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554 says they sit in two yards of twenty. 40 times 3 MW is 120 MW. The documents cap the project at 99 MW."
+    }
+   ],
+   "record_id": "us-ca:new:rb-inyokern-data-center-power-station"
+  },
+  {
+   "plant_name": "Prime Data Centers Vernon LAX01 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "California",
+    "Local area (taluk, county)": "Los Angeles",
+    "City": "Vernon",
+    "Other Name(s)": "Prime Data Center LAX01-01; Prime Los Angeles",
+    "Latitude": "34.0",
+    "Longitude": "-118.22",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Prime Data Centers [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+    ],
+    "Owners Data Source": [
+     "https://prnewswire.com/news-releases/prime-data-centers-announces-the-opening-of-its-hyperscale-data-center-in-vernon-california-302305195.html"
+    ],
+    "links": [
+     "https://prnewswire.com/news-releases/prime-data-centers-announces-the-opening-of-its-hyperscale-data-center-in-vernon-california-302305195.html",
+     "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "South Coast Air Quality Management District facility record for PRIME DATA CENTER LAX01-01, 4701 S SANTA FE AVE, VERNON, status Active. The engine list comes from the Equipment tab of the same record. It lists applications for 'I C E (>500 HP) EM ELEC GEN DIESEL'. The tab loads by script and has no web address of its own."
+    },
+    {
+     "url": "https://prnewswire.com/news-releases/prime-data-centers-announces-the-opening-of-its-hyperscale-data-center-in-vernon-california-302305195.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Prime Data Centers press release announcing the opening of the Vernon data center at 4701 S. Santa Fe Avenue with 33 MW of critical IT power. It does not give generator ratings."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2024",
+     "period_note": "The district lists 5 permits to operate issued in 2024 and 13 in 2025. The press release announces the opening of the data center. A month for each engine was not given in a document that can be opened.",
+     "sources": [
+      "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the South Coast district facility record, the Prime press release, and news and data center directories; none gives a rating for the generators. The district record lists the engines as over 500 horsepower but not their electrical output.",
+    "Capacity Per Engine": "Searched the same sources; no per-engine rating was found.",
+    "Start year": "The press release announces the opening in November 2024 but the page read did not state the year in a way the check could confirm, so I left the start year blank.",
+    "Latitude": "The district record shows a map but no coordinates I could read. The point is the street block of 4701 South Santa Fe Avenue, Vernon, rounded to two decimals."
+   },
+   "researcher_notes": "This is a diesel backup generator fleet at the Prime Data Centers Vernon campus, 4701 South Santa Fe Avenue. The fleet size is known but the generator rating is not. By the add rule an add with the capacity blank is the right call.\n\nWhat the district record shows:\n- Open https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797 and use the Equipment tab. It lists eighteen active permits to operate for 'I C E (>500 HP) EM ELEC GEN DIESEL'. Five were issued in 2024 and thirteen in 2025.\n- A separate line says 14 selective catalytic reduction units were also permitted, which confirms the engines are large.\n- The press release at https://prnewswire.com/news-releases/prime-data-centers-announces-the-opening-of-its-hyperscale-data-center-in-vernon-california-302305195.html says the campus has 33 MW of critical IT power.\n\nWhat was not found:\n- The electrical rating of the engines. An engine over 500 horsepower can be anywhere from about 0.4 MW to several MW, so I did not guess a sum.\n\nOwner:\n- The press release names Prime Data Centers. No existing owner record was found.",
+   "action": "Create the plant Prime Data Centers Vernon LAX01 Data Center power station with the two unit rows below and leave capacity blank. Ask the district for the permit equipment ratings to fill capacity.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ],
+      "Status Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ],
+      "Captive Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ],
+      "Backup Power Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "South Coast Air Quality Management District facility record for PRIME DATA CENTER LAX01-01, 4701 S SANTA FE AVE, VERNON, status Active. The engine list comes from the Equipment tab of the same record. It lists applications for 'I C E (>500 HP) EM ELEC GEN DIESEL'. The tab loads by script and has no web address of its own."
+      },
+      {
+       "url": "https://prnewswire.com/news-releases/prime-data-centers-announces-the-opening-of-its-hyperscale-data-center-in-vernon-california-302305195.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Prime Data Centers press release announcing the opening of the Vernon data center at 4701 S. Santa Fe Avenue with 33 MW of critical IT power. It does not give generator ratings."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2024",
+       "period_note": "The district lists 5 permits to operate issued in 2024 and 13 in 2025. The press release announces the opening of the data center. A month for each engine was not given in a document that can be opened.",
+       "sources": [
+        "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the five engines whose permits to operate the district issued in 2024. The Equipment tab at https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797 lists them as over 500 horsepower diesel emergency electric generators."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "13",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ],
+      "Status Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ],
+      "Captive Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ],
+      "Backup Power Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "South Coast Air Quality Management District facility record for PRIME DATA CENTER LAX01-01, 4701 S SANTA FE AVE, VERNON, status Active. The engine list comes from the Equipment tab of the same record. It lists applications for 'I C E (>500 HP) EM ELEC GEN DIESEL'. The tab loads by script and has no web address of its own."
+      },
+      {
+       "url": "https://prnewswire.com/news-releases/prime-data-centers-announces-the-opening-of-its-hyperscale-data-center-in-vernon-california-302305195.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Prime Data Centers press release announcing the opening of the Vernon data center at 4701 S. Santa Fe Avenue with 33 MW of critical IT power. It does not give generator ratings."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2024",
+       "period_note": "The district lists 5 permits to operate issued in 2024 and 13 in 2025. The press release announces the opening of the data center. A month for each engine was not given in a document that can be opened.",
+       "sources": [
+        "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is the thirteen engines whose permits to operate the district issued in 2025. The Equipment tab at https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797 lists them as over 500 horsepower diesel emergency electric generators."
+    }
+   ],
+   "record_id": "us-ca:new:prime-data-centers-vernon-lax01-data-center-power-station"
+  },
+  {
+   "plant_name": "CoreSite Los Angeles LA2 LA3 Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "California",
+    "Local area (taluk, county)": "Los Angeles",
+    "City": "Los Angeles",
+    "Other Name(s)": "CoreSite LA2; CoreSite LA3",
+    "Latitude": "34.05",
+    "Longitude": "-118.23",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CoreSite Real Estate LA2 & LA3, L.P. [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+    ],
+    "Owners Data Source": [
+     "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+    ],
+    "links": [
+     "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "South Coast Air Quality Management District facility record for CORESITE REAL ESTATE LA2 & LA3, L.P., 900 N ALAMEDA & 200 BAUCHET ST, Los Angeles. The Equipment tab lists active permits to operate for 'I C E (>500 HP) EM ELEC GEN DIESEL'. It loads by script and has no web address of its own."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2026",
+     "sources": [
+      "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+     ],
+     "period_note": "The district issued 29 of the permits to operate in 2026 and one in 2025. A month was not read from a document that can be opened."
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the South Coast district facility record and web searches for CoreSite LA2 and LA3; none gives a generator rating.",
+    "Capacity Per Engine": "Searched the same sources; no per-engine rating was found.",
+    "Start year": "The district record gives permit dates but no commissioning year.",
+    "Latitude": "The district record gives the street address only. The point is the downtown Los Angeles block of 900 North Alameda Street, rounded to two decimals."
+   },
+   "researcher_notes": "This is a diesel backup generator fleet at the CoreSite LA2 and LA3 data centers in downtown Los Angeles. Thirty engines is a large fleet but the rating is not public, so this is an add with the capacity blank.\n\nWhat the district record shows:\n- Open https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557 and use the Equipment tab. It lists thirty active permits to operate for 'I C E (>500 HP) EM ELEC GEN DIESEL'. Twenty-nine were issued in 2026 and one in 2025.\n\nWhat was not found:\n- The engine rating. I could not tell whether the fleet reaches 50 MW, so the merge should review this call.\n\nOwner:\n- The district record names CoreSite Real Estate LA2 and LA3, L.P. No existing owner record was found.",
+   "action": "Create the plant CoreSite Los Angeles LA2 LA3 Data Center power station with the one unit row below and leave capacity blank. Ask the district for the permit equipment ratings to fill capacity.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "30",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+      ],
+      "Status Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+      ],
+      "Captive Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+      ],
+      "Backup Power Data Source": [
+       "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "South Coast Air Quality Management District facility record for CORESITE REAL ESTATE LA2 & LA3, L.P., 900 N ALAMEDA & 200 BAUCHET ST, Los Angeles. The Equipment tab lists active permits to operate for 'I C E (>500 HP) EM ELEC GEN DIESEL'. It loads by script and has no web address of its own."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "sources": [
+        "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+       ],
+       "period_note": "The district issued 29 of the permits to operate in 2026 and one in 2025. A month was not read from a document that can be opened."
+      }
+     ],
+     "researcher_notes": "Unit 1 is the thirty engines with active permits to operate. The Equipment tab at https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557 lists each as an over 500 horsepower diesel emergency electric generator, applied for between February and July 2025."
+    }
+   ],
+   "record_id": "us-ca:new:coresite-los-angeles-la2-la3-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "NTT Sacramento CA2 Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "NTT Global Data Centers Americas",
+   "capacity_mw": "48",
+   "refs": {
+    "links": [
+     "https://www.energy.gov/sites/default/files/2024-08/sea-07-banc-special-environmental-analysis-2024-04-19.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.energy.gov/sites/default/files/2024-08/sea-07-banc-special-environmental-analysis-2024-04-19.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Department of Energy special environmental analysis of April 19, 2024. Page 2, section 1.1: 'Its generation capacity consists of 48 MW across 24 generators. Each generator is driven by a diesel-fueled internal combustion (IC) engine.'"
+    }
+   ],
+   "researcher_notes": "This is the NTT data center backup fleet at 1312 Striker Avenue, Sacramento. Open https://www.energy.gov/sites/default/files/2024-08/sea-07-banc-special-environmental-analysis-2024-04-19.pdf and read the first section. It says 48 MW across 24 diesel generators, known as CA2, under Sacramento Metropolitan Air Quality Management District Title V permit TV2016-20-01. 48 MW is under the 50 MW threshold. I found no second NTT building at the address and no newer permit. Recheck when the district posts a new authority to construct for NTT."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "",
+   "plant_name": "Goodman Energy Park Vernon Data Center power station",
+   "concern_type": "capacity",
+   "question": "Should the Vernon and Inyokern fleets be entered at the nameplate sum of 116 MW and 120 MW or at the 99 MW the Energy Commission cases state?",
+   "finding": "The Vernon notice lists 38 generators at 3 MW and two at 1 MW, which is 116 MW. The Inyokern page lists 40 generators at 3 MW, which is 120 MW. Both cases state a limit of up to 99 MW.",
+   "recommendation": "Keep the nameplate sums staged because the rule is electrical nameplate, and put the 99 MW limit in the notes. Change the units only if the manual says to use a permitted limit.",
+   "researcher_notes": "Vernon: https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486 page 3. Inyokern: https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center description. The 99 MW figure looks like a cap that the applicant chose to stay below the 100 MW siting threshold.",
+   "refs": [
+    "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486",
+    "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center"
+   ],
+   "verifications": [
+    {
+     "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Page 3 gives 38 units at 3 MW and two at 1 MW."
+    },
+    {
+     "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Description gives forty generators at 3 MW and up to 99 MW."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "South Coast data center engine fleets with no public rating",
+   "concern_type": "capacity",
+   "question": "Which South Coast data center sites with engine permits but no rating should be added with the capacity blank?",
+   "finding": "The South Coast district record shows engine counts but not ratings. Counts read: CoreSite LA2 and LA3 30, Prime Vernon 18, CoreSite LA5 Vernon 12, Equinix on Maple Avenue El Segundo 10, Digital Realty 2260 East El Segundo 8, Digital Burbank 5, Digital Nash 5, Equinix Los Angeles sites 4 to 5 each. I added the two largest.",
+   "recommendation": "Request the permit equipment ratings from the district for CoreSite LA5 and Equinix Maple Avenue, and add them with the capacity blank if the merge wants every counted fleet. Leave the sites under 10 engines.",
+   "researcher_notes": "District records are at https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797 and https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557. Equipment tab counts were read for each facility. The district's search function returned only the first match per page in the repo harvester, so the harvest list in the repo is incomplete for South Coast. I re-ran the search with a corrected reader and it found these sites.",
+   "refs": [
+    "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797",
+    "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557"
+   ],
+   "verifications": [
+    {
+     "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "South Coast Air Quality Management District facility record for PRIME DATA CENTER LAX01-01, 4701 S SANTA FE AVE, VERNON, status Active. The engine list comes from the Equipment tab of the same record. It lists applications for 'I C E (>500 HP) EM ELEC GEN DIESEL'. The tab loads by script and has no web address of its own."
+    },
+    {
+     "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "South Coast Air Quality Management District facility record for CORESITE REAL ESTATE LA2 & LA3, L.P., 900 N ALAMEDA & 200 BAUCHET ST, Los Angeles. The Equipment tab lists active permits to operate for 'I C E (>500 HP) EM ELEC GEN DIESEL'. It loads by script and has no web address of its own."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "data_centers": {
+   "vernon-backup-generating-facility": {
+    "decision": "add",
+    "record_id": "us-ca:new:goodman-energy-park-vernon-data-center-power-station",
+    "plant_id": "",
+    "note": "Energy Commission case 25-SPPE-01 for the Goodman Energy Park data center. 38 generators at 3 MW plus 2 at 1 MW from page 3 of the August 2026 notice of preparation, 116 MW summed, diesel. Not in GEM.",
+    "checked": "2026-12-08"
+   },
+   "rb-inyokern-data-center": {
+    "decision": "add",
+    "record_id": "us-ca:new:rb-inyokern-data-center-power-station",
+    "plant_id": "",
+    "note": "Energy Commission case 26-SPPE-01. 40 diesel generators at 3 MW from the project page, 120 MW summed. Not in GEM.",
+    "checked": "2026-12-08"
+   },
+   "golden-valley-technology-hub": {
+    "decision": "below_threshold",
+    "summed_nameplate_mw": 37.5,
+    "record_id": "",
+    "plant_id": "",
+    "note": "Kern County notice of preparation, State Clearinghouse record 2026110024, says fifteen 2.5 MW diesel generators, 37.5 MW summed, with power from the existing 550 MW Elk Hills Power Plant and a battery. Below 50 MW, and the gas plant is already in GEM as Elk Hills power station.",
+    "checked": "2026-12-08"
+   },
+   "ntt-sacramento-striker": {
+    "decision": "below_threshold",
+    "summed_nameplate_mw": 48.0,
+    "record_id": "",
+    "plant_id": "",
+    "note": "Department of Energy analysis gives 48 MW across 24 diesel generators at 1312 Striker Avenue. Held as a watch item, under threshold.",
+    "watch_name": "NTT Sacramento CA2 Data Center power station",
+    "checked": "2026-12-08"
+   },
+   "so-cal-edison-big-creek-big-creek": {
+    "decision": "not_data_center",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The facility is Southern California Edison Big Creek Powerhouse 1, a hydroelectric powerhouse in Fresno County, found by the San Joaquin Valley district search under SIC 4911. It is not a data center. No generators were found.",
+    "checked": "2026-12-08"
+   },
+   "equinix-llc-el-segundo": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "South Coast facility 157262 at 445 North Douglas Street lists five new cooling towers permitted in 2026 and a handful of older diesel engine permits. Its sister Equinix record on Maple Avenue (facility 146967) lists 10 diesel engines over 500 horsepower permitted in 2006. The district shows no rating, so no sum is possible. Counts are under the line I used to add, and are in the question on South Coast fleets.",
+    "checked": "2026-12-08"
+   },
+   "prime-data-centers-dba-s-mcclellan": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "EPA ECHO lists Prime Data Centers (SVO) at 2407 AK Street, McClellan, Sacramento County, SIC 7374, with no permit. I searched for a Sacramento Metropolitan Air Quality Management District notice and an Energy Commission case and found none. The district has no facility search, so a records request is the next step.",
+    "checked": "2026-12-08"
+   },
+   "prime-data-center-lax01-01-vernon": {
+    "decision": "add",
+    "record_id": "us-ca:new:prime-data-centers-vernon-lax01-data-center-power-station",
+    "plant_id": "",
+    "note": "South Coast facility 199797. 18 active diesel engine permits over 500 horsepower, rating not public. Added with capacity blank.",
+    "checked": "2026-12-08"
+   },
+   "coresite-real-estate-la2-la3-los-angeles": {
+    "decision": "add",
+    "record_id": "us-ca:new:coresite-los-angeles-la2-la3-data-center-power-station",
+    "plant_id": "",
+    "note": "South Coast facility 166557. 30 active diesel engine permits over 500 horsepower, rating not public. Added with capacity blank.",
+    "checked": "2026-12-08"
+   },
+   "coresite-real-estate-la5-vernon": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "South Coast facility 205154. 12 active diesel engine permits over 500 horsepower issued February 2026. No rating public. Left out, see the question on South Coast fleets.",
+    "checked": "2026-12-08"
+   },
+   "digital-realty-el-segundo-burbank-nash": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "South Coast facilities 166388 (8 engines, 2011), 205395 Burbank (5), 205394 Nash (5). No ratings public. Cyxtera BR1, LA1 and OC2 engine permits are inactive.",
+    "checked": "2026-12-08"
+   },
+   "san-diego-county": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "A San Diego County planning report of July 2026 says the county's data centers total about 25 MW of demand, mostly in the city of San Diego, and no complete data center use permit application has been received. I found no San Diego air district notice for a data center fleet.",
+    "checked": "2026-12-08"
+   },
+   "imperial-county": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Searched the web for an Imperial County data center with gas generation or backup fleets and found none. The Imperial County air district page loads but lists no data center application.",
+    "checked": "2026-12-08"
+   },
+   "crypto-mining-gas": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Searched the web for crypto mining sites with gas generation in California and found none. Reports of gas-powered mining are in Texas and North Dakota.",
+    "checked": "2026-12-08"
+   },
+   "crc-bloom-fuel-cells": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "A non-binding memorandum between California Resources Corporation and Bloom Energy of November 2026 evaluates 1 GW of fuel cells for data centers in Central and Northern California. It names no site, timeline or capacity phase, so there is nothing to add.",
+    "checked": "2026-12-08"
+   }
+  },
+  "dedup": {
+   "us-ca:new:goodman-energy-park-vernon-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's California plants in the scope hold no data center plant outside the Bay Area. The only GEM plant in Vernon is Malburg power station, a utility gas plant of 130 MW that is not a data center. No other add in this part is in Los Angeles County."
+   },
+   "us-ca:new:rb-inyokern-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's California plants in the scope hold no data center plant outside the Bay Area. No GEM plant is in Inyokern or Ridgecrest. The nearest Kern County plants are oil field cogeneration plants far from the site. No other add in this part is in Kern County."
+   },
+   "us-ca:new:prime-data-centers-vernon-lax01-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's California plants in the scope hold no data center plant outside the Bay Area. Malburg power station is the only GEM plant in Vernon and it is a utility plant. The Vernon fleet in the Energy Commission case is a separate site at Vernon Avenue and Soto Street, about two miles from 4701 South Santa Fe Avenue."
+   },
+   "us-ca:new:coresite-los-angeles-la2-la3-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's California plants in the scope hold no data center plant outside the Bay Area. No GEM plant is in downtown Los Angeles. CoreSite's separate LA5 site in Vernon is not added in this part and has its own permits."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/vernon-backup-generating-facility-vbgf",
+   "used_for": [
+    "Vernon fleet"
+   ],
+   "outcome": "verified",
+   "note": "Project page."
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=271834&DocumentContentId=109486",
+   "used_for": [
+    "Vernon equipment"
+   ],
+   "outcome": "verified",
+   "note": "Notice of preparation page 3."
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/backup-generating-system/rb-inyokern-data-center",
+   "used_for": [
+    "Inyokern fleet"
+   ],
+   "outcome": "verified",
+   "note": "Project page; owner name verified with the ampersand entity."
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273731&DocumentContentId=121554",
+   "used_for": [
+    "Inyokern fleet"
+   ],
+   "outcome": "verified",
+   "note": "Notice of preparation."
+  },
+  {
+   "url": "https://ceqanet.lci.ca.gov/2026110610",
+   "used_for": [
+    "Inyokern"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://ceqanet.lci.ca.gov/2026110024",
+   "used_for": [
+    "Golden Valley"
+   ],
+   "outcome": "verified",
+   "note": "Project description: fifteen 2.5 MW diesel generators."
+  },
+  {
+   "url": "https://www.energy.gov/sites/default/files/2024-08/sea-07-banc-special-environmental-analysis-2024-04-19.pdf",
+   "used_for": [
+    "NTT"
+   ],
+   "outcome": "verified",
+   "note": "48 MW, 24 generators."
+  },
+  {
+   "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=199797",
+   "used_for": [
+    "Prime"
+   ],
+   "outcome": "verified",
+   "note": "Name and address verified; the equipment tab loads by script."
+  },
+  {
+   "url": "https://xappprod.aqmd.gov/find/Facility/FacilityDetail?facilityId=166557",
+   "used_for": [
+    "CoreSite"
+   ],
+   "outcome": "verified",
+   "note": "Name and address verified; the equipment tab loads by script."
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/prime-data-centers-announces-the-opening-of-its-hyperscale-data-center-in-vernon-california-302305195.html",
+   "used_for": [
+    "Prime"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/longrangeplanning/data-centers/Report%20Back%20-%20AI%20Data%20Centers%20Memo.pdf",
+   "used_for": [
+    "San Diego"
+   ],
+   "outcome": "verified",
+   "note": "Needed the encoded address; the first try with spaces failed."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/california-resources-and-bloom-energy-eye-1gw-of-fuel-cells-across-california-to-power-data-centers-and-other-offtakers/",
+   "used_for": [
+    "fuel cells"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://xappprod.aqmd.gov/find/?facilityId=199797",
+   "used_for": [
+    "Prime"
+   ],
+   "outcome": "failed",
+   "note": "Script-built page; the FacilityDetail address works instead."
+  }
+ ]
+}

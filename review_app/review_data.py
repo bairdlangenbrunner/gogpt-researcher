@@ -61,7 +61,12 @@ in the database, or holds for later. When every unit's Last Updated falls on or 
 start (the "Cycle window" line of campaigns/<quarter>/README.md), the plant was already checked
 in the database this cycle: its line carries `checked_in_db` (the oldest of those dates) and the
 page shows it grayed and done until a person calls it; such a plant that has items gets no
-`checked` line, so its card sits with the suggestions until the items are answered. The card lands in the first staging dir of that scope
+`checked` line, so its card sits with the suggestions until the items are answered. A plant with
+suggestions whose unit in development has a blank or pre-cycle Last Updated
+is flagged `to_check` and gets the same `checked` line with severity `major`, so the page lists
+it on the to check tab with its suggestions (Baird 2026-12-08). Only the units in development count:
+once each of them shows a Last Updated from this cycle the researcher has already checked the plant,
+whatever the dates on its operating or retired units, and it stays off the to check tab (Baird 2026-12-09). The card lands in the first staging dir of that scope
 (a discovery dir never gets one). The page's status filter opens on the plants in
 development, so the researcher can say every one of them was looked at.
 
@@ -228,11 +233,13 @@ def load_export(csv_path, unit_ids, country="", state=""):
 
 
 def unit_entry(uid, row, unit_name=""):
-    """A plant card's unit, from its export row: the IRP box (yes / no / ""), the current Status
+    """A plant card's unit, from its export row: the IRP box (yes / no / ""), Backup Power (yes / no / "",
+    for the page's plant type menu), the current Status
     (never a proposed value), Capacity, and the research bookkeeping columns."""
     row = row or {}
     return {"gem_unit_id": uid, "unit_name": unit_name or str(row.get("Unit name") or ""),
             "irp_box": str(row.get("IRP") or "").strip().lower(),
+            "backup": str(row.get("Backup Power") or "").strip().lower(),
             "status": str(row.get("Status") or "").strip(), "capacity": str(row.get("Capacity (MW)") or "").strip(),
             "last_updated": str(row.get("Last Updated") or "").strip(), "researcher": str(row.get("Researcher") or "").strip(),
             "research_status": str(row.get("Research status") or "").strip()}
@@ -465,6 +472,7 @@ def update_line(r, label, export_rows, us=True):
         "column": column, "columns": cols, "ref_col": ref_col,
         "gem_unit_id": uid, "unit_name": r.get("unit_name") or "",
         "current": current, "current_ref": current_ref,
+        "remove_refs": [u for u in (r.get("remove_refs") or [])],
         "proposed_values": fields, "proposed_refs": proposed_refs,
         "verifications": verification_map(r),
         "tier": tier_of(r), "independent": bool(r.get("independent")),
@@ -772,7 +780,18 @@ def build(dirs, export_csv=None):
                 if uid not in known:
                     have["units"].append(unit_entry(uid, row))
             fresh = not stale(have["units"], start)
-            if not have["lines"] and not (fresh and have["items"]):
+            dev = [u for u in have["units"] if is_dev_status(u.get("status"))]
+            if have["lines"] and dev and stale(dev, start):
+                # a plant in development not updated this cycle goes on the to check tab even with
+                # suggestions: its "checked" line sits with them as a major line, marked once the
+                # suggestions are decided (Baird 2026-12-08). Only the units in development are
+                # asked: when each was updated this cycle the plant was already checked, however
+                # old the dates on its other units (Lake Catherine, Baird 2026-12-09)
+                line = checked_line(have["dir"], lid, have["units"], us)
+                line["severity"] = "major"
+                have["lines"].append(line)
+                have["to_check"] = True
+            elif not have["lines"] and not (fresh and have["items"]):
                 line = checked_line(have["dir"], lid, have["units"], us)
                 if fresh:
                     line["checked_in_db"] = min(u["last_updated"][:10] for u in have["units"])

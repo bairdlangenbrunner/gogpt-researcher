@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<STYLE TYPE="TEXT/CSS">
+INPUT {
+font: 10px Verdana,Tahoma,Arial,Helvetica;
+}
+SELECT {
+font: 10px Verdana,Tahoma,Arial,Helvetica;
+}
+.ButtonStyle {
+color : white;
+background-color: #395239;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+cursor : hand;
+}
+.ftWhite {
+color : white;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+}
+.ftWhiteBold {
+color : white;
+font-family : Arial;
+font-size : 8pt;
+font-weight: bold;
+}
+.ftWhiteSmall {
+color : white;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+}
+.ftBlackSmall {
+color : black;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+}
+.ftBlack {
+color : black;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+}
+.ftBlackLarge {
+color : black;
+font-family : Arial;
+font-size : 10pt;
+font-weight: bold;	
+}
+.ftBlackBold {
+color : black;
+font-family : Arial;
+font-size : 8pt;
+font-weight: bold;	
+}
+.ftTan {
+color : #c6c6b5;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+}
+.ftTanBold {
+color : #c6c6b5;
+font-family : Arial;
+font-size : 8pt;
+font-weight: bold;
+}
+.ftTanXBold {
+color : #c6c6b5;
+font-family : Arial;
+font-size : 14pt;
+font-weight: bold;
+}
+.ftGreen {
+color : #395239;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;	
+}
+.ftGreenBold {
+color : #669966;
+font-family : Arial;
+font-size : 8pt;
+font-weight: bold;	
+}
+.ftGreenXBold {
+color : #395239;
+font-family : Arial;
+font-size : 14pt;
+font-weight: bold;	
+}
+.ftNewsHeader {
+background-color : #c6c6b5;
+color : black;
+font-family : Arial;
+font-size : 10pt;
+font-weight: bold;
+}
+.ftCalendarHeader {
+background-color : black;
+color : white;
+font-family : Arial;
+font-size : 10pt;
+font-weight: bold;
+}
+.ftCalendarDate {
+background-color : #c6c6b5;
+color : black;
+font-family : Arial;
+font-size : 9pt;
+font-weight: bold;
+}
+.ftCalendarItem {
+background-color : #f8f8f5;
+color : black;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+}
+.ftCalendarItemDate {
+background-color : #f8f8f5;
+color : #395239;
+font-family : Arial;
+font-size : 8pt;
+font-weight: bold;
+}
+.ftLinkHeader {
+color : #000000;
+font-family : Arial;
+font-size : 10pt;
+font-weight: normal;
+}
+.ftLink {
+color : #395239;
+font-family : Arial;
+font-size : 11pt;
+font-weight: normal;
+}
+.ftMailingList {
+background-color : #395239;
+color : white;
+font-family : Arial;
+font-size : 9pt;
+font-weight: bold;
+}
+.headline {
+background-color : #395239;
+color : #FFFFFF;
+font-family : Arial;
+font-size : 12pt;
+font-weight: bold;
+}
+.summary {
+color : #000000;
+font-family : Arial;
+font-size : 10pt;
+font-weight: normal;
+}
+.motto {
+background-color : #395239;
+color : white;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+}
+.mottoitem {
+background-color : #000000;
+color : white;
+font-family : Arial;
+font-size : 8pt;
+font-weight: normal;
+}
+.bgWhite {
+background-color : white;
+}
+.bgBlack {
+background-color : black;
+}
+.bgTeal {
+background-color : teal;
+}
+.bgTan {
+background-color : #c6c6b5;
+}
+.bgGreen {
+background-color : #395239;
+}
+H1 {
+color : #395239;
+}
+H2 {
+color : #395239;
+}
+H3 {
+color : #395239;
+}
+H1.black {
+color : black;
+}
+H1.blackback {
+color : white;
+background-color: black;
+width: 100%;
+font-family: "Arial Black";
+}
+H2.black {
+color : black;
+}
+H3.black {
+color : black;
+}
+H1.White {
+color : white;
+}
+H2.White {
+color : white;
+}
+H3.White {
+color : white;
+}
+LI {
+font-family : Arial;
+font-size : 8pt;
+}
+TD {
+font-family : Arial;
+font-size : 8pt;
+}
+TD.error {
+font-family : Arial;
+font-size : 8pt;
+color: red;
+}
+TD.whiteheader {
+font-family : Arial;
+font-size : 8pt;
+color : white;
+}
+A.MenuSmall {
+color : black;
+font: 8pt Arial;
+text-decoration : none;
+}
+A.MenuSmall:Hover {
+color : white;
+font: 8pt Arial;
+text-decoration : none;
+}
+A.MenuTopic {
+background-color : #395239;
+color : white;
+font: 8pt Arial;
+text-decoration : none;
+}
+A.MenuTopic:Hover {
+background-color : #395239;
+color : #c6c6b5;
+font: 8pt Arial;
+text-decoration : none;
+}
+A.SideMenu {
+font: 8pt Arial;
+text-decoration : none;	
+color: white;
+display: block;
+background-image: none;
+padding-left: 0px;
+padding-right: 0px;	
+}
+A.SideMenu:Hover {
+color : #ffff99;
+font: 8pt Arial;
+text-decoration : none;	
+color: white;
+background: black;	
+}
+A.BottomBar {
+color : #ffff99;
+font: 8pt Arial;
+text-decoration : underline;
+font-weight: bold;
+}
+A.BottomBar:Hover {
+color: #FFFF00;
+font: 8pt Arial;
+text-decoration : underline;
+font-weight: bold;
+}
+A {
+color : #004000;
+font: 8pt arial;
+text-decoration : none;
+font-weight: bold;	
+}
+A.Larger {
+color : #990000;
+font: 10pt arial;
+text-decoration : none;
+font-weight: bold;	
+}
+A:Hover {
+font: 8pt arial;
+text-decoration : underline;
+font-weight: bold;	
+}
+a.MenuWindow {
+font: 10pt arial;
+}
+td.MenuWindow:Hover {
+font: 10pt arial;
+border-style:double;
+color : white;
+background-color : #DDDDDD;
+}
+a.MenuWindow:Hover {
+font: 10pt arial;
+text-decoration : underline;	
+background-color : #DDDDDD;
+color : black;	
+}
+a.MenuWindow:Visited {
+color : #004000;
+}
+.ftCyanBold {
+color : cyan;
+font-family : verdana, arial;
+font-size : 8pt;
+font-weight: bold;
+font-style:italic;
+}
+BODY {
+scrollbar-3d-light-color: Green;
+scrollbar-arrow-color: white;
+scrollbar-base-color: white;
+scrollbar-dark-shadow-color: Gray;
+scrollbar-face-color: #395239;
+scrollbar-highlight-color: white;
+scrollbar-shadow-color: Gray;
+}
+</STYLE>
+<style type="text/css">
+table.table-lg{
+border: 1px solid #000000;
+margin: auto;
+width: 100%;
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+border-collapse: collapse;
+text-align: left;
+clear: both;
+}
+.grnBack {
+background-color: #ded;
+}
+table.table-lg th {
+background-color:#005500;
+color:#FFFFFF;
+}
+table.table-lg td, table.table-lg th {
+padding: 8px 6px;
+font-size:12px;
+}
+.title {
+font-family:Arial, Helvetica, sans-serif;
+font-size:14px;
+color:#000000;
+font-weight:bold;
+}
+</style>
+<!DOCTYPE html >
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=10" />
+<title>Search Results</title>
+<link rel='stylesheet' href="/source/bs.popover.css">
+<link rel='stylesheet' href="/source/bs.customTour.css">
+<!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script> -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+<script src="/source/jquery.customTour.js"></script>
+<link id="Link1" rel="stylesheet" type="text/css" href="/webapp/_dep/dep_template/css/layout_oversize.css"/>
+<link id="Link3" rel="stylesheet" type="text/css" href="/webapp/_dep/dep_template/css/content.css"/>
+</head>
+<body>
+<div id="container" class="container">
+<div id="siteHeader" class="siteHeader">
+<div id="homeLink">
+<a href="/"><img id="Img2" alt="Return to WV DEP Home" src="/webapp/_dep/dep_template/images/homelink.gif"></a>
+</div>
+<div id="agyHeader"></div>
+</div> 
+<div id="navBar">
+<h1>Search Results</h1>
+</div> 
+<div id="mainContent">
+<main style="width: 85%; margin-left: 1rem; display: inline-block">
+<table class="table-lg">
+<caption class="title" style="text-align: left">
+<span id="resultCount" name="resultCount" class="title"></span>
+Applications for Applicant Names containing
+"Appalachian Power"
+</caption>
+<colgroup>
+<col class="lft">
+<col class="lft">
+<col>
+<col>
+<col>
+<col class="lft">
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Applicant</th>
+<th>Type</th>
+<th>Seq #</th>
+<th>Permit ID</th>
+<th>Submitted Date</th>
+<th>Facility Name</th>
+<th>Current Status</th>
+<th>Date Closed</th>
+</tr>
+</thead>
+<tr >
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Abatement, Demolition , or Renovation</td>
+<td>880262&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=880261&dep_office_id=OAQ&permit_id=21FFY-243A_R2" title="Permit 21FFY-243A_R2 , view in ESS Asbestos Abatement, Demolition , or Renovation application with seq number 880262">21FFY-243A_R2 </a>
+</td>
+<td>01/14/2022&nbsp;</td>
+<td class="lft">AEP Amos Annual Notif. 2021 Rev1 (01/13/2022)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>01/20/2022&nbsp;</td>
+</tr>
+<tr class="grnBack">
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Abatement, Demolition , or Renovation</td>
+<td>867734&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=867733&dep_office_id=OAQ&permit_id=22FFY-250A" title="Permit 22FFY-250A , view in ESS Asbestos Abatement, Demolition , or Renovation application with seq number 867734">22FFY-250A </a>
+</td>
+<td>12/17/2021&nbsp;</td>
+<td class="lft">AEP Amos Annual Notification 2022 (11/29/2021)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>10/18/2024&nbsp;</td>
+</tr>
+<tr >
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Revision</td>
+<td>989541&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=989540&dep_office_id=OAQ&permit_id=22FFY-250A_R1" title="Permit 22FFY-250A_R1 , view in ESS Asbestos Revision application with seq number 989541">22FFY-250A_R1 </a>
+</td>
+<td>01/13/2023&nbsp;</td>
+<td class="lft">AEP Amos Ann. Notif 2022 Rev1 (01/12/23) (01/12/2023)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>10/18/2024&nbsp;</td>
+</tr>
+<tr class="grnBack">
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Abatement, Demolition , or Renovation</td>
+<td>980267&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=980266&dep_office_id=OAQ&permit_id=23FFY-385A" title="Permit 23FFY-385A , view in ESS Asbestos Abatement, Demolition , or Renovation application with seq number 980267">23FFY-385A </a>
+</td>
+<td>12/15/2022&nbsp;</td>
+<td class="lft">AEP Amos Annual Notification 2023 (12/14/2022)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>12/21/2022&nbsp;</td>
+</tr>
+<tr >
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Revision</td>
+<td>1118960&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1118959&dep_office_id=OAQ&permit_id=23FFY-385A_R1" title="Permit 23FFY-385A_R1 , view in ESS Asbestos Revision application with seq number 1118960">23FFY-385A_R1 </a>
+</td>
+<td>03/08/2024&nbsp;</td>
+<td class="lft">AEP Amos Annual Notif 2024 Revision 1 (03/08/2024)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>10/02/2024&nbsp;</td>
+</tr>
+<tr class="grnBack">
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Abatement, Demolition , or Renovation</td>
+<td>1089765&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1089764&dep_office_id=OAQ&permit_id=24FFY-0083R" title="Permit 24FFY-0083R , view in ESS Asbestos Abatement, Demolition , or Renovation application with seq number 1089765">24FFY-0083R </a>
+</td>
+<td>12/12/2023&nbsp;</td>
+<td class="lft">AEP Amos Annual Notification 2024 (12/08/2023)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>04/18/2024&nbsp;</td>
+</tr>
+<tr >
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Revision</td>
+<td>1157802&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1157801&dep_office_id=OAQ&permit_id=24FFY-0083R_R1" title="Permit 24FFY-0083R_R1 , view in ESS Asbestos Revision application with seq number 1157802">24FFY-0083R_R1 </a>
+</td>
+<td>07/12/2024&nbsp;</td>
+<td class="lft">AEP Amos Annual Notif 2024 Revision 2 (07/12/2024)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>09/24/2024&nbsp;</td>
+</tr>
+<tr class="grnBack">
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Revision</td>
+<td>1167216&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1167215&dep_office_id=OAQ&permit_id=24FFY-0083R_R2" title="Permit 24FFY-0083R_R2 , view in ESS Asbestos Revision application with seq number 1167216">24FFY-0083R_R2 </a>
+</td>
+<td>08/05/2024&nbsp;</td>
+<td class="lft">AEP Amos Annual Notif 2024 Revision 3 (08/05/2024)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>09/24/2024&nbsp;</td>
+</tr>
+<tr >
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Revision</td>
+<td>1212788&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1212787&dep_office_id=OAQ&permit_id=24FFY-0083R_R3" title="Permit 24FFY-0083R_R3 , view in ESS Asbestos Revision application with seq number 1212788">24FFY-0083R_R3 </a>
+</td>
+<td>01/07/2025&nbsp;</td>
+<td class="lft">AEP Amos Annual Notif 2024 Revision 4 (01/07/2025)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>01/14/2025&nbsp;</td>
+</tr>
+<tr class="grnBack">
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Revision</td>
+<td>1101712&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1101711&dep_office_id=OAQ&permit_id=24FFY-1702A" title="Permit 24FFY-1702A , view in ESS Asbestos Revision application with seq number 1101712">24FFY-1702A </a>
+</td>
+<td>01/15/2024&nbsp;</td>
+<td class="lft">AEP Amos Annual Revision 2023 (01/15/2024)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>10/02/2024&nbsp;</td>
+</tr>
+<tr >
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Abatement, Demolition , or Renovation</td>
+<td>1204292&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1204291&dep_office_id=OAQ&permit_id=25FFY-0404A" title="Permit 25FFY-0404A , view in ESS Asbestos Abatement, Demolition , or Renovation application with seq number 1204292">25FFY-0404A </a>
+</td>
+<td>12/10/2024&nbsp;</td>
+<td class="lft">AEP Amos Plant Annual Notification 2025 (12/06/2024)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>01/07/2025&nbsp;</td>
+</tr>
+<tr class="grnBack">
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Revision</td>
+<td>1327754&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1327753&dep_office_id=OAQ&permit_id=25FFY-0404A_R1" title="Permit 25FFY-0404A_R1 , view in ESS Asbestos Revision application with seq number 1327754">25FFY-0404A_R1 </a>
+</td>
+<td>01/13/2026&nbsp;</td>
+<td class="lft">AEP Amos Annual Notif 2025 Revision 1 (01/09/2026)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>01/14/2026&nbsp;</td>
+</tr>
+<tr >
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Abatement, Demolition , or Renovation</td>
+<td>1321345&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1321344&dep_office_id=OAQ&permit_id=26FFY-0295A" title="Permit 26FFY-0295A , view in ESS Asbestos Abatement, Demolition , or Renovation application with seq number 1321345">26FFY-0295A </a>
+</td>
+<td>12/19/2025&nbsp;</td>
+<td class="lft">AEP Amos Plant Annual Notification 2026 (12/19/2025)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>01/05/2026&nbsp;</td>
+</tr>
+<tr class="grnBack">
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Asbestos Abatement, Demolition , or Renovation</td>
+<td>1323289&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1323288&dep_office_id=OAQ&permit_id=26FFY-0464A" title="Permit 26FFY-0464A , view in ESS Asbestos Abatement, Demolition , or Renovation application with seq number 1323289">26FFY-0464A </a>
+</td>
+<td>12/31/2025&nbsp;</td>
+<td class="lft">2026 AEP Amos Plant Annual (12/31/2025)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>01/30/2026&nbsp;</td>
+</tr>
+<tr >
+<td class="lft">APPALACHIAN POWER COMPANY</td>
+<td class="lft">Emergency Generators</td>
+<td>1245351&nbsp;</td>
+<td><a
+href="ePermittingAppIndex.cfm?application_id=1245350&dep_office_id=OAQ&permit_id=G65-D595" title="Permit G65-D595 , view in ESS Emergency Generators application with seq number 1245351">G65-D595 </a>
+</td>
+<td>07/25/2025&nbsp;</td>
+<td class="lft">2025 Point Pleasant SC Emerg Gen (04/10/2025)&nbsp;</td>
+<td>Closed - Issued&nbsp;</td>
+<td>09/04/2025&nbsp;</td>
+</tr>
+</table>
+</main>
+<script language="javascript">
+try {
+var c = 15;
+document.getElementById('resultCount').innerHTML = '(' + c + ') ';
+} catch (er) {
+}	
+</script>
+</div>
+<div id="entFooter">
+<p>
+<a href="https://docs.lucee.org/index.html">Lucee</a> |
+<a href="http://www.wv.gov/policies/Pages/default.aspx" target="wvgov">Privacy, Security
+and Accessibility</a> | <a href="http://www.wv.gov" target="wvgov">WV.gov</a>
+| <a href="http://www.usa.gov" target="wvgov">USA.gov</a> | &copy; 2017 State of
+West Virginia</p>
+<!--end #entFooter-->
+</div>
+</div>
+</html>

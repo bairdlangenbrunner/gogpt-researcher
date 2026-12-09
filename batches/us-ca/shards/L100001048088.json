@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "plant_id": "L100001048088",
+  "plant_name": "Lambie Energy Center power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:39:31-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055033",
+   "unit_name": "CT1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, lists Plant 55626, generator CT1, status OP, nameplate 47.0 MW, operating 2003 with status operating and no planned retirement month or year. I read the row in the downloaded workbook."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "City",
+    "Major area (prefecture, district)"
+   ],
+   "notes": "Still operating in the October 2026 EIA-860M table with no retirement planned. No document found that states the backup power value."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055033",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that says whether CT1 is backup power?",
+   "finding": "I looked for a document that states the backup power value and found none. The EIA-860M table has no such field.",
+   "recommendation": "Leave Backup Power as no. If a reviewer knows of an air permit that calls this unit an emergency or backup unit, add that document.",
+   "note": "I searched for a document that states whether this unit is backup power. The EIA-860M October 2026 table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power field and lists the plant as a grid-connected independent power producer or utility plant. I found no document that says backup power one way or the other. The current value no is left as it is.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055033",
+   "concern_type": "location",
+   "question": "Which city should the City box hold for Lambie Energy Center?",
+   "finding": "OpenStreetMap places the point on Lambie Road in Denverton, Solano County. An EPA facility listing names the plant as Gilroy Energy Center LLC (Lambie) in Suisun City. I could not read that EPA page with a fetch because it is drawn by scripts.",
+   "recommendation": "Enter Suisun City in City if a reviewer confirms the mailing address, and leave Major area blank or enter Solano.",
+   "note": "The coordinate stays as it is because GEM marks it exact. The EPA page is https://echo.epa.gov/detailed-facility-report?fid=110013666372 and the map result is the Lambie Road result near https://www.google.com/maps/search/?api=1&query=38.22029,-121.86833.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 workbook read for the plant code."
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110013666372",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "failed",
+   "note": "Page is script-drawn; the name text was not found by the verifier."
+  }
+ ]
+}

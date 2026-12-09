@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "plant_id": "L100000401535",
+  "plant_name": "Malaga power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402222",
+   "unit_name": "GT-1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "What this is: a final check on whether the unit is still running, plus the Backup Power source.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56239, generators GT-1 and GT-2, both status OP, nameplate 60.5 MW each, operating year 2005. No retirement, mothballing or owner change shows for this unit.\n- \n\nBackup Power:\n- Both sources describe a plant that sells power to the grid. Neither says the word backup. So the value stays no, but the sources only imply it."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists the unit as operating. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. Plant 56239, generators GT-1 and GT-2, both status OP, nameplate 60.5 MW each, operating year 2005."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table. No retirement, mothballing or owner change was found."
+  },
+  {
+   "gem_unit_id": "G100000402223",
+   "unit_name": "GT-2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "What this is: a final check on whether the unit is still running, plus the Backup Power source.\n\nStatus:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56239, generators GT-1 and GT-2, both status OP, nameplate 60.5 MW each, operating year 2005. No retirement, mothballing or owner change shows for this unit.\n- \n\nBackup Power:\n- Both sources describe a plant that sells power to the grid. Neither says the word backup. So the value stays no, but the sources only imply it."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists the unit as operating. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet. Plant 56239, generators GT-1 and GT-2, both status OP, nameplate 60.5 MW each, operating year 2005."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table. No retirement, mothballing or owner change was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402222",
+   "concern_type": "Owner(s)",
+   "question": "Is Partners Group AG the right owner of Malaga Power?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the owner of plant 56239 as CalPeak Power, LLC. GEM shows Partners Group AG at 100 percent.",
+   "recommendation": "Ask the project manager whether CalPeak Power, LLC is held by Partners Group. If so, name CalPeak Power, LLC as the owner.",
+   "note": "The Valley Air facility page https://apps.valleyair.org/PublicPermits/Facility/Index?FacilityID=C-4305 names the permit holder as Malaga Power, LLC. Neither it nor the federal file names Partners Group.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "CalPeak Power, LLC [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Opened the file and read the plant rows."
+  },
+  {
+   "url": "https://apps.valleyair.org/PublicPermits/Facility/Index?FacilityID=C-4305",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Facility page names Malaga Power, LLC, power generation; it does not state backup use."
+  }
+ ]
+}

@@ -103,6 +103,12 @@ ALIASES = {
     "aeci": ["associated electric cooperative"],
     "tuscon electric power": ["tucson electric power"],    # misspelled on the IRP tab
     "unisource energy services": ["uns electric", "unisource energy"],
+    "swepco": ["southwestern electric power"],
+    "aecc": ["arkansas electric cooperative"],
+    "eal": ["entergy arkansas"],
+    "empire": ["empire district electric"],
+    "mon power and potomac edison, subsidiaries of firstenergy corp.": ["monongahela power", "potomac edison"],
+    "mon power": ["monongahela power"],
 }
 SUFFIXES = {"co", "corp", "inc", "llc", "lp", "ltd", "plc", "company", "corporation",
             "incorporated", "limited", "the"}

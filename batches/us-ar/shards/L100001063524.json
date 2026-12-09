@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "plant_id": "L100001063524",
+  "plant_name": "SWEPCO 2024 IRP power station 3",
+  "state": "Arkansas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T18:12:26-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001073011",
+   "unit_name": "1 IRP",
+   "findings": {},
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Backup Power",
+    "City",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Owner(s)",
+    "Operator(s)",
+    "CHP"
+   ],
+   "notes": "Nothing new to change. The plan describes a generic 240 MW F-class combustion turbine that the model can add, and the Base Case adds 2.4 GW of combustion turbines after 2032. The plan text does not tie a 240 MW unit to 2036 or to any site. GEM's capacity and start year come from the plan's image tables, which could not be read as text. No turbine model, site or construction step is named anywhere. The plan's own filing, and a news story with a July correction, both say there is no definitive site or build decision."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001073011",
+   "concern_type": "location",
+   "question": "Should this placeholder plant keep a point with no named site?",
+   "finding": "The 2024 integrated resource plan names no site for this generic gas unit. GEM's point at 33.66562, -94.27010 is a placement chosen by a researcher to spread the plan's units across Arkansas, Louisiana and Texas.",
+   "recommendation": "Leave the point approximate and unchanged. Revisit when SWEPCO files a certificate request or the 2026 plan names a site.",
+   "note": "Location:\n- Open the news story at https://arktimes.com/arkansas-blog/2025/06/27/evidence-shows-swepco-plans-two-new-natural-gas-plants-for-northwest-arkansas-seeks-to-keep-coal-plant-online. Its correction dated July 7 says both SWEPCO and the Southwest Power Pool denied a definitive plan to build new gas plants in Northwest Arkansas. The plan itself at https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf gives no site for any new unit; the plan's resource tables list only state, year and size.\n- No address, parcel or air permit exists for this unit, so the location ladder stopped at the first rung. No satellite look was done because there is no stated site to check.\n\nBackup Power:\n- The plan text has no statement about backup power for this unit. The only 'backup' mention is a 15 MW backup contract with Eastman and Domtar, which is a power purchase, not a unit.\n\nCity:\n- No source places this unit in a city, so City stays blank.",
+   "refs": [
+    "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf",
+    "https://arktimes.com/arkansas-blog/2025/06/27/evidence-shows-swepco-plans-two-new-natural-gas-plants-for-northwest-arkansas-seeks-to-keep-coal-plant-online"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and text matched '240MW'. Resource tables are images."
+  },
+  {
+   "url": "https://arktimes.com/arkansas-blog/2025/06/27/evidence-shows-swepco-plans-two-new-natural-gas-plants-for-northwest-arkansas-seeks-to-keep-coal-plant-online",
+   "used_for": [
+    "Status",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Loaded. Correction says SWEPCO and SPP denied a definitive plan for northwest Arkansas gas plants."
+  }
+ ]
+}

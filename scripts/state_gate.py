@@ -264,6 +264,13 @@ Advisory gates (reported, never fail the run)
                 (a staged column name or one of review_app/checklist.py
                 CONCERN_KINDS); assemble_state.py maps shard text onto it, so
                 an offender here is text the mapping did not recognize
+  batteries     a record about a battery or other storage (Baird 2026-12-09): a
+                qa record whose question names one, a new plant or unit
+                whose name, fuel or technology is one, or a watch item
+                whose name or reason is about one and names no turbine,
+                engine or other combustion generator. GOGPT does not track
+                storage, so none of these is staged, not even a question
+                that recommends leaving the battery out
   monitor-fields
                 a monitor record with no monitor_reason, no recheck_by, a
                 recheck_by not of the form YYYY-MM, or a monitor_kind outside
@@ -1365,6 +1372,35 @@ def gate_concern_types(lanes):
             out.append((rid, f"concern_type {ct!r} is outside the vocabulary"
                              + (f" (shard wrote {rec['concern_type_raw']!r})"
                                 if rec.get("concern_type_raw") else "")))
+    return out
+
+
+BATTERY_RE = re.compile(r"\bbatter(?:y|ies)\b|\bBESS\b|\benergy storage\b|\bstorage (?:project|facility|system|unit)s?\b", re.I)
+COMBUSTION_RE = re.compile(r"\bturbines?\b|\bengines?\b|\bcombined[- ]cycle\b|\bgas\b|\bthermal\b|\bdiesel\b|\boil\b|\bgenerators?\b", re.I)
+_NOT_BATTERY_RE = re.compile(r"\b(?:gas|carbon|fuel|oil|data|water|ash|coal) storage\b", re.I)
+
+
+def _battery(text):
+    return bool(BATTERY_RE.search(_NOT_BATTERY_RE.sub(" ", str(text or ""))))
+
+
+def gate_batteries(lanes):
+    """Batteries and other storage are out of scope and never raised (Baird 2026-12-09)."""
+    out = []
+    for lane, rid, rec in iter_records(lanes, ("qa", "monitor", "newplants", "newunits")):
+        if lane == "qa":
+            if _battery(rec.get("question")):
+                out.append((rid, "the question is about a battery; GOGPT does not track storage, so remove the record"))
+        elif lane == "monitor":
+            head = " ".join(str(rec.get(k) or "") for k in ("plant_name", "candidate_name", "monitor_reason"))
+            if _battery(head) and not COMBUSTION_RE.search(head):
+                out.append((rid, "the watch item is about a battery and names no combustion generator; remove it"))
+        else:
+            fields = rec.get("fields") or {}
+            head = " ".join(str(v or "") for v in (rec.get("plant_name"), rec.get("unit_name"), fields.get("Plant name"),
+                                                   fields.get("Unit name"), fields.get("Fuel"), fields.get("Technology")))
+            if _battery(head):
+                out.append((rid, "the new plant or unit is a battery; GOGPT does not track storage, so remove it"))
     return out
 
 
@@ -2495,6 +2531,7 @@ def run(args):
     add("questions", strict_q, gate_questions(lanes, strict_q),
         info=[] if strict_q else ["advisory: a batch assembled before the question fields; --strict-questions makes it hard"])
     add("concern-types", False, gate_concern_types(lanes))
+    add("batteries", True, gate_batteries(lanes))
     add("monitor-fields", False, gate_monitor_fields(lanes))
     add("watch-case", False, gate_watch_case(lanes, index))
     strict_l = local_records_strict(lanes_meta, args.strict_local_records)

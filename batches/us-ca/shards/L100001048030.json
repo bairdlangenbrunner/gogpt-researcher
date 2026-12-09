@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100001048030",
+  "plant_name": "Badger Creek Limited power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:35:22-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054939",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Status check:\n\nThe EIA-860M table for October 2026, released November 24, 2026, still lists this unit as operating. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n\n- Row found: Plant 10650, generator GEN1, status OP, nameplate 46.0 MW, operating year 1991, technology Natural Gas Fired Combustion Turbine, owner entity WCAC Operating Company.\n- No planned retirement year, no retirement and no mothballing appear for this plant in the Planned, Retired or Canceled or Postponed sheets.\n- I did not search for a change of owner beyond this table."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.gridinfo.com/plant/badger-creek-limited/10650"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.gridinfo.com/plant/badger-creek-limited/10650",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "Backup Power:\n\n- Open https://www.gridinfo.com/plant/badger-creek-limited/10650.\n- Badger Creek Limited is described as a gas-fired cogeneration plant at 535 Fano Avenue in Bakersfield, Kern County, selling power to the grid.\n- The page does not use the words backup power. It implies the value no because it describes a plant that sells to the grid. So the confidence is medium."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table. No retirement or owner change was found. Backup Power is no, supported by a document that describes a grid plant. No document found that names a Major area."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Bakersfield",
+   "refs": [
+    "https://www.gridinfo.com/plant/badger-creek-limited/10650",
+    "https://www.google.com/maps/search/?api=1&query=35.48374,-119.02986"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.gridinfo.com/plant/badger-creek-limited/10650",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "milestones": [],
+   "note": "City:\n\n- Open https://www.gridinfo.com/plant/badger-creek-limited/10650. The page gives a Bakersfield address for the plant. A geocoder also places GEM's point on a Bakersfield street.\n- GridInfo is a lead site, so the confidence is medium. The map pin link for GEM's point is the second source."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet by plant code; no rows in the other sheets."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/badger-creek-limited/10650",
+   "used_for": [
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Page loaded and names the plant."
+  }
+ ]
+}
