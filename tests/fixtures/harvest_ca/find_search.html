@@ -1,0 +1,73 @@
+
+<div class="clearfix">
+    <input data-val="true" data-val-number="The field PageSize must be a number." data-val-required="The PageSize field is required." id="PageSize" name="PageSize" type="hidden" value="10" />
+    <input data-val="true" data-val-number="The field TotalNumberOfPages must be a number." data-val-required="The TotalNumberOfPages field is required." id="TotalNumberOfPages" name="TotalNumberOfPages" type="hidden" value="1" />
+    <input data-val="true" data-val-number="The field TotalNumberOfRecords must be a number." data-val-required="The TotalNumberOfRecords field is required." id="TotalNumberOfRecords" name="TotalNumberOfRecords" type="hidden" value="1" />
+    <input data-val="true" data-val-number="The field PageNumber must be a number." data-val-required="The PageNumber field is required." id="PageNumber" name="PageNumber" type="hidden" value="1" />
+
+            <div class="col-md-6 marginTop10 padding0 ">
+                <div class="resultItem marginLeftRight5 resultItemLong">
+                    <p><a title="View Details" class="facilityDetail" data-toggle="modal" href=".allListModal">115394</a></p>
+                    <p>Facility Name <span class="text-black">AES ALAMITOS, LLC</span></p>
+                    <p>Facility Address: <span class="text-black">690 N STUDEBAKER RD, LONG BEACH, CA 90803</span></p>
+                        <p>Status: <span class="text-black">ACTIVE</span></p>
+                                            <p><span class="text-black">RECLAIM</span></p>
+                                            <p><span class="text-black">TITLE V</span></p>
+                    
+                </div>
+            </div>
+
+
+
+    <input id="facilitiesIDS" name="facilitiesIDS" type="hidden" value=",115394" />
+
+</div>
+
+<hr />
+        <div class="row marginTop10 ">
+            <div class="col-sm-6">
+                <button class="btn btn-success squareButton btn-xs marginLeftRight5" onclick="ExportfacilityDetails()">
+                    <i class="fa fa-file-excel marginRight10"></i>Export all records to Excel
+                </button>
+            </div>
+
+            <div class="col-sm-6 text-right paddingTop topMargin10-xs text-left-xsImp ">
+                <i id="facilityPagingLoader" class="fa fa-spin fa-spinner hideMe valginTop marginTop7"></i>
+                <ul class="pagination gridPagination text-0dot8em marginLeftRight5 facilityPager Pager "></ul>
+
+            </div>
+        </div>
+<script>
+    $(".facilityDetail").on("click", function () {
+        //alert("test");
+        $('#emissionsResultGrid').html("");
+        $('#NovListData').html("");
+        $('#NCListData').html("");
+        $('#HeardebuingBoardData').html("");
+        $('#transportationDetail').html("");
+        $('#EquipmentListAccordion').collapse('hide');
+        $('#complianceAccordion').collapse('hide');
+        $('#emissionsAccordion').collapse('hide');
+        $('#transportationAccordion').collapse('hide');
+        $('#documentsAccordion').collapse('hide');
+        $('#hearingBoardAccordion').collapse('hide');
+        $('#facilityDetail').html("");
+        $("#facilityNameh4").html("");
+        var id = $(this)[0].innerHTML;
+        if (id != "") {
+            $("#AllListAccordion").hide();
+            $("#FacilityDetailMainLoader").show();
+            $('#facilityDetail').load(jsonAppConfigdata.WebBaseUrl + "Facility/FacilityDetail/" + "?" + "facilityid=" + id);
+            var reRouteUrlObject = { Page: "FaclityDetail", Url: baseUrl + "/facility/AQMDsearch?facilityID=" + id };
+            history.pushState(reRouteUrlObject, reRouteUrlObject.Page, reRouteUrlObject.Url);
+        }
+    });
+    $(".facilityDetail").hover(function () {
+        //alert("test");
+        //$('#facilityDetail').html("");
+        var id = $(this)[0].innerHTML;
+        if (id != "") {
+            OpenFacilityMapPopup(id);
+        }
+    });
+</script>

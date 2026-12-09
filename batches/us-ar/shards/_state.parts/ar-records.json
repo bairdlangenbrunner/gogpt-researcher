@@ -1,0 +1,1251 @@
+{
+ "meta": {
+  "task": "ar-records",
+  "model": "claude-sonnet-5-5",
+  "generated": "2026-12-08T18:23:33",
+  "done": true,
+  "urls_attempted": 30,
+  "urls_verified": 29,
+  "searched": [
+   "Read the unmatched permit list, facility list and draft permit list from the Division of Environmental Quality harvest.",
+   "Downloaded and read the newest permit for each retired or proposed power site and each data center site.",
+   "Read commission docket 25-066-U application, order and two quarterly reports in full.",
+   "Read the 13 unmatched generation dockets by style and filing list.",
+   "Read the Conway April 14, 2026 agenda for Independence ownership shares.",
+   "Read the October 2026 federal monthly generator file for Arkansas.",
+   "Searched the web for Groot, AVAIO, Benthaus and Elkins."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Independence Gas Plant",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arkansas",
+    "Local area (taluk, county)": "Independence",
+    "City": "Newark",
+    "Other Name(s)": "IGP 3-6; Independence Gas Plant Units 3-6",
+    "Latitude": "35.67815",
+    "Longitude": "-91.407736",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Arkansas Electric Cooperative Corp [75%]; unknown [25%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=35.67815,-91.407736",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf"
+    ],
+    "Owners Data Source": [
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+     "https://media.conwayarkansas.gov/media/2025/12/April-14-2026-City-Council-Agenda.pdf"
+    ],
+    "links": [
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Commission Order No. 4 of June 15, 2026 in docket 25-066-U. Page 4 says the proposed facility is Independence Gas Plant Units Three through Six with a nominal output of approximately 1,499 MW. Finding 16 on page 64 says AECC is granted a CECPN to construct, own and operate it."
+    },
+    {
+     "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "AECC application filed December 17, 2025, document 17 of docket 25-066-U. Paragraph 6 says two 1x1 combined cycle blocks, each with a Siemens SGT6-9000HL combustion turbine (units 3 and 5) and a steam turbine (units 4 and 6). Paragraph 10 gives block timing: one block July 2030 and the second block fourth quarter 2030."
+    },
+    {
+     "url": "https://www.google.com/maps?q=35.67815,-91.407736",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 35.67815, -91.407736, the coordinates GEM holds for the Independence Steam Station. The application says the new plant is on a portion of that site, so the point is approximate."
+    },
+    {
+     "url": "https://media.conwayarkansas.gov/media/2025/12/April-14-2026-City-Council-Agenda.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Conway City Council agenda of April 14, 2026. The ordinance text names the Independence Combined Cycle Gas Plant Ownership Agreement. The share table lists Conway at 4 percent, Jonesboro at 15 percent, West Memphis at 2 percent and Osceola at 0.5 percent."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "June",
+     "sources": [
+      "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "The Arkansas Public Service Commission approved this plant on June 15, 2026 in docket 25-066-U. Order No. 4, page 4, describes two combined cycle gas turbines with heat recovery and a steam turbine, about 1,499 MW, with fuel pipeline of about eight miles. Page 64 finding 16 grants the certificate of environmental compatibility and public need. The application says AECC will own about 75 percent, and the order on page 4 says the co-owners are the City of Conway, Jonesboro City Water and Light, the City of West Memphis and the City of Osceola. The shares are AECC 74.935 percent and co-owners 25.065 percent in the testimony summary in the order. The Conway agenda shows Osceola selling its share to AECC, so the co-owner split is Conway, Jonesboro and West Memphis only. Those three cities are not in the entity system, so the 25 percent is shown as unknown and the entity names need to be created or matched before saving. Status is pre-construction. The certificate is granted, the air permit has been through public notice, the interconnection requests are filed, and AECC said it expected to start construction on or before October 15, 2026 once the federal Rural Utilities Service issued its finding of no significant impact. No document found says work has begun. GEM already has the coal Independence Steam Station at this site, with Warda Ajaz's edits of December 7, 2026 untouched. This is a new gas plant and not a conversion, so it is staged as a separate plant. A question about that choice is in the qa list.",
+   "action": "Create the plant Independence Gas Plant in Independence County with the two combined cycle unit rows below.",
+   "units": [
+    {
+     "unit_name": "CC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "749.5",
+      "Start year": "2030"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf"
+      ],
+      "Status Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Commission Order No. 4 of June 15, 2026 in docket 25-066-U. Page 4 says the proposed facility is Independence Gas Plant Units Three through Six with a nominal output of approximately 1,499 MW. Finding 16 on page 64 says AECC is granted a CECPN to construct, own and operate it."
+      },
+      {
+       "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "AECC application filed December 17, 2025, document 17 of docket 25-066-U. Paragraph 6 says two 1x1 combined cycle blocks, each with a Siemens SGT6-9000HL combustion turbine (units 3 and 5) and a steam turbine (units 4 and 6). Paragraph 10 gives block timing: one block July 2030 and the second block fourth quarter 2030."
+      },
+      {
+       "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "AECC second quarterly approvals report of October 1, 2026. The table row for the air permit says the modified Title V application was deemed complete and public notice was published August 9, 2026. The row for the Midcontinent Independent System Operator says two generator interconnection requests were filed September 28, 2026."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit CC1 is the first combined cycle block, AECC's units 3 and 4: one Siemens SGT6-9000HL combustion turbine and one steam turbine. The order gives one total of about 1,499 MW for both blocks and no split, so each block is shown as half, 749.5 MW. Fuel is natural gas with ultra-low sulfur diesel as backup, from page 4 of the order. Start year 2030 is from the application, which targets one block in July 2030 and the other in the fourth quarter of 2030, and the order and the commission's later filings keep the year-end 2030 date."
+    },
+    {
+     "unit_name": "CC2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "749.5",
+      "Start year": "2030"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf"
+      ],
+      "Status Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Commission Order No. 4 of June 15, 2026 in docket 25-066-U. Page 4 says the proposed facility is Independence Gas Plant Units Three through Six with a nominal output of approximately 1,499 MW. Finding 16 on page 64 says AECC is granted a CECPN to construct, own and operate it."
+      },
+      {
+       "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "AECC application filed December 17, 2025, document 17 of docket 25-066-U. Paragraph 6 says two 1x1 combined cycle blocks, each with a Siemens SGT6-9000HL combustion turbine (units 3 and 5) and a steam turbine (units 4 and 6). Paragraph 10 gives block timing: one block July 2030 and the second block fourth quarter 2030."
+      },
+      {
+       "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "AECC second quarterly approvals report of October 1, 2026. The table row for the air permit says the modified Title V application was deemed complete and public notice was published August 9, 2026. The row for the Midcontinent Independent System Operator says two generator interconnection requests were filed September 28, 2026."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit CC2 is the second combined cycle block, AECC's units 5 and 6: one Siemens SGT6-9000HL combustion turbine and one steam turbine. The order gives one total of about 1,499 MW for both blocks and no split, so each block is shown as half, 749.5 MW. Fuel is natural gas with ultra-low sulfur diesel as backup, from page 4 of the order. Start year 2030 is from the application, which targets one block in July 2030 and the other in the fourth quarter of 2030, and the order and the commission's later filings keep the year-end 2030 date."
+    }
+   ],
+   "record_id": "us-ar:new:independence-gas-plant"
+  },
+  {
+   "plant_name": "Elkins Generating Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arkansas",
+    "Local area (taluk, county)": "Washington",
+    "City": "Elkins",
+    "Other Name(s)": "Elkins CT Plant",
+    "Latitude": "35.97101",
+    "Longitude": "-94.00205",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Arkansas Electric Cooperative Corp [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=35.97101,-94.00205",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf"
+    ],
+    "Owners Data Source": [
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.gridinfo.com/plant/elkins-generating-center/56489"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit 2129-AR-1 is issued to Arkansas Electric Cooperative Corporation, Elkins CT Plant, AR Highway 16 and Washington County Road 49, Elkins. Section I lists the Universal Transverse Mercator point 3981197.63 north, 409652.80 east, zone 15."
+    },
+    {
+     "url": "https://www.google.com/maps?q=35.97101,-94.00205",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 35.97101, -94.00205, converted from the permit's Universal Transverse Mercator point. Location is approximate."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "October 2026 monthly generator file, Operating sheet, entity Arkansas Electric Coop Corp, plant Elkins Generating Center, generators A, B and C."
+    },
+    {
+     "url": "https://www.gridinfo.com/plant/elkins-generating-center/56489",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A plant database page that lists Elkins Generating Center with three generators. It is a lead site and is used only to confirm the name."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2010",
+     "period": "May",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "GEM has no Elkins plant in the unfiltered export. The Energy Information Administration file lists three operating natural gas combustion turbines of 22.0 MW each, 66 MW in total, owned by Arkansas Electric Coop Corp, in Washington County. The Division of Environmental Quality permit of January 13, 2020 says six trailer-mounted LM2500 turbines of about 20 MW each were installed, with the first three in 2007. The federal file shows three. A question about the count is in the qa list. The 2007 start-up in the permit differs from the 2010 and 2013 years in the federal file. The federal file is used because it is dated by unit. Coordinates come from the permit's point and are approximate.",
+   "action": "Create the plant Elkins Generating Center with the three unit rows below.",
+   "units": [
+    {
+     "unit_name": "A",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "22.0",
+      "Start year": "2010"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Environmental Quality minor source permit 2129-AR-1 for the Arkansas Electric Cooperative Corporation Elkins CT Plant, Washington County. The process description says refurbished simple-cycle General Electric LM2500 combustion turbines burning natural gas."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Energy Information Administration monthly generator file of October 2026, Operating sheet, plant Elkins Generating Center, generator A, 22.0 MW nameplate, natural gas combustion turbine, operating May 2010."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2010",
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Generator A in the Operating sheet of the October 2026 monthly file: 22.0 MW nameplate, operating May 2010. Technology is gas turbine because the permit names simple-cycle LM2500 turbines. The dropdown has no aeroderivative choice."
+    },
+    {
+     "unit_name": "B",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "22.0",
+      "Start year": "2010"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Environmental Quality minor source permit 2129-AR-1 for the Arkansas Electric Cooperative Corporation Elkins CT Plant, Washington County. The process description says refurbished simple-cycle General Electric LM2500 combustion turbines burning natural gas."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Energy Information Administration monthly generator file of October 2026, Operating sheet, plant Elkins Generating Center, generator B, 22.0 MW nameplate, natural gas combustion turbine, operating May 2010."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2010",
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Generator B in the Operating sheet of the October 2026 monthly file: 22.0 MW nameplate, operating May 2010. Technology is gas turbine because the permit names simple-cycle LM2500 turbines. The dropdown has no aeroderivative choice."
+    },
+    {
+     "unit_name": "C",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "22.0",
+      "Start year": "2013"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Environmental Quality minor source permit 2129-AR-1 for the Arkansas Electric Cooperative Corporation Elkins CT Plant, Washington County. The process description says refurbished simple-cycle General Electric LM2500 combustion turbines burning natural gas."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Energy Information Administration monthly generator file of October 2026, Operating sheet, plant Elkins Generating Center, generator C, 22.0 MW nameplate, natural gas combustion turbine, operating May 2013."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2013",
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "Generator C in the Operating sheet of the October 2026 monthly file: 22.0 MW nameplate, operating May 2013. Technology is gas turbine because the permit names simple-cycle LM2500 turbines. The dropdown has no aeroderivative choice."
+    }
+   ],
+   "record_id": "us-ar:new:elkins-generating-center"
+  },
+  {
+   "plant_name": "Groot West Memphis Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arkansas",
+    "Local area (taluk, county)": "Crittenden",
+    "City": "West Memphis",
+    "Other Name(s)": "Project Pyramid; Groot LLC data center",
+    "Latitude": "35.10979",
+    "Longitude": "-90.21816",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Groot LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=35.10979,-90.21816",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+    ],
+    "Owners Data Source": [
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+    ],
+    "links": [
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true,
+     "note": "Division of Environmental Quality initial Title V permit 2507-AOP-R0 to Groot LLC, issued January 5, 2026, valid to January 4, 2031. The PDF uses a font that the text checker cannot read, so the verifier did not find the number 232. I decoded the text by hand. Section II Process Description: permitted to operate up to 238 diesel and hydrotreated vegetable oil emergency engines, source numbers SN-01 to SN-05. Specific Conditions, SN-01 description: 232 individual Tier 2 engines powering emergency generators."
+    },
+    {
+     "url": "https://www.google.com/maps?q=35.10979,-90.21816",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 35.10979, -90.21816, converted from the permit's Universal Transverse Mercator point 3888760.02 north, 753541.6 east, zone 15. Approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "January",
+     "sources": [
+      "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched permit 2507-AOP-R0 and news on the Groot LLC West Memphis campus; the permit gives engine counts and pounds of pollutant per hour but no kilowatt or megawatt rating, and no news report gives one.",
+    "Start year": "Searched the permit and news; neither gives a start year for the engines."
+   },
+   "researcher_notes": "The data center script reported no generators for this site because the permit text is in an unreadable font. Read by hand, the permit lists 232 emergency generator engines at SN-01, two at SN-02, two fire pump engines at SN-03, and one engine each at SN-04 and SN-05. Fire pumps are not counted as generators here. Groot LLC is a data hosting center near West Memphis that news reports link to Google. Each of the 232 engines is limited to 76.3 pounds of nitrogen oxides per hour in the emissions table in Specific Condition 1, which points to engines of several megawatts each, so the site clearly exceeds 50 MW, but the permit gives no rating and capacity is left blank. A second permit revision, 2507-AOP-R1, was deemed complete on October 2, 2026 and its list of equipment is not available without a SEEK sign-in. Groot LLC and the Google link are not an exact match in the entity system, so the owner is the permittee. The data center step may also have answered this site, so the merge needs to keep one record.",
+   "action": "Create the plant Groot West Memphis Data Center power station with the engine unit row below. Fill the capacity from the engine ratings once DEQ or the developer gives them.",
+   "units": [
+    {
+     "unit_name": "EG1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "232",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+      ],
+      "Status Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+      ],
+      "Captive Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true,
+       "note": "Division of Environmental Quality initial Title V permit 2507-AOP-R0 to Groot LLC, issued January 5, 2026, valid to January 4, 2031. The PDF uses a font that the text checker cannot read, so the verifier did not find the number 232. I decoded the text by hand. Section II Process Description: permitted to operate up to 238 diesel and hydrotreated vegetable oil emergency engines, source numbers SN-01 to SN-05. Specific Conditions, SN-01 description: 232 individual Tier 2 engines powering emergency generators."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "January",
+       "sources": [
+        "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "EG1 is the source SN-01 group the permit describes as 232 individual Tier 2 engines powering emergency generators. Fuel is diesel or hydrotreated vegetable oil. The two engines at SN-02 and the single engines at SN-04 and SN-05 are further generators of unknown rating that the merge can add as a second unit."
+    }
+   ],
+   "record_id": "us-ar:new:groot-west-memphis-data-center-power-station"
+  },
+  {
+   "plant_name": "SF ARK1 Clarksville Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arkansas",
+    "Local area (taluk, county)": "Johnson",
+    "City": "Clarksville",
+    "Other Name(s)": "SF ARK1, LLC data center campus",
+    "Latitude": "35.46186",
+    "Longitude": "-93.44002",
+    "Location accuracy": "approximate",
+    "Owner(s)": "SF ARK1 LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=35.46186,-93.44002",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+    ],
+    "Owners Data Source": [
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+    ],
+    "links": [
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Draft minor source air permit 2518-A for SF ARK1, LLC, Clarksville, Johnson County, draft date December 4, 2026. Section II Process Description: the facility is permitted to operate 14 3.3-megawatt diesel emergency generators, SN-01 to SN-14, and four 2.25-megawatt diesel emergency generators, SN-15 to SN-18."
+    },
+    {
+     "url": "https://www.google.com/maps?q=35.46186,-93.44002",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 35.46186, -93.44002, converted from the permit's Universal Transverse Mercator point 3924352.04 north, 460073.96 east, zone 15, at 101 Tech River Valley Road. Approximate."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "December",
+     "sources": [
+      "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the draft permit; it gives no start year for the generators."
+   },
+   "researcher_notes": "The draft permit of December 4, 2026 covers a four-building data center campus. Section II Process Description lists 14 diesel generators of 3.3 MW and four of 2.25 MW. That sums to 46.2 MW plus 9.0 MW, 55.2 MW, above the 50 MW threshold. This is a backup engine fleet. GEM's Solaris Power Plant is also at Clarksville and is a 660 MW natural gas plant for a data center. The campus is probably the same but the permit does not name Solaris, so this is staged as its own backup fleet and the merge should check whether the two are one campus. The entity SF ARK1 LLC is not in the entity system.",
+   "action": "Create the plant SF ARK1 Clarksville Data Center power station with the two engine unit rows below.",
+   "units": [
+    {
+     "unit_name": "EG1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "14",
+      "Capacity Per Engine": "3.3",
+      "Capacity (MW)": "46.2",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Status Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Captive Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Draft minor source air permit 2518-A for SF ARK1, LLC, Clarksville, Johnson County, draft date December 4, 2026. Section II Process Description: the facility is permitted to operate 14 3.3-megawatt diesel emergency generators, SN-01 to SN-14, and four 2.25-megawatt diesel emergency generators, SN-15 to SN-18."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "December",
+       "sources": [
+        "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "EG1 is generators SN-01 to SN-14, 14 diesel generators of 3.3 MW each, from Section II of the draft permit."
+    },
+    {
+     "unit_name": "EG2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "4",
+      "Capacity Per Engine": "2.25",
+      "Capacity (MW)": "9.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Status Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Captive Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Draft minor source air permit 2518-A for SF ARK1, LLC, Clarksville, Johnson County, draft date December 4, 2026. Section II Process Description: the facility is permitted to operate 14 3.3-megawatt diesel emergency generators, SN-01 to SN-14, and four 2.25-megawatt diesel emergency generators, SN-15 to SN-18."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "December",
+       "sources": [
+        "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "EG2 is generators SN-15 to SN-18, four diesel generators of 2.25 MW each, from Section II of the draft permit."
+    }
+   ],
+   "record_id": "us-ar:new:sf-ark1-clarksville-data-center-power-station"
+  },
+  {
+   "plant_name": "AVAIO Leo Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arkansas",
+    "Local area (taluk, county)": "Pulaski",
+    "City": "Wrightsville",
+    "Other Name(s)": "AVAIO Project Leo; ADP Little Rock Data Hub",
+    "Latitude": "34.6256",
+    "Longitude": "-92.2168",
+    "Location accuracy": "approximate",
+    "Owner(s)": "AVAIO Digital Partners [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=34.6256,-92.2168",
+     "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+    ],
+    "Owners Data Source": [
+     "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+    ],
+    "links": [
+     "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Talk Business article of February 2026. It says AVAIO also has plans for a gas plant with more than 500 megawatts of behind-the-meter generation and a 75-megawatt solar array on site, for its Project Leo data center."
+    },
+    {
+     "url": "https://www.google.com/maps?q=34.6256,-92.2168",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Google Maps pin at 34.6256, -92.2168 in Wrightsville. The exact site is not given, so the point is only the town. Approximate."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "February",
+     "sources": [
+      "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the Talk Business reports, local news and the Division of Environmental Quality application list; none names the turbine design.",
+    "Start year": "Searched the same reports; none gives a start year for the gas plant.",
+    "Captive Data Source": "No separate document."
+   },
+   "researcher_notes": "One trade press article says AVAIO has plans for a gas plant with more than 500 megawatts of behind-the-meter generation at its Project Leo data center near Wrightsville in Pulaski County. Capacity is entered as 500 and the article says more than. A local TV station quoted an unnamed source who said there are no plans for onsite gas turbines, so the plan is unconfirmed. The permit system lists an application from ADP Little Rock Data Hub, LLC, the developer's company, for a new Title V major source, received June 18, 2026 and in review; the application is behind a SEEK sign-in, so its engine or turbine list was not read. AVAIO Digital Partners is not an exact match in the entity system, which holds AVAIO MPL Special and AVAIO capital. The merge should settle the owner.",
+   "action": "Create the plant AVAIO Leo Data Center power station with the unit row below if the merge keeps it.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "500",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+      ],
+      "Status Data Source": [
+       "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+      ],
+      "Capacity Data Source": [
+       "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+      ],
+      "Captive Data Source": [
+       "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Talk Business article of February 2026. It says AVAIO also has plans for a gas plant with more than 500 megawatts of behind-the-meter generation and a 75-megawatt solar array on site, for its Project Leo data center."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "February",
+       "sources": [
+        "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the gas plant the Talk Business article describes as more than 500 megawatts of behind-the-meter generation."
+    }
+   ],
+   "record_id": "us-ar:new:avaio-leo-data-center-power-station"
+  }
+ ],
+ "newunits": [],
+ "monitor": [
+  {
+   "plant_name": "Benthaus Texarkana data center",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "",
+   "capacity_mw": "200",
+   "refs": {
+    "links": [
+     "https://theenergymag.com/news/market-news/arkansas-ai-200-megawatt"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://theenergymag.com/news/market-news/arkansas-ai-200-megawatt",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Energy Magazine article on the Miller County campus north of Texarkana: up to 200 megawatts across about 3,000 acres, with a 48 megawatt electric service agreement for the first phase."
+    }
+   ],
+   "researcher_notes": "The article says the site has pipeline gas that could support onsite generation but gives no generator size. Entergy and SWEPCO plan lists and the Miller County quorum court records were not reachable by script. A person opens the Miller County quorum court agenda and searches for Benthaus."
+  },
+  {
+   "plant_name": "ADP Little Rock Data Hub",
+   "gem_plant_id": "",
+   "watch_case": "duplicate_check",
+   "recheck_by": "2027-01",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "ADP Little Rock Data Hub, LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Talk Business article on AVAIO Project Leo near Wrightsville; the permit system company name ADP Little Rock Data Hub, LLC is the AVAIO developer company according to local news about its lawsuit against Pulaski County."
+    }
+   ],
+   "researcher_notes": "Division of Environmental Quality application 2517-AOP-R0 for ADP Little Rock Data Hub, LLC in Little Rock, Pulaski County, Title V major source, new permit, received June 18, 2026, administratively complete June 22, 2026, status in review. It is almost certainly the same site as the AVAIO add in this file. The application is behind a SEEK sign-in, so a person needs to request it from DEQ Air Permits to read the engine or turbine list."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100000103794",
+   "plant_name": "Independence Steam Station",
+   "concern_type": "structure",
+   "question": "Should the new Independence combined cycle blocks be a separate plant or new units on the Independence Steam Station record?",
+   "finding": "AECC calls the project Independence Gas Plant Units 3 to 6 and builds it beside the coal station on part of the same site. It is a new build and not a conversion, with its own turbines and an ownership split that differs from the coal plant.",
+   "recommendation": "Keep Independence Gas Plant as a separate plant, as Jefferson Power Station is beside White Bluff, and link the two in Notes.",
+   "researcher_notes": "Order No. 4, page 4 of docket 25-066-U, and the application paragraph 6.",
+   "refs": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Order No. 4 page 4."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Elkins Generating Center",
+   "concern_type": "unit_count",
+   "question": "Does Elkins have three turbines or six?",
+   "finding": "The Energy Information Administration lists three 22 MW units, 66 MW. The Division of Environmental Quality permit 2129-AR-1 of January 13, 2020 says six trailer-mounted LM2500 turbines of about 20 MW each were installed.",
+   "recommendation": "Stage three units now. Ask AECC or DEQ Air Permits for the installed turbine count, and add three more units if six are on site.",
+   "researcher_notes": "Permit 2129-AR-1 Process Description; October 2026 monthly file Operating sheet, generators A to C.",
+   "refs": [
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Process Description paragraph 2."
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Operating sheet."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "deq-pds": {
+    "status": "searched",
+    "how": "Opened the harvest summary of 36 unmatched power-like facilities in work/permits/_unmatched.md and the facility list, then downloaded and read the newest permit PDF for each site that could hold generators and checked each against the unfiltered export and the Energy Information Administration retired list.",
+    "found": "Voided and long gone, all before 2020 or never built: Entergy Harvey Couch, Lynch, Mabelvale, Moses, Ritchie (retired 2011 to 2016 in the federal Retired sheet), Blytheville (voided permit 0155-AOP-R0, no federal record), Duke Energy Jackson 1998-AOP-R0 (two GE 7FA turbines, 620 MW proposed near Newport, voided), AES Cypress 1957-AOP-R0 (540 MW proposed at Dell, voided), GenPower Keo 1963-AOP-R0 and Tenaska Arkansas 1959-AOP-R0 (both proposed in Keo around 2001, voided, never built). Osceola city generators were 1.6 MW engines, Paragould is 33 MW in total, PowerSecure Nashville 8 MW, Grannis 2.2 MW and Hot Springs 0.5 MW, all under 50 MW. Plum Point is the coal plant already in GEM. Walmart Bentonville has 12 diesel generators of about 2.4 MW, under 50 MW. Armbruster and the other compressor stations, Liberty foods, North Arkansas Electric Cooperative, River Valley Animal Foods, NLR Energy Logistics (ethanol terminal), VBM Legacy (landfill gas upgrading), Huxtable pumping station and Arkansas Nuclear One have no 50 MW gas or oil generation. Added: Groot LLC and SF ARK1 data center backup fleets.",
+    "read": [
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1957-AOP-R0.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1963-AOP-R0.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1959-AOP-R0.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1998-AOP-R0.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2019-AR-2.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2163-A.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1988-A.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2273-A.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2392-A.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2512-A.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf",
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+     "scopes/us-ar/work/permits/_unmatched.md",
+     "batches/us-ar/harvest/facilities.json"
+    ],
+    "date": "2026-12-08"
+   },
+   "deq-applications": {
+    "status": "searched",
+    "how": "Read the application rows inside _unmatched.md for every unmatched facility and the ADP Little Rock Data Hub row.",
+    "found": "ADP Little Rock Data Hub Title V application 2517-AOP-R0 received June 18, 2026, in review, no equipment list available, recorded as a monitor item. Groot LLC R1 modification deemed complete October 2, 2026.",
+    "read": [
+     "scopes/us-ar/work/permits/_unmatched.md"
+    ],
+    "date": "2026-12-08"
+   },
+   "deq-drafts": {
+    "status": "searched",
+    "how": "Read all 18 draft permits in _notices.md and opened the SF ARK1 draft in full.",
+    "found": "SF ARK1, LLC Clarksville draft 2518-A of December 4, 2026 is a data center with 55.2 MW of diesel generators, added. The other 17 drafts are renewals or changes at factories, a landfill, a cement plant and a terminal, with no new generation at 50 MW.",
+    "read": [
+     "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf",
+     "scopes/us-ar/work/permits/_notices.md"
+    ],
+    "date": "2026-12-08"
+   },
+   "seek-public-notices": {
+    "status": "searched",
+    "how": "Read the four open SEEK notices in _notices.md.",
+    "found": "Two pipeline compressor water permits and two private water planning notices; no power plant.",
+    "read": [
+     "scopes/us-ar/work/permits/_notices.md"
+    ],
+    "date": "2026-12-08"
+   },
+   "seek-documents": {
+    "status": "blocked",
+    "how": "Needs a sign-in. The scope entry records that every list service except the public notices answers 401 without an account.",
+    "found": "The Groot R1 and ADP Little Rock Data Hub applications are in SEEK and were not read.",
+    "read": [],
+    "date": "2026-12-08"
+   },
+   "apsc-ols": {
+    "status": "searched",
+    "how": "Opened the docket pages and filed PDFs for 25-066-U in full, the 13 unmatched generation dockets in psc_dockets.json by style and filing list, and downloaded the application documents 17, 19 and 20.",
+    "found": "25-066-U: certificate granted June 15, 2026, added as Independence Gas Plant. 25-040-U and 25-036-U are the ownership and property agreements for Independence and White Bluff, no new units. 22-065-U is the Turk plant certificate, already in GEM as coal. 22-086-U is a useful lives review. 23-039-U, 23-085-U, 24-102-U, 25-026-U and 26-082-U are Oklahoma Gas and Electric turbines built in Oklahoma. 24-045-U is the Naples plant in Morris County, Texas. 25-061-U is Black Hills gas pipelines. 26-060-TF is a self-generation tariff. 81-071-F is a 1981 cogeneration rules case.",
+    "read": [
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_19_1.pdf",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_20_1.pdf",
+     "batches/us-ar/harvest/psc_dockets.json"
+    ],
+    "date": "2026-12-08"
+   },
+   "apsc-filed-pdf": {
+    "status": "searched",
+    "how": "Downloaded the application and order PDFs for 25-066-U from the filed-document address.",
+    "found": "See apsc-ols.",
+    "read": [
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf"
+    ],
+    "date": "2026-12-08"
+   },
+   "local-records": {
+    "status": "searched",
+    "how": "Read the local records harvest in full and opened the Conway April 14, 2026 agenda for the Independence ownership shares.",
+    "found": "Conway agenda gives Independence shares: Conway 4 percent, Jonesboro 15 percent, West Memphis 2 percent, Osceola 0.5 percent selling to AECC. The AVAIO leads in Pulaski County records are land use and data center ordinance items with no generation. Little Rock, North Little Rock, Jefferson, Union, Miller, Hot Spring, Mississippi, Independence and Johnson county bodies cannot be reached by script, so Benthaus and the Newark and Clarksville records need a person to open each body's meeting page.",
+    "read": [
+     "https://media.conwayarkansas.gov/media/2025/12/April-14-2026-City-Council-Agenda.pdf",
+     "batches/us-ar/harvest/local_records.md",
+     "batches/us-ar/harvest/local_records.json"
+    ],
+    "date": "2026-12-08"
+   },
+   "industrial-cogeneration": {
+    "status": "searched",
+    "how": "Read the October 2026 Operating, Retired, Planned and Canceled sheets for Arkansas and compared with the unfiltered export.",
+    "found": "Industrial gas generation in Arkansas is Georgia-Pacific Crossett GEN4 at 25 MW (under threshold; its retired GEN5 and GEN6 are in GEM), Ashdown, Pine Bluff mill and Arkansas Pulp and Paper, all already in GEM. No industrial gas or oil plant of 50 MW is missing. The only operating gas plant at 50 MW or more missing from GEM was Elkins Generating Center, added.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-08"
+   },
+   "eia-860m": {
+    "status": "searched",
+    "how": "Read all Arkansas rows of the Operating, Planned, Retired and Canceled sheets.",
+    "found": "Missing from GEM: Elkins Generating Center. Retirements since 2020 beyond GEM: none of 50 MW. Canceled: Genova Arkansas and Hot Spring units 3 and 4, before 2020.",
+    "read": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "date": "2026-12-08"
+   },
+   "aecc": {
+    "status": "searched",
+    "how": "Read the commission order, application and quarterly reports for the Independence plant.",
+    "found": "See apsc-ols.",
+    "read": [
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+     "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf"
+    ],
+    "date": "2026-12-08"
+   }
+  },
+  "queues": {},
+  "ids_followup": {
+   "56489": {
+    "decision": "add",
+    "evidence": "Elkins Generating Center, federal plant 56489, three 22 MW gas turbines, not in GEM; added as a new plant.",
+    "gem_plant_id": ""
+   }
+  },
+  "data_centers": {
+   "groot-llc-west-memphis": {
+    "decision": "add",
+    "record_id": "us-ar:new:groot-west-memphis-data-center-power-station",
+    "plant_id": "",
+    "note": "232 emergency engines at SN-01 plus nine more; the data center script saw none because the permit text is in an unreadable font. Capacity blank.",
+    "checked": "2026-12-08"
+   },
+   "sf-ark1-llc-clarksville": {
+    "decision": "add",
+    "record_id": "us-ar:new:sf-ark1-clarksville-data-center-power-station",
+    "plant_id": "",
+    "note": "14 generators at 3.3 MW and 4 at 2.25 MW, 55.2 MW, draft permit 2518-A.",
+    "checked": "2026-12-08"
+   },
+   "walmart-edc-dgt-center-8-bentonville": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Permit 2273-A lists 12 diesel generators, nine at 3,210 or 3,286 horsepower and three at 2,172 horsepower engines, about 2.4 MW each, so about 28 MW in total.",
+    "checked": "2026-12-08"
+   },
+   "adp-little-rock-data-hub": {
+    "decision": "nothing_found",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Application behind SEEK; monitor item recorded.",
+    "checked": "2026-12-08"
+   }
+  },
+  "irp_plans": {},
+  "dedup": {
+   "us-ar:new:independence-gas-plant": {
+    "decision": "not_a_duplicate",
+    "evidence": "Checked GEM Arkansas plants. Independence Steam Station L100000103794 is the 1,800 MW coal station on the same site and is a different plant. White Bluff Unit 1 Timepoint 2 is a gas conversion at another site. No same-county add."
+   },
+   "us-ar:new:elkins-generating-center": {
+    "decision": "not_a_duplicate",
+    "evidence": "No Elkins plant in the unfiltered export under any name. Nearest GEM plants in Washington County: none."
+   },
+   "us-ar:new:groot-west-memphis-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No Groot or West Memphis plant in GEM. Dell power station is in Mississippi County, a different county. The Crittenden County ADP and Groot permits are separate companies."
+   },
+   "us-ar:new:sf-ark1-clarksville-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Solaris Power Plant L100001084866 is at Clarksville and is a 660 MW gas plant. The permit does not name it, so the merge should check whether it is the same campus. The diesel backup fleet is a different set of units."
+   },
+   "us-ar:new:avaio-leo-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No AVAIO plant in GEM. Nearest GEM plants in Pulaski and Jefferson counties are McClellan, Carl Bailey and Pine Bluff energy center, all older plants."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+   "used_for": [
+    "Independence"
+   ],
+   "outcome": "verified",
+   "note": "Order No. 4."
+  },
+  {
+   "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+   "used_for": [
+    "Independence"
+   ],
+   "outcome": "verified",
+   "note": "Application document 17."
+  },
+  {
+   "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf",
+   "used_for": [
+    "Independence"
+   ],
+   "outcome": "verified",
+   "note": "Second quarterly report."
+  },
+  {
+   "url": "https://media.conwayarkansas.gov/media/2025/12/April-14-2026-City-Council-Agenda.pdf",
+   "used_for": [
+    "Independence owners"
+   ],
+   "outcome": "verified",
+   "note": "Conway agenda."
+  },
+  {
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+   "used_for": [
+    "Elkins"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Elkins",
+    "retirements"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf",
+   "used_for": [
+    "Groot"
+   ],
+   "outcome": "verified",
+   "note": "Text checker cannot read the font; decoded by hand."
+  },
+  {
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf",
+   "used_for": [
+    "SF ARK1"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/",
+   "used_for": [
+    "AVAIO"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://theenergymag.com/news/market-news/arkansas-ai-200-megawatt",
+   "used_for": [
+    "Benthaus"
+   ],
+   "outcome": "verified",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Formal case list - Web Docket</title>
+		<meta http-equiv="X-UA-Compatible" content="IE=11">
+		<meta name="robots" content="noindex">
+	
+		
+		<link rel="stylesheet" href="images/Blue_WinNS.css">
+		
+
+		<style>
+			h2, .sub-text {text-align: center;}
+			/* Each case is three rows: pad every cell sideways, the first row on top and the last row underneath. */
+			tr.OddRow td, tr.EvenRow td, th.ListSubHeadRow {padding-left: 0.75em; padding-right: 0.75em;}
+			.record-first td {padding-top: 0.6em;}
+			.record-last td {padding-bottom: 0.6em;}
+			tr td.case-name, tr td.case-desc, th.case-indent {padding-left: 1.75em; padding-right: 1.5em;}
+			/* Title bar: same side padding as the rows, and no form margin pushing the column headings down. */
+			td.ListHeadRow {padding: 0.5em 0.75em;}
+			td.ListHeadRow form {margin: 0;}
+			th.head-last {padding-bottom: 0.5em;}
+			.case-name {font-weight: 600;}
+			.case-desc {color: #555;}
+			.error {color: #c00000;}
+			.info {color: #2f6f73;}
+			.error-list {max-width: 40rem; margin: 0 auto;}
+			.notification {padding: 0.5rem 0.875rem; background-color: #b1deee; font-size: 1rem; border-bottom: 2px solid #2584a7;}
+		</style>
+	</head>
+	<body class="legacy-tables">
+		
+			
+			<table width="100%" border="0" cellpadding="0" cellspacing="0">
+				<tr>
+					<td colspan="5" class="ListHeadRow">
+						<form name="SortForm" action="viewCaseForWebList.cfm" method="GET">
+							<input type="hidden" name="dteClosedOperator" value="">
+<input type="hidden" name="dteOriginalFilingCriteria" value="">
+<input type="hidden" name="dteOriginalFilingOperator" value="">
+<input type="hidden" name="CaseID" value="">
+<input type="hidden" name="memCaseDescrOperator" value="">
+<input type="hidden" name="CountyCriteria" value="">
+<input type="hidden" name="memCaseDescrCriteria" value="">
+<input type="hidden" name="txtCaseNameCriteria" value="">
+<input type="hidden" name="chkActiveCriteria" value="">
+<input type="hidden" name="txtCaseNumberCriteria" value="26-0108">
+<input type="hidden" name="dteClosedCriteria" value="">
+<input type="hidden" name="txtCaseNumberOperator" value="CONTAINS">
+<input type="hidden" name="CaseSearchFormSubmission" value="">
+<input type="hidden" name="txtCaseNameOperator" value="">
+
+							Formal Case List	&nbsp;&nbsp;&nbsp;(1 records)
+								&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label for="SortOrderSelect">Sort By</label> &nbsp;
+								<select name="SortOrder" id="SortOrderSelect" size="1">
+									<option value="1" selected>Case Number</option>
+									<option value="3">Case Name</option>
+									<option value="2">Date Filed</option>
+								</select>
+								<button type="submit">Sort</button>
+						</form>
+					</td>
+				</tr>
+				<tr>
+					<th valign="top" class="ListSubHeadRow" colspan="2">Case Number&nbsp;</th>
+					<th valign="top" class="ListSubHeadRow">Filed&nbsp;</th>
+					<th valign="top" class="ListSubHeadRow">Final&nbsp;</th>
+					
+					<th valign="top" class="ListSubHeadRow" colspan="1">&nbsp;</th>
+				</tr>
+				<tr>
+					<th valign="top" class="ListSubHeadRow case-indent" colspan="4">Case Name</th>
+					<th valign="top" class="ListSubHeadRow" colspan="1">&nbsp;</th>
+				</tr>
+				<tr>
+					<th valign="top" class="ListSubHeadRow case-indent head-last" colspan="4">Case Description</th>
+					<th valign="top" class="ListSubHeadRow head-last" colspan="1">&nbsp;</th>
+				</tr>
+
+				
+				
+					<tr class="OddRow record-first">
+						<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+						<td valign="bottom" height="25">02/13/2026&nbsp;</td>
+						<td valign="bottom" height="25">&nbsp;</td>
+					
+						<td valign="bottom" nowrap colspan="1">
+							<a href="tblCaseActivitiesList.cfm?CaseID=85785">Activities</a>	</td>
+					</tr>
+					<tr class="OddRow">
+						<td valign="top" colspan="4" class="case-name">Monongahela Power Company and The Potomac Edison Company</td>
+						<td valign="top" nowrap colspan="1">
+							<a target="_blank" href="tblCaseActivitiesCountSub.cfm?Caseid=85785">Count Prot/Sup</a>	</td>
+					</tr>
+					<tr class="OddRow record-last">
+						<td valign="top" colspan="4" class="case-desc">Application for a certificate of public convenience and necessity to construct and operate an approximate 1200 MV combined cycle gas plant at its existing Ft. Martin Power Station in Monongalia County, West Virginia and to construct 70 MW of solar generation at three sites.</td>
+						<td valign="top">
+						<a href="ViewStaffWithDivisionNameList.cfm?CaseID=85785">Staff</a> 
+						
+					   <br> <a href="rptCaseServiceListAddrOnly.cfm?CaseID=85785">Service List</a>
+						
+						</td>
+					</tr>
+				
+			</table>
+		
+	</body>
+</html>
