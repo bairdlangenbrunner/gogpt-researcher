@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Connecticut",
+      "postal": "ct",
+      "kind": "state",
+      "slug": "connecticut",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T16:26:35-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 1
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100000402087",
+      "plant_name": "Middletown power station",
+      "unit_name": "10",
+      "fields": {
+        "Unit name": "10",
+        "Fuel": "fossil liquids: fuel oil",
+        "Status": "operating",
+        "Capacity (MW)": "18.5",
+        "Turbine/Engine Technology": "gas turbine",
+        "Start year": "1966",
+        "Owner(s)": "Generation Bridge LLC [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Status Data Source": [
+          "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Capacity Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ],
+        "Owners Data Source": [
+          "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+        ],
+        "links": [
+          "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Federal monthly generator list for October 2026, Operating sheet, plant 562 Middletown, generator 10: 18.5 MW, technology petroleum liquids, prime mover GT (gas turbine), energy source DFO (distillate fuel oil), operating since August 1966, status out of service and not expected to return next year."
+        },
+        {
+          "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Generation Bridge annual report to the Siting Council of February 20, 2026: item 3 lists MIDDLETOWN 10 at 15.52 MW summer and 18.3 MW winter under 'Generation Bridge LLC is the owner of the following facilities', and the Middletown output table lists MID 10 in every year from 2020 to 2025."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "1966",
+          "period": "August",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ]
+        }
+      ],
+      "not_found": {
+        "Equipment Manufacturer/Model": "Searched the federal list, the Generation Bridge report and the Title V permit for Middletown; none names the turbine maker or model."
+      },
+      "researcher_notes": "Middletown power station has a small oil turbine, unit 10, that GEM lacks. GEM already tracks this plant and keeps small units at tracked plants, such as the 18.6 MW unit 10 at Devon Station, so it is added as a unit of the existing plant. The federal list for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 562, generator 10, reads 18.5 MW, gas turbine, distillate fuel oil, operating since August 1966. That list marks it out of service, but the owner's report to the Siting Council of February 20, 2026 at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF lists MIDDLETOWN 10 as an existing resource of 18.3 MW in winter, owned by Generation Bridge LLC, and its output table lists MID 10 for 2025. So the unit is proposed as operating, using the owner's newer report.",
+      "action": "Add unit 10 to Middletown power station with the values below.",
+      "tier": "high",
+      "checks": [],
+      "record_id": "L100000402087:new:10",
+      "source_task": "merge",
+      "country": "United States"
+    }
+  ]
+}

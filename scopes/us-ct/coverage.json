@@ -1,0 +1,135 @@
+[
+  {
+    "id": "deep-title-v",
+    "role": "permit_record",
+    "name": "Connecticut DEEP Title V operating permit page, with the New Source Review permits listed under each facility",
+    "url": "https://portal.ct.gov/deep/air/permits/title-v-operating-permit-program",
+    "what": "scopes/us-ct/harvest_permits.py reads every facility on the page (61 on 2026-12-09), its Title V permit and its New Source Review permits with the PDFs, and matches each to a GEM plant by name. Searched by name for every GEM plant. Output is batches/us-ct/harvest/facilities.json and scopes/us-ct/work/permits/<plant id>.md.",
+    "proof": {
+      "kind": "html",
+      "expect": "Kleen"
+    },
+    "human_wall": "DEEP posts online only the Title V permits, the New Source Review permits and the registrations. A minor-source air permit for an engine fleet (a data center, for example) is not posted. A person asks the DEEP Bureau of Air Management for a file review or a records request, naming the site address. GenConn Devon, GenConn Middletown, Capitol District and Killingly have no permit online."
+  },
+  {
+    "id": "deep-notices",
+    "role": "permit_notices",
+    "name": "Connecticut DEEP public notices of proposed individual permits",
+    "url": "https://portal.ct.gov/deep/public-notices/public-notices-proposed-actions---opportunity-for-comment/proposed-individual-permits",
+    "what": "harvest_permits.py reads every page of the list (about 22 open notices on 2026-12-09) and keeps notices for air permits for a generator, turbine or engine fleet. A notice lists only permits that went to public notice, so the permit record entry above covers the rest.",
+    "proof": {
+      "kind": "html",
+      "expect": "Proposed Individual Permits"
+    }
+  },
+  {
+    "id": "deep-notice-hub",
+    "name": "Connecticut DEEP public notices hub and the Environmental Monitor",
+    "url": "https://portal.ct.gov/deep/about/public-notices",
+    "what": "Open the hub for the air, water and land use notice lists and the Environmental Monitor (https://portal.ct.gov/ceq/environmental-monitor/environmental-monitor/environmental-monitor---current-issue). Search each for every GEM plant name and lead.",
+    "proof": {
+      "kind": "html",
+      "expect": "Public Notices"
+    }
+  },
+  {
+    "id": "csc-dockets-petitions",
+    "name": "Connecticut Siting Council docket and petition lists, pending matters and case pages",
+    "url": "https://portal.ct.gov/csc/decisions/petition-lists/petition-list-1500-1999",
+    "what": "scopes/us-ct/harvest_psc.py reads the static docket list (nos. 500 to 999), the petition lists (1000 to 1999) and each kept case page with its filed PDFs, keeps every generating facility case (gas, oil, fuel cell, trash to energy, emergency generators), and matches each to a GEM plant. Output is batches/us-ct/harvest/psc_dockets.json. Pending matters are at https://portal.ct.gov/csc/1_applications-and-other-pending-matters/pending-matters and the older docket list at https://portal.ct.gov/csc/decisions/docketlists/docket-list-nos1-499?archived=true.",
+    "proof": {
+      "kind": "html",
+      "expect": "PETITION NO"
+    }
+  },
+  {
+    "id": "pura-dockets",
+    "name": "Connecticut Public Utilities Regulatory Authority docket search",
+    "url": "https://www.dpuc.state.ct.us/SearchDB.nsf/XP_AllDocket_View.xsp?dbName=DOCKCURR.NSF&UT=Show+Everything",
+    "what": "Search the docket database by plant owner and by the words generation, peaker, procurement and integrated resources plan. Resource plan and procurement dockets and Eversource and United Illuminating filings are here.",
+    "proof": {
+      "kind": "html",
+      "expect": "Docket"
+    },
+    "human_wall": "The PURA search is an XPages application that shows at most 100 results and builds its results from a session, so it is not scripted. A person (or the Chrome step) runs the owner name searches and opens the dockets. The Siting Council harvest covers the generation siting cases."
+  },
+  {
+    "id": "epa-echo",
+    "name": "EPA ECHO air facility list for Connecticut, as a cross-check",
+    "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities",
+    "what": "harvest_permits.py reads the Connecticut power facility list (Clean Air Act programs, registry id and permit numbers) and the detailed facility report for each GEM plant. A cross-check on the state record, never the only record. Cite the report address.",
+    "proof": {
+      "kind": "json",
+      "expect": "Results"
+    }
+  },
+  {
+    "id": "local-planning-records",
+    "role": "local_records",
+    "name": "Town and city planning records for Connecticut (agendas, packets, minutes, zoning and wetlands applications, special permits, tax agreements)",
+    "url": "https://www.milfordct.us/AgendaCenter",
+    "what": "scopes/us-ct/harvest_local.py reads every agenda, packet and minutes file since 2024-01-01 from the CivicPlus Agenda Center bodies (Milford, Middletown, Bristol) and searches each for every GEM plant and lead name and the power and data center terms. Output is batches/us-ct/harvest/local_records.md. Opened for every lead and every in-development plant. Leads to open by hand: Plainfield (SMART trash-to-energy petition), Bristol and New Britain (data centers with fuel cells), Killingly, Montville and Waterbury.",
+    "proof": {
+      "kind": "html",
+      "expect": "Agenda"
+    },
+    "human_wall": "Wallingford, Windsor Locks, Bridgeport, Killingly, Waterbury, Plainfield, New Britain and Montville answer 404 on /AgendaCenter, Hartford and New Haven answer 403 and Oxford did not connect on 2026-12-09. A person or the Chrome step opens each town's own meeting page and searches it."
+  },
+  {
+    "id": "market ISO-NE",
+    "name": "ISO New England interconnection request queue (public queue file and the older IRTT report)",
+    "url": "https://www.iso-ne.com/system-planning/interconnection-service/interconnection-request-queue/",
+    "what": "No reader is built for ISO New England, so it is read by hand. The public queue file downloads without a sign-in from https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx (sheet Public Queue, header on row 3, about 47 rows on 2026-12-09, columns include status, fuel type, county, state and interconnection location). Read every Connecticut row that is gas, oil or fuel not shown and answer each in coverage.json under queues as 'market ISO-NE'. Older requests are in the IRTT report at https://irtt.iso-ne.com/reports/external. How to read the file: https://askiso.iso-ne.com/s/article/How-do-I-read-the-public-version-of-the-ISO-Queue. Batteries are never staged.",
+    "proof": {
+      "kind": "html",
+      "expect": "Interconnection"
+    }
+  },
+  {
+    "id": "eia-860m",
+    "name": "EIA-860M monthly generator inventory",
+    "url": "https://www.eia.gov/electricity/data/eia860m/",
+    "what": "match_ids.py joins the newest monthly file to the export and lists EIA plants GEM lacks (gate ids_followup).",
+    "proof": {
+      "kind": "html",
+      "expect": "860M"
+    }
+  },
+  {
+    "id": "data-centers",
+    "name": "Data center backup generator fleets and on-site gas",
+    "url": "https://portal.ct.gov/deep/about/public-notices",
+    "what": "data_center_fleets.py --state Connecticut lists every data center site from the permit harvest, ECHO and the local records, with its summed backup engine nameplate. A site at 50 MW or more, or with generators and an unknown size, is an add and is answered in coverage.json under data_centers.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "captive-lng",
+    "name": "Captive LNG workbook and the LNG tracker download",
+    "url": "https://globalenergymonitor.org/projects/global-gas-infrastructure-tracker/",
+    "what": "captive_lng.py --state Connecticut joins the LNG team's workbook (work profile, cached a week) to Connecticut plants and writes work/captive_ct.json. Do not cite the tracker page.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "irp-plans",
+    "name": "Connecticut resource plans",
+    "url": "https://portal.ct.gov/DEEP/Energy/Integrated-Resource-Planning/Integrated-Resource-Planning",
+    "what": "Use scopes/us-ct/irp_plans.json, read in full by irp_plans.py with every alternative portfolio. Gaps are listed in the file.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "business-registry",
+    "name": "Connecticut Secretary of the State business records (business.ct.gov)",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch",
+    "what": "Owner names and project company officers for a new project. Not scripted.",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "The search is a form with a verification step. A person looks up each project company a lead names."
+  }
+]

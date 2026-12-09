@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100000401751",
+  "plant_name": "Bridgeport Energy Project",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:57:20-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401780",
+   "unit_name": "BPE1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/bridgeport_energy/p015-0256tv.pdf?rev=ac292007f8564c46ab58ebb864a958f0&hash=9EB1BFC5119E6F9BF6AFA96D383E5052"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/bridgeport_energy/p015-0256tv.pdf?rev=ac292007f8564c46ab58ebb864a958f0&hash=9EB1BFC5119E6F9BF6AFA96D383E5052",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nSource:\n- The EIA-860M monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Operating', plant 55042, generators GEN1 170.0 MW, GEN2 170.0 MW and GEN3 180.0 MW, status '(OP) Operating'. No planned retirement is listed.\n- The Title V permit issued August 31, 2023 at the Connecticut environmental department link above says the plant 'commenced combined cycle commercial operation in June 1999'."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/-/media/deep/air/permits/titlev/bridgeport_energy/p015-0256tv.pdf?rev=ac292007f8564c46ab58ebb864a958f0&hash=9EB1BFC5119E6F9BF6AFA96D383E5052"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/bridgeport_energy/p015-0256tv.pdf?rev=ac292007f8564c46ab58ebb864a958f0&hash=9EB1BFC5119E6F9BF6AFA96D383E5052",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Title V permit at the link in the references supports no.\n\nSource:\n- First section: 'Bridgeport Energy, LLC (Bridgeport Energy) is a combined cycle electric generating plant providing power' to the New England grid. It is not a backup fleet."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit BPE1 is still listed as operating at 520 MW. The Known leads in the plan that touch this plant were settled: none names this plant. The Siting Council harvest found no petition about this plant's generation. Emera's 2013 purchase of the plant and a later Cogentrix ownership are older than GEM's owner Bridgeport Energy LLC, which the EIA table still lists, so no owner change was found. Queue: the 70.6 MW request at the Singer substation was weighed against this plant and against Bridgeport Harbor Station. Its requested total of 580.2 MW is 509.6 MW plus 70.6 MW, and 509.6 MW is the size of the older queue position 412 at the same Singer point, which is Bridgeport Harbor unit 5. So the request is answered on one card for Bridgeport Harbor Station, and nothing changes here."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read for plant 55042."
+  },
+  {
+   "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/bridgeport_energy/p015-0256tv.pdf?rev=ac292007f8564c46ab58ebb864a958f0&hash=9EB1BFC5119E6F9BF6AFA96D383E5052",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit."
+  },
+  {
+   "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+   "used_for": [
+    "queue"
+   ],
+   "outcome": "verified",
+   "note": "Downloaded, read the Public Queue sheet."
+  }
+ ]
+}

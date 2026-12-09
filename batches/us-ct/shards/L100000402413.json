@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "plant_id": "L100000402413",
+  "plant_name": "Killingly energy center",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T16:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402111",
+   "unit_name": "CC_set",
+   "findings": {
+    "Cancellation year": {
+     "value": "2023",
+     "refs": [
+      "https://portal.ct.gov/-/media/csc/1_dockets-medialibrary/media_do400-499/do470c/windhamenergycentersubmissions/do470c-proposedfof_brief_a.pdf?rev=4ba7ecda1e634fb9b29025a0c8f198f8"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/csc/1_dockets-medialibrary/media_do400-499/do470c/windhamenergycentersubmissions/do470c-proposedfof_brief_a.pdf?rev=4ba7ecda1e634fb9b29025a0c8f198f8",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "Cancellation year:\n\n- Open the Windham Energy Center proposed findings of fact in Connecticut Siting Council Docket 470C, dated May 1, 2025, at https://portal.ct.gov/-/media/csc/1_dockets-medialibrary/media_do400-499/do470c/windhamenergycentersubmissions/do470c-proposedfof_brief_a.pdf?rev=4ba7ecda1e634fb9b29025a0c8f198f8.\n- Finding 62, on page 4, says that on July 11, 2023 ISO New England and Eversource told the Federal Energy Regulatory Commission that the interconnection agreement for the project was terminated because of the developer's breach, and that the commission accepted the notice on August 31, 2023. Finding 25 says the developer withdrew its Connecticut business registration in March 2023, and finding 26 says it was dissolved in December 2023.\n- The document does not use the word cancelled and gives no single cancellation date. I chose 2023 because every step that ended the project, the loss of the grid connection, the withdrawal from Connecticut and the dissolution, happened that year. This fits GEM's existing Status Detail, which says cancelled January 2023.\n- Earlier events: the project lost its capacity contract with ISO New England effective March 2022 (finding 60). The Siting Council also denied the first application on May 11, 2017 and approved a reopened one on June 6, 2019.\n- No document gives a month for the cancellation, so no month is proposed and no Status Detail text is added. The words 'cancelled January 2023' already in GEM's Status Detail stay as they are.\n- The year is implied by these events rather than stated as a cancellation date, so it stays at medium."
+    }
+   },
+   "not_found": [
+    "Latest Activity: not asked for a cancelled unit"
+   ],
+   "notes": "Cancellation year:\n\n- Reported as 2023 with the Siting Council document above. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Canceled or Postponed, still lists generators KEC at 492.0 MW and KEC2 at 351.0 MW, which together are 843 MW and match GEM.\n- No new Status Detail text is needed.\n\nISO New England queue leads:\n\n- I downloaded the public queue workbook at https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx and opened the sheet named Public Queue.\n- Row C2026-L-075 is a 70.6 MW natural gas combined cycle in Fairfield County at the Singer substation, with a requested in-service date of May 2031.\n- Row C2026-L-065 is a 22.48 MW natural gas combined cycle in Middlesex County at the Kleen substation, with a requested in-service date of May 2028.\n- This plant is in a different county from both rows, so neither request belongs to it. Other plant groups in this run handle those rows."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://portal.ct.gov/-/media/csc/1_dockets-medialibrary/media_do400-499/do470c/windhamenergycentersubmissions/do470c-proposedfof_brief_a.pdf?rev=4ba7ecda1e634fb9b29025a0c8f198f8",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Findings 25, 26, 60 and 62 read in the fetched text."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Canceled or Postponed sheet rows for Plant 61239."
+  },
+  {
+   "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+   "used_for": [
+    "queue leads"
+   ],
+   "outcome": "verified",
+   "note": "Counties differ from this plant."
+  }
+ ]
+}

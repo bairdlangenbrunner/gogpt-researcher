@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "lane": "newplants",
+    "scope": {
+      "country": "United States",
+      "state": "Connecticut",
+      "postal": "ct",
+      "kind": "state",
+      "slug": "connecticut",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T16:26:35-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 3
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Cos Cob power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Connecticut",
+        "Local area (taluk, county)": "Fairfield",
+        "City": "Greenwich",
+        "Latitude": "41.0289",
+        "Longitude": "-73.5989",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Generation Bridge LLC [100%]",
+        "Other Name(s)": "Cos Cob Station; Connecticut Jet Power Cos Cob"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps?q=41.0289,-73.5989"
+        ],
+        "Owners Data Source": [
+          "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+        ],
+        "links": [
+          "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps?q=41.0289,-73.5989",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 41.0289, -73.5989, the point in the federal generator list for plant 542 Cos Cob. It is an approximate point near Sound Shore Drive, Greenwich."
+        },
+        {
+          "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Item 3 of the Generation Bridge report of February 20, 2026: 'Generation Bridge LLC owns' the Cos Cob 10 to 14 units, listed with the other CT Jets."
+        },
+        {
+          "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Title V permit 067-0072-TV: premises is Cos Cob Station, 10 Sound Shore Drive, Greenwich, operated by Connecticut Jet Power LLC."
+        }
+      ],
+      "tier": "high",
+      "checks": [],
+      "irp": false,
+      "not_found": {
+        "Number Of Engines": "Not applicable: the units are turbines, and the permit and the federal list give each one a separate rating."
+      },
+      "researcher_notes": "The federal generator list for October 2026 (Operating sheet, plant 542, five rows) has Cos Cob, Fairfield County, owner Connecticut Jet Power LLC, five oil fired gas turbines, 115 MW in all. GEM has no plant in Greenwich. The Title V permit of March 20, 2023 describes five Pratt and Whitney FT4A-9 simple cycle turbines burning fuel oil only. Alpha Generation's Siting Council report of February 20, 2026 says Generation Bridge LLC owns the Cos Cob units, which Alpha Generation manages for ArcLight, and gives 2025 output. The sister peakers at Branford, Franklin Drive and Torrington are 21.8 MW each and are below the threshold. The permit text puts the combined output near 100 MW and the federal list gives 115 MW; the federal list is used. The owner is written Generation Bridge LLC, the form GEM already uses for this entity on the Middletown Repower unit.",
+      "action": "Create the Cos Cob power station with the five unit rows below.",
+      "units": [
+        {
+          "unit_name": "10",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "operating",
+            "Capacity (MW)": "25",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "1969"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 067-0072-TV of March 20, 2023 for Cos Cob Station, Sound Shore Drive, Greenwich. Section I.B, page 5: five Pratt and Whitney FT4A-9 simple cycle turbines, and 'All five units burn fuel oil only'."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Operating sheet, plant 542 Cos Cob, generator UN10: petroleum liquids, gas turbine, 25 MW, operating since September 1969."
+            },
+            {
+              "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Alpha Generation's report to the Siting Council of February 20, 2026, item 3: Generation Bridge LLC owns Cos Cob 10 through 14. The 2025 output table lists CT Jets generation, so the units are in service."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1969",
+              "period": "September",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 10 is the Cos Cob unit the federal generator list calls UN10, 25 MW, in the Operating sheet for plant 542. The Title V permit lists the three 1969 units at 20 MW each in Table II.A, so the permit and the federal list disagree on the rating; the federal nameplate is used. The permit says fuel oil only and the federal list codes the fuel as kerosene."
+        },
+        {
+          "unit_name": "11",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "operating",
+            "Capacity (MW)": "25",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "1969"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 067-0072-TV of March 20, 2023 for Cos Cob Station, Sound Shore Drive, Greenwich. Section I.B, page 5: five Pratt and Whitney FT4A-9 simple cycle turbines, and 'All five units burn fuel oil only'."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Operating sheet, plant 542 Cos Cob, generator UN11: petroleum liquids, gas turbine, 25 MW, operating since September 1969."
+            },
+            {
+              "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Alpha Generation's report to the Siting Council of February 20, 2026, item 3: Generation Bridge LLC owns Cos Cob 10 through 14. The 2025 output table lists CT Jets generation, so the units are in service."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1969",
+              "period": "September",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 11 is the Cos Cob unit the federal generator list calls UN11, 25 MW, in the Operating sheet for plant 542. The Title V permit lists the three 1969 units at 20 MW each in Table II.A, so the permit and the federal list disagree on the rating; the federal nameplate is used. The permit says fuel oil only and the federal list codes the fuel as kerosene."
+        },
+        {
+          "unit_name": "12",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "operating",
+            "Capacity (MW)": "25",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "1969"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 067-0072-TV of March 20, 2023 for Cos Cob Station, Sound Shore Drive, Greenwich. Section I.B, page 5: five Pratt and Whitney FT4A-9 simple cycle turbines, and 'All five units burn fuel oil only'."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Operating sheet, plant 542 Cos Cob, generator UN12: petroleum liquids, gas turbine, 25 MW, operating since October 1969."
+            },
+            {
+              "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Alpha Generation's report to the Siting Council of February 20, 2026, item 3: Generation Bridge LLC owns Cos Cob 10 through 14. The 2025 output table lists CT Jets generation, so the units are in service."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "1969",
+              "period": "October",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 12 is the Cos Cob unit the federal generator list calls UN12, 25 MW, in the Operating sheet for plant 542. The Title V permit lists the three 1969 units at 20 MW each in Table II.A, so the permit and the federal list disagree on the rating; the federal nameplate is used. The permit says fuel oil only and the federal list codes the fuel as kerosene."
+        },
+        {
+          "unit_name": "13",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "operating",
+            "Capacity (MW)": "20",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "2008"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 067-0072-TV of March 20, 2023 for Cos Cob Station, Sound Shore Drive, Greenwich. Section I.B, page 5: five Pratt and Whitney FT4A-9 simple cycle turbines, and 'All five units burn fuel oil only'."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Operating sheet, plant 542 Cos Cob, generator UN13: petroleum liquids, gas turbine, 20 MW, operating since June 2008."
+            },
+            {
+              "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Alpha Generation's report to the Siting Council of February 20, 2026, item 3: Generation Bridge LLC owns Cos Cob 10 through 14. The 2025 output table lists CT Jets generation, so the units are in service."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2008",
+              "period": "June",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 13 is the Cos Cob unit the federal generator list calls UN13, 20 MW, in the Operating sheet for plant 542. The Title V permit lists the three 1969 units at 20 MW each in Table II.A, so the permit and the federal list disagree on the rating; the federal nameplate is used. The permit says fuel oil only and the federal list codes the fuel as kerosene."
+        },
+        {
+          "unit_name": "14",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "operating",
+            "Capacity (MW)": "20",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "2008"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/ct_jet_power/p067-0072-tv.pdf?rev=4fdbfaf8360a41c3b5d6507936acb07c&hash=4A9B0CA6E069FD118AB1AA0C358AA688",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 067-0072-TV of March 20, 2023 for Cos Cob Station, Sound Shore Drive, Greenwich. Section I.B, page 5: five Pratt and Whitney FT4A-9 simple cycle turbines, and 'All five units burn fuel oil only'."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Operating sheet, plant 542 Cos Cob, generator UN14: petroleum liquids, gas turbine, 20 MW, operating since June 2008."
+            },
+            {
+              "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Alpha Generation's report to the Siting Council of February 20, 2026, item 3: Generation Bridge LLC owns Cos Cob 10 through 14. The 2025 output table lists CT Jets generation, so the units are in service."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2008",
+              "period": "June",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 14 is the Cos Cob unit the federal generator list calls UN14, 20 MW, in the Operating sheet for plant 542. The Title V permit lists the three 1969 units at 20 MW each in Table II.A, so the permit and the federal list disagree on the rating; the federal nameplate is used. The permit says fuel oil only and the federal list codes the fuel as kerosene."
+        }
+      ],
+      "record_id": "us-ct:new:cos-cob-power-station"
+    },
+    {
+      "plant_name": "Waterside power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Connecticut",
+        "Local area (taluk, county)": "Fairfield",
+        "City": "Stamford",
+        "Latitude": "41.0372",
+        "Longitude": "-73.5564",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Waterside Power [100%]",
+        "Other Name(s)": "Waterside Power, LLC"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps?q=41.0372,-73.5564"
+        ],
+        "Owners Data Source": [
+          "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C"
+        ],
+        "links": [
+          "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps?q=41.0372,-73.5564",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 41.0372, -73.5564, the point in the federal generator list for plant 56189. The plant manager's letter gives the street address 500 West Ave, Rear Lot, Stamford. The point is approximate."
+        },
+        {
+          "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The letter is signed for Waterside Power, LLC at 500 West Ave, Rear Lot, Stamford. The operating contact is an NAES address."
+        },
+        {
+          "url": "https://portal.ct.gov/csc/1_applications-and-other-pending-matters/applications/hearing-notices/hearing-directions/stamford-pe-556",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Siting Council page for Petition 556 in Stamford, which names Waterside Power, LLC."
+        }
+      ],
+      "tier": "high",
+      "checks": [],
+      "irp": false,
+      "not_found": {
+        "Latitude": "Only the federal list gives a point, so the accuracy is approximate; no parcel map or imagery was opened."
+      },
+      "researcher_notes": "The federal generator list for October 2026 (Operating sheet, plant 56189) has three oil fired gas turbines of 23.2 MW, 69.6 MW in all, owner Waterside Power, LLC, Stamford. Three older units were retired in 2004 and 2006. The plant manager's letter to the Siting Council of March 11, 2026 confirms 69.6 MW in service and no construction. GEM has no plant in Stamford. The ownership above Waterside Power, LLC was not found in a public document, so it is the one company the sources name.",
+      "action": "Create the Waterside power station with the three unit rows below.",
+      "units": [
+        {
+          "unit_name": "4",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "operating",
+            "Capacity (MW)": "23.2",
+            "Turbine/Engine Technology": "gas turbine",
+            "Start year": "2004"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Operating sheet, plant 56189 Waterside Power, LLC, generator 4: petroleum liquids, prime mover GT (gas turbine), fuel code DFO (distillate fuel oil), 23.2 MW, operating since May 2004."
+            },
+            {
+              "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Letter of March 11, 2026 from the plant manager to the Siting Council. Item 1: 'nominal facility rating of 69.6 MWs'. Item 3: the facility is in service. Read by character recognition."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2004",
+              "period": "May",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 4 is generator 4 on the federal list, 23.2 MW, operating since May 2004. The three units add to the 69.6 MW the plant manager reports. Fuel code DFO means distillate fuel oil. The federal list calls the technology petroleum liquids with a gas turbine prime mover."
+        },
+        {
+          "unit_name": "5",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "operating",
+            "Capacity (MW)": "23.2",
+            "Turbine/Engine Technology": "gas turbine",
+            "Start year": "2004"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Operating sheet, plant 56189 Waterside Power, LLC, generator 5: petroleum liquids, prime mover GT (gas turbine), fuel code DFO (distillate fuel oil), 23.2 MW, operating since May 2004."
+            },
+            {
+              "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Letter of March 11, 2026 from the plant manager to the Siting Council. Item 1: 'nominal facility rating of 69.6 MWs'. Item 3: the facility is in service. Read by character recognition."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2004",
+              "period": "May",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 5 is generator 5 on the federal list, 23.2 MW, operating since May 2004. The three units add to the 69.6 MW the plant manager reports. Fuel code DFO means distillate fuel oil. The federal list calls the technology petroleum liquids with a gas turbine prime mover."
+        },
+        {
+          "unit_name": "7",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "operating",
+            "Capacity (MW)": "23.2",
+            "Turbine/Engine Technology": "gas turbine",
+            "Start year": "2006"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Operating sheet, plant 56189 Waterside Power, LLC, generator 7: petroleum liquids, prime mover GT (gas turbine), fuel code DFO (distillate fuel oil), 23.2 MW, operating since May 2006."
+            },
+            {
+              "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260311-watersidepower.pdf?rev=8e36fc0688f64600b69ab9467070f476&hash=3C3C0ED00344283C55BE9D6DB9C73D6C",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Letter of March 11, 2026 from the plant manager to the Siting Council. Item 1: 'nominal facility rating of 69.6 MWs'. Item 3: the facility is in service. Read by character recognition."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2006",
+              "period": "May",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 7 is generator 7 on the federal list, 23.2 MW, operating since May 2006. The three units add to the 69.6 MW the plant manager reports. Fuel code DFO means distillate fuel oil. The federal list calls the technology petroleum liquids with a gas turbine prime mover."
+        }
+      ],
+      "record_id": "us-ct:new:waterside-power-station"
+    },
+    {
+      "plant_name": "South Meadow power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Connecticut",
+        "Local area (taluk, county)": "Hartford",
+        "City": "Hartford",
+        "Latitude": "41.7495",
+        "Longitude": "-72.6524",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Materials Innovation Recycling Authority [100%]",
+        "Other Name(s)": "South Meadow Jets; MIRA Jet Turbine Facility"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps?q=41.7495,-72.6524"
+        ],
+        "Owners Data Source": [
+          "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+        ],
+        "links": [
+          "https://www.ctmira.org/?p=6853"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.google.com/maps?q=41.7495,-72.6524",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Google Maps pin at 41.7495, -72.6524, the point in the federal generator list for plant 563 South Meadow. It is approximate."
+        },
+        {
+          "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Title V permit 075-0252-TV page 5: the Materials Innovation and Recycling Authority owns South Meadow Station."
+        },
+        {
+          "url": "https://portal.ct.gov/-/media/deep/energy/irp/2020-irp/2020-connecticut-integrated-resources-plan-10-7-2021.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The 2020 Integrated Resources Plan, page 122, Table 4.2, lists the MIRA eight jet peakers in Hartford."
+        },
+        {
+          "url": "https://www.ctmira.org/?p=6853",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "MIRA's page on future redevelopment in South Meadow: the Jet Turbine Facility was shut down effective May 31, 2023, physically disabled from starting, and its permits surrendered. It names the plant for Plant name and Other Name(s)."
+        }
+      ],
+      "tier": "high",
+      "checks": [],
+      "irp": false,
+      "not_found": {
+        "Latitude": "Only the federal list gives a point, so the accuracy is approximate; no parcel map or imagery was opened."
+      },
+      "researcher_notes": "The federal generator list for October 2026 (Retired sheet, plant 563) has four 41.8 MW oil fired gas turbine units at South Meadow, Hartford, 167.2 MW in all, retired June 2023. MIRA's own page says the Jet Turbine Facility was shut down on May 31, 2023, disabled and its permits surrendered. The 2020 state resource plan, page 122, lists the same eight jet peakers. GEM has only the waste plant that MIRA formerly ran on the same site (CT Resource Recovery Authority power station), which is a different plant. Retired since 2020, so it is added with retired status. The federal list names NAES as the entity because NAES ran the plant under contract; MIRA owned it.",
+      "action": "Create the South Meadow power station with the four unit rows below, status retired.",
+      "units": [
+        {
+          "unit_name": "11",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "retired",
+            "Capacity (MW)": "41.8",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "1970",
+            "Retired year": "2023"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Status Data Source": [
+              "https://www.ctmira.org/?p=6853",
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Retired Year Data Source": [
+              "https://www.ctmira.org/?p=6853",
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 075-0252-TV of April 12, 2019, South Meadow Station, Reserve-Maxim Roads, Hartford. Section I.B, page 5: eight identical Pratt and Whitney FT4A-9 turbines in four twin packs, installed in 1970, burning distillate fuel."
+            },
+            {
+              "url": "https://www.ctmira.org/?p=6853",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "MIRA's page on future redevelopment in South Meadow: the Jet Turbine Facility was shut down effective May 31, 2023, physically disabled from starting, and its permits surrendered."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Retired sheet, plant 563 South Meadow, generator 11: petroleum liquids, gas turbine, 41.8 MW, operating since August 1970, retired June 2023."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "retired",
+              "year": "2023",
+              "period": "May",
+              "sources": [
+                "https://www.ctmira.org/?p=6853"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 11 is one twin pack: two FT4A-9 turbines on one generator, 41.8 MW on the federal list, installed August 1970. MIRA says the facility was shut down on May 31, 2023. The federal list gives June 2023 as the retirement month; the MIRA date is used."
+        },
+        {
+          "unit_name": "12",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "retired",
+            "Capacity (MW)": "41.8",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "1970",
+            "Retired year": "2023"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Status Data Source": [
+              "https://www.ctmira.org/?p=6853",
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Retired Year Data Source": [
+              "https://www.ctmira.org/?p=6853",
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 075-0252-TV of April 12, 2019, South Meadow Station, Reserve-Maxim Roads, Hartford. Section I.B, page 5: eight identical Pratt and Whitney FT4A-9 turbines in four twin packs, installed in 1970, burning distillate fuel."
+            },
+            {
+              "url": "https://www.ctmira.org/?p=6853",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "MIRA's page on future redevelopment in South Meadow: the Jet Turbine Facility was shut down effective May 31, 2023, physically disabled from starting, and its permits surrendered."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Retired sheet, plant 563 South Meadow, generator 12: petroleum liquids, gas turbine, 41.8 MW, operating since August 1970, retired June 2023."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "retired",
+              "year": "2023",
+              "period": "May",
+              "sources": [
+                "https://www.ctmira.org/?p=6853"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 12 is one twin pack: two FT4A-9 turbines on one generator, 41.8 MW on the federal list, installed August 1970. MIRA says the facility was shut down on May 31, 2023. The federal list gives June 2023 as the retirement month; the MIRA date is used."
+        },
+        {
+          "unit_name": "13",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "retired",
+            "Capacity (MW)": "41.8",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "1970",
+            "Retired year": "2023"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Status Data Source": [
+              "https://www.ctmira.org/?p=6853",
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Retired Year Data Source": [
+              "https://www.ctmira.org/?p=6853",
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 075-0252-TV of April 12, 2019, South Meadow Station, Reserve-Maxim Roads, Hartford. Section I.B, page 5: eight identical Pratt and Whitney FT4A-9 turbines in four twin packs, installed in 1970, burning distillate fuel."
+            },
+            {
+              "url": "https://www.ctmira.org/?p=6853",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "MIRA's page on future redevelopment in South Meadow: the Jet Turbine Facility was shut down effective May 31, 2023, physically disabled from starting, and its permits surrendered."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Retired sheet, plant 563 South Meadow, generator 13: petroleum liquids, gas turbine, 41.8 MW, operating since August 1970, retired June 2023."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "retired",
+              "year": "2023",
+              "period": "May",
+              "sources": [
+                "https://www.ctmira.org/?p=6853"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 13 is one twin pack: two FT4A-9 turbines on one generator, 41.8 MW on the federal list, installed August 1970. MIRA says the facility was shut down on May 31, 2023. The federal list gives June 2023 as the retirement month; the MIRA date is used."
+        },
+        {
+          "unit_name": "14",
+          "fields": {
+            "Fuel": "fossil liquids: fuel oil",
+            "Status": "retired",
+            "Capacity (MW)": "41.8",
+            "Turbine/Engine Technology": "gas turbine",
+            "Equipment Manufacturer/Model": "Pratt & Whitney FT4A-9",
+            "Start year": "1970",
+            "Retired year": "2023"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Status Data Source": [
+              "https://www.ctmira.org/?p=6853",
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Retired Year Data Source": [
+              "https://www.ctmira.org/?p=6853",
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://portal.ct.gov/-/media/deep/air/permits/titlev/mira_south_meadows/p0750252tvpdf.pdf?rev=f563afb9f8c64918b9fd3ad74c44005b&hash=D423978AF4103506548A10DE2EE7F1C0",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V permit 075-0252-TV of April 12, 2019, South Meadow Station, Reserve-Maxim Roads, Hartford. Section I.B, page 5: eight identical Pratt and Whitney FT4A-9 turbines in four twin packs, installed in 1970, burning distillate fuel."
+            },
+            {
+              "url": "https://www.ctmira.org/?p=6853",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "MIRA's page on future redevelopment in South Meadow: the Jet Turbine Facility was shut down effective May 31, 2023, physically disabled from starting, and its permits surrendered."
+            },
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Federal monthly generator list for October 2026, Retired sheet, plant 563 South Meadow, generator 14: petroleum liquids, gas turbine, 41.8 MW, operating since August 1970, retired June 2023."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "retired",
+              "year": "2023",
+              "period": "May",
+              "sources": [
+                "https://www.ctmira.org/?p=6853"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 14 is one twin pack: two FT4A-9 turbines on one generator, 41.8 MW on the federal list, installed August 1970. MIRA says the facility was shut down on May 31, 2023. The federal list gives June 2023 as the retirement month; the MIRA date is used."
+        }
+      ],
+      "record_id": "us-ct:new:south-meadow-power-station"
+    }
+  ]
+}

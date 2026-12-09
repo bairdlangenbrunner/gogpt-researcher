@@ -1,0 +1,193 @@
+{
+ "meta": {
+  "plant_id": "L100000103817",
+  "plant_name": "Bridgeport Harbor Station",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:57:20-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402034",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nSource:\n- The EIA-860M monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Operating', plant 568, generators 501 375.7 MW and 502 200.6 MW, both status '(OP) Operating', operating June 2019. The coal unit 3 is in the Retired sheet, retired June 2021."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Siting Council opinion at https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf supports no.\n\nSource:\n- Page 1, Introduction: the purpose of the project 'is to develop and operate an independent power production facility in the wholesale electric power market operated by ISO New England'. It sells to the grid, so it is not a backup unit."
+    },
+    "Owner(s)": {
+     "value": "Generation Bridge II Connecticut LLC [100%]",
+     "refs": [
+      "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Generation Bridge annual report to the Siting Council of February 20, 2026, item 2 on page 2: 'Generation Bridge II LLC owns Bridgeport Harbor Station Unit 5'."
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Federal monthly generator list for October 2026, Operating sheet, plant 568 Bridgeport Station, generators 501 and 502: Entity Name 'Generation Bridge II Connecticut, LLC'."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Owner.\n\n- The Generation Bridge annual report to the Connecticut Siting Council of February 20, 2026, at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, item 2 on page 2, says 'Generation Bridge II LLC owns Bridgeport Harbor Station Unit 5'. Its footnote 1 says Alpha Generation is a partnership owned by an ArcLight affiliate that manages the plants, and that its formation 'did not impact the asset ownership structure'. So Alpha Generation is the manager, not the owner.\n- The federal monthly generator list for October 2026, Operating sheet, plant 568, generators 501 and 502, gives the company as Generation Bridge II Connecticut, LLC.\n- GEM already holds Generation Bridge II Connecticut LLC as an entity and as the owner of the retired coal unit 3 at this plant, so the same name is used. GEM's current value is Alpha Generation LLC."
+    }
+   },
+   "not_found": [],
+   "notes": "Unit CC1 is still operating. The coordinates now carry a source. The Known leads in the plan that touch this plant were settled: none names this plant. The Siting Council harvest found no petition about this plant's generation. The Siting Council opinion for the project, Petition 1218, is the 2016 approval of this unit and no newer petition was found.\n\nQueue: the 70.6 MW request at the Singer substation is answered on one question card for this plant, written from the statewide reading of the queue file."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "41.17070",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Coordinates checked against a published document.\n\nSource:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Operating', plant 568, lists latitude 41.1706 and longitude -73.1844. GEM holds 41.170703 and -73.1842, about 17 meters away, which is the same spot. EIA is a government body that publishes the coordinates, which is route one for exact.\n- The Siting Council opinion at https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf, page 1, gives the address 1 Atlantic Street, Bridgeport."
+  },
+  "Longitude": {
+   "value": "-73.18420",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Coordinates checked against a published document.\n\nSource:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Operating', plant 568, lists latitude 41.1706 and longitude -73.1844. GEM holds 41.170703 and -73.1842, about 17 meters away, which is the same spot. EIA is a government body that publishes the coordinates, which is route one for exact.\n- The Siting Council opinion at https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf, page 1, gives the address 1 Atlantic Street, Bridgeport."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Coordinates checked against a published document.\n\nSource:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Operating', plant 568, lists latitude 41.1706 and longitude -73.1844. GEM holds 41.170703 and -73.1842, about 17 meters away, which is the same spot. EIA is a government body that publishes the coordinates, which is route one for exact.\n- The Siting Council opinion at https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf, page 1, gives the address 1 Atlantic Street, Bridgeport."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read for plant 568."
+  },
+  {
+   "url": "https://portal.ct.gov/lib/csc/pending_petitions/2_petitions_1201through1300/pe1218/finaldecision/pe1218_opinion_final.pdf",
+   "used_for": [
+    "Backup Power",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Siting Council opinion, July 21, 2016."
+  }
+ ],
+ "location": {
+  "method": "published",
+  "location_route": "The EIA-860M table published by the federal energy agency gives coordinates for the plant, and they agree with GEM's point within 20 meters.",
+  "moved_m": 17,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

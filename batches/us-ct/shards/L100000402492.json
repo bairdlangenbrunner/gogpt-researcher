@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "plant_id": "L100000402492",
+  "plant_name": "Capitol District energy center",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T16:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401714",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://portal.ct.gov/cas/-/media/cas/reports/cas-studies-and-reports/2019---options-study-for-cas-thermal-energy-plant-feasibility.pdf?rev=c73a477d57dc4cff80d385cf5dd3082d&hash=F7F56804031799230598C8AD55A40889"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/cas/-/media/cas/reports/cas-studies-and-reports/2019---options-study-for-cas-thermal-energy-plant-feasibility.pdf?rev=c73a477d57dc4cff80d385cf5dd3082d&hash=F7F56804031799230598C8AD55A40889",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Backup power:\n\n- Open the 2019 Capitol Area System thermal energy plant feasibility study at https://portal.ct.gov/cas/-/media/cas/reports/cas-studies-and-reports/2019---options-study-for-cas-thermal-energy-plant-feasibility.pdf?rev=c73a477d57dc4cff80d385cf5dd3082d&hash=F7F56804031799230598C8AD55A40889 and go to page 15 of 50, section 4.1 Facility Description.\n- It says the plant is a 'combined-cycle cogeneration merchant plant' that 'provides peaking energy to the ISO New England power market'. A later paragraph on the same page says 'All electricity is exported to ISO New England'.\n- That is routine grid supply, not a backup unit. So Backup Power stays no. The value in the database is unchanged."
+    },
+    "Owner(s)": {
+     "value": "Connecticut Department of Administrative Services [100%]",
+     "refs": [
+      "https://portal.ct.gov/das/knowledge-base/articles/dasblog/cdecca"
+     ],
+     "verifications": [
+      {
+       "url": "https://portal.ct.gov/das/knowledge-base/articles/dasblog/cdecca",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Department of Administrative Services news post 'DAS Finalizes Purchase of CDECCA Plant': the department finalized the purchase of the Capitol District Energy Center Cogeneration Associates plant from CDECCA Property Company, LLC for $7.25 million, as authorized in the budget implementer."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Owner.\n\n- A Connecticut Department of Administrative Services news post at https://portal.ct.gov/das/knowledge-base/articles/dasblog/cdecca, titled 'DAS Finalizes Purchase of CDECCA Plant', says the department finalized the purchase of the Capitol District Energy Center Cogeneration Associates plant from CDECCA Property Company, LLC for $7.25 million.\n- GEM's current value is Capitol District Energy Center Cogeneration Associates. entity_lookup.py --pg found no entity for the department, so it is proposed as a new entity."
+    }
+   },
+   "not_found": [],
+   "notes": "Retirement:\n\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, lists generators GTG and STG of Plant 50498 as retired in March 2021, with 39.8 MW and 30.7 MW nameplate. GEM's retired status and 2021 year fit.\n- The feasibility study in the note above says the plant was built in 1989 and lists 62.1 MW. I changed nothing.\n- The state's Department of Administrative Services bought the plant in 2022 to run it as a heating and cooling plant for the Capitol Area System. The owner edit cites its news post.\n\nISO New England queue leads:\n\n- I downloaded the public queue workbook at https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx and opened the sheet named Public Queue.\n- Row C2026-L-075 is a 70.6 MW natural gas combined cycle in Fairfield County at the Singer substation, with a requested in-service date of May 2031.\n- Row C2026-L-065 is a 22.48 MW natural gas combined cycle in Middlesex County at the Kleen substation, with a requested in-service date of May 2028.\n- This plant is in a different county from both rows, so neither request belongs to it. Other plant groups in this run handle those rows."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Connecticut Department of Administrative Services",
+   "role": "owner",
+   "lookup_result": "entity_lookup.py --pg found nothing for Connecticut Department of Administrative Services, State of Connecticut or Connecticut Department; proposed as a new entity."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://portal.ct.gov/cas/-/media/cas/reports/cas-studies-and-reports/2019---options-study-for-cas-thermal-energy-plant-feasibility.pdf?rev=c73a477d57dc4cff80d385cf5dd3082d&hash=F7F56804031799230598C8AD55A40889",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Section 4.1 on page 15 of 50 read in the fetched text."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Retired year"
+   ],
+   "outcome": "verified",
+   "note": "Retired sheet rows read for Plant 50498."
+  },
+  {
+   "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+   "used_for": [
+    "queue leads"
+   ],
+   "outcome": "verified",
+   "note": "Counties differ from this plant."
+  }
+ ]
+}

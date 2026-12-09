@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100000402473",
+  "plant_name": "Algonquin Windsor Locks power station",
+  "state": "Connecticut",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T15:57:20-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401595",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nSource:\n- The EIA-860M monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Operating', plant 10567, generators GTG 40.0 MW, GTG2 15.0 MW and STG 16.0 MW, all status '(OP) Operating', sector 'IPP CHP'. Together they match the 71 MW GEM holds. No planned retirement is listed."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Unit CC1 is still listed as operating. The three EIA generators sum to 71 MW. The Known leads in the plan that touch this plant were settled: none names this plant. The Siting Council harvest found no petition about this plant's generation. Petition 1708 at the Siting Council is a 3 MW solar project at Bradley International Airport, so it is not a gas unit and was not used. The owner name question is raised separately.\n\nInterconnection queue:\n- ISO New England's public queue file at https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx was opened. Sheet 'Public Queue', column for position C2026-L-075 reads 70.6 MW, combined cycle, natural gas, Fairfield County, 'Singer Substation 354 kV'. Position C2026-L-065 reads 22.48 MW at the '345 kV Kleen Substation' in Middlesex County.\n- Neither request names this plant. Singer is in Fairfield County, far from Windsor Locks. Backup Power: the only document that describes the plant's use is a Title V permit copy on a state test server, test-cd.ct.gov. The same address on portal.ct.gov returns a not found page, the Wayback lookup for both addresses finds no saved copy, and the plant is not on the DEEP Title V page of December 9, 2026. So that copy is not cited and the value stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401595",
+   "concern_type": "Owner(s)",
+   "question": "Is Algonquin Power Windsor Locks LLC still the right owner name?",
+   "finding": "GEM shows Algonquin Power Windsor Locks LLC at 100 percent. The federal generator list for October 2026 names Ahlstrom Power Windsor Locks LLC as the reporting company for plant 10567. No sale or name change was found in a public document.",
+   "recommendation": "Keep Algonquin Power Windsor Locks LLC for now, and change the owner to Ahlstrom Power Windsor Locks LLC only if a sale or name change notice is found in the Connecticut business records.",
+   "note": "Owner:\n- The federal monthly generator list for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 10567, generators GTG, GTG2 and STG, gives the Entity Name 'Ahlstrom Power Windsor Locks LLC'. That column names the company that reports the plant, which is often but not always the owner.\n- Algonquin Power bought the plant from Ahlstrom in 2003 under a ground lease next to the Ahlstrom mill. A web search for any sale of the plant to Ahlstrom after 2003 found only data listing sites, not a sale notice.\n- The Title V permit copy that names the plant Algonquin Power Windsor Locks sits only on a state test server, so it is not cited. Its portal.ct.gov address returns not found and the Wayback lookup finds no saved copy.\n- entity_lookup.py --pg finds both Algonquin Power Windsor Locks and Ahlstrom in GEM's entity list.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Ahlstrom Power Windsor Locks LLC [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read for plant 10567."
+  },
+  {
+   "url": "https://test-cd.ct.gov/-/media/deep/air/permits/titlev/algonquin_windsor_locks/p2130069tvpdf.pdf",
+   "used_for": [
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "A copy on a state test server. Not cited. fetch.py on the same path at portal.ct.gov lands on the 404 page; the Wayback lookup for both addresses found no saved copy."
+  }
+ ]
+}

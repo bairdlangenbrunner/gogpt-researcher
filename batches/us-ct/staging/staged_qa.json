@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Connecticut",
+      "postal": "ct",
+      "kind": "state",
+      "slug": "connecticut",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T16:26:35-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 5
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100000401595",
+      "concern_type": "Owner(s)",
+      "question": "Is Algonquin Power Windsor Locks LLC still the right owner name?",
+      "finding": "GEM shows Algonquin Power Windsor Locks LLC at 100 percent. The federal generator list for October 2026 names Ahlstrom Power Windsor Locks LLC as the reporting company for plant 10567. No sale or name change was found in a public document.",
+      "recommendation": "Keep Algonquin Power Windsor Locks LLC for now, and change the owner to Ahlstrom Power Windsor Locks LLC only if a sale or name change notice is found in the Connecticut business records.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Ahlstrom Power Windsor Locks LLC [100%]"
+      },
+      "gem_plant_id": "L100000402473",
+      "plant_name": "Algonquin Windsor Locks power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Owner:\n- The federal monthly generator list for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 10567, generators GTG, GTG2 and STG, gives the Entity Name 'Ahlstrom Power Windsor Locks LLC'. That column names the company that reports the plant, which is often but not always the owner.\n- Algonquin Power bought the plant from Ahlstrom in 2003 under a ground lease next to the Ahlstrom mill. A web search for any sale of the plant to Ahlstrom after 2003 found only data listing sites, not a sale notice.\n- The Title V permit copy that names the plant Algonquin Power Windsor Locks sits only on a state test server, so it is not cited. Its portal.ct.gov address returns not found and the Wayback lookup finds no saved copy.\n- entity_lookup.py --pg finds both Algonquin Power Windsor Locks and Ahlstrom in GEM's entity list.",
+      "record_id": "L100000402473:G100000401595:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403174",
+      "concern_type": "Status",
+      "question": "Is Middletown unit 2 still operating, as GEM shows, or mothballed as EIA shows?",
+      "finding": "The EIA-860M table for October 2026 lists unit 2 as out of service and not expected to return next year. The Generation Bridge filing of February 20, 2026 lists Middletown 2 as a 2025 generating unit and as an existing resource.",
+      "recommendation": "Leave unit 2 as operating for now and ask the project manager to recheck after the ISO New England capacity auction results or the next EIA release.",
+      "refs": {
+        "links": [
+          "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+          "https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402087",
+      "plant_name": "Middletown power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "Open the filing at https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF and see the Middletown generation table: the 2025 row lists 'MID 10, MID 2' and the existing-resource table lists 'MIDDLETOWN 2' at 120 MW. Alpha Generation also told the legislature at https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF that the Middletown Generating Station 'is already scheduled for permanent retirement on June 1, 2025'. The statement does not say which units. No retirement notice was found, and unit 2 still appears in the February 2026 filing.",
+      "record_id": "L100000402087:G100000403174:qa-status-1",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000414229",
+      "concern_type": "Status",
+      "question": "Is Middletown unit 4 still operating, or has it been idle since 2025?",
+      "finding": "EIA shows unit 4 out of service for the long term. The Generation Bridge filing still lists Middletown 4 at 402 MW winter capacity, but its 2025 generation row lists only units 10 and 2.",
+      "recommendation": "Leave unit 4 as operating and ask the project manager to look for a retirement or mothball notice from the Connecticut Siting Council or ISO New England.",
+      "refs": {
+        "links": [
+          "https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF",
+          "https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402087",
+      "plant_name": "Middletown power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "See https://portal.ct.gov/-/media/csc/forecast/2026/20260220-gen-bridge-annual-load-resource-forecast---f-2025.pdf?rev=9bdecda1e75647ceb6100537469b3b74&hash=07DCF472397E3131D6CF2AB9A3B360AF, the Middletown generation table for 2024 ('MID 10, MID 2, MID 4') and 2025 ('MID 10, MID 2'). Unit 4 is missing in 2025. No document says why. Alpha Generation's statement at https://www.cga.ct.gov/2025/envdata/TMY/2025HB-07174-R000317-Schwall,%20Matthew,%20Director%20Regulatory%20Affairs-Alpha%20Generation-Opposes-TMY.PDF mentions a June 1, 2025 retirement without naming units.",
+      "record_id": "L100000402087:G100000414229:qa-status-2",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_plant_id": "L100000103817",
+      "plant_name": "Bridgeport Harbor Station",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the 70.6 MW combined cycle request at the Singer substation in ISO New England's 2026 cluster a capacity increase of Bridgeport Harbor Station unit 5?",
+      "finding": "Request C2026-L-075 in Fairfield County at Singer 345 kV is a combined cycle gas request with a net change of 70.6 MW and a requested total of 580.2 MW. Unit 5 is rated 509.6 MW in the older queue, and 509.6 plus 70.6 is 580.2, so it reads as an uprate of unit 5. It is in the customer engagement window with a May 2031 date.",
+      "recommendation": "Add a Notes line to Bridgeport Harbor Station saying ISO New England queue request C2026-L-075 asks to add 70.6 MW at unit 5, with the 2026 queue file as the source, and leave the capacity at 576 MW until the request is built.",
+      "researcher_notes": "2026 public queue file, sheet Public Queue, row for C2026-L-075: fuel NG, type CC, net change 70.6, requested summer 580.2, point Singer Substation 354 kV, in service May 1, 2031. The older IRTT list shows queue 412 at the same Singer 345 kV point at 509.6 MW. The match is by arithmetic, not by a name in the file. Bridgeport Energy Project, the other gas plant in Bridgeport, also connects at the Singer substation. Its research raised the same request; the arithmetic points to Bridgeport Harbor unit 5, so this is the one card for the request. The other plant files that mentioned the request, CPV Towantic, Middletown, GenConn Middletown, Wallingford, Killingly, Capitol District and New Haven Harbor, are in other places and were answered in their own notes.",
+      "refs": {
+        "links": [
+          "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Public queue file, row C2026-L-075, Singer Substation, Fairfield County, 70.6 MW net change."
+        }
+      ],
+      "merged_from": [
+        "L100000401751 duplicate question on queue request C2026-L-075",
+        "L100000402087 queue question"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ct:plant:qa-capacity-mw-1"
+    },
+    {
+      "gem_plant_id": "L100000402039",
+      "plant_name": "Kleen Energy Systems Project",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the 22.48 MW combined cycle request at the Kleen substation in ISO New England's 2026 cluster a capacity increase of Kleen Energy Systems?",
+      "finding": "Request C2026-L-065 in Middlesex County at the 345 kV Kleen substation is a combined cycle gas request with a net change of 22.48 MW and a requested total of 642.48 MW. Kleen's earlier queue entry 95 is 619.8 MW, and 619.8 plus 22.48 is about 642.3, so it reads as an uprate. It is in the customer engagement window with a May 2028 date.",
+      "recommendation": "Add a Notes line to Kleen Energy Systems Project saying ISO New England queue request C2026-L-065 asks to add 22.48 MW, with the 2026 queue file as the source, and leave the capacity at 693 MW until the request is built.",
+      "researcher_notes": "2026 public queue file, row C2026-L-065: fuel NG, type CC, net change 22.48, requested summer 642.48, point 345 kV Kleen Substation, in service May 1, 2028. The older IRTT list shows queue 95 Kleen Energy Project at 619.8 MW. The Middletown power station and GenConn Middletown research raised the same request. Middletown power station is on River Road, not at the Kleen substation, so this is the one card for the request.",
+      "refs": {
+        "links": [
+          "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.iso-ne.com/static-assets/documents/100042/interconnection-cluster-public-queue.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Public queue file, row C2026-L-065, 345 kV Kleen Substation, Middlesex County, 22.48 MW net change."
+        }
+      ],
+      "merged_from": [
+        "L100000402039 existence question on queue request C2026-L-065",
+        "L100000407451 queue question",
+        "L100000402087 queue question"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-ct:plant:qa-capacity-mw-2"
+    }
+  ]
+}
