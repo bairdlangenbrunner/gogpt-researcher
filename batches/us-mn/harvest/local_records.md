@@ -1,0 +1,3056 @@
+# Minnesota local planning and commission records (2026-12-09)
+
+Agendas, packets, staff reports and minutes posted since 2024-01-01 by the bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-mn/work/local/ and are not committed.
+
+## Bodies read
+
+- City of Farmington (Tract data center, Dakota County; CivicWeb) (Dakota County, pages): 22 documents listed since 2024-01-01, 22 read
+- City of Monticello (Wright County) (Wright County, agendacenter): 546 documents listed since 2024-01-01, 546 read (99 by OCR)
+- City of Becker (Sherburne County) (Sherburne County, agendacenter): 146 documents listed since 2024-01-01, 146 read (2 by OCR)
+- City of Owatonna (Steele County) (Steele County, agendacenter): 115 documents listed since 2024-01-01, 115 read (1 by OCR)
+- Sherburne County (Sherburne County, agendacenter): 84 documents listed since 2024-01-01, 82 read (11 by OCR)
+- Wright County (Wright County, agendacenter): 246 documents listed since 2024-01-01, 246 read
+- Goodhue County (Pine Island) (Goodhue County, pages): 438 documents listed since 2024-01-01, 438 read (22 by OCR)
+- City of Hermantown (St. Louis County) (St. Louis County, civicclerk): 134 documents listed since 2024-01-01, 134 read (2 by OCR)
+- Dakota County (Farmington, Rosemount, Cannon Falls) (Dakota County, legistar): 467 documents listed since 2024-01-01, 467 read
+- City of Northfield (Rice and Dakota counties) (Rice County, legistar): 732 documents listed since 2024-01-01, 723 read (2 by OCR)
+- Olmsted County (Rochester) (Olmsted County, legistar): 1 documents listed since 2024-01-01, 1 read
+
+## Records that name a GEM plant
+
+### Amazon Data Center power station (L100001047926), Becker County
+
+- City of Monticello (Wright County), 2026-11-30, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11302026-1405?packet=true
+  - Leads named: Data center developers, Faribault data center (Archer), Monticello data center, Xcel Energy generation
+  - Also mentions: annex, auar, certificate of need, conditional use, cup, development agreement, eaw, environmental assessment
+  - "Rezoning to Edmonson Business Center Data Center Planned Unit Development (EBC-DCPUD), Industrial Business Campus (IBC) and Agricultural-Open Space (A-O) The Planning Commission recommends approval of the rezoning requests, subject to Exhibit Z – Conditions of Approval of the Planning Commission rep"
+  - "Conditional Use Permit for Data Center and Data Center Campus uses in the Edmonson Business Center Data Center Planned Unit Development District The Planning Commission recommends approval of the Conditional Use Permit, subject to Exhibit Z – Conditions of Approval of the Planning Commission report."
+  - "Motion to adopt Resolution 2026-111 approving a Conditional Use Permit for Data Center and Data Center Campus uses in the Edmonson Business Center Data Center Planned Unit Development District, Lots 1 and 2, Block 1, Edmonson Business Center, based on findings in said resolution, incorporating the a"
+  - "Rezoning to Data Center Planned Unit Development (DCPUD):"
+  - "Conditional Use Permit for Data Center and Data Center Campus uses in a Data Center Planned Unit Development District Deadline for Decision:"
+- City of Monticello (Wright County), 2026-11-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11092026-1400?packet=true
+  - Leads named: Data center developers, Monticello data center, Xcel Energy generation
+  - Also mentions: annex, auar, certificate of need, conditional use, cup, development agreement, eaw, environmental assessment
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Consideration of applications for Preliminary Plat for Edmonson Business Center, Rezoning to Data Center Planned Unit Development (DCPUD), Rezoning to Agricultural Open Space District (A-O), Rezoning to Industrial Business Campus (IBC), and Conditional Use Permit for Data Center and Data Center Camp"
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+  - "The Light Industrial Designation accommodates Data Center (or similar “Technology Campus”) development for passive computer storage and processing only when specific elements are demonstrated."
+- City of Monticello (Wright County), 2026-04-27, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_04272026-1300?packet=true
+  - Leads named: Data center developers, Monticello data center, Xcel Energy generation
+  - Also mentions: annex, auar, conditional use, eaw, environmental assessment, moratorium, rezon, site plan
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "Mayor Hilgart announced that he was going to depart from the standard procedure and allow a resident—who has been unable to attend prior meetings and cannot stay for the full session—to speak on the data center."
+  - "Primeau expressed opposition to the proposed data center, citing concerns about limited community benefits, environmental impacts, and rising costs."
+- City of Monticello (Wright County), 2026-02-23, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_02232026-1257?packet=true
+  - Leads named: Data center developers, Monticello data center
+  - Also mentions: annex, auar, comprehensive plan amendment, conditional use, economic development authority, moratorium, rezon, site plan
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "Data Center Land Use & Ordinance Discussion Administrator Rachel Leonard reviewed the current draft of the data center zoning ordinance, noting multiple revisions since the public hearing closed on December 2, 2025."
+  - "He stated the key question before the group was whether the City wishes to pursue regulations for data center land use at this time."
+- City of Monticello (Wright County), 2026-02-03, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_02032026-1246?packet=true
+  - Leads named: Data center developers, Monticello data center
+  - Also mentions: annex, auar, conditional use, development agreement, moratorium, rezon, site plan
+  - "AMENDED DATACENTERORDINANCE 02-03-26.PDF AMENDED FEBRUARY REDACTED COMMENTS.PDF AGENDA REGULAR MEETING – PLANNING COMMISSION Tuesday, February 3, 2026– 6:00 p.m."
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "City of Monticello Planning Commission Regular Meeting Minutes – December 2, 2025 City Administrator Rachel Leonard addressed the board members regarding the extensive research, discussion, and meetings to bring the matter for establishing a zoning ordinance for data centers forward."
+  - "City Planner Steve Grittman reviewed the recent amendments to the Monticello 2040 Vision + Plan, which establish definitions and policies relating to data center development in future-growth areas guided for Light Industrial Park (LIP)."
+  - "Grittman described the components of the proposed data center planned unit development (DCPUD) ordinance, which is intended to align with the 2040 Plan."
+- City of Monticello (Wright County), 2026-01-26, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01262026-1244?packet=true
+  - Leads named: Data center developers, Hermantown data center, Monticello data center, Sherco and King gas
+  - Also mentions: annex, auar, conditional use, eaw, eis, environmental assessment, moratorium, rezon
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Consideration of approving Resolution 2026-02 adopting the Monticello Industrial Alternative Urban Areawide Review and adopting the Monticello Industrial Alternative Urban Areawide Review Mitigation Plan for a 550-acre industrial development study area including a light industrial scenario and a tec"
+  - "Further project-specific reviews will address any proposed backup generators, as well as sewer line extensions, water appropriation, and other utility-related needs."
+  - "Commissioner Kothenbeutel stated that he had researched data center cooling systems in other states that utilize recirculated wastewater and asked whether Minnesota regulations allow for this practice."
+- City of Monticello (Wright County), 2026-01-06, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01062026-1223?packet=true
+  - Leads named: Data center developers, Monticello data center
+  - Also mentions: annex, auar, eis, rezon, site plan
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "The definition is recommended as a reference point for current ordinances regulating use and permitting. • Amend the definition for General Warehousing to further clarify the specific intent of the types of warehousing uses allowable under this definition, which does not include digital storage as i"
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use- Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and tech"
+  - "Zoning Ordinance, various sections of text necessary to define and regulate data center and technology campus land uses within the City 1."
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+- City of Monticello (Wright County), 2024-12-03, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_12032024-972
+  - Leads named: Data center developers
+  - "Concept Stage Planned Unit Development Submittal for a 500+ acre technology campus including data center uses, located within Light Industrial Park and Development Reserve land use designation areas Mayor Lloyd Hilgart called the meeting to order at 4:46 p.m."
+  - "The landuse discussion would be focused on data center uses."
+  - "The discussion would include whether data centers should be included in the Light-Industrial Park land use designation in the 2040 Vision + Plan, how and where these types of uses should be located, and an overview of the submitter’s proposed concept in relationship to land absorption, employment an"
+  - "The site proposal is a data center technology campus of approximately 550 acres."
+  - "Steve Grittman spoke about the common nature of the scale of data center development, with this proposal at 3 million square feet of building and 200-500 fulltime jobs created."
+- City of Becker (Sherburne County), 2025-10-27, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_10272025-509
+  - Leads named: Becker data center, Data center developers
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - "Finally, Sanders referenced a recent Star Tribune article reporting that Amazon has halted plans to build a data center in Becker."
+  - "The business park contains many companies that employ residents of the City, including a large, coal fired power plant (Sherco, owned and R operated by Xcel Energy), Northern Metals Recycling, TJ Potter Trucking, Liberty Paper Inc., and many other manufacturing and industrial jobs including trucking"
+- City of Becker (Sherburne County), 2025-09-29, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_09292025-502
+  - Leads named: Becker data center, Data center developers
+  - "Finally, Sanders referenced a recent Star Tribune article reporting that Amazon has halted plans to build a data center in Becker."
+- City of Becker (Sherburne County), 2025-09-08, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_09082025-505
+  - Leads named: Becker data center, Data center developers
+  - "Finally, Sanders referenced a recent Star Tribune article reporting that Amazon has halted plans to build a data center in Becker."
+- City of Becker (Sherburne County), 2025-01-13, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_01132025-451
+  - Leads named: Data center developers
+  - "He said the property was purchased by Elk River Technologies in the previous year from Xcel with the intent of Amazon to build a data center."
+  - "Becker, facing an impending energy transition with the slated closure of the Sherburne County Generating Station (Sherco), sought a study that determined community interest in an incubator, potential focus areas for the facility, and a financial feasibility assessment."
+  - "However, the planned closure of the Sherco power plant, a major local employer, underscores the need for economic diversification and resilience."
+  - "Given Xcel’s gradual closure of units at the Sherburne County Generating Station (Sherco) in Becker and plans to retire it fully by the end of the decade, utilities would almost certainly fit in the “Transforming” quadrant."
+  - "The planned closure of the Sherco power plant’s coal-fired units, however, is a variable that could threaten to upend these statistics, as this major employer is a significant factor in pulling workers into the community."
+- City of Becker (Sherburne County), 2024-12-09, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_12092024-445
+  - Leads named: Data center developers
+  - "He said the property was purchased by Elk River Technologies in the previous year from Xcel with the intent of Amazon to build a data center."
+  - "State Data Center of Minnesota;"
+  - "Cloud 180 Depot on Main 2019 Zimmerman Zimmerman 13 Jackson Hill Residential Suites 2018 Elk River Elk River 8 Coahman Ridge 2015 Big Lake Big Lake 52 The Crossing at Big Lake Station I&II 2013 Elk River Elk River 71 The Depot of Elk River Station 2011 Elk River Elk River 53 Jackson Place 2007 Elk R"
+  - "Xcel states that they have transitioned other plants in Minnesota without layoffs and expects Sherco to be similar."
+  - "Google had expressed interest in a data center that would accommodate over 300 acres near the Sherco Plant."
+- City of Hermantown (St. Louis County), 2026-10-05, packet: City Council Meeting October 5, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6345,plainText=false)
+  - Leads named: Boswell gas conversion, Cannon Falls data center, Data center developers, Farmington data center (Tract), Hermantown data center, Monticello data center, Nobles County data center (Geronimo), Pine Island data center, Rosemount data center (Meta)
+  - Also mentions: annex, auar, certificate of need, development agreement, eaw, economic development authority, eis, environmental assessment
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "PUBLIC COMMENT Joanne Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He spoke about the differences in process between the data center project and the Hermantown Walmart project."
+  - "Brent Harju, Hermantown, MN – Spoke in support of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-05-18, packet: City Council Meeting May 18, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4252,plainText=false)
+  - Leads named: Becker data center, Data center developers, Hermantown data center, Monticello data center, Nobles County data center (Geronimo), Xcel Energy generation
+  - Also mentions: auar, development agreement, eaw, eis, environmental assessment, moratorium, puc, rezon
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "AUARcomments@hermantown Center mn.com 4/30/2026 26-213 Courtney Kerns, Cohasset, MN AUAR Comment Inbox, Revised AUAR 4/29/2026 AUARcomments@hermantown mn.com 4/30/2026 26-214 Susan Clandon, AUAR Comment Inbox, Proposed Data Center in 4/29/2026 [email removed] AUARcomments@hermantown Hermantown mn.co"
+  - "AUAR Comment Inbox, AUAR More Comments 4/29/2026 W, Duluth AUARcomments@hermantown mn.com 4/30/2026 26-219 Matt Salminen AUAR Comment Inbox, No Data Center 4/29/2026 AUARcomments@hermantown mn.com 4/30/2026 26-220 Andrea Thorstensen AUAR Comment Inbox, Data Center AUAR Public 4/29/2026 AUARcomments@"
+  - "City of Hermantown 4/30/2026 Haines Road, Duluth Industrial Project (Data Center) AUAR Scoping Document 5/1/2026 26-242 Fond du Lac Band of Lake Eric Johnson, Comm."
+  - "AUARcomments@hermantown mn.com 5/1/2026 26-291 Lindsey Ploetz AUAR Comment Inbox, Against Data Center 4/30/2026 AUARcomments@hermantown mn.com 5/1/2026 26-292 Ethan Kilburg AUAR Comment Inbox, Please Help Protect the 4/30/2026 AUARcomments@hermantown Midway River Watershed mn.com 5/1/2026 26-293 [em"
+
+### Boswell Energy Center (L100000103998), Itasca County
+
+- City of Hermantown (St. Louis County), 2026-10-05, packet: City Council Meeting October 5, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6345,plainText=false)
+  - Leads named: Boswell gas conversion, Cannon Falls data center, Data center developers, Farmington data center (Tract), Hermantown data center, Monticello data center, Nobles County data center (Geronimo), Pine Island data center, Rosemount data center (Meta)
+  - Also mentions: annex, auar, certificate of need, development agreement, eaw, economic development authority, eis, environmental assessment
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "PUBLIC COMMENT Joanne Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He spoke about the differences in process between the data center project and the Hermantown Walmart project."
+  - "Brent Harju, Hermantown, MN – Spoke in support of the proposed data center project."
+
+### Elk River power station (L100000401988), Sherburne County
+
+- City of Becker (Sherburne County), 2024-12-09, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_12092024-445
+  - Leads named: Data center developers
+  - "He said the property was purchased by Elk River Technologies in the previous year from Xcel with the intent of Amazon to build a data center."
+  - "State Data Center of Minnesota;"
+  - "Cloud 180 Depot on Main 2019 Zimmerman Zimmerman 13 Jackson Hill Residential Suites 2018 Elk River Elk River 8 Coahman Ridge 2015 Big Lake Big Lake 52 The Crossing at Big Lake Station I&II 2013 Elk River Elk River 71 The Depot of Elk River Station 2011 Elk River Elk River 53 Jackson Place 2007 Elk R"
+  - "Xcel states that they have transitioned other plants in Minnesota without layoffs and expects Sherco to be similar."
+  - "Google had expressed interest in a data center that would accommodate over 300 acres near the Sherco Plant."
+
+### Minnesota Power 2025 IRP power station (L100001064650), county blank County
+
+- City of Hermantown (St. Louis County), 2026-10-05, packet: City Council Meeting October 5, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6345,plainText=false)
+  - Leads named: Boswell gas conversion, Cannon Falls data center, Data center developers, Farmington data center (Tract), Hermantown data center, Monticello data center, Nobles County data center (Geronimo), Pine Island data center, Rosemount data center (Meta)
+  - Also mentions: annex, auar, certificate of need, development agreement, eaw, economic development authority, eis, environmental assessment
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "PUBLIC COMMENT Joanne Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He spoke about the differences in process between the data center project and the Hermantown Walmart project."
+  - "Brent Harju, Hermantown, MN – Spoke in support of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-09-21, minutes: City Council Meeting September 21, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6359,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - "PUBLIC COMMENT Joanne Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He spoke about the differences in process between the data center project and the Hermantown Walmart project."
+  - "Brent Harju, Hermantown, MN – Spoke in support of the proposed data center project."
+  - "Tom Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-05-18, packet: City Council Meeting May 18, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4252,plainText=false)
+  - Leads named: Becker data center, Data center developers, Hermantown data center, Monticello data center, Nobles County data center (Geronimo), Xcel Energy generation
+  - Also mentions: auar, development agreement, eaw, eis, environmental assessment, moratorium, puc, rezon
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "AUARcomments@hermantown Center mn.com 4/30/2026 26-213 Courtney Kerns, Cohasset, MN AUAR Comment Inbox, Revised AUAR 4/29/2026 AUARcomments@hermantown mn.com 4/30/2026 26-214 Susan Clandon, AUAR Comment Inbox, Proposed Data Center in 4/29/2026 [email removed] AUARcomments@hermantown Hermantown mn.co"
+  - "AUAR Comment Inbox, AUAR More Comments 4/29/2026 W, Duluth AUARcomments@hermantown mn.com 4/30/2026 26-219 Matt Salminen AUAR Comment Inbox, No Data Center 4/29/2026 AUARcomments@hermantown mn.com 4/30/2026 26-220 Andrea Thorstensen AUAR Comment Inbox, Data Center AUAR Public 4/29/2026 AUARcomments@"
+  - "City of Hermantown 4/30/2026 Haines Road, Duluth Industrial Project (Data Center) AUAR Scoping Document 5/1/2026 26-242 Fond du Lac Band of Lake Eric Johnson, Comm."
+  - "AUARcomments@hermantown mn.com 5/1/2026 26-291 Lindsey Ploetz AUAR Comment Inbox, Against Data Center 4/30/2026 AUARcomments@hermantown mn.com 5/1/2026 26-292 Ethan Kilburg AUAR Comment Inbox, Please Help Protect the 4/30/2026 AUARcomments@hermantown Midway River Watershed mn.com 5/1/2026 26-293 [em"
+
+## Records that name a lead
+
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-12-08, document: Planning%20Commission%20-%20Dec%2008%202026.pdf?handle=0D9AB3B103A54B54A352FCCE4BA5E786, https://farmington.civicweb.net/document/180974/Planning%20Commission%20-%20Dec%2008%202026.pdf?handle=0D9AB3B103A54B54A352FCCE4BA5E786
+  - Leads named: Farmington data center (Tract)
+  - "A development contract between the developer and City of Farmington shall be executed and security fees and costs shall be paid."
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-12-07, document: Regular%20Council%20-%20Dec%2007%202026.pdf?handle=E25BB05E054142CB89BB7501FD193E27, https://farmington.civicweb.net/document/180954/Regular%20Council%20-%20Dec%2007%202026.pdf?handle=E25BB05E054142CB89BB7501FD193E27
+  - Leads named: Farmington data center (Tract), Xcel Energy generation
+  - Also mentions: moratorium
+  - "Adoption of Updated Franchise Agreements with Dakota Electric Association and Xcel Energy and the Implementation Gas & Electric Utility F - Pdf 11."
+  - "Speakers are limited to five minutes to address the city council during citizen comment time.) 13."
+  - "DISCUSSION ITEMS 3.1 Follow Up Discussion with Planning Commission and City Council – Related to the September 29th Data Centers & Farmington Community Listening Session The City Council and Planning Commission met at a joint work session to discuss the follow up to the September 29th Data Centers a"
+  - "Nate Ryan, Farmington Following discussion, the City Council provided the following direction for Staff:  Implement a moratorium on future data center projects.  Create language for future larger scale projects.  Create a process for consistency.  Update zoning code definitions for permitted use"
+  - "Clerk Geis presented Resolution 2026-107, Canvassing the 2026 Municipal General Election Results, along with the Abstract of Votes Cast in the Precincts of the City of Farmington, State of Minnesota, at the State General Election Held Tuesday, November 3, 2026, as provided by the Dakota County Elect"
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-11-16, document: Regular%20Council%20-%20Nov%2016%202026.pdf?handle=95DF211BD51D4BBB8148B51B5E0DFA2D, https://farmington.civicweb.net/document/180414/Regular%20Council%20-%20Nov%2016%202026.pdf?handle=95DF211BD51D4BBB8148B51B5E0DFA2D
+  - Leads named: Farmington data center (Tract)
+  - "A development contract between the developer and City of Farmington shall be executed and security fees and costs shall be paid."
+  - "Speakers are limited to five minutes to address the city council during citizen comment time.) 13."
+  - "CITY COUNCIL ROUNDTABLE Councilmember Bernatz clarified that she did not say that Staff did not push her to make decisions regarding the data center."
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-11-16, document: Economic%20Development%20Authority%20-%20Nov%2016%202026.pdf?handle=A520C88E5B61482CA368E2F883660156, https://farmington.civicweb.net/document/180408/Economic%20Development%20Authority%20-%20Nov%2016%202026.pdf?handle=A520C88E5B61482CA368E2F883660156
+  - Leads named: Farmington data center (Tract)
+  - Also mentions: development agreement
+  - "The EDA approved the assignment and assumption of Development Agreement and Tax Increment Revenue Note for Legacy of Farmington Senior Living via Resolution 2026-11 in accordance with the Development Contract."
+  - "The EDA’s predecessor, the Housing and Redevelopment Authority in and for the City of Farmington (“HRA”) and D & R Vinge, Inc., a Minnesota corporation (“Vinge”) entered into a Contract for Private Development related to Lots 3 and 4, Block 3, Farmington Industrial Park dated May 12, 2003, recorded "
+  - "Nov. 2026 Farmington Technology Park - Data Center (Farmington Technology Park) | Farmington, Projects & MN Initiatives Information about the project including the project timeline, actions, official documents (applications, staff reports, resolutions, and presentations) can be found on the webpage."
+  - "The following statement has been added to the Data Center webpage:"
+  - "Dakota Electric – May 2026 GreaterMSP – request sent DEED – rescheduled TBD Utility Partners – Xcel, Northern Natural Gas Others, TBD Staff have also re-established regular meetings with the Dakota County Regional Chamber staff."
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-11-10, document: Planning%20Commission%20-%20Nov%2010%202026.pdf?handle=1F89EB1734C74BDEBD2B735BE294C155, https://farmington.civicweb.net/document/180114/Planning%20Commission%20-%20Nov%2010%202026.pdf?handle=1F89EB1734C74BDEBD2B735BE294C155
+  - Leads named: Farmington data center (Tract)
+  - "A development contract between the developer and City of Farmington shall be executed and security fees and costs shall be paid."
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-11-09, document: Special%20Council%20-%20Nov%2009%202026.pdf?handle=81728FD52BB4404089785CA535643B9A, https://farmington.civicweb.net/document/180083/Special%20Council%20-%20Nov%2009%202026.pdf?handle=81728FD52BB4404089785CA535643B9A
+  - Leads named: Farmington data center (Tract)
+  - "Canvassing Results of the 2026 Municipal General Election 3 - 11 Approve the Abstract of Votes Cast in the Precincts of the City of Farmington, State of Minnesota, at the State General Election Held Tuesday, November 3, 2026, as provided by the Dakota County Elections Office; and Adopt Resolution 20"
+  - "Approve the Abstract of Votes Cast in the Precincts of the City of Farmington, State of Minnesota, at the State General Election Held Tuesday, November 3, 2026, as provided by the Dakota County Elections Office; and Adopt Resolution 2026-107 Canvassing the 2026 Municipal General Election Results."
+  - "ATTACHMENTS: 2026-107 Canvassing the 2026 Municipal General Election Results Farmington Abstract Page 3 of 11 CITY OF FARMINGTON DAKOTA COUNTY, MINNESOTA RESOLUTION 2026-107 A RESOLUTION CANVASSING THE 2026 MUNICIPAL GENERAL ELECTION RESULTS WHEREAS, the City of Farmington did conduct and hold a Mun"
+  - "ATTEST: ____________________________ ______________________________ Nick Lien, Mayor Melissa Geis, City Clerk Page 4 of 11 Abstract of Votes Cast In the Precincts of the City of Farmington State of Minnesota at the State General Election Held Tuesday, November 3, 2026 as compiled from the official r"
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-11-02, document: Regular%20Council%20-%20Nov%2002%202026.pdf?handle=A16F38D44C134FA88561DA13F48CDC0F, https://farmington.civicweb.net/document/179780/Regular%20Council%20-%20Nov%2002%202026.pdf?handle=A16F38D44C134FA88561DA13F48CDC0F
+  - Leads named: Farmington data center (Tract), Rosemount data center (Meta)
+  - "Speakers are limited to five minutes to address the city council during citizen comment time.) 13."
+  - "Scrap metal collection dumpster at Rosemount Cleanup."
+  - "SW&R Coord. concerning organized contract changes/additions in Hastings and Farmington."
+  - "Birch Tree Care has successfully completed similar work for Farmington and other communities in the past; staff recommends the contract be awarded to Birch Tree Care."
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-10-26, document: Water%20Board%20-%20Oct%2026%202026.pdf?handle=0D006963F8B147F393F68A11676EBA22, https://farmington.civicweb.net/document/179515/Water%20Board%20-%20Oct%2026%202026.pdf?handle=0D006963F8B147F393F68A11676EBA22
+  - Leads named: Farmington data center (Tract)
+  - "We understand the City of Farmington does not yet have a contractor selected to perform this work."
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-10-19, document: Economic%20Development%20Authority%20-%20Oct%2019%202026.pdf?handle=F6FE6C8183734AD69BE795112EC5E86C, https://farmington.civicweb.net/document/179386/Economic%20Development%20Authority%20-%20Oct%2019%202026.pdf?handle=F6FE6C8183734AD69BE795112EC5E86C
+  - Leads named: Farmington data center (Tract)
+  - "There is a desire to attract additional retail and commercial businesses to Farmington, but it is important to also understand the many factors that influence and determine where, when, and if development will come."
+  - "LEGACY PARTNERS OF FARMINGTON General Contractor:LEGACY PARTNERS OF FARMINGTONLLC File No: 1430504 Contract: 22300 Denmark Avenue."
+  - "LEGACYPARTNERS OF FARMINGTON General Contractor:"
+  - "LEGACYPARTNERS OF FARMINGTONLLC File No: 1430584 Contract: 223W Denmark Avenue."
+  - "LEGACYPARTNERS OF FARMINGTON GeneralContredor:LEGACYPARTNERS 0F FARMINGTON LLC File No: 1430554 Contract 22300 Denmark Avenue.Pennington Location:"
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-09-29, document: Special%20Work%20Session%20-%20Sep%2029%202026.pdf?handle=8F932EE8144C4B51927E1C7FAB4A4BC7, https://farmington.civicweb.net/document/178786/Special%20Work%20Session%20-%20Sep%2029%202026.pdf?handle=8F932EE8144C4B51927E1C7FAB4A4BC7
+  - Leads named: Farmington data center (Tract)
+  - "DISCUSSION ITEMS Data Centers & Farmington Community Listening Session 2 No action is requested."
+  - "Data Centers & Farmington Community Listening Session - Pdf 4."
+  - "Data Centers & Farmington Community Listening Session Meeting:"
+  - "The data center industry is a rapidly evolving type of development, and communities across Minnesota are considering how local land-use regulations should address future data center development."
+  - "Farmington already has an approved Planned Unit Development (PUD) for a data center campus with the Farmington Technology Park."
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-09-21, document: Economic%20Development%20Authority%20-%20Sep%2021%202026.pdf?handle=89099B1B3CDE46A69994D8D973851C11, https://farmington.civicweb.net/document/178691/Economic%20Development%20Authority%20-%20Sep%2021%202026.pdf?handle=89099B1B3CDE46A69994D8D973851C11
+  - Leads named: Farmington data center (Tract)
+  - "There is a desire to attract additional retail and commercial businesses to Farmington, but it is important to also understand the many factors that influence and determine where, when, and if development will come."
+  - "LEGACY PARTNERS OF FARMINGTON General Contractor:LEGACY PARTNERS OF FARMINGTONLLC File No: 1430504 Contract: 22300 Denmark Avenue."
+  - "LEGACYPARTNERS OF FARMINGTON General Contractor:"
+  - "LEGACYPARTNERS OF FARMINGTONLLC File No: 1430584 Contract: 223W Denmark Avenue."
+  - "LEGACYPARTNERS OF FARMINGTON GeneralContredor:LEGACYPARTNERS 0F FARMINGTON LLC File No: 1430554 Contract 22300 Denmark Avenue.Pennington Location:"
+- City of Monticello (Wright County), 2026-11-04, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11042026-1387?packet=true
+  - Leads named: Xcel Energy generation
+  - "Table Topic – Xcel Energy MNGP Update – Shawn Hafen Shawn Hafen, Site Vice President, gave an update on Xcel Energy’s Monticello Nuclear Generating Plant and company operations."
+  - "Hafen illustrated facts about the Monticello Nuclear Generating Plant (MNGP) using a boiling water reactor, with 360 facility operations employees (an additional 27 fte staff at the MNGP are involved in security duties)."
+  - "The MNGP has a generating capacity of 671 megawatts and provides power to half a million homes."
+  - "A speaker panel presentation by three manufacturers in Monticello will highlight the origin story of these firms as well as challenges and trends in their specific Industries."
+- City of Monticello (Wright County), 2026-10-26, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10262026-1390?packet=true
+  - Leads named: Xcel Energy generation
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Discussion with Xcel Energy on Data Centers City Administrator Rachel Leonard outlined the purpose of the meeting, explaining that Xcel Energy was asked to provide information about electric power studies and regulation prior to City Council consideration of land use applications related to data cen"
+  - "In public meetings about data center development there have been recurring questions about power needs and the potential impacts on existing customers."
+  - "Leonard introduced Xcel Energy representatives Jake Andre and Scott Johnson, who provided an overview of electrical infrastructure planning, regulatory requirements, and customer protections associated with large-scale development, particularly data centers."
+- City of Monticello (Wright County), 2026-10-12, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_10122026-1379
+  - Leads named: Xcel Energy generation
+  - "He discussed the proposed data center, acknowledging both its benefits and residents’ concerns, particularly regarding noise sensitivity among individuals with disabilities."
+  - "Councilmember Christianson also explained that the data center proposal is subject to a phased review process established by the City’s PUD ordinance."
+  - "October 12, 2026 Page 2 |6 City Administrator Rachel Leonard clarified that because the data center application was not on the agenda, the Council could not discuss potential conditions, negotiations, or its evaluation of the project."
+  - "O’Neill commended City staff and the Planning Commission for their thorough review and presentation of the complex data center proposal."
+  - "Council Liaison Updates e Planning Commission - Councilmember Christianson reported that the Planning Commission met on October 6, 2026, and recommended approval of the Edmondson Business Center data center applications by a 4-1 vote and the Otter Creek Crossing Ninth Addition preliminary plat unani"
+- City of Monticello (Wright County), 2026-10-12, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10122026-1379?packet=true
+  - Leads named: Xcel Energy generation
+  - Also mentions: moratorium
+  - "Discussion with Xcel Energy on Data Centers Mayor:"
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Approve an updated Letter of Agreement between the City of Monticello and Northern States Power Company (Xcel Energy) for emergency response to the Monticello Nuclear Generating Plant E."
+  - "Public Service Announcement • City Clerk Jennifer Schreiber noted the following announcements: - Hydrant Flushing - Data Center Public Hearing - Absentee Voting - Annual Winter Coat Drive F."
+- City of Monticello (Wright County), 2026-10-12, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_10122026-1376
+  - Leads named: Xcel Energy generation
+  - "Discussion with Xcel Energy on Data Centers City Administrator Rachel Leonard outlined the purpose of the meeting, explaining that Xcel Energy was asked to provide information about electric power studies and regulation prior to City Council consideration of land use applications related to data cen"
+  - "In public meetings about data center development there have been recurring questions about power needs and the potential impacts on existing customers."
+  - "Leonard introduced Xcel Energy representatives Jake Andre and Scott Johnson, who provided an overview of electrical infrastructure planning, regulatory requirements, and customer protections associated with large-scale development, particularly data centers."
+  - "Johnson discussed Minnesota’s 2025 legislation establishing protections for large electrical users, including data centers requiring 100 megawatts or more."
+  - "Minnesota's approved large-load tariff requires data centers and other large electrical users to pay costs associated with their projects."
+- City of Monticello (Wright County), 2026-10-12, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10122026-1376?packet=true
+  - Leads named: Xcel Energy generation
+  - "Discussion with Xcel Energy on Data Centers 3."
+  - "Not for public distribution. 8 MINNESOTA LARGE-LOAD Xcel filed July 16, 2025 PROTECTIONS We proposed tariffs for data centers and other loads ≥100 MW to limit cost shifting to existing customers."
+  - "Stat. § 216B.1622 © 2025 Xcel Energy Inc. 9 Community positioning DEAL EXAMPLE | SKYWAY STRUCTURED WITH COMMUNITY SENTIMENT AT ITS CORE Purpose-built clean generation Minimal water for cooling Direct local economic benefit • 1,900 MW of new clean • Closed-loop air cooling • $130M+ local tax revenue "
+- City of Monticello (Wright County), 2026-10-06, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10062026-1373?packet=true
+  - Leads named: Data center developers, Monticello data center
+  - Also mentions: annex, auar, certificate of need, conditional use, cup, development agreement, eaw, environmental assessment
+  - "Public Hearings Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30-second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing."
+  - "Consideration of applications for Preliminary Plat for Edmonson Business Center, Rezoning to Data Center Planned Unit Development (DCPUD), Rezoning to Agricultural Open Space District (A-O), Rezoning to Industrial Business Campus (IBC), and Conditional Use Permit for Data Center and Data Center Camp"
+  - "She stated that the Kid’s Haven developer has closed on the site and has begun construction, provided an overview of the EDA’s Homeowner Rehabilitation program, and noted the location of data center information on the City’s website."
+  - "Public Hearing - Consideration of applications for Preliminary Plat for Edmonson Business Center, Rezoning to Data Center Planned Unit Development (DCPUD), Rezoning to Agricultural Open Space District (A-O), Rezoning to Industrial Business Campus (IBC), and Conditional Use Permit for Data Center and"
+- City of Monticello (Wright County), 2026-09-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09092026-1358?packet=true
+  - Leads named: Xcel Energy generation
+  - "The Xcel Nuclear Energy Generation plant comprises just over one-third of the city's tax base, though this figure declined from around 60% a decade ago because of tax base growth and diversification."
+  - "The resident income ratio slightly lags similarly-rated peers while full value per capita remains strong, driven in par by the Xcel Energy's Monticello nuclear generating facility."
+  - "The concentration risk is also partially mitigated by the state's electric generation transition aid program, which would backfill a portion of lost property tax revenue if the plant decommissioned."
+- City of Monticello (Wright County), 2026-09-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09092026-1360?packet=true
+  - Leads named: Xcel Energy generation
+  - "The Xcel Nuclear Energy Generation plant comprises just over one-third of the city's tax base, though this figure declined from around 60% a decade ago because of tax base growth and diversification."
+  - "The resident income ratio slightly lags similarly-rated peers while full value per capita remains strong, driven in par by the Xcel Energy's Monticello nuclear generating facility."
+  - "The concentration risk is also partially mitigated by the state's electric generation transition aid program, which would backfill a portion of lost property tax revenue if the plant decommissioned."
+  - "Public Hearings Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30-second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing. 3."
+- City of Monticello (Wright County), 2026-09-01, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09012026-1357?packet=true
+  - Leads named: Xcel Energy generation
+  - Also mentions: certificate of need, puc
+  - "The local manufacturing firm speaker panel has been tentatively chosen as well."
+  - "A keynote speaker is still being evaluated."
+  - "Sarah Sundine, UMC, Chase Marshall, Suburban Manufacturing, Thomas Schoen, Aeroplax, are all committed to being involved in the speaker panel."
+  - "Table Topic – Consideration of Xcel Energy Monticello Nuclear Generating Plant (MNGP) Update – Shawn Hafen Prepared by:"
+  - "The Xcel Energy Nuclear Plant comprises approximately 39 percent +/- of the City’s entire tax base."
+- City of Monticello (Wright County), 2026-07-13, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07132026-1335?packet=true
+  - Leads named: Xcel Energy generation
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "REFERENCE AND BACKGROUND The Coalition of Utility Cities (CUC) is comprised of communities that host nuclear and coal powered electric generation facilities in Minnesota."
+  - "The structure for allocating dues to the member cities includes a base fee of $2,500 for each member combined with the remainder determined by a percentage of the market value of the power plant in each jurisdiction."
+  - "The Monticello Nuclear Generating Plant’s value increased causing a slight increase in allocation; however, due to the reduction in the overall budget, Monticello’s dues payment for the upcoming year will be $22,215, a decrease of about $18,000 compared to 2025-26."
+- City of Monticello (Wright County), 2026-07-08, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_07082026-1329
+  - Leads named: Xcel Energy generation
+  - "These included the proposed Featherstone development, a study area currently underway located northwest of the Bertram Chain of Lakes, and a data center concept proposal located south of 85th Street EDA Workshop Minutes — July 8, 2026 NE; she noted that a data center application had been received an"
+  - "Johnson provided historical motives by Northern State Power (NSP, now Xcel Energy) for two nuclear power plants and the uniquities for developing only one and of the land assets; said Monticello offered tax base which may support additional amenities, however, could require considerable service infr"
+- City of Monticello (Wright County), 2026-05-26, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_05262026-1318?packet=true
+  - Leads named: Monticello data center, Xcel Energy generation
+  - Also mentions: annex, rezon, variance
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Cutsforth requested clarification regarding the Data Center Planned Unit Development (DCPUD) ordinance language allowing for variance applications and whether an applicant could seek relief from ordinance requirements through that process."
+  - "Jenna Vanden Boom referenced a recent article regarding concerns raised by a North American grid reliability watchdog about potential impacts of AI data centers on electrical grid stability."
+  - "Cutsforth apologized to City staff for any perceived disrespect during discussions related to the data center ordinance."
+- City of Monticello (Wright County), 2026-05-05, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_05052026-1303?packet=true
+  - Leads named: Monticello data center
+  - "He asked if the subject site is designated for a future data center."
+  - "Van Erp said the subject area is surrounded by residential and does not suit data center use."
+  - "She asked if the LIP-guided parcels are intended to be “opened up” for a data center."
+  - "Tapper indicated that the discussion is not about a data center project."
+  - "He also noted that regardless of any Light Industrial Park guidance, any ordinance passed regulating data center would apply."
+- City of Monticello (Wright County), 2026-04-13, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_04132026-1301
+  - Leads named: Monticello data center
+  - Also mentions: eaw, environmental assessment
+  - "Mayor Hilgart announced that he was going to depart from the standard procedure and allow a resident—who has been unable to attend prior meetings and cannot stay for the full session—to speak on the data center."
+  - "Primeau expressed opposition to the proposed data center, citing concerns about limited community benefits, environmental impacts, and rising costs."
+  - "Consideration of authorizing revisions to a proposed amendment to the Monticello City Code, Title XV, Land Usage, Chapter City Administrator Rachel Leonard provided a detailed update on the draft ordinance regulating data center development (DC PUD)."
+  - "Councilmember Gabler asked the council to consider renaming “data center” to “small-acre data center” (0-25 acres) to better define the use and limit potential large-scale developments, citing concerns about long-term infrastructure and maintenance impacts."
+  - "Mayor Hilgart requested clarification that Councilmember Gabler’s proposal seeks to limit data centers to 25 acres."
+- City of Monticello (Wright County), 2026-04-13, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_04132026-1301?packet=true
+  - Leads named: Data center developers, Monticello data center, Xcel Energy generation
+  - Also mentions: annex, auar, eaw, eis, environmental assessment, rezon, site plan
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "Consideration of Resolution 2026-27 for Monticello Tech/Monticello Industrial Park and 2026-28 for Scannell Technology Park responding to a citizen petition for an Environmental Assessment Worksheet (EAW) 5."
+  - "The speaker compared this experience to concerns about proposed data centers, stating that the community feels unheard."
+- City of Monticello (Wright County), 2026-04-07, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_04072026-1277?packet=true
+  - Leads named: Monticello data center
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "Kothenbeutel drew attention to the language concerning backup generators under Section 2.(F)(8)(i)."
+  - "Schumann stated that the draft ordinance is intended to consider and regulate a variety of data center development, not a single project."
+  - "ZONING ORDINANCE, ESTABLISHING A DATA CENTER PLANNED UNIT DEVELOPMENT, INCLUDING AMENDMENT TO SECTIONS 153.012 DEFINITIONS, 153.045 INDUSTRIAL BASE ZONING DISTRICTS, 153.046 USE TABLE, 153.092 ACCESSORY USE STANDARDS AND ANY OTHER RELATED SECTIONS OF TEXT NECESSARY TO DEFINE AND REGULATE DATA CENTER"
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+- City of Monticello (Wright County), 2026-04-01, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_04012026-1276?packet=true
+  - Leads named: Monticello data center
+  - Also mentions: annex, rezon
+  - "City Council Discussion on an Ordinance Regulating Data Center Planned Unit Developments 3."
+  - "CITY OF MONTICELLO WRIGHT COUNTY, MINNESOTA AN ORDINANCE AMENDING TITLE XV, CHAPTER 153 OF THE MONTICELLO CITY CODE, KNOWN AS THE ZONING ORDINANCE, ESTABLISHING A DATA CENTER PLANNED UNIT DEVELOPMENT THE CITY COUNCIL OF THE CITY OF MONTICELLO HEREBY ORDAINS:"
+  - "Data center, accessory."
+  - "A facility used primarily for the storage, management, processing, and transmission of digital data, which houses computer or network equipment, systems, services, appliances, and other associated components related to digital data storage and operations, together with its accessory and appurtenant "
+  - "The term Data Center shall not include digital data computing facilities which are not the principal use of a property in extent or area but which perform similar functions."
+- City of Monticello (Wright County), 2026-03-23, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03232026-1274?packet=true
+  - Leads named: Monticello data center, Xcel Energy generation
+  - Also mentions: moratorium
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Leonard noted that while the City can address emerging priorities during the year, doing so may require deprioritizing or removing other work plan items due to current staff capacity, which is near maximum with ongoing projects including the water treatment plant, proposed public works facility, Ber"
+  - "Sofer requested that each Council member publicly disclose any direct or indirect financial ties to Monticello Tech LLC, Frattalone Companies, Scannell City Council Minutes:"
+  - "March 9, 2026 Page 1 | 13 Properties, Xcel Energy, or any contractors or consultants involved with the data centers."
+- City of Monticello (Wright County), 2026-03-09, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_03092026-1267
+  - Leads named: Monticello data center, Xcel Energy generation
+  - Also mentions: moratorium
+  - "Sofer requested that each Council member publicly disclose any direct or indirect financial ties to Monticello Tech LLC, Frattalone Companies, Scannell City Council Minutes:"
+  - "March 9, 2026 Page 1 | 13 Properties, Xcel Energy, or any contractors or consultants involved with the data centers."
+  - "Cutsforth thanked the Mayor for allowing residents to continue speaking at the prior meeting and presented proposed ordinance language that would establish minimum regulatory protections for data center development and require a supermajority vote to approve any future amendments that would weaken t"
+  - "Saville emphasized the importance of long-term planning related to data center development, identifying concerns about traffic, power and water usage, decommissioning, fire safety, and public protection."
+  - "He recommended considering a temporary moratorium on new data centers to allow time for evaluation and public input."
+- City of Monticello (Wright County), 2026-03-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03092026-1267?packet=true
+  - Leads named: Monticello data center, Xcel Energy generation
+  - Also mentions: auar, moratorium, rezon
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "Sopher addressed the City Council regarding the proposed 550-acre data center development site and related infrastructure."
+  - "He referenced prior discussion that, absent construction of a data center, the City may need to pursue bonding to fund infrastructure improvements, including upgrades such as Fallon Avenue, and suggested pausing certain discretionary expenditures, specifically the proposed speed limit signage upgrad"
+- City of Monticello (Wright County), 2026-02-23, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_02232026-1257
+  - Leads named: Xcel Energy generation
+  - Also mentions: moratorium
+  - "Sopher addressed the City Council regarding the proposed 550-acre data center development site and related infrastructure."
+  - "He referenced prior discussion that, absent construction of a data center, the City may need to pursue bonding to fund infrastructure improvements, including upgrades such as Fallon Avenue, and suggested pausing certain discretionary expenditures, specifically the proposed speed limit signage upgrad"
+  - "Cutsforth urged the Council to consider a one-year moratorium on approving a data center in Monticello, referencing recent state-level discussions and recommending the City pause to evaluate long-term implications before proceeding."
+  - "Saville also reported attending a recent data center rally and noted that multiple communities are facing similar issues."
+  - "Sullivan addressed the Council regarding the broader impacts of a proposed hyperscale data center in Monticello."
+- City of Monticello (Wright County), 2026-01-15, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01152026-1233?packet=true
+  - Leads named: Data center developers, Monticello data center, Xcel Energy generation
+  - Also mentions: annex, conditional use, cup, rezon
+  - "Data Center Land Use & Ordinance Discussion 2."
+  - "The intent of the workshop is for the Planning Commission and City Council to provide clear direction on the Data Center Planned Unit Development (DCPUD) land use and ordinance."
+  - "The supporting data includes: • A site visit summary from a recent trip to 7 data center sites in central Iowa."
+  - "The site visits provided an opportunity to see operational hyperscale facilities and better understand the land use and site development characteristics. • Resource information about property values in the direct vicinity of the tour locations in Iowa. • Information about Minnesota’s water and power"
+  - "In addition to the supporting data, please take time to review the data center process and project development occurring in communities in Minnesota and the greater Midwest."
+- City of Monticello (Wright County), 2026-01-15, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01152026-1232?packet=true
+  - Leads named: Data center developers, Monticello data center, Xcel Energy generation
+  - Also mentions: annex, conditional use, cup, rezon
+  - "Data Center Land Use & Ordinance Discussion 2."
+  - "The intent of the workshop is for the Planning Commission and City Council to provide clear direction on the Data Center Planned Unit Development (DCPUD) land use and ordinance."
+  - "The supporting data includes: • A site visit summary from a recent trip to 7 data center sites in central Iowa."
+  - "The site visits provided an opportunity to see operational hyperscale facilities and better understand the land use and site development characteristics. • Resource information about property values in the direct vicinity of the tour locations in Iowa. • Information about Minnesota’s water and power"
+  - "In addition to the supporting data, please take time to review the data center process and project development occurring in communities in Minnesota and the greater Midwest."
+- City of Monticello (Wright County), 2026-01-12, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_01122026-1229
+  - Leads named: Monticello data center
+  - "Citizen Comments The following spoke under citizen comments: e A Monticello resident, member of a Facebook group formed in opposition to the potential data center, addressed the City Council."
+  - "She outlined the group’s reasons for opposing the project and raised questions regarding the City’s consideration of permitting the data center. e Ben Anderson, 4208 Eaton Circle NE."
+  - "Anderson address the Council regarding Frattalone Companies, the developer of the proposed data center."
+  - "Public Service Announcements e Rachel Leonard noted the following public announcements: - Winter reminders on parking and clearing of snow. - Update on data center ordinance and workshop scheduled for January 15. - Holiday Hours for Martin Luther King Jr. day. - Glo-Fest workshop dates."
+  - "He also noted discussion related to the data center ordinance, including its postponement to the February meeting."
+- City of Monticello (Wright County), 2026-01-06, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01062026-1226?packet=true
+  - Leads named: Monticello data center, Xcel Energy generation
+  - Also mentions: auar
+  - "Table Topic – Data Center Development Proposal Updates – Rachel Leonard City Administrator Rachel Leonard provided an update relating to the two potential data center development proposals and specific information pertaining to the Alternative Urban Areawide Review (AUAR) process."
+  - "Schumann shared a printed citizen comment addressed to each of the IEDC members pertaining to the data center zoning ordinance public comment period and encouraged members to read through all comments received posted on the City website. 4."
+  - "Table Topic – Data Center Planned Unit Development (DCPUD) Ordinance Review Community Development Director Angela Schumann provided a high-level overview regarding the land-use amendments for a zoning ordinance for data centers."
+  - "Data Center Economic Impact Overview – Amanda Taylor and Morgan Hill, Greater MSP Amanda Taylor, Business Investment Vice President, Greater MSP, presented an overview on Greater MSP (Minneapolis Saint Paul Economic Development Partnership)."
+  - "Morgan Hill, Business Investment Director, Greater MSP, provided a high-level overview of the economic impacts of data centers and the impacts for economic strategy, benefits, and overall regional growth. 1 IEDC Meeting Minutes – November 5, 2025 C. 2025 Manufacturer’s Appreciation Breakfast Recap M"
+- City of Monticello (Wright County), 2025-12-15, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_12152025-1218?packet=true
+  - Leads named: Monticello data center, Sherco and King gas
+  - Also mentions: annex, auar, eaw, rezon
+  - "Adjournment City Council & Planning Commission Workshop – 12/15/2025 Discussion and Comments on Monticello Industrial Alternative Urban Areawide Review REFERENCE AND BACKGROUND Monticello Tech LLC is proposing to develop a technology campus, including data center uses, on 550 acres located within th"
+  - "The first scenario is consistent with the Monticello Tech proposal and evaluates a technology campus with up to 3 million square feet of technology or data center uses."
+  - "Scenario 1 could include a data center, research and design facilities, technology, laboratories or research park uses."
+  - "These types of uses are expected to also include the need to build additional electrical substations, transmission lines, and backup generators."
+  - "For the purposes of impact evaluation, this scenario assumes a data center campus, with 5-10 principal buildings, approximately 200,000 – 400,000 square feet per building with a few ancillary support buildings."
+- City of Monticello (Wright County), 2025-12-15, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_12152025-1219?packet=true
+  - Leads named: Monticello data center, Sherco and King gas
+  - Also mentions: annex, auar, eaw, rezon
+  - "Adjournment City Council & Planning Commission Workshop – 12/15/2025 Discussion and Comments on Monticello Industrial Alternative Urban Areawide Review REFERENCE AND BACKGROUND Monticello Tech LLC is proposing to develop a technology campus, including data center uses, on 550 acres located within th"
+  - "The first scenario is consistent with the Monticello Tech proposal and evaluates a technology campus with up to 3 million square feet of technology or data center uses."
+  - "Scenario 1 could include a data center, research and design facilities, technology, laboratories or research park uses."
+  - "These types of uses are expected to also include the need to build additional electrical substations, transmission lines, and backup generators."
+  - "For the purposes of impact evaluation, this scenario assumes a data center campus, with 5-10 principal buildings, approximately 200,000 – 400,000 square feet per building with a few ancillary support buildings."
+- City of Monticello (Wright County), 2025-11-05, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_11052025-1188
+  - Leads named: Monticello data center
+  - Also mentions: auar
+  - "Table Topic – Data Center Planned Unit Development (DCPUD) Ordinance Review Community Development Director Angela Schumann provided a high-level overview regarding the land-use amendments for a zoning ordinance for data centers."
+  - "Data Center Economic Impact Overview – Amanda Taylor and Morgan Hill, Greater MSP Amanda Taylor, Business Investment Vice President, Greater MSP, presented an overview on Greater MSP (Minneapolis Saint Paul Economic Development Partnership)."
+  - "Morgan Hill, Business Investment Director, Greater MSP, provided a high-level overview of the economic impacts of data centers and the impacts for economic strategy, benefits, and overall regional growth. 1 IEDC Meeting Minutes – November 5, 2025 C. 2025 Manufacturer’s Appreciation Breakfast Recap M"
+  - "City Council Update City Administrator Rachel Leonard provided an update to City Council agenda items including the Monticello Tech (data center campus) Draft Alternative Urban Areawide Review (AUAR) at the upcoming November 9 meeting as well as an open house for additional community information on "
+- City of Monticello (Wright County), 2025-11-03, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11032025-1184?packet=true
+  - Leads named: Farmington data center (Tract), Monticello data center, Xcel Energy generation
+  - Also mentions: eaw, rezon
+  - "DATA CENTER - CALL FOR PH.PDF 4A.CDD REPORT.PDF 1.I."
+  - "JOINT CITY COUNCIL & PLANNING COMMISSION - Data Center Land Use & Ordinance Discussion Commissioners:"
+  - "Zoning Ordinance to define and regulate data center and technology campus land uses within the City and to call for a public hearing on the ordinance on December 2, 2025 4."
+  - "Zoning Ordinance, Sections 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and technology campus land use"
+  - "Tapper welcomed the public present for the item and clarified that the purpose of the meeting is to review a proposed ordinance for data centers, including specific requirements."
+- City of Monticello (Wright County), 2025-07-14, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07142025-1118?packet=true
+  - Leads named: Xcel Energy generation
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "REFERENCE AND BACKGROUND The Coalition of Utility Cities (CUC) is comprised of communities that host nuclear and coal powered electric generation facilities in Minnesota."
+  - "The organization follows a dues structure that includes a base fee of $2,500 for all members combined with a percentage of the market value of the power plant in the community."
+  - "Since the Monticello Nuclear Generating Plant value decreased, Monticello’s dues payment for the upcoming year will be $40,455, a decrease of about $1,800 compared to 2024-25."
+- City of Monticello (Wright County), 2025-03-04, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_03042025-1043
+  - Leads named: Data center developers
+  - "Concept Stage Submittal for a 106.05 acre development including data center uses, within a Light Industrial Park, Mixed Neighborhood, Commercial and Residential Flex and Estate Residential land use designation areas as identified by the Monticello 2040 Vision + Plan."
+  - "Planner Grittman stated that the applicants propose to reguide the property to appropriately designate land use to support development of a data center project of up to 1.3 million square feet."
+  - "Planner Grittman explained that the City Council recently amended its 2040 Comprehensive Plan to accommodate the Planning Commission Workshop Minutes - 03/04/2025 potential for Data Center development in the Light Industrial Park (LIP) land use category."
+  - "Different buffering practices and means may be utilized in a LIP specifically for data centers, over those for a more general industrial use."
+  - "Noise generation is a common concern with data centers, particularly when generators are tested."
+- City of Monticello (Wright County), 2025-03-04, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03042025-1043?packet=true
+  - Leads named: Data center developers, Monticello data center
+  - Also mentions: annex, comprehensive plan amendment, site plan
+  - "Concept Stage Submittal for a 106.05 acre development including data center uses, within a Light Industrial Park, Mixed Neighborhood, Commercial and Residential Flex and Estate Residential land use designation areas as identified by the Monticello 2040 Vision + Plan. 3."
+  - "Monticello – Scannell Properties – Concept PUD Review GC FILE NO: 120-01 – 24.26 PLANNING CASE NO: 2024 - XXX PROPERTY ID:"
+  - "The applicants propose to reguide the property to an appropriate land use designation in support of development of a data center project of up to 1.3 million square feet."
+  - "A conceptual site plan for the proposed data center campus has been provided by the submitter."
+  - "The City recently amended its 2040 Comprehensive Plan to accommodate the potential for Data Center development in its Light Industrial Park (LIP) land use category."
+- City of Monticello (Wright County), 2024-12-03, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_12032024-972?packet=true
+  - Leads named: Rosemount data center (Meta)
+  - "Concept Stage Planned Unit Development Submittal for a 500+ acre technology campus including data center uses, located within Light Industrial Park and Development Reserve land use designation areas 2."
+  - "The discussion for the policymakers is twofold – to confirm that data centers should be accommodated within the light industrial land use planning for the community, and to determine how and where these uses are accommodated."
+  - "The developer, Frattalone Development, is seeking concept review and comment for a potential technology campus project, to include large data center users."
+  - "If the project proceeds, the site configuration will depend in part on the interested data center users."
+  - "The developer has also provided a variety of materials illustrating different data center projects for reference on the scale of the likely users and the general site framework for this type of campus."
+- City of Monticello (Wright County), 2024-09-23, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_09232024-922
+  - Leads named: Monticello data center, Xcel Energy generation
+  - "Introduction & Purpose City Administrator Rachel Leonard gave a brief introduction, stating that the purpose of the meeting is to continue to provide policymakers with information on data center uses in preparation for future use requests."
+  - "Community Development Director Angela Schumann provided an overview of the jointworkshop speakers regarding data centers. 3."
+  - "What is a Data Center:"
+  - "Association for Computer Operations Management Thom Jackson, Association for Computer Operations Management or AFCOM, gave an overview of data centers and explained that they are a critical component behind every business."
+  - "He stated that Artificial Intelligence or Al will require more data centers."
+- City of Monticello (Wright County), 2024-09-23, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09232024-922?packet=true
+  - Leads named: Data center developers, Monticello data center, Rosemount data center (Meta), Xcel Energy generation
+  - Also mentions: conditional use, tax incentive
+  - "JOINT CITY COUNCIL-PLANNING COMMISSION-EDA SPECIAL MEETING AGENDA 9-23-24.PDF DATA CENTER RESEARCH-REPORT.PDF PAGES FROM CHAPTER 3 - MONTICELLO 2040 VISION AND PLAN (20230727 ADOPTION).PDF 1.I."
+  - "What is a Data Center?"
+  - "Data Center Needs (Guest:"
+  - "Monticello – Data Center Land Use Research GC FILE NO: 120.02 – 24.04 DATE:"
+  - "BACKGROUND This analysis is being prepared to assist the City of Monticello in evaluating the potential for data center development in the community within the context of land use impacts."
+- City of Becker (Sherburne County), 2026-07-13, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_07132026-559
+  - Leads named: Becker data center
+  - "Mayor Kolbinger shared concerns about negative reactions to data center development in surrounding communities."
+  - "He encouraged EDA members to become informed about the potential benefits and challenges of data center development and to familiarize themselves with the facts specific to Becker and how they relate to future data center projects."
+- City of Becker (Sherburne County), 2026-06-08, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_06082026-553
+  - Leads named: Becker data center
+  - "Mayor Kolbinger shared concerns about negative reactions to data center development in surrounding communities."
+  - "He encouraged EDA members to become informed about the potential benefits and challenges of data center development and to familiarize themselves with the facts specific to Becker and how they relate to future data center projects."
+- City of Becker (Sherburne County), 2026-05-05, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_05052026-544
+  - Leads named: Becker data center
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - "The subject of data centers came up."
+  - "Becker has been dealing with data centers for a decade."
+- City of Becker (Sherburne County), 2026-04-21, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_04212026-543
+  - Leads named: Becker data center
+  - "The subject of data centers came up."
+  - "Becker has been dealing with data centers for a decade."
+- City of Becker (Sherburne County), 2025-12-08, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_12082025-518
+  - Leads named: Becker data center
+  - "Sanders presented on the City of Becker’s experience with the Sherco plant’s phased production shutdown and data centers."
+- City of Becker (Sherburne County), 2025-12-08, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_12082025-518
+  - Leads named: Becker data center
+  - "Sanders presented on the City of Becker’s experience with the Sherco plant’s phased production shutdown and data centers."
+- City of Becker (Sherburne County), 2025-11-10, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_11102025-512
+  - Leads named: Becker data center
+  - "Sanders presented on the City of Becker’s experience with the Sherco plant’s phased production shutdown and data centers."
+- City of Owatonna (Steele County), 2024-09-24, minutes: minutes, https://www.ci.owatonna.mn.us/AgendaCenter/ViewFile/Minutes/_09242024-967
+  - Leads named: SMMPA, MMPA and MRES generation
+  - "Audience Comments Customer Roger Wacek expressed concerns with SMMPA spending money on new generation and Xcel Energy shutting down the coal ﬁred SHERCO 3 plant and replacing it with a solar farm."
+- City of Owatonna (Steele County), 2024-08-27, agenda: agenda, https://www.ci.owatonna.mn.us/AgendaCenter/ViewFile/Agenda/_08272024-962
+  - Leads named: SMMPA, MMPA and MRES generation
+  - "SMMPA Update on Generation & Transmission ** 6."
+- City of Owatonna (Steele County), 2024-05-28, agenda: agenda, https://www.ci.owatonna.mn.us/AgendaCenter/ViewFile/Agenda/_05282024-956
+  - Leads named: SMMPA, MMPA and MRES generation
+  - "Titan 130 Gas Turbine SMMPA staff (Pete Reinarts and Clint Schumacher) visited Missouri for site tours of gas-fired Titan 130 generator turbines."
+  - "This type of generating unit requires less O&M and is a good unit, but labor, installation, and financing are driving the costs."
+  - "Years ago, the Solar Working Group identified a solar appetite of 7 MW, including 2 MW interest set aside for member-area projects."
+- Sherburne County, 2026-02-19, minutes: minutes, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_02192026-629
+  - Leads named: SMMPA, MMPA and MRES generation
+  - "My 30 +years experience in the horse industry, it has showed me most equine vets operate as farm call practices as well described by the previous speaker."
+  - "The last speaker made a good point about hauling in."
+  - "Vander Eyk reminded the speaker that we are looking not just at Nokk, but County wide."
+  - "Nyhus stated that this is not a time for speakers who have already spoken to make additional comments, but the point is for additional new speakers to speak at the Public Hearing."
+  - "US Solar is proposing to place a 3.5 MW solar farm on 30 acres of the 38-acre property."
+- Sherburne County, 2025-09-11, minutes: minutes, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_09112025-613
+  - Leads named: SMMPA, MMPA and MRES generation
+  - "The RNG facility is a joint project with the Minnesota Municipal Power Agency to build a processing facility that will convert landfill gas into renewable fuel that will be injected into the Northern Natural Gas Interstate Pipeline located approximately 1 mile to the southeast. 3."
+  - "Adams asked since the existing electric generation facility has been decommissioned are the engines still there that could be used."
+  - "This is a project that helps support their electric generation portfolio."
+- Goodhue County (Pine Island), 2027-01-01, document: 2027 Sheriff Salary Request, https://goodhuecountymn.gov/files/agenda_items/2027_sheriff_salary_request_72632.pdf
+  - Leads named: Xcel Energy generation
+  - "Coordinate responses to emergencies such as natural disasters, riots, nuclear power plant emergencies or large-scale accidents. • Court Security:"
+  - "We will soon be conducting a Hostile Action Based drill in preparation for our work with the Xcel Energy Nuclear Generating Plant."
+  - "Given Jon’s 26+ years of outstanding service to Goodhue County, his proven leadership record, and the critical scope of his work, including his ongoing involvement with the Excel Energy Nuclear Power Plant, I strongly recommend that he receive a step increase from Grade 119, step 10 to Grade 119 Ste"
+  - "Wright County, the only other Minnesota county with a nuclear generating plant, provides a relevant comparison for my position."
+- Goodhue County (Pine Island), 2025-10-21, minutes: Minutes, https://goodhuecountymn.gov/files/meetings/2025-10-21_board_of_commissioners_minutes_9070.pdf
+  - Leads named: Pine Island data center
+  - "C/Greseth • City of Pine Island meeting with staff to discuss data center project. 4785 Page 4786 BOARD OF COMMISSIONERS' PROCEEDINGS, GOODHUE COUNTY, MN OCTOBER 21, 2025 C/Anderson • C/Majerus • C/Flanders • Red Wing Housing Summit."
+- Goodhue County (Pine Island), 2025-10-21, minutes: October 21, 2025, County Board Meeting Minutes, https://goodhuecountymn.gov/files/agenda_items/october_21_2025_county_board_meeting_minutes_69617.pdf
+  - Leads named: Pine Island data center
+  - "C/Greseth • City of Pine Island meeting with staff to discuss data center project. 4785 Page 4786 BOARD OF COMMISSIONERS' PROCEEDINGS, GOODHUE COUNTY, MN OCTOBER 21, 2025 C/Anderson • C/Majerus • C/Flanders • Red Wing Housing Summit."
+- City of Hermantown (St. Louis County), 2026-12-07, packet: City Council Meeting December 7, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8424,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, eaw, environmental assessment, moratorium, special use, sup
+  - "City Data Center - Public 10/28/2026 [email removed] Admin."
+  - "City Data Center Public 10/28/2026 [email removed] Admin."
+  - "City Admin No Data Center 10/28/2026 [email removed] 11/10/2026 26-830 Meagan Elling, Joe Wicklund, Asst."
+  - "City Admin Public Comment for 10/28/2026 October 30, 2026, Hermantown City Council Meeting, Opposition to Proposed Data Center 11/10/2026 26-832 Brian Bergeron, Joe Wicklund, Asst."
+  - "City Data Center 10/29/2026 [email removed] Admin. 11/12/2026 26-835 JoAnne Bates, AUAR Comments Picture From the Front 10/29/2026 [email removed] 2026 Log Book.xlsx Page 9 of 130 2026 CORRESPONDENCE LOG # FROM TO REGARDING FILED 11/12/2026 26-836 Alexis Scarbrough, AUAR Comments Comment From an 10/"
+- City of Hermantown (St. Louis County), 2026-11-16, packet: City Council Meeting November 16, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6419,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, development agreement, eaw, environmental assessment, special use
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Meeting Agenda 11/3/2026 26-737 Chelsey Morgan, Wayne Boucher, Mayor & City Data Center 10/23/2026 [email removed] Council 11/3/2026 26-738 Don Romano, Wayne Boucher, Mayor & City Monday's Vote 10/23/2026 [email removed] Council 11/3/2026 26-739 Jim Phillips, [email removed] Wayne Boucher, Mayor EQB"
+  - "City Data Center Decision 10/26/2026 [email removed] Council;"
+  - "Joe Hyperscale Data Center Wicklund, Asst."
+  - "Asst. 11/5/2026 26-759 Kimberly Parmeter, Wayne Boucher, Mayor, City Public Comment 10/27/2026 [email removed] Council, & Key City Staff Procedures and Meeting Leaders Safety 11/5/2026 26-760 Stop The Hermantown Data Wayne Boucher, Mayor, City Demand to Comply with 10/27/2026 Center, Council, John M"
+- City of Hermantown (St. Louis County), 2026-11-02, packet: City Council Meeting November 2, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6404,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, development agreement, rezon
+  - "Objection to AUAR Final Proposal Word Version 10/22/2026 26-719 David Giese, Rice Lake Wayne Boucher, Mayor, City Technical Engineering 10/19/2026 Council, and John Mulder, City Requirements & Administrator Safeguards for Proposed Data Center Development (AUAR Review) 2026 Log Book Page 3 of 56 2026"
+  - "City Admin 10/22/2026 26-721 Jim Roche, Duluth Area Chamber City Council Confirmation of the Duluth 10/19/2026 of Commerce Chamber of Commerce's Support of the Proposed Google Data Center 10/22/2026 26-722 Cindy Olson, Wayne Boucher, Mayor & City Barriers and Comments 10/21/2026 [email removed] Coun"
+  - "Hyperscale Data Center Dev."
+  - "Dir. 10/22/2026 26-724 Leslie, [email removed] Wayne Boucher, Mayor Proposed Data Center 10/20/2026 10/22/2026 26-725 Bob Kohlmeier, Joe Wicklund, Asst."
+  - "Planning & Zoning Commission Vermillion Homes, 45XX 10/20/2026 Norway Pines Place, Rezone 2026 Log Book Page 4 of 56 2026 CORRESPONDENCE DATE LOG # FROM TO REGARDING FILED 10/23/2026 26-729 David Giese, [email removed] AUAR Comments Technical & Environmental 10/16/2026 Mitigation Recommendations for"
+- City of Hermantown (St. Louis County), 2026-11-02, minutes: City Council Meeting November 2, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7413,plainText=false)
+  - Leads named: Hermantown data center
+  - "PUBLIC COMMENT Meghan Elling, Solway, MN – Spoke in opposition of the data center project regarding the October 30th city council meeting."
+  - "Rich Hilton, Hermantown, MN – Spoke in opposition of the data center project regarding the October 30th city council meeting."
+  - "Heather Aalto, Hermantown, MN – Spoke in opposition of the data center project regarding the October 30th city council meeting."
+  - "Sarah Lofald, Hermantown, MN – Spoke in opposition of the data center project in regard to the city’s actions over the last year."
+  - "Candi Mock, Hermantown, MN – Spoke in opposition of the data center project regarding the October 30th city council meeting."
+- City of Hermantown (St. Louis County), 2026-10-30, agenda: City Council Meeting October 30, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6389,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: development agreement
+  - "(motion, roll call) D. 2026-135 Resolution Approving A Development Agreement And Memorandum Of Understanding With Harmony Group LLC For The Hermantown Data Center Project (motion, roll call) E. 2026-136 Resolution Authorizing And Directing The Mayor And City Clerk To Execute And Deliver A Cooperativ"
+- City of Hermantown (St. Louis County), 2026-10-30, packet: City Council Meeting October 30, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6390,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, development agreement, eaw, environmental assessment, special use, sup
+  - "(motion, roll call) D. 2026-135 Resolution Approving A Development Agreement And Memorandum Of Understanding With Harmony Group LLC For The Hermantown Data Center Project (motion, roll call) E. 2026-136 Resolution Authorizing And Directing The Mayor And City Clerk To Execute And Deliver A Cooperativ"
+  - "(EAW) regarding the “Harmony Group Data Center Project” (Hermantown Industrial AUAR ☐ RESOLUTION: 2026-132 ☐ ORDINANCE: ☐ OTHER:"
+  - "REQUESTED ACTION Approve Resolution rejecting the petition for an EAW for the Harmony Group Data Center Project received on October 23, 2026 and directing the City Administrator provide written notification of the decision and resolution to the petitioner’s representative, the project proposer, and "
+  - "The petition is related to the proposed data center project."
+  - "The City of Hermantown has already completed a comprehensive environmental review for the project described in the petition (the “Hermantown Hyperscale Data Center”). 2."
+- City of Hermantown (St. Louis County), 2026-10-30, minutes: City Council Meeting October 30, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7412,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: development agreement, eaw, environmental assessment, special use
+  - "PUBLIC COMMENT Tracy Christian, Superior, WI – Spoke in opposition of the proposed data center project."
+  - "Kristin Phillips, Duluth MN – Spoke in opposition of the proposed data center project."
+  - "Irene Opina, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Liish Kozlowski, Duluth, MN – Spoke in opposition of the proposed data center project."
+  - "Isla Marie Bernier, Madeline Island, WI – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-10-26, packet: City Council Meeting October 26, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6385,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, development agreement, eaw, environmental assessment, special use, sup
+  - "(EAW) regarding the “Harmony Group Data Center Project” (Hermantown Industrial AUAR ☐ RESOLUTION: 2026-132 ☐ ORDINANCE: ☐ OTHER:"
+  - "REQUESTED ACTION Approve Resolution rejecting the petition for an EAW for the Harmony Group Data Center Project received on October 23, 2026 and directing the City Administrator provide written notification of the decision and resolution to the petitioner’s representative, the project proposer, and "
+  - "The petition is related to the proposed data center project."
+  - "The City of Hermantown has already completed a comprehensive environmental review for the project described in the petition (the “Hermantown Hyperscale Data Center”). 2."
+  - "Any future specific project—whether a data center or other industrial facility—must comply with the strict conditions of the adopted Mitigation Plan."
+- City of Hermantown (St. Louis County), 2026-10-21, minutes: City Council Meeting October 21, 2026 City Council Continued Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6410,plainText=false)
+  - Leads named: Hermantown data center
+  - "PUBLIC COMMENT Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Cliff Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Candi Mock, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Sarah Lofald, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Emma Richtman, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-10-19, packet: City Council Meeting October 19, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6366,plainText=false)
+  - Leads named: Data center developers, Hermantown data center, North Mankato and Hampton data centers (Oppidan), Pine Island data center
+  - Also mentions: auar, development agreement, environmental assessment, puc, site plan
+  - "Data Center Development Agreement Update Chad Ronchetti, Economic Development Director C."
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "PUBLIC COMMENT Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Carol Walch, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Karen Harmon, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-10-08, packet: City Council Meeting October 8, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6350,plainText=false)
+  - Leads named: Data center developers, Hermantown data center, Pine Island data center
+  - Also mentions: auar, environmental assessment, puc, site plan
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "REQUESTED ACTION Approve the resolution for the Environmental Assessment associated with Minnesota Power's proposed 230-kV Transmission Line Project to serve the proposed data center, subject to all future Project permits and approvals."
+  - "For Up To $20,000.00 Those resolutions approved a Reimbursement Agreement and Professional Services Contract that authorized and allowed the City to administer the environmental assessment review for Minnesota Power’s proposal to construct two parallel 230 kV transmission lines, configured as single"
+  - "Louis County 230-kV Transmission Line Project WHEREAS, Minnesota Power (“MP”) is proposing to construct two parallel 230 kilovolt (kV) transmission lines in the City of Hermantown (“City”) to connect MP’s existing Arrowhead 230 kV Substation to a proposed data center (“Project”); and WHEREAS, the Pr"
+  - "Current and reasonably foreseeable future projects in the area include: • Hermantown Data Center - A draft AUAR is in progress for a proposed data center in the City of Hermantown bounded to the north by Morris Thomas Road, to the east by Midway Road, and to the west by Solway Road."
+- City of Hermantown (St. Louis County), 2026-10-08, minutes: City Council Meeting October 8, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6372,plainText=false)
+  - Leads named: Hermantown data center
+  - "PUBLIC COMMENT Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Carol Walch, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Karen Harmon, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Jim Klukkert, Duluth, MN – Spoke in opposition of the proposed data center project."
+  - "Tom Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-09-21, packet: City Council Meeting September 21, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6336,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: auar, moratorium, sup
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Page 3 of 118 2026 CORRESPONDENCE DATE LOG # FROM TO REGARDING FILED 9/2/2026 26-644 Laura Hanson Anderson, 4379 AUAR Comments Proposed 8/30/2026 Lavaque Rd. 9/2/2026 26-645 Bob Kohlmeier, John Geissler, City Councilor Data Center Cross 8/30/2026 [email removed] Frequency Attenuation 9/2/2026 26-646"
+  - "Harmony SUP Application 9/4/2026 [email removed] and Joe Peterson, City Must be Denied, Here's Councilor Why… 9/8/2026 26-666 Michael Ball for Sasha Bergman, City of Hermantown Notice of Public Hearings 9/4/2026 MN Public Utilities Commission 9/8/2026 26-667 Laura Anderson, 4379 Lavaque Wayne Bouche"
+  - "Council 9/8/2026 26-668 Lori Fichtner, 5174 Maple Grove Wayne Boucher, Mayor & City Data Center 9/7/2026 Rd."
+  - "City Data Center 9/3/2026 Admin. 9/11/2026 26-674 Eric Johnson, Comm."
+- City of Hermantown (St. Louis County), 2026-09-08, packet: City Council Meeting September 8, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6322,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: auar
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Permit for Data Center 8/25/2026 26-633 Allison Hafften, Wayne Boucher, Mayor and Road Changes for Data 8/23/2026 [email removed] Eric Johnson, Comm."
+  - "PUBLIC COMMENT Jackie Dolentz, Hermantown, MN – Read portions of the August 13th press release published by the Stop the Hermantown Data Center group."
+  - "She expressed concern regarding comments made by city administrations and neutrality in the development process of the proposed hyperscale data center."
+  - "Tom Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-09-08, minutes: City Council Meeting September 8, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6337,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: moratorium
+  - "PUBLIC COMMENT Jill Dryke, Solway Township, MN – Spoke in opposition of proposed data center project."
+  - "Rick Davis, Hermantown, MN – Spoke in opposition of proposed data center project."
+  - "He shared that the current proposed site is not fit for the data center and expressed environmental concerns."
+  - "Tom Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He shared the timeline of data center project and comprehensive plan changes."
+- City of Hermantown (St. Louis County), 2026-08-17, packet: City Council Meeting August 17, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6315,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: moratorium
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Dir. 8/11/2026 26-594 Don Romano, Wayne Boucher, Mayor & City Data Center 8/10/2026 [email removed] Council 8/12/2026 26-595 Meagan Elling, Eric Johnson, Comm."
+  - "PUBLIC COMMENT John Munter, Warba, MN – Spoke about the proposed data center project agreements."
+  - "He suggested that Google should be bonded to cover decommissioning the data center."
+  - "Page 4 of 48 City Council Continuation Meeting Monday, August 3, 2026 Page | 2 David Chura, Duluth, MN – Spoke in support of proposed data center project."
+- City of Hermantown (St. Louis County), 2026-08-17, minutes: City Council Meeting August 17, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6327,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: auar
+  - "PUBLIC COMMENT Jackie Dolentz, Hermantown, MN – Read portions of the August 13th press release published by the Stop the Hermantown Data Center group."
+  - "She expressed concern regarding comments made by city administrations and neutrality in the development process of the proposed hyperscale data center."
+  - "Tom Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Cliff Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He expressed concerns about fraud and corruption related to data centers."
+- City of Hermantown (St. Louis County), 2026-08-03, packet: City Council Meeting August 3, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5306,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, moratorium
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Updated Hermantown 7/15/2026 Control Agency Industrial AUAR - Alternative Urban Areawide Review 7/16/2026 26-495 Theresa Smith, AUAR Comments Data Center 7/15/2026 [email removed] 7/16/2026 26-496 Kirk Deen, [email removed] AUAR Comments AUAR Comments 7/15/2026 7/16/2026 26-497 Annette Ralph, 5781 S"
+  - "Stop the Hermantown Data Center 7/16/2026 26-511 Jill Jacoby, AUAR Comments Comments 7/16/2026 [email removed] 7/16/2026 26-512 Jim Wozniak, AUAR Comments Hermantown Data Center 7/16/2026 [email removed] AUAR Comments 7/16/2026 26-513 Zack Reamer, AUAR Comments Data Center Comments 7/16/2026 [email "
+  - "Anna Graves, Mailbox Location Q 7/17/2026 [email removed] 7/20/2026 26-573 Kraus-Anderson John Mulder, City NorthStar Ford Arena 7/7/2026 Administrator 7/21/2026 26-574 Robert Pagano, John Mulder, City Data Center 7/12/2026 [email removed] Administrator 7/21/2026 26-575 DeAnna Novak, Eric Johnson, C"
+  - "Data Centers 7/20/2026 [email removed] 7/21/2026 26-576 DeAnna Novak, John Mulder, City Data Centers 7/20/2026 [email removed] Administrator 7/22/2026 26-577 BMAX, Inc."
+- City of Hermantown (St. Louis County), 2026-08-03, minutes: City Council Meeting August 3, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6317,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: moratorium
+  - "PUBLIC COMMENT John Munter, Warba, MN – Spoke about the proposed data center project agreements."
+  - "He suggested that Google should be bonded to cover decommissioning the data center."
+  - "City Council Continuation Meeting Monday, August 3, 2026 Page | 2 David Chura, Duluth, MN – Spoke in support of proposed data center project."
+  - "Dawn Lapointe, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Candi Mock, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-07-20, packet: City Council Meeting July 20, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5299,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, moratorium
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Responsible 7/9/2026 Joe Wicklund, Asst City Admin Government Unit 7/10/2026 26-454 Molly Amiot, AUAR Comments Proposed Google 7/9/2026 [email removed] Hyperscale Data Center Project 7/14/2026 26-455 Emma Richtman, AUAR Comments and Eric Draft AUAR Comments 7/10/2026 [email removed] Johnson, Comm."
+  - "Dir. 7/14/2026 26-456 Connie LiaBraaten, AUAR Comments No Data Center 7/10/2026 [email removed] 7/14/2026 26-457 Daniel McCourtney, Minnesota John Mulder, City St."
+  - "City Invitation to Hermantown 7/12/2026 [email removed] Council, John Mulder, City & Duluth Minnesota - AI Administrator; and Joe Data Center Education & Wicklund, Asst."
+  - "Awareness Event 7/14/2026 26-472 Debra Thorstensen, 5784 Wayne Boucher, Mayor and Data Center Water Usage 7/13/2026 Hermantown Rd."
+- City of Hermantown (St. Louis County), 2026-07-20, minutes: City Council Meeting July 20, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5308,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: moratorium
+  - "PUBLIC COMMENT City Council Continuation Meeting July 20, 2026 Page | 2 Tom Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "JoAnne Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Cindy Olson, Duluth, MN – Spoke in opposition of the proposed data center project."
+  - "She shared stories from around the United States on the negative impacts of data centers."
+  - "Karen Harmon, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-07-06, packet: City Council Meeting July 6, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4287,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, environmental assessment, moratorium, sup
+  - "Motion to close the meeting of the Hermantown City Council pursuant to Minnesota Statutes § Section 13D.05 Subd. 3 (b) per the attorney-client privilege for discussions regarding the lawsuits relative to the proposed data center."
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Data Center 6/13/2026 Hermantown Rd. 6/16/2026 26-364 Ronnie B, AUAR Comments Say No to Data Center 6/14/2026 [email removed] 6/16/2026 26-365 Alex H, AUAR Comments Data Center 6/14/2026 [email removed] 6/16/2026 26-366 Connie Nightwine, AUAR Comments The Truth About AI Data 6/14/2026 [email removed"
+  - "Data Center 6/15/2026 [email removed] 6/16/2026 26-368 Nancy Hanson, AUAR Comments Please Vote No to 6/15/2026 [email removed] Hermantown Google Data Center 2026 Log Book.xlsx Page 4 of 128 2026 CORRESPONDENCE DATE LOG # FROM TO REGARDING FILED 6/16//2026 26-369 Nancy Hanson, jbnh@earth AUAR Comment"
+  - "Planning & Zoning Commission Patty Bastian & Tom 6/16/2026 Peterson, SUP, 5853 W Arrowhead Rd. 6/23/2026 26-380 Ray, Wayne Boucher, Mayor Data Center 6/8/2026 [email removed] 6/23/2026 26-381 Renee Fredrickson, Trish Credo, Util. & Curious What Happened 6/16/2026 [email removed] Infrastruction Dir. "
+- City of Hermantown (St. Louis County), 2026-07-06, minutes: City Council Meeting July 6, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5301,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: moratorium
+  - "Motion to close the meeting of the Hermantown City Council pursuant to Minnesota Statutes § Section 13D.05 Subd. 3 (b) per the attorney-client privilege for discussions regarding the lawsuits relative to the proposed data center."
+  - "PUBLIC COMMENT John Munter, Warba, MN – Spoke in opposition of the proposed data center project."
+  - "Paul, MN – Spoke about involvement with Google regarding the proposed data center project."
+  - "JoAnne Bates, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Jackie Dolentz, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-06-15, packet: City Council Meeting June 15, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4280,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, comprehensive plan amendment
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Plan 6/3/2026 26-344 Angela Swenson, 5321 Wayne Boucher, Mayor Data Center Construction 6/1/2026 Roosevelt Dr. 6/3/2026 26-345 Steve Grapentin, Trish Crego, Utility & Stebner Rd."
+  - "PUBLIC COMMENT Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He expressed concern about data centers causing temperatures to rise and additional environmental pollution concerns."
+  - "Karen Pionk, Hermantown, MN – Spoke in support of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-06-15, minutes: City Council Meeting June 15, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4290,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: moratorium
+  - "PUBLIC COMMENT Gail Paulus, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "She shared her experience with construction data centers in Texas."
+  - "Richard Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He questioned the Mayor on potential future data center projects in Hermantown."
+  - "Miranda McKay Chambers, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-06-01, packet: City Council Meeting June 1, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4269,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "AUAR Comment Inbox, Concerns Regarding 5/16/2026 AUARcomments@hermantow Revised AUAR for nmn.com Proposed Data Center in Hermantown 5/19/2026 26-329 William Ralph, 2425 Ozark St., City Council Data Center 5/13/2026 Duluth, MN 55811 5/21/2026 26-330 Eric Johnson, Comm."
+  - "PUBLIC COMMENT Jim Klukkert, Duluth, MN – Spoke in opposition of the proposed data center project."
+  - "Tim Kusnierek, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Candi Mock, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-06-01, minutes: City Council Meeting June 1, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4281,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, comprehensive plan amendment
+  - "PUBLIC COMMENT Rick Davis, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "He expressed concern about data centers causing temperatures to rise and additional environmental pollution concerns."
+  - "Karen Pionk, Hermantown, MN – Spoke in support of the proposed data center project."
+  - "Dave Chura, Duluth, MN – Spoke in support of the proposed data center project."
+  - "City Council Continuation Meeting Monday, June 1, 2026 Page | 2 Carol Valentini, Hermantown, MN – Spoke in support of proposed data center project."
+- City of Hermantown (St. Louis County), 2026-05-18, minutes: City Council Meeting May 18, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4272,plainText=false)
+  - Leads named: Hermantown data center
+  - "PUBLIC COMMENT Jim Klukkert, Duluth, MN – Spoke in opposition of the proposed data center project."
+  - "Tim Kusnierek, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Candi Mock, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Peter Taylor, Hermantown, MN – Spoke in opposition of the proposed data center project."
+  - "Yea Yea: 5, Nay: 0 Sarah Lofald, Hermantown, MN – Spoke in opposition of the proposed data center project."
+- City of Hermantown (St. Louis County), 2026-05-04, agenda: City Council Meeting May 4, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4228,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: development agreement, tax abatement
+  - "Hermantown Data Center - Fiscal Impacts Todd Hagen, Ehlers B."
+  - "Public Hearing regarding a proposed property tax abatement I. 2026-45 Resolution Approving A Development Agreement And A Tax Abatement Agreement With Harmony Group, LLC For The Hermantown Data Center Project (motion, roll call) 7."
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-05-04, packet: City Council Meeting May 4, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4229,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, development agreement, moratorium, special use, sup, tax abatement
+  - "Hermantown Data Center - Fiscal Impacts Todd Hagen, Ehlers B."
+  - "Public Hearing regarding a proposed property tax abatement I. 2026-45 Resolution Approving A Development Agreement And A Tax Abatement Agreement With Harmony Group, LLC For The Hermantown Data Center Project (motion, roll call) 7."
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "REQUESTED ACTION Approve a Development Agreement and Tax Abatement Agreement for data center technology campus in Section 31 of the City BACKGROUND The City has been working with the project proposer, Harmony Group LLC (a Google owned subsidiary), to evaluate a potential data center technology campu"
+  - "The proposed project would be constructed in up to four separate phases, including up to four data center buildings, with Phase I having a minimum capital investment commitment of $650 million, and each additional phase anticipated to have a similar level of capital investment."
+- City of Hermantown (St. Louis County), 2026-05-04, minutes: City Council Meeting May 4, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4254,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: development agreement, tax abatement
+  - "Hermantown Data Center – Fiscal Impacts Todd Hagen, Ehlers B."
+  - "He discussed the union trade job opportunities that would come with it the proposed data center project."
+  - "He shared that he wants to see the data center project happen as a part of a global infrastructure and economy."
+  - "He discussed support for the proposed data center project site and jobs produced."
+  - "Shared his perspective on the proposed data center project as a Hermantown resident, employee of Minnesota Power, and a parent with children in the Hermantown school district."
+- City of Hermantown (St. Louis County), 2026-04-27, agenda: City Council Work Session April 27, 2026 City Council Work Session Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4220,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: development agreement, tax abatement
+  - "Hermantown Data Center – Tax Abatement and Development Agreements Preview 3."
+- City of Hermantown (St. Louis County), 2026-04-27, minutes: City Council Work Session April 27, 2026 City Council Work Session Mintues, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4231,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: development agreement, tax abatement
+  - "Hermantown Data Center – Tax Abatement Agreement & Development Agreement Preview:"
+  - "Chad Ronchetti walked through the proposed tax abatement agreement and development agreement for the data center."
+- City of Hermantown (St. Louis County), 2026-04-20, packet: City Council Meeting April 20, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4215,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: auar, eis
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Page 2 of 55 2026 CORRESPONDENCE DATE LOG # FROM TO REGARDING FILED 4/2/2026 26-38 Jesse & Kelly Dunsmoor, Wayne Boucher, Mayor, City Support for Data Center 4/1/2026 [email removed] Council, John Mulder, City Administrator, Eric Johnson, Comm."
+  - "Data Center 4/1/2026 [email removed] 4/2/2026 26-40 Chamber Guy, Wayne Boucher, Mayor Data Center 4/1/2026 [email removed] 4/3/2026 26-41 Chad Ronchetti, Econ."
+  - "Dev. 3/19/2026 [email removed] Dir. 4/3/2026 26-43 Karla Stevens AUAR Comment Inbox, Data Center 3/31/206 AUARcomments@hermantown mn.com 4/3/2026 26-44 [email removed] AUAR Comment Inbox, Say No to the Data 3/31/2026 AUARcomments@hermantown Center!! mn.com 4/3/2026 26-45 Adin Briggs, 3912 Getchell R"
+  - "AUAR Comment Inbox, Data Center Project 3/31/2026 AUARcomments@hermantown mn.com 4/3/2026 26-46 Mackenzie Joice AUAR Comment Inbox, Hermantown Data Center 3/31/2026 AUARcomments@hermantown mn.com 4/3/2026 26-47 Pamela Raiho, Knife River AUAR Comment Inbox, Comments 3/31/2026 AUARcomments@hermantown "
+- City of Hermantown (St. Louis County), 2026-04-20, minutes: City Council Meeting April 20, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4230,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, moratorium
+  - "PUBLIC COMMENT Tom Bates 5369 Morris Thomas Road, Hermantown, MN – Spoke about concerns regarding noise produced from data centers."
+  - "He expressed concerns for the quantity of fans and chillers data centers use and how much sound it will produce in a five-mile radius of Hermantown."
+  - "He shared concern about the noise from the failsafe diesel generators data centers use, which would produce 130dbs per unit."
+  - "He stated that an industrial corner in Hermantown may be a good thing but not with a data center, as it has more draw backs than other industries."
+  - "Susan Anderson 3959 Old Midway Road, Hermantown, MN – Spoke in opposition to the proposed hyperscale data center."
+- City of Hermantown (St. Louis County), 2026-04-06, packet: City Council Meeting April 6, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4208,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, eis, moratorium
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Data Center 3/12/2026 [email removed] 3/16/2026 26-20 Brian Wayne Boucher, Mayor, City Data Center Survey 3/13/2026 Bergeron@bergerronbk@gmail.c Council, John Mulder, City om Administrator, Chad Ronchetti, Econ."
+  - "City Oppose Resolution 2026- 3/16/2026 [email removed] Admin. 38 AUAR Oppose 3/16/2026 26-23 Debra Thorstensen, Wayne Boucher, Mayor, City Data Center 3/16/2026 [email removed] Council, Eric Johnson, Comm."
+  - "City Data Centers 3/16/2026 [email removed] Admin. 3/17/2026 26-25 Ryan Logan, Dir. of Planning & City of Hermantown St."
+  - "Wayne Boucher, Mayor & City Data Center 3/16/2026 Hermantown Area Chamber of Council Commerce 3/17/2026 26-27 Patrick Malley, Alissa McClure, City Clerk Data Center 3/16/2026 [email removed] 3/17/2026 26-28 Ashton, [email removed] Eric Johnson, Comm."
+- City of Hermantown (St. Louis County), 2026-04-06, minutes: City Council Meeting April 6, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4225,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: auar, eis
+  - "PUBLIC COMMENT JoAnne Bates 5369 Morris Thomas Road, Hermantown MN – Spoke in opposition of the data center."
+  - "She shared that the proposed hyperscale data center using city water allows it to avoid limits set to give residential users first draw to limited aquifers."
+  - "She stated that location of the proposed data center will likely destroy one of the best trout streams in the region."
+  - "She shared a time line of passed ordinances and resolutions leading up to the first AUAR that were directly connected to Googles hyperscale data center."
+  - "She asked Council if the residents of Hermantown show up to a city council meeting to oppose the development of a massive data center will they listen?"
+- City of Hermantown (St. Louis County), 2026-03-16, packet: City Council Meeting March 16, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4201,plainText=false)
+  - Leads named: Hermantown data center, North Mankato and Hampton data centers (Oppidan)
+  - Also mentions: auar
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Page 2 of 70 2025 CORRESPONDENCE DATE LOG # FROM TO REGARDING FILED 2/26/2026 26-11 Cathy Remington, Resource John Mulder, City Administrator 2025 Wastewater 2/19/2026 Renew Treatment Year-End Adjustment 3/4/2026 26-12 Kelly Connolly, Gopher State One City of Hermantown 2026 Notice to Local 3/3/2026"
+  - "Data Center Resident 3/4/3026 [email removed] Perspective 3/9/2026 26-15 Gail Garrick, Wayne Boucher, Mayor Data Center 3/3/2026 [email removed] 3/12/2026 26-16 Don Romano, 5555 St."
+  - "Louis Wayne Boucher, Mayor Data Center 3/11/2026 River Rd. 3/12/2026 26-17 Chad Nogosek, John Mulder, City Proposed Data Center 3/11/2026 [email removed] Administrator;"
+  - "Wayne Boucher, Mayor; and City Council 3/12/2026 26-18 Logan Berquist, John Mulder, City Administrator Data Center 3/11/2026 [email removed] 2026 Log Book.xlsx Page 3 of 70 Page 4 of 70 Page 5 of 70 CITY OF HERMANTOWN City Council Meeting Monday, March 2, 2026 6:30 PM Central MEETING CONDUCTED IN PE"
+- City of Hermantown (St. Louis County), 2026-03-16, minutes: City Council Meeting March 16, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4223,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar, eis, moratorium
+  - "ANNOUNCEMENTS Councilor Geissler shared that he is excited to know the entity behind the proposed data center and acknowledged the news and information that came with the announcement."
+  - "She spoke about Hermantown being known as the city of quality living and questioned it will still be true with the proposed data center."
+  - "She questioned if the public was not made aware of the data center because they would not agree to it."
+  - "Tim Resberg, 3646 Midway Road, Hermantown, MN – Shared that the main reason people are against the proposed data center is because the site is in a residential and rural area."
+  - "He stated to put the proposed data center in an industrial zone not a residential and rural area."
+- City of Hermantown (St. Louis County), 2026-03-02, minutes: City Council Meeting March 2, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4222,plainText=false)
+  - Leads named: Hermantown data center
+  - "PUBLIC COMMENT Joann Bates, 5369 Morris Thomas Rd, Hermantown, MN – Spoke in opposition to the proposed hyperscale data center and expressed concern that the final result will vary from the claims being proposed."
+  - "She spoke on the exemptions for hyperscale data centers and developers from Minnesota House File 16 and voiced that the HF16 does not City Council Continuation Meeting Monday, March 2, 2026 Page | 2 do enough to protect her as a citizen."
+  - "She requested that the proposed data center to be put on hold until there is a process for accountability and lack of damage to the environment is proven reasonable."
+  - "She stated that time is needed to gain more experience from hyper scale data centers that are currently running."
+  - "She expressed opposition to a hyper scale data center in Hermantown."
+- City of Hermantown (St. Louis County), 2026-02-17, packet: City Council Meeting February 17, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2192,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: moratorium
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "PUBLIC COMMENT Tom Bates, 5369 Morris Thomas Rd, Hermantown, MN – Spoke regarding the proposed hyperscale data center and expressed concern that the Council’s legacy could include environmental harm to Lake Superior."
+  - "He referenced a second potential data center location near Misty Morning Drive and commented on the Mayor’s handling of negative public discourse."
+  - "She voiced opposition to the proposed data center, citing concerns related to conservation and environmental protection."
+  - "She described a disconnect between the City and residents regarding the data center and expressed concern about a lack of dialogue and communication."
+- City of Hermantown (St. Louis County), 2026-02-02, packet: City Council Meeting February 2, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2183,plainText=false)
+  - Leads named: North Mankato and Hampton data centers (Oppidan)
+  - Also mentions: auar
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "PRELIMINARY AND FINAL PLANNED UNIT DEVELOPMENT (PUD) The Cottages of Hermantown PUD – Oppidan An application for a Preliminary and Final Planned Unit Development (PUD) for a 10 building/20 total unit twinhome development on the west and south portion of the Pillars of Hermantown property."
+  - "Harmon also asked whether the Fortune 50 company involved with the proposed data center could be identified and requested that this information be made available to the community."
+  - "She stated that while the Council may view the proposed data center as a financial opportunity, she views it as a large corporation taking advantage of the community and feels the project was not presented to residents appropriately."
+  - "Ben Nissen 1015 N 6th Ave E, Duluth, MN – Spoke in opposition to the proposed data center and the current AUAR."
+- City of Hermantown (St. Louis County), 2026-02-02, minutes: City Council Meeting February 2, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3187,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: moratorium
+  - "PUBLIC COMMENT Tom Bates, 5369 Morris Thomas Rd, Hermantown, MN – Spoke regarding the proposed hyperscale data center and expressed concern that the Council’s legacy could include environmental harm to Lake Superior."
+  - "He referenced a second potential data center location near Misty Morning Drive and commented on the Mayor’s handling of negative public discourse."
+  - "She voiced opposition to the proposed data center, citing concerns related to conservation and environmental protection."
+  - "She described a disconnect between the City and residents regarding the data center and expressed concern about a lack of dialogue and communication."
+  - "She referenced the City of Eagan’s consideration of a moratorium on data centers and crypto mining and noted that Hermantown’s ordinances reference communication facilities but not data centers."
+- City of Hermantown (St. Louis County), 2025-12-15, packet: City Council Meeting December 15, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1154,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: auar, eaw, environmental assessment, rezon
+  - "RECESS (motion, roll call) 3 Page 3 of 84 2025 CORRESPONDENCE DATE LOG # FROM TO REGARDING FILED 12/1/2025 25-738 Brooke Rangel, Arianna Daniels & Wayne Boucher, Mayor Data Center 11/13/2025 Oiver Schmitz 12/1/2025 25-739 Diane Cary, Wayne Boucher, Mayor Data Center 11/24/2025 [email removed] 12/1/2"
+  - "John Mulder, City Administrator Proposed 78.9% Property 11/26/2025 Tax Increase for 2026 - Amendola Storage 12/2/2025 25-742 Gail Garrick, Wayne Boucher, Mayor No Data Center 12/1/2025 [email removed] 12/42025 25-743 Allison Hafften, 5971 St."
+  - "Denial of Petition for an Quality Board Environmental Assessment Worksheet (EAW) Regarding the Hermantown Data Center Project (Hermantown Industrial AUAR) 12/4/2025 25-745 Gail Garrick, Wayne Boucher, Mayor & Joe Environment Specialist 12/3/2025 [email removed] Wicklund, Asst."
+  - "Wayne Boucher, Mayor, City Data Center 12/5/2025 Council, John Mulder, City Administrator, Chad Ronchetti, Econ."
+  - "City Admin. 12/8/2025 25-747 Bob Kohlmeier, John Geissler, City Councilor One on One 12/2/2025 [email removed] 12/8/2025 25-748 John Geissler, City Councilor Bob Kohnmeier, One on One 12/4/2025 [email removed] 12/8/2025 25-749 Brian Bergeron, Wayne Boucher, Mayor, City Data Center 12/5/2025 [email r"
+- City of Hermantown (St. Louis County), 2025-12-01, packet: City Council Meeting December 1, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1148,plainText=false)
+  - Leads named: Hermantown data center
+  - "Page 7 of 194 2025 CORRESPONDENCE DATE LOG # FROM TO REGARDING FILED 11/14/2025 25-700 Catherine Kohlmeier, John Geissler, Councilor, Data Center 11/13/2025 [email removed] Wayne Boucher, Mayor & City Council 11/14/2025 25-701 Bob Kohlmeier, Wayne Boucher, Mayor Leadership in Hermantown 11/13/2025 ["
+  - "Planning & Zoning Commission ZT, Accessory Dwelling 11/18/2025 Units 11/20/2025 25-715 Anja Leitz-Najarian, Wayne Boucher, Mayor, City No to Data Center 10/20/2025 [email removed] Council & Joe Wicklund, Asst."
+  - "Dir., John Mulder, City Administrator & Alissa McClure, City Clerk 11/20/2025 25-722 Taylor Beckman, Wayne Boucher, Mayor Vote No to the 11/3/2025 [email removed] Hermantown Data Center 11/20/2025 25-723 Bob Kohlmeier, Wayne Boucher, Mayor Public Discussion 11/4/2025 [email removed] 11/20/2025 25-72"
+  - "Data Center 10/30/2025 anderson.taylor7063281@gmail.c om 11/21/2025 25-727 Robert & Catherine Kohlmeier, Eric Johnson, Comm."
+  - "Hermantown Data Center 11/20/2025 5757 St."
+- City of Hermantown (St. Louis County), 2025-11-17, packet: City Council Meeting November 17, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1130,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: environmental assessment
+  - "Sarah Lerohl, MN Petition for an 10/29/2025 Enviornmental Quality Board Environmental Assessment Worksheet for the Hermantown Data Center Project 11/4/2025 25-688 Bernadine Joselynn City Council Data Center 10/26/2025 11/4/2025 25-689 Chad Ronchetti, Econ."
+  - "Environmental Review for Proposed Large Data Center 11/5/2025 25-691 Peter Taylor, Wayne Boucher, Mayor, City Recommendations on 11/4/2025 [email removed] Council, Eric Johnson, Comm."
+  - "Lisa Marlow, EQB Request Solution 10/30/2025 [email removed] 11/12/2025 25-694 Dan Lessor, Mortenson Wayne Boucher, Mayor, City Data Center 11/10/2025 Development, Inc."
+  - "Data Center 10/20/2025 11/3/2025 25-696 Don Romano, Wayne Boucher, Mayor, City Data Center 11/3/2025 [email removed] Council, John Mulder, City Administrator, Joe Wicklund Asst.City."
+  - "Dir. 11/3/2025 25-697 Gail Garrick John Mulder, City Administrator Data Center 11/10/2025 & Chad Ronchetti, Econ."
+- City of Hermantown (St. Louis County), 2025-11-17, minutes: City Council Meeting November 17, 2025 City Council Meeting Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1145,plainText=false)
+  - Leads named: Hermantown data center
+  - "PUBLIC DISCUSSION Jeffrey Donahue, 5540 Pine Hill Road, Midway Township, MN - Opposed to the proposed data center."
+  - "Louis River Road, Midway Township, MN - Lives approximately 600 feet from the proposed site and opposes the data center due to family health concerns and proximity."
+  - "Louis River Road, Hermantown, MN - Opposed to the data center and criticized the influence of large corporations, NDAs, and zoning changes."
+  - "Thomas Cooper Bates, 5369 Morris Thomas Road, Hermantown, MN - Thanked council for their service but expressed concerns about noise from data center operations and backup generators, potential health impacts, and pollution."
+  - "Louis River Road, Hermantown, MN - Opposed to the data center and urged the council to stop pursuing it, stating the majority of affected residents do not want it. 2 City Council Continuation Meeting Monday, November 17, 2025 Page | 3 Robert Kohlmeier, 5757 St."
+- City of Hermantown (St. Louis County), 2025-11-03, packet: City Council Meeting November 3, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1115,plainText=false)
+  - Leads named: Hermantown data center
+  - Also mentions: auar, eis, environmental assessment, rezon
+  - "Staff Comment - Hermantown Data Center 10/20/2025 25-541 George Stone, Eric Johnson, Comm."
+  - "Vote No on Data Center 10/17/2025 [email removed] 10/20/2025 25-542 Peter Taylor, Wayne Boucher, Mayor & City No Rezone for Data 10/16/2025 [email removed] Council Cetner, EIS Needed for Fair Public Participation and Consideration 10/20/2025 25-543 Lauren Martinson, Eric Johnson, Comm."
+  - "Please Demand a Full 10/14/2025 [email removed] Review of Proposed Data Center Project 10/20/2025 25-544 Cathy Remington, Resource John Mulder, City Administrator 2026 Budget Western 10/14/2025 Renew Lake Superior Sanitary District 10/21/2025 25-545 Jesse Dunsmoor, Wayne Boucher, Mayor, City Support"
+  - "AUAR 10/21/2025 25-548 Kelsey Mack, Wayne Boucher, Mayor Opposition to Propoed 9/25/2025 [email removed] Data Center Development 10/21/2025 25-549 Anna Estep, 5861 St."
+  - "Hermantown Data Center 9/25/2025 Rd."
+- City of Hermantown (St. Louis County), 2025-11-03, minutes: City Council Meeting November 3, 2025 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1119,plainText=false)
+  - Leads named: Hermantown data center
+  - "Gramdorf asked if the rate hikes were related to the data center project, and Mr."
+  - "He criticized the process surrounding the data center project, stating that the steering committee for the 2045 Comprehensive Plan was not given the opportunity to review the final plan before it was presented."
+  - "Parmeter, president and CEO of the Hermantown Area Chamber of Commerce, spoke in support of the data center project."
+  - "She described how data centers support everyday digital life and argued that Minnesota’s strict environmental regulations make it a responsible location for such development."
+  - "He challenged the stated water usage figures for the data center, claiming they were misleading, and raised concerns about environmental impacts, noise, and rising utility costs."
+- City of Hermantown (St. Louis County), 2025-10-20, packet: City Council Meeting October 20, 2025 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=111,plainText=false)
+  - Leads named: Hermantown data center, North Mankato and Hampton data centers (Oppidan)
+  - Also mentions: auar, rezon
+  - "Center 10/1/2025 25-458 Garrett Hoffman, Eric Johnson, Proposed Data Center 9/30/2025 garrett.drew.hoffman@gmail.c Comm."
+  - "Dir. om 10/1/2025 25-459 Shelly Wiita, Eric Johnson, Proposed Data Center 9/30/2025 [email removed] Comm."
+  - "Dir. and Wayne Boucher, Mayor 10/1/2025 25-460 Tanner Liubakka, Eric Johnson, Data Center Concerns 9/30/2025 [email removed] Comm."
+  - "Dir., Wayne Boucher, Mayor, Councilor Geissler, Councilor Peterson, Councilor Hjelle & Councilor LeBlanc 10/1/2025 25-461 Z Behlen, Eric Johnson, No Data Center 9/30/2025 [email removed] Comm."
+  - "Dir. 10/1/2025 25-462 Maximilian Homstad, Eric Johnson, No Data Center in 9/30/2025 [email removed] Comm."
+- City of Hermantown (St. Louis County), 2025-10-06, packet: City Council Meeting October 6, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=101,plainText=false)
+  - Leads named: Data center developers, Hermantown data center
+  - Also mentions: auar
+  - "Proposed Data Mine in Hermantown 9/25/2025 25-155 Bailey Prusi, Eric Johnson, Data Center Public 9/25/2025 [email removed] Comm."
+  - "Data Center Development 2025 Log Book.xlsx Page 4 of 261 2025 CORRESPONDENCE DATE LOG # FROM TO REGARDING FILED 9/25/2025 25-157 Kelsey Mack, Eric Johnson, Opposition to Proposed 9/25/2025 [email removed] Comm."
+  - "Data Center Development 9/25/2025 25-158 Saddie Serier, Eric Johnson, Proposed Data Center in 9/25/2025 [email removed] Comm."
+  - "Center Concerns 9/25/2025 25-160 Jennie Esler, Eric Johnson, No Data Center 9/25/2025 [email removed] Comm."
+  - "Data Center 9/25/2025 25-163 Lauren Gean, Eric Johnson, Data Center Opposition 9/25/2025 [email removed] Comm."
+- City of Hermantown (St. Louis County), 2025-09-15, packet: City Council Meeting September 15, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=88,plainText=false)
+  - Leads named: North Mankato and Hampton data centers (Oppidan)
+  - "Trail Con - Emin 282.00 -97821 101 419100 Community Development OVEROM LAW, PLLC 2025 Oppidan Townhouse Dev 1,086.00 -97821 260 456101 Cable OVEROM LAW, PLLC 2023 Mediacom Franchise Renewa 42.00 -97821 101 431100 Street Department NORTHLAND CONSTRUCTORS OF DULUTH, INC."
+- City of Hermantown (St. Louis County), 2025-09-02, packet: City Council Meeting September 2, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=76,plainText=false)
+  - Leads named: North Mankato and Hampton data centers (Oppidan)
+  - "Oppidan - Cottages Precon 190.00 -97881 101 214500 Escrow Deposits Payable NORTHLAND CONSULTING ENGINEERS L.L.P."
+  - "BACKGROUND The City of Hermantown has been working with KTJ 360, LLC (Oppidan) since 2021 for work associated with The Pillars of Hermantown and the Cottages of Hermantown."
+- City of Hermantown (St. Louis County), 2025-07-21, packet: City Council Meeting July 21, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=54,plainText=false)
+  - Leads named: North Mankato and Hampton data centers (Oppidan)
+  - "Eric Martin, speaking on behalf of Oppidan, voiced support for the project, stating it would continue to meet housing needs in Hermantown and expressed appreciation for the opportunity to serve the community."
+- City of Hermantown (St. Louis County), 2025-07-07, packet: City Council Meeting July 7, 2025 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=40,plainText=false)
+  - Leads named: North Mankato and Hampton data centers (Oppidan)
+  - "Before development plans began, Oppidan engaged a senior living consultant to conduct a market study assessing the demand for for-rent cottages."
+  - "Page 155 of 235 PRESERVATION AND ENHANCEMENT OF NATURAL RESOURCES In response to community feedback from the original development of The Pillars and preliminary discussions on this project with city staff, Oppidan prioritized preserving the streetscapes along Lavaque Rd and Maple Grove Rd."
+  - "The design team met on-site with Oppidan to review the grading limits and evaluate tree impacts."
+  - "Oppidan is not pursuing any municipal assistance, ensuring the project will generate immediate positive tax growth."
+  - "Oppidan has partnered with civil engineering ﬁrm, LHB Corp, to determine the most effective approach to service the site."
+- City of Hermantown (St. Louis County), 2025-07-07, minutes: City Council Meeting July 7, 2025 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=41,plainText=false)
+  - Leads named: North Mankato and Hampton data centers (Oppidan)
+  - "Eric Martin, speaking on behalf of Oppidan, voiced support for the project, stating it would continue to meet housing needs in Hermantown and expressed appreciation for the opportunity to serve the community."
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2026-09-22, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Board of Commissioners minutes 2026-09-22, https://dakota.legistar1.com/dakota/meetings/2026/9/1510_M_Board_of_Commissioners_26-09-22_Minutes.pdf
+  - Leads named: Farmington data center (Tract)
+  - "Ayes: 7 10.10 Resolution No: 26-406 Authorization To Execute Joint Powers Agreement With City Of Farmington And Professional Design Services Contract With Kimley-Horn And Associates, Inc., County Projects 31-115, 74-011, And 50-043 Motion:"
+  - "NOW, THEREFORE, BE IT RESOLVED, That the Dakota County Board of Commissioners hereby authorizes the County Manager, or designee, to execute a joint powers agreement with the City of Farmington for CP 31-115, CP 74-011 and CP 50-043 and execute a contract with Kimley-Horn and Associates, Inc. for fin"
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2026-04-07, packet: Presentation Slides, https://webapi.legistar.com/v1/dakota/Matters/6422/Attachments/7830/File
+  - Agenda item: Discussion On Data Center Development In Dakota County DC-5298
+  - Leads named: Cannon Falls data center, Farmington data center (Tract), Rosemount data center (Meta)
+  - Also mentions: auar, tax incentive
+  - "Discussion on Data Center Development in Dakota County Nikki Stewart, Environmental Resources Director Valerie Neppl, Groundwater Protection Supervisor Tom Nelson, Commercial Assessing Supervisor April 7, 2026 Overview • Background • County role • Environment • Transportation • Valuation and propert"
+  - "Demand • Cloud computing, storage, artificial intelligence, business data system • US data center water and power use expected to double by 2028 to: • Water: 35 – 70 billion gallons per year • Equivalent to 350,000-700,000 homes • Energy: 325 – 580 terawatt hours or one trillion watt hours(TWh) • Eq"
+  - "META Rosemount Location Background:"
+  - "Size Former Unisys (Irongate) – Eagan, MN Facebook (META) – Rosemount, MN (312,000 square feet) (715,000 square feet) Source:"
+  - "Google Earth Background Studies & Other Applications (as of 3/30) City Name Apple Valley Rockport Redevelopment (AUAR & Application – Denied) Cannon Falls Industrial (AUAR & Development Contract) Inver Grove Fortress (Zoning/Land Use Heights Application – Under Review) Farmington Technology Park (AU"
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2024-09-24, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Board of Commissioners minutes 2024-09-24, https://dakota.legistar1.com/dakota/meetings/2024/9/1222_M_Board_of_Commissioners_24-09-24_Minutes.pdf
+  - Leads named: Farmington data center (Tract)
+  - "NOW, THEREFORE, BE IT RESOLVED, That the Dakota County Board of Commissioners hereby authorizes the Facilities Management Director to execute a contract for the Farmington Highway Shop Salt Storage Facility Structure and Roof Repair Project with GV Builders, Inc. 21160 Stoneridge Court, Lakeville, M"
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2024-04-09, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Board of Commissioners minutes 2024-04-09, https://dakota.legistar1.com/dakota/meetings/2024/4/1210_M_Board_of_Commissioners_24-04-09_Minutes.pdf
+  - Leads named: Xcel Energy generation
+  - "NOW, THEREFORE, BE IT RESOLVED, That the Dakota County Board of Commissioners hereby authorizes the Physical Development Director to execute an encroachment agreement with PFC Midstream Natural Gas Pipeline, L.P., and with Xcel Energy for the portion of the Veterans Memorial Greenway within PFC Mids"
+- City of Northfield (Rice and Dakota counties), 2024-08-05, packet: 4 - Meta data center in Minnesota could spur more development, https://webapi.legistar.com/v1/northfield/Matters/13547/Attachments/31051/File
+  - Agenda item: Consideration of Interim Ordinance No. 1065 Related to Development. Ord. 1065
+  - Leads named: Becker data center, Data center developers, Rosemount data center (Meta), Xcel Energy generation
+  - Also mentions: tax abatement
+  - "3/22/24, 11:14 AM Meta data center in Minnesota could spur more development BUSINESS Officials hope Facebook parent Meta's data center spurs more Rosemount projects Site work on the $800 million project will begin this month."
+  - "By Catherine Roberts (https://www.startribune.com/catherine-roberts/6370497/) Star Tribune MARCH 14, 2024 — 12:39PM The water and electrical work being done to feed Meta's $800 million data center in Rosemount will be available to other future users that want to develop nearby land, officials announ"
+  - "The project, which in September was estimated to cost $700 million (https://www.startribune.com/facebook-parent-meta-plans-700m-data-center-for- rosemount-xcel-energy-university-minnesota-google/600301527/?refresh=true) , "positions Minnesota in attracting high-tech investments," Gov."
+  - "The data center will be optimized for an "AI workload," said Brad Davis, Meta's director of data center community and economic development."
+  - "Xcel Energy last month sold 285 acres in Becker to Microsoft that will be home to a data center (https://www.startribune.com/microsoft-building-data-center-in-becker-xcel- stress-on-grids/600344079/) ."
+- City of Northfield (Rice and Dakota counties), 2024-06-24, packet: 4 - Meta data center in Minnesota could spur more development, https://webapi.legistar.com/v1/northfield/Matters/13420/Attachments/30556/File
+  - Agenda item: EDA Action Related to Facilitating Orderly Growth and Development for Economic Vitality. EDA Res. 2024-003
+  - Leads named: Becker data center, Data center developers, Rosemount data center (Meta), Xcel Energy generation
+  - Also mentions: tax abatement
+  - "3/22/24, 11:14 AM Meta data center in Minnesota could spur more development BUSINESS Officials hope Facebook parent Meta's data center spurs more Rosemount projects Site work on the $800 million project will begin this month."
+  - "By Catherine Roberts (https://www.startribune.com/catherine-roberts/6370497/) Star Tribune MARCH 14, 2024 — 12:39PM The water and electrical work being done to feed Meta's $800 million data center in Rosemount will be available to other future users that want to develop nearby land, officials announ"
+  - "The project, which in September was estimated to cost $700 million (https://www.startribune.com/facebook-parent-meta-plans-700m-data-center-for- rosemount-xcel-energy-university-minnesota-google/600301527/?refresh=true) , "positions Minnesota in attracting high-tech investments," Gov."
+  - "The data center will be optimized for an "AI workload," said Brad Davis, Meta's director of data center community and economic development."
+  - "Xcel Energy last month sold 285 acres in Becker to Microsoft that will be home to a data center (https://www.startribune.com/microsoft-building-data-center-in-becker-xcel- stress-on-grids/600344079/) ."
+- City of Northfield (Rice and Dakota counties), 2024-04-22, packet: 4 - Meta data center in Minnesota could spur more development, https://webapi.legistar.com/v1/northfield/Matters/13183/Attachments/29781/File
+  - Agenda item: Information and Discussion Related to Facilitating Orderly Growth and Development for Economic Vitality. 24-277
+  - Leads named: Becker data center, Data center developers, Rosemount data center (Meta), Xcel Energy generation
+  - Also mentions: tax abatement
+  - "3/22/24, 11:14 AM Meta data center in Minnesota could spur more development BUSINESS Officials hope Facebook parent Meta's data center spurs more Rosemount projects Site work on the $800 million project will begin this month."
+  - "By Catherine Roberts (https://www.startribune.com/catherine-roberts/6370497/) Star Tribune MARCH 14, 2024 — 12:39PM The water and electrical work being done to feed Meta's $800 million data center in Rosemount will be available to other future users that want to develop nearby land, officials announ"
+  - "The project, which in September was estimated to cost $700 million (https://www.startribune.com/facebook-parent-meta-plans-700m-data-center-for- rosemount-xcel-energy-university-minnesota-google/600301527/?refresh=true) , "positions Minnesota in attracting high-tech investments," Gov."
+  - "The data center will be optimized for an "AI workload," said Brad Davis, Meta's director of data center community and economic development."
+  - "Xcel Energy last month sold 285 acres in Becker to Microsoft that will be home to a data center (https://www.startribune.com/microsoft-building-data-center-in-becker-xcel- stress-on-grids/600344079/) ."
+
+## Other power or data center mentions (check whether they are a new project)
+
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-11-09, document: Special%20Council%20Nov%2009%202026.pdf?handle=D478BD65619E4D599D4104588E81BD78, https://farmington.civicweb.net/document/180091/Special%20Council%20Nov%2009%202026.pdf?handle=D478BD65619E4D599D4104588E81BD78
+  - "Speakers are limited to five minutes to address the city council during citizen comment time.) 13."
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- City of Farmington (Tract data center, Dakota County; CivicWeb), 2026-10-13, document: Planning%20Commission%20-%20Oct%2013%202026.pdf?handle=3F301264599C4A07AAA644FD04E24F20, https://farmington.civicweb.net/document/179147/Planning%20Commission%20-%20Oct%2013%202026.pdf?handle=3F301264599C4A07AAA644FD04E24F20
+  - "Commissioner Baerg asked if now would be a good time to discuss data center uses and definitions."
+  - "Planning Manager Wippler stated it was not a part of this project due to on-going litigation but an open work session on data centers is going to be held later in the month."
+  - "DISCUSSION Planning Manager Wippler reiterated there will be an open work session regarding data centers on September 29th from 6-8pm at the Rambling River Center. 5."
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- City of Monticello (Wright County), 2026-12-01, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_12012026-1404?packet=true
+  - "Public buildings or C C C C C C C P C C P P C P P § 153.091(D)(7) uses Public warehousing I I I § 153.091(D)(8) temporary Schools, K-12 C C C C C C I I § 153.091(D)(9) Schools, higher C education Utilities- electric C C generating facility TABLE 5-1:"
+- City of Monticello (Wright County), 2026-11-23, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11232026-1402?packet=true
+  - Also mentions: auar, conditional use, cup, rezon
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Keenan expressed concerns about the accuracy of the proposed data center’s traffic study, questioning the distribution of projected daily vehicle trips and the assumption that construction truck traffic would be negligible."
+  - "Primeau addressed concerns about transparency and trust in the City’s data center review process, emphasizing that residents’ concerns are directed at the process rather than City staff City Council Minutes:"
+  - "VanDenBoom also expressed concerns about the limited time Planning Commissioners had to review the extensive data center application materials and questioned whether members were adequately prepared to make a decision."
+- City of Monticello (Wright County), 2026-11-18, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11182026-1388?packet=true
+  - "Burnham explains that the property is not practical for agricultural use and is unlikely to be developed as a data center."
+  - "He states that he would welcome the opportunity to build a data center; however, if there is no community support for a 1 Monticello Joint Planning Board Meeting of:"
+  - "October 14, 2026 Minutes data center, he believes residential development would be a better option."
+  - "He feels that community members who oppose both data centers and large lot developments are often the same people who complain about tax increases."
+  - "Vetsch opens the meeting up for public comment. • Sherry Marthaler, a neighbor to the west, explains that she is not interested in having a large ft development or a data center in the area."
+- City of Monticello (Wright County), 2026-11-10, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11102026-1397?packet=true
+  - Also mentions: cup, site plan
+  - "Angela Schumann reviewed the October 6, 2026, Planning Commission meeting agenda which involved the review and consideration of a data center land use development application as well as the Seat Cover Solutions’ warehouse development proposal - preliminary plat, site plan and CUP."
+- City of Monticello (Wright County), 2026-11-09, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_11092026-1400
+  - Also mentions: auar, conditional use, cup, rezon
+  - "November 9, 2026 Page 3 | 16 rezoning to a Data Center Planned Unit Development (DCPUD), and Conditional Use Permit (CUP)."
+  - "The proposal includes a data center, electrical substation, industrial/business campus parcels, agricultural/open space areas, and land dedicated for a future City water tower."
+  - "Goley expressed opposition to the proposed data center, citing concerns about its proximity to residential neighborhoods and potential health and safety impacts."
+  - "Plaza expressed opposition to the proposed data center’s location near residential neighborhoods and emphasized the lack of community support."
+  - "He urged the Council to slow the approval process and reconsider the proposal, clarifying that his opposition was specific to this project rather than data centers generally."
+- City of Monticello (Wright County), 2026-11-04, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11042026-1389?packet=true
+  - Also mentions: conditional use, moratorium, puc, rezon, site plan
+  - "Consideration of applications for Preliminary Plat for Edmonson Business Center, Rezoning to Data Center Planned Unit Development (DCPUD), Rezoning to Agricultural Open Space District (A-O), Rezoning to Industrial Business Campus (IBC), and Conditional Use Permit for Data Center and Data Center Camp"
+  - "Nick Frattalone/Monticello Tech, LLC/AS Monticello LLC Community Development Director Angela Schumann indicated that staff would provide a presentation on the application requests, providing background information on land use policy for data centers, a review of the submitted applications including "
+  - "Angela Schumann discussed the development of data center land use policy for the City, which included public meetings throughout 2025 and into 2026."
+  - "She stated that land use policy for data center uses was first addressed through amendments to the Monticello 2040 Vision + Plan, the City’s long-range land use plan for growth and development guidance."
+  - "In the amendments the City considered both the potential impacts and benefits of data center uses."
+- City of Monticello (Wright County), 2026-10-26, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_10262026-1390
+  - "Keenan expressed concerns about the accuracy of the proposed data center’s traffic study, questioning the distribution of projected daily vehicle trips and the assumption that construction truck traffic would be negligible."
+  - "Primeau addressed concerns about transparency and trust in the City’s data center review process, emphasizing that residents’ concerns are directed at the process rather than City staff City Council Minutes:"
+  - "VanDenBoom also expressed concerns about the limited time Planning Commissioners had to review the extensive data center application materials and questioned whether members were adequately prepared to make a decision."
+  - "Council discussed providing an additional opportunity for public input on the proposed data center application and reached consensus to hold a public hearing at the November 9 meeting, with the meeting beginning at 6 p.m."
+- City of Monticello (Wright County), 2026-10-14, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_10142026-1382
+  - Also mentions: cup, site plan
+  - "Angela Schumann reviewed the October 6, 2026, Planning Commission meeting agenda which involved the review and consideration of a data center land use development application as well as the Seat Cover Solutions’ warehouse development proposal - preliminary plat, site plan and CUP."
+- City of Monticello (Wright County), 2026-10-14, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10142026-1382?packet=true
+  - Also mentions: conditional use, rezon
+  - "Public Hearings Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30-second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing."
+  - "Consideration of applications for Preliminary Plat for Edmonson Business Center, Rezoning to Data Center Planned Unit Development (DCPUD), Rezoning to Agricultural Open Space District (A-O), Rezoning to Industrial Business Campus (IBC), and Conditional Use Permit for Data Center and Data Center Camp"
+- City of Monticello (Wright County), 2026-10-14, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10142026-1384?packet=true
+  - "The property is also just south and west of I94 and the Xcel Energy powerplant."
+- City of Monticello (Wright County), 2026-10-06, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_10062026-1373
+  - Also mentions: conditional use, moratorium, puc, rezon, site plan
+  - "Consideration of applications for Preliminary Plat for Edmonson Business Center, Rezoning to Data Center Planned Unit Development (DCPUD), Rezoning to Agricultural Open Space District (A-O), Rezoning to Industrial Business Campus (IBC), and Conditional Use Permit for Data Center and Data Center Camp"
+  - "Nick Frattalone/Monticello Tech, LLC/AS Monticello LLC Community Development Director Angela Schumann indicated that staff would provide a presentation on the application requests, providing background information on land use policy for data centers, a review of the submitted applications including "
+  - "Angela Schumann discussed the development of data center land use policy for the City, which included public meetings throughout 2025 and into 2026."
+  - "She stated that land use policy for data center uses was first addressed through amendments to the Monticello 2040 Vision + Plan, the City’s long-range land use plan for growth and development guidance."
+  - "In the amendments the City considered both the potential impacts and benefits of data center uses."
+- City of Monticello (Wright County), 2026-09-28, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_09282026-1374
+  - Also mentions: moratorium
+  - "Public Service Announcement e City Clerk Jennifer Schreiber noted the following announcements: - Hydrant Flushing - Data Center Public Hearing - Absentee Voting - Annual Winter Coat Drive F."
+  - "Cutsforth addressed the City Council regarding political signage, e-bike safety, City debt, and the proposed data center."
+  - "Lastly, he requested a moratorium on the proposed data center until February 1, 2027, citing Xcel Energy’s power study and the upcoming election. e Jenna Van Den Boom."
+  - "VanDenBoom addressed the City Council regarding concerns with the proposed data center, suggesting that development be delayed until more advanced technologies become available."
+- City of Monticello (Wright County), 2026-09-28, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09282026-1374?packet=true
+  - Also mentions: rezon
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Keenan expressed concerns regarding the proposed data center development near Highway 25 and 85th Street, including the requested rezoning to Industrial and Business Campus, potential impacts to nearby residences, construction staging and traffic, noise, cooling methods, and projected water and wast"
+  - "Primeau expressed opposition to the proposed hyperscale data center, citing concerns regarding water and energy use, environmental impacts, generator and fuel storage, limited permanent employment, and the overall effect on the community."
+  - "She questioned whether the anticipated tax benefits justify the potential impacts on residents and City resources. • Speaker not identified."
+- City of Monticello (Wright County), 2026-09-14, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_09142026-1363
+  - Also mentions: rezon
+  - "Keenan expressed concerns regarding the proposed data center development near Highway 25 and 85th Street, including the requested rezoning to Industrial and Business Campus, potential impacts to nearby residences, construction staging and traffic, noise, cooling methods, and projected water and wast"
+  - "Primeau expressed opposition to the proposed hyperscale data center, citing concerns regarding water and energy use, environmental impacts, generator and fuel storage, limited permanent employment, and the overall effect on the community."
+  - "She questioned whether the anticipated tax benefits justify the potential impacts on residents and City resources. e Speaker not identified."
+  - "A speaker raised concerns regarding the review timeline for the proposed data center, questioning why the application is scheduled for Planning Commission consideration in October when the decision deadline is December."
+  - "VanDenBoom questioned Kimley-Horn’s role in the data center application and whether studies prepared by the firm should be considered sufficient after it was removed as a listed applicant."
+- City of Monticello (Wright County), 2026-09-14, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09142026-1363?packet=true
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Authorize an escrow agreement with Monticello Tech, LLC for recovery of review expenses for the land use applications for a proposed 550-acre technology/data center campus."
+  - "Strategy 2.6.1 - Review plans for new Residential Compatibility development in consideration of adjacent residential uses and require measures that Ensure residential neighborhoods reduce any potential impact to residential and uses are adequately buffered neighborhoods such as lighting, outdoor fro"
+- City of Monticello (Wright County), 2026-09-01, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09012026-1356?packet=true
+  - "Public Hearings Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30-second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing. 3."
+  - "Data Center Information The City’s website has a resource page for data center information, including information on current applications for Data Center Planned Unit Development."
+  - "Data Centers | Monticello, MN Senior Planner Sarah Swedburg has been hired as the Senior Planner and will begin in early September Ms."
+- City of Monticello (Wright County), 2026-08-24, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_08242026-1355
+  - "Authorize an escrow agreement with Monticello Tech, LLC for recovery of review expenses for the land use applications for a proposed 550-acre technology/data center campus."
+- City of Monticello (Wright County), 2026-08-24, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_08242026-1355?packet=true
+  - Also mentions: conditional use, rezon
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Authorize an escrow agreement with Monticello Tech, LLC for recovery of review expenses for the land use applications for a proposed 550-acre technology/data center campus L."
+  - "Citizen Comments Prior to citizen comments, City Administrator Rachel Leonard clarified the City’s review process for the recently submitted data center land use application."
+  - "Kratky expressed concern that the data center application did not identify an end user, making it difficult to evaluate the project’s anticipated electricity and water usage. • Scott Cutsforth."
+- City of Monticello (Wright County), 2026-08-12, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_08122026-1349?packet=true
+  - "These include the proposed data center site south of the 85th street, which is near the Featherstone single family housing EDA Workshop Minutes – July 8, 2026 development, and the 88-acre Featherstone parcel guided for industrial employment campus as well as an area that has drawn interest from rece"
+  - "Another data center concept is proposed near OCBP as well."
+  - "Finally, she noted that a data center development land use application had been received and was under review for approval to accept or deny."
+  - "It was originally going to be two nuclear power plants."
+  - "Monitor the status of the Monticello Nuclear Generating Plant in relation to its long- term operations and as it relates to potential NW Interchange (Orchard Road) Land Use and Environmental Studies. 4."
+- City of Monticello (Wright County), 2026-08-10, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_08102026-1343?packet=true
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+- City of Monticello (Wright County), 2026-08-10, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_08102026-1350
+  - "He also raised concerns about the proposed data center’s water and energy use, grid impacts, and long-term uncertainty, and encouraged the City to consider pausing the process while additional information is evaluated."
+  - "She also explained that previously paused data center applications while developing regulations and now has standards in place addressing location and development requirements, while continuing to consider information and experiences from other communities as the current application is reviewed. e S"
+  - "Primeau expressed concerns about the proposed data center, including water and energy use, transparency, the unidentified end user, and the completeness of the application."
+  - "She also questioned the City’s data center regulations and review process and encouraged the Council prioritize community protections and resident concerns. e Lisa Keenan."
+  - "Keenan expressed concerns about proposed data center access and construction activity, including potential use of Davidson Avenue and impacts from traffic, staging, and parking."
+- City of Monticello (Wright County), 2026-08-10, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_08102026-1350?packet=true
+  - Also mentions: rezon
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Citizen Comments Prior to citizen comments, City Administrator Rachel Leonard clarified the City’s review process for the recently submitted data center land use application."
+  - "Kratky expressed concern that the data center application did not identify an end user, making it difficult to evaluate the project’s anticipated electricity and water usage. • Scott Cutsforth."
+  - "Cutsforth noted his concern that the data center application does not identify an end user."
+- City of Monticello (Wright County), 2026-08-10, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_08102026-1345?packet=true
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+- City of Monticello (Wright County), 2026-08-04, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_08042026-1341
+  - "The local manufacturing firm speaker panel has been tentatively chosen as well."
+  - "A keynote speaker is still being evaluated."
+  - "Sarah Sundine, UMC, Chase Marshall, Suburban Manufacturing, Thomas Schoen, Aeroplax, are all committed to being involved in the speaker panel."
+- City of Monticello (Wright County), 2026-08-04, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_08042026-1341?packet=true
+  - "Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30 second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing."
+- City of Monticello (Wright County), 2026-08-04, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_08042026-1340?packet=true
+  - "Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30 second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing."
+  - "Andrew Tapper opened the public hearing portion of the agenda item. • Scott Cutsforth, 8634 Fairhill Lane, asked for clarification regarding the potential for fuel storage as related to a data center use. • Jenna Van Den Boom, 4414 87th Street NE, asked for clarification regarding the reasons for th"
+  - "Strategy 2.6.1 - Review plans for new Residential Compatibility development in consideration of adjacent residential uses and require measures that Ensure residential neighborhoods reduce any potential impact to residential and uses are adequately buffered neighborhoods such as lighting, outdoor fro"
+- City of Monticello (Wright County), 2026-07-27, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_07272026-1339
+  - Also mentions: rezon
+  - "Primeau expressed concerns regarding potential data center development, including electricity demand, water consumption, environmental impacts, noise, generator use, utility costs, traffic, transparency, and responsiveness to residents."
+  - "He stated that potential data center development does not align with the City’s environmental commitments and urges the Council to rezone the proposed site to prohibit data centers."
+- City of Monticello (Wright County), 2026-07-27, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07272026-1339?packet=true
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+- City of Monticello (Wright County), 2026-07-08, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07082026-1330?packet=true
+  - "Public Hearings Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30 second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing."
+- City of Monticello (Wright County), 2026-07-08, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07082026-1329?packet=true
+  - "Cloud, along the Mississippi This study is organized to provide City staﬀ and policy makers with to help prepare for the potential transition of the Xcel Monticello Nuclear River and astride I-94, Monticello is in a strong position to take advantage of information on the suitability of two sites for"
+  - "Industrial Development Feasibility Study Monticello, Minnesota June 9, 2022 Background 6 Market Context and Trends Introduction The Xcel “X Factor” Stemming from the potential transition of the Xcel Monticello Nuclear The MNGP is located on the northern edge of the city along the Mississippi Generat"
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+  - "Computer Technology excludes the development of low-employment technology land uses, including data centers."
+  - "The Light Industrial Designation accommodates Data Center (or similar “Technology Campus”) development for passive computer storage and processing only when specific elements are demonstrated."
+- City of Monticello (Wright County), 2026-07-07, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07072026-1333?packet=true
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+- City of Monticello (Wright County), 2026-07-07, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07072026-1331?packet=true
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+- City of Monticello (Wright County), 2026-07-07, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_07072026-1332
+  - "Andrew Tapper opened the public hearing portion of the agenda item. e Scott Cutsforth, 8634 Fairhill Lane, asked for clarification regarding the potential for fuel storage as related to a data center use. e Jenna Van Den Boom, 4414 87th Street NE, asked for clarification regarding the reasons for th"
+- City of Monticello (Wright County), 2026-07-07, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07072026-1332?packet=true
+  - "Public Hearings Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30 second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing."
+  - "The Light Industrial Designation accommodates Data Center (or similar “Technology Campus”) development for passive computer storage and processing only when specific elements are demonstrated."
+  - "The City’s 2040 Plan recognizes data centers as a singularly unique land use due to size and scope. b."
+  - "Data center use locations will not create conflict with other land uses, especially residential land uses, through off-site impacts including unusual amounts of noise, lights, odors, or other similar aspects."
+- City of Monticello (Wright County), 2026-06-22, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_06222026-1328?packet=true
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "City officials responded to concerns regarding the timeline and transparency of data center discussions, stating that no specific proposal was known during the 2024 election cycle."
+  - "Staff and Councilmembers noted that public discussions and research regarding data centers began in 2024, with related meetings, agendas, and materials available to the public."
+  - "Additionally, to provide the City of Monticello with data specific to 7 Brew operations and current traffic conditions, trip generation estimates based on average transaction data from existing 7 Brew developments in the St."
+- City of Monticello (Wright County), 2026-06-10, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_06102026-1324?packet=true
+  - "Public Hearings Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30 second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing."
+  - "Cloud, along the Mississippi This study is organized to provide City staﬀ and policy makers with to help prepare for the potential transition of the Xcel Monticello Nuclear River and astride I-94, Monticello is in a strong position to take advantage of information on the suitability of two sites for"
+  - "Industrial Development Feasibility Study Monticello, Minnesota June 9, 2022 Background 6 Market Context and Trends Introduction The Xcel “X Factor” Stemming from the potential transition of the Xcel Monticello Nuclear The MNGP is located on the northern edge of the city along the Mississippi Generat"
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+- City of Monticello (Wright County), 2026-06-08, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_06082026-1326
+  - "City officials responded to concerns regarding the timeline and transparency of data center discussions, stating that no specific proposal was known during the 2024 election cycle."
+  - "Staff and Councilmembers noted that public discussions and research regarding data centers began in 2024, with related meetings, agendas, and materials available to the public."
+- City of Monticello (Wright County), 2026-06-08, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_06082026-1326?packet=true
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+- City of Monticello (Wright County), 2026-06-02, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_06022026-1321?packet=true
+  - "Stark suggested that consideration be for speakers who provide informational and educational relevance."
+  - "Tapper reminded everyone of the potential cost to hire a professional speaker."
+  - "The National Speakers Association website was also noted."
+  - "Thares suggested the IEDC form a subcommittee which would be responsible for further restructuring and planning for the event and determining speaker options."
+  - "It is the second largest private sector industry in terms of payroll and offers one of the most reliable career pathways, with over 93,000 job openings projected through 2032 Items IEDC Discussion & Feedback  Date & preferred weekday of the event in October  Early “Stay Tuned” Postcards (handouts)"
+- City of Monticello (Wright County), 2026-06-02, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_06022026-1320
+  - "Public Hearings Prior to introducing the first agenda item, Chair Tapper read the following statement: “Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment."
+  - "Staff will inform the speaker to conclude their comments at the Planning Commission Regular Meeting Minutes — June 2, 2026 conclusion of five minutes."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing.” A."
+- City of Monticello (Wright County), 2026-06-02, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_06022026-1320?packet=true
+  - "Public Hearings Each speaker addressing the Commission on a public hearing item will be allotted five minutes for comment and will be given a 30 second warning to conclude comments."
+  - "Speakers are respectfully requested to address the Commission once during the individual hearing."
+  - "Additionally, to provide the City of Monticello with data specific to 7 Brew operations and current traffic conditions, trip generation estimates based on average transaction data from existing 7 Brew developments in the St."
+  - "Utilizing the 11th Edition of the ITE Trip Generation Manual and the average AM and PM peak-hour transaction data summarized in Table 3.1, the estimated site-generated trips for the proposed 7 Brew Coffee Shop are presented in Table 3.2."
+  - "The Light Industrial Designation accommodates Data Center (or similar “Technology Campus”) development for passive computer storage and processing only when specific elements are demonstrated."
+- City of Monticello (Wright County), 2026-05-13, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_05132026-1308?packet=true
+  - "M = 03 YTD = 10 Event Agenda 2026 EDAM Summer Conference Wednesday, June 03, 2026 4:00 PM - 7:00 PM Registration 5:00 PM - 7:00 PM Welcome Reception Thursday, June 04, 2026 7:00 AM - 5:00 PM Registration 7:00 AM - 8:30 AM Breakfast 8:15 AM - 8:30 AM Welcome Announcements Speaker:"
+  - "A Practical Framework for Economic Developers to Align Workforce, Industry Demand, and Community Growth Speakers:"
+  - "Strategic Partnerships in Small Communities Speaker:"
+  - "Avoiding Pitfalls in Development Incentives Speakers:"
+  - "Growth by Design and Authentic Placemaking in a Small but Growing City Speakers:"
+- City of Monticello (Wright County), 2026-05-11, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_05112026-1310
+  - Also mentions: variance
+  - "Cutsforth requested clarification regarding the Data Center Planned Unit Development (DCPUD) ordinance language allowing for variance applications and whether an applicant could seek relief from ordinance requirements through that process."
+  - "Jenna Vanden Boom referenced a recent article regarding concerns raised by a North American grid reliability watchdog about potential impacts of Al data centers on electrical grid "stability."
+  - "Cutsforth apologized to City staff for any perceived disrespect during discussions related to the data center ordinance."
+- City of Monticello (Wright County), 2026-05-11, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_05112026-1310?packet=true
+  - Also mentions: conditional use, cup, moratorium, rezon
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Citizen Comments Mayor Hilgart clarified that comments regarding the data center should be reserved for the corresponding agenda item and not during citizen comments."
+  - "Consideration of authorizing revisions to a proposed amendment to the Monticello City Code, Title XV, Land Usage, Chapter City Administrator Rachel Leonard presented the proposed Data Center Planned Unit Development (PUD) ordinance, explaining that it was developed in response to data center inquiri"
+  - "She noted that the ordinance limits data centers to areas guided for light industrial park use and preserves City Council discretion through a required rezoning and Conditional Use Permit (CUP) approval process for each project."
+- City of Monticello (Wright County), 2026-05-05, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_05052026-1304
+  - "Stark suggested that consideration be for speakers who provide informational and educational relevance."
+  - "Tapper reminded everyone of the potential cost to hire a professional speaker."
+  - "The National Speakers Association website was also noted."
+  - "Thares suggested the IEDC form a subcommittee which would be responsible for further restructuring and planning for the event and determining speaker options."
+- City of Monticello (Wright County), 2026-05-05, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_05052026-1304?packet=true
+  - "The event typically occurs on UMC’s all-employee company meeting days. • King Banaian was an engaging speaker. • School program focus is viewed as less desired than the preferred focus of manufacturer recognition and appreciation. 2 IEDC Meeting Minutes – 03/03/2026 • In lieu of school presentations"
+  - "It is also continuing to discuss appropriate language and standards for the proposed Data Center Planned Unit Development (DC-PUD) ordinance in effort to provide comprehensive land use guidance for data center development. 4."
+  - "It is the second largest private sector industry in terms of payroll and offers one of the most reliable career pathways, with over 93,000 job openings projected through 2032 Items IEDC Discussion & Feedback  Date & preferred weekday of the event in October  Lunch event – (style/type, location to "
+- City of Monticello (Wright County), 2026-05-05, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_05052026-1303
+  - "He also made because of the electrical utilities above residential development area. e Jenna Van Den Boom, 4414 87th Street NE, spoke in favor for residential land designation; she said Minnesota received ten to twenty data center proposals without resources to service all of them, reflected on wate"
+  - "He noted these regulations provide protections for data center construction and light industrial use overall."
+  - "Schumann summarized and detailed the actions related to City Council approval on Ordinance 865 for data center planned unit development (DCPUD) proposals."
+- City of Monticello (Wright County), 2026-04-27, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_04272026-1300
+  - Also mentions: conditional use, cup, moratorium, rezon
+  - "Citizen Comments Mayor Hilgart clarified that comments regarding the data center should be reserved for the corresponding agenda item and not during citizen comments."
+  - "Consideration of authorizing revisions to a proposed amendment to the Monticello City Code, Title XV, Land Usage, Chapter City Administrator Rachel Leonard presented the proposed Data Center Planned Unit Development (PUD) ordinance, explaining that it was developed in response to data center inquiri"
+  - "She noted that the ordinance limits data centers to areas guided for light industrial park use and preserves City Council discretion through a required rezoning and Conditional Use Permit (CUP) approval process for each project."
+  - "Councilmember Gabler asked what would occur if land were rezoned to the Data Center PUD, but a Conditional Use Permit was not approved."
+  - "Rachel Leonard explained that rezoning alone does not grant development rights, and no data center development could occur without CUP approval."
+- City of Monticello (Wright County), 2026-04-27, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_04272026-1294
+  - Also mentions: conditional use, cup, moratorium, rezon
+  - "Citizen Comments Mayor Hilgart clarified that comments regarding the data center should be reserved for the corresponding agenda item and not during citizen comments."
+  - "Consideration of authorizing revisions to a proposed amendment to the Monticello City Code, Title XV, Land Usage, Chapter City Administrator Rachel Leonard presented the proposed Data Center Planned Unit Development (PUD) ordinance, explaining that it was developed in response to data center inquiri"
+  - "She noted that the ordinance limits data centers to areas guided for light industrial park use and preserves City Council discretion through a required rezoning and Conditional Use Permit (CUP) approval process for each project."
+  - "Councilmember Gabler asked what would occur if land were rezoned to the Data Center PUD, but a Conditional Use Permit was not approved."
+  - "Rachel Leonard explained that rezoning alone does not grant development rights, and no data center development could occur without CUP approval."
+- City of Monticello (Wright County), 2026-04-01, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_04012026-1276
+  - Also mentions: rezon
+  - "Discussion City Administrator Rachel Leonard explained that the workshop was being held for the Council to discuss the proposed Data Center Planned Unit Development (DCPUD) ordinance, review the rationale behind its provisions, and provide an opportunity for discussion of potential revisions before "
+  - "She explained that staff was directed to draft an ordinance for reviewing data center projects on a case-by-case basis, using rezoning to establish a new zoning district by Planned Unit Development (PUD) and incorporating performance standards."
+  - "Councilmember Gabler asked whether data center applications could be submitted prior to adoption of the DCPUD."
+  - "Both Angela Schumann and Soren Mattick explained that current zoning does not allow data centers, but applicants could pursue a text amendment if the DCPUD ordinance is not finalized."
+  - "Councilmember Gabler asked whether the DCPUD ordinance could limit the size or acreage of a data center project."
+- City of Monticello (Wright County), 2026-03-23, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_03232026-1274
+  - Also mentions: annex, eis, rezon
+  - "The speaker compared this experience to concerns about proposed data centers, stating that the community feels unheard."
+  - "Saville expressed his opinion that the proposed hyperscale data center exceeds typical light industrial impacts, questioned whether a full Environmental Impact Statement (EIS) was conducted, and suggested rezoning could bypass stricter oversight."
+  - "Roberts expressed opposition to the proposed data center, citing risks of Al errors, potential misuse, legal and infrastructure concerns, and possible conflicts of interest."
+  - "He also proposed placing the data center decision on the November ballot to allow residents to vote, while balancing other priorities like schools and infrastructure."
+  - "He asked about potential annexation and rezoning, and shared details on a liquid-cooled, enclosed data center system."
+- City of Monticello (Wright County), 2026-03-11, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03112026-1266?packet=true
+  - "Morphew drew attention to the efforts by City Staff and decision makers and transparency in working to create a land use ordinance for data center development."
+- City of Monticello (Wright County), 2026-03-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03092026-1262?packet=true
+  - "Transportation Access / Briarwood Based on the number of facilities and parking capacity, it is expected that Briarwood Avenue will need to be improved to accommodate the expected traffic generation from the facility."
+- City of Monticello (Wright County), 2026-03-03, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_03032026-1261
+  - "The event typically occurs on UMC’s all-employee company meeting days. • King Banaian was an engaging speaker. • School program focus is viewed as less desired than the preferred focus of manufacturer recognition and appreciation • In lieu of school presentations and to accompany a speaker, a sugges"
+  - "It is also continuing to discuss appropriate language and standards for the proposed Data Center Planned Unit Development (DC-PUD) ordinance in effort to provide comprehensive land use guidance for data center development. 4."
+- City of Monticello (Wright County), 2026-03-03, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03032026-1261?packet=true
+  - "Thares presented the following City economic development updates: • Sales Tax Collections Update Actual vs Projections • Projects Update • Residential, Commercial, and Industrial building permits and activity • Prospect List • Downtown Façade Forgivable Loan Program • January 6, 2026, Planning Commi"
+  - "She also noted a joint City Council-Planning Commission workshop planned for January 15, 2026 which will allow further discussion and sharing of information among all members of the two bodies findings of a planned January 8, 2026 field trip to the Des Moines, Iowa metro area to discuss data center "
+  - "The next action step for the Data Center PUD Ordinance will be final consideration by the City Council at the end of February."
+- City of Monticello (Wright County), 2026-03-03, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03032026-1259?packet=true
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "Kothenbeutel drew attention to the language concerning backup generators under Section 2.(F)(8)(i)."
+  - "Schumann stated that the draft ordinance is intended to consider and regulate a variety of data center development, not a single project."
+  - "ZONING ORDINANCE, ESTABLISHING A DATA CENTER PLANNED UNIT DEVELOPMENT, INCLUDING AMENDMENT TO SECTIONS 153.012 DEFINITIONS, 153.045 INDUSTRIAL BASE ZONING DISTRICTS, 153.046 USE TABLE, 153.092 ACCESSORY USE STANDARDS AND ANY OTHER RELATED SECTIONS OF TEXT NECESSARY TO DEFINE AND REGULATE DATA CENTER"
+  - "FUTURE LAND USE ACREAGES Land Use Categories Acreage Development Reserve 3,100 Open Space and Resource Conservation 1,171 City Parks and Recreation 418 Estate Residential 1,102 Low-Density Residential 2,198 Traditional Residential 74 Mixed Neighborhood 635 Mixed-Density Residential 348 Manufactured "
+- City of Monticello (Wright County), 2026-02-23, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_02232026-1254
+  - "Leonard noted that while the City can address emerging priorities during the year, doing so may require deprioritizing or removing other work plan items due to current staff capacity, which is near maximum with ongoing projects including the water treatment plant, proposed public works facility, Ber"
+- City of Monticello (Wright County), 2026-02-11, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_02112026-1251
+  - "Morphew drew attention to the efforts by City Staff and decision makers and transparency in working to create a land use ordinance for data center development."
+- City of Monticello (Wright County), 2026-02-11, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_02112026-1251?packet=true
+  - "Larry Sperr was available via speakerphone."
+  - "Schumann provided information and status for consideration regarding the land use ordinance for data centers. • Projects and Prospects (to date) including Building Permits • WCEDP Annual Meeting – January 16, 2026 Mr."
+  - "NEXT GENERATION Presentation by Cushing Terrell on the evolution of data centers, including new chip technology that can withstand a higher temperature of water, which leads to a reduced need for water for cooling needs."
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+- City of Monticello (Wright County), 2026-02-09, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_02092026-1250
+  - Also mentions: moratorium
+  - "Herzog challenged the City Council's decision to approve a single garbage hauler, noting that its rationale of long-term rate stability, reduced road wear, and environmental and neighborhood benefits conflicts with the proposed data center."
+  - "He argued that the data center would raise residents’ utility costs, cause prolonged construction impacts and add noise and pollution, contradicting the principles used to support the single-hauler garbage system."
+  - "Cutsforth asked if the construction of the Haven Ridge West housing development depends on the data center project for infrastructure capacity."
+  - "The comments raised concerns about funding infrastructure upgrades and a new water treatment plant if a proposed data center does not contribute financially, as well as project prioritization, such as advancing School Boulevard roundabouts before City Council Minutes:"
+  - "Additional concerns included gaps in the proposed Data Center PUD and ordinances, proximity to residential neighborhoods, strain on schools and city facilities, and the reliability of the aging power plant."
+- City of Monticello (Wright County), 2026-02-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_02092026-1250?packet=true
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Cutsforth requested that the City address a broken elevator at the Deep Haven Apartments (1255 Edmonson Avenue) and also expressed concern about potential legal and financial impacts of a proposed data center."
+  - "He added that Councilmember Christianson stated that there was a risk of being sued or putting the City at risk of bankruptcy due to not allowing a data center."
+  - "Saville, a retired mechanical engineer, shared his knowledge of data centers and raised concerns about the proposed location and timing, citing traffic, power and water usage, and public safety."
+- City of Monticello (Wright County), 2026-02-03, agenda: agenda, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_02032026-1246?html=true
+  - "AMENDED DataCenterOrdinance 02-03-26.pdf AMENDED February Redacted Comments.pdf"
+- City of Monticello (Wright County), 2026-02-03, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_02032026-1246
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "Kothenbeutel drew attention to the language concerning backup generators under Section 2.(F)(8)(i)."
+  - "Schumann stated that the draft ordinance is intended to consider and regulate a variety of data center development, not a single project."
+  - "ZONING ORDINANCE, ESTABLISHING A DATA CENTER PLANNED UNIT DEVELOPMENT, INCLUDING AMENDMENT TO SECTIONS 153.012 DEFINITIONS, 153.045 INDUSTRIAL BASE ZONING DISTRICTS, 153.046 USE TABLE, 153.092 ACCESSORY USE STANDARDS AND ANY OTHER RELATED SECTIONS OF TEXT NECESSARY TO DEFINE AND REGULATE DATA CENTER"
+- City of Monticello (Wright County), 2026-02-03, agenda: agenda, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_02032026-1246
+  - "AMENDED DataCenterOrdinance 02-03-26.pdf AMENDED February Redacted Comments.pdf"
+- City of Monticello (Wright County), 2026-01-26, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_01262026-1244
+  - "Cutsforth requested that the City address a broken elevator at the Deep Haven Apartments (1255 Edmonson Avenue) and also expressed concern about potential legal and financial impacts of a proposed data center."
+  - "He added that Councilmember Christianson stated that there was a risk of being sued or putting the City at risk of bankruptcy due to not allowing a data center."
+  - "Saville, a retired mechanical engineer, shared his knowledge of data centers and raised concerns about the proposed location and timing, citing traffic, power and water usage, and public safety."
+  - "She expressed concern about litigation being used as a scare tactic to allow data centers and that the City is vulnerable to these large companies."
+  - "Newman noted that her mom lived in Monticello and asked whether proposed ordinance is primarily motivated by fear of a lawsuit and suggested allowing smaller data centers."
+- City of Monticello (Wright County), 2026-01-22, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01222026-1236?packet=true
+  - "However, at this time there are too many budget constraints so staff will need to look at future grants or other forms of alternative financing before moving forward with it.  Data Center Talk:"
+  - "Commissioner Leiferman asked about how data centers may affect park dedication in the future."
+- City of Monticello (Wright County), 2026-01-15, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_01152026-1233
+  - "Data Center Land Use & Ordinance Discussion Administrator Rachel Leonard reviewed the current draft of the data center zoning ordinance, noting multiple revisions since the public hearing closed on December 2, 2025."
+  - "He stated the key question before the group was whether the City wishes to pursue regulations for data center land use at this time."
+  - "Councilmember Kip Christianson noted data centers were not contemplated in the 2040 Plan’s Light Industrial Park (LIP) guidance and developers currently have legal rights to pursue development without specific local standards in place."
+  - "Commissioner Rob Stark agreed with previous comments and stated the research supports moving forward with an ordinance to reduce the risk of litigation. 2 Joint City Council & Planning Commission Workshop — January 15, 2026 Commissioner Melissa Robeck stated while data center information is complex,"
+  - "Administrator Leonard summarized information received from a nationally accredited environmental engineer specializing in data center noise testing, including standards for internal sound containment, monitoring, and mitigation."
+- City of Monticello (Wright County), 2026-01-15, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_01152026-1232
+  - "Data Center Land Use & Ordinance Discussion Administrator Rachel Leonard reviewed the current draft of the data center zoning ordinance, noting multiple revisions since the public hearing closed on December 2, 2025."
+  - "He stated the key question before the group was whether the City wishes to pursue regulations for data center land use at this time."
+  - "Councilmember Kip Christianson noted data centers were not contemplated in the 2040 Plan’s Light Industrial Park (LIP) guidance and developers currently have legal rights to pursue development without specific local standards in place."
+  - "Commissioner Rob Stark agreed with previous comments and stated the research supports moving forward with an ordinance to reduce the risk of litigation. 2 Joint City Council & Planning Commission Workshop — January 15, 2026 Commissioner Melissa Robeck stated while data center information is complex,"
+  - "Administrator Leonard summarized information received from a nationally accredited environmental engineer specializing in data center noise testing, including standards for internal sound containment, monitoring, and mitigation."
+- City of Monticello (Wright County), 2026-01-14, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_01142026-1230
+  - "Schumann provided information and status for consideration regarding the land use ordinance for data centers. e Projects and Prospects (to date) including Building Permits e WCEDP Annual Meeting — January 16, 2026 Mr."
+- City of Monticello (Wright County), 2026-01-14, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01142026-1230?packet=true
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+- City of Monticello (Wright County), 2026-01-12, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01122026-1229?packet=true
+  - Also mentions: auar
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+  - "Zoning Ordinance to define and regulate data center and technology campus land uses within the City Community Development Director Angela Schumann introduced the discussion on the zoning ordinance regulating data centers: • Review Ms."
+  - "Schumann noted that in 2024 the City was approached by two development groups interested in constructing data center facilities."
+  - "Because the Monticello 2040 Vision + Plan did not specifically address this type of development, the City initiated amendments to incorporate guidance for data center uses."
+- City of Monticello (Wright County), 2026-01-06, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_01062026-1226
+  - "Thares presented the following City economic development updates: e Sales Tax Collections Update Actual vs Projections e Projects Update e Residential, Commercial, and Industrial building permits and activity e Prospect List e Downtown Facade Forgivable Loan Program e January 6, 2026, Planning Commi"
+  - "She also noted a joint City Council-Planning Commission workshop planned for January 15, 2026 which will allow further discussion and sharing of information among all members of the two bodies findings of a planned January 8, 2026 field trip to the Des Moines, lowa metro area to discuss data center "
+  - "The next action step for the Data Center PUD Ordinance will be final consideration by the City Council at the end of February."
+- City of Monticello (Wright County), 2026-01-06, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_01062026-1223
+  - "Zoning Ordinance, Sections 153.012 Definitions, 153.045 Industrial Base Zoning Districts, 153.046 Overlay Zoning Districts, 153.090 Use Table, 153.091 Use-Specific Standards, 153.092 Accessory Use Standards and any other related sections of text necessary to define and regulate data center and techn"
+  - "Christianson explained that the Data Center PUD ordinance being considered places the burden for extension of utilities on the developer, with the idea that extended utilities are also then able to serve other areas."
+- City of Monticello (Wright County), 2025-12-15, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_12152025-1218
+  - "Further project-specific reviews will address any proposed backup generators, as well as sewer line extensions, water appropriation, and other utility-related needs."
+  - "Commissioner Kothenbeutel stated that he had researched data center cooling systems in other states that utilize recirculated wastewater and asked whether Minnesota regulations allow for this practice."
+  - "She explained that the growth scenario for this area includes additional wells and trunk infrastructure regardless of any potential data center development."
+- City of Monticello (Wright County), 2025-12-15, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_12152025-1219
+  - "Further project-specific reviews will address any proposed backup generators, as well as sewer line extensions, water appropriation, and other utility-related needs."
+  - "Commissioner Kothenbeutel stated that he had researched data center cooling systems in other states that utilize recirculated wastewater and asked whether Minnesota regulations allow for this practice."
+  - "She explained that the growth scenario for this area includes additional wells and trunk infrastructure regardless of any potential data center development."
+- City of Monticello (Wright County), 2025-11-05, agenda: agenda, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11052025-1188?html=true
+  - "Table Topic-Data Center Ordinance_Economic Dvpt.pdf 3C."
+  - "AMENDED DataCenterOrdinanceIEDC.110525.pdf AMENDED GREATER MSP - Monticello.pdf"
+- City of Monticello (Wright County), 2025-11-05, agenda: agenda, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11052025-1188
+  - "Table Topic-Data Center Ordinance_Economic Dvpt.pdf 3C."
+  - "AMENDED DataCenterOrdinanceIEDC.110525.pdf AMENDED GREATER MSP - Monticello.pdf"
+- City of Monticello (Wright County), 2025-11-05, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11052025-1188?packet=true
+  - "TABLE TOPIC-DATA CENTER ORDINANCE_ECONOMIC DVPT.PDF 3C."
+  - "AMENDED DATACENTERORDINANCEIEDC.110525.PDF AMENDED GREATER MSP - MONTICELLO.PDF AGENDA INDUSTRIAL & ECONOMIC DEVELOPMENT COMMITTEE (IEDC) Wednesday, November 5, 2025 - 7:00 a.m."
+  - "Table Topic – Data Center Planned Unit Development (DCPUD) Ordinance Review B."
+  - "Data Center Economic Impact Overview – Amanda Taylor and Morgan Hill, Greater MSP 3."
+  - "City Council Update City Administrator Rachel Leonard talked about the progress on the data center zoning ordinance."
+- City of Monticello (Wright County), 2025-11-03, agenda: agenda, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11032025-1184?html=true
+  - "Data Center - Call for PH.pdf 4A.CDD Report.pdf 1.I."
+- City of Monticello (Wright County), 2025-11-03, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_11032025-1184
+  - "Scenario 1 included characteristics for proposed data center development;"
+  - "Zoning Ordinance to define and regulate data center and technology campus land uses within the City and to call for a public hearing on the ordinance on December 2, 2025 ANDREW TAPPER MOVED TO TAKE FROM THE TABLE THE PROPOSED AMENDMENTS TO MONTICELLO CITY CODE, TITLE XV, LAND USAGE, CHAPTER 153:"
+  - "ZONING ORDINANCE TO DEFINE AND REGULATE DATA CENTER AND TECHNOLOGY CAMPUS LAND USES WITHIN THE CITY AND TO CALL FOR A PUBLIC HEARING BY THE PLANNING COMMISSION ON THE ORDINANCE ON DECEMBER 2, 2025."
+- City of Monticello (Wright County), 2025-11-03, agenda: agenda, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11032025-1184
+  - "Data Center - Call for PH.pdf 4A.CDD Report.pdf 1.I."
+- City of Monticello (Wright County), 2025-08-13, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_08132025-1136?packet=true
+  - "Speaker Introduction – IEDC Chair • 7:35 a.m."
+  - "Keynote Speaker Presentation • 7:55 a.m."
+  - "Questions for Speaker and Panelists * • 8:25 a.m."
+  - "Monitor the status of the Monticello Nuclear Generating Plant in relation to its license renewal in 2030 and as it relates to potential NW Interchange (Orchard Road) Land Use and Environmental Studies. 4."
+- City of Monticello (Wright County), 2025-07-14, minutes: minutes, https://www.monticellomn.gov/AgendaCenter/ViewFile/Minutes/_07142025-1118
+  - "The Planning Commission held a special meeting on data center ordinance and reviewed the following items at their regular meeting:"
+- City of Monticello (Wright County), 2025-06-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_06092025-1130?packet=true
+  - "Each speaker will be allotted three minutes with a maximum of five speakers."
+  - "The Mayor may allow for additional time and/or speakers."
+- City of Monticello (Wright County), 2025-06-03, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_06032025-1097?packet=true
+  - "Grittman stated that the change relates to the horizon for data centers since the time of the plan’s adoption."
+  - "The idea that the city would modify the land use plans to address this land use is to address the text of the plan to determine if and how to accommodate data centers."
+  - "Then next step to address is standards, process, and rules for data center operation."
+  - "It does not necessarily mean that a data center would be developed here; that would be subject to future application."
+  - "Data centers create tax base but are more limited in job creation."
+- City of Monticello (Wright County), 2025-04-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_04092025-1066?packet=true
+  - "Identified Site LACW 5/31/2024 Project DC2-NWG-GB Data Center New Construction ?? 0 40 ??"
+- City of Monticello (Wright County), 2025-01-22, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01222025-1011?packet=true
+  - "Industrial Park ! ! •J Xcel Facility - The Xcel Monticello Nuclear Generating Plant is CHAIN OF ! ! ! ! ! !"
+  - "Identified Site LACW 5/31/2024 Project DC2-NWG-GB Data Center New Construction ?? 0 40 ??"
+- City of Monticello (Wright County), 2024-11-06, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11062024-957?packet=true
+  - "Identified Site LACW 5/31/2024 Project DC2-NWG-GB Data Center New Construction ?? 0 40 ??"
+- City of Monticello (Wright County), 2024-10-09, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_10092024-932?packet=true
+  - Also mentions: interim use permit
+  - "(i) Electric light or power-generating stations; 11 (j) Electrical and electronic products manufacturers;"
+  - "Examples include health care facilities, facilities required for emergency response, power generating stations, communications towers, or electrical substations."
+  - "(l) Upon issuance of an conditional interim use permit, all commercial WECS shall notify the Environmental Quality Board Power Plant Siting Act program staff of the project location and details on the survey form specified by the Environmental Quality Board."
+- City of Monticello (Wright County), 2024-09-23, agenda: agenda, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09232024-922?html=true
+  - "Joint City Council-Planning Commission-EDA Special Meeting Agenda 9-23-24.pdf Data Center Research-Report.pdf Pages from Chapter 3 - Monticello 2040 Vision and Plan (20230727 Adoption).pdf 1.I."
+- City of Monticello (Wright County), 2024-09-23, agenda: agenda, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_09232024-922
+  - "Joint City Council-Planning Commission-EDA Special Meeting Agenda 9-23-24.pdf Data Center Research-Report.pdf Pages from Chapter 3 - Monticello 2040 Vision and Plan (20230727 Adoption).pdf 1.I."
+- City of Monticello (Wright County), 2024-07-25, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_07252024-891?packet=true
+  - "Holkers Slough Pelican Lake Monticello Nuclear Power Plant and Montissippi Park Remnant Prairies and other Natural Features City of Monticello NATURAL RESOURCE INVENTORY AND ASSESSMENT Figure 7 Areas of Ecological YMCA Camp Manitou Significance and/or Ditch 33 Watershed and Wetlands Community Import"
+- City of Monticello (Wright County), 2024-03-13, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_03132024-812?packet=true
+  - Also mentions: interim use permit
+  - "(i) Electric light or power-generating stations;"
+  - "(l) Upon issuance of an conditional interim use permit, all commercial WECS shall notify the Environmental Quality Board Power Plant Siting Act program staff of the project location and details on the survey form specified by the Environmental Quality Board."
+  - "Solar energy farms are allowed up to eight megawatts AC."
+  - "The operational area(s), including fencing, solar arrays, and any other infrastructure of a Solar Energy Farm which is 1.49 megawatts AC or less, shall be located a minimum distance of 2-miles 1-mile from any other solar array over 200 kilowatts AC whether originally permitted by the county, a State"
+  - "Calculating the 2-mile 1-mile distance from another solar array as provided in this section shall be measured by the shortest line from any of the infrastructure, solar arrays, or fencing of the proposed Solar Energy Farm which is 1.49 megawatts AC or less to the nearest point of the other solar arr"
+- City of Monticello (Wright County), 2024-01-10, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01102024-782?packet=true
+  - "Join us to learn more about the program and how one community is addressing building a future workforce.  Speakers Kati Bachmayer Economic Development Manager City of Lakeville Krista Jech President Lakeville Chamber of Commerce Cindy Nolan Teacher Lakeville North High School Paul Ginter President "
+  - "We will share good examples and bad examples of how to explain TIF to non-economic development professionals in an era where mis-information is prevalent.  Speakers Bill Neuendorf Economic Development Manager City of Edina Mike Fischer Vice President LHB 9:30 AM Break with Exhibitors  9:30 AM - 9:"
+  - "She will highlight the early signs, the hard lessons, the overwhelming number of no’s, and the resilience and grit that have been necessary to overcome inner and outer barriers and continue to write this inspiring story.  Speaker Damaris Hollingsworth Owner | Principal Architect Design By Melo 2:00"
+  - "This panel of a housing developer, builder, and two city representatives will discuss some of the local circumstances causing a renewed demand for housing, and different means and methods for impacting the supply for new housing.  Speaker Steve Schwanke Partner Inland Development Partners The Drivi"
+  - "This session will share the process from idea to execution.  Speaker Dustin Goslin Vice President of Business & Economic Development Mille Lacs Corporate Ventures 3:15 PM Break with Exhibitors  3:15 PM - 3:30 PM, Jan 25 3:30 PM Film & TV Production:"
+- City of Monticello (Wright County), 2024-01-10, packet: packet, https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_01102024-813?packet=true
+  - "Industrial Park ! ! •J Xcel Facility - The Xcel Monticello Nuclear Generating Plant is CHAIN OF ! ! ! ! ! !"
+- City of Becker (Sherburne County), 2026-12-01, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_12012026-590
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - "In attendance was Xcel representatives from the plant and solar, school, county and city representatives."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-11-17, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_11172026-588
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-11-17, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_11172026-588
+  - "In attendance was Xcel representatives from the plant and solar, school, county and city representatives."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-11-04, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_11042026-584
+  - "Split Admin Garage MAU 7 15 2035 - - - - - - - - - 25,000 - - 25,000 1,667 Split WWTF Security Gate 15 2034 - - - - - - - - - 7,000 - - - 7,000 467 Split 3 ways between Water, Dom WW and Ind WW Split Fixed Location Backup Generator (Split with Water) 20 2045 73,664 - - - - - - - - - - - 94,754 94,75"
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-11-04, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_11042026-583
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-10-26, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_10262026-582
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-10-20, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_10202026-580
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-10-06, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_10062026-577
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-09-28, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_09282026-576
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-09-15, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_09152026-574
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-09-01, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_09012026-570
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-08-31, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_08312026-569
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-08-18, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_08182026-567
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-08-05, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_08052026-563
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) A."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-07-27, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_07272026-566
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-07-21, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_07212026-560
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-07-07, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_07072026-557
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-06-29, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_06292026-556
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-06-16, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_06162026-554
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-06-02, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_06022026-550
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-05-19, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_05192026-546
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) A."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-05-18, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_05182026-549
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-05-11, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_05112026-552
+  - "He also noted that he, Mayor Koblinger, and Sherburne County staff and elected officials testified at the State Capitol in support of a bill that would amend statutes passed in 2025 that impacted data centers."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-04-27, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_04272026-548
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - "He also noted that he, Mayor Koblinger, and Sherburne County staff and elected officials testified at the State Capitol in support of a bill that would amend statutes passed in 2025 that impacted data centers."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-04-21, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_04212026-542
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) A."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-04-13, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_04132026-539
+  - "He also noted that he, Mayor Koblinger, and Sherburne County staff and elected officials testified at the State Capitol in support of a bill that would amend statutes passed in 2025 that impacted data centers."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-04-07, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_04072026-536
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) A."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-03-30, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_03302026-540
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-03-17, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_03172026-534
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-03-03, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_03032026-532
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-02-17, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_02172026-530
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - "Our city is also home to the Sherburne County Generating Station (Sherco), historically one of Minnesota’s largest coal energy facilities and a major contributor to Becker’s tax base."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-02-03, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_02032026-528
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) A."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-01-26, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_01262026-527
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-01-20, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_01202026-525
+  - "The office is located in the front of the building next to the main entrance and has lots of windows for natural light. 5.3.4.6 Generator A standby generator will be located outside near the electrical room."
+  - "The generator is capable of running the water treatment plant in the event of a power outage or possibly for peak shaving (peak shaving requires additional emissions compliance)."
+  - "The office is located in the front of the building next to the entrance, and has lots of windows for natural light. 5.4.4.6 Generator A standby generator will be located outside near the electrical room."
+  - "The generator will be capable of running the water treatment plant in the event of a power outage or possibly for peak shaving (peak shaving requires additional emissions compliance)."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-01-20, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_01202026-524
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2026-01-06, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_01062026-521
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 6."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-11-10, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_11102025-512
+  - "The business park contains many companies that employ residents of the City, including a large, coal fired power plant (Sherco, owned and R operated by Xcel Energy), Northern Metals Recycling, TJ Potter Trucking, Liberty Paper Inc., and many other manufacturing and industrial jobs including trucking"
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-10-21, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_10212025-508
+  - "In order to be “made whole” by transition aid in year one, and set the baseline for community support thereafter, the program’s aid calculation must apply the tax rate of the local jurisdiction from the appropriate year. • Clarify eligibility when an electric generating unit converts to a new fuel s"
+  - "For example, as some coal generating units in Minnesota have converted to using natural gas to produce electricity, the communities that host them have seen major disruptions. • Clarify eligibility for special taxing districts whose tax capacity is impacted by retirements. i."
+  - "BE IT FURTHER RESOLVED, that the Sherburne County Board of Commissioners respects Minnesota’s Native American Community concerns regarding siting and operation of nuclear power facilities, and the safe storage of waste materials, and welcomes earnest consideration of Sherburne County for siting of s"
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-10-21, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_10212025-508
+  - "Electric Generation Transition Aid - essential upgrades - very important to council. #2."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-09-29, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_09292025-502
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - "Discussion followed regarding data center trends across Minnesota."
+  - "CITY OF BECKER 9 SECTION 5 The business park contains many companies that employ residents of the City, including a large, 3 unit, coal fired power plant (Sherco owned and operated by Xcel Energy with a planned decommission), Northern Metals Recycling, TJ Potter Trucking, Liberty Paper Inc., and man"
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-09-08, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_09082025-505
+  - "CITY OF BECKER 9 SECTION 5 The business park contains many companies that employ residents of the City, including a large, 3 unit, coal fired power plant (Sherco owned and operated by Xcel Energy with a planned decommission), Northern Metals Recycling, TJ Potter Trucking, Liberty Paper Inc., and man"
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-08-25, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_08252025-497
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-08-25, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_08252025-497
+  - "Discussion followed regarding data center trends across Minnesota."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-04-28, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_04282025-474
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-03-31, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_03312025-468
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Planning Commission response or action is given to open forum comments other than possible referral to City Staff) a.Drew Eid – Ordinance Proposal (Chickens) **Eid’s Proposal is Attached** 5."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2025-02-24, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_02242025-461
+  - "D Data Center means a facility composed of a large networked group of computers, servers, and storage that businesses or other organizations use as remote storage or to organize, process, store, manage, and distribute large amounts of data."
+  - "Data Centers may also include facilities that are necessary for house operations staff to be on a site twenty-four (24) hours a day, seven (7) days a week."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2024-12-17, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_12172024-446
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 7."
+  - "Ebensteiner explained the Electric Generation Transition Aid and the anticipated effect on the budget."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2024-12-03, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_12032024-444
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) A."
+  - "The infrastructure was installed to serve several parcels in and around the Sherco Generating Plant."
+  - "ELECTRIC GENERATION TRANSITION AID Aid available to local jurisdictions with electric generating unit retiring after 2016."
+  - "UTILITY FUND CAPITAL PROJECTS  Water  Water Tower Painting and Washing  Industrial Sewer  Truck Replacement  Roofing  Backup Generator  HVAC Replacements  Domestic Sewer  Clarifier Coating  Backup Generator  Roofing  HVAC Replacements WRAP-UP - CONTACT • Budget questions may be directed "
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2024-12-03, minutes: minutes, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Minutes/_12032024-444
+  - "Ebensteiner explained the Electric Generation Transition Aid and the anticipated effect on the budget."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2024-11-06, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_11062024-436
+  - "Guests and Open Forum (Up to 5 speakers allowed for up to 3 minutes each – no Council response or action is given to open forum comments other than possible referral to City Staff or a City Board / Commission) 7."
+  - GEM plants in the same county: Elk River power station
+- City of Becker (Sherburne County), 2024-04-08, agenda: agenda, https://www.ci.becker.mn.us/AgendaCenter/ViewFile/Agenda/_04082024-402
+  - "Page 2 of 12 Phase I – Market Analysis The consultant shall identify and assess existing or emerging market potentials for business market segments (i.e. professional office, dining/entertainment, retail, healthcare, aviation, food production, distribution, manufacturing, service businesses, data ce"
+  - GEM plants in the same county: Elk River power station
+- City of Owatonna (Steele County), 2024-02-13, minutes: minutes, https://www.ci.owatonna.mn.us/AgendaCenter/ViewFile/Minutes/_02132024-930
+  - "Most comments about the food and speaker were favorable, there was a sufficient amount of food with a lot left over."
+  - "Several asked the same speaker to participate at next year’s event."
+  - "Riverland Community College co-sponsored the event and was disappointed the presentation was not Continuation – OHRC Minutes February 13, 2024 Page 2 of 2 recorded; the speaker did not want a portion of her speech to be used out of content and doesn’t allow recordings."
+  - GEM plants in the same county: Steele Energy Station
+- City of Owatonna (Steele County), 2024-01-09, minutes: minutes, https://www.ci.owatonna.mn.us/AgendaCenter/ViewFile/Minutes/_01092024-922
+  - "Commissioner Vanoosbree will contact Seema Pothini, event speaker, to review her presentation details."
+  - GEM plants in the same county: Steele Energy Station
+- Sherburne County, 2026-10-15, minutes: minutes, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_10152026-650
+  - "Nokomis Energy is proposing to place a 5 MW solar farm (11,286 panels) on 34-acres of an 80-acre parcel."
+  - GEM plants in the same county: Elk River power station
+- Sherburne County, 2026-08-20, minutes: minutes, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_08202026-646
+  - "Nokomis Energy is proposing to place a 1 MW solar farm on 6.33 acres of the 50.5-acre property."
+  - "You’ve got cars coming and going, speakers, amplified, chainsaws; this is tough to swallow for a neighbor."
+  - "Nelson replied that there are no chainsaws and the speakers are utilized inside of the building so all of that radiant noise will be contained inside the buildings."
+  - "They redeveloped how sound and speakers were used."
+  - "Vander Eyk asked about the controversary about Data Centers and if this will be addressed. 27 Planning Advisory Commission August 20, 2026 Schneider stated that this will most likely occur in a city due to city services."
+  - GEM plants in the same county: Elk River power station
+- Sherburne County, 2026-05-21, minutes: minutes, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_05212026-638
+  - "Cedar Creek Energy is proposing to place a 2.475 MW solar farm on 13.74 acres of the 43.22-acre property. 2."
+  - "The project is 2.5 MW and will use 5,000 panels."
+  - "The energy that this system will produce will be provided to Connexus Energy and the substation can only support 2.5 MW of load."
+  - GEM plants in the same county: Elk River power station
+- Sherburne County, 2026-04-16, minutes: minutes, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_04162026-636
+  - "Nokomis Energy is proposing to place a 4.5 MW solar farm on 29 acres of the 40-acre property."
+  - GEM plants in the same county: Elk River power station
+- Sherburne County, 2025-12-18, minutes: minutes, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Minutes/_12182025-623
+  - "I prefer that solar farms stay grouped together, closer to the power plant in Becker and contiguous to the land already developed with the solar farms in the Becker & Clear Lake areas."
+  - GEM plants in the same county: Elk River power station
+- Sherburne County, 2025-08-21, agenda: agenda, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Agenda/_08212025-612
+  - "Child Care • Collaborated with Stearns County staff to duplicate the interactive search feature of our countywide child care ﬁnder map into the Stearns County child care map. • Approved as a featured speaker for the next Rural Ideas Summit (discussing, in depth, our child care availability ﬁnder map"
+  - GEM plants in the same county: Elk River power station
+- Sherburne County, 2025-05-15, agenda: agenda, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Agenda/_05152025-601
+  - "The Sherburne County Generating Plant (Sherco) is the largest coal-fired plant in Minnesota to fully transition to clean energy by 2030."
+  - "Marketing • Economic Development Coordinator interview with Patriot News- Highlighting Brian Fleming in this role and the work of our Sherburne County EDA. • Scheduling with Tim Zipoy to be a featured guest on Work Wright radio. • Scheduling with Trevor Brown to be a featured speaker/guest on 763 Th"
+  - GEM plants in the same county: Elk River power station
+- Sherburne County, 2024-06-20, agenda: agenda, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Agenda/_06202024-561
+  - "Set up a meeting with Technical Assistance for Brownﬁelds, Public Works, & Administration to see if funding opportunities are available as portions of both Sherburne & Wright counties fall in the DOE’s eligible census tract due to being in a region with a coal ﬁred power plant & a nuclear power plan"
+  - GEM plants in the same county: Elk River power station
+- Sherburne County, 2024-02-15, agenda: agenda, https://www.co.sherburne.mn.us/AgendaCenter/ViewFile/Agenda/_02152024-543
+  - "Sportech employs about 500. • There were 11 industrial sites toured in Elk River, including county- and city-owned sites. • Sherburne County owns a 28-acre DEED Shovel Ready Certified site, directly adjacent to two Fortune 50 data centers, as well as the Sherburne County Government Center."
+  - "A light industrial use is preferred at this site, including data centers."
+  - "The Mississippi River makes up a boundary of 4 the county that has served as an asset to heavy industrial uses, including the Sherco Plant in Becker and Monticello Nuclear Generating Plant."
+  - "A spec building could provide expansion space for an existing business or be used as an incentive tool to attract a new business. • A unique advantage in Sherburne County is the potential for large industrial tract (“megasite”) development with rail siding."
+  - GEM plants in the same county: Elk River power station
+- Wright County, 2026-10-22, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_10222026-1816
+  - "The property owners state that the General Agricultural District is intended to preserve agricultural land, prevent scattered nonfarm development, protect natural resources, and limit increased demands on public services and noted that Wright County had previously paused consideration of cell towers"
+- Wright County, 2026-09-08, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_09082026-1812
+  - "Wide variety of speakers."
+- Wright County, 2026-08-25, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_08252026-1806
+  - Also mentions: moratorium
+  - "D. 12:30 PM - DATA CENTER MORATORIUM WORKGROUP UPDATE At 12:43 p.m."
+  - "Moynagh provided an update on the first Data Center Moratorium Workgroup meeting which occurred prior to the workshop meeting."
+- Wright County, 2026-08-13, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_08132026-1798
+  - Also mentions: interim use permit
+  - "JOHN M & LOIS J WURM REVTR Petition to amend an Interim Use Permit, approved in 2025, to decrease the size from 3 mW to 2.7 mW, slight adjustment to the internal access road, slight reduction in length of the vegetative buffer, move placement of panels further from neighboring residence, and re-loca"
+- Wright County, 2026-08-13, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_08132026-1798
+  - Also mentions: interim use permit
+  - "JOHN M & LOIS J WURM REVTR Petition to amend an Interim Use Permit, approved in 2025, to decrease the size from 3 mW to 2.7 mW, slight adjustment to the internal access road, slight reduction in length of the vegetative buffer, move placement of panels further from neighboring residence, and re-loca"
+  - "Mahlberg moved to approve a new Interim Use Permit according to the narrative and plans by Westwood, dated 6/12/2026, for a 2.7 megawatt (ac) Solar Farm, with the following conditions: 1) Panels to be mounted using the existing landscape conditions."
+  - "At that time, the land must be returned to agricultural land; 9) The pole number and configuration on the plan must meet the requirements of one pole per 1 MW and one overall general on-site utility pole; 10) On-site internal power and communication lines shall be buried underground; 11) The applica"
+- Wright County, 2026-08-11, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_08112026-1803?html=true
+  - Also mentions: moratorium
+  - "DUST CONTROL REQUEST ON TOWNSHIP ROADS 5. 12:30 PM DATA CENTER MORATORIUM WORKGROUP UPDATE 6. 12:40 P.M."
+- Wright County, 2026-08-11, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_08112026-1803
+  - Also mentions: moratorium
+  - "D. 12:30 PM - DATA CENTER MORATORIUM WORKGROUP UPDATE At 12:43 p.m."
+  - "Moynagh provided an update on the first Data Center Moratorium Workgroup meeting which occurred prior to the workshop meeting."
+- Wright County, 2026-08-11, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_08112026-1803
+  - Also mentions: moratorium
+  - "DUST CONTROL REQUEST ON TOWNSHIP ROADS 5. 12:30 PM DATA CENTER MORATORIUM WORKGROUP UPDATE 6. 12:40 P.M."
+- Wright County, 2026-08-11, packet: packet, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_08112026-1803?packet=true
+  - Also mentions: moratorium
+  - "DUST CONTROL REQUEST ON TOWNSHIP ROADS 5. 12:30 PM DATA CENTER MORATORIUM WORKGROUP UPDATE 6. 12:40 P.M."
+- Wright County, 2026-08-04, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_08042026-1799
+  - Also mentions: moratorium
+  - "Confirm Appointments to Wright County Data Center Moratorium Work Group Page 6 of 216 5."
+- Wright County, 2026-07-21, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_07212026-1797
+  - Also mentions: moratorium
+  - "Confirm Appointments to Wright County Data Center Moratorium Work Group 5."
+  - "Background/Justification Route for Review and Approval County Administrator Assistant County Finance Review Administator Page 55 of 271 Legal Review Risk Mgmt Review Page 56 of 271 Page 57 of 271 Page 58 of 271 Agenda Item Confirm Appointments to Wright County Data Center Moratorium Work Group Desti"
+  - "Item Details Board Action Requested Confirm Appointments to Wright County Data Center Moratorium Work Group Value Stream the request primarily aligns with:"
+  - "Staff time, meeting materials, publication costs Background/Justification The workgroup will assist the County in evaluating environmental, fiscal, infrastructure, and land use considerations related to data center development."
+  - "The Commissioners serving on the workgroup reviewed the letters and are making recommendation for appointments Route for Review and Approval County Administrator Assistant County Finance Review Administator Legal Review Risk Mgmt Review Page 60 of 271 Data Center Workgroup."
+- Wright County, 2026-07-21, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_07212026-1797
+  - Also mentions: moratorium
+  - "Confirm Appointments to Wright County Data Center Moratorium Work Group 5."
+- Wright County, 2026-06-30, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_06302026-1793
+  - Also mentions: moratorium
+  - "Also in the recommendations were Commissioners Darek Vetsch and Kirby Moynagh will sit on the Data Center Moratorium Working group and for Administration to move forward with the setup of an application process for residents and other interested parties to apply to sit on the board."
+- Wright County, 2026-06-16, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_06162026-1790
+  - Also mentions: moratorium
+  - "D. 9:25 A.M. – Data Center Moratorium Workgroup Formation At 9:27 a.m."
+  - "Commissioners Kirby Moynagh and Darek Vetsch will be the two county board members to sit on the data center workgroup, and then to add two additional community members."
+- Wright County, 2026-06-16, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_06162026-1790
+  - Also mentions: moratorium
+  - "Also in the recommendations were Commissioners Darek Vetsch and Kirby Moynagh will sit on the Data Center Moratorium Working group and for Administration to move forward with the setup of an application process for residents and other interested parties to apply to sit on the board."
+- Wright County, 2026-06-09, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_06092026-1786?html=true
+  - Also mentions: moratorium
+  - "Agenda - 06/09/2026 BOARD WORKSHOP AGENDA BOARD OF WRIGHT COUNTY COMMISSIONERS June 9, 2026 District 1, Tina Diedrick District 2, Darek Vetsch District 3, Jeanne Holland District 4, Nadine Schoen District 5, Robert (Kirby) Moynagh III CONFERENCE ROOM 1105 1. 9:00 A.M. – Schedule Meetings as Needed 2"
+- Wright County, 2026-06-09, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_06092026-1786
+  - Also mentions: moratorium
+  - "D. 9:25 A.M. – Data Center Moratorium Workgroup Formation At 9:27 a.m."
+  - "Commissioners Kirby Moynagh and Darek Vetsch will be the two county board members to sit on the data center workgroup, and then to add two additional community members."
+- Wright County, 2026-06-09, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_06092026-1786
+  - Also mentions: moratorium
+  - "Agenda - 06/09/2026 BOARD WORKSHOP AGENDA BOARD OF WRIGHT COUNTY COMMISSIONERS June 9, 2026 District 1, Tina Diedrick District 2, Darek Vetsch District 3, Jeanne Holland District 4, Nadine Schoen District 5, Robert (Kirby) Moynagh III CONFERENCE ROOM 1105 1. 9:00 A.M. – Schedule Meetings as Needed 2"
+- Wright County, 2026-06-09, packet: packet, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_06092026-1786?packet=true
+  - Also mentions: moratorium
+  - "BOARD WORKSHOP AGENDA District 1, Tina Diedrick District 2, Darek Vetsch BOARD OF WRIGHT COUNTY COMMISSIONERS District 3, Jeanne Holland June 9, 2026 District 4, Nadine Schoen District 5, Robert (Kirby) Moynagh III CONFERENCE ROOM 1105 1. 9:00 A.M. – SCHEDULE MEETINGS AS NEEDED 2. 9:05 A.M. – HOUSEH"
+  - "Item – Data Center Moratorium Workgroup Formation Administration requests that the County Board of Commissioners establish a Data Center Moratorium Workgroup."
+  - "Two data center industry representatives."
+  - "To provide technical and operational insight Two members representing community or stakeholder interests in opposition to data center development within the county Purpose of the Workgroup The workgroup will assist the County in evaluating environmental, fiscal, infrastructure, and land use consider"
+- Wright County, 2026-06-04, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_06042026-1783
+  - Also mentions: moratorium
+  - "A second concern raised involved potential runoff from off-site excavation activities and the cleaning of equipment, which the speaker feared could flow off-site and impact nearby wetlands and Long Lake, which is located behind his home."
+  - "Solicit members to serve on the data center workgroup."
+  - "Deckert reminded the Commission that the County Board had recently adopted a moratorium regarding data centers."
+- Wright County, 2026-06-02, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_06022026-1785
+  - Also mentions: moratorium
+  - "PUBLIC HEARING - ESTABLISHING AN EMERGENCY MORATORIUM ON DATA CENTERS 1."
+  - "Public Hearing to Consider Enacting Interim Ordinance 26-2 - Establishing an Emergency Moratorium on Data Centers At 9:28 a.m."
+  - "Planning & Zoning Administrator Barry Rhineberger spoke on the background of Ordinance 26-2, Establishing an Emergency Moratorium on Data Centers."
+  - "Vetsch spoke about not being able to ban data centers but that the ordinance must be equitable for all."
+  - "Adopt Interim Ordinance 26-2 Instituting an Emergency Moratorium on Data Centers At 10:09 a.m."
+- Wright County, 2026-05-19, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_05192026-1782
+  - Also mentions: conditional use, moratorium, rezon
+  - "PUBLIC HEARING - ESTABLISHING AN EMERGENCY MORATORIUM ON DATA CENTERS 1."
+  - "Public Hearing to Consider Enacting Interim Ordinance 26-2 - Establishing an Emergency Moratorium on Data Centers D. 9:40 A.M. - CONSIDERATION OF ORDINANCE 26-2 1."
+  - "Adopt Interim Ordinance 26-2 Instituting an Emergency Moratorium on Data Centers VI."
+  - "A temporary emergency zoning ordinance instituting a moratorium prohibiting new or pending interim or conditional use permits related to data centers is necessary in order to hold discussions and hearings to determine whether a longer-term zoning ordinance shall be adopted and implemented, to protec"
+  - "Temporary Restrictions on Data Center Zoning and Permitting."
+- Wright County, 2026-05-19, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_05192026-1782
+  - Also mentions: moratorium
+  - "PUBLIC HEARING - ESTABLISHING AN EMERGENCY MORATORIUM ON DATA CENTERS 1."
+  - "Public Hearing to Consider Enacting Interim Ordinance 26-2 - Establishing an Emergency Moratorium on Data Centers At 9:28 a.m."
+  - "Planning & Zoning Administrator Barry Rhineberger spoke on the background of Ordinance 26-2, Establishing an Emergency Moratorium on Data Centers."
+  - "Vetsch spoke about not being able to ban data centers but that the ordinance must be equitable for all."
+  - "Adopt Interim Ordinance 26-2 Instituting an Emergency Moratorium on Data Centers At 10:09 a.m."
+- Wright County, 2026-04-07, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_04072026-1773
+  - "No public speakers came forward."
+- Wright County, 2026-03-17, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_03172026-1770
+  - "Vetsch requested that any public speakers come to the podium to speak."
+- Wright County, 2026-03-17, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_03172026-1770
+  - "No public speakers came forward."
+- Wright County, 2026-03-03, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_03032026-1763
+  - "Vetsch requested that any public speakers come to the podium to speak."
+- Wright County, 2026-02-03, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_02032026-1758
+  - "Public speakers for the LID were Beau Schafer of on Buffalo Lake, Jake Ullery on Buffalo Lake, Beau Schafer speaking on behalf of Dr."
+- Wright County, 2026-01-20, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_01202026-1756
+  - "Public speakers for the LID were Beau Schafer of on Buffalo Lake, Jake Ullery on Buffalo Lake, Beau Schafer speaking on behalf of Dr."
+- Wright County, 2026-01-06, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_01062026-1751
+  - "No public speakers were present."
+  - "Vetsch opened the floor to public speakers."
+- Wright County, 2024-12-12, minutes: minutes, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Minutes/_12122024-1652
+  - "Specifically, he asked about restrictions related to outdoor speakers for the events and whether there would be conditions for this."
+  - "The noise tends to carry because they are on a hill, and speakers are directional."
+- Wright County, 2024-12-10, packet: packet, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_12102024-1654?packet=true
+  - "Language Spoken at Home Individuals with Low-Incomes 126,888 (95.4%) English-only Definition Rate Number of People 2,811 (2.1%) Spanish Below 100% of Poverty 4.89% 6,767 1,211 (0.9%) Other Indo-European Language Below 125% of Poverty 6.67% 9,243 1,279 (1.0%) Asian and Pacific Islander Language Below"
+- Wright County, 2024-11-05, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_11052024-1645
+  - "EX000049928808 2024‐10‐11 02‐226‐000‐0000‐6480‐000000 $57.98 Headphone Speaker Jacks ‐ Dispatch EX000049928808 2024‐10‐11 01‐201‐000‐0000‐6411‐000000 $49.46 8gb USB's ‐ Property & Evidence EX000049928808 8001719 Ashlee Marie Weiers $0.00 8001720 James Brent O'Dell 2024‐10‐11 01‐000‐000‐0000‐6801‐000"
+- Wright County, 2024-10-01, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_10012024-1640
+  - "TH25‐CSAH 83 RAB, $1000000 LPP, $500000 State Aid CONT 2409 PAYMENT 1 N 112979 3959 NEW LOOK CONTRACTING INC $445,362.85 112980 4244 INSIGHT PUBLIC SECTOR INC 2024‐09‐23 01‐063‐065‐0000‐6260‐000000 $2,871.39 Red Hat Enterprise Linux for Virtual 1101200605 N Datacenters standard subscription This sup"
+- Wright County, 2024-09-10, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_09102024-1634
+  - "EX000044456284 2024‐08‐30 01‐603‐021‐0000‐6410‐000000 $126.69 Paper, order #379469750‐001, rcvd 8/7/24 EX000044456284 2024‐08‐30 01‐603‐021‐0000‐6205‐000000 $19.99 stamps.com subscription EX000044456284 2024‐08‐30 01‐603‐021‐0000‐6244‐000000 $200.00 Speaker gas card, trans # 12840111, rcvd 8/8/24 EX"
+- Wright County, 2024-07-23, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_07232024-1619
+  - "The County Board also understands that the extension of Xcel’s nuclear plants at Monticello and Prairie Island are essential to provide stable baseload power to the region over the coming decades."
+  - "The Commission’s approval of Xcel’s request to operate the plant through 2040 would align with the NRC’s anticipated extension of the plant’s license and ensure that the plant continues to serve our State and region."
+  - "EX000039826924 2024-07-05 01-101-044-0000-6410-000000 ($79.99) Recall return (speaker) EX000039826924 2024-07-05 01-000-000-0000-6801-000000 ($28.58) Corporate card transaction reversal."
+- Wright County, 2024-06-04, agenda: agenda, https://www.wrightcountymn.gov/AgendaCenter/ViewFile/Agenda/_06042024-1605
+  - "Examples include health care facilities, facilities required for emergency response, power generating stations, communications towers, or electrical substations."
+- Goodhue County (Pine Island), 2027-01-01, document: Approve the FY2026-2027 Radiological Emergency Preparedness Grant., https://goodhuecountymn.gov/files/agenda_items/approve_the_fy20262027_radiological_emergency_preparedness_grant_11151.pdf
+  - "This grant agreement is funding for emergency preparedness for the Prairie Island Nuclear Power Plant (PINGP)."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2026-02-10, minutes: Minutes, https://goodhuecountymn.gov/files/meetings/2026-02-10_board_of_commissioners_minutes_4222.pdf
+  - "Continued negotiations with data center b."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2026-01-01, document: Approve the Radiological Emergency Response Plan for 2026., https://goodhuecountymn.gov/files/agenda_items/approve_the_radiological_emergency_response_plan_for_2026_40927.pdf
+  - "City of Red Wing and Goodhue County Radiological Emergency Response Plan for the Prairie Island Nuclear Generating Plant (PINGP), 2025 Verification of Plan Approval/ Notice of Compliance with NUREG-0654/FEMA-REP-1, Rev.2 Date:"
+  - "Each year, the City of Red Wing and Goodhue County Radiological Emergency Response Plan for the | Prairie Island Nuclear Generating Plant (PINGP) requires review and approval by the following: | a."
+  - "A copy of the January 2026 letter from FEMA to HSEM indicating no significant changes have been made to the Concept of Operations for the emergency response plans and/or procedures for Goodhue County (City of Red Wing) regarding response to nuclear power plant radiological emergencies, furthermore, "
+  - "Verification of Plan Approval-Page 2 of 121, City of Red Wing and Goodhue County Radiological | Emergency Response Plan for the Prairie Island Nuclear Generating Plant (PINGP) 2."
+  - "On January 28, 2026, the City of Red Wing and Goodhue County Radiological Emergency Response Plan | for the Prairie Island Nuclear Generating Plant (PINGP) was reviewed and approved by the Federal | Emergency Management Agency (FEMA)."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2026-01-01, document: Approve the 2026 Emergency Operations Plan., https://goodhuecountymn.gov/files/agenda_items/approve_the_2026_emergency_operations_plan_36689.pdf
+  - "The plan is a supporting document to the Prairie Island Nuclear Generating Plant (PINGP) Emergency Plan."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2025-07-15, minutes: Minutes, https://goodhuecountymn.gov/files/meetings/2025-07-15_board_of_commissioners_minutes_3715.pdf
+  - Also mentions: conditional use
+  - "The request was to consider a conditional use permit for a 4 megawatt commercial solar farm, located at 4578 County 12 Blvd, Kenyon MN, comprising 35 acres of the 120 acre parcel."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2025-07-15, minutes: July 15, 2025, County Board Meeting Minutes., https://goodhuecountymn.gov/files/agenda_items/july_15_2025_county_board_meeting_minutes_81320.pdf
+  - Also mentions: conditional use
+  - "The request was to consider a conditional use permit for a 4 megawatt commercial solar farm, located at 4578 County 12 Blvd, Kenyon MN, comprising 35 acres of the 120 acre parcel."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2025-07-03, minutes: Minutes, https://goodhuecountymn.gov/files/meetings/2025-07-03_board_of_commissioners_minutes_2750.pdf
+  - Also mentions: conditional use
+  - "The request was to consider a conditional use permit for a 4 megawatt commercial solar farm, located at 4578 County 12 Blvd, Kenyon MN, comprising 35 acres of the 120 acre parcel."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2025-07-03, minutes: July 3, 2025, County Board Meeting Minutes, https://goodhuecountymn.gov/files/agenda_items/july_3_2025_county_board_meeting_minutes_74045.pdf
+  - Also mentions: conditional use
+  - "The request was to consider a conditional use permit for a 4 megawatt commercial solar farm, located at 4578 County 12 Blvd, Kenyon MN, comprising 35 acres of the 120 acre parcel."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2025-01-01, document: Approve the Radiological Emergency Response Plan for 2025., https://goodhuecountymn.gov/files/agenda_items/approve_the_radiological_emergency_response_plan_for_2025_26218.pdf
+  - "City of Red Wing and Goodhue County Radiological Emergency Response Plan for the Prairie Island Nuclear Generating Plant (PINGP), 2025 Verification of Plan Approval/ Notice of Compliance with NUREG-0654/FEMA-REP-1, Rev.2 Date:"
+  - "Each year, the City of Red Wing and Goodhue County Radiological Emergency Response Plan for the Prairie Island Nuclear Generating Plant (PINGP) requires review and approval by the following: a."
+  - "Acopy of the August 25, 2025, letter from FEMA to HSEM indicating no significant changes have been made to Concept of Operations for the emergency response plans and/or procedures for Goodhue County (City of Red Wing) regarding response to nuclear power plant radiological emergencies, furthermore, s"
+  - "Verification of Plan Approval-Page 2 of 121, City of Red Wing and Goodhue County Radiological Emergency Response Plan for the Prairie Island Nuclear Generating Plant (PINGP) 2."
+  - "On August 25, 2025, the City of Red Wing and Goodhue County Radiological Emergency Response Plan for the Prairie Island Nuclear Generating Plant (PINGP) was reviewed and approved by the Federal Emergency Management Agency (FEMA)."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2024-05-07, minutes: Minutes, https://goodhuecountymn.gov/files/meetings/2024-05-07_board_of_commissioners_minutes_765.pdf
+  - Also mentions: eis
+  - "Prairie Island Nuclear Generating Plant Environmental Impact Study Comments."
+  - "The Department of Commerce (DOC) has begun the Environmental Impact Study (EIS) for the additional storage of spent nuclear fuel at the Prairie Island Nuclear Generating Plant (PINGP)."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2024-03-05, minutes: Minutes, https://goodhuecountymn.gov/files/meetings/2024-03-05_board_of_commissioners_minutes_5756.pdf
+  - "Request, submitted by Bullard Garden LLC (Applicant) on behalf of Kevin Ameling (Owner) for a Utility-Scale Photovoltaic Ground 1-Megawatt Solar Energy System occupying approximately 7-acres."
+  - GEM plants in the same county: Cannon Falls energy center
+- Goodhue County (Pine Island), 2024-02-06, minutes: Minutes, https://goodhuecountymn.gov/files/meetings/2024-02-06_board_of_commissioners_minutes_7296.pdf
+  - Also mentions: iup
+  - "The request, submitted by Kevin Ameling (Property Owner) for a Utility-Scale Photovoltaic Ground 1- Megawatt Solar Energy System occupying approximately 7 acres (Jones Garden LLC)."
+  - "The Planning Commission recommended approval. 5 Moved by C/Majerus, seconded by C/Flanders, and carried to approve the Planning Advisory Commission recommendation and adopt the staff report into the record; adopt the findings of fact; accept the application, testimony, exhibits, and other evidence p"
+  - GEM plants in the same county: Cannon Falls energy center
+- City of Hermantown (St. Louis County), 2026-11-16, agenda: City Council Meeting November 16, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6417,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-10-21, agenda: City Council Meeting October 21, 2026 City Council Continued Meeting, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6369,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-10-19, agenda: City Council Meeting October 19, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6365,plainText=false)
+  - Also mentions: development agreement
+  - "Data Center Development Agreement Update Chad Ronchetti, Economic Development Director C."
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-10-19, minutes: City Council Meeting October 19, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6409,plainText=false)
+  - Also mentions: development agreement
+  - "Data Center Development Agreement Update Chad Ronchetti, Economic Development Director C."
+- City of Hermantown (St. Louis County), 2026-10-08, agenda: City Council Meeting October 8, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6349,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-10-05, agenda: City Council Meeting October 5, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6344,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-09-21, agenda: City Council Meeting September 21, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6335,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-09-08, agenda: City Council Meeting September 8, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6320,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-08-20, agenda: City Council Work Session August 20, 2026 City Council Work Session, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6316,plainText=false)
+  - "Proposed Data Center Land Use Application Material 2."
+- City of Hermantown (St. Louis County), 2026-08-20, minutes: City Council Work Session August 20, 2026 City Council Work Session Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6328,plainText=false)
+  - "Proposed Data Center Land Use Application Material:"
+- City of Hermantown (St. Louis County), 2026-08-17, agenda: City Council Meeting August 17, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6313,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-08-03, agenda: City Council Meeting August 3, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5304,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-07-27, agenda: City Council Work Session July 27 City Council Work Session Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5300,plainText=false)
+  - "Data Center Water Overview 3."
+- City of Hermantown (St. Louis County), 2026-07-27, minutes: City Council Work Session July 27 City Council Work Session Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5309,plainText=false)
+  - "Data Center Water Overview:"
+- City of Hermantown (St. Louis County), 2026-07-20, agenda: City Council Meeting July 20, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5297,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-07-06, agenda: City Council Meeting July 6, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4286,plainText=false)
+  - "Motion to close the meeting of the Hermantown City Council pursuant to Minnesota Statutes § Section 13D.05 Subd. 3 (b) per the attorney-client privilege for discussions regarding the lawsuits relative to the proposed data center."
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-06-15, agenda: City Council Meeting June 15, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4279,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-06-01, agenda: City Council Meeting June 1, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4266,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-05-18, agenda: City Council Meeting May 18, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4250,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-04-20, agenda: City Council Meeting April 20, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4214,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-04-06, agenda: City Council Meeting April 6, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4207,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-03-16, agenda: City Council Meeting March 16, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4200,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-03-02, agenda: City Council Meeting March 2, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4187,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-03-02, packet: City Council Meeting March 2, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4188,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Mayor, City Data Center 2/16/2026 [email removed] Council Members' Joe Wicklund, Asst."
+  - "City Data Center 2/13/2026 [email removed] Admin. 2/23/2026 26-10 Molli Reeder, Chad Ronchetti, Econ."
+- City of Hermantown (St. Louis County), 2026-02-17, agenda: City Council Meeting February 17, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2191,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-02-02, agenda: City Council Meeting February 2, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2182,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-01-20, agenda: City Council Meeting January 20, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2166,plainText=false)
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+- City of Hermantown (St. Louis County), 2026-01-20, packet: City Council Meeting January 20, 2026 City Council Agenda, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2167,plainText=false)
+  - Also mentions: rezon
+  - "Speakers who wish to comment at this time or later on agenda items should be signed up prior to the start of the meeting."
+  - "Strom commented on the proposed data center, stating that he believes the project is intended to address inadequate Page 17 of 125 City Council Continuation Meeting January 5, 2026 Page | 2 services and past financial mismanagement by the City."
+  - "Lofald expressed opposition to the proposed data center, stating that residents attempted to obtain information earlier in the process and felt the project was further along than disclosed."
+  - "Donahue commented on the large scale of data centers, citing national examples and their significant power, water, and infrastructure demands."
+  - "Donahue urged the Council to reconsider the rezoning and overall approach to the proposed data center. 8."
+- City of Hermantown (St. Louis County), 2026-01-20, minutes: City Council Meeting January 20, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2172,plainText=false)
+  - Also mentions: auar
+  - "Harmon also asked whether the Fortune 50 company involved with the proposed data center could be identified and requested that this information be made available to the community."
+  - "She stated that while the Council may view the proposed data center as a financial opportunity, she views it as a large corporation taking advantage of the community and feels the project was not presented to residents appropriately."
+  - "Ben Nissen 1015 N 6th Ave E, Duluth, MN – Spoke in opposition to the proposed data center and the current AUAR."
+  - "He identified three areas he believes lack sufficient detail: wastewater treatment, noting concerns about the volume of domestic wastewater and lack of pretreatment for higher salt and mineral content from cooling systems; greenhouse gas emissions calculations, stating they are based on light indust"
+  - "Emma Richtman 5215 Chris Drive – Spoke in opposition to the data center and expressed appreciation for having a platform to voice concerns."
+- City of Hermantown (St. Louis County), 2026-01-05, packet: City Council Meeting January 5, 2026 City Council Agenda Packet, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2155,plainText=false)
+  - Also mentions: auar, certificate of need, rezon
+  - "Data Center Expert & Alissa McClure, City Clerk 12/11/2025 25-753 Drew Janke, MN Power City of Hermantown In the Matter of Application 12/3/2025 for a Certificate of Need for the Iron Range - St."
+  - "Alyssa Burr, No Data Center - Fix 12/11/2025 [email removed] School Zone Lights 12/12/2025 25-758 Heidi Dahlstrom, 702 14th St., City Council Heat Created by Data 12/12/2025 Cloquet Center 12/15/2025 25-759 Kathleen Axtell, 3923 Teal Ln."
+  - "Bates cautioned the Council to proceed carefully with the proposed data center."
+  - "Simmons urged the Council to halt the project, stating that neither the City nor the State has sufficient experience or regulatory framework to oversee hyperscale data centers."
+  - "He asserted that community values oppose locating a data center in this area, criticized the AUAR process, and opposed the use of public funds to defend litigation."
+- City of Hermantown (St. Louis County), 2026-01-05, minutes: City Council Meeting January 5, 2026 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2168,plainText=false)
+  - Also mentions: rezon
+  - "Strom commented on the proposed data center, stating that he believes the project is intended to address inadequate City Council Continuation Meeting January 5, 2026 Page | 2 services and past financial mismanagement by the City."
+  - "Lofald expressed opposition to the proposed data center, stating that residents attempted to obtain information earlier in the process and felt the project was further along than disclosed."
+  - "Donahue commented on the large scale of data centers, citing national examples and their significant power, water, and infrastructure demands."
+  - "Donahue urged the Council to reconsider the rezoning and overall approach to the proposed data center. 8."
+- City of Hermantown (St. Louis County), 2025-12-15, minutes: City Council Meeting December 15, 2025 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2156,plainText=false)
+  - Also mentions: auar, rezon
+  - "Bates cautioned the Council to proceed carefully with the proposed data center."
+  - "Simmons urged the Council to halt the project, stating that neither the City nor the State has sufficient experience or regulatory framework to oversee hyperscale data centers."
+  - "He asserted that community values oppose locating a data center in this area, criticized the AUAR process, and opposed the use of public funds to defend litigation."
+  - "Hafften shared a conversation with a data center manager who expressed concerns about the Hermantown project’s location and impacts on nearby residents."
+  - "Hafften opposed the data center, citing wetlands, land use, and community protection concerns, and requested rezoning reversal."
+- City of Hermantown (St. Louis County), 2025-12-01, minutes: City Council Meeting December 1, 2025 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2149,plainText=false)
+  - Also mentions: rezon
+  - "Donahue stated his opposition to the proposed data center, arguing that the project is incompatible with a residential area and should not have been rezoned."
+  - "Hafften described the rural qualities of her neighborhood that influenced her decision to live there and expressed concern that 2 City Council Continuation Meeting Monday, December 1, 2025 Page | 3 the data center would negatively affect quiet nights and dark skies."
+  - "She stated that she has worked to support local wildlife on her land and believes the data center is incompatible with the area."
+  - "He stated that he has requested public data regarding the data center and emphasized that such information must be released under the Minnesota Government Data Practices Act."
+  - "Donahue stated that although she lives in Midway Township, she is concerned about the negative impacts the data center would have on surrounding communities."
+- City of Hermantown (St. Louis County), 2025-10-20, minutes: City Council Meeting October 20, 2025 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1131,plainText=false)
+  - "Spoke about transparency concerns and the data center project based on comments from the public."
+  - "Questioned long- term impacts, energy use, and exit plan if the data center closes."
+  - "Said site violates siting recommendations for data centers."
+- City of Hermantown (St. Louis County), 2025-10-06, minutes: City Council Meeting October 6, 2025 City Council Minutes, https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=102,plainText=false)
+  - "Expressed support for the project, noting that water and power concerns are being addressed and that data centers represent critical modern infrastructure."
+  - "Spoke in support; said data centers promote jobs, infrastructure, and economic growth."
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2026-05-12, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Physical Development Committee of the Whole minutes 2026-05-12, https://dakota.legistar1.com/dakota/meetings/2026/5/1448_M_Physical_Development_Committee_of_the_Whole_26-05-12_Minutes.pdf
+  - "Fischer also referenced an article addressing questions the County Board had posed during the data center discussion about water quality indicators at the County Board meeting on April 7, 2026. 7."
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2026-04-07, agenda: Dakota County (Farmington, Rosemount, Cannon Falls) Board of Commissioners agenda 2026-04-07, https://dakota.legistar1.com/dakota/meetings/2026/4/1438_A_Board_of_Commissioners_26-04-07_Agenda.pdf
+  - "Physical Development 12.1 Environmental Resources - Discussion On Data Center Development In Dakota County 13."
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2026-04-07, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Board of Commissioners minutes 2026-04-07, https://dakota.legistar1.com/dakota/meetings/2026/4/1438_M_Board_of_Commissioners_26-04-07_Minutes.pdf
+  - "Data Centers Cathy Johnson (Farmington);"
+  - "Data Centers Kathy Pritchard (Rosemount);"
+  - "Data Centers 4."
+  - "Physical Development 12.1 Discussion On Data Center Development In Dakota County Groundwater Protection Supervisor Valerie Neppl and Commercial Assessing Supervisor Tom Nelson briefed this item and responded to questions."
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2026-03-10, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Physical Development Committee of the Whole minutes 2026-03-10, https://dakota.legistar1.com/dakota/meetings/2026/3/1433_M_Physical_Development_Committee_of_the_Whole_26-03-10_Minutes.pdf
+  - "Key topics included climate change, transportation, public engagement, Artificial intelligence’s impact on jobs, autonomous vehicles, and data centers."
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2025-10-21, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Board of Commissioners minutes 2025-10-21, https://dakota.legistar1.com/dakota/meetings/2025/10/1353_M_Board_of_Commissioners_25-10-21_Minutes.pdf
+  - "William Droste WHEREAS, the Inver Hills Community College desires to lease the use of four fibers from Dakota County to connect Inver Hills Community College Data Center to Dakota County Technical College Data Center; and WHEREAS, the County has unused fiber optic cables available to lease as follow"
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2025-06-24, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Board of Commissioners minutes 2025-06-24, https://dakota.legistar1.com/dakota/meetings/2025/6/1345_M_Board_of_Commissioners_25-06-24_Minutes.pdf
+  - "Chair Slavik began the meeting with a moment of silence to remember and honor House Speaker Emerita Melissa Hortman (DFL-Brooklyn Park) and her husband, Mark, who were tragically killed in their home on June 14, 2025."
+  - "Mary Hamann-Roland WHEREAS, the Minnesota Department of Public Safety, Division of Homeland Security and Emergency Management, has awarded the Radiological Emergency Preparedness (REP) Grant for Dakota County; and WHEREAS, the REP Grant will cover costs of personnel, training, and Page 8 of 52 Board"
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2025-03-11, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) Board of Commissioners minutes 2025-03-11, https://dakota.legistar1.com/dakota/meetings/2025/3/1324_M_Board_of_Commissioners_25-03-11_Minutes.pdf
+  - "Not to exceed $141,971 · Microsoft Windows Server Datacenter Licensing provided by SHI International Corp:"
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- Dakota County (Farmington, Rosemount, Cannon Falls), 2025-02-11, minutes: Dakota County (Farmington, Rosemount, Cannon Falls) General Government and Policy Committee of the Whole minutes 2025-02, https://dakota.legistar1.com/dakota/meetings/2025/2/1319_M_General_Government_and_Policy_Committee_of_the_Whole_25-02-11_Minutes.pdf
+  - "Discussion was held regarding the board's position on data center legislation."
+  - "No position was taken on data center legislation."
+  - GEM plants in the same county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station
+- City of Northfield (Rice and Dakota counties), 2026-12-02, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-12-02, https://northfield.legistar1.com/northfield/meetings/2026/12/3219_A_Heritage_Preservation_Commission_26-12-02_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-11-23, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-11-23, https://northfield.legistar1.com/northfield/meetings/2026/11/3218_A_Economic_Development_Authority_26-11-23_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-11-19, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-11-19, https://northfield.legistar1.com/northfield/meetings/2026/11/3217_A_Planning_Commission_26-11-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-11-18, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-11-18, https://northfield.legistar1.com/northfield/meetings/2026/11/3171_A_Environmental_Quality_Commission_26-11-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-11-12, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2026-11-12, https://northfield.legistar1.com/northfield/meetings/2026/11/3152_A_Charter_Commission_26-11-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than three minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two "
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-10-28, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2026-10-28, https://northfield.legistar1.com/northfield/meetings/2026/10/3158_A_Human_Rights_Commission_26-10-28_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-10-26, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-10-26, https://northfield.legistar1.com/northfield/meetings/2026/10/3215_A_Economic_Development_Authority_26-10-26_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-10-21, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-10-21, https://northfield.legistar1.com/northfield/meetings/2026/10/3170_A_Environmental_Quality_Commission_26-10-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-10-21, agenda: City of Northfield (Rice and Dakota counties) Northfield Transportation Advisory Committee agenda 2026-10-21, https://northfield.legistar1.com/northfield/meetings/2026/10/3286_A_Northfield_Transportation_Advisory_Committee_26-10-21_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-10-15, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-10-15, https://northfield.legistar1.com/northfield/meetings/2026/10/3214_A_Planning_Commission_26-10-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-10-15, agenda: City of Northfield (Rice and Dakota counties) Zoning Board of Appeals agenda 2026-10-15, https://northfield.legistar1.com/northfield/meetings/2026/10/3293_A_Zoning_Board_of_Appeals_26-10-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-10-07, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-10-07, https://northfield.legistar1.com/northfield/meetings/2026/10/3213_A_Heritage_Preservation_Commission_26-10-07_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-10-06, minutes: City of Northfield (Rice and Dakota counties) City Council minutes 2026-10-06, https://northfield.legistar1.com/northfield/meetings/2026/10/3135_M_City_Council_26-10-06_Meeting_Minutes.pdf
+  - "Wendy Placko addressed the Council regarding the proposed data center setbacks."
+  - "Alan Anderson addressed the Council regarding the proposed ordinance and data center setbacks."
+  - "Ord. 1098 Second Reading of Ordinance 1098 Approving Text Amendments Related to Use-Specific Standards for Data Processing Facilities in the Land Development Code Community Development Director Scott Wopata introduced the item and outlined the public comment and feedback process for the proposed tex"
+  - "Ethan Struby addressed the Council in opposition to data centers in Northfield."
+  - "Julia Menard addressed the Council on behalf of Northfield Indivisible in opposition to data centers."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-28, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-09-28, https://northfield.legistar1.com/northfield/meetings/2026/9/3212_A_Economic_Development_Authority_26-09-28_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-17, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-09-17, https://northfield.legistar1.com/northfield/meetings/2026/9/3211_A_Planning_Commission_26-09-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-17, minutes: City of Northfield (Rice and Dakota counties) Planning Commission minutes 2026-09-17, https://northfield.legistar1.com/northfield/meetings/2026/9/3211_M_Planning_Commission_26-09-17_Meeting_Minutes.pdf
+  - "(Hwy 3 intersections, Parking updates, Data centers) ADJOURNMENT A motion was made by Commissioner Menard, seconded by Commissioner Schmidt, to adjourn the meeting at 7:51pm."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-16, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-09-16, https://northfield.legistar1.com/northfield/meetings/2026/9/3169_A_Environmental_Quality_Commission_26-09-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-15, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2026-09-15, https://northfield.legistar1.com/northfield/meetings/2026/9/3291_A_City_Council_26-09-15_Meeting_Agenda.pdf
+  - "Attachments: 1 - Presentation Data Center Setbacks 2 - Redline Draft PDF 3 - PC Supplemental Agenda Background Memo No. 1 for August 20, 2026 ADJOURN Note:"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-15, packet: 3 - PC Supplemental Agenda Background Memo No. 1 for August 20, 2026, https://webapi.legistar.com/v1/northfield/Matters/15785/Attachments/38783/File
+  - Agenda item: Discussion of Text Amendments Related to Use-Specific Standards for Data Processing Facilities in the Land Development Code. 26-482
+  - "As many small towns have learned, data centers cause residential electricity bills to skyrocket, damage the water supply, and make life next to them unbearable due to their ugliness and noise."
+  - "Subject No Data Center Comments Your constituents do not want a data center in Northfield."
+  - "A data center is a terrible idea and goes against all Northfield stands for."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-15, packet: 1 - Presentation Data Center Setbacks, https://webapi.legistar.com/v1/northfield/Matters/15785/Attachments/38959/File
+  - Agenda item: Discussion of Text Amendments Related to Use-Specific Standards for Data Processing Facilities in the Land Development Code. 26-482
+  - "Data center concerns more broadly – Q&A to understand concerns from community members 3."
+  - "Options for future action 1) Change the setback 2) Don’t change the setback 3) Review performance standards 4) Prohibit data centers 5) Other or combination (e.g.: 1 and 3) or (2 and 4) What information does council need from staff to make future decision? #1 Change the setback 1) Staff recommend ch"
+  - "This will be a functional prohibition on data centers."
+  - "Any changes to the performance standards would need go through the process of a noticed public hearing at Planning Commission and then review by Council. #4 Prohibit data centers 4) While the performance standards were researched and established as recently as December of 2024, council could direct "
+  - "PC recommended making data centers a prohibited use."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-15, packet: 2 - Redline Draft PDF, https://webapi.legistar.com/v1/northfield/Matters/15785/Attachments/38960/File
+  - Agenda item: Discussion of Text Amendments Related to Use-Specific Standards for Data Processing Facilities in the Land Development Code. 26-482
+  - "(iii) The data processing operation shall ensure the humidity control system is optimized. and the data center is running at the low end of the ASHRAE- recommended guidelines for humidity (5.5°C dew point)."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-15, packet: 3 - PC Supplemental Agenda Background Memo No. 1 for August 20, 2026, https://webapi.legistar.com/v1/northfield/Matters/15785/Attachments/38783/File
+  - Agenda item: Discussion of Text Amendments Related to Use-Specific Standards for Data Processing Facilities in the Land Development Code. 26-482
+  - "As many small towns have learned, data centers cause residential electricity bills to skyrocket, damage the water supply, and make life next to them unbearable due to their ugliness and noise."
+  - "Subject No Data Center Comments Your constituents do not want a data center in Northfield."
+  - "A data center is a terrible idea and goes against all Northfield stands for."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-15, packet: 1 - Presentation Data Center Setbacks, https://webapi.legistar.com/v1/northfield/Matters/15785/Attachments/38959/File
+  - Agenda item: Discussion of Text Amendments Related to Use-Specific Standards for Data Processing Facilities in the Land Development Code. 26-482
+  - "Data center concerns more broadly – Q&A to understand concerns from community members 3."
+  - "Options for future action 1) Change the setback 2) Don’t change the setback 3) Review performance standards 4) Prohibit data centers 5) Other or combination (e.g.: 1 and 3) or (2 and 4) What information does council need from staff to make future decision? #1 Change the setback 1) Staff recommend ch"
+  - "This will be a functional prohibition on data centers."
+  - "Any changes to the performance standards would need go through the process of a noticed public hearing at Planning Commission and then review by Council. #4 Prohibit data centers 4) While the performance standards were researched and established as recently as December of 2024, council could direct "
+  - "PC recommended making data centers a prohibited use."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-15, packet: 2 - Redline Draft PDF, https://webapi.legistar.com/v1/northfield/Matters/15785/Attachments/38960/File
+  - Agenda item: Discussion of Text Amendments Related to Use-Specific Standards for Data Processing Facilities in the Land Development Code. 26-482
+  - "(iii) The data processing operation shall ensure the humidity control system is optimized. and the data center is running at the low end of the ASHRAE- recommended guidelines for humidity (5.5°C dew point)."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-10, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2026-09-10, https://northfield.legistar1.com/northfield/meetings/2026/9/3151_A_Charter_Commission_26-09-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-09, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2026-09-09, https://northfield.legistar1.com/northfield/meetings/2026/9/3235_A_Library_Board_26-09-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-09-02, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-09-02, https://northfield.legistar1.com/northfield/meetings/2026/9/3210_A_Heritage_Preservation_Commission_26-09-02_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-08-26, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2026-08-26, https://northfield.legistar1.com/northfield/meetings/2026/8/3154_A_Human_Rights_Commission_26-08-26_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-08-20, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-08-20, https://northfield.legistar1.com/northfield/meetings/2026/8/3208_A_Planning_Commission_26-08-20_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-08-20, minutes: City of Northfield (Rice and Dakota counties) Planning Commission minutes 2026-08-20, https://northfield.legistar1.com/northfield/meetings/2026/8/3208_M_Planning_Commission_26-08-20_Meeting_Minutes.pdf
+  - "PC Res. 2026-008 Recommendation of Text Amendments Related to Use-Specific Standards for Data Processing Facilities in the Land Development Code A motion was made by Commissioner Nowak that mega data centers be defined by staff and that staff come back to [the Planning Commission] with a resolution "
+  - "Yes: 6- Commissioner Buckheit, Commissioner Nowak, Vice Chair Holleran, Chair Kuhlmann, Commissioner Lauer, and Commissioner Menard A motion was made by Vice Chair Holleran, seconded by Commissioner Buckheit, to request that staff provide [the Planning Commission] an update in two months on possible"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-08-19, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-08-19, https://northfield.legistar1.com/northfield/meetings/2026/8/3168_A_Environmental_Quality_Commission_26-08-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-08-19, minutes: City of Northfield (Rice and Dakota counties) Environmental Quality Commission minutes 2026-08-19, https://northfield.legistar1.com/northfield/meetings/2026/8/3168_M_Environmental_Quality_Commission_26-08-19_Meeting_Minutes.pdf
+  - "Petri also attended the Citizens' Climate Lobby Summer Conference and Lobby Day. - Shmurak reported that the Planning Commission is discussing data center zoning at their meeting on Thursday, August 20, 2026."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-07-27, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-07-27, https://northfield.legistar1.com/northfield/meetings/2026/7/3206_A_Economic_Development_Authority_26-07-27_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-07-16, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-07-16, https://northfield.legistar1.com/northfield/meetings/2026/7/3205_A_Planning_Commission_26-07-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-07-15, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-07-15, https://northfield.legistar1.com/northfield/meetings/2026/7/3167_A_Environmental_Quality_Commission_26-07-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-07-15, agenda: City of Northfield (Rice and Dakota counties) Northfield Transportation Advisory Committee agenda 2026-07-15, https://northfield.legistar1.com/northfield/meetings/2026/7/3285_A_Northfield_Transportation_Advisory_Committee_26-07-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-07-09, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2026-07-09, https://northfield.legistar1.com/northfield/meetings/2026/7/3150_A_Charter_Commission_26-07-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than three minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two "
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-07-08, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2026-07-08, https://northfield.legistar1.com/northfield/meetings/2026/7/3234_A_Library_Board_26-07-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-07-01, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-07-01, https://northfield.legistar1.com/northfield/meetings/2026/7/3203_A_Heritage_Preservation_Commission_26-07-01_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-06-29, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-06-29, https://northfield.legistar1.com/northfield/meetings/2026/6/3201_A_Economic_Development_Authority_26-06-29_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-06-24, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2026-06-24, https://northfield.legistar1.com/northfield/meetings/2026/6/3156_A_Human_Rights_Commission_26-06-24_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-06-18, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-06-18, https://northfield.legistar1.com/northfield/meetings/2026/6/3202_A_Planning_Commission_26-06-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-06-18, agenda: City of Northfield (Rice and Dakota counties) Zoning Board of Appeals agenda 2026-06-18, https://northfield.legistar1.com/northfield/meetings/2026/6/3281_A_Zoning_Board_of_Appeals_26-06-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-06-17, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-06-17, https://northfield.legistar1.com/northfield/meetings/2026/6/3166_A_Environmental_Quality_Commission_26-06-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-06-03, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-06-03, https://northfield.legistar1.com/northfield/meetings/2026/6/3204_A_Heritage_Preservation_Commission_26-06-03_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-05-21, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-05-21, https://northfield.legistar1.com/northfield/meetings/2026/5/3200_A_Planning_Commission_26-05-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-05-20, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-05-20, https://northfield.legistar1.com/northfield/meetings/2026/5/3243_A_Environmental_Quality_Commission_26-05-20_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-05-19, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2026-05-19, https://northfield.legistar1.com/northfield/meetings/2026/5/3122_A_City_Council_26-05-19_Meeting_Agenda.pdf
+  - "Attachments: 1 - Jess Toft 12_12_2025_Redacted 9. 26-262 Consider Approving Application for the MN Department of Commerce Microgrid at Community Lifeline Facilities Grant Program Attachments: 1 - Application_ Submitted 101625 10. 26-263 Consider Approving Application for the Minnesota Pollution Cont"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-05-19, minutes: City of Northfield (Rice and Dakota counties) City Council minutes 2026-05-19, https://northfield.legistar1.com/northfield/meetings/2026/5/3122_M_City_Council_26-05-19_Meeting_Minutes.pdf
+  - "M2026-074 9. 26-262 Consider Approving Application for the MN Department of Commerce Microgrid at Community Lifeline Facilities Grant Program Enactment No:"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-05-19, packet: 1 - Application_ Submitted 101625, https://webapi.legistar.com/v1/northfield/Matters/15546/Attachments/37869/File
+  - Agenda item: Consider Approving Application for the MN Department of Commerce Microgrid at Community Lifeline Facilities Grant Program 26-262
+  - "Microgrids at Community Lifeline Facilities Requested Amount: $78,000.00 Project Summary:"
+  - "Allowable projects for this funding opportunity include microgrid design and planning, installation, modification, or expansion. 4."
+  - "Applicant Response: 3 of 11 The proposed project seeks to design and install a battery bank microgrid at the Northfield Community Resource Center (NCRC)."
+  - "The primary goal of this project is to implement a battery bank microgrid that integrates with the existing 40 kW rooftop solar array, providing backup power during grid outages and protecting the facility from energy disruptions."
+  - "Develop detailed specifications for the battery bank microgrid, including system size, configuration, and controls. 2."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-05-14, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2026-05-14, https://northfield.legistar1.com/northfield/meetings/2026/5/3149_A_Charter_Commission_26-05-14_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-05-13, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2026-05-13, https://northfield.legistar1.com/northfield/meetings/2026/5/3233_A_Library_Board_26-05-13_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-05-06, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-05-06, https://northfield.legistar1.com/northfield/meetings/2026/5/3199_A_Heritage_Preservation_Commission_26-05-06_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-04-27, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-04-27, https://northfield.legistar1.com/northfield/meetings/2026/4/3196_A_Economic_Development_Authority_26-04-27_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-04-23, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-04-23, https://northfield.legistar1.com/northfield/meetings/2026/4/3239_A_Heritage_Preservation_Commission_26-04-23_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-04-22, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2026-04-22, https://northfield.legistar1.com/northfield/meetings/2026/4/3155_A_Human_Rights_Commission_26-04-22_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-04-16, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-04-16, https://northfield.legistar1.com/northfield/meetings/2026/4/3194_A_Planning_Commission_26-04-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-04-15, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-04-15, https://northfield.legistar1.com/northfield/meetings/2026/4/3164_A_Environmental_Quality_Commission_26-04-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-04-15, agenda: City of Northfield (Rice and Dakota counties) Northfield Transportation Advisory Committee agenda 2026-04-15, https://northfield.legistar1.com/northfield/meetings/2026/4/3225_A_Northfield_Transportation_Advisory_Committee_26-04-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-04-01, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-04-01, https://northfield.legistar1.com/northfield/meetings/2026/4/3197_A_Heritage_Preservation_Commission_26-04-01_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-03-23, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-03-23, https://northfield.legistar1.com/northfield/meetings/2026/3/3192_A_Economic_Development_Authority_26-03-23_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-03-19, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-03-19, https://northfield.legistar1.com/northfield/meetings/2026/3/3193_A_Planning_Commission_26-03-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-03-19, minutes: City of Northfield (Rice and Dakota counties) Planning Commission minutes 2026-03-19, https://northfield.legistar1.com/northfield/meetings/2026/3/3193_M_Planning_Commission_26-03-19_Meeting_Minutes.pdf
+  - "A full record of each speaker’s narrative is available in the official meeting recording. 1."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-03-18, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-03-18, https://northfield.legistar1.com/northfield/meetings/2026/3/3163_A_Environmental_Quality_Commission_26-03-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-03-12, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2026-03-12, https://northfield.legistar1.com/northfield/meetings/2026/3/3148_A_Charter_Commission_26-03-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-03-09, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-03-09, https://northfield.legistar1.com/northfield/meetings/2026/3/3230_A_Economic_Development_Authority_26-03-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-03-04, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-03-04, https://northfield.legistar1.com/northfield/meetings/2026/3/3189_A_Heritage_Preservation_Commission_26-03-04_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-02-25, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2026-02-25, https://northfield.legistar1.com/northfield/meetings/2026/2/3153_A_Human_Rights_Commission_26-02-25_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-02-19, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-02-19, https://northfield.legistar1.com/northfield/meetings/2026/2/3187_A_Planning_Commission_26-02-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-02-19, agenda: City of Northfield (Rice and Dakota counties) Zoning Board of Appeals agenda 2026-02-19, https://northfield.legistar1.com/northfield/meetings/2026/2/3229_A_Zoning_Board_of_Appeals_26-02-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-02-18, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-02-18, https://northfield.legistar1.com/northfield/meetings/2026/2/3162_A_Environmental_Quality_Commission_26-02-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-02-04, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-02-04, https://northfield.legistar1.com/northfield/meetings/2026/2/3186_A_Heritage_Preservation_Commission_26-02-04_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-01-26, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2026-01-26, https://northfield.legistar1.com/northfield/meetings/2026/1/3185_A_Economic_Development_Authority_26-01-26_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-01-21, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2026-01-21, https://northfield.legistar1.com/northfield/meetings/2026/1/3161_A_Environmental_Quality_Commission_26-01-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-01-21, agenda: City of Northfield (Rice and Dakota counties) Northfield Transportation Advisory Committee agenda 2026-01-21, https://northfield.legistar1.com/northfield/meetings/2026/1/3222_A_Northfield_Transportation_Advisory_Committee_26-01-21_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-01-15, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2026-01-15, https://northfield.legistar1.com/northfield/meetings/2026/1/3184_A_Planning_Commission_26-01-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-01-08, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2026-01-08, https://northfield.legistar1.com/northfield/meetings/2026/1/3147_A_Charter_Commission_26-01-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2026-01-07, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2026-01-07, https://northfield.legistar1.com/northfield/meetings/2026/1/3183_A_Heritage_Preservation_Commission_26-01-07_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-12-18, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-12-18, https://northfield.legistar1.com/northfield/meetings/2025/12/3068_A_Planning_Commission_25-12-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-12-17, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-12-17, https://northfield.legistar1.com/northfield/meetings/2025/12/3002_A_Environmental_Quality_Commission_25-12-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-12-15, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2025-12-15, https://northfield.legistar1.com/northfield/meetings/2025/12/3009_A_Human_Rights_Commission_25-12-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-11-24, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-11-24, https://northfield.legistar1.com/northfield/meetings/2025/11/3044_A_Economic_Development_Authority_25-11-24_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-11-20, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-11-20, https://northfield.legistar1.com/northfield/meetings/2025/11/3067_A_Planning_Commission_25-11-20_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-11-19, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-11-19, https://northfield.legistar1.com/northfield/meetings/2025/11/3001_A_Environmental_Quality_Commission_25-11-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-11-17, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2025-11-17, https://northfield.legistar1.com/northfield/meetings/2025/11/3077_A_Park___Recreation_Advisory_Board_25-11-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-11-13, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2025-11-13, https://northfield.legistar1.com/northfield/meetings/2025/11/3015_A_Charter_Commission_25-11-13_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-11-12, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2025-11-12, https://northfield.legistar1.com/northfield/meetings/2025/11/2987_A_Library_Board_25-11-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-11-10, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2025-11-10, https://northfield.legistar1.com/northfield/meetings/2025/11/3146_A_Arts___Culture_Commission_25-11-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-10-27, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-10-27, https://northfield.legistar1.com/northfield/meetings/2025/10/3043_A_Economic_Development_Authority_25-10-27_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-10-22, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2025-10-22, https://northfield.legistar1.com/northfield/meetings/2025/10/3008_A_Human_Rights_Commission_25-10-22_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-10-15, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-10-15, https://northfield.legistar1.com/northfield/meetings/2025/10/3000_A_Environmental_Quality_Commission_25-10-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-10-01, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-10-01, https://northfield.legistar1.com/northfield/meetings/2025/10/3052_A_Heritage_Preservation_Commission_25-10-01_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-09-29, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-09-29, https://northfield.legistar1.com/northfield/meetings/2025/9/3042_A_Economic_Development_Authority_25-09-29_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-09-18, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-09-18, https://northfield.legistar1.com/northfield/meetings/2025/9/3064_A_Planning_Commission_25-09-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-09-15, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2025-09-15, https://northfield.legistar1.com/northfield/meetings/2025/9/3076_A_Park___Recreation_Advisory_Board_25-09-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-09-11, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2025-09-11, https://northfield.legistar1.com/northfield/meetings/2025/9/3014_A_Charter_Commission_25-09-11_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-09-10, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2025-09-10, https://northfield.legistar1.com/northfield/meetings/2025/9/2986_A_Library_Board_25-09-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-09-08, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2025-09-08, https://northfield.legistar1.com/northfield/meetings/2025/9/3105_A_Arts___Culture_Commission_25-09-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-09-03, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-09-03, https://northfield.legistar1.com/northfield/meetings/2025/9/3051_A_Heritage_Preservation_Commission_25-09-03_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-08-27, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2025-08-27, https://northfield.legistar1.com/northfield/meetings/2025/8/3007_A_Human_Rights_Commission_25-08-27_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-08-27, minutes: City of Northfield (Rice and Dakota counties) Human Rights Commission minutes 2025-08-27, https://northfield.legistar1.com/northfield/meetings/2025/8/3007_M_Human_Rights_Commission_25-08-27_Meeting_Minutes.pdf
+  - "Chair Schuyler Vogel reported that the speaker and music have been arranged for MLK Celebration."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-08-25, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-08-25, https://northfield.legistar1.com/northfield/meetings/2025/8/3041_A_Economic_Development_Authority_25-08-25_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-08-21, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-08-21, https://northfield.legistar1.com/northfield/meetings/2025/8/3062_A_Planning_Commission_25-08-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-08-20, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-08-20, https://northfield.legistar1.com/northfield/meetings/2025/8/2998_A_Environmental_Quality_Commission_25-08-20_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-08-06, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-08-06, https://northfield.legistar1.com/northfield/meetings/2025/8/3050_A_Heritage_Preservation_Commission_25-08-06_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-28, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-07-28, https://northfield.legistar1.com/northfield/meetings/2025/7/3039_A_Economic_Development_Authority_25-07-28_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-22, minutes: City of Northfield (Rice and Dakota counties) City Council minutes 2025-07-22, https://northfield.legistar1.com/northfield/meetings/2025/7/2957_M_City_Council_25-07-22_Meeting_Minutes.pdf
+  - "Mayor Zweifel - Presentation on Data Center on the City website;"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-21, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2025-07-21, https://northfield.legistar1.com/northfield/meetings/2025/7/3075_A_Park___Recreation_Advisory_Board_25-07-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-17, agenda: City of Northfield (Rice and Dakota counties) Zoning Board of Appeals agenda 2025-07-17, https://northfield.legistar1.com/northfield/meetings/2025/7/3098_A_Zoning_Board_of_Appeals_25-07-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-16, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-07-16, https://northfield.legistar1.com/northfield/meetings/2025/7/2997_A_Environmental_Quality_Commission_25-07-16_Meeting_Agenda.pdf
+  - "City of Northfield City Hall 801 Washington Street Northfield, MN 55057 northfieldmn.gov Meeting Agenda Environmental Quality Commission Wednesday, July 16, 2025 6:00 PM Council Chambers 6:00 PM - REGULAR AGENDA CALL TO ORDER AND ROLL CALL APPROVAL OF AGENDA APPROVAL OF MINUTES 1. 25-373 June 18, 20"
+  - "Attachments: 1 - DatacenterPerformanceStd_EQC_07162025 2 - Northfield Climate Analysis - Clean OPEN PUBLIC COMMENT Persons may take one opportunity to address the Board/Commission for two (2) minutes (not including interpreter’s time) on any topic, even if on the agenda, with the condition that they"
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-16, minutes: City of Northfield (Rice and Dakota counties) Environmental Quality Commission minutes 2025-07-16, https://northfield.legistar1.com/northfield/meetings/2025/7/2997_M_Environmental_Quality_Commission_25-07-16_Meeting_Minutes.pdf
+  - "Yes: 7- Chair Provancha, Commissioner Anderson, Commissioner Jones, Commissioner Petri, Commissioner Kinney, Commissioner Shmurak and Vice Chair Hanson PRESENTATIONS 2. 25-374 Informational presentation on performance standards for data centers in the Land Development Code."
+  - "Community Development Director Jake Reilly delivered an informational presentation on performance standards for data centers in the Land Development Code."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-14, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2025-07-14, https://northfield.legistar1.com/northfield/meetings/2025/7/3096_A_Arts___Culture_Commission_25-07-14_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-10, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2025-07-10, https://northfield.legistar1.com/northfield/meetings/2025/7/3013_A_Charter_Commission_25-07-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-07-09, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2025-07-09, https://northfield.legistar1.com/northfield/meetings/2025/7/2985_A_Library_Board_25-07-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-06-25, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2025-06-25, https://northfield.legistar1.com/northfield/meetings/2025/6/3006_A_Human_Rights_Commission_25-06-25_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-06-23, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-06-23, https://northfield.legistar1.com/northfield/meetings/2025/6/3040_A_Economic_Development_Authority_25-06-23_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-06-18, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-06-18, https://northfield.legistar1.com/northfield/meetings/2025/6/2996_A_Environmental_Quality_Commission_25-06-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-06-17, minutes: City of Northfield (Rice and Dakota counties) City Council minutes 2025-06-17, https://northfield.legistar1.com/northfield/meetings/2025/6/2954_M_City_Council_25-06-17_Meeting_Minutes.pdf
+  - "Council Member Sokup led a moment of silence in remembrance of Minnesota House of Representatives Speaker Emerita Melissa Hortman and her Husband Mark."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-06-16, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-06-16, https://northfield.legistar1.com/northfield/meetings/2025/6/3061_A_Planning_Commission_25-06-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-06-16, minutes: City of Northfield (Rice and Dakota counties) Planning Commission minutes 2025-06-16, https://northfield.legistar1.com/northfield/meetings/2025/6/3061_M_Planning_Commission_25-06-16_Meeting_Minutes.pdf
+  - "Daniel Bergeson - not in favor of having a data center in the NW corner of Northfield."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-06-04, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-06-04, https://northfield.legistar1.com/northfield/meetings/2025/6/3048_A_Heritage_Preservation_Commission_25-06-04_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-06-04, agenda: City of Northfield (Rice and Dakota counties) Council Finance Policy Subcommittee agenda 2025-06-04, https://northfield.legistar1.com/northfield/meetings/2025/6/3094_A_Council_Finance_Policy_Subcommittee_25-06-04_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-05-21, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-05-21, https://northfield.legistar1.com/northfield/meetings/2025/5/2995_A_Environmental_Quality_Commission_25-05-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-05-14, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2025-05-14, https://northfield.legistar1.com/northfield/meetings/2025/5/2984_A_Library_Board_25-05-14_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-05-12, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2025-05-12, https://northfield.legistar1.com/northfield/meetings/2025/5/3081_A_Arts___Culture_Commission_25-05-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-05-08, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2025-05-08, https://northfield.legistar1.com/northfield/meetings/2025/5/3012_A_Charter_Commission_25-05-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-05-07, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-05-07, https://northfield.legistar1.com/northfield/meetings/2025/5/3054_A_Heritage_Preservation_Commission_25-05-07_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-04-28, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-04-28, https://northfield.legistar1.com/northfield/meetings/2025/4/3037_A_Economic_Development_Authority_25-04-28_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-04-23, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2025-04-23, https://northfield.legistar1.com/northfield/meetings/2025/4/3005_A_Human_Rights_Commission_25-04-23_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-04-17, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-04-17, https://northfield.legistar1.com/northfield/meetings/2025/4/3059_A_Planning_Commission_25-04-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-04-16, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-04-16, https://northfield.legistar1.com/northfield/meetings/2025/4/3003_A_Environmental_Quality_Commission_25-04-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-04-02, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-04-02, https://northfield.legistar1.com/northfield/meetings/2025/4/3047_A_Heritage_Preservation_Commission_25-04-02_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-24, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-03-24, https://northfield.legistar1.com/northfield/meetings/2025/3/3036_A_Economic_Development_Authority_25-03-24_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-20, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-03-20, https://northfield.legistar1.com/northfield/meetings/2025/3/3058_A_Planning_Commission_25-03-20_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-19, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-03-19, https://northfield.legistar1.com/northfield/meetings/2025/3/2993_A_Environmental_Quality_Commission_25-03-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-17, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2025-03-17, https://northfield.legistar1.com/northfield/meetings/2025/3/3083_A_Park___Recreation_Advisory_Board_25-03-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-13, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2025-03-13, https://northfield.legistar1.com/northfield/meetings/2025/3/3011_A_Charter_Commission_25-03-13_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-12, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2025-03-12, https://northfield.legistar1.com/northfield/meetings/2025/3/2983_A_Library_Board_25-03-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-10, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2025-03-10, https://northfield.legistar1.com/northfield/meetings/2025/3/3080_A_Arts___Culture_Commission_25-03-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-10, minutes: City of Northfield (Rice and Dakota counties) Arts & Culture Commission minutes 2025-03-10, https://northfield.legistar1.com/northfield/meetings/2025/3/3080_M_Arts___Culture_Commission_25-03-10_Meeting_Minutes.pdf
+  - "Next week the Culture Crew will host their first story hour of spoken word with several speakers including Oliver Casillas at the Armory."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-03-05, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-03-05, https://northfield.legistar1.com/northfield/meetings/2025/3/3046_A_Heritage_Preservation_Commission_25-03-05_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-02-26, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2025-02-26, https://northfield.legistar1.com/northfield/meetings/2025/2/3004_A_Human_Rights_Commission_25-02-26_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-02-24, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-02-24, https://northfield.legistar1.com/northfield/meetings/2025/2/3035_A_Economic_Development_Authority_25-02-24_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-02-20, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-02-20, https://northfield.legistar1.com/northfield/meetings/2025/2/3057_A_Planning_Commission_25-02-20_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-02-19, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-02-19, https://northfield.legistar1.com/northfield/meetings/2025/2/2992_A_Environmental_Quality_Commission_25-02-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-02-05, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-02-05, https://northfield.legistar1.com/northfield/meetings/2025/2/3045_A_Heritage_Preservation_Commission_25-02-05_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-02-04, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2025-02-04, https://northfield.legistar1.com/northfield/meetings/2025/2/2941_A_City_Council_25-02-04_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-27, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2025-01-27, https://northfield.legistar1.com/northfield/meetings/2025/1/3034_A_Economic_Development_Authority_25-01-27_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-22, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2025-01-22, https://northfield.legistar1.com/northfield/meetings/2025/1/3072_A_Park___Recreation_Advisory_Board_25-01-22_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-21, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2025-01-21, https://northfield.legistar1.com/northfield/meetings/2025/1/2940_A_City_Council_25-01-21_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-21, minutes: City of Northfield (Rice and Dakota counties) City Council minutes 2025-01-21, https://northfield.legistar1.com/northfield/meetings/2025/1/2940_M_City_Council_25-01-21_Meeting_Minutes.pdf
+  - "City Administrator Ben Martig discussed the recent MLK event, recognized Lucy Gonzalez Miron for receiving the Human Rights Award, thanked keynote speaker and Minneapolis Council Member Robin Wonsley, and extended his thanks to the Human Rights Commission and City staff who assisted with the organiz"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-16, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2025-01-16, https://northfield.legistar1.com/northfield/meetings/2025/1/3016_A_Planning_Commission_25-01-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-15, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2025-01-15, https://northfield.legistar1.com/northfield/meetings/2025/1/2991_A_Environmental_Quality_Commission_25-01-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-13, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2025-01-13, https://northfield.legistar1.com/northfield/meetings/2025/1/3079_A_Arts___Culture_Commission_25-01-13_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-09, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2025-01-09, https://northfield.legistar1.com/northfield/meetings/2025/1/3010_A_Charter_Commission_25-01-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-08, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2025-01-08, https://northfield.legistar1.com/northfield/meetings/2025/1/2982_A_Library_Board_25-01-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-07, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2025-01-07, https://northfield.legistar1.com/northfield/meetings/2025/1/2938_A_City_Council_25-01-07_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2025-01-06, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2025-01-06, https://northfield.legistar1.com/northfield/meetings/2025/1/3030_A_Heritage_Preservation_Commission_25-01-06_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-12-19, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-12-19, https://northfield.legistar1.com/northfield/meetings/2024/12/2903_A_Planning_Commission_24-12-19_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-12-18, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-12-18, https://northfield.legistar1.com/northfield/meetings/2024/12/2821_A_Environmental_Quality_Commission_24-12-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-12-17, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-12-17, https://northfield.legistar1.com/northfield/meetings/2024/12/3017_A_City_Council_24-12-17_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-12-16, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-12-16, https://northfield.legistar1.com/northfield/meetings/2024/12/2808_A_Human_Rights_Commission_24-12-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-12-09, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-12-09, https://northfield.legistar1.com/northfield/meetings/2024/12/2988_A_Arts___Culture_Commission_24-12-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-12-04, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-12-04, https://northfield.legistar1.com/northfield/meetings/2024/12/2874_A_Heritage_Preservation_Commission_24-12-04_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-12-03, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-12-03, https://northfield.legistar1.com/northfield/meetings/2024/12/2786_A_City_Council_24-12-03_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-12-02, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-12-02, https://northfield.legistar1.com/northfield/meetings/2024/12/2848_A_Park___Recreation_Advisory_Board_24-12-02_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-26, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-11-26, https://northfield.legistar1.com/northfield/meetings/2024/11/2785_A_City_Council_24-11-26_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-25, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-11-25, https://northfield.legistar1.com/northfield/meetings/2024/11/2892_A_Economic_Development_Authority_24-11-25_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-21, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-11-21, https://northfield.legistar1.com/northfield/meetings/2024/11/2902_A_Planning_Commission_24-11-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-21, minutes: City of Northfield (Rice and Dakota counties) Planning Commission minutes 2024-11-21, https://northfield.legistar1.com/northfield/meetings/2024/11/2902_M_Planning_Commission_24-11-21_Meeting_Minutes.pdf
+  - "Data centers do not seem to be in-line with climate goals, concerned about amount of waste data centers generate."
+  - "S. - lives across the street from this area, not in favor of the zoning change, concerned about water and electricity needs, not in favor of a data center."
+  - "S. - not in favor, data centers are not environmentally friendly."
+  - "City of Northfield Page 4 Printed on 12/19/2024 Planning Commission Meeting Minutes - Final November 21, 2024 Not in favor of a data center."
+  - "Yes: 6 - Schroeer, Chair Buckheit, Nowak, Kuhlmann, Menard, and Stager Community Development Director Jake Reilly gave a high level overview of the performance standards associated with data centers in response to the public hearing comments."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-21, agenda: City of Northfield (Rice and Dakota counties) Zoning Board of Appeals agenda 2024-11-21, https://northfield.legistar1.com/northfield/meetings/2024/11/2978_A_Zoning_Board_of_Appeals_24-11-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-18, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-11-18, https://northfield.legistar1.com/northfield/meetings/2024/11/2807_A_Human_Rights_Commission_24-11-18_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-14, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2024-11-14, https://northfield.legistar1.com/northfield/meetings/2024/11/2827_A_Charter_Commission_24-11-14_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-13, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2024-11-13, https://northfield.legistar1.com/northfield/meetings/2024/11/2977_A_Library_Board_24-11-13_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-12, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-11-12, https://northfield.legistar1.com/northfield/meetings/2024/11/2781_A_City_Council_24-11-12_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-12, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-11-12, https://northfield.legistar1.com/northfield/meetings/2024/11/2979_A_City_Council_24-11-12_Meeting_Agenda.pdf
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-06, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-11-06, https://northfield.legistar1.com/northfield/meetings/2024/11/2873_A_Heritage_Preservation_Commission_24-11-06_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-11-04, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-11-04, https://northfield.legistar1.com/northfield/meetings/2024/11/2847_A_Park___Recreation_Advisory_Board_24-11-04_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-30, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-10-30, https://northfield.legistar1.com/northfield/meetings/2024/10/2981_A_Planning_Commission_24-10-30_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-30, minutes: City of Northfield (Rice and Dakota counties) Planning Commission minutes 2024-10-30, https://northfield.legistar1.com/northfield/meetings/2024/10/2981_M_Planning_Commission_24-10-30_Meeting_Minutes.pdf
+  - Also mentions: rezon
+  - "Paige Bowen, 407 Prairie St. - resident and user of Vixen Hollow, wants to keep the Northfield the way it is and not build data centers here, not in favor of the rezone."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-28, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-10-28, https://northfield.legistar1.com/northfield/meetings/2024/10/2891_A_Economic_Development_Authority_24-10-28_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-23, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-10-23, https://northfield.legistar1.com/northfield/meetings/2024/10/2806_A_Human_Rights_Commission_24-10-23_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-16, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-10-16, https://northfield.legistar1.com/northfield/meetings/2024/10/2819_A_Environmental_Quality_Commission_24-10-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-15, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-10-15, https://northfield.legistar1.com/northfield/meetings/2024/10/2971_A_City_Council_24-10-15_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-14, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-10-14, https://northfield.legistar1.com/northfield/meetings/2024/10/2973_A_Arts___Culture_Commission_24-10-14_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-10, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-10-10, https://northfield.legistar1.com/northfield/meetings/2024/10/2901_A_Planning_Commission_24-10-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-10-01, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-10-01, https://northfield.legistar1.com/northfield/meetings/2024/10/2778_A_City_Council_24-10-01_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-30, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-09-30, https://northfield.legistar1.com/northfield/meetings/2024/9/2872_A_Heritage_Preservation_Commission_24-09-30_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-25, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-09-25, https://northfield.legistar1.com/northfield/meetings/2024/9/2805_A_Human_Rights_Commission_24-09-25_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-23, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-09-23, https://northfield.legistar1.com/northfield/meetings/2024/9/2890_A_Economic_Development_Authority_24-09-23_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-18, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-09-18, https://northfield.legistar1.com/northfield/meetings/2024/9/2818_A_Environmental_Quality_Commission_24-09-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-17, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-09-17, https://northfield.legistar1.com/northfield/meetings/2024/9/2777_A_City_Council_24-09-17_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-12, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2024-09-12, https://northfield.legistar1.com/northfield/meetings/2024/9/2826_A_Charter_Commission_24-09-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-11, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2024-09-11, https://northfield.legistar1.com/northfield/meetings/2024/9/2937_A_Library_Board_24-09-11_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-11, minutes: City of Northfield (Rice and Dakota counties) Library Board minutes 2024-09-11, https://northfield.legistar1.com/northfield/meetings/2024/9/2937_M_Library_Board_24-09-11_Meeting_Minutes.pdf
+  - "Business meeting followed by featured speaker Cecilia Cornejo."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-09, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-09-09, https://northfield.legistar1.com/northfield/meetings/2024/9/2974_A_Arts___Culture_Commission_24-09-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-09, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-09-09, https://northfield.legistar1.com/northfield/meetings/2024/9/2928_A_Park___Recreation_Advisory_Board_24-09-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-05, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-09-05, https://northfield.legistar1.com/northfield/meetings/2024/9/2900_A_Planning_Commission_24-09-05_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-09-03, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-09-03, https://northfield.legistar1.com/northfield/meetings/2024/9/2775_A_City_Council_24-09-03_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-28, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-08-28, https://northfield.legistar1.com/northfield/meetings/2024/8/2803_A_Human_Rights_Commission_24-08-28_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-26, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-08-26, https://northfield.legistar1.com/northfield/meetings/2024/8/2889_A_Economic_Development_Authority_24-08-26_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-21, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-08-21, https://northfield.legistar1.com/northfield/meetings/2024/8/2817_A_Environmental_Quality_Commission_24-08-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-20, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-08-20, https://northfield.legistar1.com/northfield/meetings/2024/8/2935_A_City_Council_24-08-20_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-15, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-08-15, https://northfield.legistar1.com/northfield/meetings/2024/8/2931_A_City_Council_24-08-15_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-15, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-08-15, https://northfield.legistar1.com/northfield/meetings/2024/8/2898_A_Planning_Commission_24-08-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-07, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-08-07, https://northfield.legistar1.com/northfield/meetings/2024/8/2870_A_Heritage_Preservation_Commission_24-08-07_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-05, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-08-05, https://northfield.legistar1.com/northfield/meetings/2024/8/2773_A_City_Council_24-08-05_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-05, packet: 3 - CloudHQ to invest over $1 billion in new Chaska data center - Bring Me The News, https://webapi.legistar.com/v1/northfield/Matters/13547/Attachments/31050/File
+  - Agenda item: Consideration of Interim Ordinance No. 1065 Related to Development. Ord. 1065
+  - "3/22/24, 11:16 AM CloudHQ to invest over $1 billion in new Chaska data center - Bring Me The News HOME MN BUSINESS CloudHQ to invest over $1 billion in new Chaska data center CloudHQ is building other data centers in London, Germany, Brazil and elsewhere."
+  - "AUG 25, 2022 An architectural rendering of a Cloud HQ data center proposed for Chaska, Minn."
+  - "A global data center company is moving forward with plans to construct its largest-format complex in the western Twin Cities."
+  - "The new Chaska data center will be CloudHQ's largest, with the company's centers ranging in size from 700,000 to 1.4 million-square-feet. https://bringmethenews.com/minnesota-business/cloudhq-to-invest-over-1-billion-in-new-chaska-data-center 1/2 3/22/24, 11:16 AM CloudHQ to invest over $1 billion i"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-05, packet: 8 - Planning Commission Memo and Resolution Recommending Interim Ordinance &for Moratoruium for Developmetn in AUAR Area, https://webapi.legistar.com/v1/northfield/Matters/13547/Attachments/31053/File
+  - Agenda item: Consideration of Interim Ordinance No. 1065 Related to Development. Ord. 1065
+  - "One of these scenarios will center on a data center program; each of the scenarios will reflect the scale of the Northwest Area and the fact that any development will occur (and shift) over a substantial period of time."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-05, packet: 6 - January 2023 AUAR Background Briefing, https://webapi.legistar.com/v1/northfield/Matters/13547/Attachments/31055/File
+  - Agenda item: Consideration of Interim Ordinance No. 1065 Related to Development. Ord. 1065
+  - "CloudHQ to start constructing $1 billion data center in Chaska next year SUCCESS STORIES Umoja Biopharma Inc. – Louisville, Colorado Umoja Biopharma Inc, a Seattle-based developer of cancer therapies, is setting up a 146,000-square-foot facility in Louisville’s Colorado Technology Center."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-08-05, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-08-05, https://northfield.legistar1.com/northfield/meetings/2024/8/2845_A_Park___Recreation_Advisory_Board_24-08-05_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-24, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-07-24, https://northfield.legistar1.com/northfield/meetings/2024/7/2802_A_Human_Rights_Commission_24-07-24_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-22, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-07-22, https://northfield.legistar1.com/northfield/meetings/2024/7/2887_A_Economic_Development_Authority_24-07-22_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-18, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-07-18, https://northfield.legistar1.com/northfield/meetings/2024/7/2897_A_Planning_Commission_24-07-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-17, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-07-17, https://northfield.legistar1.com/northfield/meetings/2024/7/2815_A_Environmental_Quality_Commission_24-07-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-11, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2024-07-11, https://northfield.legistar1.com/northfield/meetings/2024/7/2825_A_Charter_Commission_24-07-11_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-09, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-07-09, https://northfield.legistar1.com/northfield/meetings/2024/7/2919_A_City_Council_24-07-09_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-08, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-07-08, https://northfield.legistar1.com/northfield/meetings/2024/7/2926_A_Arts___Culture_Commission_24-07-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-08, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-07-08, https://northfield.legistar1.com/northfield/meetings/2024/7/2844_A_Park___Recreation_Advisory_Board_24-07-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-07-03, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-07-03, https://northfield.legistar1.com/northfield/meetings/2024/7/2869_A_Heritage_Preservation_Commission_24-07-03_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-26, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-06-26, https://northfield.legistar1.com/northfield/meetings/2024/6/2801_A_Human_Rights_Commission_24-06-26_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-24, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-06-24, https://northfield.legistar1.com/northfield/meetings/2024/6/2886_A_Economic_Development_Authority_24-06-24_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-24, packet: 6 - January 2023 AUAR Background Briefing, https://webapi.legistar.com/v1/northfield/Matters/13420/Attachments/30552/File
+  - Agenda item: EDA Action Related to Facilitating Orderly Growth and Development for Economic Vitality. EDA Res. 2024-003
+  - "CloudHQ to start constructing $1 billion data center in Chaska next year SUCCESS STORIES Umoja Biopharma Inc. – Louisville, Colorado Umoja Biopharma Inc, a Seattle-based developer of cancer therapies, is setting up a 146,000-square-foot facility in Louisville’s Colorado Technology Center."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-24, packet: 8 - Planning Commission Memo and Resolution Recommending Interim Ordinance &for Moratoruium for Developmetn in AUAR Area, https://webapi.legistar.com/v1/northfield/Matters/13420/Attachments/30554/File
+  - Agenda item: EDA Action Related to Facilitating Orderly Growth and Development for Economic Vitality. EDA Res. 2024-003
+  - "One of these scenarios will center on a data center program; each of the scenarios will reflect the scale of the Northwest Area and the fact that any development will occur (and shift) over a substantial period of time."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-24, packet: 3 - CloudHQ to invest over $1 billion in new Chaska data center - Bring Me The News, https://webapi.legistar.com/v1/northfield/Matters/13420/Attachments/30557/File
+  - Agenda item: EDA Action Related to Facilitating Orderly Growth and Development for Economic Vitality. EDA Res. 2024-003
+  - "3/22/24, 11:16 AM CloudHQ to invest over $1 billion in new Chaska data center - Bring Me The News HOME MN BUSINESS CloudHQ to invest over $1 billion in new Chaska data center CloudHQ is building other data centers in London, Germany, Brazil and elsewhere."
+  - "AUG 25, 2022 An architectural rendering of a Cloud HQ data center proposed for Chaska, Minn."
+  - "A global data center company is moving forward with plans to construct its largest-format complex in the western Twin Cities."
+  - "The new Chaska data center will be CloudHQ's largest, with the company's centers ranging in size from 700,000 to 1.4 million-square-feet. https://bringmethenews.com/minnesota-business/cloudhq-to-invest-over-1-billion-in-new-chaska-data-center 1/2 3/22/24, 11:16 AM CloudHQ to invest over $1 billion i"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-20, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-06-20, https://northfield.legistar1.com/northfield/meetings/2024/6/2896_A_Planning_Commission_24-06-20_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Chair will recognize speaker at podium and conversation will be between the Chair and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-18, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-06-18, https://northfield.legistar1.com/northfield/meetings/2024/6/2770_A_City_Council_24-06-18_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-17, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-06-17, https://northfield.legistar1.com/northfield/meetings/2024/6/2814_A_Environmental_Quality_Commission_24-06-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-12, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2024-06-12, https://northfield.legistar1.com/northfield/meetings/2024/6/2918_A_Library_Board_24-06-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-10, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-06-10, https://northfield.legistar1.com/northfield/meetings/2024/6/2920_A_Arts___Culture_Commission_24-06-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-05, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-06-05, https://northfield.legistar1.com/northfield/meetings/2024/6/2868_A_Heritage_Preservation_Commission_24-06-05_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-04, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-06-04, https://northfield.legistar1.com/northfield/meetings/2024/6/2768_A_City_Council_24-06-04_Meeting_Agenda.pdf
+  - "Speakers are encouraged to sign up to speak by 12:00 noon the day of the meeting on the City's website or through the City Clerk's office."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-06-03, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-06-03, https://northfield.legistar1.com/northfield/meetings/2024/6/2843_A_Park___Recreation_Advisory_Board_24-06-03_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-22, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-05-22, https://northfield.legistar1.com/northfield/meetings/2024/5/2800_A_Human_Rights_Commission_24-05-22_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-21, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-05-21, https://northfield.legistar1.com/northfield/meetings/2024/5/2767_A_City_Council_24-05-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-16, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-05-16, https://northfield.legistar1.com/northfield/meetings/2024/5/2895_A_Planning_Commission_24-05-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-15, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-05-15, https://northfield.legistar1.com/northfield/meetings/2024/5/2813_A_Environmental_Quality_Commission_24-05-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-13, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-05-13, https://northfield.legistar1.com/northfield/meetings/2024/5/2915_A_Arts___Culture_Commission_24-05-13_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-09, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2024-05-09, https://northfield.legistar1.com/northfield/meetings/2024/5/2824_A_Charter_Commission_24-05-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-08, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2024-05-08, https://northfield.legistar1.com/northfield/meetings/2024/5/2914_A_Library_Board_24-05-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-07, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-05-07, https://northfield.legistar1.com/northfield/meetings/2024/5/2765_A_City_Council_24-05-07_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-05-01, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-05-01, https://northfield.legistar1.com/northfield/meetings/2024/5/2867_A_Heritage_Preservation_Commission_24-05-01_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-24, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-04-24, https://northfield.legistar1.com/northfield/meetings/2024/4/2799_A_Human_Rights_Commission_24-04-24_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-23, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-04-23, https://northfield.legistar1.com/northfield/meetings/2024/4/2912_A_City_Council_24-04-23_Meeting_Agenda.pdf
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-22, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-04-22, https://northfield.legistar1.com/northfield/meetings/2024/4/2884_A_Economic_Development_Authority_24-04-22_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-22, packet: 3 - CloudHQ to invest over $1 billion in new Chaska data center - Bring Me The News, https://webapi.legistar.com/v1/northfield/Matters/13183/Attachments/29780/File
+  - Agenda item: Information and Discussion Related to Facilitating Orderly Growth and Development for Economic Vitality. 24-277
+  - "3/22/24, 11:16 AM CloudHQ to invest over $1 billion in new Chaska data center - Bring Me The News HOME MN BUSINESS CloudHQ to invest over $1 billion in new Chaska data center CloudHQ is building other data centers in London, Germany, Brazil and elsewhere."
+  - "AUG 25, 2022 An architectural rendering of a Cloud HQ data center proposed for Chaska, Minn."
+  - "A global data center company is moving forward with plans to construct its largest-format complex in the western Twin Cities."
+  - "The new Chaska data center will be CloudHQ's largest, with the company's centers ranging in size from 700,000 to 1.4 million-square-feet. https://bringmethenews.com/minnesota-business/cloudhq-to-invest-over-1-billion-in-new-chaska-data-center 1/2 3/22/24, 11:16 AM CloudHQ to invest over $1 billion i"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-22, packet: 8 - Planning Commission Memo and Resolution Recommending Interim Ordinance &for Moratoruium for Developmetn in AUAR Area, https://webapi.legistar.com/v1/northfield/Matters/13183/Attachments/30083/File
+  - Agenda item: Information and Discussion Related to Facilitating Orderly Growth and Development for Economic Vitality. 24-277
+  - "One of these scenarios will center on a data center program; each of the scenarios will reflect the scale of the Northwest Area and the fact that any development will occur (and shift) over a substantial period of time."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-22, packet: 6 - January 2023 AUAR Background Briefing, https://webapi.legistar.com/v1/northfield/Matters/13183/Attachments/30085/File
+  - Agenda item: Information and Discussion Related to Facilitating Orderly Growth and Development for Economic Vitality. 24-277
+  - "CloudHQ to start constructing $1 billion data center in Chaska next year SUCCESS STORIES Umoja Biopharma Inc. – Louisville, Colorado Umoja Biopharma Inc, a Seattle-based developer of cancer therapies, is setting up a 146,000-square-foot facility in Louisville’s Colorado Technology Center."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-18, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-04-18, https://northfield.legistar1.com/northfield/meetings/2024/4/2894_A_Planning_Commission_24-04-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-17, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-04-17, https://northfield.legistar1.com/northfield/meetings/2024/4/2812_A_Environmental_Quality_Commission_24-04-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-16, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-04-16, https://northfield.legistar1.com/northfield/meetings/2024/4/2764_A_City_Council_24-04-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-10, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2024-04-10, https://northfield.legistar1.com/northfield/meetings/2024/4/2908_A_Library_Board_24-04-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-08, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-04-08, https://northfield.legistar1.com/northfield/meetings/2024/4/2909_A_Arts___Culture_Commission_24-04-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-03, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-04-03, https://northfield.legistar1.com/northfield/meetings/2024/4/2866_A_Heritage_Preservation_Commission_24-04-03_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-02, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-04-02, https://northfield.legistar1.com/northfield/meetings/2024/4/2762_A_City_Council_24-04-02_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-04-01, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-04-01, https://northfield.legistar1.com/northfield/meetings/2024/4/2841_A_Park___Recreation_Advisory_Board_24-04-01_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-03-27, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-03-27, https://northfield.legistar1.com/northfield/meetings/2024/3/2798_A_Human_Rights_Commission_24-03-27_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-03-21, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-03-21, https://northfield.legistar1.com/northfield/meetings/2024/3/2893_A_Planning_Commission_24-03-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-03-14, agenda: City of Northfield (Rice and Dakota counties) Charter Commission agenda 2024-03-14, https://northfield.legistar1.com/northfield/meetings/2024/3/2823_A_Charter_Commission_24-03-14_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-03-13, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2024-03-13, https://northfield.legistar1.com/northfield/meetings/2024/3/2905_A_Library_Board_24-03-13_Meeting_Agenda.pdf
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-03-12, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-03-12, https://northfield.legistar1.com/northfield/meetings/2024/3/2760_A_City_Council_24-03-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-03-11, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-03-11, https://northfield.legistar1.com/northfield/meetings/2024/3/2906_A_Arts___Culture_Commission_24-03-11_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-03-04, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-03-04, https://northfield.legistar1.com/northfield/meetings/2024/3/2840_A_Park___Recreation_Advisory_Board_24-03-04_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-28, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-02-28, https://northfield.legistar1.com/northfield/meetings/2024/2/2797_A_Human_Rights_Commission_24-02-28_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-26, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-02-26, https://northfield.legistar1.com/northfield/meetings/2024/2/2882_A_Economic_Development_Authority_24-02-26_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-21, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-02-21, https://northfield.legistar1.com/northfield/meetings/2024/2/2810_A_Environmental_Quality_Commission_24-02-21_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-20, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-02-20, https://northfield.legistar1.com/northfield/meetings/2024/2/2761_A_City_Council_24-02-20_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-15, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-02-15, https://northfield.legistar1.com/northfield/meetings/2024/2/2880_A_Planning_Commission_24-02-15_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-14, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2024-02-14, https://northfield.legistar1.com/northfield/meetings/2024/2/2877_A_Library_Board_24-02-14_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-12, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-02-12, https://northfield.legistar1.com/northfield/meetings/2024/2/2878_A_Arts___Culture_Commission_24-02-12_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-07, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-02-07, https://northfield.legistar1.com/northfield/meetings/2024/2/2864_A_Heritage_Preservation_Commission_24-02-07_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-06, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-02-06, https://northfield.legistar1.com/northfield/meetings/2024/2/2755_A_City_Council_24-02-06_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "The Mayor will recognize speaker at podium and conversation will be between the Mayor and speaker."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-02-05, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-02-05, https://northfield.legistar1.com/northfield/meetings/2024/2/2839_A_Park___Recreation_Advisory_Board_24-02-05_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-24, agenda: City of Northfield (Rice and Dakota counties) Human Rights Commission agenda 2024-01-24, https://northfield.legistar1.com/northfield/meetings/2024/1/2796_A_Human_Rights_Commission_24-01-24_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-24, minutes: City of Northfield (Rice and Dakota counties) Human Rights Commission minutes 2024-01-24, https://northfield.legistar1.com/northfield/meetings/2024/1/2796_M_Human_Rights_Commission_24-01-24_Meeting_Minutes.pdf
+  - "In addition, the HRC can request speakers from the MNDHR for events."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-22, agenda: City of Northfield (Rice and Dakota counties) Economic Development Authority agenda 2024-01-22, https://northfield.legistar1.com/northfield/meetings/2024/1/2833_A_Economic_Development_Authority_24-01-22_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-18, agenda: City of Northfield (Rice and Dakota counties) Planning Commission agenda 2024-01-18, https://northfield.legistar1.com/northfield/meetings/2024/1/2832_A_Planning_Commission_24-01-18_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-17, agenda: City of Northfield (Rice and Dakota counties) Environmental Quality Commission agenda 2024-01-17, https://northfield.legistar1.com/northfield/meetings/2024/1/2809_A_Environmental_Quality_Commission_24-01-17_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-16, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-01-16, https://northfield.legistar1.com/northfield/meetings/2024/1/2756_A_City_Council_24-01-16_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-10, agenda: City of Northfield (Rice and Dakota counties) Library Board agenda 2024-01-10, https://northfield.legistar1.com/northfield/meetings/2024/1/2850_A_Library_Board_24-01-10_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-09, agenda: City of Northfield (Rice and Dakota counties) City Council agenda 2024-01-09, https://northfield.legistar1.com/northfield/meetings/2024/1/2754_A_City_Council_24-01-09_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Council; • Identify your relationship to the topic; • Have a spokesperson or two for y"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-08, agenda: City of Northfield (Rice and Dakota counties) Arts & Culture Commission agenda 2024-01-08, https://northfield.legistar1.com/northfield/meetings/2024/1/2849_A_Arts___Culture_Commission_24-01-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-08, agenda: City of Northfield (Rice and Dakota counties) Park & Recreation Advisory Board agenda 2024-01-08, https://northfield.legistar1.com/northfield/meetings/2024/1/2838_A_Park___Recreation_Advisory_Board_24-01-08_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - "Members of the public wishing to speak must adhere to the following guidelines: • Speak only once for no more than two minutes (not including interpreter’s time) on the topic unless the speaker is addressed by the Commission; • Identify your relationship to the topic; • Have a spokesperson or two fo"
+  - GEM plants in the same county: Faribault energy park
+- City of Northfield (Rice and Dakota counties), 2024-01-03, agenda: City of Northfield (Rice and Dakota counties) Heritage Preservation Commission agenda 2024-01-03, https://northfield.legistar1.com/northfield/meetings/2024/1/2830_A_Heritage_Preservation_Commission_24-01-03_Meeting_Agenda.pdf
+  - "However, speakers are asked to complete a sign up card."
+  - GEM plants in the same county: Faribault energy park
+
+## Bodies whose records are not posted or sit behind a portal a person opens
+
+- City of Rosemount Council and Planning Commission (Meta data center) (Dakota): the Agendas and Minutes page (rosemountmn.gov/106) loads with no file links and the AgendaCenter address answers 404 on 2026-12-09; the Meta project is read through the Environmental Quality Board database and the Dakota County Legistar instead. Who to ask: Rosemount City Clerk, www.rosemountmn.gov. GEM plants in the county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station.
+- Olmsted County Board after March 2026 (PrimeGov) (Olmsted): the county's Legistar holds meetings only to March 2026 and the newer ones are on olmstedcounty.primegov.com, a portal this run did not script. Who to ask: Olmsted County Administrator, www.olmstedcounty.gov. GEM plants in the county: Cascade Creek power station, Westside Energy Station.
+- City of Faribault Council and Planning Commission (Archer Datacenters Faribault Campus) (Rice): the AgendaCenter page loads but lists no files for any date range on 2026-12-09 and the city's meeting materials page has no archive a script could list; the Archer Datacenters project is read through the Environmental Quality Board database instead. Who to ask: Faribault City Clerk, www.ci.faribault.mn.us. GEM plants in the county: Faribault energy park.
+- City of Rochester Council and Planning Commission (Municode and the city meetings page) (Olmsted): the meetings page links a Municode code of ordinances and no agenda archive a script could list; Olmsted County's own Legistar is read, so only city council items about Rochester Public Utilities' Cascade Creek, Westside and the planned 50 MW unit are left for a name search by hand. Who to ask: Rochester City Clerk, www.rochestermn.gov, listed on the city's contact page. GEM plants in the county: Cascade Creek power station, Westside Energy Station.
+- City of North Mankato Council and Planning Commission (Nicollet): agendas and minutes are static pages at northmankato.com/government/agendas___minutes with no date index; the Oppidan data center backup power records need a name search by hand. Who to ask: North Mankato City Clerk, northmankato.com.
+- City of Cannon Falls Council and Planning Commission (Goodhue): cannonfalls.org loads but has no agenda archive link on its home page and no AgendaCenter; the Tract data center and Cannon Falls energy center records need a name search by hand. Who to ask: Cannon Falls City Clerk, www.cannonfalls.org. GEM plants in the county: Cannon Falls energy center.
+- City of Pine Island Council and Planning Commission (Goodhue): cityofpineisland.com did not connect on 2026-12-09; Goodhue County's AgendaCenter is read, but the city's own council items about the Google data center need the clerk. Who to ask: Pine Island City Clerk, listed in the Minnesota League of Cities directory. GEM plants in the county: Cannon Falls energy center.
+- City of Hampton (Oppidan data center) (Dakota): www.ci.hampton.mn.us and www.hamptonmn.gov did not connect on 2026-12-09; Dakota County's Legistar is read but holds only county items. Who to ask: Hampton City Clerk, listed in the Minnesota League of Cities directory. GEM plants in the county: Black Dog Generating Station, Flint Hills Pine Bend power station, Inver Hills power station.
+- City of Elk River and Sherburne County utility records (Elk River power station) (Sherburne): the city site did not connect on 2026-12-09; Sherburne County's AgendaCenter is read, but city council items about the Great River Energy peaking plant need the clerk. Who to ask: Elk River City Clerk, listed in the Minnesota League of Cities directory. GEM plants in the county: Elk River power station.
+- Lyon County Board and the City of Marshall (Lyon County Generating Station, Xcel) (Lyon): co.lyon.mn.us did not connect on 2026-12-09 and Marshall posts agendas on a Municode portal with no date index; the Public Utilities Commission docket for the Lyon plant is read instead, and the county's conditional use permit needs the county clerk. Who to ask: Lyon County Auditor, listed on the Minnesota Association of Counties directory. GEM plants in the county: Lyon power station, Xcel IRP power station.
+- Steele County Board and City of Owatonna Public Utilities (Steele Energy Station) (Steele): co.steele.mn.us did not connect on 2026-12-09; the City of Owatonna's AgendaCenter is read, but county board items need the county. Who to ask: Steele County Administrator, listed on the Minnesota Association of Counties directory. GEM plants in the county: Steele Energy Station.
+- St. Louis County Board, City of Hibbing, City of Duluth and Itasca County (Boswell, Syl Laskin, Hibbing Public Utilities) (St. Louis): stlouiscountymn.gov and cityofduluth.com load but publish agendas through portals that gave no list on 2026-12-09, and ci.hibbing.mn.us did not connect; Hermantown's CivicClerk is read. Who to ask: St. Louis County Auditor, www.stlouiscountymn.gov.
+- Nobles County Board (Geronimo Power data center) (Nobles): co.nobles.mn.us loads with no agenda archive link a script could list; the Nobles County Data Center AUAR in the Environmental Quality Board database is read instead. Who to ask: Nobles County Auditor, www.co.nobles.mn.us.

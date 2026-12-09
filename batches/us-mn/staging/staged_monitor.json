@@ -1,0 +1,463 @@
+{
+  "meta": {
+    "lane": "monitor",
+    "scope": {
+      "country": "United States",
+      "state": "Minnesota",
+      "postal": "mn",
+      "kind": "state",
+      "slug": "minnesota",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T18:14:15-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 15
+    }
+  },
+  "records": [
+    {
+      "gem_plant_id": "L100000402137",
+      "monitor_kind": "existing_plant",
+      "monitor_reason": "Three new gas engines at Blue Lake total about 29 MW, under the 50 MW bar.",
+      "recheck_by": "2027-06",
+      "watch_case": "under_threshold",
+      "capacity_mw": 29.4,
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "plant_name": "Blue Lake power station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 8027, lists generators BLL09, BLL10 and BLL11 as natural gas internal combustion engines of 9.8 MW each, operating since December 2025. The air permit index says three dual-fuel engine generators rated 9.37 MW each. Together they are under 50 MW, so they are not added.",
+      "record_id": "L100000402137:plant:monitor-1"
+    },
+    {
+      "gem_unit_id": "G100000401634",
+      "monitor_kind": "existing_plant",
+      "monitor_reason": "A 55 MW gas queue entry at the Riverside substation may be an addition or battery hybrid and no document names the equipment.",
+      "recheck_by": "2027-06",
+      "watch_case": "no_generation",
+      "capacity_mw": 55,
+      "refs": {},
+      "gem_plant_id": "L100000104694",
+      "plant_name": "Riverside (MN) power station",
+      "country": "United States",
+      "unit_name": "RIV0",
+      "fields": {},
+      "researcher_notes": "MISO queue entry J3213, gas, 55.0 MW, active, in service 2026-12-31, at https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/. No permit or filing was found that names a unit. It may be a duplicate of existing equipment.",
+      "record_id": "L100000104694:G100000401634:monitor-1"
+    },
+    {
+      "plant_name": "Google Hermantown Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Google",
+      "capacity_mw": "45.5",
+      "refs": {
+        "links": [
+          "https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6345,plainText=false)"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://hermantownmn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6345,plainText=false)",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Packet of the Hermantown City Council meeting of October 5, 2026, which holds the Updated Hermantown Industrial AUAR. In the air emissions item the review evaluates a maximum case of 16 x 2.75 MW diesel emergency generators, plus two 0.56 MW site entrance generators and two 0.186 MW fire pump engines. The same item says the proposer has not yet decided whether diesel backup generation will be needed."
+        }
+      ],
+      "researcher_notes": "The Updated Hermantown Industrial AUAR in the Hermantown City Council packet of October 5, 2026 models at most 16 diesel generators of 2.75 MW each, 44 MW. Two site entrance generators of 0.56 MW and two fire pump engines of 0.186 MW add about 1.5 MW. The sum is about 45.5 MW, under the 50 MW threshold. An earlier city planning presentation of August 18, 2026 showed a second scenario of up to 20 generators, which would be about 55 MW; the October 2026 council packet and the final review settle on 16. The review says the proposer has not decided whether diesel backup will be used, and that more than 50 MW would need a certificate of need from the Public Utilities Commission. The council approved the project on October 30, 2026. Google's 700 MW agreement with Minnesota Power is grid supply, not on-site generation. No air permit for the site is in the Pollution Control Agency record. Check again when an air permit or a larger generator count appears.",
+      "record_id": "us-mn:plant:monitor-1",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The Updated Hermantown Industrial AUAR in the Hermantown City Council packet of October 5, 2026 models at most 16 diesel generators of 2.75 MW each, 44 MW."
+    },
+    {
+      "plant_name": "Monticello Tech Edmonson Business Center Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Monticello Tech, LLC",
+      "capacity_mw": "25",
+      "refs": {
+        "links": [
+          "https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11302026-1405?packet=true"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.monticellomn.gov/AgendaCenter/ViewFile/Agenda/_11302026-1405?packet=true",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Packet of the Monticello City Council special meeting of November 30, 2026. The staff report and the draft ordinance for the Edmonson Business Center data center zoning district limit backup power generation to less than 25 megawatts for the whole district. The applicant is Monticello Tech, LLC and AS Monticello LLC. The campus demand is planned at more than 500 MW."
+        }
+      ],
+      "researcher_notes": "The applicant is Monticello Tech, LLC. The city draft ordinance caps backup generation at less than 25 MW for the whole 547 acre district, and the application says the same. A staff note in the packet says 25 to 50 MW would need an environmental assessment worksheet and more than 50 MW would need a certificate of need. The city has not been given a generator count, fuel or size. Check again after the council vote and the first air permit filing.",
+      "record_id": "us-mn:plant:monitor-2",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The applicant is Monticello Tech, LLC."
+    },
+    {
+      "plant_name": "Archer Faribault Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-04",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Archer Datacenters",
+      "capacity_mw": "200",
+      "refs": {
+        "links": [
+          "https://images.loopnet.ca/d2/4Ca4DO8F0H0SOserBMnB6-eeYHQu9WlzsD4bbTE-6ic/JLL%20Offering%20Memorandum.pdf",
+          "https://blandinonbroadband.org/2026/07/19/faribault-city-still-has-questions-about-environmental-impact-of-proposed-and-delayed-data-center-rice-county/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://images.loopnet.ca/d2/4Ca4DO8F0H0SOserBMnB6-eeYHQu9WlzsD4bbTE-6ic/JLL%20Offering%20Memorandum.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A broker offering memorandum from Archer Datacenters for 15339 Acorn Trail, Faribault. Under the natural gas heading it says 'Onsite Generation Optional' and 'Evaluated solutions include up to 200MW via Enchanted Rock generators and/or simple cycle turbines'."
+        },
+        {
+          "url": "https://datacenterdynamics.com/en/news/archer-acquires-land-in-faribault-minnesota-for-120mw-data-center-campus",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Data Center Dynamics report on the 2024 land purchase. It says the 87.6 acre site has up to 120MW available through an on-site substation and 'natural gas availability for a potential microgrid'."
+        },
+        {
+          "url": "https://blandinonbroadband.org/2026/07/19/faribault-city-still-has-questions-about-environmental-impact-of-proposed-and-delayed-data-center-rice-county/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Blandin on Broadband report of July 19, 2026. It says the Faribault City Council voted to let Archer submit a revised environmental assessment worksheet by March 2027 and that Archer failed to give detail on generator usage."
+        }
+      ],
+      "researcher_notes": "Archer's own sales memorandum for 15339 Acorn Trail in Faribault, prepared by JLL, says on-site natural gas generation is optional and that evaluated solutions are up to 200 MW from Enchanted Rock generators or simple cycle turbines. It is an option studied, not a project, so it is a plan option watch item. The site has up to 120 MW of grid power through an on-site substation. The Faribault city agenda page was opened and lists no files. News of July 2026 says the city council gave Archer until March 2027 to submit a revised environmental assessment worksheet. The state environmental review database page for that worksheet has no attached files. The Pollution Control Agency permit record has no site for Archer in Faribault, and the Public Utilities Commission has no docket. Check the revised worksheet and any air permit when they are posted.",
+      "record_id": "us-mn:plant:monitor-3",
+      "merged_from": [
+        "mn-records Archer Datacenters Faribault Campus power station"
+      ],
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Archer's own sales memorandum for 15339 Acorn Trail in Faribault, prepared by JLL, says on-site natural gas generation is optional and that evaluated solutions are up to 200 MW from Enchanted Rock gen"
+    },
+    {
+      "plant_name": "Southern Minnesota Municipal Power Agency Austin Energy Station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Southern Minnesota Municipal Power Agency",
+      "capacity_mw": "49",
+      "refs": {
+        "links": [
+          "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+          "https://www.lrl.mn.gov/archive/minutes/house/Lnw9_SXvn0egkDabxBDW7g.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A two page flyer and a House committee memo of April 6, 2026 from the Southern Minnesota Municipal Power Agency on bill HF4709. The flyer says the agency is exploring the possible construction of a new 49 MW natural gas combustion turbine power plant in Austin, to be known as the Austin Energy Station, and that both stations are in the early design stage."
+        },
+        {
+          "url": "https://www.lrl.mn.gov/archive/minutes/house/Lnw9_SXvn0egkDabxBDW7g.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Agency fact sheet, page 1: 'exploring the possible construction of a new 49 MW natural gas combustion turbine power plant in Austin'."
+        }
+      ],
+      "researcher_notes": "A Southern Minnesota Municipal Power Agency flyer and House committee memo of April 6, 2026 on bill HF4709 says the agency is exploring a new 49 MW natural gas combustion turbine plant in Austin, to be known as the Austin Energy Station, on the site of the former Northeast Power Plant, and that it is in early design. The agency describes it as a plant separate from the Steele Energy Station in Owatonna, which GEM already holds at 49 MW. At 49 MW it is under the 50 MW threshold. The agency's 2025-2039 resource plan names no site and adds about 55 MW of dual fuel generation in all, which fits Steele alone. Austin is a municipal utility project, so its local record is the Austin Utilities board. The board page on the utility website, opened on December 9, 2026, posts no agenda files, and the Pollution Control Agency record holds the old Austin Utilities Northeast Power Station site, site 437, with no new permit. The Public Utilities Commission has no docket for it. The MISO queue has no request for it. Check again when the agency files its next plan, due December 2027, or applies for a permit.",
+      "record_id": "us-mn:plant:monitor-4",
+      "merged_from": [
+        "mn-plans Southern Minnesota Municipal Power Agency Austin Energy Station",
+        "mn-queues-federal note on Austin",
+        "Steele Energy Station duplicate question"
+      ],
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "A Southern Minnesota Municipal Power Agency flyer and House committee memo of April 6, 2026 on bill HF4709 says the agency is exploring a new 49 MW natural gas combustion turbine plant in Austin, to b"
+    },
+    {
+      "plant_name": "Oppidan Hampton Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Oppidan",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Star Tribune article, Oppidan halts data centers in Minnesota for backup generator permit timelines. It says Oppidan has paused work on data centers in North Mankato and in Hampton in Dakota County because the state would take too long to permit backup generators."
+        }
+      ],
+      "researcher_notes": "Oppidan paused the Hampton data center in November 2025 because the state would take 12 to 18 months to permit its backup generators, per the Star Tribune. The article gives no generator count or size. The Hampton city council and planning records are not posted online. The Dakota County board presentation of April 7, 2026 lists a Hampton Industrial AUAR and no generator count. No air permit for the site is in the Pollution Control Agency record and the Public Utilities Commission has no docket. Check with the Hampton city clerk and the agency record when work restarts.",
+      "record_id": "us-mn:plant:monitor-5",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Oppidan paused the Hampton data center in November 2025 because the state would take 12 to 18 months to permit its backup generators, per the Star Tribune."
+    },
+    {
+      "plant_name": "Oppidan North Mankato Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Oppidan",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Star Tribune article, Oppidan halts data centers in Minnesota for backup generator permit timelines. It says Oppidan has paused work on data centers in North Mankato and in Hampton because the state would take too long to permit backup generators."
+        }
+      ],
+      "researcher_notes": "Oppidan paused the North Mankato data center in November 2025 because the state would take 12 to 18 months to permit its backup generators, per the Star Tribune. The article gives no generator count or size. The North Mankato city council agenda pages were opened; they are static pages with no date index and no generator item was found. The state environmental review database lists a North Mankato Industrial AUAR with Project Deacon, LLC as proposer. No air permit for the site is in the Pollution Control Agency record and the Public Utilities Commission has no docket. Check again when work restarts.",
+      "record_id": "us-mn:plant:monitor-6",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Oppidan paused the North Mankato data center in November 2025 because the state would take 12 to 18 months to permit its backup generators, per the Star Tribune."
+    },
+    {
+      "plant_name": "Geronimo Power Nobles County Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Geronimo Power",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://constructionreviewonline.com/inside-the-4b-data-center-plan-in-rural-southwestern-minnesota/2/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://constructionreviewonline.com/inside-the-4b-data-center-plan-in-rural-southwestern-minnesota/2/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Construction Review Online factsheet, Proposed $4B Data Center Campus in Rural Southwestern Minnesota, page 2. The Backup Power row says Diesel generators on-site."
+        }
+      ],
+      "researcher_notes": "A trade site factsheet says the campus would have diesel generators on site. It gives no count or size. The Nobles County board voted against a zoning change that would let data centers go in farmland areas in April 2026, according to news reports found in a search. The agency database lists a Nobles County Data Center AUAR with 959 acres. Check the AUAR text and any air permit when the project moves.",
+      "record_id": "us-mn:plant:monitor-7",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "A trade site factsheet says the campus would have diesel generators on site."
+    },
+    {
+      "plant_name": "Google Pine Island Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Google",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://www.kttc.com/2026/09/30/developers-host-informational-session-state-permits-loom-over-pine-island-data-center/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.kttc.com/2026/09/30/developers-host-informational-session-state-permits-loom-over-pine-island-data-center/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "KTTC report of September 30, 2026 on the Pine Island data center. It says the project still needs state reviews, including air quality from the Minnesota Pollution Control Agency."
+        }
+      ],
+      "researcher_notes": "The KTTC report says air permits from the state pollution agency are still ahead. No generator count or size is stated. The Goodhue County board records read for this run mention no generators for the project. The city of Pine Island does not post its records online. Check again when an air permit application appears.",
+      "record_id": "us-mn:plant:monitor-8",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The KTTC report says air permits from the state pollution agency are still ahead."
+    },
+    {
+      "plant_name": "Tract Cannon Falls Technology Park Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Tract",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://legalectric.org/f/2025/06/Overland-AUAR-Comment.-and-Attachmentsdocx.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://legalectric.org/f/2025/06/Overland-AUAR-Comment.-and-Attachmentsdocx.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A June 2025 public comment letter on the draft Cannon Falls Industrial AUAR. It says the number and output of diesel generators for testing and outages were not disclosed in the review."
+        }
+      ],
+      "researcher_notes": "An opponent comment letter says the AUAR does not give the number or output of diesel generators. The Dakota County presentation of April 2026 lists the Cannon Falls Industrial AUAR with a development contract. The proposer is MNLCO Dakota County Two and Three, LLC. The Farmington AUAR for the same developer says several hundred generators, so a similar fleet is likely, but no Cannon Falls document says so. The city of Cannon Falls records are not posted online. Check the city clerk and the air permit record.",
+      "record_id": "us-mn:plant:monitor-9",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "An opponent comment letter says the AUAR does not give the number or output of diesel generators."
+    },
+    {
+      "plant_name": "Meta Rosemount Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Meta Platforms",
+      "capacity_mw": "5.5",
+      "refs": {
+        "links": [
+          "https://www.startribune.com/700m-meta-data-center-in-rosemount-can-move-ahead-after-key-approval/600311735"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.startribune.com/700m-meta-data-center-in-rosemount-can-move-ahead-after-key-approval/600311735",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Star Tribune article on the Meta data center in Rosemount. It says the initial data center would draw at least 10 megawatts, rising to at least 75 megawatts by the end of an initial 10 year contract, according to a commission filing."
+        }
+      ],
+      "researcher_notes": "The Meta data center in Rosemount holds an Option D registration air permit of May 2, 2024 under the name Jimnist LLC, Pollution Control Agency site 258472. The permit application of February 2024 lists three diesel emergency generators and one diesel fire pump: Cummins engines of 4,286, 2,922 and 732 horsepower and a 121 horsepower pump engine, on page 29 of the PDF. That is about 3 MW, 2 MW and 0.5 MW, about 5.5 MW in all, far under the 50 MW threshold. A Star Tribune article gives the grid load as 10 MW rising to at least 75 MW. The Rosemount city meeting page loads without file links, so the city packets could not be read; the Dakota County board presentation of April 7, 2026 on data centers names no larger generator fleet. The July 2026 report of a Meta minor source permit is about Meta's Louisiana site, not Rosemount. Check the agency record again for a permit amendment.",
+      "record_id": "us-mn:plant:monitor-10",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The Meta data center in Rosemount holds an Option D registration air permit of May 2, 2024 under the name Jimnist LLC, Pollution Control Agency site 258472."
+    },
+    {
+      "plant_name": "Great River Energy 2026 plan reliability combustion turbines",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Great River Energy [100%]",
+      "capacity_mw": 420,
+      "refs": {
+        "links": [
+          "https://greatriverenergy.com/wp-content/uploads/2026/05/2026-2040-GRE-IRP-FINAL-4-24-2026.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://greatriverenergy.com/wp-content/uploads/2026/05/2026-2040-GRE-IRP-FINAL-4-24-2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plan PDF page 14, Table 2: '+280 Natural Gas Combustion Turbine with fuel oil backup' in 2031 and '+140' in 2032."
+        }
+      ],
+      "researcher_notes": "Open the Great River Energy 2026-2040 plan at the link. Table 2 on PDF page 14 adds 280 MW of natural gas combustion turbines with fuel oil backup in 2031 and 140 MW in 2032, 420 MW in all. PDF page 17 says the teams are still evaluating sites. The plan names no site and does not say the turbines will be in Minnesota. Great River Energy is a Minnesota cooperative, so a site in the state is likely. The Commission has not yet ruled on the plan. Searched the Commission docket for a site permit or certificate of need application and found none. Check again after the Commission rules on the plan.",
+      "record_id": "us-mn:plant:monitor-11",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Open the Great River Energy 2026-2040 plan at the link."
+    },
+    {
+      "plant_name": "Otter Tail Power 2027-2041 plan combustion turbine",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Otter Tail Power Company [100%]",
+      "capacity_mw": 50,
+      "refs": {
+        "links": [
+          "https://www.businesswire.com/news/home/20260515440406/en/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.businesswire.com/news/home/20260515440406/en/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Company news release of May 15, 2026 on the 2027-2041 plan, which says the preferred plan adds a 50 MW natural gas combustion turbine."
+        }
+      ],
+      "researcher_notes": "The Otter Tail 2027-2041 plan, filed May 15, 2026 in Commission docket E017/RP-26-90, adds one 50 MW natural gas combustion turbine in about 2031 to 2032. The petition, PDF pages 6 and 10, says the unit could be engines, aeroderivative or frame turbines, and names no site. The plan does not say the unit will be in Minnesota, and Otter Tail also serves North Dakota and South Dakota. Appendix L, PDF page 3, tests a 47 MW turbine against a 50 MW or 100 MW battery. The Commission documents sit on the eFiling site, which the verifier cannot reach, so the news release is the cited link. Check again after the Commission rules on the plan.",
+      "record_id": "us-mn:plant:monitor-12",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The Otter Tail 2027-2041 plan, filed May 15, 2026 in Commission docket E017/RP-26-90, adds one 50 MW natural gas combustion turbine in about 2031 to 2032."
+    },
+    {
+      "plant_name": "Xcel Energy Sherco generation tie line combustion turbine",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Northern States Power Company, Minnesota [100%]",
+      "capacity_mw": 374,
+      "refs": {
+        "links": [
+          "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Resource%20Plans/01%202024%20to%202040%20Upper%20Midwest%20IRP_Cover%20Letter,%20Chapters%201%20thru%206,%20Service%20Lists.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Resource%20Plans/01%202024%20to%202040%20Upper%20Midwest%20IRP_Cover%20Letter,%20Chapters%201%20thru%206,%20Service%20Lists.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Chapter 4 page 9 (PDF page 99): 'Approximately 374 MWs of the 2028 need is located on our re-optimized Sherco Generation tie line and is pending regulatory approvals'."
+        }
+      ],
+      "researcher_notes": "Open the Xcel Energy 2024-2040 plan chapters at the link, Chapter 4 page 9, PDF page 99. It says about 374 MW of the 2028 firm dispatchable need sits on the re-optimized Sherco generation tie line and awaits approval. The plan does not say the unit is a gas turbine in the text of that sentence, but the firm peaking resources modeled are 374 MW gas turbines (Chapter 5 page 6, PDF page 120). The April 21, 2025 order chose the Lyon County Generating Station and two purchase agreement extensions to fill the 2028 need. It did not approve a Sherco unit. Searched the docket list for a certificate of need or site permit for a Sherco turbine and found none. Check again when the 2027-2042 plan is filed.",
+      "record_id": "us-mn:plant:monitor-13",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Open the Xcel Energy 2024-2040 plan chapters at the link, Chapter 4 page 9, PDF page 99."
+    }
+  ]
+}

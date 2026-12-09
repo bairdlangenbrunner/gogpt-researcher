@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "plant_id": "L100001047812",
+  "plant_name": "Shakopee Energy Park power station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:43:57-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054547",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check. Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 60647, generators SQA01 to SQA05, status OP, 9.3 MW each, internal combustion, operating year 2017. The status column reads '(OP) Operating' and no planned retirement year is listed. This matches the current value, so nothing changes."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Major area"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. No retirement, mothballing or owner change was found there. Backup Power: the current value is no. The EIA table and the plant permit records opened for this check do not state whether the unit is backup power. The Pollution Control Agency permit pages need a real browser and were not reachable by plain request. No document was found that states the value, so no source is added. Major area was left blank because no document gives one."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Shakopee",
+   "refs": [
+    "https://www.mmpa.org/power-supply/shakopee-energy-park/",
+    "https://www.google.com/maps/search/?api=1&query=44.78373,-93.48081"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.mmpa.org/power-supply/shakopee-energy-park/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "City:\n- Open the Minnesota Municipal Power Agency page at https://www.mmpa.org/power-supply/shakopee-energy-park/. It describes Shakopee Energy Park, natural gas reciprocating engines, as in commercial operation.\n- The geocoder places 'Shakopee Energy Park' in Shakopee, Scott County, 0 km from GEM's point.\n- The air permit record at https://webapp.pca.state.mn.us/wimn/site/151265 also lists the site in Shakopee. That page needs a real browser, so it is not cited."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded from the saved copy of the October 2026 EIA-860M file."
+  },
+  {
+   "url": "https://www.mmpa.org/power-supply/shakopee-energy-park/",
+   "used_for": [
+    "City",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Passed with Shakopee and Reciprocating."
+  },
+  {
+   "url": "https://webapp.pca.state.mn.us/wimn/site/151265",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "blocked",
+   "note": "Failed plain fetch behind the agency bot check. Not retried in a real browser. The permit harvest file lists it."
+  }
+ ]
+}

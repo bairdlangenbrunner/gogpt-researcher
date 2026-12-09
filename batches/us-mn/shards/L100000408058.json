@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "plant_id": "L100000408058",
+  "plant_name": "Flint Hills Pine Bend power station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000411211",
+   "unit_name": "CHP1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 65405, generators CTG 60.5 MW and STG 12.9 MW, status OP, combined cycle, operating May 2019. Together 73.4 MW. Owner Flint Hills Resources Pine Bend, LLC. The same plant also lists a 45 MW solar array, which GOGPT does not track.\n- The unit is listed as operating, with no retirement date. No retirement, mothballing or sale was found in this table.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2019,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "Both generator rows show operating month May 2019."
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, and find the rows for this plant.\n- The unit is listed as an operating generator, not as standby or backup. The table has no backup power column, so this only implies the value and no document states it outright.\n- The plant serves a refinery, so the gas turbine runs as routine combined heat and power, not as backup."
+    }
+   },
+   "not_found": [
+    "Backup Power document that states it outright",
+    "Captive industry use",
+    "Captive industry type"
+   ],
+   "notes": "Operating and unchanged. The EIA table sums to 73.4 MW, which matches 73 MW in the database. The queue entry J863 from the plan, a 220 MW gas request at Rosemount that was withdrawn, is not an add because it is withdrawn and the plant already exists. The refinery use of this plant suggests the captive fields could be filled, but no document was read for that, so it was not reported. The statewide leads in the plan are answered in the statewide search; this plant's file covers only the points below. They belong to the scope-wide pass."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded from work/eia and read with python. Plant 65405, generators CTG 60.5 MW and STG 12.9 MW, status OP, combined cycle, operating May 2019. Together 73.4 MW. Owner Flint Hills Resources Pine Bend, LLC. The same plant also lists a 45 MW solar array, which is out of scope."
+  },
+  {
+   "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Queue entry J863 is withdrawn. It was not opened and is not cited."
+  }
+ ]
+}

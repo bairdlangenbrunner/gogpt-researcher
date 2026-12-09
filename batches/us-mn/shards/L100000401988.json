@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "plant_id": "L100000401988",
+  "plant_name": "Elk River power station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:44:01-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402965",
+   "unit_name": "CT",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 2039, generator CT, nameplate 191.3 MW, natural gas, prime mover GT, operating year 2009, month 7. The status column reads (OP) Operating, and no planned retirement year is shown, so the unit is still operating with no retirement announced.\n\nSearched for a retirement, mothballing or owner change and found none."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/"
+     ],
+     "verifications": [
+      {
+       "url": "https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The current value is no. No document found uses the word backup for this plant. The Great River Energy page at https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/ lists the Elk River Peaking Station with 175 MW summer capability, natural gas with fuel oil as backup fuel, and a Siemens SGT6-5000F4 turbine that started in 2009. It is a grid peaking plant, so no is kept for Backup Power. The word backup on the page refers to the fuel, not the use."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Operator(s)"
+   ],
+   "notes": "Still operating in the EIA-860M table for October 2026. Retired municipal waste steam units 1 to 3 at the same site (retired March 2019) are not gas or oil units."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Plant 2039 CT operating 191.3 MW."
+  },
+  {
+   "url": "https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Elk River Peaking Station listed."
+  }
+ ]
+}

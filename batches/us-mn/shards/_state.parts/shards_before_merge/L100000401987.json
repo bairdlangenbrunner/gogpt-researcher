@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "plant_id": "L100000401987",
+  "plant_name": "Cambridge Station power plant",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:44:01-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402964",
+   "unit_name": "GT2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 2038, generator GT2, nameplate 169.2 MW, natural gas, prime mover GT, operating year 2007, month 5. The status column reads (OP) Operating, and no planned retirement year is shown, so the unit is still operating with no retirement announced.\n\nSearched for a retirement, mothballing or owner change and found none."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/"
+     ],
+     "verifications": [
+      {
+       "url": "https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The current value is no. No document found uses the word backup for this plant. The Great River Energy page at https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/ lists Cambridge Station Unit 2 under 'Natural gas and generation stations' with 170 MW summer capability, natural gas fuel and a Siemens SGT6-4000F turbine. It describes a utility peaking plant that sells to the grid, not a backup unit at a data center or factory, so no is kept. This is implied by the page, not stated in those words."
+    },
+    "Owner(s)": {
+     "value": "Great River Energy Cooperative [100%]",
+     "refs": [
+      "https://web.archive.org/web/20220128021018/https://greatriverenergy.com/making-electricity/cambridge-station/"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20220128021018/https://greatriverenergy.com/making-electricity/cambridge-station/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The old Great River Energy page for Cambridge Station is gone from its live address. The saved copy at https://web.archive.org/web/20220128021018/https://greatriverenergy.com/making-electricity/cambridge-station/ (a Wayback Machine copy from January 2022) names Great River Energy as the owner and operator of Cambridge Station. This is a saved copy, so the live link stays in the database and this copy is added as the replacement. The saved copy shows the owner but not the percentage, so 100 percent is carried from the existing value."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Operator(s)"
+   ],
+   "notes": "Still operating in the EIA-860M table for October 2026. The Minnesota Public Utilities Commission approved adding fuel oil capability in 2023, which does not change the status."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402964",
+   "concern_type": "existence",
+   "question": "Should GEM add Cambridge Station Unit 1, a 25 MW fuel oil turbine?",
+   "finding": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) lists plant 2038 generator GT1 at 25.1 MW burning distillate fuel oil since May 1978. GEM holds only Unit 2.",
+   "recommendation": "Leave it out. It is under the 50 MW threshold and burns oil only.",
+   "note": "The Great River Energy page at https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/ also lists Cambridge Station Unit 1 at 21 MW summer capability on fuel oil. The EIA table also shows a 1 MW battery under construction at this plant, which is out of scope.",
+   "refs": [
+    "https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Plant 2038 GT2 operating 169.2 MW."
+  },
+  {
+   "url": "https://greatriverenergy.com/making-electricity/cambridge-station/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "Live page returns 404. The verifier found a Wayback copy."
+  },
+  {
+   "url": "https://web.archive.org/web/20220128021018/https://greatriverenergy.com/making-electricity/cambridge-station/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy shows Great River Energy."
+  },
+  {
+   "url": "https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Lists Cambridge Station Unit 2 as a natural gas station."
+  },
+  {
+   "url": "https://www.mprnews.org/story/2023/11/09/plan-to-convert-cambridge-gas-plant-to-burn-diesel-gets-ok",
+   "used_for": [
+    "context"
+   ],
+   "outcome": "verified",
+   "note": "Dual fuel approval, no status change."
+  }
+ ]
+}

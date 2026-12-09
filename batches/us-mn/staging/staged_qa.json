@@ -1,0 +1,894 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Minnesota",
+      "postal": "mn",
+      "kind": "state",
+      "slug": "minnesota",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T18:14:15-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 36
+    },
+    "question_fields": "2026-12-09"
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001054401",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there any document that states Boswell Unit 3 has no carbon capture?",
+      "finding": "No source I opened mentions carbon capture for the Unit 3 gas refuel. The plan pages, the news stories and the utility page only describe a refuel to natural gas.",
+      "recommendation": "Leave Carbon capture as no. I looked at the sources listed and found no document that states it either way.",
+      "refs": {
+        "links": [
+          "https://www.mnpower.com/energyforward",
+          "https://www.mesabitribune.com/news/boswell-energy-center-would-convert-to-natural-gas/article_54bc0b58-f860-11ef-b071-731026bf638c.html",
+          "https://www.kaxe.org/local-news/2026-09-11/commission-approves-plan-to-partially-convert-boswell-energy-center-to-natural-gas"
+        ]
+      },
+      "gem_plant_id": "L100000103998",
+      "plant_name": "Boswell Energy Center",
+      "country": "United States",
+      "unit_name": "Unit 3, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The utility's EnergyForward page at https://www.mnpower.com/energyforward.\n- The Mesabi Tribune article at https://www.mesabitribune.com/news/boswell-energy-center-would-convert-to-natural-gas/article_54bc0b58-f860-11ef-b071-731026bf638c.html.\n- The KAXE story at https://www.kaxe.org/local-news/2026-09-11/commission-approves-plan-to-partially-convert-boswell-energy-center-to-natural-gas.\nNone of the three mentions carbon capture. The commission's order itself sits behind a captcha page and was not opened in full.",
+      "record_id": "L100000103998:G100001054401:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001054575",
+      "concern_type": "Fuel",
+      "question": "Should Lyon unit fuel drop diesel and read natural gas only?",
+      "finding": "The state air permit describes two simple cycle turbines that burn pipeline natural gas, with diesel only for two emergency generators and a fire pump. No source says the turbines burn diesel.",
+      "recommendation": "Change fuel on units 1 and 2 to fossil gas: natural gas, unless a person finds a document that names fuel oil for the turbines.",
+      "refs": {
+        "links": [
+          "https://puc.eip.mn.gov/web/project/16322"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas"
+      },
+      "gem_plant_id": "L100001047834",
+      "plant_name": "Lyon power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the state air permit 08300074-101 dated April 16, 2026, section 3, the facility description, which says 'capable of firing pipeline natural gas and pipeline natural gas/hydrogen blends up to 30 percent hydrogen by volume, two diesel-fired emergency generators, one diesel-fired emergency fire pump'. The state project page at https://puc.eip.mn.gov/web/project/16322 lists 'diesel backup generators' under supporting equipment. The permit is behind a bot check, so it has no public link here. Great River Energy's plan names fuel oil backup for its own new turbines, not these.",
+      "record_id": "L100001047834:G100001054575:qa-fuel-1"
+    },
+    {
+      "gem_unit_id": "G100001074416",
+      "concern_type": "Status",
+      "question": "Should the 750 MW Minnesota Power combined cycle plan row be cancelled now that the Public Utilities Commission denied it?",
+      "finding": "The Commission voted on September 10, 2026 and its written order of October 21, 2026 in docket E015/RP-25-127 denies Minnesota Power's request to pursue and construct a combined cycle gas plant. Two news reports say the same: a trade news report and a Sierra Club release reposted by CleanTechnica.",
+      "recommendation": "Change the status of Unit 1 IRP to cancelled with cancellation year 2026, citing the trade news report and the CleanTechnica repost. The reconsideration petition set for December 17, 2026 is about the size of the wind and storage requests, not the gas plant, so it does not hold this back.",
+      "refs": {
+        "links": [
+          "https://enerknol.com/minnesota-commission-rejects-gas-plant-addition-in-minnesota-powers-resource-plan/",
+          "https://cleantechnica.com/2026/09/10/mn-power-ordered-to-continue-investigating-alternatives-to-new-gas-plant/"
+        ]
+      },
+      "proposed_value": {
+        "Status": "cancelled",
+        "Cancellation year": "2026"
+      },
+      "merged_from": [
+        "mn-plans status question on the same row"
+      ],
+      "gem_plant_id": "L100001064650",
+      "plant_name": "Minnesota Power 2025 IRP power station",
+      "country": "United States",
+      "unit_name": "Unit 1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- The order of October 21, 2026, Order Approving Modified Integrated Resource Plan, on the Commission eFiling site as document 202610-237873-01. Order point 8, under the heading New Combined-Cycle Natural Gas Plant, reads: \"the Commission denies Minnesota Power's request to pursue and construct a combined-cycle gas plant. Minnesota Power must re-evaluate its 2035 capacity need in its next IRP.\" The eFiling site blocks the link checker, so the order is not cited as a link. I read it through a real Chrome browser.\n- Order point 41 tells the company to look first at the Boswell and Hibbard sites for any new plant, so no site was chosen.\n- The trade news report at https://enerknol.com/minnesota-commission-rejects-gas-plant-addition-in-minnesota-powers-resource-plan/ says the Commission rejected the gas plant.\n- The CleanTechnica repost of the Sierra Club release at https://cleantechnica.com/2026/09/10/mn-power-ordered-to-continue-investigating-alternatives-to-new-gas-plant/ says the Commission \"rejected Minnesota Power's request to build a costly new gas plant\".\n- The Sierra Club's own address redirects and its saved copy of September 11, 2026 did not pass the link checker, so it is not cited.\n- The Minnesota Department of Commerce letter of November 20, 2026 in the same docket lists the reconsideration as being about the wind and storage request sizes.",
+      "record_id": "L100001064650:G100001074416:qa-status-1",
+      "concern_type_raw": "status",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001074416",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Does any document place the Minnesota Power 750 MW plant at a named site in Cohasset?",
+      "finding": "No document I opened gives a site for the 750 MW. The utility page and news article only say the new gas is part of the Boswell Energy Center plan.",
+      "recommendation": "Leave the City as Cohasset for now and look again when Minnesota Power files a site permit.",
+      "refs": {
+        "links": [
+          "https://www.mnpower.com/energyforward",
+          "https://www.mesabitribune.com/news/boswell-energy-center-would-convert-to-natural-gas/article_54bc0b58-f860-11ef-b071-731026bf638c.html"
+        ]
+      },
+      "gem_plant_id": "L100001064650",
+      "plant_name": "Minnesota Power 2025 IRP power station",
+      "country": "United States",
+      "unit_name": "Unit 1 IRP",
+      "fields": {},
+      "researcher_notes": "I read the utility page at https://www.mnpower.com/energyforward and the Mesabi Tribune article at https://www.mesabitribune.com/news/boswell-energy-center-would-convert-to-natural-gas/article_54bc0b58-f860-11ef-b071-731026bf638c.html. The commission's resource plan itself, docket E015/RP-25-127, sits behind a bot check and its saved text did not load.",
+      "record_id": "L100001064650:G100001074416:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100001054587",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Rochester capacity stay 50 MW when the design is 46.4 or 47 MW?",
+      "finding": "The board documents call the plant 50 MW. The May 2025 equipment comparison gives three Titan 130 turbines at 46.4 MW or five engines at 47.0 MW.",
+      "recommendation": "Leave the capacity at 50 MW for now. Ask the project manager whether a plant under 50 MW stays on the tracker, and check again when the equipment is chosen.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20250701051007/https://cms.cws.net/content/rpu.org/files/Power%20Supply%20Resource%20Plan%20-Mt%20Simon%20Station%20%20Update%20May%202025%20R1.pdf",
+          "https://web.archive.org/web/20250814190643/https://cms.cws.net/content/rpu.org/files/5_A%2020-Year%20Financial%20Projection%20-%20Electric%20Utility.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "46.4"
+      },
+      "gem_plant_id": "L100001047842",
+      "plant_name": "Rochester power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the May 20, 2025 presentation at https://web.archive.org/web/20250701051007/https://cms.cws.net/content/rpu.org/files/Power%20Supply%20Resource%20Plan%20-Mt%20Simon%20Station%20%20Update%20May%202025%20R1.pdf and read the table that starts 'Prime Mover 3 x Titan 130 5 x 20V34DF'. Plant output reads 46.4 and 46.9 MW. The text slide before it gives 47.0 MW for the engines. The July 2025 presentation at https://web.archive.org/web/20250814190643/https://cms.cws.net/content/rpu.org/files/5_A%2020-Year%20Financial%20Projection%20-%20Electric%20Utility.pdf calls the plant 50 MW.",
+      "record_id": "L100001047842:G100001054587:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054587",
+      "concern_type": "location",
+      "question": "Where is the Mt Simon site that this Rochester row stands for?",
+      "finding": "No document I opened gives an address or point for Mt Simon Station. GEM's point is only the Rochester area.",
+      "recommendation": "Leave the point alone. Look for the air permit application or the board packet that names the site, then set the point and make it exact.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20250701051007/https://cms.cws.net/content/rpu.org/files/Power%20Supply%20Resource%20Plan%20-Mt%20Simon%20Station%20%20Update%20May%202025%20R1.pdf",
+          "https://web.archive.org/web/20250814190643/https://cms.cws.net/content/rpu.org/files/5_A%2020-Year%20Financial%20Projection%20-%20Electric%20Utility.pdf",
+          "https://web.archive.org/web/20251105041857/https://cms.cws.net/content/rpu.org/files/5_C_%20Authorization%20for%20Mt_%20Simon%20Station%20Development%20Activities.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047842",
+      "plant_name": "Rochester power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Looked at: the three board presentations at https://web.archive.org/web/20250701051007/https://cms.cws.net/content/rpu.org/files/Power%20Supply%20Resource%20Plan%20-Mt%20Simon%20Station%20%20Update%20May%202025%20R1.pdf, https://web.archive.org/web/20250814190643/https://cms.cws.net/content/rpu.org/files/5_A%2020-Year%20Financial%20Projection%20-%20Electric%20Utility.pdf and https://web.archive.org/web/20251105041857/https://cms.cws.net/content/rpu.org/files/5_C_%20Authorization%20for%20Mt_%20Simon%20Station%20Development%20Activities.pdf, and the state air permit harvest, which has no Mt Simon record. The existing source https://web.archive.org/web/20250724151542/https://www.sierraclub.org/minnesota/blog/2024/06/pass-gas-stop-pollution-inside-and-out, a saved Sierra Club page from June 2024, says only that the utility 'is considering including a 50-megawatt gas peaker plant'.",
+      "record_id": "L100001047842:G100001054587:qa-location-2"
+    },
+    {
+      "gem_unit_id": "G100001054590",
+      "concern_type": "identity",
+      "question": "Is EIA plant 2003 Owatonna the same site as Steele Energy Station?",
+      "finding": "No. EIA plant 2003 is the older Owatonna power plant, with a 19 MW combustion turbine from 1982 and two retired steam units. Steele Energy Station is a new 49 MW plant that the 2026 agency memo and the 2025 Senate summary say is still to be built, so it has no EIA plant code yet.",
+      "recommendation": "Do not link plant 2003 to Steele Energy Station. Leave Other IDs blank until EIA lists the new plant.",
+      "refs": {
+        "links": [
+          "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+          "https://www.lrl.mn.gov/archive/minutes/senate/2025/taxes/20250327/Taxes_20250327_SF2615-Summary.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047844",
+      "plant_name": "Steele Energy Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources:\n- The fact sheet at https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf page 1 calls Steele a new plant and separates it from the existing Owatonna Energy Station.\n- The March 26, 2025 Senate summary at https://www.lrl.mn.gov/archive/minutes/senate/2025/taxes/20250327/Taxes_20250327_SF2615-Summary.pdf says SF 2615 gives a tax exemption for 'a proposed power plant to be built in Owatonna'.\n- The EIA-860M table for October 2026 lists plant 2003 Owatonna with generator 7 as operating, and plant 60254 Owatonna Energy Station with four 9.7 MW engines. Neither is Steele.",
+      "record_id": "L100001047844:G100001054590:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100001054590",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Should Steele Energy Station get a dated pre-construction step of February 2026 from the Commission docket ET9/M-26-146?",
+      "finding": "The Commission notice of April 2, 2026 in docket ET9/M-26-146 says the agency filed its applicability request for the Steele Energy Station on February 12, 2026. It describes three 15 MW Solar gas turbines that can burn natural gas or diesel, 45 MW nominal, with software that holds the plant to 49.9 MW, and it finds the plant needs no Commission site permit.",
+      "recommendation": "Add a pre-construction step dated February 2026 in the Status Detail and milestone boxes, citing docket ET9/M-26-146, after opening the notice in a browser. Keep the capacity at 49 MW.",
+      "refs": {
+        "links": [
+          "https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf",
+          "https://assets.senate.mn/committees/2025-2026/1019_Committee_on_Taxes/SF2615-SES%20Tax%20Exemption%20Memo%20Map%20Sen%20Tax%20(002).pdf",
+          "https://www.lrl.mn.gov/archive/minutes/senate/2025/taxes/20250327/Taxes_20250327_SF2615-Summary.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047844",
+      "plant_name": "Steele Energy Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- The Commission notice of applicability determination, issued April 2, 2026, eFiling document 20264-229957-01 in docket ET9/M-26-146, Background paragraph: \"three new 15 MW (nominal) solar gas turbine generating units, for a combined total nominal capacity of 45 MW\". The first paragraph gives the filing date of February 12, 2026.\n- The agency's request, document 20263-229174-01 of March 12, 2026, holds the Solar Turbines Titan 130 performance sheets, dual fuel, natural gas and diesel.\n- I read both through a real Chrome browser. The eFiling site blocks the link checker and no saved copy exists in the Wayback Machine, so neither is cited as a link.\n- Searched the agency fact sheet at https://www.house.mn.gov/comm/docs/Lnw9_SXvn0egkDabxBDW7g.pdf, the Senate tax memo and summary, the Owatonna public utility commission records and the Wayback Machine for a citable copy of the filing date. No citable document gives it.",
+      "record_id": "L100001047844:G100001054590:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000410560",
+      "concern_type": "Status",
+      "question": "Should the 800 MW Xcel IRP placeholder be cancelled now that the need it stood for went to Lyon County and two purchase extensions?",
+      "finding": "The 800 MW row stands for the firm dispatchable need of docket E002/CN-23-212. The Commission's order of April 21, 2025 filled it with the 420 MW Lyon County Generating Station, which GEM holds as Lyon power station, and extensions of the Mankato Energy Center and Cannon Falls purchase agreements. No other plant was chosen, and the 374 MW Sherco tie line turbine was not approved.",
+      "recommendation": "Change the placeholder's status to cancelled with cancellation year 2025 and add a Notes line saying 420 MW became Lyon power station and the rest became two purchase extensions at existing plants. Leave the point as it is, since the row has no site.",
+      "refs": {
+        "links": [
+          "https://www.xcelenergy.com/company/rates_and_regulations/filings/nsp_2023_firm_dispatchable",
+          "https://mn.gov/oah/assets/2500-39923-xcel-energy-puc-competitive-resource-acquisition-process-order-granting-invenergy-renewables-petition-intervene_tcm19-625371.pdf"
+        ]
+      },
+      "merged_from": [
+        "mn-plans status question",
+        "mn-records duplicate question",
+        "Lyon power station duplicate question"
+      ],
+      "gem_plant_id": "L100000407865",
+      "plant_name": "Xcel IRP power station",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Sources:\n- Open https://www.xcelenergy.com/company/rates_and_regulations/filings/nsp_2023_firm_dispatchable for the 800 MW proceeding.\n- In the commission's saved filing in docket E002/CN-25-145, dated March 28, 2025, the Department of Commerce comments say the project 'consists of two combustion turbines totaling approximately 420 megawatts (MW)'. The same file says the commission approved the settlement and selected the project in February 2025.\n- The May 8, 2026 commission order in the same docket, item 5, 'Granted a Certificate of Need to Xcel Energy for the Lyon County Project'. The eFiling links would not open for the checking tool.\n- The current point at 44.40123, -95.83784 is near Marshall. The Lyon site is about 17 miles south of Marshall, one mile north of Garvin, so the placeholder point is not the plant site. I did not move it.\n- The Commission's order of May 8, 2026 in docket E002/CN-25-145, item 5, granted the certificate of need for the Lyon County project. The eFiling copy is read from the saved harvest; the site blocks the link checker.\n- The Xcel 2024-2040 plan, Chapter 4 page 9, PDF page 99, says up to 800 MW of firm dispatchable resources were sought in the competitive process.\n- The same row was asked about from three directions (the plan reading, the local records search and the Lyon power station research). This one card answers all of them.",
+      "record_id": "L100000407865:G100000410560:qa-status-1",
+      "concern_type_raw": "status",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054752",
+      "concern_type": "location",
+      "question": "Where exactly is the Amazon Becker parcel?",
+      "finding": "GEM's point at 45.36565, -93.84403 sits inside a solar array near the Sherco plant, not on a data center parcel. The petition and news say only that Amazon bought about 350 acres next to the Sherco plant in Becker.",
+      "recommendation": "Leave the point approximate until the Becker or Sherburne County parcel record names the site.",
+      "refs": {
+        "links": [
+          "https://www.mprnews.org/story/2025/05/23/amazon-pulls-back-on-plans-for-large-data-center-in-becker"
+        ]
+      },
+      "gem_plant_id": "L100001047926",
+      "plant_name": "Amazon Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Sources: https://www.mprnews.org/story/2025/05/23/amazon-pulls-back-on-plans-for-large-data-center-in-becker and the December 27, 2024 commission petition, which says the data center is 'adjacent to Xcel Energy's Sherburne County Generating Facility (Sherco Plant)'. I looked at satellite imagery of the current point. A search for the parcel address found nothing. Imagery date is unknown.",
+      "record_id": "L100001047926:G100001054752:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100000401632",
+      "concern_type": "conversion-link",
+      "checks": [
+        7
+      ],
+      "question": "Which unit did BDS0 replace at Black Dog?",
+      "finding": "A 2002 repowering replaced the original coal Units 1 and 2 with the combined cycle unit. In GEM the matching retired coal unit is G100000100948, named Unit 2, 81 MW, started 1952 and retired 2002.",
+      "recommendation": "Set the replacement link on BDS0 to G100000100948, GEM's retired coal Unit 2. The original Unit 2 steam turbine was kept and now runs on the new unit's steam, so no separate GEM unit exists for it.",
+      "refs": {
+        "links": [
+          "https://www.powermag.com/xcel-energy-to-close-minnesota-coal-plant/",
+          "https://www.power-eng.com/emissions/black-dog-demolition-close-up-and-precise/"
+        ]
+      },
+      "proposed_value": {
+        "Conversion from/replacement of (GEM unit ID)": "G100000100948"
+      },
+      "gem_plant_id": "L100000103997",
+      "plant_name": "Black Dog Generating Station",
+      "country": "United States",
+      "unit_name": "BDS0",
+      "fields": {},
+      "researcher_notes": "Open the Power Magazine story at https://www.powermag.com/xcel-energy-to-close-minnesota-coal-plant/. It says 'A repowering project completed in 2002 replaced the original Units 1 and 2 with a 162-MW natural gas combined cycle plant; steam from Unit 5's steam generator powers the original Unit 2 steam turbine.' The EIA-860M table for October 2026 shows retired coal generator 1 at 81 MW, 1952 to June 2002. The 2019 Power Engineering story at https://www.power-eng.com/emissions/black-dog-demolition-close-up-and-precise/ says the conversion began in 1999 when two units were replaced with gas units. GEM's coal row named Unit 2 matches the 81 MW and 1952 to 2002 dates, so it is the best fit. Looked at the Power Magazine story, the Power Engineering story and the EIA-860M retired sheet for a GEM unit ID; none gives one, so the ID is matched from the GEM export by size and dates.",
+      "record_id": "L100000103997:G100000401632:qa-conversion-link-1"
+    },
+    {
+      "gem_unit_id": "G100000414304",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document stating Backup Power for Blue Lake unit 1?",
+      "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+      "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402137",
+      "plant_name": "Blue Lake power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+      "record_id": "L100000402137:G100000414304:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000414303",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document stating Backup Power for Blue Lake unit 2?",
+      "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+      "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402137",
+      "plant_name": "Blue Lake power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+      "record_id": "L100000402137:G100000414303:qa-validation-2"
+    },
+    {
+      "gem_unit_id": "G100000414302",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document stating Backup Power for Blue Lake unit 3?",
+      "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+      "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402137",
+      "plant_name": "Blue Lake power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+      "record_id": "L100000402137:G100000414302:qa-validation-3"
+    },
+    {
+      "gem_unit_id": "G100000414301",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document stating Backup Power for Blue Lake unit 4?",
+      "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+      "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402137",
+      "plant_name": "Blue Lake power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+      "record_id": "L100000402137:G100000414301:qa-validation-4"
+    },
+    {
+      "gem_unit_id": "G100000403254",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document stating Backup Power for Blue Lake unit 7?",
+      "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+      "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402137",
+      "plant_name": "Blue Lake power station",
+      "country": "United States",
+      "unit_name": "7",
+      "fields": {},
+      "researcher_notes": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+      "record_id": "L100000402137:G100000403254:qa-validation-5"
+    },
+    {
+      "gem_unit_id": "G100000403255",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document stating Backup Power for Blue Lake unit 8?",
+      "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+      "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402137",
+      "plant_name": "Blue Lake power station",
+      "country": "United States",
+      "unit_name": "8",
+      "fields": {},
+      "researcher_notes": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+      "record_id": "L100000402137:G100000403255:qa-validation-6"
+    },
+    {
+      "gem_unit_id": "G100000402964",
+      "concern_type": "existence",
+      "question": "Should GEM add Cambridge Station Unit 1, a 25 MW fuel oil turbine?",
+      "finding": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating) lists plant 2038 generator GT1 at 25.1 MW burning distillate fuel oil since May 1978. GEM holds only Unit 2.",
+      "recommendation": "Leave it out. It is under the 50 MW threshold and burns oil only.",
+      "refs": {
+        "links": [
+          "https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/"
+        ]
+      },
+      "gem_plant_id": "L100000401987",
+      "plant_name": "Cambridge Station power plant",
+      "country": "United States",
+      "unit_name": "GT2",
+      "fields": {},
+      "researcher_notes": "The Great River Energy page at https://greatriverenergy.com/electricity-sources/natural-gas-and-generation-stations/ also lists Cambridge Station Unit 1 at 21 MW summer capability on fuel oil.",
+      "record_id": "L100000401987:G100000402964:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100000403019",
+      "concern_type": "existence",
+      "question": "Is the Sierra Club row for a terminated 209 MW Cannon Falls unit 3 a real project GEM should hold?",
+      "finding": "I found no record of a third unit at Cannon Falls. The EIA-860M table for October 2026 lists only UNT1 and UNT2, and the Invenergy release at https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota describes two turbines totaling 350 MW. The Minnesota Commerce Department docket page at https://mn.gov/commerce/energyfacilities/Docket.html?Id=7679 was not readable by the verifier, so I could not check it for a third unit.",
+      "recommendation": "Leave GEM as is with two units. If the project manager wants certainty, check the Commerce Department siting docket for a proposed third turbine.",
+      "refs": {
+        "links": [
+          "https://invenergy.com/news/invenergy-commences-commercial-operation-at-350-mw-natural-gas-fueled-power-project-in-minnesota"
+        ]
+      },
+      "gem_plant_id": "L100000402020",
+      "plant_name": "Cannon Falls energy center",
+      "country": "United States",
+      "unit_name": "UNT1",
+      "fields": {},
+      "researcher_notes": "The Sierra Club data is reference only and is not cited. A terminated third unit would be cancelled before 2020 and so outside what GEM tracks.",
+      "record_id": "L100000402020:G100000403019:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100000401633",
+      "concern_type": "conversion-link",
+      "question": "Should unit HBR0 at High Bridge be linked to the retired coal units as their replacement?",
+      "finding": "A February 2008 news story says the new High Bridge gas plant replaced the old coal plant. It names no unit numbers. The database holds two retired coal units at this plant, Unit 5 and Unit 6, both retired in 2007.",
+      "recommendation": "Link HBR0 to Unit 6 (G100000114565), the larger coal unit, and add a Notes line saying it replaced the whole coal plant, Units 5 and 6.",
+      "refs": {
+        "links": [
+          "https://www.mprnews.org/story/2008/02/18/xcel"
+        ]
+      },
+      "gem_plant_id": "L100000104685",
+      "plant_name": "High Bridge power station",
+      "country": "United States",
+      "unit_name": "HBR0",
+      "fields": {},
+      "researcher_notes": "Open the MPR News story of February 18, 2008 at https://www.mprnews.org/story/2008/02/18/xcel, headline \"Xcel Energy fires up new High Bridge plant\". It says the gas plant replaces the old coal plant. The unit numbers come from the GEM export, not from the story: Unit 5 (G100000114564) and Unit 6 (G100000114565), coal, retired 2007.",
+      "record_id": "L100000104685:G100000401633:qa-conversion-link-1"
+    },
+    {
+      "gem_unit_id": "G100000401777",
+      "concern_type": "attribution",
+      "question": "Should the pending Stark Power purchase of Cottage Grove be added to the possible-updates sheet?",
+      "finding": "A Stark Power press release from October 8, 2026 says Stark signed a definitive agreement to buy the Cottage Grove energy campus from Ultra Capital and Panamint Capital. I found no report that the sale has closed.",
+      "recommendation": "Leave the owner as Panamint Capital LLC [100%] and add a Notes line about the pending sale to Stark Power. List the sale on the possible-updates sheet and recheck when a closing is announced.",
+      "refs": {
+        "links": [
+          "https://www.prnewswire.com/news-releases/stark-power-to-acquire-cottage-grove-energy-campus-in-minnesota-302902157.html"
+        ]
+      },
+      "gem_plant_id": "L100000401675",
+      "plant_name": "LSP-Cottage Grove power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Open the press release at https://www.prnewswire.com/news-releases/stark-power-to-acquire-cottage-grove-energy-campus-in-minnesota-302902157.html. The first paragraph says 'announced a definitive agreement to acquire the Cottage Grove energy campus'. The release names Ultra Capital as a co-seller, so the 100 percent owner share may also need checking.",
+      "record_id": "L100000401675:G100000401777:qa-attribution-1"
+    },
+    {
+      "gem_unit_id": "G100001054544",
+      "concern_type": "Owner(s)",
+      "question": "Is the City of Chaska the owner of the Minnesota River power station instead of the municipal power agency?",
+      "finding": "The agency page says 'The City of Chaska owns and financed the project, and MMPA manages the plant and purchases the electricity'. GEM lists Minnesota Municipal Power Agency at 100 percent. The Pollution Control Agency record also lists the owner as the City of Chaska.",
+      "recommendation": "Change the owner to City of Chaska [100%] if the reviewer agrees that the page shows a municipal owner. Keep the agency as the operator.",
+      "refs": {
+        "links": [
+          "https://www.mmpa.org/power-supply/minnesota-river-station/"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "City of Chaska [100%]"
+      },
+      "gem_plant_id": "L100001047810",
+      "plant_name": "Minnesota River power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.mmpa.org/power-supply/minnesota-river-station/ and read the paragraph that starts 'The City of Chaska owns and financed the project'. The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names Minnesota Municipal Power Agny as the entity, which may be the reason for the difference. A change of owner needs two independent publishers, and only one document was found.",
+      "record_id": "L100001047810:G100001054544:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054544",
+      "concern_type": "Fuel",
+      "question": "Should fuel oil be added as a second fuel for the Minnesota River power station?",
+      "finding": "The agency page lists the plant as dual fuel, natural gas and fuel oil, but the 2024 air permit says the turbine only operates on natural gas, and EIA lists natural gas only.",
+      "recommendation": "Keep the fuel as fossil gas: natural gas. The permit allows fuel oil only after a notice and a test that no document shows has happened.",
+      "refs": {
+        "links": [
+          "https://www.mmpa.org/power-supply/minnesota-river-station/"
+        ]
+      },
+      "gem_plant_id": "L100001047810",
+      "plant_name": "Minnesota River power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open https://www.mmpa.org/power-supply/minnesota-river-station/ and see the fact list that shows 49 MW and Dual-fuel (natural gas and fuel oil). The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows only NG for generator UOO1. The Pollution Control Agency permit of September 25, 2024, 01900059-102, facility description, read from the saved harvest copy of the record at https://webapp.pca.state.mn.us/wimn/site/52601, says: \"At the time of permit issuance, the turbine only operates on natural gas.\" Burning No. 2 fuel oil needs a notice to the agency and a performance test first. The record site blocks the link checker, so the permit is not cited as a link.",
+      "record_id": "L100001047810:G100001054544:qa-fuel-2"
+    },
+    {
+      "gem_unit_id": "G100000401634",
+      "gem_plant_id": "L100000104694",
+      "plant_name": "Riverside (MN) power station",
+      "unit_name": "RIV0",
+      "country": "United States",
+      "record_id": "L100000104694:plant:qa-location",
+      "concern_type": "location",
+      "recommendation": "Move the point to 45.0203, -93.2753 and set Location accuracy to exact, citing the EIA-860M file, Operating sheet, plant 1927.",
+      "fields": {},
+      "refs": {
+        "Location Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.google.com/maps/search/?api=1&query=45.0203,-93.2753",
+          "https://www.google.com/maps/search/?api=1&query=45.02030,-93.27530"
+        ]
+      },
+      "proposed_value": {
+        "Latitude": "45.02030",
+        "Longitude": "-93.27530",
+        "Location accuracy": "exact"
+      },
+      "current": {
+        "Latitude": "45.0259170",
+        "Longitude": "-93.2765000",
+        "Location accuracy": "exact"
+      },
+      "researcher_notes": "The research places the plant at 45.02030, -93.27530, about 632 m from GEM's point. Location: - Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, Plant ID 1927 Riverside (MN). Latitude reads 45.0203 and Longitude reads -93.2753 on every row. - GEM's point of 45.02592, -93.27650 sits on an open lawn about 630 meters north of the plant. A satellite picture of that point shows grass and a ball field, with no plant. - A satellite picture of the EIA point shows the plant buildings and stacks on the river bank. The imagery date is unknown. - The EIA file is a government dataset, so the point is exact. Still operating in the October 2026 EIA table. Backup Power: the current value is no. The EIA table and the plant permit records opened for this check do not state whether the unit is backup power. The Pollution Control Agency permit pages need a real browser and were not reachable by plain request. No document was found that states the value, so no source is added. The plant-wide leads in the brief (Amazon Becker, Boswell 3, Lyon County, Great River Energy, Otter Tail, SMMPA and MMPA plans) concern other sites, not this plant. They are answered in the statewide search and need no edit here.",
+      "applies_to_all_units": true,
+      "sibling_unit_ids": [],
+      "checks": [
+        7
+      ],
+      "recommendation_raw": "Decide whether GEM's point should move. This plant was not in the location step, so the move is a question, not an edit.",
+      "question": "Should the Riverside (MN) power station point move about 630 meters to the plant buildings at 45.0203, -93.2753?",
+      "finding": "GEM's point sits on a lawn and ball field about 630 meters north of the plant. The EIA-860M file for October 2026 gives 45.0203, -93.2753 for plant 1927, and a satellite picture of that point shows the plant buildings and stacks on the river bank."
+    },
+    {
+      "gem_unit_id": "G100000401634",
+      "concern_type": "Unit name",
+      "question": "What should the Riverside gas unit and coal units be named?",
+      "finding": "The gas unit is named RIV0 with no timepoint, though it is a conversion. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the combined cycle unit code RIV0 and a retired coal unit 8 at plant 1927.",
+      "recommendation": "Rename the gas unit to 'RIV0, timepoint 2' and the coal units 7 and 8 to '7, timepoint 1' and '8, timepoint 1' if the project manager agrees.",
+      "refs": {},
+      "proposed_value": {
+        "Unit name": "RIV0, timepoint 2"
+      },
+      "gem_plant_id": "L100000104694",
+      "plant_name": "Riverside (MN) power station",
+      "country": "United States",
+      "unit_name": "RIV0",
+      "fields": {},
+      "researcher_notes": "The naming pattern comes from the instructions for conversion units. No document was needed because this is a naming question.",
+      "record_id": "L100000104694:G100000401634:qa-unit-name-1"
+    },
+    {
+      "gem_unit_id": "G100000414073",
+      "concern_type": "Capacity (MW)",
+      "question": "Should St Bonifacius stay one unit at 61.2 MW when the air permit describes two turbines?",
+      "finding": "The air permit of January 17, 2025 says the plant has two identical diesel fired combustion turbines that drive a single electric generator of about 72 MW. The EIA-860M file for October 2026 lists one generator with a nameplate of 61.2 MW.",
+      "recommendation": "Keep one unit at 61.2 MW, the EIA nameplate. The two turbines drive one generator, so they are one unit.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000409229",
+      "plant_name": "St Bonifacius power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- The Pollution Control Agency permit 01900010-102 of January 17, 2025, facility description: \"two identical simple cycle diesel fired combustion turbines (EQUI 2 and EQUI 3). The turbines power a single electric generator with an output capacity of approximately 72 megawatt (MW)\". Read from the saved harvest copy of the record at https://webapp.pca.state.mn.us/wimn/site/721, which blocks the link checker.\n- The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 6824 St Bonifacius, generator 1, nameplate 61.2 MW, net summer 59 MW, net winter 76 MW.\n- The Great River Energy plan lists the unit at 75 MW, a winter rating.",
+      "record_id": "L100000409229:G100000414073:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100001017919",
+      "concern_type": "Start year",
+      "question": "Should the Laskin conversion units keep start year 2015?",
+      "finding": "The EIA-860M table lists operating year 1953 for both units, which is the original boiler. A Duluth News Tribune article from July 2, 2015 reports the conversion to natural gas.",
+      "recommendation": "Leave the start year at 2015 for both units, as the rule for conversion units says.",
+      "refs": {
+        "links": [
+          "https://www.duluthnewstribune.com/business/minnesota-power-celebrates-conversion-of-laskin-plant-to-natural-gas"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104006",
+      "plant_name": "Syl Laskin Energy Center",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- EIA row: Plant 1891, generators 1 and 2, operating year 1953, in https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx.\n- Article: https://www.duluthnewstribune.com/business/minnesota-power-celebrates-conversion-of-laskin-plant-to-natural-gas.",
+      "record_id": "L100000104006:G100001017919:qa-start-year-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054573",
+      "concern_type": "other",
+      "question": "Should Other IDs (unit) for Westside also list engine WES3?",
+      "finding": "The EIA-860M table for October 2026 lists five engines, WES1 to WES5. GEM's Other IDs (unit) names WES1, WES2, WES4 and WES5, and the unit already counts five engines.",
+      "recommendation": "Add EIA: WES3 to Other IDs (unit) by hand in the web form.",
+      "refs": {},
+      "proposed_value": {},
+      "gem_plant_id": "L100001047833",
+      "plant_name": "Westside Energy Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 60564, generator WES3, 9.3 MW, operating.",
+      "record_id": "L100001047833:G100001054573:qa-other-1"
+    },
+    {
+      "gem_plant_id": "L100000103998",
+      "plant_name": "Boswell Energy Center",
+      "concern_type": "Status",
+      "question": "Should Boswell Unit 3, timepoint 2 move to pre-construction at 355 MW now that the Commission has approved the gas refuel?",
+      "finding": "The Commission's order of October 21, 2026 in docket E015/RP-25-127, voted September 10, 2026, directs Minnesota Power to refuel Boswell Unit 3 with gas and cease coal by 2030. Minnesota Power's plan summary gives the refueled unit as 355 MW. GEM has the gas row as announced at 364.5 MW, the coal unit's figure.",
+      "recommendation": "Change the status of Unit 3, timepoint 2 to pre-construction with a step dated October 2026, citing the local radio report of September 11, 2026, and set its capacity to 355 MW from the plan summary. Leave the Unit 4 rows alone; the Commission put that decision off to the next plan.",
+      "researcher_notes": "Where to find it:\n- The order, eFiling document 202610-237873-01, Order Approving Modified Integrated Resource Plan, order point 4: \"Minnesota Power must cease coal operations at Boswell Unit 3 and convert Boswell Unit 3 by 2030.\" Read through a real Chrome browser; the eFiling site blocks the link checker, so it is not cited as a link.\n- The KAXE report at https://www.kaxe.org/local-news/2026-09-11/commission-approves-plan-to-partially-convert-boswell-energy-center-to-natural-gas says the Commission approved converting Unit 3 to natural gas by 2030.\n- The plan summary at https://minnesotapower.blob.core.windows.net/content/Content/Images/Environment/EnergyForward/2025IRP.pdf gives Boswell Unit 3 after refueling as 355 megawatts.\n- A Commission approval of the refuel is a prior approval, which the status ladder places at pre-construction. The plant research kept the row announced and added a Status Detail line for the approval; this card asks for the status step on top of that line.\n- The plan reading and the queue and federal search both asked about this row. This one card answers both.",
+      "refs": {
+        "links": [
+          "https://minnesotapower.blob.core.windows.net/content/Content/Images/Environment/EnergyForward/2025IRP.pdf",
+          "https://www.kaxe.org/local-news/2026-09-11/commission-approves-plan-to-partially-convert-boswell-energy-center-to-natural-gas"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://minnesotapower.blob.core.windows.net/content/Content/Images/Environment/EnergyForward/2025IRP.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plan summary: Boswell Unit 3 refuel, 355 megawatts."
+        },
+        {
+          "url": "https://www.kaxe.org/local-news/2026-09-11/commission-approves-plan-to-partially-convert-boswell-energy-center-to-natural-gas",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Radio report: 'The PUC approved Minnesota Power's plan to refuel Unit 3 with gas by 2030'."
+        }
+      ],
+      "merged_from": [
+        "mn-plans capacity question",
+        "mn-queues-federal status question"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mn:plant:qa-status-1",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100001047926",
+      "plant_name": "Amazon Data Center power station",
+      "concern_type": "Status",
+      "question": "Should the Amazon Data Center power station at Becker move from shelved to cancelled?",
+      "finding": "A Star Tribune article of November 15, 2025 says Amazon abandoned its plans for the Becker data center in May 2025 after the Commission ruled that its 250 diesel generators need a certificate of need. MPR News reported in May 2025 that Amazon was suspending its development in Minnesota. The Commission docket PT7151/CN-24-435 has no filing after July 16, 2025, and Amazon never applied for the certificate.",
+      "recommendation": "Change the status to cancelled with cancellation year 2025, citing the Star Tribune article and the MPR News story. The capacity change from 650 MW to 600 MW is a separate edit on this unit and should be applied either way.",
+      "researcher_notes": "Where to find it:\n- Star Tribune, https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579, the paragraph on Amazon near the top: Amazon abandoned plans for a multibillion dollar data center in Becker in May after regulators ruled it must get a major permit for its 250 diesel generators.\n- MPR News, https://www.mprnews.org/story/2025/05/23/amazon-pulls-back-on-plans-for-large-data-center-in-becker: Amazon is pausing plans to build a large data center in Becker and suspending its development activities in Minnesota. Amazon keeps the land.\n- The eFiling document list for docket PT7151/CN-24-435, read through a real Chrome browser on December 9, 2026: 24 filings, the last a minutes filing of July 16, 2025. The petition of December 27, 2024 says about 250 Tier 4 diesel generators from 250 kW to 2.75 MW, totaling up to 600 MW. The order of April 1, 2025 requires a certificate of need.\n- The two news outlets differ: one says paused, the later one says abandoned. The later report and the silent docket favor cancelled. The status change has two publishers but one of them says only paused, so it is a question, not an edit.\n- Three statewide searches asked about this row. This one card answers them all.",
+      "refs": {
+        "links": [
+          "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+          "https://www.mprnews.org/story/2025/05/23/amazon-pulls-back-on-plans-for-large-data-center-in-becker"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.startribune.com/developer-halts-two-minnesota-data-centers-over-permits-for-backup-generators/601507579",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Star Tribune article of November 2025 on Oppidan. It says 'Amazon abandoned its plans for a Becker data center' and that Amazon 'must get a major state permit for power infrastructure to install 250 diesel generators'."
+        },
+        {
+          "url": "https://www.mprnews.org/story/2025/05/23/amazon-pulls-back-on-plans-for-large-data-center-in-becker",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "MPR News story of May 23, 2025: Amazon is pausing plans to build a large data center in Becker and suspending its development activities in Minnesota. Verified in the plant research."
+        }
+      ],
+      "merged_from": [
+        "mn-records status question",
+        "mn-queues-federal status question"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mn:plant:qa-status-2",
+      "concern_type_raw": "status"
+    },
+    {
+      "gem_plant_id": "L100000401987",
+      "plant_name": "Cambridge Station power plant",
+      "concern_type": "Fuel",
+      "question": "Should the fuel of Cambridge unit GT2 now list fuel oil as well as natural gas?",
+      "finding": "Great River Energy told the commission on June 15, 2026 that the Cambridge 2 unit now has a dual fuel system for natural gas and ultra-low-sulfur diesel, commissioned in fall 2025, and that it burned diesel for 74.42 hours in November 2025 during testing. GEM lists natural gas only.",
+      "recommendation": "Change the fuel of GT2 to natural gas and fuel oil, and cite the June 15, 2026 filing in docket ET2/GS-22-122 for the dual fuel system.",
+      "researcher_notes": "The filing is in the commission eFiling system, which the document verifier cannot read, so it is not cited as a link. It was read from the saved copy. The first page has the report and Table 1. The 2022 application of March 11, 2022 describes the dual fuel burner conversion, a 500,000 gallon fuel oil tank and a 450,000 gallon water tank on page 2. The commission approved the alteration by order dated December 7, 2023.\n- Great River Energy's compliance filing of June 15, 2026 in docket ET2/GS-22-122, eFiling document 20266-232923-01, says the Cambridge Unit 2 peaking plant ran on ultra-low-sulfur diesel only during November 2025, using its new dual-fuel system. Read through a real Chrome browser; the eFiling site blocks the link checker and no saved copy is in the Wayback Machine, so it is not cited as a link.",
+      "refs": {},
+      "verifications": [],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mn:plant:qa-fuel-3",
+      "concern_type_raw": "fuel"
+    },
+    {
+      "gem_plant_id": "L100001047834",
+      "plant_name": "Lyon power station",
+      "concern_type": "other",
+      "question": "Should EIA plant code 69537 be added to the Other IDs of Lyon power station?",
+      "finding": "The EIA-860M file for October 2026 lists plant 69537, Lyon County Generating Station, with two 210 MW gas turbines in Lyon County. It is the same plant as GEM's Lyon power station.",
+      "recommendation": "Type EIA: 69537 into Other IDs for Lyon power station in the web form, keeping anything already there.",
+      "researcher_notes": "Open the EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Planned, rows for plant 69537, generators 1 and 2. The point in that file, 44.226167, -95.75362, is the new location proposed for this plant.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026, sheet Planned, plant 69537 Lyon County Generating Station, two 210 MW gas turbines. Verifier passed on Lyon County Generating Station."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mn:plant:qa-other-4"
+    },
+    {
+      "gem_plant_id": "",
+      "plant_name": "Franklin Heating Station",
+      "concern_type": "existence",
+      "question": "Should Mayo Clinic's Franklin Heating Station in Rochester be added now that its operating and planned units reach 55.1 MW?",
+      "finding": "The EIA-860M file for October 2026 lists plant 54224 with 27.5 MW operating, gas steam turbines and standby diesel engines, and 27.6 MW under construction or approved, a 7.5 MW gas turbine and six diesel engines, 55.1 MW in all. Most units are 2 to 7.5 MW standby engines or steam turbines at a clinic heat plant.",
+      "recommendation": "Add Franklin Heating Station as a new plant once the planned units are built, with the gas and diesel units from the EIA rows, owner Mayo Clinic. Until then leave it out, since the operating units alone are 27.5 MW.",
+      "researcher_notes": "Open the EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. Sheet Operating, plant 54224: DG4 and DG5 at 2 MW, DG8 and DG10 at 3.1 MW, EG1 to EG3 at 2 MW, diesel; GEN1 and GEN2 at 2.5 MW and GEN3 at 6.3 MW, gas steam turbines; GEN6 at 6.5 MW, steam on purchased steam. Sheet Planned: CTG1, a 7.5 MW gas turbine, and EG11 to EG15 at 3.4 MW, diesel, under construction; DG9, 3.1 MW, approved. The Pollution Control Agency record holds the site as site 1829, air permit 10900019; the harvest saved no permit document for it. A Burns and McDonnell project page says Mayo Clinic hired it for a utility master plan that includes upgrades at the station. This is a different plant from GEM's Rochester power station, which is Rochester Public Utilities' planned Mt Simon turbine plant, per the utility's 2025 board presentations.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://burnsmcd.com/projects/utility-master-plan-franklin-heating-station-updates"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026, sheets Operating and Planned, plant 54224 Franklin Heating Station. Verifier passed on Franklin Heating Station."
+        },
+        {
+          "url": "https://burnsmcd.com/projects/utility-master-plan-franklin-heating-station-updates",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Burns and McDonnell project page. It says the Mayo Clinic hired the firm for a utility master plan that included upgrades to the Franklin Heating Station."
+        }
+      ],
+      "merged_from": [
+        "mn-queues-federal Franklin Heating Station watch item",
+        "mn-queues-federal Rochester identity question"
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mn:plant:qa-existence-5"
+    },
+    {
+      "gem_plant_id": "L100000402020",
+      "plant_name": "Cannon Falls energy center",
+      "concern_type": "Capacity (MW)",
+      "question": "Is Cannon Falls 357 MW rather than 346 MW, and is a 45 to 70 MW upsizing planned?",
+      "finding": "Xcel Energy documents give the plant as 356 or 357 MW. GEM has two units of 173 MW, 346 MW in all. A December 2025 Xcel petition proposes upsizing the plant by 45 to 70 MW.",
+      "recommendation": "Check the unit nameplates in the plant's air permit and, if they total 357 MW, correct the unit capacities. Add a Notes line about the proposed 45 to 70 MW upsizing and do not add a unit until the Commission approves it.",
+      "researcher_notes": "The Xcel plan appendices at the link list Cannon Falls in the existing fleet table, which gives 356 MW. The order of April 21, 2025 says '357 MW natural gas combustion-turbine facility located in Cannon Falls'. The December 3, 2025 expedited study petition, PDF page 14, says the project 'involves upsizing the existing 357 MW natural gas facility to add between 45 and 70 MWs'. Both documents are on the eFiling site. This is an upsizing of an existing plant, not a new plant.",
+      "refs": {
+        "links": [
+          "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Resource%20Plans/02%202024%20to%202040%20Upper%20Midwest%20IRP%20Appendices%20A%20thru%20N.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Resource%20Plans/02%202024%20to%202040%20Upper%20Midwest%20IRP%20Appendices%20A%20thru%20N.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Appendices A to N, Table H-3 existing fleet lists Cannon Falls at 356 MW."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mn:plant:qa-capacity-6",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100000402093",
+      "plant_name": "Faribault energy park",
+      "concern_type": "other",
+      "question": "Should Faribault energy park carry a Notes line about the planned 2030 combustion turbine replacement?",
+      "finding": "The Minnesota Municipal Power Agency plan says it is working with General Electric to replace the combustion turbine at the park by 2030, adding about 62 MW of summer accredited capacity, with a hydrogen ready unit. GEM has one 335 MW combined cycle unit.",
+      "recommendation": "Add a Notes line at the top of the Notes box with the planned replacement and do not change the unit until the agency names a new capacity.",
+      "researcher_notes": "Open the agency plan at the link, PDF pages 40 and 41, section on the Faribault Energy Park. It says 'MMPA is working with the original equipment manufacturer, General Electric, to replace the combustion turbine at FEP. The upgrade is anticipated to be complete in 2030.' The plan gives the park as 263 MW summer and 293 MW winter, and GEM has 335 MW. The 335 MW may be nameplate. Notes are additive and newest on top.",
+      "refs": {
+        "links": [
+          "https://www.mmpa.org/wp-content/uploads/2025/08/2025-MMPA-IRP-FINAL-PUBLIC.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.mmpa.org/wp-content/uploads/2025/08/2025-MMPA-IRP-FINAL-PUBLIC.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plan: 'replace the combustion turbine at FEP' and the Minnesota River Station section."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mn:plant:qa-other-7",
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100001047810",
+      "plant_name": "Minnesota River power station",
+      "concern_type": "Capacity (MW)",
+      "question": "Is the Minnesota River Station 44 MW rather than 49 MW?",
+      "finding": "The Minnesota Municipal Power Agency plan lists the Minnesota River Station in Chaska at 44 MW, a summer accredited figure. The 2024 air permit describes one 48.7 MW simple cycle combustion turbine.",
+      "recommendation": "Keep the capacity at 49 MW, the permit's 48.7 MW rounded. The 44 MW in the plan is an accredited rating, not nameplate.",
+      "researcher_notes": "Open the agency plan at the link, section on the Minnesota River Station. The plan gives summer accredited figures, so the nameplate may be higher than 44 MW. The Pollution Control Agency permit of September 25, 2024, 01900059-102, facility description, read from the saved harvest copy of the record at https://webapp.pca.state.mn.us/wimn/site/52601: \"MRS produces electricity with one 48.7 megawatt (MW) simple cycle combustion turbine.\" The record site blocks the link checker, so the permit is not cited as a link.",
+      "refs": {
+        "links": [
+          "https://www.mmpa.org/wp-content/uploads/2025/08/2025-MMPA-IRP-FINAL-PUBLIC.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.mmpa.org/wp-content/uploads/2025/08/2025-MMPA-IRP-FINAL-PUBLIC.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Plan lists the Minnesota River Station among the agency's gas plants."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-mn:plant:qa-capacity-8",
+      "concern_type_raw": "capacity",
+      "irp": true
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "plant_id": "L100000103997",
+  "plant_name": "Black Dog Generating Station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403253",
+   "unit_name": "6-1",
+   "findings": {
+    "Planned retire": {
+     "value": "2058",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The plan still holds.\n\nPlanned retire:\n- The EIA-860M table for October 2026, Operating sheet, plant 1904 Black Dog, generator 6-1: status operating, nameplate 238.0 MW, operating April 2018, planned retirement December 2058."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- The EIA-860M table for October 2026, Operating sheet, plant 1904, generator 6-1 reads 'Operating'."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating with the 2058 retirement unchanged. I found no owner change or mothballing. No document states Backup Power, so it is left as is."
+  },
+  {
+   "gem_unit_id": "G100000401632",
+   "unit_name": "BDS0",
+   "findings": {
+    "Planned retire": {
+     "value": "2031",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The plan still holds.\n\nPlanned retire:\n- The EIA-860M table for October 2026, Operating sheet, plant 1904, generators 2 (136.9 MW, steam) and 5 (187.9 MW, turbine), unit code BDS0: both operating with planned retirement December 2031."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- The EIA-860M table for October 2026, plant 1904, generators 2 and 5 read 'Operating'."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating with the 2031 retirement unchanged. I found no owner change or mothballing. No document states Backup Power, so it is left as is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401632",
+   "concern_type": "conversion-link",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did BDS0 replace at Black Dog?",
+   "finding": "A 2002 repowering replaced the original coal Units 1 and 2 with the combined cycle unit. In GEM the matching retired coal unit is G100000100948, named Unit 2, 81 MW, started 1952 and retired 2002.",
+   "recommendation": "Set the replacement link on BDS0 to G100000100948. The original coal Unit 2 steam turbine was kept and now runs from the new unit's steam, so no separate GEM unit exists for it.",
+   "note": "Open the Power Magazine story at https://www.powermag.com/xcel-energy-to-close-minnesota-coal-plant/. It says 'A repowering project completed in 2002 replaced the original Units 1 and 2 with a 162-MW natural gas combined cycle plant; steam from Unit 5's steam generator powers the original Unit 2 steam turbine.' The EIA-860M table for October 2026 shows retired coal generator 1 at 81 MW, 1952 to June 2002. The 2019 Power Engineering story at https://www.power-eng.com/emissions/black-dog-demolition-close-up-and-precise/ says the conversion began in 1999 when two units were replaced with gas units. GEM's coal row named Unit 2 matches the 81 MW and 1952 to 2002 dates, so it is the best fit.",
+   "refs": [
+    "https://www.powermag.com/xcel-energy-to-close-minnesota-coal-plant/",
+    "https://www.power-eng.com/emissions/black-dog-demolition-close-up-and-precise/"
+   ],
+   "proposed_value": {
+    "Conversion from/replacement of (GEM unit ID)": "G100000100948"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, loaded; rows read from the file."
+  },
+  {
+   "url": "https://www.powermag.com/xcel-energy-to-close-minnesota-coal-plant/",
+   "used_for": [
+    "conversion-link"
+   ],
+   "outcome": "verified",
+   "note": "Names the 2002 repowering."
+  },
+  {
+   "url": "https://www.power-eng.com/emissions/black-dog-demolition-close-up-and-precise/",
+   "used_for": [
+    "conversion-link"
+   ],
+   "outcome": "verified",
+   "note": "Existing source."
+  },
+  {
+   "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "used_for": [
+    "lead"
+   ],
+   "outcome": "not relevant",
+   "note": "Queue entry J863 is a withdrawn 2017 request, not read further because it does not change either unit."
+  }
+ ]
+}

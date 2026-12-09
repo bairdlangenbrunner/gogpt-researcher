@@ -1,0 +1,227 @@
+{
+ "meta": {
+  "plant_id": "L100000402137",
+  "plant_name": "Blue Lake power station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:42:21-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414304",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Backup Power Data Source"
+   ],
+   "notes": "Retired in May 2025 per the EIA-860M table for October 2026, Retired sheet, plant 8027, generator 1. Nothing else to change."
+  },
+  {
+   "gem_unit_id": "G100000414303",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Backup Power Data Source"
+   ],
+   "notes": "Retired in May 2025 per the EIA-860M table for October 2026, Retired sheet, plant 8027, generator 2. Nothing else to change."
+  },
+  {
+   "gem_unit_id": "G100000414302",
+   "unit_name": "3",
+   "findings": {},
+   "not_found": [
+    "Backup Power Data Source"
+   ],
+   "notes": "Retired in May 2025 per the EIA-860M table for October 2026, Retired sheet, plant 8027, generator 3. Nothing else to change."
+  },
+  {
+   "gem_unit_id": "G100000414301",
+   "unit_name": "4",
+   "findings": {},
+   "not_found": [
+    "Backup Power Data Source"
+   ],
+   "notes": "Retired in May 2025 per the EIA-860M table for October 2026, Retired sheet, plant 8027, generator 4. Nothing else to change."
+  },
+  {
+   "gem_unit_id": "G100000403254",
+   "unit_name": "7",
+   "findings": {
+    "Planned retire": {
+     "value": "2029",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 8027, generator 7, status OP, nameplate 166.3 MW, operating year 2005, planned retirement month 12 and year 2029. GEM already shows 166.0 MW, so capacity is left alone.\n\nPlanned retirement:\n- The EIA row gives December 2029. The human adds a new scheduled retirement event with Event Year 2029 and Source Year 2026.\n\nStill operating:\n- The same row shows status operating, so no retirement or mothballing is reported. I found no ownership change."
+    }
+   },
+   "not_found": [
+    "Backup Power Data Source"
+   ],
+   "notes": "Still operating per the EIA table for October 2026, with planned retirement December 2029. I found no Xcel document that states the retirement plan, so the 2029 date rests on the EIA table alone."
+  },
+  {
+   "gem_unit_id": "G100000403255",
+   "unit_name": "8",
+   "findings": {
+    "Planned retire": {
+     "value": "2029",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 8027, generator 8, status OP, nameplate 166.3 MW, operating year 2005, planned retirement month 12 and year 2029. GEM already shows 166.0 MW, so capacity is left alone.\n\nPlanned retirement:\n- The EIA row gives December 2029. The human adds a new scheduled retirement event with Event Year 2029 and Source Year 2026.\n\nStill operating:\n- The same row shows status operating, so no retirement or mothballing is reported. I found no ownership change."
+    }
+   },
+   "not_found": [
+    "Backup Power Data Source"
+   ],
+   "notes": "Still operating per the EIA table for October 2026, with planned retirement December 2029. I found no Xcel document that states the retirement plan, so the 2029 date rests on the EIA table alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414304",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document stating Backup Power for Blue Lake unit 1?",
+   "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+   "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+   "note": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000414303",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document stating Backup Power for Blue Lake unit 2?",
+   "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+   "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+   "note": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000414302",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document stating Backup Power for Blue Lake unit 3?",
+   "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+   "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+   "note": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000414301",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document stating Backup Power for Blue Lake unit 4?",
+   "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+   "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+   "note": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403254",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document stating Backup Power for Blue Lake unit 7?",
+   "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+   "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+   "note": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403255",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document stating Backup Power for Blue Lake unit 8?",
+   "finding": "The EIA-860M table for October 2026 lists plant 8027 as an electric utility generating plant, but no table or permit text I could open says whether the unit is backup power. The Minnesota Pollution Control Agency permit pages for Xcel Energy Blue Lake sit behind a bot check and the saved index only gave equipment sizes.",
+   "recommendation": "Leave Backup Power as no. I looked in the EIA-860M table for October 2026 and the harvested air permit index for site 1860 and found no document that states it.",
+   "note": "Looked at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the harvested permit index at scopes/us-mn/work/permits/L100000402137.md. The permit PDF 13900010-106 dated September 25, 2026 was not read in full. Nothing was found that states Backup Power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [
+  {
+   "gem_plant_id": "L100000402137",
+   "monitor_kind": "existing_plant",
+   "monitor_reason": "Three new gas engines at Blue Lake total about 29 MW, under the 50 MW bar.",
+   "recheck_by": "2027-06",
+   "watch_case": "under_threshold",
+   "capacity_mw": 29.4,
+   "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 8027, lists generators BLL09, BLL10 and BLL11 as natural gas internal combustion engines of 9.8 MW each, operating since December 2025. The air permit index says three dual-fuel engine generators rated 9.37 MW each. Together they are under 50 MW, so they are not added.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Planned retire",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 8027 rows from the downloaded file."
+  },
+  {
+   "url": "https://webapp.pca.state.mn.us/wimn/site/1860",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "blocked",
+   "note": "Page is drawn by script and the plain fetch returned only a loading shell. The harvested index was used instead."
+  }
+ ]
+}

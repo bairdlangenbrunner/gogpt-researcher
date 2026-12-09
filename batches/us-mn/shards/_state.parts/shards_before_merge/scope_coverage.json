@@ -1,0 +1,176 @@
+[
+ {
+  "id": "mpca-wimn",
+  "role": "permit_record",
+  "name": "MPCA What's in My Neighborhood (WIMN), the complete record of every air permit, permit action and permit document in Minnesota",
+  "url": "https://webapp.pca.state.mn.us/wimn",
+  "what": "Use scopes/us-mn/work/permits/<plant_id>.md from scopes/us-mn/harvest_permits.py. The MPCA is the only air permit agency in the state. harvest_permits.py searches the public service behind the site (services.pca.state.mn.us/api/v1/wimn) by name for every GEM plant, by owner for the power companies, by city for the data center cities and by data center words statewide, reads each air site's activities, permit actions and documents, and saves the newest permit files. Permit files and the service answer only a real Chrome that has passed the agency's bot check (curl gets a captcha page), so the harvester drives Chrome through scopes/us-mn/mn_browser.py and takes the shared Chrome lock. Sites that look like power or data center sites and match no GEM plant are in work/permits/_unmatched.md.",
+  "proof": {
+   "kind": "html",
+   "expect": "Neighborhood"
+  },
+  "human_wall": "Nothing for a person to do while Chrome is installed on the machine that runs the harvest. If Chrome is not available, a person opens the site in a browser, searches the plant or owner name, and saves the permit PDFs from the plant's Documents tab; no script signs in because the site needs no sign-in."
+ },
+ {
+  "id": "mpca-wimn-service",
+  "role": "permit_record",
+  "name": "MPCA WIMN data service (the JSON the site reads: sites, activities, permit actions, documents)",
+  "url": "https://services.pca.state.mn.us/api/v1/wimn/sites?nameSearchString=black%20dog&activityTypeCode=AQ&format=json",
+  "what": "The service answers JSON through a real Chrome only. A plain request, curl_cffi and a replayed Chrome cookie all get the agency's captcha page (tried 2026-12-09). The harvester reads it through mn_browser.py and caches every answer under scopes/us-mn/work/permits/api/.",
+  "proof": {
+   "kind": "json",
+   "expect": "siteId"
+  },
+  "human_wall": "A person with Chrome can open the address above (change nameSearchString) and read the JSON; the harvester does the same through its own Chrome, so a person needs to step in only when Chrome fails to start."
+ },
+ {
+  "id": "mpca-public-notices",
+  "role": "permit_notices",
+  "name": "MPCA public notices and comment pages (draft air permits, technical support documents)",
+  "url": "https://comment.pca.state.mn.us/projects",
+  "what": "harvest_permits.py reads the project list and every air permit page (slug ending air-permit), keeps the ones that name a power plant, a data center or a GEM plant, and downloads the public notice, draft permit and technical support document PDFs. Plain requests work. The feed lists only permits that went to public notice, so the permit record entries above cover the rest.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air Permit"
+  }
+ },
+ {
+  "id": "mpca-eqb",
+  "name": "Environmental Quality Board project search (environmental assessment worksheets, areawide reviews, impact statements)",
+  "url": "https://web-api.pca.state.mn.us/eqb-submittal/projects/search/50?title=data%20center",
+  "what": "harvest_permits.py searches the plain JSON service by data center, generator, power plant, natural gas, peaking, turbine, battery and cogeneration words since 2023, and by plant name, and lists every project with its summary, comment dates and project page. A data center or a gas plant goes through this review before its air permit.",
+  "proof": {
+   "kind": "json",
+   "expect": "projectTitle"
+  }
+ },
+ {
+  "id": "mpca-application-trackers",
+  "name": "MPCA air permit application tracker and air permits received dashboards (Tableau)",
+  "url": "https://data.pca.state.mn.us/views/Permitapplicationtracker/PermitApplicationTracker",
+  "what": "A Tableau dashboard of permit applications by status. The csv export gives only a summary count, not the rows, and the view loads behind the same captcha, so it is not read. New data center and power plant applications show first in the public notice list and the Environmental Quality Board search.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person opens the dashboard in a browser, filters to electricity generation and data processing, and copies the application rows (company, city, permit type, date received) into a note, or asks the MPCA air permit unit for the list. Three routes were tried on 2026-12-09: the page, the csv export and the underlying data call."
+ },
+ {
+  "id": "puc-efiling",
+  "name": "Minnesota Public Utilities Commission eFiling (certificates of need, site permits, resource plans, large load tariffs and every filing)",
+  "url": "https://efiling.web.commerce.state.mn.us/documents?doSearch=true&dockets=25-145",
+  "what": "Use batches/us-mn/harvest/psc_dockets.md from scopes/us-mn/harvest_psc.py. It reads the docket list service (/api/dockets) by docket type (CN, GS, RP, CG, ESS, PA) and year and by about 55 description words, the document table of every power docket, and downloads the key filings. The site answers only a real Chrome (Cloudflare Turnstile); harvest_psc.py drives one through mn_browser.py. The old edockets address no longer connects. The Commission's own docket page (puc.eip.mn.gov) lists the same projects.",
+  "proof": {
+   "kind": "html",
+   "expect": "Search Documents"
+  },
+  "human_wall": "Nothing while Chrome runs. If it does not, a person opens a docket's filing list in a browser and saves the application, order and plan PDFs; no sign-in is needed."
+ },
+ {
+  "id": "puc-irp-page",
+  "name": "Minnesota PUC resource plan status page",
+  "url": "https://mn.gov/puc/activities/economic-analysis/planning/irp/",
+  "what": "The Commission's list of every utility's plan, the order dates and the next plan due dates. Use scopes/us-mn/irp_plans.json, which holds each utility's docket, confirmed against the docket list on 2026-12-09.",
+  "proof": {
+   "kind": "html",
+   "expect": "Resource Plan"
+  }
+ },
+ {
+  "id": "puc-power-plants",
+  "name": "Minnesota PUC and Energy Environmental Review and Analysis (EERA) power plant projects page",
+  "url": "https://puc.eip.mn.gov/power-plants",
+  "what": "The projects page lists every power plant siting docket with its permit status. The EERA site (mn.gov/eera) with the draft environmental documents is behind the same bot check as the MPCA; tried 2026-12-09: a plain request, curl_cffi and Chrome with the cookie replayed, all captcha pages. The eFiling docket reads cover the same documents.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person opens the EERA project page for a plant (mn.gov/eera) in a browser and saves the draft environmental assessment or site permit if the sweep needs a document that is not in the eFiling docket."
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list for Minnesota electric power and data processing facilities",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=MN&p_sic=4911&p_act=Y",
+  "what": "A cross-check of the permit lists, never a citation for a plant value. harvest_permits.py reads SIC 4911, 4931 and 7374 and lists the facilities that match no WIMN site by name in work/permits/_unmatched.md.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "queues-miso",
+  "name": "MISO generator interconnection queue (Xcel Energy, Minnesota Power, Great River Energy, Otter Tail, SMMPA and the municipal power agencies are in MISO)",
+  "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+  "what": "Use batches/us-mn/harvest/queues.json from pull_queues.py --state MN (anonymous JSON). Answer every live gas, oil or fuel-blank request at 50 MW or of unknown size under queues. The Minnesota counties of Xcel and Otter Tail's western load also touch SPP, which this scope does not read; a market with no reader is read by hand and answered as market SPP.",
+  "proof": {
+   "kind": "json",
+   "expect": "projectNumber",
+   "sample": "https://www.misoenergy.org/api/giqueue/getprojects"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Minnesota utility, cooperative and power agency resource plans",
+  "url": "https://efiling.web.commerce.state.mn.us/documents?doSearch=true&dockets=24-67",
+  "what": "Use scopes/us-mn/irp_plans.json: Xcel Energy (E002/RP-24-67, next plan E002/RP-26-212), Minnesota Power (E015/RP-25-127), Otter Tail (E017/RP-26-90), Great River Energy (ET2/RP-26-145), SMMPA, MMPA, MRES, Dairyland, Basin and Minnkota, read in full by irp_plans.py with every alternative portfolio. The small municipals have no plan on file; the local records step reads their board minutes.",
+  "proof": {
+   "kind": "html",
+   "expect": "Search Documents"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Minnesota in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM does not list, every planned unit at a plant it does, and every retirement since 2020.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Minnesota data center gas generation and backup fleets",
+  "url": "https://www.cleanview.co/data-centers/minnesota",
+  "what": "Use work/permits/_data_centers.md from data_center_fleets.py --state Minnesota, then the filings and news for every lead in plan.md (Amazon Becker, Microsoft Becker, Tract Farmington and Cannon Falls, Meta Rosemount, Google Hermantown and Pine Island, Scannell Monticello, Oppidan Hampton and North Mankato, Archer Faribault, Geronimo Nobles County). Cleanview is a lead site and never the only support for a value. Every site at the threshold is answered under data_centers.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "industrial-cogeneration",
+  "name": "Industrial cogeneration and captive plants in Minnesota (taconite, refinery, paper, ethanol, food)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "From the EIA-860M operating sheet and the WIMN permits by SIC, list every industrial site with gas or oil generators at 50 MW summed nameplate (Flint Hills Pine Bend is in GEM; Rapids Energy Center at Grand Rapids and the Iron Range sites are not confirmed) and settle each as an add, in GEM, or under threshold.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "captive-lng-sheet",
+  "name": "Captive LNG workbook rows for Minnesota",
+  "url": "https://www.eia.gov/",
+  "what": "Use work/captive_us-minnesota.json from captive_lng.py --state Minnesota.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "local-records",
+  "role": "local_records",
+  "name": "City and county meeting records (agendas, packets, minutes, rezonings, conditional use permits, environmental reviews, tax abatements)",
+  "url": "https://webapi.legistar.com/v1/dakota/events",
+  "what": "Use batches/us-mn/harvest/local_records.md from scopes/us-mn/harvest_local.py: AgendaCenter pages for Monticello, Becker, Owatonna, Sherburne County, Wright County and Goodhue County, Farmington's CivicWeb portal, Hermantown's CivicClerk, the Legistar APIs for Dakota County, Northfield and Olmsted County, every file since 2024-01-01 searched for each GEM plant, lead and power or data center term. Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "json",
+   "expect": "EventId"
+  },
+  "human_wall": "Rosemount (Meta), Faribault (Archer), Rochester, North Mankato, Cannon Falls (Tract), Pine Island (Google), Hampton (Oppidan), Elk River, Lyon County and Marshall, Steele County, St. Louis County and Duluth and Hibbing, Nobles County, and Olmsted County after March 2026 (PrimeGov) have no archive a script reaches on 2026-12-09, or did not connect. A person, or the sweep by hand for the leads in that place only, opens each body's meeting page and searches for the plant or lead name. The reasons for each place are in the not_posted list of local_records.json."
+ },
+ {
+  "id": "state-news",
+  "name": "Minnesota news for power plant and data center announcements (Star Tribune, MPR News, Minnesota Reformer, Energy News Network, Utility Dive, Duluth News Tribune, Mankato Free Press, local papers)",
+  "url": "https://www.startribune.com/search/?q=data+center+natural+gas",
+  "what": "Search each for gas plant, power plant, combustion turbine, generators and data center since 2024-01-01, and chase every story to the primary document.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

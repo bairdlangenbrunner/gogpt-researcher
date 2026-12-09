@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "plant_id": "L100000409229",
+  "plant_name": "St Bonifacius power station",
+  "state": "Minnesota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T13:44:13-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414073",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 still lists the unit as operating.\n\nWhere to find it:\n- Plant 6824, St Bonifacius, generator 1, status (OP) Operating, nameplate 61.2 MW, Petroleum Liquids, energy source DFO, prime mover GT, operating year 1978, owner Great River Energy. The row is Operating, not Standby/Backup."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The table for October 2026 does not mark the unit as standby or backup.\n\nWhere to find it:\n- Plant 6824, St Bonifacius, generator 1, status (OP) Operating, nameplate 61.2 MW, Petroleum Liquids, energy source DFO, prime mover GT, operating year 1978, owner Great River Energy. The row is Operating, not Standby/Backup."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "No retirement, planned retirement date, mothballing or owner change was found. The EIA table shows no planned retirement. The Minnesota Pollution Control Agency air permit reissued on January 17, 2025 (site 721 at https://webapp.pca.state.mn.us/wimn/site/721, document 01900010-102-AQPERMIT.PDF) is active to January 2030 and still lists the turbines."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414073",
+   "concern_type": "Capacity (MW)",
+   "question": "Does St Bonifacius have two turbines, and is 61.2 MW the right size?",
+   "finding": "The January 17, 2025 air permit says two turbines each power a generator of approximately 72 MW. The EIA-860M table lists one generator at 61.2 MW. Great River Energy's 2026 resource plan lists one unit at 75 MW.",
+   "recommendation": "Ask the project manager to read the air permit at https://webapp.pca.state.mn.us/wimn/site/721 and decide whether to add a second unit or change the capacity. Leave it as is until then.",
+   "note": "Where to find it:\n- Open the permit document 01900010-102-AQPERMIT.PDF from the site page at https://webapp.pca.state.mn.us/wimn/site/721. The Facility Description says 'turbines power a single electric generator with an output capacity of approximately 72 megawatt (MW)'. The emissions table says 'Highest emissions occur at 64MW of generator load for both units'.\n- Open the Great River Energy plan, saved copy in the project files, table of existing units: 'St. Bonifacius Station, 1, P&W FT4000, FO, 75'.\nI did not open the permit again through a verified link, so this is a question and not a change.",
+   "refs": [],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 6824 row read in python."
+  }
+ ]
+}
