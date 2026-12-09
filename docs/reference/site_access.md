@@ -189,6 +189,21 @@ What this covers: permits and applications that went on public notice. A permit 
 - Public comment documents at comment.pca.state.mn.us link to viewer pages; the file itself is the same address with `/download` added.
 - The agency's Tableau trackers export only a count, and the Environmental Review program (EERA) pages gave nothing a script can read after three routes.
 
+## New Jersey and Delaware (probed 2026-12-09)
+
+- The Department of Environmental Protection registry is an ArcGIS layer (layer 15, about 17,000 rows) and reads without a key. NJEMS, mapsdep.nj.gov, the Board of Public Utilities Public Access site and Delaware's DelaFile need a TLS-impersonating session (curl_cffi with `impersonate="chrome"`).
+- DataMiner searches and the department's public notice pages sit behind Imperva, which refuses POST on every route tried; the Wayback Machine has only a 2023 copy of the notices.
+- Delaware's DNREC Environmental Navigator times out on every route, and its Wayback copy is a 404. The DNREC notice feed reads fine.
+- `access_check.py` can hang on an nj.gov entry that needs the Chrome clearance step while another harvest holds the shared Chrome lock. Run it when no Chrome harvest is running.
+
+## Connecticut and Massachusetts (probed 2026-12-09)
+
+- mass.gov pages need a TLS-impersonating session (`cf_impersonate` in `fetch.py`, curl_cffi with `impersonate="chrome"`).
+- The Massachusetts Department of Public Utilities Fileroom list (`GetAll`, about 11,650 dockets) answers only with the public `x-api-key` header the page's own script sends. Its filings and documents did not download on three routes.
+- ISO New England's public interconnection queue file (xlsx) downloads without a sign-in. `pull_queues.py` has no reader for it yet, so each state reads it by hand and answers it as `market ISO-NE`.
+- The Connecticut Siting Council docket and petition lists are static pages. The Public Utilities Regulatory Authority search is an XPages app capped at 100 results and is not scripted.
+- Connecticut posts minor-source air permits nowhere online; only Title V permits and New Source Review PDFs for some sources are on the Department of Energy and Environmental Protection site.
+
 ## Archive tips
 
 - The archive's index (CDX) lists every saved copy: `http://web.archive.org/cdx/search/cdx?url=<address>&filter=statuscode:200&collapse=digest&fl=timestamp,original`. Add `&matchType=prefix` to list every saved page under a folder, which finds moved or renamed documents on a dead site.

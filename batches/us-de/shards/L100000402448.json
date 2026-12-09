@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "plant_id": "L100000402448",
+    "plant_name": "Delaware City Plant power station",
+    "state": "Delaware",
+    "mode": "update",
+    "model": "sonnet",
+    "generated": "2026-12-09T15:55:28-05:00",
+    "done": true,
+    "urls_attempted": 2,
+    "urls_verified": 2
+  },
+  "units": [
+    {
+      "gem_unit_id": "G100000403881",
+      "unit_name": "CT1",
+      "findings": {
+        "Status": {
+          "value": "operating",
+          "refs": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ],
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 52193 (Delaware City Plant), generator CT1, nameplate 92.0 MW, status (OP) Operating, operating year 2000. I read this row from the downloaded file. No retirement, planned retirement or change of owner is listed."
+        }
+      },
+      "not_found": [
+        "Backup Power"
+      ],
+      "notes": "The unit is unchanged in the October 2026 EIA table. EIA's Sector column reads Industrial CHP for the whole plant. No document was found that states a Backup Power value, so the current value of no is left alone."
+    },
+    {
+      "gem_unit_id": "G100000403882",
+      "unit_name": "CT2",
+      "findings": {
+        "Status": {
+          "value": "operating",
+          "refs": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ],
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 52193 (Delaware City Plant), generator CT2, nameplate 92.0 MW, status (OP) Operating, operating year 2000. I read this row from the downloaded file. No retirement, planned retirement or change of owner is listed."
+        }
+      },
+      "not_found": [
+        "Backup Power"
+      ],
+      "notes": "The unit is unchanged in the October 2026 EIA table. EIA's Sector column reads Industrial CHP for the whole plant. No document was found that states a Backup Power value, so the current value of no is left alone."
+    },
+    {
+      "gem_unit_id": "G100000409570",
+      "unit_name": "G3",
+      "findings": {
+        "Status": {
+          "value": "mothballed",
+          "refs": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ],
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true
+            }
+          ],
+          "tier": "high",
+          "independent": false,
+          "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, plant 52193 (Delaware City Plant), generator G3, nameplate 75.0 MW, status (SB) Standby/Backup, operating year 1961. I read this row from the downloaded file. EIA calls this standby, available for service but not normally used. That matches mothballed."
+        }
+      },
+      "not_found": [
+        "Backup Power",
+        "Status Detail date for the mothballed step"
+      ],
+      "notes": "The unit is unchanged in the October 2026 EIA table. EIA's Sector column reads Industrial CHP for the whole plant. No document was found that states a Backup Power value, so the current value of no is left alone. The EIA monthly tables for December 2020, January 2021, July 2021, December 2021 through December 2024, January to March 2025 and October 2026 all show G3 as standby. The earliest table I could read that lists it is December 2020, so the step began in or before December 2020. No document giving the date it began was found,."
+    }
+  ],
+  "plant_findings": {},
+  "qa": [
+    {
+      "gem_unit_id": "G100000409570",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did the refinery's 75 MW G3 unit go to standby, so that the mothballed step can be dated in Status Detail?",
+      "finding": "Every EIA monthly generator file from December 2020 to October 2026 lists G3 at plant 52193 as standby, available but not normally used, and none gives the month it began. The state's 2020 proposed Title V permit for the refinery, page 413, still says the refinery runs four boilers and their turbine generators as baseload units. No document found dates the change.",
+      "recommendation": "Keep G3 at mothballed and leave Status Detail unchanged. Add the dated step only when the refinery or the state names the month G3 went to standby.",
+      "note": "Where I looked: the EIA monthly generator files for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) and December 2020 (https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx), Operating sheet, plant 52193, generator G3, and the files between them; each reads standby. The files before July 2020 use another layout and G3 was not found in them. The state environmental agency's proposed Title V permit renewal for Delaware City Refining Company, from the 2020 hearing (https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf), page 413, Attachment H, says the refinery operates four boilers and their associated turbine generators as baseload generators. It gives no standby date for any turbine. The state's facility permit system, Environmental Navigator, did not answer on three tries and its Wayback copy is a 404, so later permit actions were not read. A status change with no dated document stays a question.",
+      "refs": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+        "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+        "https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf"
+      ],
+      "verifications": [
+        {
+          "url": "https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Proposed Title V permit renewal AQM-003/00016 for Delaware City Refining Company, page 413, Attachment H: 'DCRC operates four boilers and their associated turbine generators as baseload generators'. Checker passed on that phrase."
+        }
+      ]
+    }
+  ],
+  "monitor": [],
+  "newunits": [],
+  "entities": [],
+  "source_log": [
+    {
+      "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "used_for": [
+        "Status"
+      ],
+      "outcome": "verified",
+      "note": "EIA-860M October 2026, read rows for plant 52193."
+    },
+    {
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+      "used_for": [
+        "Status"
+      ],
+      "outcome": "verified",
+      "note": "EIA-860M December 2020 shows G3 as standby."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "dnrec-notices",
+    "role": "permit_notices",
+    "name": "DNREC public notices: air quality (AQ) and Coastal Zone Act (CCE) notices, with the draft permit documents",
+    "url": "https://dnrec.delaware.gov/wp-json/wp/v2/public-notices?per_page=1&_fields=id,slug,link",
+    "what": "Use scopes/us-de/work/permits/<plant_id>.md, _notices.md and _unmatched.md from scopes/us-de/harvest_permits.py. It reads the whole public notice feed through the site's WordPress service (1,334 items on 2026-12-09, 206 air and Coastal Zone notices since 2025-06-01), keeps the air and Coastal Zone notices, matches them to GEM plants, reads the documents of the power or data center notices and lists unmatched ones. The Spanish copies are skipped.",
+    "proof": {
+      "kind": "json",
+      "expect": "slug"
+    }
+  },
+  {
+    "id": "dnrec-permit-record",
+    "role": "permit_record",
+    "name": "DNREC air permit record: the notice feed plus EPA ECHO (Delaware has no public permit search a script can use)",
+    "url": "https://dnrec.delaware.gov/air/permits/",
+    "what": "Delaware posts a permit only when it goes to public notice, so the notice feed is the open record of new permits and changes (every permit action the state publishes). The facility-level record of issued permits is DNREC's Environmental Navigator, which does not answer from this network (see the wall). harvest_permits.py searches the feed by name for every GEM plant and lead, adds EPA ECHO's facility list (16 SIC 4911 facilities) and writes batches/us-de/harvest/facilities.json for data_center_fleets.py.",
+    "proof": {
+      "kind": "html",
+      "expect": "Air"
+    },
+    "human_wall": "A person opens DNREC Environmental Navigator (apps.dnrec.delaware.gov/EnvironmentalNavigator) from a network that reaches it, searches each GEM plant and each data center site in _unmatched.md, and saves the permit and the equipment list. Every route from this machine timed out at connect (curl, browser-impersonating requests and the Wayback copy gives a 404)."
+  },
+  {
+    "id": "echo",
+    "name": "EPA ECHO air facility list and detailed facility reports for Delaware electric power facilities (cross-check, never a citation for a plant value)",
+    "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=DE&p_sic=4911&p_act=Y",
+    "what": "harvest_permits.py reads this anonymous service (16 facilities on 2026-12-09) and attaches each row to its plant by name.",
+    "proof": {
+      "kind": "json",
+      "expect": "Success"
+    }
+  },
+  {
+    "id": "depsc-delafile",
+    "name": "Delaware Public Service Commission DelaFile: docket list, docket sheets and filed documents (delafile.delaware.gov)",
+    "url": "https://delafile.delaware.gov/",
+    "what": "Use batches/us-de/harvest/psc_dockets.json and .md from scopes/us-de/harvest_psc.py. It posts the docket search by utility type (electric, renewable energy, gas), pages the whole list since 2025-01-01 through the site's GetDockets service, keeps the generation captions, opens each docket sheet and reads the filed PDFs. It needs a browser-impersonating session. The large load docket 25-0826 and the Delmarva fuel cell tariff docket 25-0484 are read as seeds.",
+    "proof": {
+      "kind": "html",
+      "expect": "DelaFile"
+    }
+  },
+  {
+    "id": "depsc-electric-page",
+    "name": "PSC electric regulation page (Delmarva's resource plan and the supply cases)",
+    "url": "https://depsc.delaware.gov/electric-regulation/",
+    "what": "Lists Delmarva's resource plan (filed 2016-11-30) and links to the supply cases. Read for any newer plan.",
+    "proof": {
+      "kind": "html",
+      "expect": "Integrated Resource Plan"
+    }
+  },
+  {
+    "id": "queues-pjm",
+    "name": "PJM generator interconnection queue (Delaware is in PJM: Delmarva Power zone)",
+    "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+    "what": "Use batches/us-de/harvest/queues.json from pull_queues.py --state DE. Two live gas requests on 2026-12-09: C01-1793 at Reybold 138 kV (65.7 MW, New Castle County, in service 2029) and C01-1214 at Kent 69 kV (4 MW). Also check the reported 1,450 MW gas request at the Indian River site. Settings and patterns are in scopes/us-de/queues.json.",
+    "proof": {
+      "kind": "html",
+      "expect": "Service Request"
+    }
+  },
+  {
+    "id": "irp-plans",
+    "name": "Delaware resource plans: Delmarva Power's plan, the municipal and cooperative plans, DNREC's grid analysis and the state energy plan",
+    "url": "https://depsc.delaware.gov/wp-content/uploads/sites/54/2017/03/DPL-Public-IRP-113016.pdf",
+    "what": "Use scopes/us-de/irp_plans.json. Read each in full and answer each in coverage.json under irp_plans.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "county-land-use",
+    "role": "local_records",
+    "name": "City and county planning records (agendas, packets, minutes, rezonings, conditional use permits, subdivision plans, building permits, tax abatements): New Castle, Kent and Sussex counties, Dover, Delaware City, Smyrna, Millsboro",
+    "url": "https://www.newcastlede.gov/AgendaCenter",
+    "what": "Use batches/us-de/harvest/local_records.md from scopes/us-de/harvest_local.py: the agenda centers of New Castle County, Kent County, Sussex County, Dover, Delaware City, Smyrna and Millsboro, newest files first with a cap on files per body. Bodies the script cannot read are listed in the harvest file as not scripted with the reason and the address a person opens. These local records are opened for every lead and every in-development plant in the state, and each lead's note says which bodies' records were read.",
+    "proof": {
+      "kind": "html",
+      "expect": "Agenda"
+    },
+    "human_wall": "Wilmington council, the Coastal Zone Industrial Control Board and the statewide public meeting calendar (publicmeetings.delaware.gov) do not give a script the files. A person opens them (addresses in the harvest file's not scripted list) and reads the last two years for Starwood's Project Washington, the Edge Moor, Hay Road and Delaware City plants, and any generator or turbine."
+  },
+  {
+    "id": "eia-860m",
+    "name": "EIA-860M newest monthly generator file",
+    "url": "https://www.eia.gov/electricity/data/eia860m/",
+    "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Delaware in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM lacks (Indian River is coal, so it sits in the unfiltered export only).",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "data-centers",
+    "name": "Delaware data center gas generation and backup fleets (Starwood Project Washington and any other)",
+    "url": "https://dnrec.delaware.gov/public-notices/cce20250425/",
+    "what": "Use work/permits/_data_centers.md from data_center_fleets.py --state Delaware, then the Starwood Coastal Zone Act case (notice CCE20250425, 516 diesel tanks for backup generators, DNREC denial of 2026-02-03 and the appeal to the Coastal Zone Industrial Control Board) and the large load docket 25-0826. A backup fleet at 50 MW summed nameplate is an add even if the project is denied; say that the permit was denied.",
+    "proof": {
+      "kind": "html",
+      "expect": "Starwood"
+    }
+  },
+  {
+    "id": "industrial-cogeneration",
+    "name": "Industrial cogeneration and captive plants in Delaware (Delaware City refinery, chemical plants, universities)",
+    "url": "https://www.eia.gov/electricity/data/eia860m/",
+    "what": "From the EIA-860M operating sheet and the notice feed and ECHO, list every site with gas or oil generators at 50 MW summed nameplate that GEM lacks. The Delaware City refinery units appear in the PJM queue as PBF generator requests.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "captive-lng-sheet",
+    "name": "Captive LNG workbook rows for Delaware",
+    "url": "https://www.eia.gov/",
+    "what": "Use work/captive_us-delaware.json from captive_lng.py --state Delaware.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "business-registry",
+    "name": "Delaware Division of Corporations entity search (owners of new project companies)",
+    "url": "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx",
+    "what": "Entity search for a project company. Open it by hand for each new owner name.",
+    "proof": {
+      "kind": "html"
+    },
+    "human_wall": "A person opens the Division of Corporations entity search in a browser and searches the project company name. The site uses a CAPTCHA."
+  },
+  {
+    "id": "state-news",
+    "name": "Delaware news for power plant and data center announcements (Spotlight Delaware, Delaware Public Media, Delaware Business Times, WHYY, Delaware Online)",
+    "url": "https://spotlightdelaware.org/?s=data+center",
+    "what": "Search each for gas plant, power plant, Indian River, combined cycle, generators and data center since 2024-01-01, and chase every story to the primary document.",
+    "proof": {
+      "kind": "html"
+    }
+  }
+]

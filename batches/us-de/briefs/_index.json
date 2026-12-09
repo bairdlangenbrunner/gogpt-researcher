@@ -1,0 +1,2530 @@
+{
+  "state": "Delaware",
+  "postal": "de",
+  "where": {
+    "kind": "state",
+    "name": "Delaware",
+    "slug": "delaware",
+    "country": "United States",
+    "postal": "de"
+  },
+  "mode": "update",
+  "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv",
+  "scope": "all",
+  "focus": null,
+  "generated": "2026-12-09T15:51:46-05:00",
+  "plants": [
+    {
+      "plant_id": "L100000402448",
+      "plant_name": "Delaware City Plant power station",
+      "brief_path": "batches/us-de/briefs/L100000402448.md",
+      "unit_ids": [
+        "G100000403881",
+        "G100000403882",
+        "G100000409570"
+      ],
+      "n_units": 3,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Delaware_City_Plant_power_station",
+      "n_tasks": 28,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000403881": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000403882": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000409570": [
+          {
+            "text": "This unit is mothballed. Is it still mothballed, back in operation, or retired? A status change needs two independent publishers. Never fill a retired year while the status stays mothballed.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Retired year"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"mothballed\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A23; Natural Gas; 257.0 MW; Withdrawn; queued 1998-10-13; point of interconnection New Castle 138 kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A61; Natural Gas; 450.0 MW; Withdrawn; queued 1999-03-30; point of interconnection Hawkins Gate / Oak Grove 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D14; Natural Gas; 190.0 MW; Withdrawn; queued 2000-07-28; point of interconnection Red Lion 500kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D15; Natural Gas; 550.0 MW; Withdrawn; queued 2000-07-28; point of interconnection Red Lion 500kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry E09; Natural Gas; 8.4 MW; Withdrawn; queued 2000-10-19; point of interconnection Kiamensi 34kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry E28; Natural Gas; 60.0 MW; In Service; queued 2000-11-30; in service 2003-10-01; point of interconnection Motiva. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N34; Oil; 142.0 MW; In Service; queued 2005-01-28; in service 2005-12-31; point of interconnection Motiva. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T53; Oil; 7.3 MW; In Service; queued 2007-09-21; in service 2008-06-01; point of interconnection Delaware City. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T56; Oil; 8.4 MW; In Service; queued 2007-09-21; in service 2009-05-31; point of interconnection Christiana. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T67; Oil; 5.3 MW; In Service; queued 2007-09-21; in service 2009-04-01; point of interconnection West. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry X1-047; Natural Gas; 40.0 MW; Withdrawn; queued 2011-03-31; in service 2011-06-01; point of interconnection Delaware City 69kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry X3-070; Natural Gas; 2.0 MW; In Service; queued 2011-10-28; in service 2013-12-12; point of interconnection Reybold 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry Z1-057; Natural Gas; 15.9 MW; In Service; queued 2013-09-26; in service 2014-05-06; point of interconnection Reybold 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry AA1-084; Natural Gas; 10.0 MW; In Service; queued 2014-10-27; in service 2015-06-19; point of interconnection Reybold 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry C01-1793; Natural Gas; 65.7 MW; Active; queued 2026-04-24; in service 2029-01-01; point of interconnection Reybold 138 kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/m/cycle-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-de/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Starwood Digital Ventures Project Washington, Delaware City: 1.2 GW data center with backup generators (516 diesel tanks), DNREC denial and appeal. A backup fleet at 50 MW summed nameplate is an add even when the permit was denied (status from the ladder; a denied application under appeal stays pre-construction until withdrawn).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Indian River site gas restart (1,450 MW in PJM's first cycle); PJM C01-1793 (65.7 MW gas at Reybold, 2029); Delmarva emergency generators (DNREC notice AQ20250396); the DNREC grid analysis of July 2026.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries, storage and fuel cells are never staged or asked about (GOGPT does not track them). The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000103818",
+      "plant_name": "Edge Moor Power Plant",
+      "brief_path": "batches/us-de/briefs/L100000103818.md",
+      "unit_ids": [
+        "G100000402546",
+        "G100000402547",
+        "G100000402548"
+      ],
+      "n_units": 3,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Edge_Moor_Power_Plant",
+      "n_tasks": 38,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402546": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Owner(s) (currently Calpine Mid-Atlantic Generation LLC [100%]): the value is present but Owners Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Owner(s)"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Latitude (currently 39.7386110); Longitude (currently -75.5041670); Location accuracy (currently exact): the value is present but Location Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Latitude",
+              "Longitude",
+              "Location accuracy"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000402547": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Owner(s) (currently Calpine Mid-Atlantic Generation LLC [100%]): the value is present but Owners Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Owner(s)"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Latitude (currently 39.7386110); Longitude (currently -75.5041670); Location accuracy (currently exact): the value is present but Location Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Latitude",
+              "Longitude",
+              "Location accuracy"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000402548": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Owner(s) (currently Calpine Mid-Atlantic Generation LLC [100%]): the value is present but Owners Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Owner(s)"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Latitude (currently 39.7386110); Longitude (currently -75.5041670); Location accuracy (currently exact): the value is present but Location Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Latitude",
+              "Longitude",
+              "Location accuracy"
+            ],
+            "checks": []
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "The database's validation report says Location has no data source. Find a document that states the current value for this plant and report the value with that document. If the document gives a different value, say so.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            7
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket 24-0359 (Delmarva Power (Electric), filed 2024-03-26): IN THE MATTER OF DELMARVA POWER & LIGHT COMPANY'S ANNUAL UPDATE FOR 2023 INFRASTRUCTURE, SAFETY, AND RELIABILITY PLAN. megawatts: Amazon requested 10MW of capacity to support the electrification of their delivery vehicle fleet.. in service: Wakefield Drive Newark, DE 19702 March 26, 2024 Via DelaFile Crystal Beenick Secretary Delaware Public Service Commission Cannon Building, Suite 100 861 Silver . retirements: Wakefield Drive Newark, DE 19702 March 26, 2024 Via DelaFile Crystal Beenick Secretary Delaware Public Service Commission Cannon Building, Suite 100 861 Silver . Match: named 42 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A23; Natural Gas; 257.0 MW; Withdrawn; queued 1998-10-13; point of interconnection New Castle 138 kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A61; Natural Gas; 450.0 MW; Withdrawn; queued 1999-03-30; point of interconnection Hawkins Gate / Oak Grove 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D02; Natural Gas; 10.0 MW; In Service; queued 2000-04-07; in service 2000-04-12; point of interconnection Edgemoor. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D14; Natural Gas; 190.0 MW; Withdrawn; queued 2000-07-28; point of interconnection Red Lion 500kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D15; Natural Gas; 550.0 MW; Withdrawn; queued 2000-07-28; point of interconnection Red Lion 500kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry E09; Natural Gas; 8.4 MW; Withdrawn; queued 2000-10-19; point of interconnection Kiamensi 34kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry H12; Natural Gas; 10.0 MW; In Service; queued 2001-11-20; in service 2005-12-01; point of interconnection Edgemoor 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry H16; Natural Gas; 565.0 MW; Withdrawn; queued 2001-12-21; in service 2005-12-01; point of interconnection Edgemoor. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry J03; Natural Gas; 565.0 MW; Withdrawn; queued 2002-09-26; in service 2005-12-01; point of interconnection Edgemoor. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N03; Natural Gas; 7.0 MW; In Service; queued 2004-08-25; in service 2006-06-01; point of interconnection Edgemoor 69kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N04; Natural Gas; 8.0 MW; Withdrawn; queued 2004-08-25; in service 2004-08-09; point of interconnection Edgemoor 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N05; Natural Gas; 9.0 MW; In Service; queued 2004-08-25; in service 2006-06-01; point of interconnection Edgemoor 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry O10; Natural Gas; 7.0 MW; In Service; queued 2005-03-14; in service 2005-06-01; point of interconnection Edgemoor 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry S03; Natural Gas; 5.0 MW; In Service; queued 2007-02-13; in service 2007-12-31; point of interconnection Edgemoor 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T56; Oil; 8.4 MW; In Service; queued 2007-09-21; in service 2009-05-31; point of interconnection Christiana. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T67; Oil; 5.3 MW; In Service; queued 2007-09-21; in service 2009-04-01; point of interconnection West. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T68; Oil; 5.2 MW; In Service; queued 2007-09-21; in service 2009-04-01; point of interconnection Edgemoor. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry X1-074; Natural Gas; 291.0 MW; Withdrawn; queued 2011-04-27; in service 2018-06-18; point of interconnection Hay Road 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-de/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Starwood Digital Ventures Project Washington, Delaware City: 1.2 GW data center with backup generators (516 diesel tanks), DNREC denial and appeal. A backup fleet at 50 MW summed nameplate is an add even when the permit was denied (status from the ladder; a denied application under appeal stays pre-construction until withdrawn).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Indian River site gas restart (1,450 MW in PJM's first cycle); PJM C01-1793 (65.7 MW gas at Reybold, 2029); Delmarva emergency generators (DNREC notice AQ20250396); the DNREC grid analysis of July 2026.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries, storage and fuel cells are never staged or asked about (GOGPT does not track them). The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000402436",
+      "plant_name": "Energy Center Dover power plant",
+      "brief_path": "batches/us-de/briefs/L100000402436.md",
+      "unit_ids": [
+        "G100000401580",
+        "G100000403858"
+      ],
+      "n_units": 2,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Energy_Center_Dover_power_plant",
+      "n_tasks": 15,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000401580": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000403858": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A28; Natural Gas; 98.0 MW; In Service; queued 1998-11-04; in service 2001-06-14; point of interconnection Dover. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N44; Oil; 1.0 MW; Withdrawn; queued 2005-01-31; in service 2005-12-31; point of interconnection Dover. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T40; Natural Gas; 225.0 MW; Withdrawn; queued 2007-09-14; in service 2012-06-01; point of interconnection South Harrington. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry X2-067; Natural Gas; 309.0 MW; Withdrawn; queued 2011-07-18; in service 2016-06-01; point of interconnection Cartanza 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry C01-1214; Natural Gas; 4.0 MW; Active; queued 2026-04-27; in service 2026-06-01; point of interconnection Kent 69 kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/m/cycle-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-de/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Starwood Digital Ventures Project Washington, Delaware City: 1.2 GW data center with backup generators (516 diesel tanks), DNREC denial and appeal. A backup fleet at 50 MW summed nameplate is an add even when the permit was denied (status from the ladder; a denied application under appeal stays pre-construction until withdrawn).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Indian River site gas restart (1,450 MW in PJM's first cycle); PJM C01-1793 (65.7 MW gas at Reybold, 2029); Delmarva emergency generators (DNREC notice AQ20250396); the DNREC grid analysis of July 2026.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries, storage and fuel cells are never staged or asked about (GOGPT does not track them). The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401964",
+      "plant_name": "Garrison energy center",
+      "brief_path": "batches/us-de/briefs/L100000401964.md",
+      "unit_ids": [
+        "G100000402045"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Garrison_energy_center",
+      "n_tasks": 15,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402045": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "The Sierra Club list (April '26, reference only, never cited) has a row \"Garrison Energy Center\" unit UNIT2 (terminated, 451 MW) matched to this plant, but no GEM unit here has that status (GEM units: GEC1 (operating)). It may be a project GEM holds under another plant or not at all. Say in a question what it is and whether GEM should hold it; never cite the Sierra Club data.",
+          "fields": [],
+          "checks": [
+            38
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A28; Natural Gas; 98.0 MW; In Service; queued 1998-11-04; in service 2001-06-14; point of interconnection Dover. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N44; Oil; 1.0 MW; Withdrawn; queued 2005-01-31; in service 2005-12-31; point of interconnection Dover. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T40; Natural Gas; 225.0 MW; Withdrawn; queued 2007-09-14; in service 2012-06-01; point of interconnection South Harrington. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry W3-032A; Natural Gas; 309.2 MW; In Service; queued 2010-08-30; in service 2015-05-21; point of interconnection Cartanza 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry X2-067; Natural Gas; 309.0 MW; Withdrawn; queued 2011-07-18; in service 2016-06-01; point of interconnection Cartanza 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry AA2-069; Natural Gas; 451.0 MW; Withdrawn; queued 2015-02-27; in service 2024-06-01; point of interconnection Cartanza 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-de/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Starwood Digital Ventures Project Washington, Delaware City: 1.2 GW data center with backup generators (516 diesel tanks), DNREC denial and appeal. A backup fleet at 50 MW summed nameplate is an add even when the permit was denied (status from the ladder; a denied application under appeal stays pre-construction until withdrawn).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Indian River site gas restart (1,450 MW in PJM's first cycle); PJM C01-1793 (65.7 MW gas at Reybold, 2029); Delmarva emergency generators (DNREC notice AQ20250396); the DNREC grid analysis of July 2026.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries, storage and fuel cells are never staged or asked about (GOGPT does not track them). The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401768",
+      "plant_name": "Hay Road power station",
+      "brief_path": "batches/us-de/briefs/L100000401768.md",
+      "unit_ids": [
+        "G100000402140",
+        "G100000402141"
+      ],
+      "n_units": 2,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Hay_Road_power_station",
+      "n_tasks": 31,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402140": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000402141": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The EIA-860M file for October 2026 (plant 7153) gives 562.2 MW nameplate for HR5 + HR6 + HR7 + HR8, while GEM says 627 MW. Check the nameplate electric capacity and report it with a source.",
+            "fields": [
+              "Capacity (MW)"
+            ],
+            "checks": [
+              38
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A23; Natural Gas; 257.0 MW; Withdrawn; queued 1998-10-13; point of interconnection New Castle 138 kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A61; Natural Gas; 450.0 MW; Withdrawn; queued 1999-03-30; point of interconnection Hawkins Gate / Oak Grove 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry B47; Natural Gas; 545.0 MW; In Service; queued 1999-11-29; in service 2002-07-22; point of interconnection Red Lion 500kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D02; Natural Gas; 10.0 MW; In Service; queued 2000-04-07; in service 2000-04-12; point of interconnection Edgemoor. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D14; Natural Gas; 190.0 MW; Withdrawn; queued 2000-07-28; point of interconnection Red Lion 500kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D15; Natural Gas; 550.0 MW; Withdrawn; queued 2000-07-28; point of interconnection Red Lion 500kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D25; Natural Gas; 39.0 MW; Withdrawn; queued 2000-07-31; point of interconnection Hay Road 69kV & 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry E09; Natural Gas; 8.4 MW; Withdrawn; queued 2000-10-19; point of interconnection Kiamensi 34kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry H12; Natural Gas; 10.0 MW; In Service; queued 2001-11-20; in service 2005-12-01; point of interconnection Edgemoor 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N03; Natural Gas; 7.0 MW; In Service; queued 2004-08-25; in service 2006-06-01; point of interconnection Edgemoor 69kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N05; Natural Gas; 9.0 MW; In Service; queued 2004-08-25; in service 2006-06-01; point of interconnection Edgemoor 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry O10; Natural Gas; 7.0 MW; In Service; queued 2005-03-14; in service 2005-06-01; point of interconnection Edgemoor 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T51; Natural Gas; 13.0 MW; In Service; queued 2007-09-21; in service 2010-05-26; point of interconnection Hay Road. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T52; Natural Gas; 20.0 MW; In Service; queued 2007-09-21; in service 2008-05-01; point of interconnection Red Lion 500kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T56; Oil; 8.4 MW; In Service; queued 2007-09-21; in service 2009-05-31; point of interconnection Christiana. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T67; Oil; 5.3 MW; In Service; queued 2007-09-21; in service 2009-04-01; point of interconnection West. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry W3-172; Natural Gas; 402.0 MW; Withdrawn; queued 2010-10-29; in service 2013-06-01; point of interconnection Hay Road 230kV 1. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry W3-173; Natural Gas; 218.0 MW; Withdrawn; queued 2010-10-29; in service 2015-06-01; point of interconnection Hay Road 230kV 2. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry X1-074; Natural Gas; 291.0 MW; Withdrawn; queued 2011-04-27; in service 2018-06-18; point of interconnection Hay Road 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry AA1-033; Natural Gas; 80.0 MW; Withdrawn; queued 2014-07-23; in service 2018-06-18; point of interconnection Hay Road 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-de/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Starwood Digital Ventures Project Washington, Delaware City: 1.2 GW data center with backup generators (516 diesel tanks), DNREC denial and appeal. A backup fleet at 50 MW summed nameplate is an add even when the permit was denied (status from the ladder; a denied application under appeal stays pre-construction until withdrawn).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Indian River site gas restart (1,450 MW in PJM's first cycle); PJM C01-1793 (65.7 MW gas at Reybold, 2029); Delmarva emergency generators (DNREC notice AQ20250396); the DNREC grid analysis of July 2026.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries, storage and fuel cells are never staged or asked about (GOGPT does not track them). The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401844",
+      "plant_name": "Warren F Sam Beasley generation station",
+      "brief_path": "batches/us-de/briefs/L100000401844.md",
+      "unit_ids": [
+        "G100000402676"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Warren_F_Sam_Beasley_generation_station",
+      "n_tasks": 14,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402676": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A28; Natural Gas; 98.0 MW; In Service; queued 1998-11-04; in service 2001-06-14; point of interconnection Dover. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry D11; Natural Gas; 100.0 MW; In Service; queued 2000-07-26; in service 2002-05-01; point of interconnection Clayton 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N44; Oil; 1.0 MW; Withdrawn; queued 2005-01-31; in service 2005-12-31; point of interconnection Dover. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T40; Natural Gas; 225.0 MW; Withdrawn; queued 2007-09-14; in service 2012-06-01; point of interconnection South Harrington. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry W1-062; Natural Gas; 53.0 MW; In Service; queued 2010-03-29; in service 2012-06-15; point of interconnection Clayton 138kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry X2-067; Natural Gas; 309.0 MW; Withdrawn; queued 2011-07-18; in service 2016-06-01; point of interconnection Cartanza 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-de/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Starwood Digital Ventures Project Washington, Delaware City: 1.2 GW data center with backup generators (516 diesel tanks), DNREC denial and appeal. A backup fleet at 50 MW summed nameplate is an add even when the permit was denied (status from the ladder; a denied application under appeal stays pre-construction until withdrawn).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Indian River site gas restart (1,450 MW in PJM's first cycle); PJM C01-1793 (65.7 MW gas at Reybold, 2029); Delmarva emergency generators (DNREC notice AQ20250396); the DNREC grid analysis of July 2026.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries, storage and fuel cells are never staged or asked about (GOGPT does not track them). The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401541",
+      "plant_name": "McKee Run power station",
+      "brief_path": "batches/us-de/briefs/L100000401541.md",
+      "unit_ids": [
+        "G100000402230"
+      ],
+      "n_units": 1,
+      "max_priority": 9,
+      "wiki_url": "https://www.gem.wiki/McKee_Run_power_station",
+      "n_tasks": 12,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402230": [
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry A28; Natural Gas; 98.0 MW; In Service; queued 1998-11-04; in service 2001-06-14; point of interconnection Dover. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry N44; Oil; 1.0 MW; Withdrawn; queued 2005-01-31; in service 2005-12-31; point of interconnection Dover. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry T40; Natural Gas; 225.0 MW; Withdrawn; queued 2007-09-14; in service 2012-06-01; point of interconnection South Harrington. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry X2-067; Natural Gas; 309.0 MW; Withdrawn; queued 2011-07-18; in service 2016-06-01; point of interconnection Cartanza 230kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PJM queue entry Z1-099; Natural Gas; 7.0 MW; In Service; queued 2013-10-31; in service 2016-09-22; point of interconnection North Street 69kV. A queue entry is a lead, not proof. Cite the queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-de/plan.md that touches this plant: each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Starwood Digital Ventures Project Washington, Delaware City: 1.2 GW data center with backup generators (516 diesel tanks), DNREC denial and appeal. A backup fleet at 50 MW summed nameplate is an add even when the permit was denied (status from the ladder; a denied application under appeal stays pre-construction until withdrawn).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Indian River site gas restart (1,450 MW in PJM's first cycle); PJM C01-1793 (65.7 MW gas at Reybold, 2029); Delmarva emergency generators (DNREC notice AQ20250396); the DNREC grid analysis of July 2026.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Validation report: every fix item for this plant in the state's validation file is cleared by an edit with the document that states the value (check 7).",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Batteries, storage and fuel cells are never staged or asked about (GOGPT does not track them). The 'to check' asks only in-development units.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "A search form, script, session or paged table is never blocked: use the scope's harvester, fetch.py and the Wayback Machine before calling a source unreachable.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ],
+  "not_tasked": [],
+  "promoted_new": [],
+  "irp": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/irp_us-delaware.json",
+    "brief_path": "batches/us-de/briefs/_irp.md",
+    "read": "2026-12-09",
+    "skipped": true,
+    "utilities": [],
+    "links": [
+      "https://depsc.delaware.gov/wp-content/uploads/sites/54/2017/03/DPL-Public-IRP-113016.pdf",
+      "https://www.delaware.coop/sites/default/files/2021-01/DEC%20Clean%20Energy%20Plan_0.pdf",
+      "https://documents.dnrec.delaware.gov/energy/office/Grid-Analysis-Final-Report-20260730.pdf",
+      "https://documents.dnrec.delaware.gov/energy/2024-DE-Energy-Plan.pdf"
+    ],
+    "irp_box_units": [],
+    "plans": {
+      "file": "batches/us-de/harvest/irp_plans.json",
+      "generated": "2026-12-09",
+      "needs_answer": [
+        "plan Delmarva Power & Light Company",
+        "plan Delaware Municipal Electric Corporation",
+        "plan Delaware Electric Cooperative",
+        "plan Delaware Department of Natural Resources and Environmental Control, Energy Office (state grid analysis)"
+      ]
+    }
+  },
+  "captive": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/captive_us-delaware.json",
+    "brief_path": "batches/us-de/briefs/_captive.md",
+    "read": "2026-12-08",
+    "threshold_mw": 50,
+    "terminals": [],
+    "new_candidates": [],
+    "gem_only": [],
+    "data_center": true
+  },
+  "harvest": {
+    "folder": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/batches/us-de/harvest",
+    "plant_tasks": 76,
+    "unmatched_dockets": [
+      "24-0074",
+      "24-0129",
+      "24-0130",
+      "24-0137",
+      "24-0154",
+      "24-0156",
+      "24-0181",
+      "24-0195",
+      "24-0271",
+      "24-0358",
+      "24-0419",
+      "24-0420",
+      "24-0423",
+      "24-0497",
+      "24-0586",
+      "24-0593",
+      "24-0624",
+      "24-0635",
+      "24-0636",
+      "24-0689",
+      "24-0722",
+      "24-0772",
+      "24-0777",
+      "24-0847",
+      "24-0861",
+      "24-0923",
+      "24-0960",
+      "24-0971",
+      "24-1043",
+      "24-1074",
+      "24-1178",
+      "24-1179",
+      "24-1285",
+      "24-1329",
+      "24-1344",
+      "24-1352",
+      "25-0004",
+      "25-0006",
+      "25-0007",
+      "25-0008",
+      "25-0009",
+      "25-0015",
+      "25-0022",
+      "25-0032",
+      "25-0094",
+      "25-0108",
+      "25-0170",
+      "25-0312",
+      "25-0406",
+      "25-0420",
+      "25-0445",
+      "25-0455",
+      "25-0484",
+      "25-0490",
+      "25-0491",
+      "25-0595",
+      "25-0596",
+      "25-0598",
+      "25-0605",
+      "25-0705",
+      "25-0716",
+      "25-0748",
+      "25-0771",
+      "25-0772",
+      "25-0796",
+      "25-0813",
+      "25-0826",
+      "25-0867",
+      "25-0943",
+      "25-0989",
+      "25-0994",
+      "25-0996",
+      "25-1066",
+      "25-1165",
+      "25-1195",
+      "25-1250",
+      "25-1261",
+      "25-1546",
+      "25-1564",
+      "25-1569",
+      "25-1570",
+      "25-1604",
+      "25-1608",
+      "25-1614",
+      "25-1615",
+      "25-1616",
+      "25-1617",
+      "25-1618",
+      "25-1630",
+      "25-1645",
+      "26-0071",
+      "26-0120",
+      "26-0278",
+      "26-0300",
+      "26-0302",
+      "26-0346",
+      "26-0360",
+      "26-0361",
+      "26-0380",
+      "26-0408",
+      "26-0469",
+      "26-0672",
+      "26-0709",
+      "26-0741",
+      "26-0749",
+      "26-0757",
+      "26-0766",
+      "26-0828",
+      "26-0829",
+      "26-0864",
+      "26-0865",
+      "26-0867",
+      "26-0868",
+      "26-1054",
+      "26-1065",
+      "26-1077",
+      "26-1095",
+      "26-1139",
+      "26-1143",
+      "26-1149",
+      "26-1165",
+      "26-1166",
+      "26-1177",
+      "REG. 3016",
+      "WG. 1"
+    ],
+    "unmatched_queue_entries": [
+      "G29",
+      "G44",
+      "X2-066",
+      "X3-014",
+      "C01-1130"
+    ]
+  },
+  "data_centers": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scopes/us-de/work/permits/_data_centers.json",
+    "brief_path": "batches/us-de/briefs/_data_centers.md",
+    "threshold_mw": 50.0,
+    "answer_sites": [
+      "starwood-digital-venture-starwood-digita"
+    ],
+    "plant_tasks": 0
+  },
+  "location": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/location_us-de.json",
+    "read": "2026-12-09T10:37:42-05:00",
+    "sources": {
+      "eia860m": "october_generator2026.xlsx",
+      "eia860": "eia8602024.zip"
+    },
+    "plants_checked": 7,
+    "candidates": []
+  },
+  "ids_followup": [
+    {
+      "eia_id": "591",
+      "register": "EIA plant",
+      "name": "Christiana",
+      "capacity_mw": 55.0,
+      "status": "operating"
+    }
+  ],
+  "coverage_list": "scopes/us-de/coverage.json",
+  "coverage_ids": [
+    "dnrec-notices",
+    "dnrec-permit-record",
+    "echo",
+    "depsc-delafile",
+    "depsc-electric-page",
+    "queues-pjm",
+    "irp-plans",
+    "county-land-use",
+    "eia-860m",
+    "data-centers",
+    "industrial-cogeneration",
+    "captive-lng-sheet",
+    "business-registry",
+    "state-news"
+  ]
+}
