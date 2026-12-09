@@ -670,6 +670,10 @@ ADD_RULE = [
     "not_committed (a plan studies it only as an option), "
     "other_scope (another state or country; the evidence file lists it as a handoff), "
     "unverified (nothing passed the verifier yet). Anything else is an add.", "",
+    "Batteries and other storage are out of scope. Never propose a battery as a new plant or unit, "
+    "never put one on the watch list, and never ask a question about one, not even a question that "
+    "recommends leaving it out. A battery at or beside a gas plant can be mentioned in a note as "
+    "background. For a hybrid project, research only its gas or oil generator.", "",
     "A data center is never a watch case for being a data center or for being backup power. "
     "A gas or diesel plant at a data center, routine power or a backup engine fleet, is an add "
     "when the summed electrical nameplate of its generators reaches the threshold ({thr} MW), "

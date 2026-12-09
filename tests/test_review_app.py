@@ -307,6 +307,28 @@ def test_every_plant_in_scope_gets_a_card(staging, tmp_path):
     assert order == ["L1", "L6", "L8", "L9"]
 
 
+
+def test_stale_plant_in_development_with_suggestions_goes_to_check(staging, tmp_path):
+    """A plant with suggestions whose unit in development was not updated this cycle is
+    flagged to_check and gets a major "checked" line beside its suggestions (Baird 2026-12-08);
+    the same plant with that unit updated this cycle, or with no unit in development, is left as
+    it was, and an old date on an operating unit never puts it there (Baird 2026-12-09)."""
+    head = ("GEM unit ID,GEM location ID,Plant name,Unit name,Country/Area,State/Province,Status,Capacity (MW),"
+            "Last Updated,Researcher,Research status,Wiki URL\n")
+    def build(g2_status, g2_date, g1_date="2026-10-01"):
+        csv = tmp_path / f"export_{g2_status}_{g2_date}_{g1_date}.csv"
+        csv.write_text(head + f"G1,L1,Brandywine power facility,F701,United States,Maryland,operating,400,{g1_date},BL,updated,\n"
+                       f"G2,L1,Brandywine power facility,F702,United States,Maryland,{g2_status},100,{g2_date},,,\n")
+        return {p["pid"]: p for p in review_data.build([staging], export_csv=csv)["plants"]}["L1"]
+    p = build("construction", "2025-01-01")
+    assert p["to_check"] is True and not p.get("no_changes")
+    chk = [l for l in p["lines"] if l["kind"] == "checked"]
+    assert len(chk) == 1 and chk[0]["severity"] == "major" and chk[0]["record_id"] == "checked:L1" and chk[0]["checks"] == [10, 53]
+    assert len(p["lines"]) > 1                                   # the suggestions stay on the card
+    for args in (("construction", "2026-10-02"), ("retired", "2025-01-01"), ("construction", "2026-10-02", "2025-11-26")):
+        q = build(*args)
+        assert not q.get("to_check") and not any(l["kind"] == "checked" for l in q["lines"])
+
 # ---- store -----------------------------------------------------------------------------
 
 def test_store_round_trip(data, staging):
