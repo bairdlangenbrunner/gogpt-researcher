@@ -182,6 +182,13 @@ What this covers: permits and applications that went on public notice. A permit 
 - Brookings and the other South Dakota Legistar sites answer 403 to the Legistar API.
 - The Lange permit documents are listed in the registry but not served; ask the department for them.
 
+## Minnesota (probed 2026-12-08)
+
+- The Pollution Control Agency air permit records (WIMN, at services.pca.state.mn.us and webapp.pca.state.mn.us) and the Public Utilities Commission eFiling system (efiling.web.commerce.state.mn.us) answer plain requests and TLS impersonation with a Radware captcha page. A real Chrome session works: `scopes/us-mn/mn_browser.py` drives one, and the Minnesota permit and docket harvesters use it under the shared Chrome lock, so they cannot run beside another Chrome harvest.
+- `fetch.py` does not yet recognize the Radware captcha page (`__uzdbm` or perfdrive in the body) and grades it as a success. Check the body before trusting a 200 from those hosts.
+- Public comment documents at comment.pca.state.mn.us link to viewer pages; the file itself is the same address with `/download` added.
+- The agency's Tableau trackers export only a count, and the Environmental Review program (EERA) pages gave nothing a script can read after three routes.
+
 ## Archive tips
 
 - The archive's index (CDX) lists every saved copy: `http://web.archive.org/cdx/search/cdx?url=<address>&filter=statuscode:200&collapse=digest&fl=timestamp,original`. Add `&matchType=prefix` to list every saved page under a folder, which finds moved or renamed documents on a dead site.

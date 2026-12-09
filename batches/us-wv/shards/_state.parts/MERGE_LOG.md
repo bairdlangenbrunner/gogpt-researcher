@@ -1,0 +1,27 @@
+# West Virginia merge log, 2026-12-09
+
+One line per call: what was decided, why, and how to reverse it.
+
+- Baseline: the export of 2026-12-08 shows no West Virginia row edited by Warda Ajaz; the newest colleague edits are Amalia Llano's Power Pleasant Campus rows of 2026-12-01, treated as the baseline. Reverse: if Warda's edits land in a later pull, rerun the plant files against it.
+- Mount Storm Combined Cycle power station: one new plant from the permit part and the queue part, two 1,376 MW units from application R14-0043, project-site point from the grid coordinates on page 13, start year 2033 from pages 117 and 239, queue requests C01-1116 and C01-1117 cited as the same project. Reverse: drop the add, or move its two units under Mount Storm power station L100000104258.
+- Cumulus Buffalo Data Center power station: one new plant, three unit groups (G1-G272, G273-G288, AG1-AG4), 796 MW; recounted from Attachment I, file pages 26 to 31, every G number from 1 to 288 present once. Reverse: merge the groups into two units if the reviewer prefers.
+- Blue Racer Natrium power station: kept as an add at pre-construction from the 2020 permit; dedup hit Axiall Natrium 1.1 km away answered as a different plant. Reverse: drop to the watch list as not_committed if Blue Racer says it will not build.
+- Seven Creek Energy and Maple Run Energy Center: kept as queue-only adds at announced with technology unknown and no point; Brooke County Commission records (291 files) and Monongalia records searched by name with no hit. Reverse: drop either if the request is withdrawn or proves to be an existing GEM plant.
+- Adams Fork Harless and Wharncliffe: kept as two plants, the two duplicate cards dropped because no reviewer call is needed; each keeps its facility-ID card on the Status Detail text. Reverse: restore the cards from the permit part.
+- Mount Storm question on the Wharncliffe plant file: dropped, answered by the add. Reverse: none needed.
+- Ridgeline: capacity changed from 1,656 MW to 785 MW at medium confidence with one card, because 1,656 equals the permit's heat input of 5,649.6 million Btu an hour written as megawatts. Reverse: reject the capacity edit on the review page.
+- Ridgeline dead links: the evaluation and determination have Wayback copies, now cited; the Air Quality Board order has only 404 captures and is called dead after fetch.py and the Wayback lookup. Reverse: none.
+- Power Pleasant Campus: one capacity card (permit has 864 engines, 2,160 MW, plus 12 diesel units of 1 MW; 48 diesel engines and the 6,000 MW Phase 2 have no permit), the rename card folded into it, the Nscale owner card moved onto the plant. Amalia's 153.6 MW emergency unit changes because the newer permit disagrees. Reverse: reject the emergency unit edits.
+- Fort Martin unit 4: kept at 1,350 MW with one card, since the order's 1,200 MW matches the Siemens HL plant's net output and the turbine is not yet chosen. Reverse: change to 1,200 MW if a filing names the Siemens H plant.
+- Fort Martin unit 3 and Harrison unit 4: one card each, both stay shelved with the plan entry in Status Detail. Reverse: cancel either if a filing rules out the gas unit.
+- Moundsville: kept at 549 MW from the permit with one card naming the 700 MW queue request C01-1085 and the 712.6 MW federal listing. Reverse: change to 700 MW if Calpine files a permit at that size.
+- Appalachian Power placeholders: one card each tying placeholder 1 to request C01-1322 in Marshall County and placeholder 2 to C01-1326 in Wayne County; the Kentucky request C01-1325 is the third announced plant and belongs to the Kentucky batch. No edit, since no document names a site. Reverse: swap the pairing on the cards.
+- Appalachian Power plan options, Wheeling Power combined cycle, Amos 2 and Mountaineer conversions: kept on the watch list as not_committed. Reverse: none.
+- Big Sandy Peaker: a question on State/Province, not an edit, because the plant is outside this batch's plant list. Reverse: drop the card.
+- Longview open comment: answered with a card on coal unit G100000106423 citing the saved company page (710 MW coal) and the federal generator file (807.5 MW nameplate, 710 MW net summer); no edit, since the coal unit is outside this tracker. Reverse: none.
+- Dead links called dead by plant files (FirstEnergy request for proposals, Longview expansion page, county association Wolf Summit page): each ran through fetch.py and a Wayback lookup; all three have saved copies that passed the verifier and are cited. Reverse: none.
+- Ceredo, Harrison and Longview notes that said statewide leads were not worked: rewritten from the four statewide parts. Reverse: restore the plant files from the shard backup.
+- Mon Power plan citation: the 245 MB plan stays in the source log as read from saved text; cards cite Staff's testimony of 2026-03-09, the rebuttal of 2026-04-13 and the news release of 2025-10-01. Reverse: none.
+- scopes/us-wv/coverage.json: the ESS entry's `what` now names harvest_permits.py, which gate permit-system asks for. Reverse: revert that one sentence.
+- Silicon Foundation in Wheeling: answered nothing_found, naming the City of Wheeling statement of 2026-06-25 and the council coverage. Reverse: reopen if a permit or city filing names generators.
+- Local records walls: Doddridge, Harrison, Marshall, Pleasants, Hancock and the Tucker planning bodies post nothing a script or hand search can open; the human wall sentence names the clerk to ask for each. Brooke County does post its records and they were read.

@@ -1,0 +1,1666 @@
+{
+ "generated": "2026-12-09",
+ "sources": [
+  {
+   "name": "PJM serial queue (A01 through AJ1)",
+   "market": "PJM",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "how": "open XML https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml, plain GET; 44 West Virginia gas, oil or thermal-unknown entries",
+   "reached": true,
+   "rows_read": 9263,
+   "min_rows": 4500,
+   "short": false,
+   "state_rows": 281,
+   "gas_oil": 44,
+   "fuel_unknown": 0
+  },
+  {
+   "name": "PJM cycle queue (Transition Cycle 1 and 2, Cycle 1)",
+   "market": "PJM",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "how": "open XML posted to https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll with an empty grid filter; 11 West Virginia gas, oil or thermal-unknown entries",
+   "reached": true,
+   "rows_read": 1792,
+   "min_rows": 900,
+   "short": false,
+   "state_rows": 65,
+   "gas_oil": 11,
+   "fuel_unknown": 0
+  }
+ ],
+ "entries": [
+  {
+   "source": "PJM",
+   "queue_id": "B12_W02",
+   "project_name": "Oak Grove CT1 & CT2",
+   "county": "Pleasants",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 300.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "1999-01-01",
+   "in_service": "2002-10-01",
+   "withdrawn": "",
+   "poi": "Oak Grove 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 300, capacity MW 300",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401600",
+     "plant": "Pleasants Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "D03_W15",
+   "project_name": "",
+   "county": "Preston",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 12.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2000-04-24",
+   "in_service": "2003-06-01",
+   "withdrawn": "",
+   "poi": "Horse Shoe Run 69 kV",
+   "owner": "APS",
+   "note": "Energy MW 12, capacity MW 12",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "D08_W18",
+   "project_name": "",
+   "county": "Preston",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 88.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2000-07-03",
+   "in_service": "",
+   "withdrawn": "",
+   "poi": "Terra Alta 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 88, capacity MW 88",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "G02_W43",
+   "project_name": "",
+   "county": "Upshur",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 450.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2001-02-16",
+   "in_service": "2005-07-01",
+   "withdrawn": "2003-01-31",
+   "poi": "Tallmansville 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 450, capacity MW 450",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "G06_W44",
+   "project_name": "",
+   "county": "Monongalia",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 500.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2001-02-28",
+   "in_service": "2005-06-01",
+   "withdrawn": "",
+   "poi": "Fort Martin 500 kV",
+   "owner": "APS",
+   "note": "Energy MW 500, capacity MW 500",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104250",
+     "plant": "Fort Martin power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "G06_W45",
+   "project_name": "",
+   "county": "Harrison",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 500.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2001-02-28",
+   "in_service": "2005-06-01",
+   "withdrawn": "",
+   "poi": "Harrison 500 kV",
+   "owner": "APS",
+   "note": "Energy MW 500, capacity MW 500",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104252",
+     "plant": "Harrison power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "G30_W52",
+   "project_name": "Oak Grove CT1 & CT2",
+   "county": "Pleasants",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 54.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2001-05-23",
+   "in_service": "2003-06-01",
+   "withdrawn": "",
+   "poi": "Oak Grove 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 54, capacity MW 54",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401600",
+     "plant": "Pleasants Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "G36_W58",
+   "project_name": "",
+   "county": "Preston",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2001-07-19",
+   "in_service": "",
+   "withdrawn": "",
+   "poi": "Horse Shoe Run 69 kV",
+   "owner": "APS",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "H05_W65",
+   "project_name": "",
+   "county": "Upshur",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 100.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2001-10-15",
+   "in_service": "2005-07-01",
+   "withdrawn": "",
+   "poi": "Tallmansville 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 100, capacity MW 100",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "H08_W66",
+   "project_name": "",
+   "county": "Unknown",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 300.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2001-11-14",
+   "in_service": "2005-06-01",
+   "withdrawn": "",
+   "poi": "Windsor 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 300, capacity MW 300",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "H23_W69",
+   "project_name": "",
+   "county": "Summers",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 41.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2002-01-29",
+   "in_service": "2006-06-01",
+   "withdrawn": "",
+   "poi": "Bluestone Dam 46 kV",
+   "owner": "APS",
+   "note": "Energy MW 41, capacity MW 41",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "N10",
+   "project_name": "Big Sandy Peaker Plant",
+   "county": "Wayne",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 6.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2004-10-11",
+   "in_service": "2005-06-01",
+   "withdrawn": "",
+   "poi": "Grangston 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 6, capacity MW 6",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401706",
+     "plant": "Ceredo generating station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "O37",
+   "project_name": "",
+   "county": "Kanawha",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 14.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2005-06-23",
+   "in_service": "2006-06-01",
+   "withdrawn": "2006-04-12",
+   "poi": "Belle 46kV",
+   "owner": "AEP",
+   "note": "Energy MW 14, capacity MW 14",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Q80",
+   "project_name": "",
+   "county": "Monongalia",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 100.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2006-07-31",
+   "in_service": "2012-08-01",
+   "withdrawn": "2009-06-02",
+   "poi": "Ft. Martin - Kammer 500kV",
+   "owner": "APS",
+   "note": "Energy MW 100, capacity MW 100",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104250",
+     "plant": "Fort Martin power station",
+     "how": "point of interconnection or name matches the plant"
+    },
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "U2-024",
+   "project_name": "",
+   "county": "McDowell",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 825.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2008-05-23",
+   "in_service": "2012-05-01",
+   "withdrawn": "2009-01-06",
+   "poi": "Tazewell-Baileyville 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 900, capacity MW 825",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y1-034",
+   "project_name": "Purdys Run Plant",
+   "county": "Harrison",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 6.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2012-02-29",
+   "in_service": "2015-01-01",
+   "withdrawn": "2016-06-07",
+   "poi": "Everson 23kV",
+   "owner": "APS",
+   "note": "Energy MW 6, capacity MW 6",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104252",
+     "plant": "Harrison power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402402",
+     "plant": "Wolf Summit Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y2-054",
+   "project_name": "Oak Grove 138kV",
+   "county": "Pleasants",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 13.7,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2012-08-15",
+   "in_service": "2014-10-10",
+   "withdrawn": "",
+   "poi": "Oak Grove 138kV",
+   "owner": "APS",
+   "note": "Energy MW 13.7, capacity MW 13.7",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401600",
+     "plant": "Pleasants Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Y3-068",
+   "project_name": "Moundsville Power, LLC",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 525.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-03-29",
+   "in_service": "2018-12-31",
+   "withdrawn": "2017-04-27",
+   "poi": "George Washington 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 525, capacity MW 525",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-048",
+   "project_name": "",
+   "county": "Marion",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 464.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-08-28",
+   "in_service": "2017-06-01",
+   "withdrawn": "2014-04-28",
+   "poi": "Rivesville",
+   "owner": "APS",
+   "note": "Energy MW 464, capacity MW 464",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z1-049",
+   "project_name": "",
+   "county": "Pleasants",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 464.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2013-08-28",
+   "in_service": "2017-06-01",
+   "withdrawn": "2014-04-23",
+   "poi": "Willow Island",
+   "owner": "APS",
+   "note": "Energy MW 464, capacity MW 464",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401600",
+     "plant": "Pleasants Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "Z2-048",
+   "project_name": "Moundsville Power, LLC",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2014-03-26",
+   "in_service": "2018-12-31",
+   "withdrawn": "2017-04-27",
+   "poi": "George Washington 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-098",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2015-04-20",
+   "in_service": "2018-06-01",
+   "withdrawn": "2017-05-16",
+   "poi": "George Washington (Moundsville)",
+   "owner": "AEP",
+   "note": "Energy MW 20, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-119",
+   "project_name": "Glen Falls Facility",
+   "county": "Harrison",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 550.0,
+   "status": "Under Construction",
+   "stage": "",
+   "queue_date": "2015-04-30",
+   "in_service": "2029-01-31",
+   "withdrawn": "",
+   "poi": "Glen Falls 138kV",
+   "owner": "APS",
+   "note": "Energy MW 550, capacity MW 550",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104252",
+     "plant": "Harrison power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402402",
+     "plant": "Wolf Summit Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-121",
+   "project_name": "ESC Brooke County Power I",
+   "county": "Brooke",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 685.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2015-04-29",
+   "in_service": "2021-08-03",
+   "withdrawn": "2020-10-10",
+   "poi": "Tidd-Wylie Ridge 345kV",
+   "owner": "APS",
+   "note": "Energy MW 685, capacity MW 685",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402401",
+     "plant": "ESC Brooke County power I station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AA2-131",
+   "project_name": "Oak Grove 138kV",
+   "county": "Pleasants",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 18.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2015-04-30",
+   "in_service": "2018-05-25",
+   "withdrawn": "",
+   "poi": "Oak Grove 138kV",
+   "owner": "APS",
+   "note": "Energy MW 0, capacity MW 18",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401600",
+     "plant": "Pleasants Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-140",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 10.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2015-10-30",
+   "in_service": "2018-06-01",
+   "withdrawn": "2017-05-16",
+   "poi": "George Washington 138kV I",
+   "owner": "AEP",
+   "note": "Energy MW 10, capacity MW 10",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402446",
+     "plant": "Axiall Natrium Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-143",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 10.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2015-10-30",
+   "in_service": "2018-06-01",
+   "withdrawn": "2017-05-16",
+   "poi": "George Washington 138kV II",
+   "owner": "AEP",
+   "note": "Energy MW 10, capacity MW 10",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402446",
+     "plant": "Axiall Natrium Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB1-157",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 10.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2015-10-30",
+   "in_service": "2018-06-01",
+   "withdrawn": "2017-05-16",
+   "poi": "George Washington 138kV III",
+   "owner": "AEP",
+   "note": "Energy MW 10, capacity MW 10",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402446",
+     "plant": "Axiall Natrium Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-101",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 31.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-27",
+   "in_service": "2019-04-01",
+   "withdrawn": "2017-05-16",
+   "poi": "George Washington 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 31, capacity MW 31",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402446",
+     "plant": "Axiall Natrium Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-104",
+   "project_name": "ESC Brooke County Power I, LLC",
+   "county": "Brooke",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 65.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-28",
+   "in_service": "2021-08-03",
+   "withdrawn": "2020-10-10",
+   "poi": "Tidd-Wylie Ridge 345kV",
+   "owner": "APS",
+   "note": "Energy MW 65, capacity MW 65",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402401",
+     "plant": "ESC Brooke County power I station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AB2-141",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 388.6,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-04-29",
+   "in_service": "2019-04-01",
+   "withdrawn": "2019-02-27",
+   "poi": "George Washington 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 394, capacity MW 388.6",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402446",
+     "plant": "Axiall Natrium Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-003",
+   "project_name": "ESC Brooke County Power I",
+   "county": "Brooke",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 80.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2016-05-09",
+   "in_service": "2021-08-03",
+   "withdrawn": "2020-10-10",
+   "poi": "Tidd-Wylie Ridge 345kV",
+   "owner": "APS",
+   "note": "Energy MW 80, capacity MW 80",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402401",
+     "plant": "ESC Brooke County power I station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC1-055",
+   "project_name": "Glen Falls Facility",
+   "county": "Harrison",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 30.0,
+   "status": "Under Construction",
+   "stage": "",
+   "queue_date": "2016-09-10",
+   "in_service": "2029-01-31",
+   "withdrawn": "",
+   "poi": "Glen Falls 138kV",
+   "owner": "APS",
+   "note": "Energy MW 30, capacity MW 30",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104252",
+     "plant": "Harrison power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402402",
+     "plant": "Wolf Summit Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AC2-179",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 48.2,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2017-03-31",
+   "in_service": "2019-06-01",
+   "withdrawn": "2017-07-12",
+   "poi": "Natrium 138kV",
+   "owner": "AEP",
+   "note": "Energy MW 57, capacity MW 48.2",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402446",
+     "plant": "Axiall Natrium Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD2-001",
+   "project_name": "Big Sandy Peaker Plant",
+   "county": "Wayne",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 18.0,
+   "status": "In Service",
+   "stage": "",
+   "queue_date": "2017-10-02",
+   "in_service": "2020-10-02",
+   "withdrawn": "",
+   "poi": "Grangston 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 18, capacity MW 18",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401706",
+     "plant": "Ceredo generating station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD2-182",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 380.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2018-03-29",
+   "in_service": "2022-04-01",
+   "withdrawn": "2018-04-06",
+   "poi": "George Washington 138 kV",
+   "owner": "AEP",
+   "note": "Energy MW 481.5, capacity MW 380",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402446",
+     "plant": "Axiall Natrium Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AD2-192",
+   "project_name": "Glen Falls Facility",
+   "county": "Harrison",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 20.0,
+   "status": "Under Construction",
+   "stage": "",
+   "queue_date": "2018-03-31",
+   "in_service": "2029-01-31",
+   "withdrawn": "",
+   "poi": "Glen Falls 138kV",
+   "owner": "APS",
+   "note": "Energy MW 45, capacity MW 20",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104252",
+     "plant": "Harrison power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000402402",
+     "plant": "Wolf Summit Energy power station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE1-105",
+   "project_name": "Maidsville CCGT",
+   "county": "Preston",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1235.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2018-09-06",
+   "in_service": "2031-06-30",
+   "withdrawn": "",
+   "poi": "North Longview 500 kV",
+   "owner": "APS",
+   "note": "Energy MW 1270, capacity MW 1235",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104255",
+     "plant": "Longview Plant",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-167",
+   "project_name": "",
+   "county": "Doddridge",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1315.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2019-03-15",
+   "in_service": "2023-07-01",
+   "withdrawn": "2019-09-06",
+   "poi": "Belmont-Harrison 500 kV",
+   "owner": "APS",
+   "note": "Energy MW 1335, capacity MW 1315",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104252",
+     "plant": "Harrison power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AE2-168",
+   "project_name": "",
+   "county": "Doddridge",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 660.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2019-03-15",
+   "in_service": "2023-07-01",
+   "withdrawn": "2019-09-06",
+   "poi": "Belmont-Harrison 500 kV II",
+   "owner": "APS",
+   "note": "Energy MW 665, capacity MW 660",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104252",
+     "plant": "Harrison power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AF1-065",
+   "project_name": "",
+   "county": "Brooke",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 100.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2019-07-24",
+   "in_service": "2022-06-01",
+   "withdrawn": "2020-10-14",
+   "poi": "Tidd-Wylie Ridge 345 kV III",
+   "owner": "APS",
+   "note": "Energy MW 100, capacity MW 0",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402401",
+     "plant": "ESC Brooke County power I station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AG1-517",
+   "project_name": "MEA NUG",
+   "county": "Monongalia",
+   "state": "WV",
+   "fuel": "Oil",
+   "facility_type": "Generation Interconnection",
+   "mw": 50.0,
+   "status": "Engineering and Procurement",
+   "stage": "",
+   "queue_date": "2020-09-30",
+   "in_service": "2028-12-31",
+   "withdrawn": "",
+   "poi": "Osage 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 50, capacity MW 50",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104250",
+     "plant": "Fort Martin power station",
+     "how": "same county, gas or oil, check it is this plant"
+    },
+    {
+     "plant_id": "L100000104255",
+     "plant": "Longview Plant",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AG2-582 - moved to TC2",
+   "project_name": "",
+   "county": "Doddridge",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 2075.0,
+   "status": "Active",
+   "stage": "",
+   "queue_date": "2021-03-31",
+   "in_service": "2031-03-01",
+   "withdrawn": "",
+   "poi": "Flint Run 500 kV",
+   "owner": "APS",
+   "note": "Energy MW 2100, capacity MW 2075",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000408875",
+     "plant": "CPV Shay Clean Energy Center",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AI1-192",
+   "project_name": "",
+   "county": "Marion",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 40.0,
+   "status": "Withdrawn",
+   "stage": "",
+   "queue_date": "2022-09-09",
+   "in_service": "2024-06-01",
+   "withdrawn": "",
+   "poi": "Price Hill - Pruntytown 138 kV",
+   "owner": "APS",
+   "note": "Energy MW 40, capacity MW 40",
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AG2-582",
+   "project_name": "CPV Shay Energy Center",
+   "county": "Doddridge",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 2075.0,
+   "status": "Active",
+   "stage": "TC2 / Phase 3",
+   "queue_date": "2021-03-31",
+   "in_service": "2031-03-01",
+   "withdrawn": "",
+   "poi": "Flint Run 500 kV",
+   "owner": "APS",
+   "note": "Developer: CPV Shay, LLC; Energy MW 2100.0, capacity MW 2075.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000408875",
+     "plant": "CPV Shay Clean Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "AH1-753",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 396.0,
+   "status": "Withdrawn",
+   "stage": "TC2 / RRI APPLICATION REVIEW",
+   "queue_date": "",
+   "in_service": "2019-09-13",
+   "withdrawn": "2025-05-02",
+   "poi": "",
+   "owner": "AEP",
+   "note": "Developer: Calpine Mid-Atlantic Development, LLC; Energy MW 455.0, capacity MW 396.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1085",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 700.019,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-13",
+   "in_service": "2030-06-01",
+   "withdrawn": "",
+   "poi": "George Washington 138 kV",
+   "owner": "AEP",
+   "note": "Developer: Calpine Mid-Atlantic Development, LLC; Energy MW 735.54, capacity MW 700.019",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1116",
+   "project_name": "",
+   "county": "Grant",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1495.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-23",
+   "in_service": "2028-04-30",
+   "withdrawn": "",
+   "poi": "Mount Storm - Valley 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 1530.0, capacity MW 1495.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1117",
+   "project_name": "",
+   "county": "Grant",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1495.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-23",
+   "in_service": "2028-04-30",
+   "withdrawn": "",
+   "poi": "Mount Storm - Valley 500 kV",
+   "owner": "Dominion",
+   "note": "Developer: Virginia Electric and Power Company (d/b/a Dominion Energy Virginia); Energy MW 1530.0, capacity MW 1495.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": []
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1143",
+   "project_name": "",
+   "county": "Monongalia",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1013.5375,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-24",
+   "in_service": "2031-12-31",
+   "withdrawn": "",
+   "poi": "Fort Martin 500 kV",
+   "owner": "APS",
+   "note": "Developer: Monongahela Power Company; Energy MW 1112.307, capacity MW 1013.5375",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104250",
+     "plant": "Fort Martin power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1168",
+   "project_name": "",
+   "county": "Brooke",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1000.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-06-01",
+   "withdrawn": "",
+   "poi": "Collier - Tidd 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Seven Creek Energy, LLC; Energy MW 1000.0, capacity MW 1000.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000402401",
+     "plant": "ESC Brooke County power I station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1322",
+   "project_name": "",
+   "county": "Marshall",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1047.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-22",
+   "in_service": "2032-09-01",
+   "withdrawn": "",
+   "poi": "Kammer 345 kV",
+   "owner": "AEP",
+   "note": "Developer: Appalachian Power Company; Energy MW 1047.0, capacity MW 1047.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100001080768",
+     "plant": "Moundsville power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1326",
+   "project_name": "",
+   "county": "Wayne",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1045.0,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2031-09-30",
+   "withdrawn": "",
+   "poi": "Broadford - Baker 765 kV",
+   "owner": "AEP",
+   "note": "Developer: Appalachian Power Company; Energy MW 1045.0, capacity MW 1045.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000401706",
+     "plant": "Ceredo generating station",
+     "how": "same county, gas or oil, check it is this plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1563",
+   "project_name": "",
+   "county": "Doddridge",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 710.0,
+   "status": "Withdrawn",
+   "stage": "C01 / Application Review",
+   "queue_date": "2026-04-27",
+   "in_service": "2032-06-01",
+   "withdrawn": "2026-08-03",
+   "poi": "Flint Run 500 kV",
+   "owner": "APS",
+   "note": "Developer: CPV Shay, LLC; Energy MW 725.0, capacity MW 710.0",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000408875",
+     "plant": "CPV Shay Clean Energy Center",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  },
+  {
+   "source": "PJM",
+   "queue_id": "C01-1585",
+   "project_name": "",
+   "county": "Monongalia",
+   "state": "WV",
+   "fuel": "Natural Gas",
+   "facility_type": "Generation Interconnection",
+   "mw": 1490.05,
+   "status": "Active",
+   "stage": "C01 / Phase 1",
+   "queue_date": "2026-04-27",
+   "in_service": "2032-12-31",
+   "withdrawn": "",
+   "poi": "Harrison - Wylie Ridge 500 kV",
+   "owner": "APS",
+   "note": "Developer: Maple Run Energy Center LLC; Energy MW 1490.05, capacity MW 1490.05",
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "gas_oil": true,
+   "fuel_unknown": false,
+   "matched": [
+    {
+     "plant_id": "L100000104252",
+     "plant": "Harrison power station",
+     "how": "point of interconnection or name matches the plant"
+    }
+   ]
+  }
+ ],
+ "by_plant": {
+  "L100001080767": [],
+  "L100001080765": [],
+  "L100000402446": [
+   "AB1-140",
+   "AB1-143",
+   "AB1-157",
+   "AB2-101",
+   "AB2-141",
+   "AC2-179",
+   "AD2-182"
+  ],
+  "L100000408875": [
+   "AG2-582 - moved to TC2",
+   "AG2-582",
+   "C01-1563"
+  ],
+  "L100000401706": [
+   "N10",
+   "AD2-001",
+   "C01-1326"
+  ],
+  "L100000402401": [
+   "AA2-121",
+   "AB2-104",
+   "AC1-003",
+   "AF1-065",
+   "C01-1168"
+  ],
+  "L100000104250": [
+   "G06_W44",
+   "Q80",
+   "AG1-517",
+   "C01-1143"
+  ],
+  "L100000104252": [
+   "G06_W45",
+   "Y1-034",
+   "AA2-119",
+   "AC1-055",
+   "AD2-192",
+   "AE2-167",
+   "AE2-168",
+   "C01-1585"
+  ],
+  "L100000104255": [
+   "AE1-105",
+   "AG1-517"
+  ],
+  "L100001080768": [
+   "Q80",
+   "Y3-068",
+   "Z2-048",
+   "AA2-098",
+   "AB1-140",
+   "AB1-143",
+   "AB1-157",
+   "AB2-101",
+   "AB2-141",
+   "AD2-182",
+   "AH1-753",
+   "C01-1085",
+   "C01-1322"
+  ],
+  "L100000401600": [
+   "B12_W02",
+   "G30_W52",
+   "Y2-054",
+   "Z1-049",
+   "AA2-131"
+  ],
+  "L100001080757": [],
+  "L100001046933": [],
+  "L100000402402": [
+   "Y1-034",
+   "AA2-119",
+   "AC1-055",
+   "AD2-192"
+  ]
+ },
+ "unmatched_gas_oil": [
+  "D03_W15",
+  "D08_W18",
+  "G02_W43",
+  "G36_W58",
+  "H05_W65",
+  "H08_W66",
+  "H23_W69",
+  "O37",
+  "U2-024",
+  "Z1-048",
+  "AI1-192",
+  "C01-1116",
+  "C01-1117"
+ ],
+ "hidden_fuel_leads": [],
+ "needs_answer": [
+  "PJM AA2-119",
+  "PJM AE1-105",
+  "PJM AG1-517",
+  "PJM AG2-582 - moved to TC2",
+  "PJM AG2-582",
+  "PJM C01-1085",
+  "PJM C01-1116",
+  "PJM C01-1117",
+  "PJM C01-1143",
+  "PJM C01-1168",
+  "PJM C01-1322",
+  "PJM C01-1326",
+  "PJM C01-1585"
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "plant_id": "L100000402402",
+  "plant_name": "Wolf Summit Energy power station",
+  "state": "West Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T08:20:36-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402088",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.power-technology.com/news/kindle-starts-construction-wolf-summit",
+      "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-technology.com/news/kindle-starts-construction-wolf-summit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2026,
+       "period": "April",
+       "sources": [
+        "https://www.power-technology.com/news/kindle-starts-construction-wolf-summit"
+       ],
+       "note": "Kindle Energy announced it had begun construction on April 23, 2026.",
+       "period_note": "Earlier site preparation was reported in 2025. The April 2026 report is the first one that says construction itself began."
+      }
+     ],
+     "note": "GEM's status of construction is right. The October 2026 federal generator table is out of date.\n\nWhere to find it:\n- Open https://www.power-technology.com/news/kindle-starts-construction-wolf-summit . The article, published April 23, 2026, says Kindle Energy 'has begun construction' of the Wolf Summit Energy facility in Harrison County.\n- Open https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west . The Governor's office release says Governor Morrisey joined Kindle Energy and Blackstone 'to officially break ground' on the 600-megawatt combined-cycle plant. This is a second, separate publisher.\n- The EIA-860M table for October 2026, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Planned, plant 60206, generators HCCA1 and HCCT1, shows status 'Regulatory approvals pending. Not under construction' and December 2028. It lags the news.\n\nThe EIA rows total 578.9 MW, 207.4 plus 371.5, while the developer says 600 MW. GEM keeps 600 MW."
+    },
+    "Status Detail": {
+     "value": "Apr 2026: Kindle Energy announced it had begun construction of the 600 MW Wolf Summit Energy plant, and the Governor of West Virginia took part in a groundbreaking.",
+     "refs": [
+      "https://www.power-technology.com/news/kindle-starts-construction-wolf-summit",
+      "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-technology.com/news/kindle-starts-construction-wolf-summit",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2026,
+       "period": "April",
+       "sources": [
+        "https://www.power-technology.com/news/kindle-starts-construction-wolf-summit"
+       ],
+       "note": "Kindle Energy announced it had begun construction on April 23, 2026."
+      }
+     ],
+     "note": "This dates the construction step, which had no date.\n\nWhere to find it:\n- Open https://www.power-technology.com/news/kindle-starts-construction-wolf-summit . It is dated April 23, 2026 and says construction has begun.\n- Open https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west for the groundbreaking."
+    }
+   },
+   "not_found": [
+    "Backup Power (no document found that states it)",
+    "Operator(s)"
+   ],
+   "notes": "Construction is confirmed by two publishers. The EIA table still shows pre-construction wording. I did not find a document that states whether the plant has backup power."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402088",
+   "concern_type": "Capacity (MW)",
+   "question": "Should capacity stay at 600 MW when EIA rows sum to 578.9 MW?",
+   "finding": "The EIA-860M table for October 2026 lists 207.4 MW and 371.5 MW for plant 60206. The developer and the Governor's office both say 600 MW.",
+   "recommendation": "Leave 600 MW as is, because the developer's figure is the equipment rating and the EIA figures are earlier filings.",
+   "note": "Governor's release: https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west . EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Planned.",
+   "refs": [
+    "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.power-technology.com/news/kindle-starts-construction-wolf-summit",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Published April 23, 2026."
+  },
+  {
+   "url": "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Groundbreaking release."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 60206 HCCA1 207.4 MW and HCCT1 371.5 MW, planned December 2028, status L."
+  },
+  {
+   "url": "https://wvaco.wv.gov/news/Pages/Harrison-County-Commissioners-approve-permission-to-complete-survey-as-next-step-in-Wolf-Summit-Energy-power-plant-project.aspx",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "fetch.py found the page gone. The Wayback lookup found a snapshot of January 18, 2026, https://web.archive.org/web/20260118012220/https://wvaco.wv.gov/news/Pages/Harrison-County-Commissioners-approve-permission-to-complete-survey-as-next-step-in-Wolf-Summit-Energy-power-plant-project.aspx, which passed the verifier on Wolf Summit. The existing-links step stages the saved copy."
+  },
+  {
+   "url": "https://web.archive.org/web/20260118012220/https://wvaco.wv.gov/news/Pages/Harrison-County-Commissioners-approve-permission-to-complete-survey-as-next-step-in-Wolf-Summit-Energy-power-plant-project.aspx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of January 18, 2026 of the county association page on the Harrison County Commission survey vote for Wolf Summit Energy. The verifier passed on Wolf Summit."
+  }
+ ]
+}

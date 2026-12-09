@@ -1,0 +1,632 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "West Virginia",
+      "postal": "wv",
+      "kind": "state",
+      "slug": "west-virginia",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-09T10:19:34-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 21
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001090700",
+      "concern_type": "Status Detail",
+      "question": "Do the facility ID numbers in the Status Detail text need swapping between the two Adams Fork plants?",
+      "finding": "The air permits show 059-00134 for Adams Fork Data Center Energy Campus (https://web.archive.org/web/20260314141001/https://dep.wv.gov/daq/permitting/Documents/Transgas-Adams-Fork/059-00134_PERM_13-3715.pdf, page 1). The database text for this plant gives a different number.",
+      "recommendation": "Change the facility ID in the existing text to 059-00134 when a person next edits it. Do not change anything else.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20260314141001/https://dep.wv.gov/daq/permitting/Documents/Transgas-Adams-Fork/059-00134_PERM_13-3715.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001080767",
+      "plant_name": "Adams Fork Data Center Energy Campus",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Harless is permit R13-3714 and facility 059-00133. Wharncliffe is permit R13-3715 and facility 059-00134. The Status Detail text on this plant says 059-00133, which is the other plant's number.",
+      "record_id": "L100001080767:G100001090700:qa-status-detail-1",
+      "checks": [
+        7,
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090698",
+      "concern_type": "Status Detail",
+      "question": "Do the facility ID numbers in the Status Detail text need swapping between the two Adams Fork plants?",
+      "finding": "The air permits show 059-00133 for Adams Fork Harless Data Center Energy Campus (https://web.archive.org/web/20260314185003/https://dep.wv.gov/daq/permitting/Documents/Transgas-Adams-Fork-Harless/059-00133_PERM_13-3714.pdf, page 1). The database text for this plant gives a different number.",
+      "recommendation": "Change the facility ID in the existing text to 059-00133 when a person next edits it. Do not change anything else.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20260314185003/https://dep.wv.gov/daq/permitting/Documents/Transgas-Adams-Fork-Harless/059-00133_PERM_13-3714.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001080765",
+      "plant_name": "Adams Fork Harless Data Center Energy Campus",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Harless is permit R13-3714 and facility 059-00133. Wharncliffe is permit R13-3715 and facility 059-00134. The Status Detail text on this plant says 059-00134, which is the other plant's number.",
+      "record_id": "L100001080765:G100001090698:qa-status-detail-1",
+      "checks": [
+        7,
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094036",
+      "concern_type": "other",
+      "question": "Should Appalachian Power 2025 IRP power station 1 become the Marshall County plant of grid operator request C01-1322, 1,047 MW, for 2031?",
+      "finding": "On November 12, 2026 the governor announced that Appalachian Power will build three gas plants of about 3 gigawatts, one report says 3.3, in service in 2031, with sites to come. In April 2026 Appalachian Power filed three gas requests with the grid operator: C01-1322 for 1,047 MW at Kammer 345 kV in Marshall County, C01-1326 for 1,045 MW at Broadford to Baker 765 kV in Wayne County, and C01-1325 for 1,046 MW in Lawrence County, Kentucky, which together match three plants of about 3 gigawatts. GEM's placeholder 1 is a generic 1,227 MW combined cycle from the 2025 plan with a start year of 2032 and a point that marks no real site.",
+      "recommendation": "Add a Status Detail entry above the existing text citing the announcement and request C01-1322, set Local area to Marshall County with the queue page as the source, and keep 1,227 MW, the start year and the point until a certificate case or permit names the site and size.",
+      "refs": {
+        "links": [
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+          "https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/",
+          "https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants",
+          "https://www.interconnection.fyi/project/pjm-c01-1322"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "WV MetroNews, November 12, 2026: three gas plants totaling 3 gigawatts by 2031."
+        },
+        {
+          "url": "https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "News From the States, November 12, 2026: 3.3 gigawatts, locations forthcoming."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1322",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Queue tracker page for C01-1322: gas, 1,047 MW, Marshall County, developer Appalachian Power Company."
+        }
+      ],
+      "gem_plant_id": "L100001083287",
+      "plant_name": "Appalachian Power 2025 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Plan: https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket, page 103, table 24 and its paragraph, about 1,200 MW of combined cycle in 2032 and about 2,500 MW by 2035, no site. Announcement: WV MetroNews at https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/, 'three natural gas-fired plants totaling 3 gigawatts, expected to be operational by 2031', and News From the States at https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants, 'generating 3.3 gigawatts' and 'location and further details will be forthcoming'. Queue pages: https://www.interconnection.fyi/project/pjm-c01-1322 and https://www.interconnection.fyi/project/pjm-c01-1326, each with developer Appalachian Power Company. The Kentucky request C01-1325 is named in the Status Detail already on placeholder 1 and belongs to the Kentucky batch. The match between each placeholder and a request is by owner, size and timing; no document names a plant site. The commission case list for the plan, 25-0859-E-IRP, shows no certificate case for these plants as of December 9, 2026.",
+      "record_id": "L100001083287:G100001094036:qa-other-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094037",
+      "concern_type": "other",
+      "question": "Should Appalachian Power 2025 IRP power station 2 become the Wayne County plant of grid operator request C01-1326, 1,045 MW, for 2031?",
+      "finding": "On November 12, 2026 the governor announced that Appalachian Power will build three gas plants of about 3 gigawatts, one report says 3.3, in service in 2031, with sites to come. In April 2026 Appalachian Power filed three gas requests with the grid operator: C01-1322 for 1,047 MW at Kammer 345 kV in Marshall County, C01-1326 for 1,045 MW at Broadford to Baker 765 kV in Wayne County, and C01-1325 for 1,046 MW in Lawrence County, Kentucky, which together match three plants of about 3 gigawatts. GEM's placeholder 2 is a generic 1,227 MW combined cycle from the 2025 plan with a start year of 2033 and a point that marks no real site.",
+      "recommendation": "Add a Status Detail entry above the existing text citing the announcement and request C01-1326, set Local area to Wayne County with the queue page as the source, and keep 1,227 MW, the start year and the point until a certificate case or permit names the site and size.",
+      "refs": {
+        "links": [
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+          "https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/",
+          "https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants",
+          "https://www.interconnection.fyi/project/pjm-c01-1326"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "WV MetroNews, November 12, 2026: three gas plants totaling 3 gigawatts by 2031."
+        },
+        {
+          "url": "https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "News From the States, November 12, 2026: 3.3 gigawatts, locations forthcoming."
+        },
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1326",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Queue tracker page for C01-1326: gas, 1,045 MW, Wayne County, developer Appalachian Power Company."
+        }
+      ],
+      "gem_plant_id": "L100001083288",
+      "plant_name": "Appalachian Power 2025 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Plan: https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket, page 103, table 24 and its paragraph, about 1,200 MW of combined cycle in 2032 and about 2,500 MW by 2035, no site. Announcement: WV MetroNews at https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/, 'three natural gas-fired plants totaling 3 gigawatts, expected to be operational by 2031', and News From the States at https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants, 'generating 3.3 gigawatts' and 'location and further details will be forthcoming'. Queue pages: https://www.interconnection.fyi/project/pjm-c01-1322 and https://www.interconnection.fyi/project/pjm-c01-1326, each with developer Appalachian Power Company. The Kentucky request C01-1325 is named in the Status Detail already on placeholder 1 and belongs to the Kentucky batch. The match between each placeholder and a request is by owner, size and timing; no document names a plant site. The commission case list for the plan, 25-0859-E-IRP, shows no certificate case for these plants as of December 9, 2026.",
+      "record_id": "L100001083288:G100001094037:qa-other-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001094031",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Fort Martin Unit 4 stay at 1,350 MW or change to the 1,200 MW in the commission's certificate?",
+      "finding": "The commission order of November 17, 2026 certifies 'a 1,200 MW Combined Cycle Gas Turbine plant' at Fort Martin. The February 13, 2026 application offers either a Siemens H plant of about 1,200 MW gross and 1,050 MW net, or a Siemens HL plant of about 1,350 MW gross and 1,200 MW net, so the order's 1,200 MW can be the HL plant's net output, and no filing yet names the turbine.",
+      "recommendation": "Keep 1,350 MW, which is the gross size of the HL plant and matches the order's 1,200 MW net, and change it to 1,200 MW only when a filing says the Siemens H plant was chosen.",
+      "refs": {
+        "links": [
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket",
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=656953&NotType=WebDocket",
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=658676&NotType=WebDocket",
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675225&NotType=WebDocket"
+        ]
+      },
+      "gem_plant_id": "L100000104250",
+      "plant_name": "Fort Martin power station",
+      "country": "United States",
+      "unit_name": "Unit 4",
+      "fields": {},
+      "researcher_notes": "Where each figure is:\n- The order at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket: the first paragraph and the ordering paragraph on the last pages grant 'a 1,200 MW Combined Cycle Gas Turbine plant and 70 MW of solar capacity'.\n- The application at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=656953&NotType=WebDocket: the plant description says 'Siemens H technology plant, which is ~1,200 MWs gross and ~1,050 MWs net output, or the Siemens HL technology, which is ~1,350 MW gross and ~1,200 MW net output'.\n- Staff's testimony of March 9, 2026 at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=658676&NotType=WebDocket and the company news release of October 1, 2025 at https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html both say the plan adds 1,200 MW of combined cycle by 2031.\n- The grid operator request for this plant, C01-1143, asks for 1,013.5 MW of capacity at the Fort Martin 500 kV line.\n- Two petitions for reconsideration were filed on November 30, 2026 at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675225&NotType=WebDocket. The commission has not ruled on them.\nGEM's manual records nameplate, which is the gross figure, so 1,350 MW stays until the turbine is chosen. The value was set by Natalia Fretz in May 2026; no newer document contradicts it.",
+      "record_id": "L100000104250:G100001094031:qa-capacity-mw-1",
+      "checks": [
+        10,
+        37
+      ]
+    },
+    {
+      "gem_unit_id": "G100001053207",
+      "concern_type": "Status",
+      "question": "Should Fort Martin Unit 3, the shelved 2,000 MW gas placeholder, stay shelved now that unit 4 is the one gas plant at the site?",
+      "finding": "Unit 3 came from a May 2025 report that 3 to 4 GW of gas would replace Fort Martin and Harrison. The 2025 plan keeps both coal plants through 2035 and adds one 1,200 MW combined cycle, and the order of November 17, 2026 certifies only that one plant at Fort Martin, which GEM holds as unit 4.",
+      "recommendation": "Leave Unit 3 shelved with the new Status Detail entry on it, and change it to cancelled only if a later filing says no second gas plant will be built at Fort Martin.",
+      "refs": {
+        "links": [
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket",
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=658676&NotType=WebDocket",
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=660645&NotType=WebDocket",
+          "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html"
+        ]
+      },
+      "gem_plant_id": "L100000104250",
+      "plant_name": "Fort Martin power station",
+      "country": "United States",
+      "unit_name": "Unit 3",
+      "fields": {},
+      "researcher_notes": "The plan, filed October 1, 2025 in case 25-0857-E-IRP, is a 245 MB file the link checker cannot load, so it was read from saved text. Page 14 says Fort Martin and Harrison 'remain in operation across the full 10-year IRP horizon' and the preferred plan adds a 1,200 MW combined cycle in 2031. Pages 87 to 90 list three other portfolios; none builds more than 1,440 MW of gas, and none puts a second gas unit at Fort Martin. For a link that loads, Staff's testimony of March 9, 2026 at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=658676&NotType=WebDocket states the preferred plan, and the companies' rebuttal of April 13, 2026 at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=660645&NotType=WebDocket discusses the other portfolios. The order is at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket. Nothing found cancels the 2,000 MW idea in words, so shelved stays.",
+      "record_id": "L100000104250:G100001053207:qa-status-2",
+      "concern_type_raw": "status",
+      "checks": [
+        24,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000106423",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the 700 MW in Natalia Fretz's open database comment on the Longview coal unit belong to the coal unit and not to the gas expansion?",
+      "finding": "Yes. Longview's own expansion page, in a saved copy of August 7, 2024, calls the coal unit 'The 710 MW Longview state-of-the-art clean coal power plant' and the gas project 'The 1270 MW Longview combined cycle plant'. The federal monthly generator file for October 2026 lists the coal unit, generator MKA01, at 807.5 MW nameplate and 710 MW net summer.",
+      "recommendation": "Answer the comment on the coal unit's capacity box: the website's 700 MW figure is the coal unit's 710 MW net summer rating, its nameplate is 807.5 MW in the federal file, and the gas unit CC1 is a separate 1,200 MW unit; leave the coal capacity to the coal tracker.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20240807143308/https://longviewpower.com/expansion-projects",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.epa.gov/system/files/documents/2025-01/mountain-state-energy-holdings-petition-for-rulemaking.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://web.archive.org/web/20240807143308/https://longviewpower.com/expansion-projects",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Saved copy of Longview's expansion page, August 7, 2024: '710 MW Longview' clean coal plant and '1270 MW Longview combined cycle plant'."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Federal monthly generator file for October 2026, sheet Operating, plant 56671, generator MKA01, nameplate 807.5 MW, net summer 710 MW."
+        }
+      ],
+      "proposed_value": {},
+      "gem_plant_id": "L100000104255",
+      "plant_name": "Longview Plant",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Where each figure is:\n- Saved copy of the company page at https://web.archive.org/web/20240807143308/https://longviewpower.com/expansion-projects, the list under 'An All the Above Energy Center'. The address in the comment, longviewpower.com/clean-coal-power, is gone; this page from the same site is the saved copy that carries the figures. The verifier passed on '710 MW Longview' and '1270 MW Longview combined cycle'.\n- Federal monthly generator file, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 56671, generator MKA01: nameplate 807.5 MW, net summer 710 MW, conventional steam coal, operating since December 2011.\n- A federal petition of January 2025 at https://www.epa.gov/system/files/documents/2025-01/mountain-state-energy-holdings-petition-for-rulemaking.pdf calls the coal unit 'a highly efficient 710 megawatt coal-fired unit'.\nThe coal unit is outside the gas and oil tracker, so this is an answer to the comment and not an edit.",
+      "record_id": "L100000104255:G100000106423:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100001028172",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the gas unit be 1,275 MW instead of 1,200 MW?",
+      "finding": "The air permit R14-0038 gives a nominal gross output of 1,275 MW from two 400 MW turbines and a 430 MW steam turbine. The commission certificate and news stories say 1,200 MW. A federal petition says 1,270 MW on natural gas.",
+      "recommendation": "Keep 1,200 MW for now because a researcher set it from the most recent source and the certificate says 1,200 MW. If the team wants the equipment nameplate, change it to 1,275 MW and cite the air permit.",
+      "refs": {
+        "links": [
+          "https://web.archive.org/web/20250309120858/https://dep.wv.gov/daq/permitting/Documents/Longview%20PSD/061-00134_PERM_R14-0038_Final.pdf",
+          "https://www.dominionpost.com/2024/10/11/longview-power-daughter-companies-ask-psc-for-extensions-to-build-and-begin-operating-gas-fired-power-plant/",
+          "https://www.epa.gov/system/files/documents/2025-01/mountain-state-energy-holdings-petition-for-rulemaking.pdf",
+          "https://web.archive.org/web/20240807143308/https://longviewpower.com/expansion-projects"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "1275"
+      },
+      "gem_plant_id": "L100000104255",
+      "plant_name": "Longview Plant",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Where each figure is:\n- Air permit (saved copy): https://web.archive.org/web/20250309120858/https://dep.wv.gov/daq/permitting/Documents/Longview%20PSD/061-00134_PERM_R14-0038_Final.pdf, page 5, paragraph starting 'The CTs proposed for the project': 'The total nominal gross electrical generating capacity for facility is 1275 MW.'\n- Dominion Post, https://www.dominionpost.com/2024/10/11/longview-power-daughter-companies-ask-psc-for-extensions-to-build-and-begin-operating-gas-fired-power-plant/, says the website gives 1,270 MW and the filing 1,200 MW.\n- Federal petition, https://www.epa.gov/system/files/documents/2025-01/mountain-state-energy-holdings-petition-for-rulemaking.pdf, says 1,270 megawatts on natural gas or 1,100 on hydrogen.\nThe value was set by Natalia Fretz in May 2026. Longview's own saved page at https://web.archive.org/web/20240807143308/https://longviewpower.com/expansion-projects also says 1270 MW. Since the certificate says 1,200 MW, the value is not changed without a reviewer's call.",
+      "record_id": "L100000104255:G100001028172:qa-capacity-mw-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028172",
+      "concern_type": "Owner(s)",
+      "question": "Will AEP's planned Longview purchase include the gas project?",
+      "finding": "A trade story from August 12, 2026 says American Electric Power announced plans to buy the 710 MW Longview coal plant. It does not say whether the gas expansion owner, Mountain State Clean Energy LLC, is included.",
+      "recommendation": "Leave the owner as it is because the deal is announced, not closed. Add it to the possible updates sheet and check again when the deal closes.",
+      "refs": {
+        "links": [
+          "https://www.theasset.com/article/56934/aep-to-buy-coal-fired-power-plant-in-west-virginia"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104255",
+      "plant_name": "Longview Plant",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Source: The Asset, https://www.theasset.com/article/56934/aep-to-buy-coal-fired-power-plant-in-west-virginia, dated 12 Aug 2026, first paragraph: 'American Electric Power (AEP) has announced plans to purchase the 710-megawatt Longview Power Plant in Monongalia County'. The rest of the page needs a login, so I could not read whether the gas project is part of it.",
+      "record_id": "L100000104255:G100001028172:qa-owner-s-3",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001028172",
+      "concern_type": "identity",
+      "question": "Is the Fort Martin gas plant certified on November 17, 2026 a different project from Longview unit CC1?",
+      "finding": "Yes. The commission order of November 17, 2026 in case 26-0108-E-CN certifies a 1,200 MW combined cycle for Mon Power and Potomac Edison at the Fort Martin site, grid operator request C01-1143. Longview CC1 belongs to Mountain State Clean Energy LLC under air permit R14-0038 and grid operator request AE1-105 at North Longview 500 kV.",
+      "recommendation": "Keep CC1 as the Longview expansion and match the Fort Martin order only to Fort Martin unit 4.",
+      "refs": {
+        "links": [
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket",
+          "https://www.interconnection.fyi/project/pjm-ae1-105",
+          "https://www.interconnection.fyi/project/pjm-c01-1143"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000104255",
+      "plant_name": "Longview Plant",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "The order is at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket; its first paragraph names the applicants and the Fort Martin site. The Longview request is at https://www.interconnection.fyi/project/pjm-ae1-105 and the Mon Power request at https://www.interconnection.fyi/project/pjm-c01-1143. The two requests have different applicants and connection points.",
+      "record_id": "L100000104255:G100001028172:qa-identity-4"
+    },
+    {
+      "gem_unit_id": "G100001090702",
+      "concern_type": "identity",
+      "question": "Is EIA plant 59720 Moundsville Power the same project as unit 1?",
+      "finding": "The EIA generator file for October 2026 lists plant 59720, Moundsville Power, in Marshall County with three canceled or postponed generators: MPCA1 at 321.6 MW, MPCT1 at 195.5 MW and MPCT2 at 195.5 MW. Its point is 39.9039, -80.7966, which matches the air permit point for this project.",
+      "recommendation": "Treat it as the same project and add EIA plant 59720 to Other IDs location by hand. Keep GEM's unit as one 549 MW combined cycle block and do not split it into the three EIA generators.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001080768",
+      "plant_name": "Moundsville power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Canceled or Postponed, plant ID 59720, generators MPCA1, MPCT1 and MPCT2. The three add to 712.6 MW, which is more than the 549 MW in the air permit. Nameplate figures in the EIA file are for the old plan.\n- The codes are not reported as values.",
+      "record_id": "L100001080768:G100001090702:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100001090702",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the Moundsville unit stay at 549 MW, or take the 700 MW in Calpine's new grid operator request C01-1085?",
+      "finding": "GEM's 549 MW comes from the Moundsville Power air permit. Calpine Mid-Atlantic Development, LLC, GEM's owner, filed request C01-1085 on April 13, 2026 for 700.019 MW at the George Washington 138 kV line in Marshall County, the same substation as the old project, and the federal generator file lists the old design at 712.6 MW in three units. No permit or filing for Calpine's new plan gives a turbine rating.",
+      "recommendation": "Keep 549 MW from the permit and add the 700 MW request to the notes; change the capacity when Calpine files a new air permit application or certificate case that states the size.",
+      "refs": {
+        "links": [
+          "https://www.interconnection.fyi/project/pjm-c01-1085",
+          "https://governor.wv.gov/article/governor-morrisey-announces-1-billion-plus-calpine-corporation-investment",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.interconnection.fyi/project/pjm-c01-1085",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Queue tracker page: gas, 700.019 MW, Marshall County, George Washington 138 kV, Calpine Mid-Atlantic Development."
+        },
+        {
+          "url": "https://governor.wv.gov/article/governor-morrisey-announces-1-billion-plus-calpine-corporation-investment",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Governor's release of January 22, 2026 on Calpine's Moundsville plant."
+        }
+      ],
+      "proposed_value": {},
+      "gem_plant_id": "L100001080768",
+      "plant_name": "Moundsville power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Queue tracker page at https://www.interconnection.fyi/project/pjm-c01-1085: gas, 700.019 MW capacity, 735.54 MW energy, in service June 1, 2030, developer Calpine Mid-Atlantic Development, LLC. The same row is in the grid operator's cycle queue file. The governor's release of January 22, 2026 at https://governor.wv.gov/article/governor-morrisey-announces-1-billion-plus-calpine-corporation-investment says Calpine is 'moving forward with the development of a natural gas power plant in Moundsville' and gives no megawatt figure. The federal monthly generator file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Canceled or Postponed, plant 59720, lists MPCA1 at 321.6 MW and MPCT1 and MPCT2 at 195.5 MW each. The Division of Air Quality open applications sheet holds no new Moundsville application as of December 9, 2026. A queue request states what the grid connection can carry, not nameplate, so 549 MW stays.",
+      "record_id": "L100001080768:G100001090702:qa-capacity-mw-2",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094029",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Phase 2 reach the pre-construction step?",
+      "finding": "I found no permit application, interconnection request or signed agreement for Phase 2. The state air permit only covers the first 864 engines. Nscale's press release says the campus can reach 8 GW.",
+      "recommendation": "Leave the Phase 2 step undated and answer the status question on this unit first; if Phase 2 becomes announced, date that step March 2026 from Nscale's press release.",
+      "refs": {
+        "links": [
+          "https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory",
+          "https://www.datacenterdynamics.com/en/news/nscale-acquires-8gw-monarch-compute-campus-microsoft-signs-on-for-135gw-of-compute/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001080757",
+      "plant_name": "Power Pleasant Campus power station",
+      "country": "United States",
+      "unit_name": "Phase 2",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The air permit documents in the state folder at https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/ cover 864 engines, 12 emergency generators and 6 pumps, and no second phase.\n- Nscale's press release at https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory describes expansion potential but names no filing.\n- Data Center Dynamics at https://www.datacenterdynamics.com/en/news/nscale-acquires-8gw-monarch-compute-campus-microsoft-signs-on-for-135gw-of-compute/ gives a first phase of 2 GW and no Phase 2 filing.\n- All 56 Mason County Commission documents the harvest flagged were searched, and the June 25, July 28, July 30 and August 20, 2026 items were read in full. They name the Monarch Compute Campus and its first phase pipeline, and nothing dates a second phase step.\n- Nothing found dates a pre-construction step for Phase 2.",
+      "record_id": "L100001080757:G100001094029:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100001094029",
+      "concern_type": "Status",
+      "question": "Should Phase 2 be announced instead of pre-construction?",
+      "finding": "No filing for Phase 2 was found. Only an announcement of up to 8 GW for the site, with the larger build planned for 2031.",
+      "recommendation": "Change Status to announced unless the team knows of a permit filing for Phase 2. The 6,000 MW figure on the unit is a developer plan, not a permitted size.",
+      "refs": {
+        "links": [
+          "https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory"
+        ]
+      },
+      "proposed_value": {
+        "Status": "announced"
+      },
+      "gem_plant_id": "L100001080757",
+      "plant_name": "Power Pleasant Campus power station",
+      "country": "United States",
+      "unit_name": "Phase 2",
+      "fields": {},
+      "researcher_notes": "Source: Nscale press release of March 16, 2026 at https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory, sentence 'The expansion capabilities of this site ... will allow Nscale to develop power capacity rapidly'. A status change needs two independent sources to be certain, and I found one, so this is a question and not an edit.",
+      "record_id": "L100001080757:G100001094029:qa-status-2",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090690",
+      "concern_type": "Start year",
+      "question": "Is the start year 2027 or 2028 for Phase 1?",
+      "finding": "The air permit application received April 20, 2026 gives a start up date of January 2027 in Attachment C. Nscale's release of March 16, 2026 and Data Center Dynamics say the full 2 GW is online by the first half of 2028.",
+      "recommendation": "Keep the start year at 2027, which Amalia Llano set on December 1, 2026 and the newer application supports, and add 2028 only as a scheduled event for full output if the reviewer wants it.",
+      "refs": {
+        "links": [
+          "https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory",
+          "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/053-00136_APPLICATION_R14-0042.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001080757",
+      "plant_name": "Power Pleasant Campus power station",
+      "country": "United States",
+      "unit_name": "EU1-EU864 (Phase 1)",
+      "fields": {},
+      "researcher_notes": "Sources: the application at https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/053-00136_APPLICATION_R14-0042.pdf, Attachment C, 'Projected Anticipated Start Up Date: January 2027'. Nscale at https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory says 'two gigawatts of power generation by the first half of 2028'. The finding in the unit record carries 2028. The application is newer and more official than the press release, and it agrees with the 2027 already in the database, so no change to the start year is proposed.",
+      "record_id": "L100001080757:G100001090690:qa-start-year-3",
+      "checks": [
+        10,
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094016",
+      "concern_type": "Capacity (MW)",
+      "question": "Do the emergency unit and the plant total match the Monarch air permit, which covers 864 gas engines and 12 diesel generators of 1 MW?",
+      "finding": "The draft permit R14-0042 of September 30, 2026, issued on December 4, 2026, covers 864 Caterpillar gas engines driving 2.5 MW generators, 2,160 MW, which matches the first unit, plus 12 diesel emergency house generators of 1 MW, EU865 to EU876, and six fire pump engines. GEM's emergency unit has 48 diesel engines of 3.2 MW, 153.6 MW, from the first application, and its 6,000 MW Phase 2 has no permit or application.",
+      "recommendation": "Accept the change of the emergency unit to 12 engines of 1.0 MW, 12.0 MW, rename it EU865-EU876, and keep Phase 2 at 6,000 MW only as an announced plan per the status question on that unit.",
+      "refs": {
+        "links": [
+          "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/DAQs_Draft_PERMIT_R14-0042.pdf",
+          "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/PRELIMINARY_DETERMINATION_EVALUATION_R14-0042.pdf",
+          "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/053-00136_APPLICATION_R14-0042.pdf",
+          "https://www.wvgazettemail.com/news/energy_and_environment/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_211c0687-bb27-4ebd-969e-77361d0b24f4.html"
+        ]
+      },
+      "gem_plant_id": "L100001080757",
+      "plant_name": "Power Pleasant Campus power station",
+      "country": "United States",
+      "unit_name": "EU865-EU912",
+      "fields": {},
+      "researcher_notes": "Engine count, counted from the draft permit at https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/DAQs_Draft_PERMIT_R14-0042.pdf: table 1.0 on pages 5 to 9 lists Power Node 1 to Power Node 12, each with 72 Caterpillar 3520K engines, 864 in all, units EU001 to EU864. The same table lists EU865 to EU876 as 12 Generac SD1000 diesel emergency generators and EU877 to EU882 as six John Deere fire pump engines. Section 7.1.1 covers 'the twelve (12) diesel-fired emergency generators'.\n- The preliminary evaluation at https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/PRELIMINARY_DETERMINATION_EVALUATION_R14-0042.pdf, section 3.0 on page 6, says each engine drives a 2.5 MW generator and lists '12 diesel-fired emergency house generators (1 MW each)'.\n- GEM's 48 engines come from the first application at https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Draft/053-00136_APPLICATION_R14-0042.pdf, section 2.2: '48 - 3,180 kW Caterpillar C175-20 diesel-fired emergency RICE (EU865 - EU912)'. The permit dropped them.\n- The Charleston Gazette-Mail at https://www.wvgazettemail.com/news/energy_and_environment/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_211c0687-bb27-4ebd-969e-77361d0b24f4.html reports on December 8, 2026 that the permit was issued for 864 engine generator sets and that commenters call it the first phase of an 8 gigawatt buildout.\nAmalia Llano set these rows on December 1, 2026. The permit is the newer and more official document, so the emergency unit changes and her Phase 1 values stay.",
+      "record_id": "L100001080757:G100001094016:qa-capacity-mw-4",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001090690",
+      "concern_type": "Owner(s)",
+      "question": "Should Nscale Global Holdings be named as the parent of Monarch Cloud Campus LLC, the permit holder and GEM owner of the Mason County campus?",
+      "finding": "The Mason County Commission minutes of June 25, 2026 name Nscale Global Holdings, Ltd. and its subsidiaries as the developers of the Monarch Compute Campus, a data center campus with on-site power generation in Point Pleasant. The air permit is issued to Monarch Cloud Campus LLC, which GEM already lists as owner.",
+      "recommendation": "Keep Monarch Cloud Campus LLC as owner at 100 percent and add Nscale Global Holdings, Ltd. as its parent in the entity record.",
+      "refs": {
+        "links": [
+          "https://masoncountywv.gov/wp-content/uploads/2026/07/06-25-2026_Co_Comm_Minutes.pdf",
+          "https://www.wvgazettemail.com/news/energy_and_environment/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_211c0687-bb27-4ebd-969e-77361d0b24f4.html"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://masoncountywv.gov/wp-content/uploads/2026/07/06-25-2026_Co_Comm_Minutes.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Mason County Commission minutes, June 25, 2026, the airport land sale order naming Nscale Global Holdings, Ltd. as developer of the Monarch Compute Campus."
+        },
+        {
+          "url": "https://www.wvgazettemail.com/news/energy_and_environment/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_211c0687-bb27-4ebd-969e-77361d0b24f4.html",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Gazette-Mail article of December 8, 2026 on the issued permit and the Nscale affiliate."
+        }
+      ],
+      "gem_plant_id": "L100001080757",
+      "plant_name": "Power Pleasant Campus power station",
+      "country": "United States",
+      "unit_name": "EU1-EU864 (Phase 1)",
+      "fields": {},
+      "researcher_notes": "Open the minutes at https://masoncountywv.gov/wp-content/uploads/2026/07/06-25-2026_Co_Comm_Minutes.pdf. In the order selling the old Mason County Airport land, the paragraph that starts 'WHEREAS, the MCDA has advised the Commission' says the land supports 'the Monarch Compute Campus, which developers Nscale Global Holdings, Ltd. and its subsidiaries (collectively, Nscale) envision to be a collection of advanced computing data centers with on-site power generation in Point Pleasant'. The Gazette-Mail at https://www.wvgazettemail.com/news/energy_and_environment/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_211c0687-bb27-4ebd-969e-77361d0b24f4.html calls Monarch Cloud Campus an affiliate of Nscale.",
+      "record_id": "L100001080757:G100001090690:qa-owner-s-5",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001053257",
+      "concern_type": "Capacity (MW)",
+      "question": "Is 785 MW, not 1,656 MW, the right electric capacity for the Ridgeline Facility?",
+      "finding": "GEM's 1,656 MW equals the permit's total turbine heat input of 5,649.6 million British thermal units an hour turned into megawatts, a thermal figure. The permit gives no megawatt rating or turbine count, the Highlands Conservancy says it authorizes a 785 MW gas plant, and Power magazine says roughly 800 MW for the first phase, with a 3.1 GW second phase that has no permit.",
+      "recommendation": "Accept the change to 785 MW, marked as a value to check, and replace it with the turbine rating if a later filing or the turbine order names one.",
+      "refs": {
+        "links": [
+          "https://wvpublic.org/wp-content/uploads/2025/08/081525-DEP-Ridgeline-Facility-Construction-Permit.pdf",
+          "https://web.archive.org/web/20260118231329/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf",
+          "https://www.wvhighlands.org/?p=13668",
+          "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/"
+        ]
+      },
+      "gem_plant_id": "L100001046933",
+      "plant_name": "Ridgeline Facility power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Permit at https://wvpublic.org/wp-content/uploads/2025/08/081525-DEP-Ridgeline-Facility-Construction-Permit.pdf, table 1.0 on page 4. Engineering evaluation, a saved copy, at https://web.archive.org/web/20260118231329/https://dep.wv.gov/daq/permitting/Documents/Fundamental%20Data%20LLC;%20Ridgeline%20Facility/093-00034_EVAL_13-3713.pdf. Highlands Conservancy at https://www.wvhighlands.org/?p=13668. Power magazine at https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/. The application keeps the turbine setup confidential, so no public document names the turbine count or model. Section 4.1.5 of the permit limits turbine hours to 61,320 a year, which equals seven turbines every hour of the year. The permit also names heat recovery boilers but no steam turbine, so the technology may be gas turbine rather than combined cycle; no document settles that.",
+      "record_id": "L100001046933:G100001053257:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402088",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity stay at 600 MW when EIA rows sum to 578.9 MW?",
+      "finding": "The EIA-860M table for October 2026 lists 207.4 MW and 371.5 MW for plant 60206. The developer and the Governor's office both say 600 MW.",
+      "recommendation": "Leave 600 MW as is, because the developer's figure is the equipment rating and the EIA figures are earlier filings.",
+      "refs": {
+        "links": [
+          "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402402",
+      "plant_name": "Wolf Summit Energy power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Governor's release: https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west . EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx , sheet Planned.",
+      "record_id": "L100000402402:G100000402088:qa-capacity-mw-1",
+      "checks": [
+        10,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001053208",
+      "concern_type": "Status",
+      "question": "Should Harrison Unit 4, the shelved 2,000 MW gas placeholder, stay shelved now that the one new gas unit went to Fort Martin?",
+      "finding": "Unit 4 came from a May 2025 report that 3 to 4 GW of gas would replace Fort Martin and Harrison. The 2025 plan keeps Harrison on coal and adds one 1,200 MW combined cycle, which the order of November 17, 2026 certifies at Fort Martin; two other portfolios co-fire 40 percent gas at Harrison but none names a gas unit there.",
+      "recommendation": "Leave Unit 4 shelved with the new Status Detail entry on it, and change it to cancelled only if a later filing rules out new gas at Harrison.",
+      "refs": {
+        "links": [
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket",
+          "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=658676&NotType=WebDocket",
+          "https://www.firstenergycorp.com/newsroom/news_articles/mp-pe-submit-plan-to-support-power-needs-in-wv.html"
+        ]
+      },
+      "gem_plant_id": "L100000104252",
+      "plant_name": "Harrison power station",
+      "country": "United States",
+      "unit_name": "Unit 4",
+      "fields": {},
+      "researcher_notes": "The order is at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket. Page 14 of the 2025 plan, read from saved text because the 245 MB file will not load, keeps Harrison running through 2035; page 79 lists the four portfolios, including 'both plants co-fire 40% natural gas by 2030'. Page 282 mentions a 2012 study of 33 and 50 percent gas firing at Harrison. Staff's testimony of March 9, 2026 at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=658676&NotType=WebDocket states the preferred plan with a link that loads. No document found names a gas unit at Harrison, and none cancels the idea in words.",
+      "record_id": "L100000104252:G100001053208:qa-status-1",
+      "concern_type_raw": "status",
+      "checks": [
+        24,
+        37,
+        38
+      ],
+      "irp": true
+    },
+    {
+      "gem_plant_id": "L100000402085",
+      "plant_name": "Big Sandy Peaker Plant",
+      "concern_type": "location",
+      "question": "Is Big Sandy Peaker Plant in West Virginia rather than Kentucky?",
+      "finding": "GEM files the plant under State/Province Kentucky, with county Wayne, city Kenova and the point 38.3441, -82.5938. The federal monthly generator file for October 2026 lists the same six 58.9 MW units at the same point in Wayne County, West Virginia, and the grid operator queue lists its requests in Wayne County, West Virginia.",
+      "recommendation": "Change State/Province from Kentucky to West Virginia, leave county Wayne, city Kenova and the point as they are, and move the plant to the West Virginia list; keep the owner as it is until the Kentucky batch checks it.",
+      "researcher_notes": "Open the federal monthly generator file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. On the Operating sheet, spreadsheet row 11795 and the five rows after it read Plant Name 'Big Sandy Peaker Plant', Plant State 'WV', County 'Wayne', Latitude 38.3441, Longitude -82.5938, generators BSG1 to BSG6 at 58.9 MW each. Wayne County is in West Virginia. The same coordinates are in GEM's export.\n\nThe owner also differs. GEM has Middle River Power II LLC at 100 percent and the federal file lists Indiana Michigan Power Co. The plant sits in the Kentucky batch, so this is raised here only because the state looks wrong for the West Virginia scope. The grid operator queue also lists Big Sandy Peaker Plant requests N10 and AD2-001 in Wayne County, West Virginia, at the Grangston 138 kV line.\n\nThe plant is not in this batch's list of West Virginia plants, so the change is asked as a question here and not proposed as an edit. Wayne County lies only in West Virginia. Kentucky's county across the Big Sandy River is Boyd County.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Federal monthly generator file for October 2026, Operating sheet, spreadsheet row 11795 and following: Big Sandy Peaker Plant, Plant State WV, County Wayne, BSG1 to BSG6 at 58.9 MW."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wv:plant:qa-location-1"
+    }
+  ]
+}

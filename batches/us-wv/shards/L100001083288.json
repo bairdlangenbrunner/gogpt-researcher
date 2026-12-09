@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "plant_id": "L100001083288",
+  "plant_name": "Appalachian Power 2025 IRP power station 2",
+  "state": "West Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-09T08:28:17-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094037",
+   "unit_name": "1 IRP",
+   "findings": {
+    "Status Detail": {
+     "value": "Oct 2025: Appalachian Power filed its 2025 integrated resource plan with the Public Service Commission of West Virginia. The plan models new gas combined cycle plants of about 1,227 MW to replace Amos coal capacity. https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+     "refs": [
+      "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+      "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      },
+      {
+       "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This adds a dated first step. The plan is dated October 1, 2025 on its cover page, and the docket 25-0859-E-IRP shows it filed that day.\n\nWhere to find it:\n- Open the plan at https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket. The cover page is dated 'October 1, 2025'. Section 6.1.1.1 describes a 'Multi-Shaft 1,200 MW Combined Cycle Plant (H-Class)' with net capacity 'approximately 1,227 MW'. Table 24 shows the Reference Portfolio additions.\n- The case page is https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371.\n- The plan names no site and no equipment maker. These are generic modeling options. The live check of the plan file failed to find the words on a later run, but I read the same document from a saved text copy, so this is marked medium.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "October",
+       "sources": [
+        "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket"
+       ],
+       "note": "The integrated resource plan is dated October 1, 2025 and was filed with the commission that month."
+      }
+     ],
+     "irp": true
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model (the plan only describes H-class gas turbines and names no maker)",
+    "Backup Power source (no document says anything about backup power for this generic unit, so the value no has no source)",
+    "City (the plan names no site, so there is no city)",
+    "Location (no document places this unit)"
+   ],
+   "notes": "The plan still lists this as a generic combined cycle replacing Amos coal capacity, with start year 2033 unchanged. Status stays announced. No site, maker or backup power information exists."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094037",
+   "concern_type": "other",
+   "question": "Should Appalachian Power 2025 IRP power station 2 become the Wayne County plant of grid operator request C01-1326, 1,045 MW, for 2031?",
+   "finding": "On November 12, 2026 the governor announced that Appalachian Power will build three gas plants of about 3 gigawatts, one report says 3.3, in service in 2031, with sites to come. In April 2026 Appalachian Power filed three gas requests with the grid operator: C01-1322 for 1,047 MW at Kammer 345 kV in Marshall County, C01-1326 for 1,045 MW at Broadford to Baker 765 kV in Wayne County, and C01-1325 for 1,046 MW in Lawrence County, Kentucky, which together match three plants of about 3 gigawatts. GEM's placeholder 2 is a generic 1,227 MW combined cycle from the 2025 plan with a start year of 2033 and a point that marks no real site.",
+   "recommendation": "Add a Status Detail entry above the existing text citing the announcement and request C01-1326, set Local area to Wayne County with the queue page as the source, and keep 1,227 MW, the start year and the point until a certificate case or permit names the site and size.",
+   "note": "Plan: https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket, page 103, table 24 and its paragraph, about 1,200 MW of combined cycle in 2032 and about 2,500 MW by 2035, no site. Announcement: WV MetroNews at https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/, 'three natural gas-fired plants totaling 3 gigawatts, expected to be operational by 2031', and News From the States at https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants, 'generating 3.3 gigawatts' and 'location and further details will be forthcoming'. Queue pages: https://www.interconnection.fyi/project/pjm-c01-1322 and https://www.interconnection.fyi/project/pjm-c01-1326, each with developer Appalachian Power Company. The Kentucky request C01-1325 is named in the Status Detail already on placeholder 1 and belongs to the Kentucky batch. The match between each placeholder and a request is by owner, size and timing; no document names a plant site. The commission case list for the plan, 25-0859-E-IRP, shows no certificate case for these plants as of December 9, 2026.",
+   "refs": [
+    "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+    "https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/",
+    "https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants",
+    "https://www.interconnection.fyi/project/pjm-c01-1326"
+   ],
+   "verifications": [
+    {
+     "url": "https://wvmetronews.com/2026/11/12/governor-announces-17-billion-in-gas-generation-and-7-5-billion-in-coal-upgrades/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "WV MetroNews, November 12, 2026: three gas plants totaling 3 gigawatts by 2031."
+    },
+    {
+     "url": "https://www.newsfromthestates.com/article/gov-morrisey-announces-multibillion-dollar-investment-west-virginia-power-plants",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "News From the States, November 12, 2026: 3.3 gigawatts, locations forthcoming."
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1326",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Queue tracker page for C01-1326: gas, 1,045 MW, Wayne County, developer Appalachian Power Company."
+    }
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "The plan is a large PDF. The verifier passed on it in the plan search, and the full text was read from the saved copy under scopes/us-wv/work/irp/apco."
+  },
+  {
+   "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.pjm.com/pub/planning/downloads/xml/PlanningQueues.xml",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Downloaded. No C01 entries yet."
+  }
+ ]
+}

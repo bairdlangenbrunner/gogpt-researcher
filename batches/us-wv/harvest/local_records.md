@@ -1,0 +1,277 @@
+# West Virginia local county records (2026-12-09)
+
+Agendas, packets and minutes posted since 2024-01-01 by the county bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-wv/work/local/ and are not committed.
+
+## Bodies read
+
+- Tucker County Commission (Tucker County, linkpage): 8 documents listed since 2024-01-01, 8 read (4 by OCR)
+- Monongalia County Commission (Monongalia County, linkpage): 277 documents listed since 2024-01-01, 277 read (4 by OCR)
+- Monongalia County Planning Commission (Monongalia County, linkpage): 4 documents listed since 2024-01-01, 4 read (1 by OCR)
+- Mason County Commission (Mason County, linkpage): 140 documents listed since 2024-01-01, 140 read (67 by OCR)
+- Grant County Commission (Grant County, linkpage): 72 documents listed since 2024-01-01, 20 read (10 by OCR)
+- Wayne County Commission (Wayne County, textpage): 3 documents listed since 2024-01-01, 3 read
+
+## Records that name a GEM plant
+
+### Harrison power station (L100000104252), harrison County
+
+- Mason County Commission, 2026-02-11, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/02/02-11-26_Co_Comm_MInutes.pdf
+  - "Holzer Health Systems representatives, Kendra Park, Amy Anderson, Amy Harrison, Rachel Schaffer and Karrie Davison, appeared before the Commission in support of American Heart Month."
+
+### Power Pleasant Campus power station (L100001080757), mason County
+
+- Mason County Commission, 2026-11-30, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/11/Special_Meeting_11.30.26.pdf
+  - "MASON COUNTY COURTHOUSE 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+- Mason County Commission, 2026-11-12, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/11/Special-Meeting-11.12.26.pdf
+  - "MASON COUNTY COURTHOUSE WV 25550 200 SIXTH STREET, POINT PLEASANT, AGENDA 1."
+- Mason County Commission, 2026-10-08, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/11/10-08-2026_Co_Comm_Minutes.pdf
+  - "TERMS OCT 08 2026 ainda Coen REV 9/26/2025 PROC . 때 THIS EASEMENT AND RIGHT-OF-WAY, made and entered into this _8th dayof October 20 26 between _ 40500 County Commission, by Rick Handley 15 Presiden 은 | _ having a mailing address of _P/9.B6x747 200 Sixth Street EE ee Point Pleasant, WV 29550 _ 上 ee "
+- Mason County Commission, 2026-09-24, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/10/09-24-26_Co_Comm_Minutes.pdf
+  - "(304) 586-0211 『 DEA September 2, 2026 Commissioner Rick Handley Commissioner Sam Nibert Commissioner Christopher “Chris” Johnson Mason County Courthouse 200 Sixth Street Point Pleasant, WV 25550 si RE: — Property located in Putnam County, WV Dear Commissioners:"
+  - "JOHNSON, Commissioner POINT PLEASANT, WV (ce RD LETART WV DIANA N."
+  - "NIBERT, Commissioner POINT PLEASANT, VVV GALLIPOLIS FERRY."
+  - "WV THE COUNTY COMMISSION OF MASON COUNTY “ COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 675-1110 FAX (304) 675-4982 October 1, 2026 Putnam County Commission 12093 Winfield Road Winfield, WV 25213 Re:"
+- Mason County Commission, 2026-09-01, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/08/Special_Meeting_9-1-26.pdf
+  - "MASON COUNTY COURTHOUSE 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+- Mason County Commission, 2026-08-27, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/09/08-27-26_Co_Comm_Minutes.pdf
+  - "Greg Fowler updated the Commission on the Mason County Family Resource Network activity and indicated their hopes of adding Point Pleasant Junior Senior High School to their program."
+  - "Upon motion by Johnson and unanimous agreement, the Commission - approved a contribution of $10,000.00 for the Point Pleasant Junior Senior High School program."
+  - "JOHNSON, Commissioner POINT PLEASANT, WV x 3% LETART WV PA eS DIANA N."
+  - "NIBERT, Commissioner POINT PLEASANT, WV GALLIPOLIS FERRY, WV THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 675-1110 AX (304) 675-4982 August 27, 2026 AlWLEMS Employees:"
+  - "Where your connection to Mason they will contact the on-duty supervisor and develop a mitiga- | County EMS is apparent, make it clear that you are tion plan. speaking for yourself and not on behalf of Mason County EMS."
+- Mason County Commission, 2026-08-20, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/08/08-20-2026_Co_Comm_Minutes.pdf
+  - Leads named: Microgrid
+  - "JOHNSON, Commissioner POINT PLEASANT, WV ful 条 호 LETART, WV DIANA N."
+  - "NIBERT, Commissioner POINT PLEASANT."
+  - "WV =a GALLIPOLIS FERRY, WV THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONIL (8014) 6715 11 10 AX (304) G7RS-4DH?"
+  - "WY 다 더 (GALLIPOLIS FERRY, WV THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 6715 1170 FAX (804) 675-4918 6."
+  - "HANDLEY, President esr yy CHRIS A, JOHNSON, Commissioner POINT PLEASANT, WV ha;"
+- Mason County Commission, 2026-07-30, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/08/07-30-26-Co-Comm-Minutes.pdf
+  - "Point Pleasant 25550 Email: [email removed] CITY ZIP CODE REVENUES:"
+  - "Point Pleasant 25550 eS 26560 00000 Email: [email removed] city 2zIP CODE rere REVENUES:"
+  - "OF TAX AGREEMENT AND LEASE AGREEMENT ON BEHALF OF THE COUNTY COMMISSION OF MASON COUNTY WHEREAS, Ohio Power and Light, LLC, an Ohio limited liability company (the “Company”) intends to develop, acquire, construct, equip and operate a six-unit 28.5 megawatt hydroelectric power facility (the “Facility"
+- Mason County Commission, 2026-07-28, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/07/Special_Meeting_07.28.26.pdf
+  - "MASON COUNTY COURTHOUSE 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+  - "Presentation by Kim Mattox on Data Centers in Mason County 2."
+- Mason County Commission, 2026-07-09, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/08/07-09-2026_Co_Comm_Minutes.pdf
+  - "TERMS JUL 09 2026 从 = and COMMUNITY C4 (> VOLUNTEER FIRE DEPARTMENT ISO CLASS 3 Mason County Commission 30 June 2026 200 6" Street Point Pleasant, WV 25550 As another fiscal year comes to a close, the members of the New Haven and Community Volunteer Fire Department would like to express our apprecia"
+- Mason County Commission, 2026-06-25, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/06/Special_Meeting_6-25-26.pdf
+  - "MASON COUNTY COURTHOUSE 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+- Mason County Commission, 2026-06-25, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/07/06-25-2026_Co_Comm_Minutes.pdf
+  - "West Virginia (the “County”); | WHEREAS, the County owns certain parcels of real estate in Point Pleasant, West Virginia, known as the “Mason County Airport Property” (the “Property”), and which are more specifically described in Attachment | to this Resolution;"
+  - "WHEREAS, the MCDA has advised the Commission that it has a need for the Property in connection with its efforts to promote and support the development of the Monarch Compute Campus, which developers Nscale Global Holdings, Ltd. and its subsidiaries ~ (collectively. “Nscale”) envision to be a collect"
+  - "WHEREAS, the initial phase of the Project also includes the development and construction of power plant facilities and co-locating data centers;"
+  - "Code § 5B-2- 218 that high-impact data centers represent a significant and growing sector of the economy, generate substantial economic activity, including jobs. infrastructure investment, and technological innovation, constitute critical infrastructure, and serve national security interests, and th"
+  - "WHEREAS, the County owns a parcel of real estate in Point Pleasant, West Virginia, near Fairground Road (CR 12), containing 16.198 acres more or less, known as the “Excess Wooded Fairgrounds Property” (the “Property”), and which is more specifically described in Attachment 1 to this Resolution:"
+- Mason County Commission, 2026-06-18, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/07/06-18-26_Co_Comm_Minutes.pdf
+  - "Olive Road, Fraziers Bottom, WV and 906 Sunset Lane, Point Pleasant, WV."
+  - "Mason County Commission Courthouse Building 200 6th Street Point Pleasant, WV 25550 Attention:"
+  - "JOHNSON, Commissioner POINT PLEASANT."
+  - "NIBERT, Commissioner POINT PLEASANT."
+  - "WV 1 GALLIPOLIS FERRY, WV THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 675-1110 FAX (304) 675-4982 IN THE MATTER OF DESIGNATION OF COUNTY DEPOSITORIESFOR FISCAL YEAR 2026-2027 On June 18, 2026, at the regularly scheduled "
+- Mason County Commission, 2026-06-18, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/06/06-18-26_Co_Comm_Minutes.pdf
+  - "Point Pleasant 25550 Email: [email removed] city ZIP CODE REVENUES:"
+- Mason County Commission, 2026-06-15, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/06/Special_Meeting_6-15-26.pdf
+  - "MASON COUNTY COURTHOUSE 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+- Mason County Commission, 2026-04-30, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/06/04-30-26_Co_Comm_Minutes.pdf
+  - "Chris Rizer, with Main Street Point Pleasant, appeared in support of the - America250 Mural Project."
+  - "TERMS — _APR3 0 2026 0 The Commission reviewed a Citizens Complaint Form regarding problems associated with unsafe buildings and lands in Mason County, a copy of which is attached, concerning property located at 906 Sunset Lane, Point Pleasant, WV, owned by Janet Cunningham."
+  - "Mason County Commission Courthouse Building Ｌ 200 6th Street Point Pleasant, WY 25550 Attention:"
+  - "Janet Cunningham (Hershal Flora Occupant) PROPERTY ADDRESS: 906 Sunset Lane Point Pleasant, WV 25550 PROPERTY DESCRIPTION:"
+  - "Mason County Commission Courthouse Budding 200 6th Street Pomt Pleasant."
+- Mason County Commission, 2026-04-27, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/04/Special_Meeting_04-27-26.pdf
+  - "MASON COUNTY COURTHOUSE 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+- Mason County Commission, 2026-04-16, agenda: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/04/AGENDA_4-16-2026.pdf
+  - "To Consider and or Approve Point Pleasant Archery Donation H."
+- Mason County Commission, 2026-04-16, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/04/04-16-26_Co_Comm_Minutes.pdf
+  - "Upon motion by Nibert and unanimous agreement, the Commission approved a donation of $2,500 to the Point Pleasant Archery Club, to be paid from ARPA funds."
+  - "It is hereby ORDERED that the Estate of Gary Rudolph, by and through the personal representative, submit a deposit in the amount of five thousand dollars to fiduciary commissioner Cary Supple made payable to Supple Law Office PLLC at 301 Eighth Street, Point Pleasant, West Virginia, before the first"
+  - "Mason County Commission 200 Sixth Street, Suite 2 Point Pleasant, West Virginia 25550 Dear President Handley:"
+- Mason County Commission, 2026-04-03, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/04/Special_Meeting_4-3-2026.pdf
+  - "MASON COUNTY COURTHOUSE COUNTY COMMISSION MEETING ROOM, 2ND FLOOR 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+- Mason County Commission, 2026-03-27, agenda: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/03/AGENDA_3-27-2026-1.pdf
+  - "Lewie Wickline – Point Pleasant High School Softball B."
+  - "Committee for Point Pleasant Youth Football League C."
+- Mason County Commission, 2026-03-27, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/04/03-27-26_Co_Comm_MInutes.pdf
+  - Leads named: Adams Fork
+  - "Lewie Wickline, coach of the Point Pleasant High School Softball Team, presented his wish list, a copy of which is attached, and requested funding for the team."
+  - "Upon motion by Johnson and unanimous agreement, the Commission approved a contribution of $5,000 for the Point Pleasant High School Softball Team. ~ J.D."
+  - "Thompson, Nate Brown and Jessica Thorpe-Nance, with the Point Pleasant Youth Football League, requested financial assistance with the League’s uniform costs."
+  - "Greg Puckett, Executive Director, along with Eden Scruggs and Candace Harless, with Community Connections, Inc."
+  - "Mailing Address: 200:6th'Street*Point Pleasant, WV 25550 ^ President - County Commission Original:"
+- Mason County Commission, 2026-03-12, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/03/3-12-26_Co_Comm_Minutes.pdf
+  - "Point Pleasant High School choir member, Alivia Grigsby, was also recognized - by the Commission."
+  - "Belee . 이을 내 8/58 9 B]8e oO & hy Fay 4 터 3 回 口 몰 is) x B n ra o fe} a H a 名 위 ㅁ a 턴 oO se ia 모 Hq 띠 6 a 때 본 ~ 2 zg 더 fd 本 5 8 5 |g 몰 |= me 2 2 ° x > é 되 턴 a 턴 더 더 名 = | € | 2 |e z 18 8 | 人 | 8 8 名 [8 8 | 和 a z @o)2 4 & 0 ee 떤 | 8 四 >»ea/s S ofgs Sofa @ 0| ”oa glo 7 $6 이을 더 이 » G = ey Ss E NE|S N 己 이"
+- Mason County Commission, 2026-01-22, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/02/01-22-26_Co_Comm_Minutes.pdf
+  - "Olivia Hanna and officers with the Point Pleasant Junior/Senior High School Youth Leadership Association organization gave a presentation to the Commission on the organization’s current projects."
+  - "Respectfully submitted, ; eee Matt Gregg, Director Mason County Division of Homeland Security and Emergency Management i ' 911 Emergency Drive, Point Pleasant, WV 25550 ; ;"
+  - "BE IT FURTHER RESOLVED that the Director of the Mason County Division of Homeland Security and Emergency Management and Director of Mason County Office of Emergency Services is authorized to coordinate preparedness operations, activate EOC functions consistent . with a Level 2 Increased Readiness po"
+  - "MASON COUNTY COMMISSION Rick Handley, la lent , 2227" | Chris Johnson, Commissioner : 4 // Mason County Clerk Diana Cromley, Coun Clerk 911 Emergency Drive, Point Pleasant, WV 25550 Phone:"
+  - "DUNCAN MASON COUNTY ASSESSOR . 200 SIXTH STREET POINT PLEASANT, WV 25550 January 08, 2026 TO:"
+- Mason County Commission, 2025-12-16, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/Special_Meeting_12-16-25.pdf
+  - "MASON COUNTY COURTHOUSE COUNTY COMMISSION MEETING ROOM, 2ND FLOOR 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+- Mason County Commission, 2025-12-04, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/01/12-04-25_Co_Comm_MInutes.pdf
+  - "Mason County Farmland Protection Board PO Box XX 200 Sixth Street Point Pleasant."
+  - "JOHNSON, Commissioner [ POINT PLEASANT, WV & 2 LETART, WV DIANA N."
+- Mason County Commission, 2025-11-20, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/01/11-20-25_Co_Comm_Minutes.pdf
+  - "Chris McCoy, with American Electric Power’s External Affairs, introduced himself to the Commission. ： Gabe Roush, Point Pleasant City Council member, discussed the Governor’s Mural Grant which provides funds for counties to paint murals for America’s 250" anniversary."
+  - "On behalf of the City Council and Main Street Point Pleasant, Roush proposed painting a mural of Karl Probst, born in Point Pleasant in 1883, who engineered the Bantam engine which then became a World War II “jeep” in 1940."
+  - "Handley advised that the Christmas lights will go up at the Point Pleasant library lawn on December 1."
+  - "JOHNSON, Commissioner POINT PLEASANT Wv < 노오 LETART, WV et eae DIANA N."
+  - "NIBERT Commissioner POINT PLEASANT, WV SE GALLIPOLIS FERRY."
+- Mason County Commission, 2025-09-04, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/09-04-25_Co_Comm_Minutes.pdf
+  - "SEP 04202 | = 2228 ' oll MEST ~ 에 시 200 SIXTH STREET STEVE CAVENDER 05 f 가 POINT PLEASANT, WV 25550 LITTER CONTROL OFFICER 이기 四 304-593-0329 AS An 4 차 [email removed] 아사이 ou Sept. 2", 2025 4:00 pm Members Present ."
+  - "UNS TO 1 Om m4 h ome. i " ㅇ ㆍ Mason County Commission | Courthouse Building ak S, prrcth eng edo 200 6th Street ‘ © Point Pleasant, WV 25550 Cons. 개 OSL hump Attention:"
+- Mason County Commission, 2025-08-21, agenda: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/AGENDA_8-21-2025-1.pdf
+  - "Point Pleasant Baseball Representatives – Program Update and Support Request D."
+- Mason County Commission, 2025-07-11, document: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/Special_Meeting_07-11-25.pdf
+  - "MASON COUNTY COURTHOUSE 200 SIXTH STREET, POINT PLEASANT, WV 25550 AGENDA 1."
+- Mason County Commission, 2025-06-18, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/06-18-25-Co-Comm-Minutes.pdf
+  - "Point Pleasant High School Track Team members, Hannah Baker, Wyatt Meadows, Evan Bailes, Grant Barton and Reece Hunt were recognized for their ㆍ State Championship win."
+  - "JOHNSON, Commissioner POINT PLEASANT."
+  - "SAM D NIBERT, Commissioner POINT PLEASANT, WV No GALLIPOLIS FERRY."
+  - "WV THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 675-1110 FAX (304) 675-4982 IN THE MATTER OF DESIGNATION OF COUNTY DEPOSTIORIES FOR FISCAL YEAR 2025 — 2026 On June 18", 2025, at the regularly scheduled County Commission m"
+- Mason County Commission, 2025-06-05, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/06-05-25_Co_Comm_Minutes.pdf
+  - "The Commission discussed the need for a backup generator for the courthouse."
+  - "The Commission discussed the status of the work on the Point Pleasant pickleball court."
+- Mason County Commission, 2025-05-15, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/05-15-25_Co_Comm_Minutes.pdf
+  - "JOHNSON, Commissioner POINT PLEASANT, WV 20: 초우 LETART, WV DIANA N."
+  - "NIBERT, Commissioner POINT PLEASANT."
+  - "Jason Bechtle STREET OR PO BOX COUNTY Phone: 304-675-1110 Government Type Fax: 304-675-4982 Point Pleasant 25550 Email: ibechtie@mssoncountywy gov ome 2969 REVENUES:"
+- Mason County Commission, 2025-05-01, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/05-01-25_Co_Comm_Minutes.pdf
+  - "Albans, WV 25177 PO Box 14250 Point Pleasant, WV 25550 Pittsourgh, PA 15239 THE CONTRACT IS CHANGED AS FOLLOWS:"
+- Mason County Commission, 2025-04-17, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/04-17-25-Co-Comm-Minutes-1.pdf
+  - "JOHNSON, Commissioner POINT PLEASANT WV & 노우 LETART WV DIANA N."
+  - "NIBERT, Commissioner POINT PLEASANT."
+  - "WV So THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE {304} 675-1110 FAX (304) 675-4982 NATIONAL TELECOMMUNICATORS WEEK 一 WHEREAS, cach April, agencies across the country take time to honor the unsung heroes of emergency response "
+  - "INC, SPENCER, WV RE-ORCER NO 7393D-99 MEDCOGNITION, INC. 21750 Hardy Oak Blvd Ste 104 24426 San Antonio, TX 78258 . www.medcognition.com MedCognition Estimate 200 6th St ADDRESS Point Pleasant, WV 25550 Mason County EMS SALES REP United States Mason County EMS Executive ESTIMATE # 1163 200 6th St SH"
+- Mason County Commission, 2025-04-10, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/04-10-25-Co-Comm-Minutes.pdf
+  - "Cromley advised the Commission that her office and Secretary of State Kris Warner will conduct a voter registration drive on April 11 at the Point Pleasant High School. 32066 608 ORDERS—Mason County Commission, W."
+  - "TERMS - 00810 2025 — AMENDMENT TO AMBULANCE AND HEALTHCARE TRANSPORTATION SERVICES AGREEMENT This Amendment to Ambulance and Healthcare Transportation Services Agreement (“Amendment”) is made this 10th day of April, 2025 (“Effective Date”), by and between Pleasant Valley Hospital, Inc. dba Rivers He"
+  - "IN WITNESS WHEREOF, the parties sign: 2 PLEASANT VALLEY HOSPITAL, INC. a West Virginia nonprofit corporation By:"
+  - "JOHNSON, Commissioner 上 POINT PLEASANT, WV ‘es (‘ey LETART WV DIANA N."
+  - "JOHNSON, Commissioner POINT PLEASANT."
+- Mason County Commission, 2025-03-13, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/03-13-25-Co-Comm-Minutes.pdf
+  - "The attached “Speaking List” reflects the names of the persons who addressed the Commission with regard to the proposed “Property TIF District” and “Excise TIF District”."
+  - "TERMS = WAR13205 Mason County Emergency Management 911 Emergency Drive Point Pleasant WV 25550 | need to name a road off of California Street in Hartford that will run along the river to eighteen camping lots."
+  - "Mason County Commission Meeting Upcoming Meetings oO Speaking List Mar. 27", 2025 @ 4pm Mason County Date: _March 13", 2025 _ “eas “apm West Virginia “ April 17", 2025 @ 4pm County Commission Meeting Room | | Name Organization [Email or Phone Number 102 즈 24 | ep pe | jg Keak | Bay S57 0059 건무 | Hen"
+- Mason County Commission, 2025-03-06, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/03-06-2025-Co-Comm-Minutes-Updated.pdf
+  - "Sharon Drain — 6964 Sandhill Road Point Pleasant, WV 25550 Parcel ID# 13 7001400000000 Decision:"
+  - "JOHNSON, Commissioner POINT PLEASANT, WV ~ " Fy LETART, WV = DIANA N."
+  - "NIBERT Commissioner POINT PLEASANT, WV “ oo GALUPOLIS FERRY, WV THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 675-1110 FAX (304) 675-4982 Sharon Drain 6964 Sandhill Rd Point Pleasant, WV 25550 March 6", 2025 Re: 1921 N."
+  - "Main Street, Point Pleasant, WV 25550 (Parcel ID# 13 7001400000000) Dear Ms."
+  - "Wee ： , Commissioner THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 675-1116 FAX (304) 6754982 March 6, 2025 Mason County Board of Education Melissa Farmer, Superintendent #1 Education Lane Point Pleasant, WV 25550 = Physic"
+- Mason County Commission, 2025-02-20, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/2-20-2025-Co-Comm-Minutes.pdf
+  - "Va. verms____ FEB2 0205 0, Upon motion by Nibert and unanimous agreement, the Commission approved payment of $70,000 from Opioid Settlement funds to purchase and outfit a new vehicle for the Mason County Sheriff's Department. f Upon motion by Nibert and unanimous agreement, the Commission approved a"
+  - "JOHNSON, Commissioner “ POINT PLEASANT."
+  - "NIBERT Commissioner POINT PLEASANT, WV Se GALLIPOLIS FERRY."
+  - "WV THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 675-1110 FAX (304) 675-4982 Mason County Department of Highways Jimmy Purett, District Superintendent 225 Fairground Road Point Pleasant, WV 25550 February 20", 2025 Dear Th"
+  - "Va. 1 Education Lane, Point Pleasant, WV 25550 PHONE: 304-675-4540 Melissa Farmer, Superintendent January 17, 2025 Steve Cavender Ref:"
+- Mason County Commission, 2025-02-13, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/02-13-2025-Co-Comm-Minutes.pdf
+  - "January 29, 2025 Mason County Commissioners Mason County Commission 200 Sixth Street Point Pleasant, WV 25550 Amy Qualman, President & CEO Government Recovery Services, LLC 336.413.8145 (c) [email removed] Dear Commissioners, 日 Government Recovery Services LLC (GRS) is excited about the prospect of "
+  - "Jason Bechtle Mason County Commission 200 6" Street Point Pleasant, WV 26550 Dear Mr."
+  - "FEB 13 2025 ， Proposal Acceptance- MABC Maintenance for Avaya IP Office Mason County Commission 200 6" Street Point Pleasant, WV 26550 Authorized Signature Title 2-)3-25 Date “Everything You Expect..."
+  - "Jason Bechtle STREET OR PO BOX COUNTY Phone: 304-675-1110 Govemment Type Fax: 304-675-4982 Point Pleasant 25550 Email: [email removed] ing ZICODE REVENUES:"
+  - "(304) 292 - 9836 February 11, 2025 Mason County Commission 200 Sixth Street Point Pleasant, WV 25550 Dear Commission, This proposal is for a new AS/400 (System i) in your county."
+- Mason County Commission, 2025-02-06, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/02-06-25-Co-Comm-Minutes.pdf
+  - "Further information regarding the proposed Excise TIF District, the Project and the Financing Obligations are on file and available for inspection at the office of the Clerk of the County Commission during regular business hours, located at the County Clerk’s office in the Mason County Courthouse, 2"
+  - "Further information regarding the proposed TIF District, the TIF Projects, and the TIF Obligations are on file and available for inspection at the office of the Clerk of the County Commission during regular business hours, located at the County Clerk’s office in the Mason County Courthouse, 200 Sixt"
+- Mason County Commission, 2025-01-30, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/01-30-25-Co-Comm-Minutes.pdf
+  - "SPENCER, WV RE-ORDER NG 73930-99 Se 四 wor 내 200 SIXTH STREET STEVE CAVENDER & : jad Oh POINT PLEASANT, WV 25550 LITTER CONTROL OFFICER AY, BN 304-593-0329 ~ , As ^ *s [email removed] scar eos Rick L."
+- Mason County Commission, 2025-01-23, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/01-23-25_Co_Comm_MInutes.pdf
+  - "DUNCAN MASON COUNTY ASSESSOR 200 SIXTH STREET POINT PLEASANT, WV 25550 January 23, 2025 TO:"
+  - "NIBERT, Commissioner POINT PLEASANT, WV ON GALLIPOLIS FERRY, VW i DIANA N, CROMLEY, Clerk Sal CHRIS A."
+- Mason County Commission, 2025-01-09, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/01-09-25_Co_Comm_Minutes.pdf
+  - "Mason County Emergency Management 911 Emergency Drive Point Pleasant WV 25550 | recently got a permit request for the road that runs behind the Mason County Career Center over to Sandhill. | was unable to complete the permit as the road does not have a name."
+  - "In speaking with the applicant they asked to name the road “Heartland Drive” as | informed them their request for the name would = have to be approved by the Mason County Commission."
+- Mason County Commission, 2024-12-19, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/12-19-24_Co_Comm_Minutes.pdf
+  - "Upon motion by Nibert and unanimous agreement, the Commission approved a request from the Point Pleasant Junior/Senior High School for HOBY (Hugh O'Brian Youth) Leadership Foundation sponsorship fees in the amount of $425."
+  - "Point Pleasant, WV 25550 _ _ _ _ _ _ ” Telephone Number: 304-675-1110 00022 Fax Number: 304-675-4982. -- E-mail Address: [email removed]____ SSS 2 sok Oe 031 ORDERS—Mason County Commission, W."
+  - "Point Pleasant, WV 255550 _ Telephone Number: 304-675-9911, Fax Number: _ _ <— E-mail Address: [email removed] 6."
+  - "Point Pleasant."
+  - "Point Pleasant, WV 255550 _ -~ Telephone Number: 304-675-6134 一 Fax Number:_ " = E-mail Address:[email removed] = 6."
+- Mason County Commission, 2024-11-19, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/11-19-24_Co_Comm_Minutes.pdf
+  - "Cornrmsstone~ POINT PLEASANT."
+  - "Commissioner POINT PLEASANT, WY oe SALLIPOLIS FERRY, WV THE COUNTY COMMISSION OF MASON COUNTY COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 HONE (304) 675 1110 AX (304) 675 4982 Adam M."
+- Mason County Commission, 2024-10-24, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/10-24-24_Co_Comm_Minutes.pdf
+  - "Jason Bechtle STREET OR PO BOX COUNTY Phone: 304-675-1110 Government Type Fax: 304-675-4982 Point Pleasant 25550 Email: [bechtle@masoncountyww. gow city ZIP CODE REVENUES:"
+  - "Jason Bechtle STREET OR PO BOX COUNTY Phone: 304-675-1110 Goverment Type Fax: 304-675-4982 Point Pleasant 25550 Emai [email removed] city 26 CODE REVENUES:"
+  - "Commissioner POINT PLEASANT, Wv 20 a:"
+  - "POINT PLEASANT, WV DIANA N CROMLEY."
+  - "Commissioner POINT PLEASANT."
+- Mason County Commission, 2024-10-09, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/10-09-24_Co_Comm_Minutes.pdf
+  - "This semi-quincentennial group | along with representatives of the WV Department of Arts, Culture and History had led a lantern i convoy from the Greenbrier courthouse, with stops at courthouses and the State Capitol along the way and ending at Point Pleasant to recognize the voyage colonial troops "
+  - "Handley also expressed that he is looking forward to the October 10, 2024 ceremony at 10:00 a.m. also to be held at the Tu-Endie-Wei commemorating the First Battle of the American Revolution, the Battle of Point Pleasant."
+  - "Governor of the Great State of West Virginia, do | | | hereby-proctaim October 9, 2024 as: | ㅣ | ad [기 ° ° ＊ e ° | | West Virginia’s Colonial Trail Day I | 2 the Mountain State and-encourage all citizens to help celebrate Colonel Andrew Lewis’ Campaign from | | Lewisburg, West Virginia to Point Plea"
+- Mason County Commission, 2024-08-29, agenda: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/AGENDA_8-29-2024.pdf
+  - "Main Street Point Pleasant – Parking Garage Discussion C."
+- Mason County Commission, 2024-08-15, agenda: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/AGENDA_8-15-2024.pdf
+  - "Main Street Point Pleasant – Parking Garage Discussion D."
+- Mason County Commission, 2024-08-15, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/8-15-24-Minutes.pdf
+  - "Discussion of a parking garage on Main Street, Point Pleasant, was tabled for a later date. ： Upon motion by Handley and unanimous agreement, the Commission approved Estate Appointments, Affidavits for Small Estates, Orders Appointing Fiduciary Commissioners, Waivers of Final Settlements, Reports of"
+  - "CASTO & Haars, INC., SPENCER, WV RE-ORDER NO 73930-99 MASON COUNTY PUBLIC SERVICE DISTRICT 101 CAMDEN AVENUE POINT PLEASANT, WV 25550 304-675-6399 August 5, 2024 The County Commission of Mason County Courthouse - 200 Sixth Street Suite 2 Point Pleasant, WV 25550 SUBJ:"
+  - "Gallipolis Ferry WV 25515 August 5, 2024 Mason County Public Service District 101 Camden Ave, Point Pleasant WV 25550 Mr."
+- Mason County Commission, 2024-07-25, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2025/12/7-25-24-Minutes.pdf
+  - Leads named: Adams Fork
+  - "Sandy Dunn, Chris Rizer and Marsha Finley appeared before the Commission to discuss the need for a parking garage for Main Street, Point Pleasant."
+  - "POINT PLEASANT, WV 口 . “| lie 人 ERROR Wars SSE SAM D."
+  - "RE GALLIPOLIS FERRY, WV r THE COUNTY COMMISSION OF MASON COUNTY ™ COURTHOUSE - 200 SIXTH STREET SUITE 2 POINT PLEASANT, WEST VIRGINIA 25550 PHONE (304) 675-1110 FAX (304) 6754982 July 25, 2024 People’s Bank Attn:"
+  - "Point Pleasant, West Virginia 25550 RE:"
+  - "DESIGNATION OF COUNTY DEPOSITORY Please be advised that at a meeting of the Mason County Commission held on Thursday, July 25, 2024, People’s Bank, Point Pleasant Office was designated as a Depository of County Funds."
+
+## Records that name a lead
+
+
+## Other power or data center mentions (check whether they are a new project)
+
+- Tucker County Commission, 2026-10-14, agenda: October 14, 2026, https://tuckercountycommission.com/s/261014-Agenda-TCC.pdf
+  - "TUCKER COUNTY COMMISSION 211 FIRST STREET PARSONS, WV 26287 TUCKER COUNTY COURTHOUSE COURTROOM WEDNESDAY, OCTOBER 14, 2026 AT 9:00 AM THREE (3) MINUTE SPEAKING LIMIT Opening Prayer - Pledge of Allegiance 1 CALL TO ORDER meeting of October 14, 2026 2 READING - APPROVAL OF PREVIOUS MEETING MINUTES 3 A"
+  - GEM plants in the same county: Ridgeline Facility power station
+- Tucker County Commission, 2026-09-23, agenda: September 23, 2026, https://tuckercountycommission.com/s/260923-Agenda.pdf
+  - "TUCKER COUNTY COMMISSION 211 FIRST STREET PARSONS, WV 26287 TUCKER COUNTY COURTHOUSE COURTROOM WEDNESDAY, SEPTEMBER 23, 2026 AT 4:00 pm THREE (3) MINUTE SPEAKING LIMIT Opening Prayer - Pledge of Allegiance 1 CALL TO ORDER September 23rd 2026 meeting 2 READING - APPROVAL OF PREVIOUS MEETING MINUTES 3"
+  - "The next meeting of the Tucker County Commission will be on WEDNESDAY, OCTOBER 14, 2026 at 9:00 am AT THE TUCKER COUNTY COURTHOUSE ** Tucker County Commission reserves the right to limit speaking times for large attendance meetings"
+  - GEM plants in the same county: Ridgeline Facility power station
+- Tucker County Commission, 2026-09-09, agenda: September 9, 2026, https://tuckercountycommission.com/s/260909-Agenda-TCC.pdf
+  - "TUCKER COUNTY COMMISSION 211 FIRST STREET PARSONS, WV 26287 TUCKER COUNTY COURTHOUSE COURTROOM WEDNESDAY, SEPTEMBER 9, 2026 AT 9:00 AM THREE (3) MINUTE SPEAKING LIMIT Opening Prayer - Pledge of Allegiance 1 CALL TO ORDER meeting of September 9, 2026 2 READING - APPROVAL OF PREVIOUS MEETING MINUTES 3"
+  - GEM plants in the same county: Ridgeline Facility power station
+- Tucker County Commission, 2026-08-26, agenda: August 26, 2026, https://tuckercountycommission.com/s/260826-Agenda-TCC.pdf
+  - "TUCKER COUNTY COMMISSION 211 FIRST STREET PARSONS, WV 26287 TUCKER COUNTY COURTHOUSE COURTROOM WEDNESDAY, AUGUST 26, 2026 AT 4:00 PM THREE (3) MINUTE SPEAKING LIMIT Opening Prayer - Pledge of Allegiance 1 CALL TO ORDER August 26, 2026 Meeting 2 READING - APPROVAL OF PREVIOUS MEETING MINUTES 3 AUDIEN"
+  - GEM plants in the same county: Ridgeline Facility power station
+- Tucker County Commission, 2025-10-08, agenda: October 8th, 2025, https://tuckercountycommission.com/s/251008-Agenda_001.pdf
+  - "TUCKER COUNTY COMMISSION 211 FIRST STREET PARSONS, WV 26287 TUCKER COUNTY COURTHOUSE COURTROOM WEDNESDAY, OCTOBER 8, 2025 @ 9:00 AM THREE (3) MINUTE SPEAKING LIMIT Opening Prayer - Pledge of Allegiance 1 CALL TO ORDER 2 READING - APPROVAL OF PREVIOUS MEETING MINUTES 3 AUDIENCE/GUESTS:"
+  - GEM plants in the same county: Ridgeline Facility power station
+- Tucker County Commission, 2025-08-13, agenda: August 13th, 2025, https://tuckercountycommission.com/s/250813-Agenda-9d2m.pdf
+  - "TUCKER COUNTY COMMISSION 211 FIRST STREET PARSONS, WV 26287 TUCKER COUNTY COURTHOUSE COURTROOM WEDNESDAY, AUGUST 13, 2025 @ 9:00 AM THREE (3) MINUTE SPEAKING LIMIT Opening Prayer - Pledge of Allegiance 1 CALL TO ORDER 2 READING - APPROVAL OF PREVIOUS MEETING MINUTES 3 AUDIENCE/GUESTS:"
+  - GEM plants in the same county: Ridgeline Facility power station
+- Tucker County Commission, 2025-06-11, agenda: June 11th, 2025, https://tuckercountycommission.com/s/250611-Agenda.pdf
+  - "TUCKER COUNTY COMMISSION 211 FIRST STREET PARSONS, WV 26287 TUCKER COUNTY COURTHOUSE COURTROOM WEDNESDAY, JUNE 11, 2025 @ 9:00 AM THREE (3) MINUTE SPEAKING LIMIT Opening Prayer - Pledge of Allegiance 1 CALL TO ORDER 2 READING - APPROVAL OF PREVIOUS MEETING MINUTES 3 AUDIENCE/GUESTS:"
+  - GEM plants in the same county: Ridgeline Facility power station
+- Tucker County Commission, 2025-02-18, agenda: February 18th, 2025, https://tuckercountycommission.com/s/260218-Agenda_001.pdf
+  - "TUCKER COUNTY COMMISSION 211 FIRST STREET PARSONS, WV 26287 TUCKER COUNTY COURTHOUSE COURTROOM WEDNESDAY, FEBRUARY 18, 2026 @ 9:00 AM THREE (3) MINUTE SPEAKING LIMIT Opening Prayer - Pledge of Allegiance 1 CALL TO ORDER 2 READING - APPROVAL OF PREVIOUS MEETING MINUTES 3 AUDIENCE/GUESTS:"
+  - GEM plants in the same county: Ridgeline Facility power station
+- Mason County Commission, 2026-09-10, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/09/09-10-26_Co_Comm_Minutes.pdf
+  - "Stephanie Butcher requested that the Commission arrange a special meeting for citizens’ input with regard to the Governor’s recent announcement of a hyperscale data center being built in West Columbia."
+  - "TERMS es SEP 1020200 CASTO & HARRIS, INC., SPENCER, WV RE-ORDER NO. 73930-99 3 ~ TT =«y 罗 a < : 32 c ole = B E58 ee 2 o e 도 위 So re Sara ㅣ 和 3 中 Zz ~ Wow & 더 I . co Fe} 본 디 Hy 3 a 분 zz 3 2 3 工 ~~ 于 了 z z 도 < 522° S 3 还 봅 일 名 4 a 00 Fa gE 当 점 더 BQ io] 8 a9 BB 6 bm 9 加 22 re Ee : g - 4 aS = 28 & oS 을 "
+  - GEM plants in the same county: Power Pleasant Campus power station
+- Mason County Commission, 2026-07-28, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/08/07-28-26_Co_Comm_Minutes.pdf
+  - "TERMS ax JUL 28 2026 ee THE COUNTY COMMISSION OF MASON COUNTY met in the Courthouse thereof in special session on Tuesday, July 28, 2026 at 4:00 p.m. upon the request of Kim Mattox for the purpose of a presentation by her on Data Centers in Mason County, along with a public comment period and the re"
+  - "Kim Mattox made comments, presented questions and received answers from the Commissioners regarding Data Centers in Mason County."
+  - GEM plants in the same county: Power Pleasant Campus power station
+- Mason County Commission, 2026-05-28, minutes: Click Here, https://masoncountywv.gov/wp-content/uploads/2026/06/05-28-26_Co_Comm_Minutes.pdf
+  - "Eric Tarr commented on Fidelis’ prompt response to the recent flooding to properties neighboring the data center construction site. 8006 90300 BBB ORDERS—Mason County Commission, W."
+  - GEM plants in the same county: Power Pleasant Campus power station
+- Grant County Commission, 2026-10-13, minutes: Commission Meeting Minutes 2026-10-13, https://www.grantcountywv.org/agencies/minutes/GCCMinutes10-13-26.pdf
+  - "cS Lu 要 03 =. mM = RE See & 시 eon yA a a 7 드 ^ {너머 든 © o Fe * Mw A 4 & 0 을 -各 2202 본 ha 국원 S 合 、 SEE 5 : go @ ao a 8 党 LOR 2 는 Gs 영 < 5 2 5 ap ene & fe) 26 S 등 을 三 iM 더 a a oS N £26 - gy 4 区 욕 25 :"
+
+## Bodies a script did not read (a person opens them)
+
+- Mingo County Commission (agendas and minutes since 2024) (Mingo): the county site at mingocountywv.com answers with a 'Site Under Construction' page and no records (checked 2026-12-08); the two Adams Fork data center campuses (TransGas) are in Mingo County. Who to ask: Mingo County Commission clerk, Williamson, West Virginia; ask for the agendas, minutes and any development or tax agreement naming TransGas, Adams Fork, Wharncliffe or Harless since 2025. GEM plants in the county: Adams Fork Data Center Energy Campus, Adams Fork Harless Data Center Energy Campus.
+- Doddridge County Commission (Doddridge): the county site (doddridgecountywv.gov) posts forms and a calendar page for each meeting but no agenda or minutes files a script found (checked 2026-12-08); CPV Shay Clean Energy Center is in Doddridge County. Who to ask: Doddridge County Commission clerk, West Union, West Virginia. GEM plants in the county: CPV Shay Clean Energy Center.
+- Harrison County Commission (Harrison): harrisoncountywv.com has a records page and an archive page, but the files are not linked in the page text a script receives (checked 2026-12-08); Wolf Summit Energy and Harrison power station are in Harrison County. Who to ask: Harrison County Commission clerk, Clarksburg, West Virginia. GEM plants in the county: Harrison power station, Wolf Summit Energy power station.
+- Marshall County Commission (Marshall): marshallcountywv.gov posts the meeting schedule and rules as PDFs but not agendas or minutes (checked 2026-12-08); Moundsville power station is in Marshall County. Who to ask: Marshall County Commission clerk, Moundsville, West Virginia. GEM plants in the county: Axiall Natrium Plant, Moundsville power station.
+- Brooke County Commission (Brooke): no county site was found at the addresses tried on 2026-12-08 (brookecountywv.org, brookecounty.wv.gov, brookecountycommission.com did not connect); the cancelled ESC Brooke County project and the Empire Green Generation permit at Follansbee are in Brooke County. Who to ask: Brooke County Commission clerk, Wellsburg, West Virginia. GEM plants in the county: ESC Brooke County power I station.
+- Pleasants County Commission (Pleasants): the county site did not connect at the address tried on 2026-12-08; Pleasants Energy and Pleasants power station are in Pleasants County. Who to ask: Pleasants County Commission clerk, St. Marys, West Virginia. GEM plants in the county: Pleasants Energy power station.
+- Putnam County Commission (Putnam): putnamcountywv.gov posts one event page per meeting (the page text carries no agenda files a script could walk); Cumulus Group's Buffalo permit application is in Putnam County, and a data center there has been certified under the state's large load law. Who to ask: Putnam County Commission clerk, Winfield, West Virginia.
+- Hancock County Commission (Hancock): minutes are on a separate portal (hancockwv.compiled-technologies.com) that was not read. Who to ask: Hancock County Commission clerk, New Cumberland, West Virginia.
+- Tucker County Planning Commission and Board of Zoning Appeals (Tucker): the county site lists the planning commission and the Canaan Valley zoning board but posts no agendas or minutes for them; Ridgeline Facility (Fundamental Data) is in Tucker County and its zoning is a county matter outside towns. Who to ask: Tucker County Commission office, Parsons, West Virginia. GEM plants in the county: Ridgeline Facility power station.
+- Berkeley County Council and Jefferson County Commission (Berkeley): no GEM plant is in either county but both have data center projects named in news (Project Blue Jay in Berkeley County); not probed. Who to ask: Berkeley County Council clerk, Martinsburg, West Virginia.
