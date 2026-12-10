@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100000401759",
+  "plant_name": "Bethlehem power plant",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:01:39-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401967",
+   "unit_name": "1234",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power: open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, EIA 55690. Calpine Bethlehem generators CTG1, CTG2, CTG3 and STG4 are each listed as operating in the Operating sheet (plant 55690, nameplate 127.0 MW for each gas turbine and 195.5 MW for STG4, operating 2002 and 2003). The table lists these as utility-scale natural gas combined cycle generators of an independent power producer, not as emergency or backup engines, so the value no is implied. No document in the table states backup power in words, and no data center is tied to this plant in the harvested records."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA-860M table. Calpine Bethlehem generators CTG1, CTG2, CTG3 and STG4 are each listed as operating in the Operating sheet (plant 55690, nameplate 127.0 MW for each gas turbine and 195.5 MW for STG4, operating 2002 and 2003). I found no retirement, mothballing or owner change in the table, which has no planned retirement year for this plant. I did not search news separately within the update budget."
+  },
+  {
+   "gem_unit_id": "G100000401968",
+   "unit_name": "5678",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power: open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, EIA 55690. Generators CTG5, CTG6, CTG7 and STG8 are each listed as operating in the Operating sheet (plant 55690, 127.0 MW each gas turbine and 195.5 MW for STG8, operating 2003). The table lists these as utility-scale natural gas combined cycle generators of an independent power producer, not as emergency or backup engines, so the value no is implied. No document in the table states backup power in words, and no data center is tied to this plant in the harvested records."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA-860M table. Generators CTG5, CTG6, CTG7 and STG8 are each listed as operating in the Operating sheet (plant 55690, 127.0 MW each gas turbine and 195.5 MW for STG8, operating 2003). I found no retirement, mothballing or owner change in the table, which has no planned retirement year for this plant. I did not search news separately within the update budget."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Excel file loaded with the verifier and read with python; matching rows quoted in the unit notes."
+  }
+ ]
+}

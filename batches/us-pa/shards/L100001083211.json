@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "plant_id": "L100001083211",
+  "plant_name": "TECfusions Keystone Connect power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:01:37-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001093913",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "January 2025: TECfusions announced it bought 1,395 acres in Upper Burrell for the Keystone Connect data center campus.",
+     "refs": [
+      "https://prnewswire.com/news-releases/tecfusions-unveils-massive-1400-acre-data-center-project-in-pennsylvania-revitalizing-former-industrial-plant-302350041.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://prnewswire.com/news-releases/tecfusions-unveils-massive-1400-acre-data-center-project-in-pennsylvania-revitalizing-former-industrial-plant-302350041.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "TECfusions press release of January 14, 2025 on PR Newswire. It dates the announcement. The existing text stays below.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "January",
+       "sources": [
+        "https://prnewswire.com/news-releases/tecfusions-unveils-massive-1400-acre-data-center-project-in-pennsylvania-revitalizing-former-industrial-plant-302350041.html"
+       ],
+       "note": "press release dated January 14, 2025"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "Latest Activity"
+   ],
+   "notes": "The TribLive article at https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation says the site will make much of its own power from about six natural gas well pads, with 280 MW from West Penn Power. It names no turbine or engine type, maker or backup fleet, and I found no air permit. The project is moving, so Latest Activity is left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001083211",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Keystone Connect stay at 3,000 MW of gas?",
+   "finding": "TribLive at https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation says the site could hold three gigawatts once built out over about 20 years. Early plans have West Penn Power supplying 280 MW and the rest from on-site gas. Its headline says more than 2 gigawatts of generation.",
+   "recommendation": "Leave 3,000 MW for now. Ask the project manager whether the first phase should be entered instead of the full build-out.",
+   "note": "No generator count or type was found.",
+   "refs": [
+    "https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001083211",
+   "concern_type": "location",
+   "question": "Is the Upper Burrell point near the former Alcoa Research Center?",
+   "finding": "TribLive at https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation places the data center at the former Alcoa Research Center in Upper Burrell. I did not turn that into a point.",
+   "recommendation": "Leave the point as approximate. Place it on the former Alcoa Research Center parcel when an address is found.",
+   "note": "Address and parcel searches were not completed in this run.",
+   "refs": [
+    "https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://triblive.com/local/valley-news-dispatch/upper-burrell-data-center-to-use-natural-gas-for-more-than-2-gigawatts-of-power-generation",
+   "used_for": [
+    "Capacity",
+    "Owner"
+   ],
+   "outcome": "verified",
+   "note": "Read through the repository fetcher; the verifier missed the word turbine, which the page does not contain"
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/tecfusions-unveils-massive-1400-acre-data-center-project-in-pennsylvania-revitalizing-former-industrial-plant-302350041.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Page loaded and names Upper Burrell; verifier missed the word gigawatt, which is not needed here"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+[
+  {
+    "id": "dep-efacts",
+    "role": "permit_record",
+    "name": "DEP eFACTS (every DEP permit, application and authorization by facility)",
+    "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/criteria_facility.aspx",
+    "what": "The DEP record of every authorization (air plan approvals and operating permits, water, waste) by facility. ASP.NET forms: a GET of the form for its hidden fields, then a POST with the facility name; results page 12 rows at a time, and the pager needs the Referer header. The facility page lists each authorization with its permit number and dates; the authorization search takes a permit number prefix. scopes/us-pa/harvest_permits.py searches every GEM plant and lead by name and reads the Air Quality rows (scopes/us-pa/work/permits/*.md, batches/us-pa/harvest/facilities.json). The site's certificate chain is incomplete, so requests runs with verification off for this one host.",
+    "proof": {
+      "kind": "html",
+      "expect": "Facility Name",
+      "insecure": true
+    }
+  },
+  {
+    "id": "dep-air-permit-documents",
+    "role": "permit_record",
+    "name": "DEP issued air permit documents (open folder of plan approval and operating permit PDFs)",
+    "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/",
+    "what": "An open directory listing of about 3,900 issued permit PDFs named <authorization id>[<permit number>]_Issued_v<n>.pdf, rebuilt on 2026-12-09. harvest_permits.py matches the permit numbers of every facility it finds and downloads the newest. It is not complete (Homer City's operating permit is not in it), so eFACTS stays the record.",
+    "proof": {
+      "kind": "pdf",
+      "sample": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1000843%5B06-03069%5D_Issued_v1.pdf"
+    }
+  },
+  {
+    "id": "dep-air-permits-page",
+    "role": "permit_record",
+    "name": "DEP Bureau of Air Quality permits page (plan approvals, operating permits, general permits, forms)",
+    "url": "https://www.dep.pa.gov/Business/Air/BAQ/PermitsEmissionsReporting/Pages/default.aspx",
+    "what": "The program page that links the plan approval and operating permit process, general permits (GP-1 to GP-9 cover engines and turbines), the regional office contacts and the permit folders under files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits. The permits it leads to are searched by name for every GEM plant and every lead.",
+    "proof": {
+      "kind": "html",
+      "expect": "Air"
+    }
+  },
+  {
+    "id": "pa-bulletin",
+    "role": "permit_notices",
+    "name": "Pennsylvania Bulletin, DEP applications section (every air plan approval and operating permit notice)",
+    "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/index.html",
+    "what": "The weekly bulletin. Each issue index lists the DEP applications, actions and special notices document, which carries the air quality entries (permit number, company, address, township and county, received date, and the description). It names only permits that went to public notice. harvest_permits.py reads every issue since 2025-01-01 (about 100 issues).",
+    "proof": {
+      "kind": "html",
+      "expect": "Contents"
+    }
+  },
+  {
+    "id": "achd-notices",
+    "role": "permit_record",
+    "name": "Allegheny County Health Department air quality public comment notices (the county's own air program)",
+    "url": "https://www.alleghenycounty.us/Services/Health-Department/Legal/Public-Comment-Notices",
+    "what": "Allegheny County (Pittsburgh) runs its own air permit program under its own regulations, so DEP eFACTS and the Bulletin do not cover it. This page links the current numbered notice PDF (intent to issue, applications received, permits issued, with installation permit numbers such as 0011-I002a). The county site refuses plain curl (403) and opens through the fetch ladder's browser fingerprint route; harvest_permits.py reads every notice linked.",
+    "proof": {
+      "kind": "html",
+      "expect": "Notice"
+    }
+  },
+  {
+    "id": "achd-notice-pdf",
+    "role": "permit_record",
+    "name": "Allegheny County Health Department notice PDF (a real document)",
+    "url": "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/air-quality/public-comment-current/0-notice-281-2026-11-14.pdf",
+    "what": "A saved example of a notice. Plain curl gets 403, the fingerprint route returns the PDF. The permits it leads to are searched by name for every GEM plant and every lead.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "achd-title-v",
+    "role": "permit_record",
+    "name": "Allegheny County Health Department Title V and permit pages (operating permits, Title V public interest permits, permit search)",
+    "url": "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality/Air-Quality-Permitting/Title-V-Public-Interest-Permits",
+    "what": "The county's Title V permits and drafts (Springdale, Brunot Island and other Allegheny County plants are in its program). The Regulated Entities Portal (achd-public.govonlinesaas.com) holds the full permit files and needs an account. The permits it leads to are searched by name for every GEM plant and every lead.",
+    "proof": {
+      "kind": "html",
+      "expect": "Title V"
+    },
+    "human_wall": "The Regulated Entities Portal (achd-public.govonlinesaas.com/pub/login) asks for an account to search a facility's permits. A person opens it, or asks the Air Quality Program at the Allegheny County Health Department for the permit file of a plant by installation number (public records request). The notices and Title V pages above are read without it."
+  },
+  {
+    "id": "phila-ams-notices",
+    "role": "permit_record",
+    "name": "Philadelphia Air Management Services notices and permits (the city's own air program)",
+    "url": "https://www.phila.gov/departments/air-pollution-control-board/air-management-notices/",
+    "what": "Philadelphia runs its own air program, so DEP eFACTS and the Bulletin do not cover it. The page lists the public notices, draft permits and issued permits as PDFs under phila.gov/media/YYYYMMDD.../ (the date is the upload stamp). harvest_permits.py reads every PDF dated 2025 or later. Plants here: Grays Ferry, Richmond and Eddystone area facilities near the city line.",
+    "proof": {
+      "kind": "html",
+      "expect": "Air Management"
+    }
+  },
+  {
+    "id": "puc-document-search",
+    "name": "Pennsylvania PUC document search (every filed document by docket, utility and title)",
+    "url": "https://www.puc.pa.gov/search/document-search/",
+    "what": "An Umbraco form: a GET of the page gives a hidden ufprt token, a POST with DocumentTitle or UtilityName answers 25 rows (docket number, document title and /pcdocs address, date, type, utility), newest first, and ?&page=N pages the rest. Pennsylvania utilities are wires-only, so the commission holds large load tariff and data center dockets, not plant certificates. Use batches/us-pa/harvest/psc_dockets.md from scopes/us-pa/harvest_psc.py.",
+    "proof": {
+      "kind": "html",
+      "expect": "Document Search"
+    }
+  },
+  {
+    "id": "puc-filed-pdf",
+    "name": "Pennsylvania PUC filed document (PDF)",
+    "url": "https://www.puc.pa.gov/pcdocs/1963588.pdf",
+    "what": "A filed document from the PPL Electric large load docket P-2026-3065185.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "puc-large-load",
+    "name": "Pennsylvania PUC large load work (en banc hearing, tariff model, technical conferences)",
+    "url": "https://www.puc.pa.gov/electricity/",
+    "what": "The commission's pages for the en banc hearing on interconnection and tariffs for large load customers (docket M-2025-3054271), the technical conference on large computational load cost allocation and the resource adequacy conference. Lists utilities' large load tariff dockets that name data center projects.",
+    "proof": {
+      "kind": "html",
+      "expect": "Large"
+    }
+  },
+  {
+    "id": "epa-echo",
+    "name": "EPA ECHO air facility search (SIC 4911, 4931, 7374 in Pennsylvania)",
+    "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=PA&p_sic=4911",
+    "what": "Cross-check of permitted electric generation and data processing sites, read by harvest_permits.py (about 136 records). A lead list only.",
+    "proof": {
+      "kind": "json",
+      "expect": "Results"
+    }
+  },
+  {
+    "id": "queues-pjm",
+    "name": "PJM interconnection queue (all of Pennsylvania is in PJM)",
+    "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+    "what": "Use batches/us-pa/harvest/queues.json from pull_queues.py --state PA, which reads the PJM queue files and lists every live gas, oil or fuel-blank request in Pennsylvania (33 to answer on 2026-12-10, many at Homer City, Hatfield, Susquehanna, Bruce Mansfield and Lackawanna). Settings in scopes/us-pa/queues.json.",
+    "proof": {
+      "kind": "html"
+    }
+  },
+  {
+    "id": "irp-plans",
+    "name": "Resource plans and planning reports for Pennsylvania (PJM load forecast, PJM RTEP, PUC Electric Power Outlook)",
+    "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+    "what": "Pennsylvania utilities file no resource plans. scopes/us-pa/irp_plans.json lists the three planning reports that exist and says why the cooperatives and municipal systems have none. irp_plans.py downloads and indexes them.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "pjm-rtep",
+    "name": "PJM 2025 Regional Transmission Expansion Plan report and Pennsylvania state report",
+    "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/pennsylvania.pdf",
+    "what": "The state infrastructure report lists the transmission projects tied to new generation and deactivations in Pennsylvania.",
+    "proof": {
+      "kind": "pdf"
+    }
+  },
+  {
+    "id": "local-beaver",
+    "role": "local_records",
+    "name": "Beaver County Commissioners agendas (Bruce Mansfield, Aliquippa, Midland, Shippingport)",
+    "url": "https://www.beavercountypa.gov/departments/board-of-commissioners/agendas",
+    "what": "A page of agenda PDFs on the county's CMS (getmedia links), read by scopes/us-pa/harvest_local.py with the minutes page. Township and borough bodies in Beaver County do not post packets a script can walk; see NOT_POSTED in harvest_local.py. These records are opened for every lead and every in-development plant in the county.",
+    "proof": {
+      "kind": "html",
+      "expect": "Agenda"
+    }
+  },
+  {
+    "id": "local-indiana",
+    "role": "local_records",
+    "name": "Indiana County Commissioners meeting documents (Homer City)",
+    "url": "https://www.indianacountypa.gov/departments/commissioners/meetings-and-more/",
+    "what": "Minutes PDFs under wp-content/uploads, read by harvest_local.py. Homer City redevelopment site approvals sit with Center Township and the county planning office as well. These records are opened for every lead and every in-development plant in the county.",
+    "proof": {
+      "kind": "html",
+      "expect": "Minutes"
+    }
+  },
+  {
+    "id": "local-luzerne",
+    "role": "local_records",
+    "name": "Luzerne County Agenda Center (Susquehanna and Salem Township data center leads)",
+    "url": "https://www.luzernecounty.org/AgendaCenter",
+    "what": "CivicPlus Agenda Center for every county board. harvest_local.py calls the center's search with date range and quoted terms. These records are opened for every lead and every in-development plant in the county.",
+    "proof": {
+      "kind": "html",
+      "expect": "Agenda"
+    }
+  },
+  {
+    "id": "local-lackawanna",
+    "role": "local_records",
+    "name": "Lackawanna County Commissioners and boards, Legistar calendar (Archbald, Dickson City, Gouldsboro, Jessup leads)",
+    "url": "https://lackawanna.legistar.com/Calendar.aspx",
+    "what": "A Legistar calendar page with View.ashx agenda and minutes links. The Legistar web API refuses this machine (403), so harvest_local.py reads the calendar HTML. These records are opened for every lead and every in-development plant in the county.",
+    "proof": {
+      "kind": "html",
+      "expect": "Calendar"
+    }
+  },
+  {
+    "id": "local-allegheny",
+    "role": "local_records",
+    "name": "Allegheny County Council and committees, Legistar calendar (Springdale data center)",
+    "url": "https://alleghenycounty.legistar.com/Calendar.aspx",
+    "what": "Same reader as Lackawanna. Council and committee agendas and the Springdale data center county project page. These records are opened for every lead and every in-development plant in the county.",
+    "proof": {
+      "kind": "html",
+      "expect": "Calendar"
+    }
+  },
+  {
+    "id": "local-lancaster-westmoreland",
+    "role": "local_records",
+    "name": "Lancaster and Westmoreland County Agenda Centers (Lancaster data center, Upper Burrell Keystone Connect)",
+    "url": "https://www.westmorelandcountypa.gov/AgendaCenter",
+    "what": "CivicPlus Agenda Centers read by harvest_local.py (Lancaster at co.lancaster.pa.us/agendacenter). These records are opened for every lead and every in-development plant in the county.",
+    "proof": {
+      "kind": "html",
+      "expect": "Agenda"
+    }
+  },
+  {
+    "id": "local-falls-township",
+    "role": "local_records",
+    "name": "Falls Township Board of Supervisors, Bucks County (Amazon Falls Township data center)",
+    "url": "https://www.fallstwp.com/government/meetings/",
+    "what": "A page of agenda and minutes PDFs, read by harvest_local.py. These records are opened for every lead and every in-development plant in the county.",
+    "proof": {
+      "kind": "html",
+      "expect": "Meetings"
+    }
+  },
+  {
+    "id": "local-washington-greene",
+    "role": "local_records",
+    "name": "Washington County and Greene County commissioners (Zediker Station, Project Hummingbird, Fort Cherry)",
+    "url": "https://meetings.washingtoncopa.gov/WebLink/Browse.aspx?dbid=0&repo=Commissioners",
+    "what": "Washington County posts minutes in a Laserfiche WebLink repository; Greene County posts no agenda files. Both are listed in NOT_POSTED in harvest_local.py with the plants in each county. These records are opened for every lead and every in-development plant in the county.",
+    "proof": {
+      "kind": "html",
+      "expect": "Commissioners"
+    },
+    "human_wall": "Washington County's WebLink folders load by script and were not walked on 2026-12-10, and Greene County posts no agenda or minutes files a script found. A person asks the Washington County commissioners' clerk and the Greene County chief clerk for agendas and minutes since 2025 that name Zediker, Fort Cherry, Hummingbird or Hill Top."
+  }
+]

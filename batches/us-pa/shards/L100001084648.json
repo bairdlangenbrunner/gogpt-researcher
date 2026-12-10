@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "plant_id": "L100001084648",
+  "plant_name": "Dickson City Power Plant",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T10:59:05-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001096125",
+   "unit_name": "One",
+   "findings": {},
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Backup Power"
+   ],
+   "notes": "I found no turbine type, make, start year or backup power statement for this unit. The Times-Tribune article of May 12, 2026 and the WILK News report give only a total for three power plants on Bell Mountain, with no design named. The status stays announced and no new filing was found."
+  },
+  {
+   "gem_unit_id": "G100001096127",
+   "unit_name": "Three",
+   "findings": {},
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Backup Power"
+   ],
+   "notes": "I found no turbine type, make, start year or backup power statement for this unit. The Times-Tribune article of May 12, 2026 and the WILK News report give only a total for three power plants on Bell Mountain, with no design named. The status stays announced and no new filing was found."
+  },
+  {
+   "gem_unit_id": "G100001096126",
+   "unit_name": "Two",
+   "findings": {},
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Backup Power"
+   ],
+   "notes": "I found no turbine type, make, start year or backup power statement for this unit. The Times-Tribune article of May 12, 2026 and the WILK News report give only a total for three power plants on Bell Mountain, with no design named. The status stays announced and no new filing was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001096125",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does any air permit or filing state the technology and backup power for Dickson City?",
+   "finding": "I searched for an air permit, a state utility commission filing and any statement of the turbine design, and found none. The Times-Tribune article of May 12, 2026 at https://www.thetimes-tribune.com/2026/05/12/data-center-developer-to-seeks-approval-for-three-dickson-city-power-plants/ says the developer will seek zoning approval for at least three power plants, and the Times-Tribune report of June 29, 2026 at https://www.thetimes-tribune.com/2026/06/29/monday-update-data-center-developer-appeals-dickson-city-zoning-denial/ says the developer appealed the zoning denial.",
+   "recommendation": "Leave Turbine/Engine Technology as unknown and Backup Power as no until a permit application appears. Check the Department of Environmental Protection air permit list again after the zoning appeal is decided.",
+   "note": "Where I looked:\n\n- The harvested permit index for Pennsylvania found no permit for this plant.\n- The two state commission dockets in the lead list are a gas utility notice in New Castle and a rail crossing letter, so they do not concern this plant.\n- The two PJM queue entries Z1-091 and Z1-092 are 19.9 MW entries from 2013 at other substations, so they do not match.\n- The Times-Tribune article is at https://www.thetimes-tribune.com/2026/05/12/data-center-developer-to-seeks-approval-for-three-dickson-city-power-plants/ and I confirmed it names Dickson City and the 399 MW total.\n- The status page used for the current value is https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county.",
+   "refs": [
+    "https://www.thetimes-tribune.com/2026/05/12/data-center-developer-to-seeks-approval-for-three-dickson-city-power-plants/",
+    "https://www.thetimes-tribune.com/2026/06/29/monday-update-data-center-developer-appeals-dickson-city-zoning-denial/",
+    "https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.audacy.com/wilknews/news/local/developer-plans-more-power-plants-in-lackawanna-county",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Names Dickson City power plants. Existing source kept."
+  },
+  {
+   "url": "https://www.thetimes-tribune.com/2026/05/12/data-center-developer-to-seeks-approval-for-three-dickson-city-power-plants/",
+   "used_for": [
+    "Capacity (MW)",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Page loaded and holds 399 and Dickson City."
+  },
+  {
+   "url": "https://www.thetimes-tribune.com/2026/06/29/monday-update-data-center-developer-appeals-dickson-city-zoning-denial/",
+   "used_for": [
+    "Captive industry use"
+   ],
+   "outcome": "verified",
+   "note": "Reports appeal of zoning denial."
+  }
+ ]
+}

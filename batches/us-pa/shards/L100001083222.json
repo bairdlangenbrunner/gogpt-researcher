@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "plant_id": "L100001083222",
+  "plant_name": "Gouldsboro Data Center power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T10:59:05-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001093934",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Backup Power",
+    "pre-construction date",
+    "City"
+   ],
+   "notes": "I found no turbine design, make, backup power statement or dated pre-construction step. Reports place the campus in Clifton Township, Lackawanna County, near Interstate 380, but I did not confirm a city name in a primary document."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001093934",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is the Gouldsboro gas plant still planned, and when did it reach pre-construction?",
+   "finding": "The Wilkes-Barre area reports say the developer offered to drop the on-site gas plant or nuclear reactor in a proposed zoning settlement, which the township rejected on September 30, 2025. No document dates a pre-construction step or names a turbine design.",
+   "recommendation": "Leave the status and the undated step as they are and keep the Status Detail text. Check the developer's land-use appeal and any air permit application.",
+   "note": "Sources:\n\n- The Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/ says the campus is 1.5 GW and mentions Clifton. It is the page that passed.\n- The WVIA report of September 30, 2025 at https://www.wvia.org/news/local/2025-09-30/settlement-with-data-center-developer-over-zoning-rejected-in-lackawanna-county-township loaded but did not pass the check for the word gas, so I did not cite it.\n- No permit for this plant is in the harvested Pennsylvania permit index.\n- The two PJM queue entries Z1-091 and Z1-092 are 19.9 MW entries from 2013 at other substations, so they do not match.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001093934",
+   "concern_type": "location",
+   "question": "Where exactly is the Gouldsboro power plant site?",
+   "finding": "Reports say the 1,000 acre campus lies on both sides of Interstate 380 just north of Clifton Beach Road in Clifton Township. The database point is approximate.",
+   "recommendation": "Keep the approximate point and set City to Clifton when a county record confirms it.",
+   "note": "I read the Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/ for the location. I did not run the geocoder or satellite look within budget, so the point is unchanged.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/15gw-data-center-campus-proposed-in-pennsylvania/",
+   "used_for": [
+    "Capacity (MW)",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Passed for 1.5GW, gas and Clifton via browser-fingerprint route."
+  },
+  {
+   "url": "https://www.wvia.org/news/local/2025-09-30/settlement-with-data-center-developer-over-zoning-rejected-in-lackawanna-county-township",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "failed",
+   "note": "Loaded but the word gas was not on the page."
+  }
+ ]
+}

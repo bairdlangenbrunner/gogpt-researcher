@@ -1,0 +1,592 @@
+# Pennsylvania local county records (2026-12-10)
+
+Agendas, packets and minutes posted since 2025-01-01 by the county bodies around the GEM plants and the leads, searched for plant and developer names and for power and data center words. A record is a lead: open the document at its address and cite it there. Copies are in scopes/us-pa/work/local/ and are not committed.
+
+## Bodies read
+
+- Indiana County Commissioners (Indiana County, linkpage): 5 documents listed since 2025-01-01, 5 read
+- Beaver County Commissioners (Beaver County, linkpage): 322 documents listed since 2025-01-01, 322 read (75 by OCR)
+- Luzerne County (all boards in the Agenda Center) (Luzerne County, agendacenter): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- Lancaster County (all boards in the Agenda Center) (Lancaster County, agendacenter): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- Westmoreland County (all boards in the Agenda Center) (Westmoreland County, agendacenter): 0 documents listed since 2025-01-01, 0 read; no dated documents found on the index, check the address
+- Lackawanna County Commissioners and boards (Legistar) (Lackawanna County, legistar): 2 documents listed since 2025-01-01, 2 read
+- Allegheny County Council and committees (Legistar) (Allegheny County, legistar): 145 documents listed since 2025-01-01, 145 read
+- Falls Township Board of Supervisors (Bucks County) (Bucks County, linkpage): 142 documents listed since 2025-01-01, 142 read (12 by OCR)
+
+## Records that name a GEM plant
+
+### Aliquippa Data Center Campus power station (L100001083213), beaver County
+
+- Beaver County Commissioners, 2026-11-19, agenda: PUBLIC MEETING AGENDA - 11/19/2026, https://www.beavercountypa.gov/getmedia/50eb9ff2-8c11-4fc6-97a8-f2269b3be366/111926-AGENDA.pdf
+  - Leads named: Aliquippa and Midland
+  - Also mentions: tax abatement
+  - "Wayne McCoy, Jr., 265 Independence Road, Aliquippa, PA 15001 e Mr."
+  - "RESOLUTION NO. 111926-49 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE ABATEMENT AGREEMENT BETWEEN THE COUNTY OF BEAVER, AND PATH TO GREATNESS COMMUNITY, PROVIDING FOR A FIVE-YEAR TAX ABATEMENT FOR TAX PARCEL NOS. 08-033-0205.00"
+  - "E 加 | 5 名 터 3 @ >| 3 mo Oo < 吗 wo 6 ~- 名 2 이드 8 Z|". owen = mw 6 드 I S| < FAAS & 图 Nh bb dh 3 Os S 2-3 2s i 之 | 三 리 을 등 응응 = 一 已 Oo 8 GG Vv ml 여 ecco & eses Z| 2 号 三 有 加 | 도 Sucw ° 名 | = A on 可 十 3 os * Rg 吧 aj s 5 려고 = = 外 | < 加 2 i ‘Ss 已 fo) 3 co 을 A A 을 后 一 | s a = 5 : = ~ 은 © & a Be = ¥ 9s 우 님 所"
+- Beaver County Commissioners, 2026-10-22, agenda: 102226-AGENDA.pdf, https://www.beavercountypa.gov/getmedia/b5fed5ad-1004-46de-a009-da1d58a89356/102226-AGENDA.pdf
+  - Leads named: Aliquippa and Midland, Shippingport
+  - "RESOLUTION NO. 102226-12 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN COMMONWEALTH OF PENNSYLVANIA, APPROVING THE DRUG TASK FORCE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE OFFICE OF DISTRICT ATTORNEY, BEAVER COUNTY ANTI-DRUG TASK FORCE, AND THE CITY OF ALIQUIPPA, P"
+  - "RESOLUTION NO. 102226-13 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN COMMONWEALTH OF PENNSYLVANIA, APPROVING THE EMERGENCY SERVICES UNIT AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE OFFICE OF DISTRICT ATTORNEY, BEAVER COUNTY EMERGENCY SERVICES UNIT, AND THE CITY OF A"
+  - "RESOLUTION NO. 102226-21 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH BEAVER COUNTY BEHAVIORAL HEALTH, AND BEAVER VALLEY INTERMEDIATE UNIT, PROVIDING A SCHOOL SAFETY AND SECURITY "
+- Beaver County Commissioners, 2026-10-22, minutes: PUBLIC MEETING MINUTES - 10/22/2026, https://www.beavercountypa.gov/getmedia/51a3678f-d9fd-407f-bf0a-a39feee77a41/102226-MINUTES.pdf
+  - Leads named: Aliquippa and Midland, Shippingport
+  - "RESOLUTION NO. 102226-12 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN COMMONWEALTH OF PENNSYLVANIA, APPROVING THE DRUG TASK FORCE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE OFFICE OF DISTRICT ATTORNEY, BEAVER COUNTY ANTI-DRUG TASK FORCE, AND THE CITY OF ALIQUIPPA, P"
+  - "RESOLUTION NO. 102226-13 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN COMMONWEALTH OF PENNSYLVANIA, APPROVING THE EMERGENCY SERVICES UNIT AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE OFFICE OF DISTRICT ATTORNEY, BEAVER COUNTY EMERGENCY SERVICES UNIT, AND THE CITY OF A"
+  - "RESOLUTION NO. 102226-21 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH BEAVER COUNTY BEHAVIORAL HEALTH, AND BEAVER VALLEY INTERMEDIATE UNIT, PROVIDING A SCHOOL SAFETY AND SECURITY "
+- Beaver County Commissioners, 2026-09-24, agenda: 092426-AGENDA.pdf, https://www.beavercountypa.gov/getmedia/cfe95ca3-8544-4fb1-b275-1295c481f5ff/092426-AGENDA.pdf
+  - Leads named: Aliquippa and Midland
+  - "RESOLUTION NO. 092426-33 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN- THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE COOPERATION AGREEMENT BETWEEN THE COUNTY OF BEAVER AND THE CITY OF ALIQUIPPA, PROVIDING FOR ALIQUIPPA TO BECOME PART OF THE URBAN COUNTY EFFORT IN ORDER FOR"
+- Beaver County Commissioners, 2026-09-24, minutes: PUBLIC MEETING MINUTES - 09/24/2026, https://www.beavercountypa.gov/getmedia/16344c35-ad66-445a-afc9-e0313a7f3380/092426-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "RESOLUTION NO. 092426-33 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN- THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE COOPERATION AGREEMENT BETWEEN THE COUNTY OF BEAVER AND THE CITY OF ALIQUIPPA, PROVIDING FOR ALIQUIPPA TO BECOME PART OF THE URBAN COUNTY EFFORT IN ORDER FOR"
+- Beaver County Commissioners, 2026-09-10, agenda: 091026-AGENDA.pdf, https://www.beavercountypa.gov/getmedia/b2c02fd2-c947-45c8-9382-c62be46dd1bc/091026-AGENDA.pdf
+  - Leads named: Aliquippa and Midland
+  - "ENGINEERING GROUP, INC., PROVIDING PROFESSIONAL DESIGN SERVICES FOR THE INSTALLATION OF A PLAYGROUND AREA ALONG WITH A COMMUNITY GARDEN IN THE CITY OF ALIQUIPPA, BEAVER COUNTY, PENNSYLVANIA, FOR THE MCDONALDS HEIGHTS PLAYGROUND AND GARDEN PROJECT (CD-230100), COMMENCING MARCH 12, 2024, THROUGH MARCH"
+- Beaver County Commissioners, 2026-09-10, minutes: PUBLIC MEETING MINUTES - 09/10/2026, https://www.beavercountypa.gov/getmedia/7db15d01-96ba-4493-b230-29edf5becb98/091026-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "ENGINEERING GROUP, INC., PROVIDING PROFESSIONAL DESIGN SERVICES FOR THE INSTALLATION OF A PLAYGROUND AREA ALONG WITH A COMMUNITY GARDEN IN THE CITY OF ALIQUIPPA, BEAVER COUNTY, PENNSYLVANIA, FOR THE MCDONALDS HEIGHTS PLAYGROUND AND GARDEN PROJECT (CD-230100), COMMENCING MARCH 12, 2024, THROUGH MARCH"
+- Beaver County Commissioners, 2026-08-13, agenda: PUBLIC MEETING AGENDA - 08/13/2026, https://www.beavercountypa.gov/getmedia/d589f7d8-fb8e-4a8b-92d8-59f3fa9591f9/081326-AGENDA.pdf
+  - Leads named: Aliquippa and Midland
+  - "THROUGH 2024 COUNTY AND MUNCIPAL TAXES AS THEY APPEAR ON THE DOCKET FOR TAX PARCEL NO. 08-026-0508.000 OWNED BY PREMIER DEVELOPMENTS, LLC AND RONNY BENSON AND LOCATED IN THE CITY OF ALIQUIPPA;"
+- Beaver County Commissioners, 2026-08-13, minutes: PUBLIC MEETING MINUTES - 08/13/2026, https://www.beavercountypa.gov/getmedia/328093ff-789e-4d17-9e5a-118b454a9ae3/081326-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "RESOLUTION NO. 081326-31 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, EXONERATING THE BEAVER COUNTY TAX CLAIM BUREAU FROM THE COLLECTION OF 2022 THROUGH 2024 COUNTY AND MUNCIPAL TAXES AS THEY APPEAR ON THE DOCKET FOR TAX PARCEL NO. 08-026-05"
+  - "In addition, she offered comments and questions regarding data centers."
+- Beaver County Commissioners, 2026-06-25, agenda: PUBLIC MEETING AGENDA - 06/25/202 6, https://www.beavercountypa.gov/getmedia/ff65350d-4b0b-4005-94c6-f276f5fdd90f/062526-AGENDA.pdf
+  - Leads named: Aliquippa and Midland
+  - "Maureen Herrington, 817 16" Street, Aliquippa, PA 15001 SOLICITOR:"
+  - "RESOLUTION NO. 062526-07 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER, IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE BEAVER COUNTY CHILDREN AND YOUTH SERVICES, AND ALIQUIPPA IMPACT, PROVIDING A SUMMER CAMP/RECREATION PROG"
+  - "RESOLUTION NO. 062526-10 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER, IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE BEAVER COUNTY CHILDREN AND YOUTH SERVICES, AND ALIQUIPPA IMPACT, PROVIDING AFTER SCHOOL PROGRAMMING FOR "
+- Beaver County Commissioners, 2026-06-25, minutes: PUBLIC MEETING MINUTES - 06/25/2026, https://www.beavercountypa.gov/getmedia/f110640c-9a09-4107-b37e-01b02b472521/062526-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "Maureen Herrington, 817 16" Street, Aliquippa, PA 15001 SOLICITOR:"
+  - "RESOLUTION NO. 062526-07 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER, IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE BEAVER COUNTY CHILDREN AND YOUTH SERVICES, AND ALIQUIPPA IMPACT, PROVIDING A SUMMER CAMP/RECREATION PROG"
+  - "RESOLUTION NO. 062526-10 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER, IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE BEAVER COUNTY CHILDREN AND YOUTH SERVICES, AND ALIQUIPPA IMPACT, PROVIDING AFTER SCHOOL PROGRAMMING FOR "
+- Beaver County Commissioners, 2026-06-11, agenda: PUBLIC MEETING AGENDA - 06/11/2026, https://www.beavercountypa.gov/getmedia/96ed202b-6185-4d21-862a-47508dd832e2/061126-AGENDA.pdf
+  - Leads named: Aliquippa and Midland, Shippingport
+  - "Lori Como, Beaver Valley Mall Blvd., Monaca, PA 15061 e Mr."
+  - "James Fitzgerald, 128 Ferry Hill Road, Shippingport, PA 15077 e Ms, Lakeisha Horne, 441 Franklin Avenue, Aliquippa, PA 15001 e Mr."
+  - "RESOLUTION NO. 061126-20 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE COMMUNITY DEVELOPMENT PROGRAM AND PLUGGINBC, PROVIDING PROFESSIONAL SERVICES FOR THE COMMUNITIES OF MIDLA"
+- Beaver County Commissioners, 2026-06-11, minutes: PUBLIC MEETING MINUTES - 06/11/2026, https://www.beavercountypa.gov/getmedia/8f89ec1b-954d-4a87-b82b-10cacb6ca95d/061126-MINUTES.pdf
+  - Leads named: Aliquippa and Midland, Shippingport
+  - "Lori Como, Beaver Valley Mall Blvd., Monaca, PA 15061 e Mr."
+  - "James Fitzgerald, 128 Ferry Hill Road, Shippingport, PA 15077 e Ms."
+  - "Lakeisha Horne, 441 Franklin Avenue, Aliquippa, PA 15001 e Mr."
+  - "RESOLUTION NO. 061126-20 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH THE COMMUNITY DEVELOPMENT PROGRAM AND PLUGGINBC, PROVIDING PROFESSIONAL SERVICES FOR THE COMMUNITIES OF MIDLA"
+- Beaver County Commissioners, 2026-05-28, agenda: PUBLIC MEETING AGENDA - 05/28/2026, https://www.beavercountypa.gov/getmedia/baf63947-79f8-4f97-bb12-792d563ebacd/052826-AGENDA.pdf
+  - Leads named: Aliquippa and Midland, Shippingport
+  - "Stefanik, 173 Richard Drive, Aliquippa, PA 15001, to the Community College of Beaver County Board of Trustees for a six (6) year term commencing July 1, 2026 and expiring June 30, 2032."
+  - "RESOLUTION NO. 052826-17 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, EXONERATING THE BEAVER COUNTY TAX CLAIM BUREAU FROM THE COLLECTION OF 2025 COUNTY AND MUNICIPAL TAXES AS THEY APPEAR ON THE DOCKET FOR TAX PARCEL NOS. 55-032-0308.000 AND "
+- Beaver County Commissioners, 2026-05-28, minutes: 052826-MINUTES.pdf, https://www.beavercountypa.gov/getmedia/2551dfc8-1d77-4975-96f7-334619e4f36a/052826-MINUTES.pdf
+  - Leads named: Aliquippa and Midland, Shippingport
+  - "Stefanik, 173 Richard Drive, Aliquippa, PA 15001, to the Community College of Beaver County Board of Trustees for a six (6) year term commencing July 1, 2026 and expiring June 30, 2032."
+  - "RESOLUTION NO. 052826-17 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, EXONERATING THE BEAVER COUNTY TAX CLAIM BUREAU FROM THE COLLECTION OF 2025 COUNTY AND MUNICIPAL TAXES AS THEY APPEAR ON THE DOCKET FOR TAX PARCEL NOS. 55-032-0308.000 AND "
+- Beaver County Commissioners, 2026-04-23, minutes: PUBLIC MEETING MINUTES - 04/23/2026, https://www.beavercountypa.gov/getmedia/7f44f442-ebea-4fcc-b5c9-80efbdcb6391/042326-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "Members of the Beaver County United group made comments regarding the affordability crisis in Beaver County as well as, the gun violence in Aliquippa."
+- Beaver County Commissioners, 2026-04-09, agenda: 040926-AGENDA.pdf, https://www.beavercountypa.gov/getmedia/d379a5c1-8bb2-44f6-a859-8c4234b24a81/040926-AGENDA.pdf
+  - Leads named: Aliquippa and Midland
+  - "R26110001 MPMS NO. 117987), FOR THE STUDY OF THE AMBRIDGE/ALIQUIPPA BRIDGE FOR THE PURPOSE OF REMOVING, REPLACING AND POSSIBLY RELOCATING SUCH STRUCTURE, AT A COST OF $500,000.00, 100% FUNDED BY FEDERAL FUNDS AS PER AGREEMENT NO."
+- Beaver County Commissioners, 2026-04-09, minutes: PUBLIC MEETING MINUTES - 04/09/2026, https://www.beavercountypa.gov/getmedia/2ff3acca-a6b9-4920-9432-48f22f23a22f/040926-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "R26110001 MPMS NO. 117987), FOR THE STUDY OF THE AMBRIDGE/ALIQUIPPA BRIDGE FOR THE PURPOSE OF REMOVING, REPLACING AND POSSIBLY RELOCATING SUCH STRUCTURE, AT A COST OF $500,000.00, 100% FUNDED BY FEDERAL FUNDS AS PER AGREEMENT NO."
+- Beaver County Commissioners, 2026-03-12, minutes: PUBLIC MEETING MINUTES - 03/12/2026, https://www.beavercountypa.gov/getmedia/992af3cd-e6f8-49bb-a2b2-a142628193f1/031226-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "ENGINEERING GROUP, INC., PROVIDING PROFESSIONAL DESIGN AND ENGINEERING SERVICES ON A ROAD REPAVING PROJECT IN VARIOUS LOCATIONS THROUGH ALIQUIPPA, BEAVER COUNTY, PENNSYLVANIA, FOR THE ALIQUIPPA ROAD REPAVING PROJECT (CD-250100), COMMENCING MARCH 1, 2026, THROUGH MARCH 1, 2028, AT A COST OF $27,500.0"
+- Beaver County Commissioners, 2025-08-06, minutes: WORK SESSION MINUTES - 08/06/2025, https://www.beavercountypa.gov/getmedia/25bd5735-6747-4c72-a140-6b02d4955ced/080625-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "He also spoke about the Aliquippa East End Gateway project public meeting he attended, as well as the YAP event that was held at the YMCA."
+- Beaver County Commissioners, 2025-07-30, minutes: WORK SESSION MINUTES - 07/30/2025, https://www.beavercountypa.gov/getmedia/51564710-bc5b-410e-bdc4-bb3e557b1b1f/073025-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "Commissioner Amadio spoke about the upcoming Aliquippa East End Gateway meeting."
+- Beaver County Commissioners, 2025-06-26, minutes: PRISON BOARD MINUTES - 06/26/2025, https://www.beavercountypa.gov/getmedia/77bbad7a-0fd0-4799-b759-230d876c0bad/June-26,-2025-minutes.pdf
+  - Leads named: Aliquippa and Midland
+  - "Solicitor Fedeles briefed the board on the increase to the jails sewer and water bill due to being underbilled for so long and the future rate increase by Aliquippa."
+- Beaver County Commissioners, 2025-06-04, minutes: WORK SESSION MINUTES - 06/04/2025, https://www.beavercountypa.gov/getmedia/9d43c69c-e5a6-418e-8bd4-866c290ed3d7/060425-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "He also announced that the Beaver Lawrence Farm Bureau is trying to expand Sunday hunting and spoke about an upcoming meeting for Aliquippa food Co-op."
+- Beaver County Commissioners, 2025-02-19, minutes: WORK SESSION MINUTES - 02/19/2025, https://www.beavercountypa.gov/getmedia/c52c50b3-b0ba-4ced-b0ff-438dcb2d9503/021925-MINUTES.pdf
+  - Leads named: Aliquippa and Midland
+  - "Sam Gill, Aliquippa:"
+
+### Bruce Mansfield power station (L100000104132), beaver County
+
+- Beaver County Commissioners, 2025-07-16, minutes: WORK SESSION MINUTES - 07/16/2025, https://www.beavercountypa.gov/getmedia/eb7584f6-0743-47cc-bcff-74b795316dc0/071625-MINUTES.pdf
+  - Leads named: Shippingport
+  - "He also spoke about the Frontier Group transforming the Bruce Mansfield Power Plant into a natural gas power plant."
+
+### Fairless energy center (L100000401897), bucks County
+
+- Falls Township Board of Supervisors (Bucks County), 2026-12-08, agenda: 12-8-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5596/12-8-26-zhb-agenda.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Joshua Walleisa, (Cont’d from 10/13/26), 169 Lincoln Highway, Fairless Hills, PA 19030;"
+  - "Paul and Donna Burns (Cont’d from 11/10/26), 600 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-11-23, agenda: bos-agenda-november-23-2026-w-bill-list.pdf, https://www.fallstwp.com/media/5599/bos-agenda-november-23-2026-w-bill-list.pdf
+  - Also mentions: zoning
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Amended Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED NOVEMBER 23, 2026 TIME: 6:00 P"
+  - "SUPERVISORS DISCUSSION AND CONSIDERATION OF APPROVAL OF AUTHORIZATION OF ADVERTISEMENT FOR AN ORDINANCE AMENDING THE CODE OF THE TOWNSHIP OF FALLS AT PART II [GENERAL LEGISLATION], CHAPTER 209 [ZONING], BY AMENDING AND RESTATING ARTICLE IV [DISTRICT REGULATIONS] TO PROVIDE FOR DATA CENTERS, AND TO C"
+  - "The remaining 53.8%, totaling $1,526,580.32, includes the following payments: • Fairless Hills, Falls, and Levittown Fire companies’ annual contributions in the amount of $150,000 each for a total of $450,000 (15.9%) • Post Retirement Health Benefits to Police retirees totaling $330,549.96 (11.6%) •"
+- Falls Township Board of Supervisors (Bucks County), 2026-11-10, agenda: 11-10-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5565/11-10-26-zhb-agenda.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Paul and Donna Burns, 600 Lincoln Highway, Fairless Hills, PA 19030;"
+  - "WCL 12, LLC (Applicant), Joy Sill-Hopkins, Robert Calvin Hopkins and Douglas Weston Sill Hopkins (Owners), parcels along Tyburn Road / Trenton Road / Hillside Lane / Vermont Turn, Fairless Hills and Levittown, PA;"
+- Falls Township Board of Supervisors (Bucks County), 2026-11-10, agenda: bos-agenda-november-10-2026.pdf, https://www.fallstwp.com/media/5581/bos-agenda-november-10-2026.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED NOVEMBER 10, 2026 TIME: 5:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2026-10-20, agenda: pc-agenda-10-20-26.pdf, https://www.fallstwp.com/media/5553/pc-agenda-10-20-26.pdf
+  - "Falls Township Municipal Building, Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 Item #1:"
+  - "MM Metals, 53 Innovation Drive (a/k/a 53 Middle Drive) Fairless Hills, PA TMP #13-051-001 & 13-051-001-026;"
+  - "MM Metals, 49 Innovation Drive (a/k/a 49 Middle Drive) Fairless Hills, PA TMP#13-051-001 & 13-051-001-026;"
+- Falls Township Board of Supervisors (Bucks County), 2026-10-13, agenda: zhb-agenda-10-13-26-revised.pdf, https://www.fallstwp.com/media/5555/zhb-agenda-10-13-26-revised.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Joshua Walleisa, 169 Lincoln Highway, Fairless Hills, PA 19030;"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-10-13, agenda: zhb-agenda-10-13-26-revised.pdf, https://www.fallstwp.com/media/5556/zhb-agenda-10-13-26-revised.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Joshua Walleisa, 169 Lincoln Highway, Fairless Hills, PA 19030;"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-10-13, minutes: 10-13-26-zhb-minutes.pdf, https://www.fallstwp.com/media/5561/10-13-26-zhb-minutes.pdf
+  - "Joshua Walleisa, 169 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-10-13, agenda: bos-agenda-october-13-2026.pdf, https://www.fallstwp.com/media/5546/bos-agenda-october-13-2026.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED OCTOBER 13, 2026 TIME: 5:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2026-09-28, agenda: bos-agenda-september-28-2026.pdf, https://www.fallstwp.com/media/5541/bos-agenda-september-28-2026.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Amended Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED SEPTEMBER 28, 2026 TIME: 6:00 "
+- Falls Township Board of Supervisors (Bucks County), 2026-09-22, agenda: pc-agenda-9-22-26_.pdf, https://www.fallstwp.com/media/5530/pc-agenda-9-22-26_.pdf
+  - "Falls Township Municipal Building, Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _____________________________________________________________________________________ Item #1:"
+  - "McGill Fairless Hills Composting Facility, 1000 Tyburn Road, Morrisville, PA 19067 TMP #13-047-062;"
+  - "McGill Fairless Hills LLC Amended Final Plan – Air pollution controls – construction of Biofilter 3, installation of an acid scrubber system and construction of biofilter enclosures with an exhaust stack Item #3:"
+- Falls Township Board of Supervisors (Bucks County), 2026-09-22, minutes: 9-22-26-pc-minutes.pdf, https://www.fallstwp.com/media/5570/9-22-26-pc-minutes.pdf
+  - "McGill Fairless Hills Composting Facility, 1000 Tyburn Road, Morrisville, PA 19067 TMP #13-047-062;"
+  - "McGill Fairless Hills LLC."
+- Falls Township Board of Supervisors (Bucks County), 2026-09-08, agenda: 9-8-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5518/9-8-26-zhb-agenda.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Craig and Denise Lesack, 219 Chilton Way, Fairless Hills, PA 19030;"
+  - "Autozone Store #10966, 320 Commerce Boulevard, Fairless Hills, PA 19030;"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-09-08, minutes: 9-8-26-zhb-minutes.pdf, https://www.fallstwp.com/media/5529/9-8-26-zhb-minutes.pdf
+  - Also mentions: variance, zoning
+  - "Craig and Denise Lesack, 219 Chilton Way, Fairless Hills, PA 19030;"
+  - "Member Mackey makes a motion that the application of Craig and Denise Lesack requesting a dimensional variance from Section 209-16.F and Table 1A of the Falls Township Zoning Ordinances be GRANTED to allow a deck with a 6 ft. side yard setback where a 10 ft. setback is required at the property locat"
+  - "Autozone Store #10966, 320 Commerce Boulevard, Fairless Hills, PA 19030;"
+  - "Member Mackey makes a motion that the application of AutoZone Store #10966 requesting a dimensional variance from Section 209-45.Q(5)(b) of the Falls Township Zoning Ordinances be GRANTED to allow a wall sign having an area of 182.7 sq. ft. which exceeds the allowable 32 sq. ft. in the SC district a"
+- Falls Township Board of Supervisors (Bucks County), 2026-09-08, agenda: bos-agenda-september-8-2026.pdf, https://www.fallstwp.com/media/5522/bos-agenda-september-8-2026.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED SEPTEMBER 8, 2026 TIME: 5:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2026-08-25, agenda: pc-agenda-8-25-26_.pdf, https://www.fallstwp.com/media/5503/pc-agenda-8-25-26_.pdf
+  - "Falls Township Municipal Building, Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _____________________________________________________________________________________ Item #1:"
+  - "KPK Development Company, LP, Penn Valley Road, Fairless Hills, PA 19030 TMP # 13-013-010 / #13-013-011;"
+  - "Nuuly, 700 Penn Valley Road, Fairless Hills, PA 19030 TMP #13-013-010;"
+- Falls Township Board of Supervisors (Bucks County), 2026-08-25, minutes: 8-25-26-pc-minutes.pdf, https://www.fallstwp.com/media/5539/8-25-26-pc-minutes.pdf
+  - Leads named: Susquehanna and Amazon
+  - Also mentions: zoning
+  - "KPK Development Company, LP, Penn Valley Road, Fairless Hills, PA 19030;"
+  - "Jackman shows a slide on what Nuuly is not (data center)."
+  - "Acting Chair Leszczuk states she believes most people’s concern is that the restrictive covenant will not be upheld once the property zoning changes to MPM so that a data center could go into the building if Nuuly leaves somewhere in the future."
+  - "She says it is not just a data center use that concerns her."
+  - "Nuuly, 700 Penn Valley Road, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-08-11, agenda: 8-11-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5469/8-11-26-zhb-agenda.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+  - "Halle Properties, LLC, 111-115 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-08-11, minutes: 8-11-26-zhb-minutes.pdf, https://www.fallstwp.com/media/5504/8-11-26-zhb-minutes.pdf
+  - "Halle Properties, LLC, 111-115 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-07-28, agenda: pc-agenda-7-28-26.pdf, https://www.fallstwp.com/media/5444/pc-agenda-7-28-26.pdf
+  - "Falls Township Municipal Building, Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _____________________________________________________________________________________ Item #1:"
+  - "Nuuly, 700 Penn Valley Road, Fairless Hills, PA 19030 TMP #13-013-010;"
+- Falls Township Board of Supervisors (Bucks County), 2026-07-27, agenda: bos-agenda-july-27-2026.pdf, https://www.fallstwp.com/media/5470/bos-agenda-july-27-2026.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Amended Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED JULY 27, 2026 TIME: 6:00 PM E."
+- Falls Township Board of Supervisors (Bucks County), 2026-07-14, agenda: 7-14-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5427/7-14-26-zhb-agenda.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Fairless Defense LLC, 1900 S."
+- Falls Township Board of Supervisors (Bucks County), 2026-07-14, minutes: 7-14-26-zhb-minutes.pdf, https://www.fallstwp.com/media/5492/7-14-26-zhb-minutes.pdf
+  - "Fairless Defense LLC, 1900 S."
+  - "The first step would for Fairless Defense to relocate to this location and a bit later seek to construct an addition for the shooting range."
+  - "William Benscoter (owner of Fairless Defense) gets sworn in and adopts and confirms the testimony provided by Atty."
+- Falls Township Board of Supervisors (Bucks County), 2026-07-09, minutes: falls-eac-minutes-jul-09-2026-approved.pdf, https://www.fallstwp.com/media/5527/falls-eac-minutes-jul-09-2026-approved.pdf
+  - Also mentions: air quality
+  - "Sarah Kirk (Falls) expressed concerns regarding the poor air quality in the township, expressed opposition to data centers, and concerns regarding the eagle’s nests at Britton property."
+  - "Thursday, Aug 13, 7 pm at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 ADJOURNMENT: 8:28 pm"
+- Falls Township Board of Supervisors (Bucks County), 2026-06-22, agenda: bos-agenda-june-22-2026-bill-list-narrative.pdf, https://www.fallstwp.com/media/5415/bos-agenda-june-22-2026-bill-list-narrative.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda aGENDA The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED JUNE 22, 2026 TIME: 6:00 PM E.S"
+- Falls Township Board of Supervisors (Bucks County), 2026-06-11, minutes: falls-eac-minutes-june-11-2026-approved.pdf, https://www.fallstwp.com/media/5500/falls-eac-minutes-june-11-2026-approved.pdf
+  - "Concerns about data center’s impact on the environment Lori Shiota (Falls):"
+  - "Concerns about data center’s cost, impact on Pennsbury Manor Michele Erhard (Falls):"
+  - "Concerns about data center’s cost, impact on Pennsbury Manor Jennifer Metzger (Falls):"
+  - "Shared her thoughts on data centers Wayne Bell (Falls):"
+  - "Concerns about the turbines that will power data center Walter Hambrecht (Bristol):"
+- Falls Township Board of Supervisors (Bucks County), 2026-06-09, agenda: 6-9-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5399/6-9-26-zhb-agenda.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-06-09, minutes: 6-9-26-zhb-minutes.pdf, https://www.fallstwp.com/media/5433/6-9-26-zhb-minutes.pdf
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-05-18, agenda: bos-agenda-may-18-2026-bill-list-narrative.pdf, https://www.fallstwp.com/media/5390/bos-agenda-may-18-2026-bill-list-narrative.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED MAY 18, 2026 TIME: 6:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2026-05-12, agenda: 5-12-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5386/5-12-26-zhb-agenda.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+  - "Matthew and Nicole Killeen, 513 Austin Drive, Fairless Hills, PA 19030;"
+  - "FARNA LLC, 131 Trenton Road, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-05-12, minutes: 5-12-26-zhb-minutes.pdf, https://www.fallstwp.com/media/5398/5-12-26-zhb-minutes.pdf
+  - Also mentions: variance, zoning
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+  - "Olds Boulevard, Fairless Hills, PA 19030, as depicted on the plans and in accordance with the testimony presented to the Zoning Hearing Board, with the additional stipulation that there is to be no residents living in the garage."
+  - "Matthew and Nicole Killeen, 513 Austin Drive, Fairless Hills, PA 19030;"
+  - "Member Mackey makes a motion the application of Matthew and Nicole Killeen requesting a dimensional variance from Section 209-20 and Table 1 of the Falls Township Zoning Ordinances be GRANTED to construct an addition which encroaches into the 10 ft. side yard setback at the property located at 513 A"
+  - "FARNA LLC, 131 Trenton Road, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-04-27, agenda: bos-agenda-april-27-2026-with-bill-list.pdf, https://www.fallstwp.com/media/5360/bos-agenda-april-27-2026-with-bill-list.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED APRIL 27, 2026 TIME: 6:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2026-04-14, agenda: 4-14-26-zhb-agenda-revised_.pdf, https://www.fallstwp.com/media/5328/4-14-26-zhb-agenda-revised_.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Extension Request – Oak Village at New Falls Road, LLC – 9175 New Falls Road, Levittown, PA 19030;"
+  - "Bushra Hussain , 704 Warwick Road, Fairless Hills, PA 19030;"
+  - "Peter and Helen Klyuchnyk, 312 Trenton Road, Fairless Hills, PA 19030:"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-04-14, minutes: 4-14-26-zhb-minutes.pdf, https://www.fallstwp.com/media/5404/4-14-26-zhb-minutes.pdf
+  - Also mentions: variance, zoning
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+  - "Bushra Hussain , 704 Warwick Road, Fairless Hills, PA 19030;"
+  - "Member Mackey makes a motion the application of Bushra Hussain requesting a dimensional variance from Section 209- 37.C of the Falls Township Zoning Ordinance be GRANTED to allow a fence in the secondary front yard along Elford Road at the property located at 704 Warwick Road, Fairless Hills, PA 190"
+  - "Peter and Helen Klyuchnyk, 312 Trenton Road, Fairless Hills, PA 19030:"
+  - "No further public comment. 2 ZHB 4/14/26 Member Raisley makes a motion the application of Peter and Helen Klyuchnyk requesting a dimensional variance from Section 209-12.D and Table 1 of the Falls Township Zoning Ordinance be GRANTED to increase driveway size which will increase the impervious surfa"
+- Falls Township Board of Supervisors (Bucks County), 2026-04-09, minutes: falls-eac-minutes-apr-9-2026-approved.pdf, https://www.fallstwp.com/media/5416/falls-eac-minutes-apr-9-2026-approved.pdf
+  - "EARTH DAY • We will have a table at the Core Creek Park event on Saturday, April 25 from 11am-2pm o Sherwood Seeds will once again donate plants o The Fairless Hills Garden Center will donate 2 flats of tomatoes and peppers o Give aways will include the recycled paper pencils and bee mini-erasers o "
+  - "Environmental impact of data centers?"
+  - "Thursday, May 14, 7 pm at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 ADJOURNMENT: 7:54 pm"
+- Falls Township Board of Supervisors (Bucks County), 2026-03-12, minutes: falls-eac-minutes-mar-12-2026-approved.pdf, https://www.fallstwp.com/media/5388/falls-eac-minutes-mar-12-2026-approved.pdf
+  - "EARTH DAY • We will have a table at the Core Creek Park event on Saturday, April 25 from 11am-2pm o Sherwood Seeds will once again donate plants o Jon will contact Fairless Hills Garden Center about making plant donations o Give aways will include the recycled paper pencils and bee mini-erasers o We"
+  - "Environmental impact of data centers?"
+  - "Thursday, April 9, 7 pm at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 ADJOURNMENT: 8:04 pm"
+- Falls Township Board of Supervisors (Bucks County), 2026-03-10, agenda: 3-10-26-zhb-agenda-revised_.pdf, https://www.fallstwp.com/media/5300/3-10-26-zhb-agenda-revised_.pdf
+  - "Falls Township Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _________________________________________________________________________________________ Petition #1:"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-03-02, agenda: bos-agenda-march-2-2026-1.pdf, https://www.fallstwp.com/media/5267/bos-agenda-march-2-2026-1.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda The meeting will be held at Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED MARCH 2, 2026 TIME: 6:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2026-02-24, agenda: pc-agenda-2-24-26.pdf, https://www.fallstwp.com/media/5259/pc-agenda-2-24-26.pdf
+  - "Falls Township Municipal Building, Public Meeting Room 188 Lincoln Highway, Fairless Hills, PA 19030 _____________________________________________________________________________________ Item #1: 654 Lincoln Highway LLC, 654 Lincoln Highway, Fairless Hills, PA 19030 TMP #13-017-231;"
+- Falls Township Board of Supervisors (Bucks County), 2026-02-24, minutes: 2-24-26-pc-minutes.pdf, https://www.fallstwp.com/media/5509/2-24-26-pc-minutes.pdf
+  - "(Dumack Engineering), Brian Brezenski (applicant) ________________________________________________________________________________________________ Item #1: 654 Lincoln Highway LLC, 654 Lincoln Highway, Fairless Hills, PA 19030;"
+  - "Member Leszczuk makes a motion to recommend approval for Preliminary and Final Land Development for 654 Lincoln Highway LLC, 654 Lincoln Highway, Fairless Hills, PA 19030, TMP #13-017-231, based on the Jones Engineering Associates letter dated January 28, 2026, with waivers for the following:"
+- Falls Township Board of Supervisors (Bucks County), 2026-02-12, minutes: falls-eac-minutes-feb-12-2026-approved.pdf, https://www.fallstwp.com/media/5305/falls-eac-minutes-feb-12-2026-approved.pdf
+  - "EARTH DAY • We will have a table at the Core Creek Park event on Saturday, April 25 from 11am-2pm • Sherwood Seeds will once again donate plants • Jon will follow up with Fairless Hills Garden Center about making plant donations • Give aways will include the recycled paper pencils and bee mini-erase"
+  - "Thursday, March 12, 7 pm at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 ADJOURNMENT: 8:40 pm"
+- Falls Township Board of Supervisors (Bucks County), 2026-02-10, agenda: 2-10-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5208/2-10-26-zhb-agenda.pdf
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-01-26, agenda: bos-agenda-january-26-2026-2.pdf, https://www.fallstwp.com/media/5215/bos-agenda-january-26-2026-2.pdf
+  - "PATRICKS DAY PARADE, DELAWARE VALLEY VIETNAM VETERANS MEMORIAL, FAIRLESS HILLS ATHLETIC ASSOCIATION, FALLS SOCCER CLUB AND FALLS LITTLE LEAGUE ITEM #24:"
+- Falls Township Board of Supervisors (Bucks County), 2026-01-13, agenda: 1-13-26-zhb-agenda.pdf, https://www.fallstwp.com/media/5165/1-13-26-zhb-agenda.pdf
+  - "Calvary Full Gospel Church, (cont’d from 12/9/25 hearing) 676 Lincoln Highway, Fairless Hills, PA 19030;"
+  - "Dolly & Family, LLC, 957 Trenton Road, Fairless Hills, PA 19030;"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2026-01-13, minutes: 1-13-26-zhb-minutes.pdf, https://www.fallstwp.com/media/5295/1-13-26-zhb-minutes.pdf
+  - Also mentions: variance, zoning
+  - "Calvary Full Gospel Church, (cont’d from 12/9/25 hearing) 676 Lincoln Highway, Fairless Hills, PA 19030;"
+  - "Dolly & Family, LLC, 957 Trenton Road, Fairless Hills, PA 19030;"
+  - "Member Mackey makes a motion the application of Dolly & Family requesting a dimensional variance from Section 209- 45.U(2) to allow for a non-conforming freestanding digital sign be GRANTED at the property located at 957 Trenton Road, Fairless Hills, PA 19030, as depicted on the plans and in accorda"
+- Falls Township Board of Supervisors (Bucks County), 2026-01-08, minutes: falls-eac-minutes-jan-08-2026-approved.pdf, https://www.fallstwp.com/media/5260/falls-eac-minutes-jan-08-2026-approved.pdf
+  - "PLAN REVIEWS 654 Lincoln Highway, Fairless Hills."
+  - "IDEAS FOR NEWSLETTERS • For Fall/Winter 2026: o The climate impact of fast fashion (https://one5c.com/fast-fashion-waste-statistics- 136976065/), combined with a guide to avoid fast fashion (https://one5c.com/how-to- avoid-fast-fashion-136976036/), and mention local thrift stores:  2nd Ave Thrift S"
+  - "Thursday, February 12, 7pm, at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 ADJOURNMENT: 8:10 pm"
+- Falls Township Board of Supervisors (Bucks County), 2026-01-05, agenda: bos-agenda-january-5-2026-1.pdf, https://www.fallstwp.com/media/5170/bos-agenda-january-5-2026-1.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda The meeting will be held at Falls Township Municipal Building, 450 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED JANUARY 5, 2026 TIME: 5:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2025-12-22, agenda: bos-agenda-december-22-2025.pdf, https://www.fallstwp.com/media/5137/bos-agenda-december-22-2025.pdf
+  - "Township of Falls BUCKS COUNTY, PA The meeting will be held at Falls Township Municipal Building, 450 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED AGENDA – DECEMBER 22, 2025 TIME: 5:30 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2025-12-11, agenda: falls-township-agenda-12112025.pdf, https://www.fallstwp.com/media/5090/falls-township-agenda-12112025.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY, PENNSYLVANIA Environmental Advisory Council Agenda December 11, 2025 Time: 7:00 pm ITEM #1:"
+- Falls Township Board of Supervisors (Bucks County), 2025-12-09, agenda: 12-9-25-zhb-agenda.pdf, https://www.fallstwp.com/media/5091/12-9-25-zhb-agenda.pdf
+  - "Calvary Full Gospel Church, 676 Lincoln Highway, Fairless Hills, PA 19030;"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-12-09, minutes: 12-9-25-zhb-minutes.pdf, https://www.fallstwp.com/media/5168/12-9-25-zhb-minutes.pdf
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+  - "Calvary Full Gospel Church, 676 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-11-18, agenda: 11-18-25-zhb-agenda.pdf, https://www.fallstwp.com/media/4938/11-18-25-zhb-agenda.pdf
+  - Also mentions: variance
+  - "Extension Request – Night and Day Properties, 99 Bristol-Oxford Valley Road and 119 Trenton Road, Fairless Hills, PA 19030 – variances related to the construction of a 20 unit townhome community Petition #2:"
+- Falls Township Board of Supervisors (Bucks County), 2025-11-18, minutes: 11-18-25-zhb-minutes.pdf, https://www.fallstwp.com/media/5167/11-18-25-zhb-minutes.pdf
+  - Also mentions: variance
+  - "Extension Request – Night and Day Properties, 99 Bristol-Oxford Valley Road and 119 Trenton Road, Fairless Hills, PA 19030 – variances related to the construction of a 20 unit townhome community Atty."
+- Falls Township Board of Supervisors (Bucks County), 2025-11-12, agenda: bos-agenda-november-12-2025.pdf, https://www.fallstwp.com/media/4965/bos-agenda-november-12-2025.pdf
+  - "Township of Falls The meeting will be held at Falls Township Municipal Building, 450 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED AMENDED AGENDA – NOVEMBER 12, 2025 TIME: 5:30 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2025-10-14, agenda: 10-14-25-zhb-agenda-revised.pdf, https://www.fallstwp.com/media/4887/10-14-25-zhb-agenda-revised.pdf
+  - "SeanThornton, 229 Wyandotte Road, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-10-14, minutes: 10-14-25-zhb-minutes.pdf, https://www.fallstwp.com/media/4905/10-14-25-zhb-minutes.pdf
+  - Also mentions: variance, zoning
+  - "Sean Thornton, 229 Wyandotte Road, Fairless Hills, PA 19030;"
+  - "Member Mackey makes a motion the application of Sean Thornton requesting a dimensional variance from Section 209- 43.1.E of the Falls Township Zoning Ordinances be GRANTED to allow a second apron at the property located at 229 Wyandotte Road, Fairless Hills, PA 19030, as depicted on the plans and in"
+- Falls Township Board of Supervisors (Bucks County), 2025-10-14, agenda: bos-agenda-october-14-2025.pdf, https://www.fallstwp.com/media/4889/bos-agenda-october-14-2025.pdf
+  - "Township of Falls The meeting will be held at Falls Township Municipal Building, 450 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED AGENDA – OCTOBER 14, 2025 TIME: 5:30 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2025-09-23, agenda: pc-agenda-9-23-25-revised.pdf, https://www.fallstwp.com/media/4868/pc-agenda-9-23-25-revised.pdf
+  - "Middletown Township Municipal Building, Public Meeting Room, 3 Municipal Way, Langhorne, PA 19047 _______________________________________________________________________________________________ Item #1: 654 Lincoln Highway LLC, 654 Lincoln Highway, Fairless Hills, PA 19030 TMP #13-017-231;"
+- Falls Township Board of Supervisors (Bucks County), 2025-09-23, minutes: 9-23-25-pc-minutes.pdf, https://www.fallstwp.com/media/4968/9-23-25-pc-minutes.pdf
+  - "Brian Binney, (Jones Engineering Associates), Diane Beri (Recording Secretary) ___________________________________________________________________________________________________ Item #1: 654 Lincoln Highway LLC, 654 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-09-09, agenda: 9-9-25-zhb-agenda.pdf, https://www.fallstwp.com/media/4857/9-9-25-zhb-agenda.pdf
+  - "SAFStor Old Lincoln, LLC, 935 Old Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-09-09, minutes: 9-9-25-zhb-minutes.pdf, https://www.fallstwp.com/media/4882/9-9-25-zhb-minutes.pdf
+  - Also mentions: variance, zoning
+  - "SAFStor Old Lincoln, LLC, 935 Old Lincoln Highway, Fairless Hills, PA 19030;"
+  - "Member Mackey makes a motion that the application of SAFStor Old Lincoln, LLC, requesting dimensional variances from Section 209-45.Q(5)(a) & (b) and Q(10)(b) of the Falls Township Zoning Ordinances be GRANTED to permit two wall signs of 110.32 sq. ft. each and to permit a free standing sign of 72 s"
+- Falls Township Board of Supervisors (Bucks County), 2025-09-09, agenda: bos-agenda-september-9-2025.pdf, https://www.fallstwp.com/media/4858/bos-agenda-september-9-2025.pdf
+  - "Township of Falls The meeting will be held at Falls Township Municipal Building, 450 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED AMENDED AGENDA – SEPTEMBER 9, 2025 TIME: 5:30 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), 2025-08-26, agenda: pc-agenda-8-26-25-revised.pdf, https://www.fallstwp.com/media/4824/pc-agenda-8-26-25-revised.pdf
+  - "Keystone Trade Center – Lot 11, Sorrells Blvd., Fairless Hills, PA 19030 TMP #13-051-001;"
+  - "Silvi Concrete, 355-365 Newbold Road, Fairless Hills, PA 19030 TMP #13-028-061 / #13-028-060-001;"
+- Falls Township Board of Supervisors (Bucks County), 2025-08-26, minutes: 8-26-25-pc-minutes.pdf, https://www.fallstwp.com/media/4870/8-26-25-pc-minutes.pdf
+  - "Keystone Trade Center – Lot 11, Sorrells Blvd., Fairless Hills, PA 19030;"
+  - "Member Henderson makes a motion to recommend approval for a Minor Subdivision for Keystone Trade Center – Lot 11, Sorrells Blvd, Fairless Hills, PA 19030, TMP #13-051-001 based on Jones Engineering Associates’ review letter dated August 20, 2025, with waivers requested for Sections 191-51(C), 191-52"
+  - "Silvi Concrete, 355-365 Newbold Road, Fairless Hills, PA 19030;"
+  - "Member Everett makes a motion to recommend approval for Preliminary and Final land development for Silvi Concrete, 355 Newbold Road, Fairless Hills, PA 19030, TMP #13-028-061-001 based on Jones Engineering Associates’ review letter dated August 19, 2025, with waivers requested for Section 191-37(B),"
+- Falls Township Board of Supervisors (Bucks County), 2025-08-12, agenda: 8-12-25-agenda-rev.pdf, https://www.fallstwp.com/media/4743/8-12-25-agenda-rev.pdf
+  - "Edward and Traci Arnold, 830 Eldridge Road, Fairless Hills, PA 19030;"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+  - "Oxford Valley Road Associates, 310 Commerce Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-08-12, minutes: 8-12-25-zhb-minutes.pdf, https://www.fallstwp.com/media/4853/8-12-25-zhb-minutes.pdf
+  - Also mentions: variance, zoning
+  - "Edward and Traci Arnold, 830 Eldridge Road, Fairless Hills, PA 19030;"
+  - "Member Raisley makes a motion the application of Edward and Traci Arnold requesting the following variances for the following sections of the Falls Township Zoning Ordinances be GRANTED to construct a second floor addition: 1) Section 209-41 – the addition expansion exceeds 50% of the original struc"
+  - "Olds Boulevard, Fairless Hills, PA 19030;"
+  - "Olds Blvd., Fairless Hills, PA 19030, as depicted on the plans and in accordance with the testimony presented to the Zoning Hearing Board."
+  - "Oxford Valley Road Associates, 310 Commerce Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-07-10, minutes: falls-eac-minutes-july-10-2025-approved.pdf, https://www.fallstwp.com/media/4823/falls-eac-minutes-july-10-2025-approved.pdf
+  - Leads named: Falls Township data center, Susquehanna and Amazon
+  - Also mentions: air quality
+  - "Household Hazardous Waste Collection, August 9, Bucks County Technical School, 610 Wistar Road, Fairless Hills, Bristol Township • Lower Makefield Township o EAC Lecture Series:  “Microplastics” and “Rain Gardens 101” is available on their website o Monthly “Birding for Beginners” on the 3rd Sunday"
+  - "The application deadline was due June 15, 2025. • Amazon Data Center at 600 Ben Fairless Dr, Fairless Hills."
+  - "The Department of Environmental Protection invited comments in June on an Air Quality Plan Approval Permit covering the installation of 72 - 2.5 MW diesel-fired emergency generators (180 MW total) and two 750 kW diesel-fired house emergency generator engines at the new Amazon Data Services Inc. data"
+- Falls Township Board of Supervisors (Bucks County), 2025-07-08, agenda: 7-8-25-agenda.pdf, https://www.fallstwp.com/media/4715/7-8-25-agenda.pdf
+  - "Oxford Valley Road Associates, 310 Commerce Boulevard, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-07-08, agenda: falls-township-agenda-7-8-2025.pdf, https://www.fallstwp.com/media/4716/falls-township-agenda-7-8-2025.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), 2025-06-10, agenda: bos-agenda-june-10-2025-1.pdf, https://www.fallstwp.com/media/4706/bos-agenda-june-10-2025-1.pdf
+  - "Township of Falls The meeting will be held at Falls Township Municipal Building 450 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED AGENDA – JUNE 10, 2025 TIME: 5:30 PM E.D.T."
+- Falls Township Board of Supervisors (Bucks County), 2025-05-07, minutes: falls-eac-minutes-may-7-2025-approved.pdf, https://www.fallstwp.com/media/4733/falls-eac-minutes-may-7-2025-approved.pdf
+  - "EARTH DAY 2025 • Core Creek Park Earth Day celebration on was rescheduled to April 27, 2025, 11 AM - 2 PM o Handouts well-received, all plants distributed o Thank you to Fairless Hills Garden Center and Sherwood Seeds for their plant donations o Thank you to Jon for running a one-man show! o Thank y"
+- Falls Township Board of Supervisors (Bucks County), 2025-04-22, agenda: pc-agenda-4-22-25.pdf, https://www.fallstwp.com/media/4618/pc-agenda-4-22-25.pdf
+  - "Amarok LLC (FedEx Ground), 100 River Road, Fairless Hills, PA TMP #13-051-001-032;"
+  - "Halle Properties, LLC, 113 & 115 Lincoln Highway, Fairless Hills, PA TMP #13-004-646 / 13-004-609 / 13-004-612 / 13-004-608 /13-004-617 / 13-005-555;"
+- Falls Township Board of Supervisors (Bucks County), 2025-04-22, minutes: 4-22-25-pc-minutes.pdf, https://www.fallstwp.com/media/4694/4-22-25-pc-minutes.pdf
+  - Also mentions: conditional use
+  - "Amarok LLC (FedEx Ground), 100 River Road, Fairless Hills, PA;"
+  - "Member Henderson makes a motion to recommend approval for the Conditional Use application for Amarok LLC (FedEx Ground), 100 River Road, Fairless Hills, PA 19030 to install low voltage perimeter security (fence) 10 ft. high within the existing fence in accordance with Jones Engineering Associates’ r"
+  - "Halle Properties, LLC, 113 & 115 Lincoln Highway, Fairless Hills, PA;"
+- Falls Township Board of Supervisors (Bucks County), 2025-04-10, minutes: falls-eac-minutes-apr-10-2025-approved.pdf, https://www.fallstwp.com/media/4699/falls-eac-minutes-apr-10-2025-approved.pdf
+  - "VOTE: 4 Aye, 0 Nay, 0 abstained) Pennsbury High School at 608 South Olds Boulevard Fairless Hills, PA 19030 to construct a new high school, demolish the existing East and West High Schools, Village Park Elementary School, and the M.O.S.T."
+  - "EARTH DAY 2025 • Council will have a table at the Core Creek Park Earth Day celebration on April 26, 2025, 11 AM - 2 PM • Event will be at 260 Tollgate Rd, East of Route 413 on Tollgate Rd, Langhorne, PA 19047 • Plants for give-away are being donated by Sherwood Seeds and Fairless Hills Garden Cente"
+- Falls Township Board of Supervisors (Bucks County), 2025-04-08, agenda: 4-8-25-revised-agenda.pdf, https://www.fallstwp.com/media/4610/4-8-25-revised-agenda.pdf
+  - "Brian Comisky, 108 Blough Road, Fairless Hills, PA 19030;"
+  - "Grocery Outlet, 510 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-03-25, agenda: pc-agenda-3-25-25.pdf, https://www.fallstwp.com/media/4591/pc-agenda-3-25-25.pdf
+  - "Burns & Burns, LLC, 100 Central Avenue, Fairless Hills TMP #13-005-097;"
+  - "Sill Corner, 1035-1056 Trenton Road, Fairless Hills, PA TMP #13-020-149 through 153;"
+- Falls Township Board of Supervisors (Bucks County), 2025-03-25, minutes: 3-25-25-pc-minutes.pdf, https://www.fallstwp.com/media/4639/3-25-25-pc-minutes.pdf
+  - Also mentions: conditional use
+  - "Burns & Burns, LLC, 100 Central Avenue, Fairless Hills;"
+  - "Member Hartzel makes a motion to recommend approval for Conditional Use for Burns & Burns LLC, 100 Central Avenue, Fairless Hills, PA 19030, to be able to service vehicles, including mechanical, cleaning and paint accessory to Paul Burns Automotive operations with compliance to the Jones Engineering"
+  - "Sill Corner, 1035-1056 Trenton Road, Fairless Hills, PA, TMP #13-020-149 through 153;"
+- Falls Township Board of Supervisors (Bucks County), 2025-03-24, agenda: bos-agenda-march-24-2025-1.pdf, https://www.fallstwp.com/media/4597/bos-agenda-march-24-2025-1.pdf
+  - "NP FALLS TOWNSHIP INDUSTRIAL, LLC – PHASE 2 – BUILDING 6 – AMENDING FINAL LAND DEVELOPMENT – 1 BEN FAIRLESS DRIVE – TMP# 13-051-001 ITEM #7:"
+  - "CONSIDERATION OF APPROVAL FOR NEW LEASE AGREEMENT FOR FAIRLESS HILLS ATHLETIC ASSOCIATION ITEM #21:"
+  - "CONSIDERATION OF APPROVAL FOR NEW LEASE AGREEMENT FOR FAIRLESS HILLS ATHLETIC ASSOCIATION (VON HOFFMAN PARK) ITEM #23:"
+  - "CONSIDERATION OF APPROVAL FOR DONATION REQUESTS FOR LEVITTOWN CONTINENTAL AND FAIRLESS HILLS ATHLETIC ASSOCIATION ITEM #25:"
+- Falls Township Board of Supervisors (Bucks County), 2025-03-13, minutes: falls-eac-minutes-mar-13-2025-approved.pdf, https://www.fallstwp.com/media/4619/falls-eac-minutes-mar-13-2025-approved.pdf
+  - "Sill Corner -- 1030-1056 Trenton Rd, Fairless Hills."
+  - "EARTH DAY 2025 • Core Creek Park - April 26, 2025, 11 AM - 2 PM 260 Tollgate Rd, East of Route 413 on Tollgate Rd, Langhorne, PA 19047 o We will have a table and will give away plants, Recycled paper pencils and bee mini erasers o Sherwood Seeds will donate plants for giveaway (confirmed by Jeannine"
+  - "Can it be removed and the possible turned into a meadow? • Rachael will represent the EAC at the GRAND OPENING of the WM Fairless Renewable Natural Gas (RNG) Facility Next meeting:"
+- Falls Township Board of Supervisors (Bucks County), 2025-03-11, agenda: 3-11-25-agenda.pdf, https://www.fallstwp.com/media/4576/3-11-25-agenda.pdf
+  - "Waste Gas Fabricating Co., Inc., 450 Newbold Road, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-03-11, minutes: 3-11-25-zhb-minutes.pdf, https://www.fallstwp.com/media/4602/3-11-25-zhb-minutes.pdf
+  - "Waste Gas Fabricating Co., Inc., 450 Newbold Road, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-02-25, agenda: pc-agenda-revised-2-25-25.pdf, https://www.fallstwp.com/media/4553/pc-agenda-revised-2-25-25.pdf
+  - "Starr Tours, 394 Lincoln Highway, Fairless Hills, PA 19030 TMP #13-008-051, #13-008-051-00A;"
+  - "Keystone Trade Center, 600 Ben Fairless Drive, Fairless Hills, PA TMP #13-051-001-034;"
+  - "Port Rd), Fairless Drive, PA TMP #13-051-001;"
+- Falls Township Board of Supervisors (Bucks County), 2025-02-25, minutes: 2-25-25-pc-minutes.pdf, https://www.fallstwp.com/media/4609/2-25-25-pc-minutes.pdf
+  - Also mentions: conditional use
+  - "Starr Tours, 394 Lincoln Highway, Fairless Hills, PA 19030, TMP #13-008-051, #13-008-051-00A;"
+  - "Member Henderson makes a motion to recommend approval of the Conditional Use for Starr Tours, 394 Lincoln Highway, Fairless Hills, TMP #13-008-051, #13-008-051-00A, based on Jones Engineering Associates’ review letter of February 19, 2025."
+  - "Keystone Trade Center, 600 Ben Fairless Drive, Fairless Hills, PA;"
+  - "These changes are necessary because of the projected end user for the building to facilitate a data center use."
+  - "The changes were necessitated by the end user (not a warehouse use, but a data center)."
+- Falls Township Board of Supervisors (Bucks County), 2025-01-28, minutes: 1-28-25-pc-minutes.pdf, https://www.fallstwp.com/media/4573/1-28-25-pc-minutes.pdf
+  - "We will comply with all the requirements for planting trees both around and on the site. 2 PC 1/28/25 Chairman Haney asks if the sidewalks are going to be replaced in Fairless Hills, Vermillion Hills and the boulevards?"
+- Falls Township Board of Supervisors (Bucks County), 2025-01-14, agenda: 1-14-25-agenda.pdf, https://www.fallstwp.com/media/4512/1-14-25-agenda.pdf
+  - Also mentions: zoning
+  - "Falls Township Zoning Hearing Board, 654 Lincoln Highway, Fairless Hills, PA 19030, TMP #13-017-231, Docket 2024-02549 (proposed plans available at the Township offices for review) Petition #1:"
+  - "Gina Fuscellaro, 201 Chelsea Road, Fairless Hills, PA 19030;"
+  - "Forman Sign Company, 543 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-01-14, minutes: 1-14-25-zhb-minutes.pdf, https://www.fallstwp.com/media/4530/1-14-25-zhb-minutes.pdf
+  - Also mentions: variance, zoning
+  - "Falls Township Zoning Hearing Board, 654 Lincoln Highway, Fairless Hills, PA 19030, TMP #13-017-231, Docket 2024-02549 (proposed plans available at the Township offices for review) Atty."
+  - "Falls Township Zoning Hearing Board, 654 Lincoln Highway, Fairless Hills, PA 19030, Docket No. 2024-02549."
+  - "Gina Fuscellaro, 201 Chelsea Road, Fairless Hills, PA 19030;"
+  - "Member Mackey makes a motion the application of Gina Fuscellaro requesting a dimensional variance from Section 209- 20.F and Table 1 of the Falls Township Zoning Ordinances be GRANTED to permit a second story addition which has a front yard setback of 18 ft. 6 inches which is less than the required "
+  - "Forman Sign Company, 543 Lincoln Highway, Fairless Hills, PA 19030;"
+- Falls Township Board of Supervisors (Bucks County), 2025-01-06, agenda: bos-agenda-january-6-2025-revised-2.pdf, https://www.fallstwp.com/media/4507/bos-agenda-january-6-2025-revised-2.pdf
+  - "Township of Falls The meeting will be held at Falls Township Municipal Building, 450 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED AGENDA – JANUARY 6, 2025 TIME: 5:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: bos-agenda-august-212c-2018.pdf, https://www.fallstwp.com/media/2273/bos-agenda-august-212c-2018.pdf
+  - "Falls Township 188 Lincoln Highway, Suite 100, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED AGENDA – AUGUST 21, 2018 TIME: 7:00 PM E.D.T."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: bos-agenda-november-202c-2018.pdf, https://www.fallstwp.com/media/2280/bos-agenda-november-202c-2018.pdf
+  - "Falls Township 188 Lincoln Highway, Suite 100, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED AGENDA – NOVEMBER 20, 2018 TIME: 7:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: bos-agenda-december-42c-2018.pdf, https://www.fallstwp.com/media/2275/bos-agenda-december-42c-2018.pdf
+  - "Falls Township 188 Lincoln Highway, Suite 100, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED REVISED AGENDA – DECEMBER 4, 2018 TIME: 7:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: agenda-and-bill-list.pdf, https://www.fallstwp.com/media/5262/agenda-and-bill-list.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Agenda The meeting will be held at Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED FEBRUARY 23, 2026 TIME: 6:00 PM E.S.T."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: agenda-with-bill-listr.pdf, https://www.fallstwp.com/media/5564/agenda-with-bill-listr.pdf
+  - "Township of Falls BUCKS COUNTY, PA Board of Supervisors Amended Agenda The meeting will be held at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 REGULARLY SCHEDULED MEETINGS OF THE BOARD OF SUPERVISORS ARE AUDIO AND VIDEO RECORDED OCTOBER 26, 2026 TIME: 6:00 PM"
+  - "MCGILL FAIRLESS HILLS COMPOSTING FACILITY – AMENDED FINAL LAND DEVELOPMENT – 1000 TYBURN ROAD – TMP# 13-047-062 ITEM #8:"
+- Falls Township Board of Supervisors (Bucks County), date not shown, minutes: pc-minutes-4-27.pdf, https://www.fallstwp.com/media/3249/pc-minutes-4-27.pdf
+  - "KA at Fairless Hills, 500 Lincoln Highway, Fairless Hills – POSTPONED __________________________________________________________________________________________ Item #1:"
+  - "Keystone Trade Center Bldg 1 (NorthPoint), River Road, Fairless Hills;"
+  - "Jones concurs. 1 PC 4/27/21 Member Crohe makes a motion to recommend approval of the Minor Subdivision application of Keystone Trade Center (NorthPoint), River Road, Fairless Hill, PA 19030, TMP #13-050-001, with two partial waivers of Section 191.52.1(C)(2) and 191.79(C)(3."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: 6-13-eac-agenda.pdf, https://www.fallstwp.com/media/4259/6-13-eac-agenda.pdf
+  - "Falls Township 450 Lincoln Highway, Fairless Hills, PA 19030 BUCKS COUNTY, PENNSYLVANIA ENVIRONMENTAL ADVISORY COUNCIL AGENDA June 13, 2024 Time: 6:30 pm ITEM #1:"
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: 7-11-eac-agenda.pdf, https://www.fallstwp.com/media/4293/7-11-eac-agenda.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: 8-8-eac-agenda.pdf, https://www.fallstwp.com/media/4318/8-8-eac-agenda.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: falls-township-agenda-3132025.pdf, https://www.fallstwp.com/media/4575/falls-township-agenda-3132025.pdf
+  - "Gs TOW) > RON 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey cg BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: falls-township-agenda-4102025.pdf, https://www.fallstwp.com/media/4611/falls-township-agenda-4102025.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: falls-township-agenda-582025.pdf, https://www.fallstwp.com/media/4662/falls-township-agenda-582025.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: falls-township-agenda-8142025.pdf, https://www.fallstwp.com/media/4756/falls-township-agenda-8142025.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: falls-township-agenda-9112025.pdf, https://www.fallstwp.com/media/4856/falls-township-agenda-9112025.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: falls-township-agenda-1092025.pdf, https://www.fallstwp.com/media/4881/falls-township-agenda-1092025.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY."
+- Falls Township Board of Supervisors (Bucks County), date not shown, agenda: falls-township-agenda-1092025.pdf, https://www.fallstwp.com/media/4960/falls-township-agenda-1092025.pdf
+  - "Gs TOW) > 了 = (1692) > 의 & Falls Township ENED 450 Lincoln Highway, Fairless Hills, PA 19030 ey x BUCKS, BUCKS COUNTY, PENNSYLVANIA Environmental Advisory Council Agenda November 13, 2025 Time: 7:00 pm ITEM #1:"
+- Falls Township Board of Supervisors (Bucks County), date not shown, minutes: falls-eac-minutes-aug-13-approved.pdf, https://www.fallstwp.com/media/5560/falls-eac-minutes-aug-13-approved.pdf
+  - Also mentions: variance
+  - "PLAN REVIEWS • Morrisville Municipal Authority Wastewater Treatment Plant preliminary / final land development submission for the construction of a wastewater treatment plant and sanitary sewer forcemain, along with parking, utilities and related site improvements at 1 Sessa Circle, Fairless Hills, "
+  - "The council has no concerns at this time • McGill Fairless Hills Composting Facility amended final plan for the construction of Biofilter 3, installation of an acid scrubber system and construction of biofilter enclosures with an exhaust stack at 1000 Tyburn Rd, Morrisville, PA 19067 o No additional"
+  - "Thursday, September 10, 7 pm at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 ADJOURNMENT: 8:05 pm (motion:"
+- Falls Township Board of Supervisors (Bucks County), date not shown, minutes: falls-eac-minutes-oct-8-approved.pdf, https://www.fallstwp.com/media/5612/falls-eac-minutes-oct-8-approved.pdf
+  - "Thursday, November 12, 7 pm at the Falls Township Municipal Building, 188 Lincoln Highway, Fairless Hills, PA 19030 ADJOURNMENT: 7:55pm (Motioned:"
+
+### Homer City Generating Station (L100000104145), indiana County
+
+- Indiana County Commissioners, 2026-10-14, minutes: October-14-2026-Minutes.pdf, https://www.indianacountypa.gov/wp-content/uploads/October-14-2026-Minutes.pdf
+  - Leads named: Homer City, Susquehanna and Amazon
+  - "All made comments regarding the proposed Data Centers."
+  - "AGREEMENT- GIBSON-THOMAS ENGINEERING – PRELIMINARY LAND DEVELOPMENT PLAN REVIEW FOR AWS AT HOMER CITY ENERGY CAMPUS / PLANNING At the request of Josh Krug, Office of Planning & Development, a motion was made by Commissioner Dunlap, seconded by Commissioner Hess and carried unanimously to authorize e"
+  - "The Indiana County Planning Commission has received a Preliminary Land Development Plan (PLDP) application from Amazon Data Services, Inc. with a Project Name of "PIT100 Masterplan" located at the Homer City Energy Campus in both Center Township and Black Lick Township."
+  - "The anticipated end-user is Amazon Web Services (AWS)."
+
+## Records that name a lead
+
+- Beaver County Commissioners, 2026-10-08, minutes: 100826-MINUTES.pdf, https://www.beavercountypa.gov/getmedia/140ad257-28a0-4eda-b35a-6f8bb79e8ba5/100826-MINUTES.pdf
+  - Leads named: Shippingport
+  - "RESOLUTION NO. 100826-10 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH BEAVER COUNTY BEHAVIORAL HEALTH, AND DRUG & ALCOHOL SERVICES OF BEAVER VALLEY, PROVIDING INDIVIDUAL AND GROUP"
+- Beaver County Commissioners, 2026-10-06, agenda: PUBLIC MEETING AGENDA - 10/06/2026, https://www.beavercountypa.gov/getmedia/c90a6026-5031-45bd-9d36-0617a78a8388/100826-AGENDA.pdf
+  - Leads named: Shippingport
+  - "RESOLUTION NO. 100826-10 A RESOLUTION OF THE BOARD OF COMMISSIONERS OF THE COUNTY OF BEAVER IN THE COMMONWEALTH OF PENNSYLVANIA, APPROVING THE AGREEMENT BETWEEN THE COUNTY OF BEAVER, THROUGH BEAVER COUNTY BEHAVIORAL HEALTH, AND DRUG & ALCOHOL SERVICES OF BEAVER VALLEY, PROVIDING INDIVIDUAL AND GROUP"
+- Beaver County Commissioners, 2026-08-05, minutes: WORK SESSION MINUTES - 08/05/2026, https://www.beavercountypa.gov/getmedia/1e490efc-87a7-44e9-940e-272257cbe26c/080526-MINUTES.pdf
+  - Leads named: Shippingport
+  - "Commissioner Manning announced CYS is having a “School is Cool” event tomorrow at the Beaver Valley mall from 11am-2pm."
+- Beaver County Commissioners, 2025-03-05, minutes: WORK SESSION MINUTES - 03/05/2025, https://www.beavercountypa.gov/getmedia/304239ce-bc54-4d2c-9edd-b59d992a2273/030525-MINUTES.pdf
+  - Leads named: Shippingport
+  - "Wolfe asked the Commissioners if they have heard anything about putting in a solar farm in Shippingport."
+- Allegheny County Council and committees (Legistar), 2026-02-10, agenda: County Council agenda 2026-02-10, https://alleghenycounty.legistar.com/View.ashx?M=A&ID=1387164&GUID=B9B3A8CA-EE55-4516-BAD2-98464EB304B4
+  - Leads named: Susquehanna and Amazon
+  - "Legislative History 1/27/26 County Council Held 13798-26 A proclamation recognizing AmazonPIT5 for outstanding commitment to domestic violence awareness and community support."
+- Allegheny County Council and committees (Legistar), 2026-02-10, minutes: County Council minutes 2026-02-10, https://alleghenycounty.legistar.com/View.ashx?M=M&ID=1387164&GUID=B9B3A8CA-EE55-4516-BAD2-98464EB304B4
+  - Leads named: Susquehanna and Amazon
+  - "Council Member Palmiere This proclamation was presented. 13798-26 A proclamation recognizing AmazonPIT5 for outstanding commitment to domestic violence awareness and community support."
+- Allegheny County Council and committees (Legistar), 2026-01-27, agenda: County Council agenda 2026-01-27, https://alleghenycounty.legistar.com/View.ashx?M=A&ID=1382277&GUID=491BB12A-2346-4EAE-8176-73705B134E98
+  - Leads named: Susquehanna and Amazon
+  - "Council Member Palmiere To be presented. 13798-26 A proclamation recognizing AmazonPIT5 for outstanding commitment to domestic violence awareness and community support."
+- Allegheny County Council and committees (Legistar), 2026-01-27, minutes: County Council minutes 2026-01-27, https://alleghenycounty.legistar.com/View.ashx?M=M&ID=1382277&GUID=491BB12A-2346-4EAE-8176-73705B134E98
+  - Leads named: Susquehanna and Amazon
+  - "Council Member Palmiere This proclamation was held for presentation at the next regular meeting of Council. 13798-26 A proclamation recognizing AmazonPIT5 for outstanding commitment to domestic violence awareness and community support."
+
+## Other power or data center mentions (check whether they are a new project)
+
+- Indiana County Commissioners, 2026-10-28, minutes: October-28-2026-Minutes.pdf, https://www.indianacountypa.gov/wp-content/uploads/October-28-2026-Minutes.pdf
+  - "Lee Schweitzer, Jessica Jopp and Kegan Kneckt who all made comments regarding the proposed Data Centers."
+  - GEM plants in the same county: Homer City Generating Station
+- Indiana County Commissioners, 2026-09-23, minutes: September-23-2026-Minutes-1.pdf, https://www.indianacountypa.gov/wp-content/uploads/September-23-2026-Minutes-1.pdf
+  - "All made comments regarding the proposed Data Centers."
+  - GEM plants in the same county: Homer City Generating Station
+- Indiana County Commissioners, 2026-09-09, minutes: September-9-2026-Minutes.pdf, https://www.indianacountypa.gov/wp-content/uploads/September-9-2026-Minutes.pdf
+  - "All made comments regarding the proposed Data Centers."
+  - GEM plants in the same county: Homer City Generating Station
+- Beaver County Commissioners, 2026-09-30, minutes: WORK SESSION MINUTES - 09/30/2026, https://www.beavercountypa.gov/getmedia/06928a96-46d7-460d-b7bd-f937cb796724/093026-MINUTES.pdf
+  - "Director Colville gave an update on the emergency backup generator project."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-08-19, minutes: WORK SESSION MINUTES - 08/19/2026, https://www.beavercountypa.gov/getmedia/323eadd2-19d4-4ee6-a957-b2c7eef10461/081926-MINUTES.pdf
+  - "Solicitor Fedeles announced that Big Beaver submitted an application for a data center to our Planning Commission for review."
+  - "She also had questions in regard to the data centers."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-08-12, minutes: WORK SESSION MINUTES - 08/12/2026, https://www.beavercountypa.gov/getmedia/70768143-f3d9-4107-9a8e-8fa61a0407cc/081226-MINUTES.pdf
+  - "Dengel expressed concerns with the Planning Commission’s solicitor, as well as data centers."
+  - "Groscost also expressed her concerns with data centers."
+  - "The minor spoke and expressed concerns regarding health and safety concerns of data centers."
+  - "Gergerich made comments on both the Planning Commission’s solicitor and data centers."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-08-05, agenda: WORK SESSION AGENDA - 08/05/2026, https://www.beavercountypa.gov/getmedia/fb5c9c35-59c5-45d7-9b6b-d8202882816d/080526-AGENDA.pdf
+  - "OTHER BUSINESS • Vistra– presenting a plan regarding the sirens currently used by the power plant 7."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-07-08, minutes: WORK SESSION MINUTES - 07/08/2026, https://www.beavercountypa.gov/getmedia/d9595e53-27a0-4577-9328-2b6e070a51f2/070826-MINUTES.pdf
+  - "He also announced that the bids for the emergency backup generator are due next week."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-06-10, minutes: WORK SESSION MINUTES - 06/10/2026, https://www.beavercountypa.gov/getmedia/6b1d6571-9075-4f8d-bb7f-59f3a9e92ee1/061026-MINUTES.pdf
+  - "Commissioner Amadio spoke about the Nuclear Power Plant exercise he attended and recognized Director Brewer."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-05-20, minutes: WORK SESSION MINUTES - 05/20/2026, https://www.beavercountypa.gov/getmedia/e73c2f31-243d-4268-af8a-b8625cc50de2/052026-MINUTES.pdf
+  - "All asked questions about data centers coming into Beaver County and expressed their concerns."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-05-18, minutes: RETIREMENT BOARD MINUTES - 5/18/2026, https://www.beavercountypa.gov/getmedia/d7ce8e30-8272-4aaa-9de4-8cb3f03b485b/05-18-2026-RETIREMENT-BOARD-MINUTES.pdf
+  - "Retail has stabilized, data centers are emerging as a major demand driver, and capitalization rates continue to drift higher, leading to a decrease in appraised values."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-04-15, minutes: WORK SESSION MINUTES - 04/15/2026, https://www.beavercountypa.gov/getmedia/69d63e48-822a-4257-ae8d-4262e6265116/041526-MINUTES.pdf
+  - "Gergerich asked for an update on AI data centers."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2026-03-11, minutes: WORK SESSION MINUTES - 03/11/2026, https://www.beavercountypa.gov/getmedia/68a30a4b-2e5e-4d6d-af5b-38fd73acd549/031126-MINUTES.pdf
+  - "She also made comments about AI data centers."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2025-05-27, minutes: RETIREMENT BOARD MINUTES - 5/27/2025, https://www.beavercountypa.gov/getmedia/8e8f8c63-aecc-4db5-bdcb-9721e83c60af/05-27-2025-RETIREMENT-BOARD-MINUTES.pdf
+  - "Diversification of assets remains a focus for the ERECT Funds with deals currently in the pipeline including multifamily, industrial, retail, and data center projects. 22 2 2 fe ae 2 2 2 2 2 2 2 ee 2 2 2 2 2 2 2 i 2 2 2 2g 2 fe 2 2 2 2 2 2g eee 2 2 2 2 fe eg 2g 2 2 2 2 eg 2 2 2 2 2 ge 2s 2 2 2 2 2 2"
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Beaver County Commissioners, 2025-03-24, minutes: RETIREMENT BOARD MINUTES - 3/24/2025, https://www.beavercountypa.gov/getmedia/f899e7aa-30eb-4b25-bece-97f79876f413/03-24-2025-RETIREMENT-BOARD-MINUTES.pdf
+  - "Dara Friedman gave an overview of the Fremont Data Center as an example of one of the real estate equities. [수수 2 2 9 Ra oR a oR aR CR RR A A fe oR 2 2 ae 2 2 a oa oe oe 2 2 ae 2 ke 6 2 ee eo oR ok 2K 2 OK Scott Dooley from Columbus Macro gave an overview on fixed income."
+  - GEM plants in the same county: Bruce Mansfield power station, Shell Chemical Appalachia power station, Aliquippa Data Center Campus power station, Midland Data Center power station
+- Lackawanna County Commissioners and boards (Legistar), 2026-12-02, agenda: Pension Board agenda 2026-12-02, https://lackawanna.legistar.com/View.ashx?M=A&ID=1467906&GUID=C38160F4-AAC3-486D-8530-4E729BF0304F
+  - "Lackawanna County County of Lackawanna Government Center 123 Wyoming Ave Scranton, Pennsylvania 18503 Meeting Agenda Pension Board Wednesday, December 2, 2026 12:30 PM Commissioners Conference Room Call To Order Reading and Approval of Minutes Opportunity for the Public to Address the Board on Agend"
+  - GEM plants in the same county: Lackawanna energy center, Archbald power station, Gouldsboro Data Center power station, Project Boson Power Station, Dickson City Power Plant
+- Lackawanna County Commissioners and boards (Legistar), 2026-12-02, agenda: Board of Commissioners agenda 2026-12-02, https://lackawanna.legistar.com/View.ashx?M=A&ID=1467798&GUID=9C30CD8F-B47A-496E-A9B1-3CC3BA3511C9
+  - "Ordinance 303 Speaker:"
+  - "Res 26=0305 3H50OJMU 3H50OJMT 26-0301 Authorizing a Reimbursement Resolution Attachments: 26-0301 Speaker:"
+  - "CRP_for_Work_Session_Commissioners'_Meeting 26-0302 Speaker:"
+  - GEM plants in the same county: Lackawanna energy center, Archbald power station, Gouldsboro Data Center power station, Project Boson Power Station, Dickson City Power Plant
+- Allegheny County Council and committees (Legistar), 2026-09-22, minutes: County Council minutes 2026-09-22, https://alleghenycounty.legistar.com/View.ashx?M=M&ID=1445138&GUID=BFFC635A-0BB2-478A-B64F-52EE12BF22F2
+  - "Committee on Sustainability & Green Initiatives - Second Reading 14044-26 An Ordinance of the County of Allegheny, Commonwealth of Pennsylvania, amending and supplementing Part 7 of the Administrative Code of Allegheny County, entitled “Properties,” through the creation of a new Article 707, entitle"
+  - GEM plants in the same county: Brunot Island power station, Allegheny Energy power station
+- Allegheny County Council and committees (Legistar), 2026-09-15, agenda: Committee on Sustainability and Green Initiatives agenda 2026-09-15, https://alleghenycounty.legistar.com/View.ashx?M=A&ID=1440899&GUID=7FA36966-D974-4BB8-81C6-33B8B3842C08
+  - "Agenda Items Ordinances 14044-26 An Ordinance of the County of Allegheny, Commonwealth of Pennsylvania, amending and supplementing Part 7 of the Administrative Code of Allegheny County, entitled “Properties,” through the creation of a new Article 707, entitled “County-Owned Property Usage,” in order"
+  - GEM plants in the same county: Brunot Island power station, Allegheny Energy power station
+- Allegheny County Council and committees (Legistar), 2026-09-15, minutes: Committee on Sustainability and Green Initiatives minutes 2026-09-15, https://alleghenycounty.legistar.com/View.ashx?M=M&ID=1440899&GUID=7FA36966-D974-4BB8-81C6-33B8B3842C08
+  - "Agenda Items Ordinances 14044-26 An Ordinance of the County of Allegheny, Commonwealth of Pennsylvania, amending and supplementing Part 7 of the Administrative Code of Allegheny County, entitled “Properties,” through the creation of a new Article 707, entitled “County-Owned Property Usage,” in order"
+  - GEM plants in the same county: Brunot Island power station, Allegheny Energy power station
+- Allegheny County Council and committees (Legistar), 2026-08-25, agenda: County Council agenda 2026-08-25, https://alleghenycounty.legistar.com/View.ashx?M=A&ID=1438856&GUID=6BD8DF02-2C93-4B6D-A002-8351D6B54EE3
+  - "New Business - Ordinances & Resolutions 14044-26 An Ordinance of the County of Allegheny, Commonwealth of Pennsylvania, amending and supplementing Part 7 of the Administrative Code of Allegheny County, entitled “Properties,” through the creation of a new Article 707, entitled “County-Owned Property "
+  - GEM plants in the same county: Brunot Island power station, Allegheny Energy power station
+- Allegheny County Council and committees (Legistar), 2026-08-25, minutes: County Council minutes 2026-08-25, https://alleghenycounty.legistar.com/View.ashx?M=M&ID=1438856&GUID=6BD8DF02-2C93-4B6D-A002-8351D6B54EE3
+  - "New Business - Ordinances & Resolutions Allegheny County Council Page 2 Printed on 8/26/2026 County Council Agenda Synopsis August 25, 2026 14044-26 An Ordinance of the County of Allegheny, Commonwealth of Pennsylvania, amending and supplementing Part 7 of the Administrative Code of Allegheny County"
+  - GEM plants in the same county: Brunot Island power station, Allegheny Energy power station
+- Allegheny County Council and committees (Legistar), 2026-03-10, minutes: County Council minutes 2026-03-10, https://alleghenycounty.legistar.com/View.ashx?M=M&ID=1400091&GUID=6C7B3B28-B90D-4FB2-94E2-284F8BED9D7F
+  - "Walton moved to limit comment to one minute per speaker, Mr."
+  - GEM plants in the same county: Brunot Island power station, Allegheny Energy power station
+- Falls Township Board of Supervisors (Bucks County), 2025-11-13, minutes: falls-eac-minutes-nov-13-2025-approved.pdf, https://www.fallstwp.com/media/5112/falls-eac-minutes-nov-13-2025-approved.pdf
+  - "FALLS TOWNSHIP RESIDENT CONCERNS • Sarah Kirk and Amy Fox expressed concerns around the current and future data centers in Falls Township ITEM #3:"
+  - "Oct 25, Nov 8, Nov 22 • The EAC t-shirts were distributed to the council members o 1 XL (for Erik) was missing – Jeannine will investigate New Business • Motion passed to reach out to the Supervisors and check in on idea to draft an ordinance for data centers and to suggest holding a community infor"
+  - GEM plants in the same county: Fairless energy center, Croydon CT Generating Station
+- Falls Township Board of Supervisors (Bucks County), 2025-08-14, minutes: falls-eac-minutes-aug-14-2025-approved.pdf, https://www.fallstwp.com/media/4863/falls-eac-minutes-aug-14-2025-approved.pdf
+  - Also mentions: zoning
+  - "Jeannine will finalize with Rose.  Data Center ordinance o Penn Future has distributed a model ordinance for data centers, available at the following link: https://www.pennfuture.org/Files/Admin/Model-Data-Center- Ordinance%281%29.pdf  After much discussion, the Council voted to send the model ord"
+  - GEM plants in the same county: Fairless energy center, Croydon CT Generating Station
+
+## Bodies a script did not read (a person opens them)
+
+- Washington County Commissioners and Planning Commission (Washington): minutes and agendas sit in a Laserfiche WebLink repository (meetings.washingtoncopa.gov/WebLink) whose folders load by script; the county's own AgendaCenter address answers 500 (checked 2026-12-10); Zediker Station Data Center and the Robinson Township Fort Cherry site are in Washington County. Who to ask: Washington County Commissioners' clerk, Washington, Pennsylvania. GEM plants in the county: Robinson Power Company station, Zediker Station Data Center power station.
+- Greene County Commissioners and Planning Commission (Greene): co.greene.pa.us lists the boards but posts no agenda or minutes files a script found (checked 2026-12-10); Project Hummingbird and the Hill Top plant are in Greene County. Who to ask: Greene County Commissioners' chief clerk, Waynesburg, Pennsylvania. GEM plants in the county: Hill Top energy center, Project Hummingbird power station.
+- Bradford County Commissioners (Bradford): bradfordcountypa.org links an Agenda Center but the address answers 404 for a script (checked 2026-12-10); Wyalusing Energy Center and the Panda Liberty plant are in Bradford County. Who to ask: Bradford County Commissioners' office, Towanda, Pennsylvania. GEM plants in the county: Panda Liberty Generation Plant, Wyalusing Energy Center.
+- York County Commissioners and the Brunner Island area townships (York): the county Agenda Center answers but lists no files for a script (checked 2026-12-10); Brunner Island and the York plants are in York County. Who to ask: York County Commissioners' clerk, York, Pennsylvania. GEM plants in the county: Brunner Island power station, York Generation Company power station, York I Energy Center, York II Energy Center.
+- Township supervisors, planning commissions and zoning hearing boards (Salem, Upper Burrell, Archbald, Dickson City, Gouldsboro, Midland, Aliquippa, Shippingport and others) (Various): each township and borough runs its own small site or none; several did not connect (Upper Burrell, Shippingport, Archbald, Wyalusing townships on 2026-12-10). The county bodies above are read, and the township agendas that name a lead are found through the county packets, news and the DEP notices. Who to ask: the township or borough secretary named in the Pennsylvania Bulletin notice or in the county planning commission referral for the site.

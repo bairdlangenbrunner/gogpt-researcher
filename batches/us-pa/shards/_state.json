@@ -1,0 +1,3371 @@
+{
+ "meta": {
+  "task": "Pennsylvania statewide merge of the scope-wide parts",
+  "state": "Pennsylvania",
+  "kind": "statewide",
+  "generated": "2026-12-10T19:30:00-05:00",
+  "done": true,
+  "model": "opus",
+  "searched": [
+   "Read the PJM 2026 load forecast report for named generation; none named.",
+   "Read the PJM 2025 Regional Transmission Expansion Plan and Pennsylvania state report; fuel totals only, no named Pennsylvania gas project.",
+   "Read the Pennsylvania Public Utility Commission Electric Power Outlook 2023-2028 and found and read the 2025-2030 edition of August 2026.",
+   "Read the large load model tariff orders, letters and generator comments in docket M-2025-3054271 for named generation.",
+   "Searched for resource plans from Allegheny Electric Cooperative and municipal systems; none found.",
+   "Read the data center brief and the permit harvest for all 16 sites and answered each one in coverage under data_centers.",
+   "Searched eFACTS by facility name and by client name for every site, and read the single authorization pages for the Amazon, Greenfield Road, Aligned and Invitium applications.",
+   "Read the issued plan approval documents 40-00158B, 09-0261, 09-0261A, 08-00060A, 65-01147 and 32-00457A end to end where the equipment table sits.",
+   "Downloaded every Pennsylvania Bulletin issue PDF from January 2024 to November 28, 2026 and searched for engine and turbine fleets, data centers and each lead name.",
+   "Checked the harvest's unmatched power-like facilities against the EIA generator file of October 2026 and found twelve plants of 50 MW or more that GEM lacks, raised as one question.",
+   "Tested the unmatched Bulletin facilities: Oxbow Creek (five Jenbacher J624 engines, about 22 MW per EIA, landfill style site, below 50 MW), Equitrans, Columbia Gas, Tennessee Gas, National Fuel and Eastern Gas compressor stations (mechanical drive, not power plants), Inter Power Ahlcon Colver (already in GEM), Darling Ingredients and Sealed Air (boilers, not generators).",
+   "Found a new proposed gas plant, Shermans Dale Energy Center by Invitium Energy in Perry County (nominal 1,500 MW combined cycle) and staged it as an add.",
+   "Homer City Generation: plan approval 32-00457A matches GEM, the emergency generators total 27 MW; no extra unit.",
+   "Philadelphia University of Pennsylvania Title V renewal lists 29 + 36 diesel and 14 gas emergency generators at a university; no electrical ratings are given and it is not a data center, so it is not counted.",
+   "Ardent Data Center (Allegheny County, permit 0819-OP26) notice 273 could not be opened (404, no Wayback copy); sizes unknown, likely small.",
+   "Valley Forge Digital Utility Facility is TierPoint Pennsylvania Two, permit 46-00278, one emergency generator; TierPoint Bethlehem 2, 365 Data Centers and Xerox Pittsburgh have minor operating permits only; none reaches 50 MW.",
+   "Read the Beaver, Indiana, Falls Township and Allegheny harvest copies in full by keyword.",
+   "Downloaded and read the Luzerne (591), Westmoreland (214) and Lancaster County agenda center files and 62 Washington County commissioner agendas.",
+   "Opened the Amazon PIT100 land development application for Homer City, including the plan set.",
+   "Read the Pennsylvania PUC large load dockets and the en banc comments.",
+   "Read the 33 PJM requests needing an answer in the Pennsylvania queue harvest and matched each to the GEM export.",
+   "Read the October 2026 EIA 860M Operating, Planned and Retired sheets for the 13 EIA plants GEM lacks.",
+   "Opened the interconnection.fyi page for each staged or cited PJM request.",
+   "Searched the news for Pennsylvania gas plants announced since 2024: Hunterstown expansion, East Riverside, Dunbar, Starpointe, Elizabeth Township, Misty Hollow, Invitium and the FracTracker southwestern Pennsylvania list.",
+   "The merge read the EIA-860M file for October 2026 for every federal plant the parts raised and checked prime mover codes.",
+   "The merge opened the Amazon PIT100 project narrative of August 27, 2026 and searched for Center Township and Black Lick Township minutes.",
+   "The merge spot-checked the Lancaster County agenda files downloaded after the records part was written.",
+   "The merge reran irp_plans.py after listing the August 2026 Electric Power Outlook."
+  ],
+  "irp_summary": {
+   "PJM load forecast": "PJM's January 2026 load forecast names no power plants and no Pennsylvania gas projects.",
+   "PJM regional transmission plan": "PJM's 2025 transmission plan lists Pennsylvania gas requests only as a total of 328.6 MW in 2 projects with no names.",
+   "Pennsylvania Public Utility Commission": "The Commission's August 2026 Electric Power Outlook names no planned gas or oil plant and notes a federal hold on the Eddystone 3 and 4 retirement until August 22, 2026.",
+   "Pennsylvania utilities": "Pennsylvania utilities own no plants and file no resource plans."
+  }
+ },
+ "newplants": [
+  {
+   "plant_name": "Shermans Dale Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Perry",
+    "City": "Carroll Township",
+    "Other Name(s)": "SDEC",
+    "Latitude": "40.322",
+    "Longitude": "-77.168",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Invitium Energy LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+    ],
+    "Owners Data Source": [
+     "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+     "https://www.interconnection.fyi/project/pjm-c01-1197"
+    ],
+    "links": [
+     "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+     "https://www.interconnection.fyi/project/pjm-c01-1197"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP project page for the Shermans Dale Energy Center: 'a new nominal 1,500-megawatt (MW), combined-cycle power plant to be located in Carroll Township, Perry County', two power blocks each in a one-by-one configuration, Plan Approval applications 50-05005A (August 11, 2026), 50-05005B (August 4, 2026) and 50-05005C (October 26, 2026)."
+    },
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of August 15, 2026, entry 50-05005B: 'Invitium Energy LLC, Texas Eastern Road, Shermans Dale, PA 17090, to receive comments for the authorization to transfer and use NOx emission reduction credits (ERCs) for the proposed Shermans Dale Energy Center in Carroll Township, Perry County'. Application received August 4, 2026."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS facility page for INVITIUM ENERGY LLC/SHERMANS DALE ENERGY CTR, Carroll Township, Perry County, with plan approvals 50-05005A, B and C all pending."
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1197",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1197: Invitium Energy, LLC, Perry County, natural gas, 750 MW, connecting at Juniata - Bernheisel 500 kV, queued April 2026. The page header gives the fuel and the developer."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+      "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the Department of Environmental Protection project page, the Bulletin notice of August 15, 2026 and the eFACTS record; none gives a start year.",
+    "Equipment Manufacturer/Model": "Searched the project page and the Bulletin notice; neither names the turbine maker or model."
+   },
+   "researcher_notes": "A proposed combined cycle gas plant in Carroll Township, Perry County, near Shermans Dale. The Department of Environmental Protection project page says Invitium Energy, LLC proposes 'a new nominal 1,500-megawatt (MW), combined-cycle power plant', in two power blocks of one combustion turbine each, east of Windy Hill Road and west of Shermans Creek. The page lists plan approval applications 50-05005A (August 11, 2026), 50-05005B (August 4, 2026, for nitrogen oxide emission credits) and 50-05005C (October 26, 2026). Each block is set to 750 MW, half of the nominal 1,500 MW, because the page gives no figure for each block. This is the same project as PJM interconnection request C01-1197: same developer, same county, natural gas, 750 MW at the Juniata - Bernheisel 500 kilovolt line, which runs through Perry County. The merge kept one record. The fuel comes from the queue page, because the project page does not name it. The coordinates are a point inside Carroll Township at Shermans Dale, not the site. Entity lookup found no entity called Invitium Energy, so the owner is new. A news report calls Invitium a PPL and Blackstone joint venture, which no permit document says.",
+   "action": "Create the plant Shermans Dale Energy Center with units 1 and 2 as below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "750.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1197"
+      ],
+      "Status Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+       "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+       "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858"
+      ],
+      "Capacity Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEP project page for the Shermans Dale Energy Center: 'a new nominal 1,500-megawatt (MW), combined-cycle power plant to be located in Carroll Township, Perry County', two power blocks each in a one-by-one configuration, Plan Approval applications 50-05005A (August 11, 2026), 50-05005B (August 4, 2026) and 50-05005C (October 26, 2026)."
+      },
+      {
+       "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Pennsylvania Bulletin of August 15, 2026, entry 50-05005B: 'Invitium Energy LLC, Texas Eastern Road, Shermans Dale, PA 17090, to receive comments for the authorization to transfer and use NOx emission reduction credits (ERCs) for the proposed Shermans Dale Energy Center in Carroll Township, Perry County'. Application received August 4, 2026."
+      },
+      {
+       "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEP eFACTS facility page for INVITIUM ENERGY LLC/SHERMANS DALE ENERGY CTR, Carroll Township, Perry County, with plan approvals 50-05005A, B and C all pending."
+      },
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1197",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Third party interconnection list page for PJM request C01-1197, Perry County, owner Invitium Energy, fuel natural gas, point of interconnection Juniata - Bernheisel 500 kV. A lead site, so the fuel stays at medium confidence."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+        "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+       ]
+      }
+     ],
+     "researcher_notes": "Power block 1 of two. The project page describes two power blocks 'in a one-by-one configuration' with one combustion turbine each and a nominal 1,500 MW plant, so 750 MW each is an even split. Plan approval applications are pending, so the status is pre-construction. Fuel is natural gas on the strength of the interconnection list page only."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "750.0"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1197"
+      ],
+      "Status Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+       "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+       "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858"
+      ],
+      "Capacity Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEP project page for the Shermans Dale Energy Center: 'a new nominal 1,500-megawatt (MW), combined-cycle power plant to be located in Carroll Township, Perry County', two power blocks each in a one-by-one configuration, Plan Approval applications 50-05005A (August 11, 2026), 50-05005B (August 4, 2026) and 50-05005C (October 26, 2026)."
+      },
+      {
+       "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Pennsylvania Bulletin of August 15, 2026, entry 50-05005B: 'Invitium Energy LLC, Texas Eastern Road, Shermans Dale, PA 17090, to receive comments for the authorization to transfer and use NOx emission reduction credits (ERCs) for the proposed Shermans Dale Energy Center in Carroll Township, Perry County'. Application received August 4, 2026."
+      },
+      {
+       "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "DEP eFACTS facility page for INVITIUM ENERGY LLC/SHERMANS DALE ENERGY CTR, Carroll Township, Perry County, with plan approvals 50-05005A, B and C all pending."
+      },
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1197",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Third party interconnection list page for PJM request C01-1197, Perry County, owner Invitium Energy, fuel natural gas, point of interconnection Juniata - Bernheisel 500 kV. A lead site, so the fuel stays at medium confidence."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+        "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html"
+       ]
+      }
+     ],
+     "researcher_notes": "Power block 2 of two. The project page describes two power blocks 'in a one-by-one configuration' with one combustion turbine each and a nominal 1,500 MW plant, so 750 MW each is an even split. Plan approval applications are pending, so the status is pre-construction. Fuel is natural gas on the strength of the interconnection list page only."
+    }
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant is in Perry County. The nearest GEM Pennsylvania plants are Hunterstown in Adams County and Brunner Island in York County, both far from Carroll Township. No other add in the Pennsylvania batch is in Perry County."
+   },
+   "record_id": "us-pa:new:shermans-dale-energy-center"
+  },
+  {
+   "plant_name": "Invitium Jenkins-Palooka power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Luzerne",
+    "City": "",
+    "Latitude": "41.29",
+    "Longitude": "-75.84",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Invitium Energy LLC [100%]",
+    "Other Name(s)": "PJM C01-1192"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1192"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1192"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1192"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1192",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1192. Header gives developer Invitium Energy, LLC, gas, county Luzerne."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1192"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1192 from Invitium Energy, LLC, Luzerne County, connecting at Jenkins - Palooka 230 kV. Total listed 750 MW. The developer name is the only owner the queue gives. Invitium Energy is the PPL and Blackstone joint venture that plans gas plants for Pennsylvania data centers, per a Baxtel report of a 2 GW deal for the QTS Salem Township campus. The queue page does not link this request to that campus. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Invitium Jenkins-Palooka power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "750"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1192"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1192"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1192"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1192",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1192. The page header says gas project, 750 MW, developer Invitium Energy, LLC, active, in Luzerne County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1192"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2032-06-01 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1192. The page gives 750 MW as the energy size and 715 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2032-06-01."
+    }
+   ],
+   "record_id": "us-pa:new:invitium-jenkins-palooka-power-station"
+  },
+  {
+   "plant_name": "Invitium Lackawanna-Hopatcong power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Lackawanna",
+    "City": "",
+    "Latitude": "41.46",
+    "Longitude": "-75.57",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Invitium Energy LLC [100%]",
+    "Other Name(s)": "PJM C01-1193; PJM C01-1194"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1193"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1193"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1193",
+     "https://www.interconnection.fyi/project/pjm-c01-1194"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1193",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1193. Header gives developer Invitium Energy, LLC, gas, county Lackawanna."
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1194",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1194. Header gives developer Invitium Energy, LLC, gas, county Lackawanna."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1193"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Requests C01-1193 and C01-1194 from Invitium Energy, LLC, Lackawanna County, connecting at Lackawanna - Hopatcong 500 kV. Total listed 2250 MW. The developer name is the only owner the queue gives. Invitium Energy is the PPL and Blackstone joint venture that plans gas plants for Pennsylvania data centers, per a Baxtel report of a 2 GW deal for the QTS Salem Township campus. The queue page does not link this request to that campus. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Invitium Lackawanna-Hopatcong power station with the unit rows below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1500"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1193"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1193"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1193"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1193",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1193. The page header says gas project, 1500 MW, developer Invitium Energy, LLC, active, in Lackawanna County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1193"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2033-01-01 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1193. The page gives 1500 MW as the energy size and 1430 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2033-01-01."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "750"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1194"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1194"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1194"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1194",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1194. The page header says gas project, 750 MW, developer Invitium Energy, LLC, active, in Lackawanna County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1194"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2034-01-01 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 2 is PJM request C01-1194. The page gives 750 MW as the energy size and 715 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2034-01-01."
+    }
+   ],
+   "record_id": "us-pa:new:invitium-lackawanna-hopatcong-power-station"
+  },
+  {
+   "plant_name": "Invitium Susquehanna power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Luzerne",
+    "City": "Salem Township",
+    "Latitude": "41.1",
+    "Longitude": "-76.14",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Invitium Energy LLC [100%]",
+    "Other Name(s)": "PJM C01-1195"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1195"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1195"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1195"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1195",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1195. Header gives developer Invitium Energy, LLC, gas, county Luzerne."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1195"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1195 from Invitium Energy, LLC, Luzerne County, connecting at Susquehanna T10 - Susquehanna 230 kV. Total listed 1500 MW. The developer name is the only owner the queue gives. Invitium Energy is the PPL and Blackstone joint venture that plans gas plants for Pennsylvania data centers, per a Baxtel report of a 2 GW deal for the QTS Salem Township campus. The queue page does not link this request to that campus. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Invitium Susquehanna power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1500"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1195"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1195"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1195"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1195",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1195. The page header says gas project, 1500 MW, developer Invitium Energy, LLC, active, in Luzerne County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1195"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2033-01-01 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1195. The page gives 1500 MW as the energy size and 1430 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2033-01-01."
+    }
+   ],
+   "record_id": "us-pa:new:invitium-susquehanna-power-station"
+  },
+  {
+   "plant_name": "Invenergy Tomhicken power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Luzerne",
+    "City": "",
+    "Latitude": "40.97",
+    "Longitude": "-76.19",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Invenergy Clean Power Development LLC [100%]",
+    "Other Name(s)": "PJM C01-1590"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1590"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1590"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1590"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1590",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1590. Header gives developer Invenergy Clean Power Development LLC, gas, county Luzerne."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1590"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1590 from Invenergy Clean Power Development LLC, Luzerne County, connecting at Tomhicken 230 kV. Total listed 1486.13 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Invenergy Tomhicken power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1486.13"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1590"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1590"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1590"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1590",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1590. The page header says gas project, 1486.13 MW, developer Invenergy Clean Power Development LLC, active, in Luzerne County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1590"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2032-12-01 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1590. The page gives 1486.13 MW as the energy size and 1486.13 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2032-12-01."
+    }
+   ],
+   "record_id": "us-pa:new:invenergy-tomhicken-power-station"
+  },
+  {
+   "plant_name": "Newport Ridge Energy Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Luzerne",
+    "City": "Salem Township",
+    "Latitude": "41.1",
+    "Longitude": "-76.14",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Newport Ridge Energy Center LLC [100%]",
+    "Other Name(s)": "PJM C01-1592"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1592"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1592"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1592"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1592",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1592. Header gives developer Newport Ridge Energy Center LLC, gas, county Luzerne."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1592"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1592 from Newport Ridge Energy Center LLC, Luzerne County, connecting at Susquehanna - Mountain 230 kV and Susquehanna T10 - Mountain 230 kV. Total listed 1486.13 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Newport Ridge Energy Center power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1486.13"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1592"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1592"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1592"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1592",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1592. The page header says gas project, 1486.13 MW, developer Newport Ridge Energy Center LLC, active, in Luzerne County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1592"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2030-04-29 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1592. The page gives 1486.13 MW as the energy size and 1486.13 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2030-04-29."
+    }
+   ],
+   "record_id": "us-pa:new:newport-ridge-energy-center-power-station"
+  },
+  {
+   "plant_name": "Invenergy Shenango-McClelland power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Lawrence",
+    "City": "",
+    "Latitude": "40.99",
+    "Longitude": "-80.34",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Invenergy Clean Power Development LLC [100%]",
+    "Other Name(s)": "PJM C01-1594"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1594"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1594"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1594"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1594",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1594. Header gives developer Invenergy Clean Power Development LLC, gas, county Lawrence."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1594"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1594 from Invenergy Clean Power Development LLC, Lawrence County, connecting at Shenango - McClelland 345 kV. Total listed 1488.78 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Invenergy Shenango-McClelland power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1488.78"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1594"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1594"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1594"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1594",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1594. The page header says gas project, 1488.78 MW, developer Invenergy Clean Power Development LLC, active, in Lawrence County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1594"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2032-12-31 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1594. The page gives 1488.78 MW as the energy size and 1488.78 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2032-12-31."
+    }
+   ],
+   "record_id": "us-pa:new:invenergy-shenango-mcclelland-power-station"
+  },
+  {
+   "plant_name": "CPV Yukon-Southbend power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Indiana",
+    "City": "",
+    "Latitude": "40.62",
+    "Longitude": "-79.35",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CPV Power Holdings [100%]",
+    "Other Name(s)": "PJM C01-1396"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1396"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1396"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1396"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1396",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1396. Header gives developer CPV Power Holdings, LP, gas, county Indiana."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1396"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1396 from CPV Power Holdings, LP, Indiana County, connecting at Yukon - Southbend 500 kV. Total listed 1465 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant CPV Yukon-Southbend power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1465"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1396"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1396"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1396"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1396",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1396. The page header says gas project, 1465 MW, developer CPV Power Holdings, LP, active, in Indiana County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1396"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2031-06-01 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1396. The page gives 1465 MW as the energy size and 1425 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2031-06-01."
+    }
+   ],
+   "record_id": "us-pa:new:cpv-yukon-southbend-power-station"
+  },
+  {
+   "plant_name": "CPV Collier-Clinton power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Washington",
+    "City": "",
+    "Latitude": "40.36",
+    "Longitude": "-80.2",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CPV Power Holdings [100%]",
+    "Other Name(s)": "PJM C01-1440"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1440"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1440"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1440"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1440",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1440. Header gives developer CPV Power Holdings, LP, gas, county Washington."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1440"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1440 from CPV Power Holdings, LP, Washington County, connecting at Collier - Clinton 345 kV. Total listed 1465 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant CPV Collier-Clinton power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1465"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1440"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1440"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1440"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1440",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1440. The page header says gas project, 1465 MW, developer CPV Power Holdings, LP, active, in Washington County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1440"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2031-06-01 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1440. The page gives 1465 MW as the energy size and 1425 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2031-06-01."
+    }
+   ],
+   "record_id": "us-pa:new:cpv-collier-clinton-power-station"
+  },
+  {
+   "plant_name": "Seven Creek Energy power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Washington",
+    "City": "",
+    "Latitude": "40.19",
+    "Longitude": "-80.25",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Seven Creek Energy LLC [100%]",
+    "Other Name(s)": "PJM C01-1630"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1630"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1630"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1630"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1630",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1630. Header gives developer Seven Creek Energy, LLC, gas, county Washington."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1630"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1630 from Seven Creek Energy, LLC, Washington County, connecting at Wylie Ridge - Tidd 345 kV. Total listed 750 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Seven Creek Energy power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "750"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1630"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1630"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1630"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1630",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1630. The page header says gas project, 750 MW, developer Seven Creek Energy, LLC, active, in Washington County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1630"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2031-06-01 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1630. The page gives 750 MW as the energy size and 750 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2031-06-01."
+    }
+   ],
+   "record_id": "us-pa:new:seven-creek-energy-power-station"
+  },
+  {
+   "plant_name": "Verde Ridge Energy Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Greene",
+    "City": "",
+    "Latitude": "39.85",
+    "Longitude": "-79.92",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Verde Ridge Energy Center LLC [100%]",
+    "Other Name(s)": "PJM C01-1723"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1723"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1723"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1723"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1723",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1723. Header gives developer Verde Ridge Energy Center LLC, gas, county Greene."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1723"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1723 from Verde Ridge Energy Center LLC, Greene County, connecting at Hatfield 500 kV. Total listed 750 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Verde Ridge Energy Center power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "750"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1723"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1723"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1723"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1723",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1723. The page header says gas project, 750 MW, developer Verde Ridge Energy Center LLC, active, in Greene County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1723"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2032-05-31 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1723. The page gives 750 MW as the energy size and 700 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2032-05-31."
+    }
+   ],
+   "record_id": "us-pa:new:verde-ridge-energy-center-power-station"
+  },
+  {
+   "plant_name": "Cortex Sycamore Black Oak-Hatfield power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Fayette",
+    "City": "",
+    "Latitude": "39.85",
+    "Longitude": "-79.9",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Cortex Sycamore LLC [100%]",
+    "Other Name(s)": "PJM C01-1958"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1958"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1958"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1958"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1958",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1958. Header gives developer Cortex Sycamore, LLC, gas, county Fayette."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1958"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1958 from Cortex Sycamore, LLC, Fayette County, connecting at Black Oak - Hatfield 500 kV. Total listed 976.1 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Cortex Sycamore Black Oak-Hatfield power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "976.1"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1958"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1958"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1958"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1958",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1958. The page header says gas project, 976.1 MW, developer Cortex Sycamore, LLC, active, in Fayette County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1958"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2031-05-31 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1958. The page gives 976.1 MW as the energy size and 931.1 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2031-05-31."
+    }
+   ],
+   "record_id": "us-pa:new:cortex-sycamore-black-oak-hatfield-power-station"
+  },
+  {
+   "plant_name": "Cortex Sycamore Hatfield power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Greene",
+    "City": "",
+    "Latitude": "39.83",
+    "Longitude": "-79.93",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Cortex Sycamore LLC [100%]",
+    "Other Name(s)": "PJM C01-1960"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1960"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1960"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1960"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1960",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1960. Header gives developer Cortex Sycamore, LLC, gas, county Greene."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1960"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-1960 from Cortex Sycamore, LLC, Greene County, connecting at Hatfield 500 kV. Total listed 976.1 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Cortex Sycamore Hatfield power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "976.1"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1960"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1960"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-1960"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-1960",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-1960. The page header says gas project, 976.1 MW, developer Cortex Sycamore, LLC, active, in Greene County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-1960"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2031-05-31 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-1960. The page gives 976.1 MW as the energy size and 931.1 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2031-05-31."
+    }
+   ],
+   "record_id": "us-pa:new:cortex-sycamore-hatfield-power-station"
+  },
+  {
+   "plant_name": "Cortex Sycamore Lackawanna-Shickshinny power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Luzerne",
+    "City": "",
+    "Latitude": "41.17",
+    "Longitude": "-76.15",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Cortex Sycamore LLC [100%]",
+    "Other Name(s)": "PJM C01-2022"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2022"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2022"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-2022"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-2022",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-2022. Header gives developer Cortex Sycamore, LLC, gas, county Luzerne."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-2022"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-2022 from Cortex Sycamore, LLC, Luzerne County, connecting at Lackawanna - Shickshinny 500 kV. Total listed 976.1 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Cortex Sycamore Lackawanna-Shickshinny power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "976.1"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2022"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2022"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2022"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-2022",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-2022. The page header says gas project, 976.1 MW, developer Cortex Sycamore, LLC, active, in Luzerne County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-2022"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2031-05-31 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-2022. The page gives 976.1 MW as the energy size and 931.1 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2031-05-31."
+    }
+   ],
+   "record_id": "us-pa:new:cortex-sycamore-lackawanna-shickshinny-power-station"
+  },
+  {
+   "plant_name": "Forest City ProjectCo power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Wayne",
+    "City": "",
+    "Latitude": "41.6",
+    "Longitude": "-75.45",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Forest City ProjectCo LLC [100%]",
+    "Other Name(s)": "PJM C01-2229"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2229"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2229"
+    ],
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-2229"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-2229",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-2229. Header gives developer Forest City ProjectCo, LLC, gas, county Wayne."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-2229"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the PJM queue listing for this request, which gives fuel, size and connection point but no turbine or engine design, and ran a web search for the developer and the connection point; no page names the design.",
+    "Start year": "The queue gives only a requested in-service date, which is not a start year; no filing or release states one."
+   },
+   "researcher_notes": "This is a PJM cycle queue request, not a built or permitted plant. Request C01-2229 from Forest City ProjectCo, LLC, Wayne County, connecting at Lackawanna - Hopatcong 500 kV. Total listed 1364.9 MW. The developer name is the only owner the queue gives. The point is the area of the connection point. The queue page gives no technology, so Technology is unknown with the search recorded.",
+   "action": "Create the plant Forest City ProjectCo power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1364.9"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2229"
+      ],
+      "Status Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2229"
+      ],
+      "Capacity Data Source": [
+       "https://www.interconnection.fyi/project/pjm-c01-2229"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-2229",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-2229. The page header says gas project, 1364.9 MW, developer Forest City ProjectCo, LLC, active, in Wayne County. The queue ID and developer name are on the page."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "April",
+       "sources": [
+        "https://www.interconnection.fyi/project/pjm-c01-2229"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The queue page gives a proposed in service date of 2031-06-30 only; no permit, filing or press release was found that states a start year.",
+      "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+     },
+     "researcher_notes": "Unit 1 is PJM request C01-2229. The page gives 1364.9 MW as the energy size and 1309.17 MW as the capacity size; the energy figure is used as the nameplate. Fuel is natural gas as the queue lists it. Proposed in service 2031-06-30."
+    }
+   ],
+   "record_id": "us-pa:new:forest-city-projectco-power-station"
+  },
+  {
+   "plant_name": "Starpointe Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Washington",
+    "City": "Hanover Township",
+    "Latitude": "40.4",
+    "Longitude": "-80.38",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Prime Data Centers LLC [100%]",
+    "Other Name(s)": "Prime Starpointe"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/"
+    ],
+    "links": [
+     "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/"
+    ],
+    "Owners Data Source": [
+     "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Herald-Standard article of September 2, 2026 headed Developer details expansive Starpointe data center proposal. It says the proposed complex will include a 350-megawatt natural gas power plant with a lateral to the Rover Pipeline, and names developer Prime Data Centers LLC, Hanover Township."
+    },
+    {
+     "url": "https://baxtel.com/data-center/prime-starpointe",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Baxtel page for the Prime Starpointe campus in Hanover Township, Washington County. It says the campus would run on its own natural gas power plant."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period_note": "The Herald-Standard article of September 2, 2026 says the conditional use hearings were under way and the Baxtel page says an air quality permit application was filed with the state in 2026; the month was not read on a verified page.",
+     "sources": [
+      "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the news reports and the data center listing cited here and ran a web search for the developer and the site; none names a turbine or engine design.",
+    "Start year": "Searched the news reports cited here and a web search for the project; none gives a start year."
+   },
+   "researcher_notes": "Prime Data Centers plans a seven building data center campus at the Starpointe Business Park in Hanover Township, Washington County, with a 350 MW on-site gas plant. The conditional use hearings were open in September 2026 and the state air permit application was reported as under review.",
+   "action": "Create the plant Starpointe Data Center power station with the unit row below as pre-construction.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "350"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/"
+      ],
+      "Status Data Source": [
+       "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/"
+      ],
+      "Capacity Data Source": [
+       "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Herald-Standard article of September 2, 2026 headed Developer details expansive Starpointe data center proposal. It says the proposed complex will include a 350-megawatt natural gas power plant with a lateral to the Rover Pipeline, and names developer Prime Data Centers LLC, Hanover Township."
+      },
+      {
+       "url": "https://baxtel.com/data-center/prime-starpointe",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Baxtel page for the Prime Starpointe campus in Hanover Township, Washington County. It says the campus would run on its own natural gas power plant."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period_note": "The Herald-Standard article of September 2, 2026 says the conditional use hearings were under way and the Baxtel page says an air quality permit application was filed with the state in 2026; the month was not read on a verified page.",
+       "sources": [
+        "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The Herald-Standard article and the Baxtel page give no start year; the township hearings were still open.",
+      "Turbine/Engine Technology": "Searched the Herald-Standard article and the Baxtel page and ran a web search for Starpointe, Prime Data Centers and the air permit; none names the turbine or engine type."
+     },
+     "researcher_notes": "Unit 1 is the 350 megawatt gas plant the Herald-Standard describes. The article is under the heading Project would include natural gas power plant on site. The conditional use permit is before the Hanover Township supervisors. The point is the township area. A web search also found a figure of 450 MW in a regional report, but no verified page, so 350 is used."
+    }
+   ],
+   "record_id": "us-pa:new:starpointe-data-center-power-station"
+  },
+  {
+   "plant_name": "Elizabeth Township Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Allegheny",
+    "City": "Elizabeth Township",
+    "Latitude": "40.28",
+    "Longitude": "-79.85",
+    "Location accuracy": "approximate"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Capital-Star article of October 7, 2026 on email records between a developer and Elizabeth Township. The first lines say a developer proposes as many as 28 data center buildings and a 1-gigawatt natural gas plant on a former U.S. Steel landfill."
+    },
+    {
+     "url": "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PublicSource article of October 5, 2026 on the same proposal; same 1-gigawatt natural gas plant, former landfill in Elizabeth Township."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Owner(s)": "Searched both articles and a web search; they name the developer as a person, Tim Hendricks, and no company.",
+    "Turbine/Engine Technology": "Searched the news reports and the data center listing cited here and ran a web search for the developer and the site; none names a turbine or engine design.",
+    "Start year": "Searched the news reports cited here and a web search for the project; none gives a start year."
+   },
+   "researcher_notes": "A developer proposes a data center campus of 20 to 28 buildings with a 1 gigawatt gas plant on a former landfill in Elizabeth Township, Allegheny County, according to email records reported in October 2026. No permits had been filed.",
+   "action": "Create the plant Elizabeth Township Data Center power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1000"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/"
+      ],
+      "Status Data Source": [
+       "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/"
+      ],
+      "Capacity Data Source": [
+       "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Pennsylvania Capital-Star article of October 7, 2026 on email records between a developer and Elizabeth Township. The first lines say a developer proposes as many as 28 data center buildings and a 1-gigawatt natural gas plant on a former U.S. Steel landfill."
+      },
+      {
+       "url": "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "PublicSource article of October 5, 2026 on the same proposal; same 1-gigawatt natural gas plant, former landfill in Elizabeth Township."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "Neither article gives a start year; no permit has been filed.",
+      "Turbine/Engine Technology": "Searched both articles and ran a web search for the project; none names the turbine or engine type."
+     },
+     "researcher_notes": "Unit 1 is the 1 gigawatt natural gas plant named in the first paragraph of both articles. Capacity is 1000 MW. The articles name a developer, Tim Hendricks, who is a person and not a company, so no owner is entered."
+    }
+   ],
+   "record_id": "us-pa:new:elizabeth-township-data-center-power-station"
+  },
+  {
+   "plant_name": "Dunbar Power Project",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Fayette",
+    "City": "Dunbar Township",
+    "Latitude": "39.97",
+    "Longitude": "-79.62",
+    "Location accuracy": "approximate",
+    "Owner(s)": "EmberClear Corp [100%]",
+    "Other Name(s)": "EmberClear Dunbar Power Project; PJM C01-2228"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/"
+    ],
+    "links": [
+     "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/"
+    ],
+    "Owners Data Source": [
+     "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Construction Review article of November 25, 2026. It says EmberClear unveiled the Dunbar Power Project with a 1.4GW gas plant on about 137 acres of Fay-Penn Business Council property in Dunbar Township."
+    },
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-2228",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-2228, developer Dunbar ProjectCo, LLC, Fayette County, 1364.995 MW gas. The developer name matches the project name."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the news reports and the data center listing cited here and ran a web search for the developer and the site; none names a turbine or engine design.",
+    "Start year": "Searched the news reports cited here and a web search for the project; none gives a start year."
+   },
+   "researcher_notes": "EmberClear, a Houston developer, announced the Dunbar Power Project in November 2026: a 1.4 GW gas plant paired with a data center site in Dunbar Township, Fayette County. It matches PJM request C01-2228.",
+   "action": "Create the plant Dunbar Power Project with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "1400"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/"
+      ],
+      "Status Data Source": [
+       "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/"
+      ],
+      "Capacity Data Source": [
+       "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Construction Review article of November 25, 2026. It says EmberClear unveiled the Dunbar Power Project with a 1.4GW gas plant on about 137 acres of Fay-Penn Business Council property in Dunbar Township."
+      },
+      {
+       "url": "https://www.interconnection.fyi/project/pjm-c01-2228",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Interconnection.fyi page for PJM request C01-2228, developer Dunbar ProjectCo, LLC, Fayette County, 1364.995 MW gas. The developer name matches the project name."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "The article says commercial operation would start in the second quarter of 2031 per a web search summary; the verified page was not read for that sentence, so the start year is left blank.",
+      "Turbine/Engine Technology": "Searched the article and the queue page and ran a web search; none names the turbine or engine type."
+     },
+     "researcher_notes": "Unit 1 is the 1.4 GW gas plant in the article. The matching PJM request is C01-2228, 1364.995 MW at Hatfield - Rhodes Lane 500 kV, from Dunbar ProjectCo. The article gives 1.4 GW so 1400 is used. Houston developer EmberClear is named as the owner."
+    }
+   ],
+   "record_id": "us-pa:new:dunbar-power-project"
+  },
+  {
+   "plant_name": "Misty Hollow Energy and Data Campus power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Pennsylvania",
+    "Local area (taluk, county)": "Butler",
+    "City": "Forward Township",
+    "Latitude": "40.85",
+    "Longitude": "-79.78",
+    "Location accuracy": "approximate",
+    "Owner(s)": "AJ Sherwood Capital [100%]",
+    "Other Name(s)": "Misty Hollow Energy and Data Campus"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus"
+    ],
+    "links": [
+     "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus"
+    ],
+    "Owners Data Source": [
+     "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Baxtel page for the Misty Hollow Energy and Data Campus. It says AJ Sherwood Capital proposes it on the 274 acre former Misty Hollow Farm in Forward Township, Butler County, with on-site natural gas power generation; the preliminary land development plan went to the township and county planners in September 2026."
+    }
+   ],
+   "tier": "low",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "September",
+     "sources": [
+      "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the news reports and the data center listing cited here and ran a web search for the developer and the site; none names a turbine or engine design.",
+    "Start year": "Searched the news reports cited here and a web search for the project; none gives a start year.",
+    "Capacity (MW)": "Searched the data center listing, the township and county planning reports and a web search for the campus; none gives the size of the gas plant."
+   },
+   "researcher_notes": "AJ Sherwood Capital proposes a data center campus with on-site natural gas generation on a former farm in Forward Township, Butler County. Plans went to the planners in September 2026 and revised plans in October 2026.",
+   "action": "Create the plant Misty Hollow Energy and Data Campus power station with the unit row below as announced.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "unknown"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus"
+      ],
+      "Status Data Source": [
+       "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Baxtel page for the Misty Hollow Energy and Data Campus. It says AJ Sherwood Capital proposes it on the 274 acre former Misty Hollow Farm in Forward Township, Butler County, with on-site natural gas power generation; the preliminary land development plan went to the township and county planners in September 2026."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "September",
+       "sources": [
+        "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus"
+       ]
+      }
+     ],
+     "not_found": {
+      "Capacity (MW)": "Searched the Baxtel page and a web search; no verified page gives the size of the gas generation. One search summary said 300 MW but no page was read that states it.",
+      "Start year": "The page says completion as early as mid 2029 for the campus; no start year is given for the power plant.",
+      "Turbine/Engine Technology": "Searched the Baxtel page and a web search; none names the turbine or engine type."
+     },
+     "researcher_notes": "Unit 1 is the on-site gas generation the Baxtel page names. Capacity is blank. The point is the township area."
+    }
+   ],
+   "record_id": "us-pa:new:misty-hollow-energy-and-data-campus-power-station"
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000402203",
+   "plant_name": "Hunterstown power plant",
+   "unit_name": "EXP1",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Turbine/Engine Technology": "unknown",
+    "Capacity (MW)": "455",
+    "Owner(s)": "Hunterstown Generation LLC [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1398"
+    ],
+    "Status Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1398"
+    ],
+    "Capacity Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1398"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1398"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1398",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1398. Header gives gas, 455 MW, developer Hunterstown Generation, LLC, active, and the county. The queue ID and developer name are on the page."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1398"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "The queue page gives a proposed in service date of 2028-06-01 only; no filing or release was found that states a start year.",
+    "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+   },
+   "researcher_notes": "PJM request C01-1398 from Hunterstown Generation, LLC, connecting at Hunterstown 500 kV, queue date 2026-04-25, energy size 455 MW and capacity size 366.8 MW. The energy size is used. The developer matches the owner of the existing GEM plant. A Pennsylvania governor press release of November 5, 2026 lists a Hunterstown Expansion of 367 MW of natural gas, Adams County, developer Hunterstown Generation, as a project PJM approved as of October 28, 2026; 367 matches the capacity size. The release page is https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p.",
+   "record_id": "us-pa:newunit:L100000402203:exp1"
+  },
+  {
+   "gem_plant_id": "L100000402203",
+   "plant_name": "Hunterstown power plant",
+   "unit_name": "EXP2",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Turbine/Engine Technology": "unknown",
+    "Capacity (MW)": "976.1",
+    "Owner(s)": "Hunterstown II Generation LLC [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1881"
+    ],
+    "Status Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1881"
+    ],
+    "Capacity Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1881"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1881"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1881",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1881. Header gives gas, 976.1 MW, developer Hunterstown II Generation, LLC, active, and the county. The queue ID and developer name are on the page."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1881"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "The queue page gives a proposed in service date of 2031-05-31 only; no filing or release was found that states a start year.",
+    "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+   },
+   "researcher_notes": "PJM request C01-1881 from Hunterstown II Generation, LLC, connecting at Hunterstown 230 kV, queue date 2026-04-24, energy size 976.1 MW and capacity size 931.1 MW. The energy size is used. The developer matches the owner of the existing GEM plant. ",
+   "record_id": "us-pa:newunit:L100000402203:exp2"
+  },
+  {
+   "gem_plant_id": "L100000401722",
+   "plant_name": "Armstrong Gas power station",
+   "unit_name": "5",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Turbine/Engine Technology": "unknown",
+    "Capacity (MW)": "338.889",
+    "Owner(s)": "Armstrong Power LLC [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1750"
+    ],
+    "Status Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1750"
+    ],
+    "Capacity Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1750"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1750"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1750",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1750. Header gives gas, 338.889 MW, developer Armstrong Power, LLC, active, and the county. The queue ID and developer name are on the page."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1750"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "The queue page gives a proposed in service date of 2031-05-31 only; no filing or release was found that states a start year.",
+    "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+   },
+   "researcher_notes": "PJM request C01-1750 from Armstrong Power, LLC, connecting at South Bend 500 kV, queue date 2026-04-27, energy size 338.889 MW and capacity size 327.56 MW. The energy size is used. The developer matches the owner of the existing GEM plant. GEM already holds the earlier request AH1-734 at 268.6 MW as unit ST; this is a second, separate request from the same developer. The merge named the unit 5, after units 1 to 4 and ST, because the queue does not say it is a steam turbine.",
+   "record_id": "us-pa:newunit:L100000401722:st2"
+  },
+  {
+   "gem_plant_id": "L100000401618",
+   "plant_name": "TalenEnergy Martins Creek power station",
+   "unit_name": "NEW1",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Turbine/Engine Technology": "unknown",
+    "Capacity (MW)": "300",
+    "Owner(s)": "MC Project Company LLC [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1800"
+    ],
+    "Status Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1800"
+    ],
+    "Capacity Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1800"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1800"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1800",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1800. Header gives gas, 300 MW, developer MC Project Company LLC, active, and the county. The queue ID and developer name are on the page."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1800"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "The queue page gives a proposed in service date of 2030-08-31 only; no filing or release was found that states a start year.",
+    "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+   },
+   "researcher_notes": "PJM request C01-1800 from MC Project Company LLC, connecting at Martins Creek 230 kV, queue date 2026-04-24, energy size 300 MW and capacity size 265.25 MW. The energy size is used. The developer matches the owner of the existing GEM plant. The developer is the owner of the existing Martins Creek units in GEM. It may be an uprate or new unit; the queue page does not say.",
+   "record_id": "us-pa:newunit:L100000401618:new1"
+  },
+  {
+   "gem_plant_id": "L100000402104",
+   "plant_name": "Moxie Freedom Generation Plant",
+   "unit_name": "NEW1",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Turbine/Engine Technology": "unknown",
+    "Capacity (MW)": "250",
+    "Owner(s)": "Moxie Freedom [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1801"
+    ],
+    "Status Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1801"
+    ],
+    "Capacity Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1801"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-1801"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1801",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-1801. Header gives gas, 250 MW, developer Moxie Freedom LLC, active, and the county. The queue ID and developer name are on the page."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-1801"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "The queue page gives a proposed in service date of 2030-08-31 only; no filing or release was found that states a start year.",
+    "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+   },
+   "researcher_notes": "PJM request C01-1801 from Moxie Freedom LLC, connecting at Shickshinny 500 kV, queue date 2026-04-24, energy size 250 MW and capacity size 216.75 MW. The energy size is used. The developer matches the owner of the existing GEM plant. It may be an uprate or new unit at the existing plant; the queue page does not say.",
+   "record_id": "us-pa:newunit:L100000402104:new1"
+  },
+  {
+   "gem_plant_id": "L100000104159",
+   "plant_name": "Scrubgrass Generating Plant",
+   "unit_name": "GAS1",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Turbine/Engine Technology": "unknown",
+    "Capacity (MW)": "550",
+    "Owner(s)": "Scrubgrass Reclamation Company LP [100%]"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2224"
+    ],
+    "Status Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2224"
+    ],
+    "Capacity Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2224"
+    ],
+    "Owners Data Source": [
+     "https://www.interconnection.fyi/project/pjm-c01-2224"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-2224",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Interconnection.fyi page for PJM request C01-2224. Header gives gas, 550 MW, developer Scrubgrass Reclamation Company, L.P., active, and the county. The queue ID and developer name are on the page."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "April",
+     "sources": [
+      "https://www.interconnection.fyi/project/pjm-c01-2224"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "The queue page gives a proposed in service date of 2030-04-30 only; no filing or release was found that states a start year.",
+    "Turbine/Engine Technology": "Searched the PJM queue listing on interconnection.fyi, which gives fuel, size and connection point but no turbine design, and ran a web search for the developer and the connection point; no page names the design."
+   },
+   "researcher_notes": "PJM request C01-2224 from Scrubgrass Reclamation Company, L.P., connecting at Handsome Lake 345 kV, queue date 2026-04-26, energy size 550 MW and capacity size 466 MW. The energy size is used. The developer matches the owner of the existing GEM plant. The existing GEM plant burns waste coal; this request is for gas. The Handsome Lake plant check found the same request in the harvest and could not open the PJM page. The developer is Scrubgrass Reclamation Company, the owner of the Scrubgrass waste coal plant in Venango County, so the request is a new gas unit at Scrubgrass, not at Handsome Lake.",
+   "record_id": "us-pa:newunit:L100000104159:gas1"
+  },
+  {
+   "gem_plant_id": "L100001083192",
+   "plant_name": "Amazon Falls Township Data Center power station",
+   "unit_name": "2",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "pre-construction",
+    "Turbine/Engine Technology": "internal combustion",
+    "Number Of Engines": "280",
+    "Capacity Per Engine": "3.0",
+    "Capacity (MW)": "840.0",
+    "Equipment Manufacturer/Model": "INNIO: Jenbacher J620",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none",
+    "Backup Power": "yes"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Status Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf"
+    ],
+    "Capacity Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Captive Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ],
+    "Backup Power Data Source": [
+     "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Plan approval 09-0261A issued November 10, 2026 to Amazon Data Services for the Falls Township data center. Section A inventory row 104 lists '280-4287 HP INNIO CRITICAL BACK-UP ENGINES' on natural gas, and condition #011 under Source ID 104 says each of the 280 Jenbacher J620 engines is rated at 4,287 horsepower with an electrical output of 3,000 ekW."
+    },
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of November 28, 2026, Department of Environmental Protection actions on plan approvals, Southeast Region: '09-0261A: Amazon Data Services, Inc., 600 Ben Fairless Dr, Fairless Hills ... Falls Township, Bucks County ... issuance of a Plan Approval for the installation of two-hundred eighty (280) natural gas-fired generator engines ... Issued: November 10, 2026.'"
+    }
+   ],
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+      "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the plan approval, the Bulletin notice and the eFACTS record for plan approval 09-0261A; none gives a start year for the gas engines."
+   },
+   "researcher_notes": "Phase 2 of the Amazon Falls Township data center. Plan approval 09-0261A of November 10, 2026 covers 280 INNIO Jenbacher J620 natural gas engines. The Section A inventory row 104 reads '280-4287 HP INNIO CRITICAL BACK-UP ENGINES' and condition #011 under Source ID 104 says each generator set has an electrical output of 3,000 ekW, so 280 times 3.0 MW is 840 MW. The permit calls them critical back-up power engines for a main utility power interruption, so Backup Power is yes. The same plan approval adds three diesel ancillary engines of 1,600, 400 and 250 ekW (Source IDs 105 to 107, 2.25 MW together), which are left out of this unit because they are small. The Bulletin notice of November 28, 2026 on the 09-0261A row confirms issue on November 10, 2026. GEM's note says Amazon filed for 280 gas generators in April 2026 and that the capacity was not known; the permit now gives it. The Falls Township plant check also listed this unit from the April 2026 application and the July 2026 state news release, before the permit was issued. This record, from the issued permit, is the one to use; the plant check's copy is the same unit."
+  }
+ ],
+ "monitor": [
+  {
+   "plant_name": "Aligned Shippingport Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "under_threshold",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Aligned.AI PA Owner",
+   "capacity_mw": "29",
+   "refs": {
+    "links": [
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-44/56-44.pdf",
+     "https://www.pa.gov/agencies/dep/newsroom/2026-12-02-dep-to-host-public-meeting-and-hearing-on-proposed-aligned-ai-data-center",
+     "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1566012"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-44/56-44.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of October 31, 2026, Southwest Region notice of intent to issue Plan Approval PA-04-00953A to Aligned.AI PA Owner for the Shippingport Data Center at Church Lane: about 1.2 eKW solid oxide fuel cells, eight 4,680 hp and three 1,483 hp diesel emergency generator engines, one 175 bhp fire pump, four line heaters and sixty-four 100 bhp temporary generators."
+    },
+    {
+     "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-02-dep-to-host-public-meeting-and-hearing-on-proposed-aligned-ai-data-center",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Department of Environmental Protection news release of December 2, 2026 announcing the public meeting and hearing on December 3, 2026 for plan approval PA-04-00953A at Church Lane in Shippingport Borough."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1566012",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS record for authorization 1566012, permit 04-00953A, site Shippingport, client ALIGNED.AI PA OWNER, received 04/13/2026, status Pending. Sub-facilities include 'EIGHT 4,680 HP DIESEL-FIRED EMERGENCY GENERATOR ENGINES'."
+    }
+   ],
+   "researcher_notes": "The Pennsylvania Bulletin of October 31, 2026 gives notice of intent to issue plan approval PA-04-00953A to Aligned.AI PA Owner for a data center at Church Lane in Shippingport Borough, Beaver County. The main power source is about 1.2 gigawatts of solid oxide fuel cells on pipeline gas. Fuel cells do not burn the gas, so GOGPT does not track them. The combustion equipment named is eight diesel emergency engines of 4,680 horsepower, three of 1,483 horsepower, one 175 horsepower fire pump and sixty-four temporary generators of 100 horsepower. The notice gives no electrical ratings. Aligned's Lancaster permit pairs the same 4,680 horsepower engine with 3,250 kilowatts, which gives about 26 MW for the eight engines and about 3 MW for the three smaller ones, about 29 MW in all with the temporary sets adding a few more. That is under the 50 MW threshold, so this is a watch item. The Beaver County commissioner agendas and minutes from 2024 to 2026 were read and name no generators for this site. The public hearing was held December 3, 2026 and comments close December 14, 2026. Recheck in March 2027 for the issued permit and its generator ratings. This site is separate from the Frontier Group gas plant at the old Bruce Mansfield site, which GEM already holds."
+  },
+  {
+   "plant_name": "Amazon Homer City PIT100 data center campus",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-01",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Amazon Data Services, Inc.",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.icopd.org",
+     "https://www.indianacountypa.gov/wp-content/uploads/October-14-2026-Minutes.pdf",
+     "https://www.dropbox.com/scl/fo/00zjkl8wkx903eeqg6494/ABgzhrGtP_hsqfmMgBaaa8w/Homer%20City%20Energy%20Campus%20Narrative%20-%209.9.26.pdf?rlkey=mekflulbgqp5zzocc032a9yhb&dl=1",
+     "https://www.icopd.org/assets/pit100_project-narrative_082726.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.icopd.org",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Indiana County Office of Planning and Development page headed AWS PLDP Update. It says the county planning commission accepted the PIT100 Masterplan preliminary land development plan from Amazon Data Services, Inc. on October 14, 2026, with a 90 day review ending January 12, 2027."
+    },
+    {
+     "url": "https://www.indianacountypa.gov/wp-content/uploads/October-14-2026-Minutes.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Indiana County commissioners minutes of October 14, 2026. The item on the Gibson-Thomas Engineering agreement says the application is named PIT100 Masterplan, sits at the Homer City Energy Campus in Center and Black Lick Townships, and the end user is Amazon Web Services."
+    },
+    {
+     "url": "https://www.dropbox.com/scl/fo/00zjkl8wkx903eeqg6494/ABgzhrGtP_hsqfmMgBaaa8w/Homer%20City%20Energy%20Campus%20Narrative%20-%209.9.26.pdf?rlkey=mekflulbgqp5zzocc032a9yhb&dl=1",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Revised project narrative of September 9, 2026, page 1. It says the campus will have 36 data centers with an electrical substation and redundant electrical generation, and that power comes from FirstEnergy supported by the 4.5 gigawatt natural gas plant Homer City Redevelopment is building."
+    },
+    {
+     "url": "https://www.icopd.org/assets/pit100_project-narrative_082726.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Project narrative of August 27, 2026 on the Indiana County planning site. Page 1 says the campus covers about 2,200 acres in Center and Blacklick Townships and lists redundant electrical generation, with no count or size."
+    }
+   ],
+   "researcher_notes": "Amazon Data Services proposes 36 data centers on about 2,200 acres at the Homer City Energy Campus in Center and Black Lick Townships, Indiana County, in six phases from December 2026 to 2036. The project narrative of September 9, 2026, page 1, lists redundant electrical generation as part of the campus. The 346 page plan set of September 15, 2026 shows a fenced generator yard and a generator pad at each building and refers to the utility plans for details. No source opened gives the number, size or fuel of these generators, so no unit can be written yet. Records opened: the Indiana County commissioners minutes from September 9 to October 28, 2026; the Indiana County Office of Planning and Development page and its shared folder of the application, which holds the narrative, the plan set, the county planning memos of October 14 and November 18, the planning letter, an acoustics deck and a public comment deck; and the earlier project narrative of August 27, 2026 on the county planning site. A web search found no posted agendas or minutes for the Center Township or Black Lick Township supervisors, so the township records could not be read online. No Department of Environmental Protection air plan approval for these generators was found in the permit harvest or in eFACTS. No other part of this run found the campus generators: the Homer City plant check found only the power plant's own twelve diesel emergency engines, 27 MW, in plan approval 32-00457A. Recheck when the county decision on the plan is due, January 12, 2027, and when an air permit application names the engines. The 4.5 gigawatt Homer City gas plant is already in GEM as Homer City Generating Station."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001083192",
+   "plant_name": "Amazon Falls Township Data Center power station",
+   "concern_type": "capacity",
+   "question": "Should the Falls Township diesel unit be corrected to 72 engines of 2.75 MW?",
+   "finding": "GEM unit 1 shows 72 engines of 2.5 MW, 180 MW. Plan approval 09-0261 says 72 diesel engines of 2.75 MW, which is 198 MW, plus two 1,000 kW and two 750 kW house engines, 3.5 MW.",
+   "recommendation": "Change Capacity Per Engine to 2.75 and Capacity (MW) to 198.0 on unit 1, citing plan approval 09-0261. Leave the four house engines out of the unit, since they are small and the permit lists them apart.",
+   "researcher_notes": "Plan approval 09-0261, issued July 25, 2025, says on page 2 '72 2.75-megawatt (MW) diesel-fired critical emergency generator engines'. Plan approval 09-0261A, the later version, says under Source ID 101 that each set has 2,750 ekW. The Bulletin notice of June 14, 2025 said 2.5 MW, and GEM kept that older figure. The plant check already sets Backup Power to yes on unit 1, so that part is not repeated here. The 280 gas engines of plan approval 09-0261A are a new unit 2 in this batch.",
+   "refs": [
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491"
+   ],
+   "verifications": [
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Plan approval 09-0261 for the Falls Township data center. The description reads 'seventy-two (72) 2.75-megawatt (MW) diesel-fired critical emergency generator engines, two (2) 1,000-kilowatt (kW) ... and two (2) 750-kW diesel-fired house emergency generator engines'."
+    },
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Plan approval 09-0261A issued November 10, 2026 to Amazon Data Services for the Falls Township data center. Section A inventory row 104 lists '280-4287 HP INNIO CRITICAL BACK-UP ENGINES' on natural gas, and condition #011 under Source ID 104 says each of the 280 Jenbacher J620 engines is rated at 4,287 horsepower with an electrical output of 3,000 ekW."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS facility page for AMAZON DATA SVCS INC PNE100, Falls Township, Bucks County, with four plan approvals (authorizations 1526061, 1541156, 1565874 and 1588436)."
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001083210",
+   "plant_name": "Lancaster Data Center power station 1",
+   "concern_type": "capacity",
+   "question": "Should the second Lancaster unit be changed from 104 engines of 3.25 MW to 84 engines of 3.5 MW?",
+   "finding": "GEM unit Phase 2-3 shows 104 engines of 3.3 MW (338 MW). Pending plan approval 36-05169B, received June 22, 2026, replaces the second building with 84 Caterpillar engines of 3,500 ekW (294 MW), so the total of 156 engines is 72 plus 84. Backup Power is no in GEM.",
+   "recommendation": "Keep Phase 1 at 72 engines of 3.25 MW, 234 MW, and change Phase 2-3 to 84 engines of 3.5 MW, 294 MW, status pre-construction, citing the Bulletin of September 26, 2026 and the eFACTS record of plan approval 36-05169B.",
+   "researcher_notes": "The Bulletin of January 17, 2026 says plan approval 36-05169A, issued December 29, 2025, allows 72 Rolls Royce engines in phase one and 104 in phase two, each 3,250 kW. The Bulletin of September 26, 2026 says 36-05169B covers phase two as 84 Caterpillar C175-20 engines of 3,500 ekW and that 156 diesel emergency generators will be installed in total. 72 plus 84 is 156, so the 84 replace the 104 rather than add to them. The eFACTS record for 36-05169B lists '(84) - 3.5 MW EMERGENCY GENERATORS - BLDG #2'. The plant check did not find the newer application and kept 104 engines. It already sets Backup Power to yes on both units.",
+   "refs": [
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+    "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+    "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of September 26, 2026, Southcentral Region entry 36-05169B for Greenfield Road Owner, LLC, 216 Greenfield Road, Lancaster. Phase one is already approved under 36-05169A with 72 generators of 3,250 kW. The subject of this plan approval is phase two: '84-3,500 ekW Caterpillar Model C175-20 generators'. The entry also says 156 diesel emergency generators will be installed in total."
+    },
+    {
+     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Pennsylvania Bulletin of January 17, 2026, entry 36-05169A for Greenfield Road Owner, LLC in the City of Lancaster: 176 diesel generators in two phases, 72 in phase one and 104 in phase two, each 3,250 kW. Issued December 29, 2025."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS record for authorization 1527342, permit 36-05169A, issued 12/15/2025. The sub-facility list shows '(72) - 3.25 MW EMERGENCY GENERATORS - BLDG #1' and '(104) - 3.25 MW EMERGENCY GENERATORS - BLDG #2'."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS record for authorization 1575120, permit 36-05169B, status Pending, received 06/22/2026. The sub-facility list shows '(84) - 3.5 MW EMERGENCY GENERATORS - BLDG #2'."
+    },
+    {
+     "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "DEP eFACTS facility page for GREENFIELD RD OWNER LLC/LANCASTER with plan approvals 36-05169A (issued) and 36-05169B (pending)."
+    }
+   ]
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "2026 load forecast, read"
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "2025 RTEP, read"
+  },
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/pennsylvania.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "PA state report, read"
+  },
+  {
+   "url": "https://www.puc.pa.gov/media/3124/2024-epo-2023-2028-7-2024_final.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "EPO 2023-2028, read"
+  },
+  {
+   "url": "https://www.puc.pa.gov/media/4014/2026-epo-2025-2030_final_8-25-26.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "EPO 2025-2030, read; footnote 53 Eddystone"
+  },
+  {
+   "url": "https://www.puc.pa.gov/docket/M-2025-3054271",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "large load docket"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1929842.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "model tariff order"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1901687.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "tentative order"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1889267.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "Homer City comments, image, OCR"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1882177.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "NRG comments"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1882399.pdf",
+   "used_for": [
+    "irp-plans"
+   ],
+   "outcome": "verified",
+   "note": "Vistra comments"
+  },
+  {
+   "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1522103%5B40-00158B%5D_Issued_v1.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1565874%5B09-0261A%5D_Issued_v1.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1588436%5B09-0261%5D_Issued_v1.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1527342",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1556707",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1566012",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleAuth.aspx?AuthID=1575120",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=849626",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883491",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=883743",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.ahs.dep.pa.gov/eFACTSWeb/searchResults_singleFacility.aspx?FacilityID=893858",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1197",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/shermans-dale-energy-center",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-02-dep-to-host-public-meeting-and-hearing-on-proposed-aligned-ai-data-center",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-3/56-3.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-33/1169.html",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-39/56-39.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-44/56-44.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56-48.pdf",
+   "used_for": [
+    "permit or notice record"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier.py with the value, see verifications"
+  },
+  {
+   "url": "https://www.alleghenycounty.us/files/assets/county/v/2/government/health/documents/0-notice-273-2026-03-12.pdf",
+   "used_for": [
+    "Ardent Data Center notice"
+   ],
+   "outcome": "dead",
+   "note": "404 on the county site by fetch.py; the Wayback availability lookup and the index lookup list no snapshot."
+  },
+  {
+   "url": "https://www.icopd.org",
+   "used_for": [
+    "Amazon Homer City PIT100 watch item"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier"
+  },
+  {
+   "url": "https://www.indianacountypa.gov/wp-content/uploads/October-14-2026-Minutes.pdf",
+   "used_for": [
+    "Amazon Homer City PIT100 watch item"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier"
+  },
+  {
+   "url": "https://www.dropbox.com/scl/fo/00zjkl8wkx903eeqg6494/ABgzhrGtP_hsqfmMgBaaa8w/Homer%20City%20Energy%20Campus%20Narrative%20-%209.9.26.pdf?rlkey=mekflulbgqp5zzocc032a9yhb&dl=1",
+   "used_for": [
+    "Amazon Homer City PIT100 watch item"
+   ],
+   "outcome": "verified",
+   "note": "passed url_verifier"
+  },
+  {
+   "url": "https://www.puc.pa.gov/pcdocs/1889267.pdf",
+   "used_for": [
+    "puc-document-search"
+   ],
+   "outcome": "verified",
+   "note": "Homer City Redevelopment en banc comments"
+  },
+  {
+   "url": "https://meetings.washingtoncopa.gov/WebLink/Browse.aspx?dbid=0&repo=Commissioners",
+   "used_for": [
+    "local-washington-greene"
+   ],
+   "outcome": "verified",
+   "note": "data call worked"
+  },
+  {
+   "url": "https://greenecountypa.gov/boards",
+   "used_for": [
+    "local-washington-greene"
+   ],
+   "outcome": "not relevant",
+   "note": "The page loads in a real browser. It lists the county boards, including the planning commission and the tax abatement review board, and posts no agendas or minutes on it."
+  },
+  {
+   "url": "https://baxtel.com/data-center/misty-hollow-energy-and-data-campus",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://baxtel.com/data-center/prime-starpointe",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://baxtel.com/news/invitium-energy-agrees-2gw-generation-deal-to-power-qts-salem-township-campus",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://constructionreviewonline.com/13bn-east-riverside-energy-center-power-plant-coming-to-fayette-county-pennsylvania/",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://constructionreviewonline.com/emberclear-plans-28-3-million-sq-ft-dunbar-power-project-with-1-4-gw-gas-fired-plant-in-fayette/",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-helps-cut-red-tape-for-three-key-energy-p",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://penncapital-star.com/energy-environment/records-reveal-sprawling-data-center-and-power-plant-plans-for-allegheny-county-community/",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1097",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1176",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1192",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1193",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1194",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1195",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1197",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1243",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1250",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1396",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1398",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1440",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1590",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1592",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1594",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1630",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1723",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1750",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1763",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1800",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1801",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1881",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1958",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-1960",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-2022",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-2105",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-2224",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-2228",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/pjm-c01-2229",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "failed",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.powermag.com/ppl-blackstone-launch-major-gas-fired-generation-venture-targeting-data-center-surge-in-pennsylvania/",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "failed",
+   "note": "run through url_verifier.py"
+  },
+  {
+   "url": "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
+   "used_for": [
+    "queue answers and adds"
+   ],
+   "outcome": "verified",
+   "note": "run through url_verifier.py"
+  }
+ ]
+}

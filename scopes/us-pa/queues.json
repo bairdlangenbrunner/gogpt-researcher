@@ -1,0 +1,128 @@
+{
+ "_about": "Queue settings for pull_queues.py --state PA. All of Pennsylvania is in PJM (EDCs: PECO, PPL, Duquesne, Met-Ed, Penelec, West Penn Power, Penn Power, UGI, and the electric cooperatives and municipal systems on those zones), so PJM is the only market; owner and shared_owner are used only for MISO and stay empty. pjm_states is the PJM State values kept. A few Pennsylvania projects also list under the neighboring State value (Ohio, West Virginia, Maryland) when the point of interconnection sits across the line; the run's hidden-state check shows them. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check. Patterns set 2026-12-10 from the export and from news before the first run; correct them from the first run's points of interconnection.",
+ "state": "PA",
+ "name": "Pennsylvania",
+ "markets": [
+  "PJM"
+ ],
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [
+  "PA"
+ ],
+ "known": {
+  "L100001083213": [
+   "aliquippa",
+   "five 9s"
+  ],
+  "L100001083192": [
+   "amazon",
+   "falls township",
+   "fairless"
+  ],
+  "L100001083185": [
+   "susquehanna",
+   "amazon",
+   "talen",
+   "salem township"
+  ],
+  "L100000104132": [
+   "bruce mansfield",
+   "shippingport"
+  ],
+  "L100000104133": [
+   "brunner island",
+   "brunner"
+  ],
+  "L100001084648": [
+   "dickson city"
+  ],
+  "L100001046842": [
+   "fort cherry",
+   "robinson township"
+  ],
+  "L100001083222": [
+   "gouldsboro",
+   "rich pike"
+  ],
+  "L100000104145": [
+   "homer city",
+   "south bend",
+   "yukon"
+  ],
+  "L100001083210": [
+   "lancaster",
+   "greenfield"
+  ],
+  "L100001083214": [
+   "midland data",
+   "five 9s",
+   "beaver valley"
+  ],
+  "L100000104151": [
+   "montour"
+  ],
+  "L100001084646": [
+   "boson",
+   "archbald"
+  ],
+  "L100001061696": [
+   "hummingbird",
+   "hatfield"
+  ],
+  "L100001083215": [
+   "south mon",
+   "south mon"
+  ],
+  "L100001083211": [
+   "tecfusions",
+   "keystone connect",
+   "upper burrell"
+  ],
+  "L100001061737": [
+   "wyalusing"
+  ],
+  "L100001083212": [
+   "zediker",
+   "collier",
+   "clinton 345",
+   "wylie ridge",
+   "tidd",
+   "cnx"
+  ],
+  "L100000402023": [
+   "lackawanna",
+   "hopatcong",
+   "jessup"
+  ],
+  "L100000402302": [
+   "springdale"
+  ],
+  "L100000401722": [
+   "armstrong",
+   "south bend",
+   "keystone"
+  ],
+  "L100000402000": [
+   "hazleton",
+   "hazelton",
+   "jenkins",
+   "palooka",
+   "tomhicken"
+  ],
+  "L100000402410": [
+   "hickory run"
+  ],
+  "L100000402403": [
+   "tioga county"
+  ],
+  "L100000402426": [
+   "renovo"
+  ],
+  "L100000402427": [
+   "robinson power",
+   "bulger"
+  ]
+ },
+ "known_set": "2026-12-10, from the first run of pull_queues.py --state PA on the PJM queue (466 Pennsylvania rows, 33 to answer). Many live gas requests sit at Homer City 345 kV, Hatfield 500 kV (Greene and Fayette counties), Susquehanna 230 and 500 kV (Luzerne County), Lackawanna 500 kV, Bruce Mansfield 345 kV and Hunterstown (Adams County); the research answers each in coverage.json under queues."
+}

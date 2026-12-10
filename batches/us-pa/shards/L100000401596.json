@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "plant_id": "L100000401596",
+  "plant_name": "Ontelaunee energy center",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:04:53-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401836",
+   "unit_name": "CC01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55193, generators CTG1 250.0 MW, CTG2 250.0 MW and STG 228.0 MW, 728.0 MW in total, status Operating, operating May 2002, no planned retirement. So the unit is still operating and no retirement, mothballing or planned retirement is listed."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "I found no document that states a Backup Power value for this unit. The EIA table has no field for it. Operating status was re-checked in the October 2026 EIA table."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Ontelaunee Power Operating Company LLC [100%]",
+   "refs": [
+    "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1575280%5B06-05100%5D_Issued_v1.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1575280%5B06-05100%5D_Issued_v1.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "low",
+   "independent": false,
+   "note": "Open the Pennsylvania DEP Title V operating permit 06-05100 at https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1575280%5B06-05100%5D_Issued_v1.pdf. On page 1 under Owner Information it reads 'Name: ONTELAUNEE POWER OPR CO LLC'. This is the same owner GEM already shows, written in the state's abbreviation. No sale or owner change was found. The verifier could not match the full name because of the abbreviation, so I read the name myself."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded; rows for the plant read from the downloaded file."
+  },
+  {
+   "url": "https://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/PermitDocuments/1575280%5B06-05100%5D_Issued_v1.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "DEP Title V permit 06-05100 names the owner as ONTELAUNEE POWER OPR CO LLC. It lists an emergency generator on site, which is background only. The verifier text match on the full name failed because the permit abbreviates it."
+  }
+ ]
+}

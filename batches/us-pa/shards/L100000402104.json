@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "plant_id": "L100000402104",
+  "plant_name": "Moxie Freedom Generation Plant",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:03:23-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403198",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists Plant 59906, generator GEN1, status '(OP) Operating', nameplate 552.5 MW, natural gas combined cycle, operating August 2018.\n- No retirement, planned retirement or mothballing is shown. Planned Retirement Year is blank."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power is no, but I found no document that states it for this grid-selling plant, so the source box stays empty."
+  },
+  {
+   "gem_unit_id": "G100000403199",
+   "unit_name": "GEN2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n- The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists Plant 59906, generator GEN2, status '(OP) Operating', nameplate 552.5 MW, natural gas combined cycle, operating September 2018.\n- No retirement, planned retirement or mothballing is shown. Planned Retirement Year is blank."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power is no, but I found no document that states it for this grid-selling plant, so the source box stays empty."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403198",
+   "concern_type": "Backup Power",
+   "question": "Is there any document stating Backup Power for Moxie Freedom units?",
+   "finding": "I searched the EIA-860M table for October 2026 and the Pennsylvania air permit index for the plant. None says whether the units are backup power. The plant sells to the PJM grid.",
+   "recommendation": "Leave Backup Power as no and leave the source box empty. Ask the project manager whether an EIA table can serve as the source for a plain no.",
+   "note": "The Pennsylvania Department of Environmental Protection permit list for the plant is at scopes/us-pa/work/permits/L100000402104.md. I did not open the permit PDFs for this check.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Backup Power": "no"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 59906; both units operating, 552.5 MW each."
+  },
+  {
+   "url": "https://www.timesleader.com/news/1711092/talen-energy-announces-purchase-of-moxie-freedom-energy-center-in-salem-twp",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Existing owner source loads and names Moxie Freedom and Talen."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000070/ex994q22026proformainforma.htm",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "A Talen filing from 2026 names Moxie Freedom and the November 25, 2025 closing. Confirms no change of owner."
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828025035201/tln-20250717.htm",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Talen July 2025 8-K on the purchase."
+  }
+ ]
+}

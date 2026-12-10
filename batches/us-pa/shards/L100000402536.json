@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "plant_id": "L100000402536",
+  "plant_name": "Shell Chemical Appalachia power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:03:52-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402070",
+   "unit_name": "CC_set",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 58933. Generators GTG1, GTG2, GTG3, STG1 and STG2 all read '(OP) Operating', not 'Standby/Backup'. The table has no backup power column, so this shows the units are in normal service."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating. The EIA-860M table for October 2026 lists the five generators as operating, three gas turbines at 48.4 MW and two steam turbines at 82.3 MW, which sum to 310 MW and match GEM. Pending sale: a Hydrocarbon Engineering article from August 2026 at https://www.hydrocarbonengineering.com/petrochemicals/26082026/exxonmobil-and-lyondellbasell-among-potential-buyers-of-shells-us-chemicals-assets/ says Exxon Mobil and LyondellBasell are possible buyers of Shell's US chemicals assets, which include the Monaca plant. This is a possible sale, not a closed one, so the owner is unchanged. Flag it for the possible updates sheet."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 58933."
+  },
+  {
+   "url": "https://www.hydrocarbonengineering.com/petrochemicals/26082026/exxonmobil-and-lyondellbasell-among-potential-buyers-of-shells-us-chemicals-assets/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Reports possible sale of Shell US chemicals assets; not a completed transaction."
+  }
+ ]
+}

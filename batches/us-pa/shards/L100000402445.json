@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "plant_id": "L100000402445",
+  "plant_name": "Procter & Gamble Mehoopany Mill power station",
+  "state": "Pennsylvania",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T11:03:18-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403877",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Still operating, no change. The EIA-860M generator table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, shows this row: Plant 50463, generator GEN1, status OP, nameplate 53.6 MW, natural gas combustion turbine, operating June 1985, no planned retirement listed. No retirement, mothballing or owner change was found in that file."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The October 2026 EIA-860M table still lists this unit as operating with no planned retirement. I found no document that states the Backup Power value. EIA tables do not carry that field, and I did not search further within the update budget."
+  },
+  {
+   "gem_unit_id": "G100000403878",
+   "unit_name": "GEN3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Still operating, no change. The EIA-860M generator table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, shows this row: Plant 50463, generator GEN3, status OP, nameplate 64.0 MW, natural gas combustion turbine, operating April 2013, no planned retirement listed. No retirement, mothballing or owner change was found in that file."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The October 2026 EIA-860M table still lists this unit as operating with no planned retirement. I found no document that states the Backup Power value. EIA tables do not carry that field, and I did not search further within the update budget."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 Excel file read with python; operating rows matched by plant code."
+  }
+ ]
+}
