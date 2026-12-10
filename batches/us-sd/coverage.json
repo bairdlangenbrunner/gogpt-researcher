@@ -1,0 +1,675 @@
+{
+ "sources": {
+  "danr-registry": {
+   "status": "searched",
+   "how": "Read the harvest of all 2,277 registry rows and the list of 40 power-like facilities that match no GEM plant. Opened the inspection reports on disk and the one for Ben French. Added EIA-860M sums for plants without documents.",
+   "found": "One missing plant, Ben French (110 MW, an add). Faulkton 2.75 MW, Lake Preston 28 MW, Wessington Springs two 2 MW engines, Lennox one 755 horsepower engine, Clark 2.7 MW, Yankton 13.4 MW and Ft. Pierre 6.0 MW are all under 50 MW. The Southeastern Electric Cooperative and West River Electric sites, the Black Hills operations centers, the biogas, ethanol and store sites have no document online or list engines of a few hundred kilowatts, and none appears in EIA-860M, which lists generators of 1 MW or more. Big Stone Energy Storage is a battery. Remuda and Highwire in Harding County have no documents online.",
+   "read": [
+    "https://sdgis.sd.gov/host/rest/services/Facilities_NR34/MapServer/0/query",
+    "batches/us-sd/harvest/facilities.json",
+    "scopes/us-sd/work/permits/_unmatched.md"
+   ],
+   "date": "2026-12-08"
+  },
+  "danr-documents": {
+   "status": "searched",
+   "how": "Read the inspection reports for Ben French, Faulkton, Lake Preston, Lennox, Wessington Springs and Lange. Asked for the others in the registry and got the notice that the department must be contacted.",
+   "found": "Ben French inspection gives the unit table. Lange permits and statements of basis, and the files for Remuda, Highwire, Big Stone Energy Storage and several others, are not served by the site. A person must ask the department for them. The documents for Lange Generating Station, Remuda Energy Development and Highwire Energy Partners in Harding County, and Big Stone Energy Storage are not served by the department's document site. Each was then searched by name in the registry list, the commission dockets, the federal generator table and the news. Lange is covered by the commission filings for Lange II. Big Stone Energy Storage is a battery in docket EL25-015. Remuda and Highwire are not in the federal generator table, which lists every generator of 1 MW or more, and no news or docket names generators there.",
+   "read": [
+    "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300001&Document=Inspection",
+    "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004607700010&Document=Inspection"
+   ],
+   "date": "2026-12-08",
+   "human_wall": "A person asks the Department of Agriculture and Natural Resources Air Quality Program (605-773-3151) for the permits and statements of basis the registry lists but the document site does not serve: Lange Generating Station in Rapid City, Remuda Energy Development and Highwire Energy Partners in Harding County, and Big Stone Energy Storage. The person saves each PDF. No script signs in with anyone's account."
+  },
+  "danr-notices": {
+   "status": "searched",
+   "how": "Read the notice feed harvest dated December 8, 2026.",
+   "found": "Seven open notices, none for a power plant, engine fleet or data center.",
+   "read": [
+    "batches/us-sd/harvest/facilities.json",
+    "scopes/us-sd/work/permits/_notices.md"
+   ],
+   "date": "2026-12-08"
+  },
+  "puc-dockets": {
+   "status": "searched",
+   "how": "Settled the 18 dockets that match no GEM plant. Tariff and rate dockets EL24-002, EL24-022, EL25-002, EL25-022, EL25-025, EL26-001, EL26-016, EL26-020 are not about plants. EL24-027 and EL24-028 are the Leola data center service dockets with no generator. EL25-015 is a service agreement for Big Stone South Energy Storage, a battery. EL25-030 is a 230 kV line in Haakon County. EL26-008 is the Black Hills blockchain service agreement. EL26-013 is the retirement accounting of Glen Ullin Station 6, which is in North Dakota. EL26-021 is a very large customer class for Otter Tail. The three ten-year plans for Montana-Dakota, Otter Tail and Xcel list no new South Dakota gas plant.",
+   "found": "No new gas plant from the unmatched dockets. Toronto docket EL25-028 was withdrawn on November 4, 2026.",
+   "read": [
+    "batches/us-sd/harvest/psc_dockets.json",
+    "https://puc.sd.gov/minutes/2026/1104.aspx"
+   ],
+   "date": "2026-12-08"
+  },
+  "puc-ten-year-plans": {
+   "status": "searched",
+   "how": "Read the Otter Tail, Xcel and Montana-Dakota 2026 plans and the Black Hills plan for Ben French and Lange.",
+   "found": "Black Hills plans to retire Ben French in 2027. Otter Tail lists no gas plant proposed. Xcel's one self-build in the expedited process is the Lyon County turbine in Minnesota. Montana-Dakota lists no South Dakota gas plant.",
+   "read": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/mdu2026.pdf"
+   ],
+   "date": "2026-12-08"
+  },
+  "puc-siting": {
+   "status": "searched",
+   "how": "Read Hub City Energy Park docket EL26-031, Toronto docket EL25-028 and its minutes, and the Lange II application.",
+   "found": "Hub City is three turbines, nominal 131 MW gross, in service mid-2030, which matches Aberdeen unit 3. Toronto was withdrawn. Lange II is 99.6 MW.",
+   "read": [
+    "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf",
+    "https://puc.sd.gov/minutes/2026/1104.aspx",
+    "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf",
+    "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Application.pdf"
+   ],
+   "date": "2026-12-08"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Compared the 22 ECHO facilities with the registry and EIA.",
+   "found": "Ben French is the only gas or oil plant of 50 MW or more missing from GEM. Fort Pierre, Madison, Redfield, Clark and Yankton are small engine plants.",
+   "read": [
+    "scopes/us-sd/work/permits/_unmatched.md"
+   ],
+   "date": "2026-12-08"
+  },
+  "queues-miso": {
+   "status": "searched",
+   "how": "Answered all 19 MISO rows in needs_answer.",
+   "found": "J3941 is an add. J3400 is a watch item. The rest hide their fuel and no document names them as gas or oil.",
+   "read": [
+    "https://www.misoenergy.org/api/giqueue/getprojects"
+   ],
+   "date": "2026-12-08"
+  },
+  "queues-spp": {
+   "status": "searched",
+   "how": "Answered ERAS-2025-035.",
+   "found": "It is Hub City Energy Park, already in GEM as Aberdeen unit 3.",
+   "read": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "date": "2026-12-08"
+  },
+  "queues-wapa-ugp": {
+   "status": "searched",
+   "how": "Opened the Western Area Power Administration Interconnection Projects page and searched the web.",
+   "found": "No public gas or oil request. The queue file needs a registered OASIS login, which no script uses.",
+   "read": [
+    "https://www.wapa.gov/transmission/interconnection/interconnection-projects/"
+   ],
+   "date": "2026-12-08"
+  },
+  "local-records": {
+   "status": "searched",
+   "how": "Read local_records.md in full, including every lead and the other power or data center mentions. Searched the bodies a script cannot read by name in a web search.",
+   "found": "Aberdeen council records show the Hub City local review committee vote, the data center moratorium and a draft ban. Brookings County and Watertown mention East River only for unrelated items and a one gigawatt solar project. No record names a generator fleet, a gas plant or a data center with generators. Sioux Falls, Brown County commission, Deuel, Beadle and Huron, Codington, Clay and Vermillion records could not be opened by script. A web search for gas plants and generators in those places found nothing beyond the Deuel moratorium and the Toronto referendum. The bodies a script cannot read were searched by name in a web search, for the plant and lead names in their counties. A person can still open each body's meeting page, as the human wall sentence for this source says.",
+   "read": [
+    "batches/us-sd/harvest/local_records.md",
+    "https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_12072026-1502",
+    "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf"
+   ],
+   "date": "2026-12-08"
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "Read every plan in the plan list: the 2026 ten-year plans of Black Hills, Xcel, NorthWestern, Otter Tail and Montana-Dakota, Basin Electric's 2024 ten-year plan and its June 2026 optional resource plan, NorthWestern's 2024 South Dakota resource plan, Otter Tail's 2027 to 2041 Minnesota plan with appendices C, D and I, the Missouri River Energy Services 2027 to 2041 plan and Heartland's 2024 plan.",
+   "found": "One add, Basin Electric's 250 MW simple cycle request in Brookings County. One watch item, Otter Tail's unsited 50 MW of gas for 2031 or 2032. Watertown's 2036 retirement and Angus Anson's 2041 and 2045 retirements. Capacity questions on Aberdeen 2, Bob Glanzer and Astoria, and a retirement question on Spirit Mound.",
+   "read": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2024.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+    "https://northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+    "https://efiling.web.commerce.state.mn.us/documents/%7B40DA2C9E-0000-C931-8D60-70AABDFE9491%7D/download?contentSequence=0&rowIndex=3&r=5",
+    "https://efiling.web.commerce.state.mn.us/documents/%7B30DA2C9E-0000-CE96-B999-B1EEFB1BB29D%7D/download?contentSequence=0&rowIndex=8&r=5",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/mdu2026.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BasinElectric2024.pdf",
+    "https://efiling.web.commerce.state.mn.us/documents/%7BD04A009F-0000-C415-B1B5-74B2533C247F%7D/download?contentSequence=0&rowIndex=1&r=4",
+    "https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2",
+    "https://heartlandenergy.com/wp-content/uploads/2024/07/Heartland-IRP-Final-Approved-24.pdf"
+   ],
+   "date": "2026-12-08"
+  },
+  "sd-large-load-law": {
+   "status": "searched",
+   "how": "Opened the commission's large load page and read the large load dockets in the commission harvest: EL26-021, Otter Tail's very large customer class, and EL26-008, the Black Hills blockchain service agreement, with the Black Hills blockchain tariff page.",
+   "found": "The large load page is an education session page. The large load dockets set rates and service terms for customers on the grid. None names on-site generation, so the large load rules add no plant.",
+   "read": [
+    "https://puc.sd.gov/pucevents/LargeLoad.aspx",
+    "https://www.blackhillsenergy.com/sd-blockchain",
+    "batches/us-sd/harvest/psc_dockets.json"
+   ],
+   "date": "2026-12-08"
+  },
+  "eia-860m": {
+   "status": "searched",
+   "how": "Read the Operating, Planned, Retired and Canceled or Postponed sheets of the October 2026 EIA-860M file for South Dakota and summed every gas or oil plant.",
+   "found": "Every gas or oil plant of 50 MW or more is in GEM except Ben French (110 MW, plant 3325), proposed as a new plant. The Aberdeen turbines due in December 2026 and the old Aberdeen unit 1 are proposed as new units. Huron (plant 3344) retired its 42.9 MW unit in 2019 and its 15 MW unit in 2022, under the threshold. NorthWestern's 'Future CT' (plant 7956, two 28 MW units) sits on the canceled or postponed sheet with no site or year and is noted on the NorthWestern plan placeholder. The rest are small engine plants under 25 MW.",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-08"
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Read the data center fleet list from the permit harvest, which has no South Dakota site, then the Leola docket EL24-027 and its conditional use permit, the Applied Digital Toronto campus reporting, the Gemini Sioux Falls campus, the Aberdeen moratorium records and the Black Hills blockchain tariff.",
+   "found": "No data center in South Dakota has an air permit, a generator list or an on-site plant on record. Each lead is answered under data_centers.",
+   "read": [
+    "https://puc.sd.gov/commission/dockets/electric/2024/EL24-027/CondUsePermit.pdf",
+    "https://www.newsfromthestates.com/article/one-data-center-project-unchanged-while-another-doesnt-make-sense-after-rejected-incentives",
+    "https://www.blackhillsenergy.com/sd-blockchain",
+    "https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_12072026-1502"
+   ],
+   "date": "2026-12-08"
+  },
+  "industrial-cogeneration": {
+   "status": "searched",
+   "how": "Read the October 2026 EIA-860M Operating sheet for every South Dakota industrial generator and the state air registry rows for ethanol, biogas, meat packing and cement sites.",
+   "found": "The industrial gas and oil generators are all small: POET Hudson 3.6 MW, POET Mitchell 3.9 MW, Valley Queen Cheese 4.5 MW and State Auto Insurance 1.7 MW. The registry's ethanol and biogas sites list engines of a few hundred kilowatts. None comes near 50 MW.",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://sdgis.sd.gov/host/rest/services/Facilities_NR34/MapServer/0/query"
+   ],
+   "date": "2026-12-08"
+  },
+  "state-news": {
+   "status": "searched",
+   "how": "Searched the web for South Dakota news on gas plant, power plant, data center and generator stories since 2024, and followed each to a filing.",
+   "found": "The stories cover Hub City Energy Park, Lange II, the Toronto referendum, the Leola, Applied Digital and Gemini data centers and the Harding County crypto operation. Each was followed to its docket or permit and answered elsewhere in this file. No story names another gas or oil plant.",
+   "read": [
+    "https://www.newsfromthestates.com/article/one-data-center-project-unchanged-while-another-doesnt-make-sense-after-rejected-incentives",
+    "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/"
+   ],
+   "date": "2026-12-08"
+  }
+ },
+ "queues": {
+  "MISO J3400": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001025778",
+   "evidence": "Hybrid simple cycle combustion turbine, 142.2 MW, Deuel County, Astoria 345kV substation, queued March 20, 2024. The Toronto plant's owners said in their October 26, 2026 motion in docket EL25-028 that their new site keeps their current queue position, and their July 2026 resource plan gives Toronto as a 142 MW gas turbine. This is Toronto's request. The question on the Toronto plant says so."
+  },
+  "MISO J4479": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 320 MW, Otter Tail Power as transmission owner, no county or connection point shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO J4492": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO hides the fuel for this request. 1,200 MW at Coyote Switchyard Center 345kV for Montana-Dakota Utilities. Coyote Station and Center are in North Dakota, not South Dakota. The Montana-Dakota ten-year plan lists no South Dakota gas plant."
+  },
+  "MISO J4375": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 250 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO J4453": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 200 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO J4374": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 250 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO J4422": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO hides the fuel for this request. 350 MW at Greenwood-Rapson 345kV in Clinton County. There is no Clinton County in South Dakota. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026, Section 5, says Otter Tail has no energy conversion facilities under construction or proposed, only two solar plants and a battery. No document names this request as gas or oil, so nothing is added."
+  },
+  "MISO J4240": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 250 MW at Big Stone South 345 kV in Grant County. The queue site interconnection.fyi lists it as active with no size or fuel. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO J4311": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 200 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO J4335": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO hides the fuel for this request. 343 MW for Missouri River Energy Services at Alexandria-Bison 345kV in Clay County. That line runs from Alexandria, Minnesota to Bison, North Dakota, so the county is the Minnesota one. No Missouri River Energy Services plan names a South Dakota gas plant here."
+  },
+  "MISO J4366": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO hides the fuel for this request. 343 MW for Missouri River Energy Services at Alexandria-Bison 345kV in Clay County, same site as J4335 and not in South Dakota."
+  },
+  "MISO S1160": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. No size shown, no cycle, Otter Tail Power as transmission owner. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO R1000": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "103.1 MW at R.M. Heskett Station in Morton County for Montana-Dakota Utilities, status Done and in service 2022-10-01. Heskett Station is in Mandan, North Dakota. Not a South Dakota plant."
+  },
+  "MISO J3941": {
+   "decision": "add",
+   "record_id": "us-sd:new:astoria-345kv-substation-power-station",
+   "plant_id": "",
+   "evidence": "1,144 MW simple cycle gas turbine request at the Astoria 345kV substation in Deuel County, in service 2030-05-01."
+  },
+  "MISO J4297": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 200 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO J4280": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 245.8 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO J4300": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 238.7 MW, no county shown. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO S1047": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 120 MW at Big Stone South 230kV in Codington County, no cycle, in service date 2026-11-01. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "MISO S1046": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. 120 MW at Big Stone South 230kV in Codington County, status Done. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  },
+  "SPP ERAS-2025-035": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402140",
+   "evidence": "127.7 MW combustion turbine for NorthWestern at the Siebrecht 115 kV substation near Aberdeen. It is Hub City Energy Park, which GEM holds as Aberdeen unit 3 (131.1 MW). The commission application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf says three simple cycle turbines of a nominal 131 MW gross, in service mid-2030."
+  },
+  "market WAPA UGP": {
+   "decision": "read_by_hand",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects hides the fuel for this request. The Western Area Power Administration Interconnection Projects page at https://www.wapa.gov/transmission/interconnection/interconnection-projects/ lists Upper Great Plains projects with South Dakota environmental reviews: Big Stone II, Deer Creek, Groton, East Side Peaking and several wind farms, last modified April 28, 2025. None is a new gas or oil project. The queue file itself sits behind a registered login on OASIS, which no script uses. A 2026 web search found no gas or oil request for South Dakota on a Western queue. The Otter Tail Power ten-year plan filed with the South Dakota commission in July 2026 at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Section 5 on page 8, says Otter Tail has no energy conversion facility under construction or proposed in South Dakota, only two solar plants and a battery. Otter Tail's Minnesota resource plan of May 2026 adds 50 MW of gas with no site. No commission docket, air permit or news story names a gas or oil plant for this request."
+  }
+ },
+ "ids_followup": {
+  "3325": {
+   "decision": "add",
+   "evidence": "Ben French, Pennington County, 110 MW operating in the EIA-860M file for October 2026. Added as a new plant.",
+   "gem_plant_id": "",
+   "record_id": "us-sd:new:ben-french-power-station"
+  },
+  "69102": {
+   "decision": "already_in_gem",
+   "evidence": "Toronto Power Plant, four 36.3 MW turbines, 145.2 MW. GEM holds it as MRES Toronto Power Plant. See the status question.",
+   "gem_plant_id": "L100001025778"
+  },
+  "3338": {
+   "decision": "already_in_gem",
+   "evidence": "Aberdeen CT, 111 MW operating plus 32 MW planned in the EIA-860M file for October 2026. GEM holds Aberdeen power station. The Hub City Energy Park is the 131 MW project. The 32 MW planned rows belong to the per-plant researcher.",
+   "gem_plant_id": "L100000402140"
+  },
+  "3341": {
+   "decision": "below_threshold",
+   "evidence": "Clark, Clark County, 2.7 MW in the EIA-860M file for October 2026.",
+   "gem_plant_id": ""
+  },
+  "3342": {
+   "decision": "below_threshold",
+   "evidence": "Faulkton, 2.7 MW. The inspection at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004604900001&Document=Inspection lists one 1968 Fairbanks Morse diesel of 2,750 kilowatts.",
+   "gem_plant_id": ""
+  },
+  "3352": {
+   "decision": "below_threshold",
+   "evidence": "Lake Preston, Otter Tail Power, 24.1 MW in EIA and 28 MW maximum in the inspection at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004607700010&Document=Inspection, which says 'Actual capacity is 26 MW during winter months'.",
+   "gem_plant_id": ""
+  },
+  "8034": {
+   "decision": "below_threshold",
+   "evidence": "Yankton, NorthWestern, 4 generators totaling 13.4 MW in the EIA-860M file for October 2026.",
+   "gem_plant_id": ""
+  },
+  "56148": {
+   "decision": "below_threshold",
+   "evidence": "Ft. Pierre, 3 generators totaling 6.0 MW in the EIA-860M file for October 2026.",
+   "gem_plant_id": ""
+  }
+ },
+ "data_centers": {
+  "leola-data-center": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Leola Data Center LLC is a 50 MW data center on about 2 acres next to the Montana-Dakota substation in McPherson County. The county conditional use permit at https://puc.sd.gov/commission/dockets/electric/2024/EL24-027/CondUsePermit.pdf says Montana-Dakota would serve its full electric needs up to 50 MW. No filing in docket EL24-027 names a generator, backup engine or on-site plant. The state air registry has no facility for it. Docket closed September 11, 2026.",
+   "checked": "2026-12-08"
+  },
+  "applied-digital-toronto": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Applied Digital proposed a 430 MW campus near Toronto in Deuel County and then dropped it for lack of tax incentives, per https://www.newsfromthestates.com/article/one-data-center-project-unchanged-while-another-doesnt-make-sense-after-rejected-incentives. No air permit or generator list exists for it. The Deuel County commission and planning records do not load for a script (deuelcounty.org and deuelcountysd.gov refuse connections, and the county clerk posts agendas only in the Clear Lake newspaper), so they were searched by name for Applied Digital in a web search, which found only the news report. The Aberdeen city council agenda of October 19, 2026 names Applied Digital in its data center moratorium discussion and names no generators.",
+   "checked": "2026-12-08"
+  },
+  "gemini-sioux-falls": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Gemini Data Center SD LLC plans a campus of up to 500 MW northeast of Sioux Falls supplied through Xcel Energy's transmission system, with earliest energization in late 2028. I found no air permit, generator list or on-site plant in the registry, the commission dockets or news. The Sioux Falls council and planning records cannot be read by a script and no filing on generators turned up in a web search.",
+   "checked": "2026-12-08"
+  },
+  "aberdeen-data-center-moratorium": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Aberdeen has a data center moratorium extended to July 1, 2027 and a draft ordinance banning data centers and crypto mining, referred to the planning commission on December 7, 2026. The council agendas name no data center developer with generators, though Applied Digital appears on the October 19, 2026 agenda in the moratorium discussion.",
+   "checked": "2026-12-08"
+  },
+  "black-hills-blockchain-and-flexible-load": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Black Hills tariff docket EL26-008 and the page at https://www.blackhillsenergy.com/sd-blockchain cover interruptible service to blockchain loads on the grid. No customer with on-site generation is named. The Rapid City council and planning commission records and the Pennington County commission records since January 2024, read in the local records harvest, name no blockchain or data center site with generators.",
+   "checked": "2026-12-08"
+  },
+  "madison-and-harding-county-crypto-mining": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The Madison digital currency mining plan uses city electric service. The Harding County crypto operation that burned well gas folded in January 2023 according to a news report. The registry rows for Remuda Energy Development and Highwire Energy Partners in Harding County have no documents online, so no generator count is known. Madison city records and Harding County commission records have no archive a script reaches, so both were searched by name in a web search. That search found the Madison city plan and the news report only, and neither names a generator.",
+   "checked": "2026-12-08"
+  }
+ },
+ "irp_plans": {
+  "plan Black Hills Power": {
+   "status": "read",
+   "evidence": "Read the 2026 ten-year plan filed July 1, 2026 and the 2024 plan, 15 pages each. The only plants are Ben French (four 25 MW combustion turbines and five 2 MW diesels, all retiring in 2027), Lange (40 MW turbine, no retirement) and Lange II (six 16.6 MW dual-fuel engines, 99.6 MW). The page named Exhibit 2 is a map; the resource plan itself is not attached. Lange II matches GEM unit IC-Lange Generating 2. Ben French is staged as a new plant by the records task.",
+   "pages": "2026 plan: all 15 pages read; plants on pages 4 to 6, map on page 15. 2024 plan: pages 4 to 6, 9 and 15 read, the rest searched.",
+   "date": "2026-07-01",
+   "documents": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2024.pdf"
+   ],
+   "read_by_hand": "Both documents loaded; page 15 of the 2026 plan is a picture map and was read by eye.",
+   "newer_checked": "The 2026 plan is the newest ten-year plan. Docket EL26-024 of August 2026 only amends a rate rider for Lange II. The company resource plan named in the 2024 plan was searched for in the commission record and on the web and was not found.",
+   "gas_resources": [
+    "Ben French 4 turbines 100 MW and 5 diesels 10 MW retire 2027",
+    "Lange 40 MW operating",
+    "Lange II six engines 99.6 MW 2026"
+   ],
+   "names_checked": [
+    "Ben French is covered by the record us-sd:new:ben-french-power-station",
+    "Lange II is unit IC-Lange Generating 2 at L100001047892"
+   ],
+   "additions": [
+    {
+     "what": "Lange II six dual-fuel engines, 99.6 MW, 2026",
+     "plant_id": "L100001047892"
+    },
+    {
+     "what": "Ben French, four turbines and five diesels, retire 2027",
+     "record_id": "us-sd:new:ben-french-power-station"
+    }
+   ],
+   "options": []
+  },
+  "plan Xcel Energy (Northern States Power Company, Minnesota)": {
+   "status": "read",
+   "evidence": "Read the generation sections of the 31-page 2026 ten-year plan, including the picture tables on pages 5, 7, 8, 10 and 11. Xcel's only South Dakota gas plant is Angus Anson. The new gas is the 420 MW Lyon County turbine in Minnesota for December 2028. Other new resources are batteries, solar and wind and none is gas.",
+   "pages": "Pages 4 to 11, 27 and 28 read; pages 12 to 26 and 29 to 31 searched.",
+   "date": "2026-07-01",
+   "documents": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf"
+   ],
+   "read_by_hand": "Pages 5, 7, 8, 10 and 11 are pictures and were read by eye.",
+   "newer_checked": "The 2026 plan is the newest. The Minnesota 2024 resource plan and its October 2024 settlement are older than the ten-year plan and the ten-year plan restates the gas result.",
+   "gas_resources": [
+    "Angus Anson units 2, 3, 4 at 109, 109 and 168 MW",
+    "Lyon County combustion turbine 420 MW in Minnesota"
+   ],
+   "names_checked": [
+    "Angus Anson at L100000402135"
+   ],
+   "additions": [
+    {
+     "what": "Angus Anson units, existing",
+     "plant_id": "L100000402135"
+    }
+   ],
+   "options": [
+    {
+     "what": "Lyon County combustion turbine, 420 MW, December 2028",
+     "why_not": "The turbine is in Lyon County, Minnesota, outside South Dakota, so it belongs to another state's batch."
+    }
+   ]
+  },
+  "plan NorthWestern Energy South Dakota": {
+   "status": "read",
+   "evidence": "Read the 2026 ten-year plan (14 pages) and the full 2024 South Dakota resource plan (72 pages). Aberdeen 3, now Hub City Energy Park, is three turbines of about 131 MW for 2030 and matches Aberdeen unit 3. The Aberdeen 1 replacement is two turbines for 33 MW at the end of 2026. The 2024 base case adds a 55 MW frame turbine in 2034 and a 150 MW combined cycle at the end of 2035, which are GEM's two plan placeholder plants. The early coal retirement and nuclear cases add more frame turbines and a 56 MW engine set in 2030 to 2035. No option names a site. Aberdeen 2 is 60 MW and Bob Glanzer 58 MW in the plan, so two questions are staged.",
+   "pages": "2026 plan: all 14 pages. 2024 plan: 20, 25, 44 to 66 read; other pages searched and skimmed. The sensitivity results on pages 57 to 59 are figures with no table.",
+   "date": "2026-07-01",
+   "documents": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+    "https://northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+   ],
+   "read_by_hand": "The 2024 plan was not in the harvest. It was downloaded from NorthWestern's site and read.",
+   "newer_checked": "The 2026 ten-year plan is the newest South Dakota filing. NorthWestern filed a Montana resource plan in April 2026. No later South Dakota plan was found by web search on 2026-12-08; the next one is not due yet.",
+   "gas_resources": [
+    "Aberdeen 3 131 MW 2030",
+    "Aberdeen 1 replacement 33 MW 2026",
+    "base case 55 MW 2034 and 150 MW 2035",
+    "coal retirement cases 55 MW frame turbines 2033 to 2035"
+   ],
+   "names_checked": [
+    "Hub City Energy Park is Aberdeen unit 3 at L100000402140",
+    "the Aberdeen 1 replacement is staged as new units by the Aberdeen plant task"
+   ],
+   "additions": [
+    {
+     "what": "Aberdeen 3 (Hub City Energy Park), 131 MW, 2030",
+     "plant_id": "L100000402140"
+    },
+    {
+     "what": "Aberdeen 1 replacement, two turbines, 33 MW, 2026",
+     "plant_id": "L100000402140"
+    }
+   ],
+   "options": [
+    {
+     "what": "Base case 55 MW frame turbine in 2034",
+     "plant_id": "L100001047907"
+    },
+    {
+     "what": "Base case 150 MW combined cycle at the end of 2035",
+     "plant_id": "L100001082471"
+    },
+    {
+     "what": "Early coal retirement cases, frame turbines in 2030 to 2035",
+     "why_not": "These cases are studies of coal retirement with no site and no decision, and the plan says no carbon-emitting plant is added after 2035."
+    },
+    {
+     "what": "Yankton engines replacement",
+     "why_not": "The Yankton engines are 13.6 MW, under the add threshold, and the plan only says a replacement may follow a later request for proposals."
+    }
+   ]
+  },
+  "plan Otter Tail Power Company": {
+   "status": "read",
+   "evidence": "Read the 2026 South Dakota ten-year plan (existing and proposed facilities) and, from Minnesota docket E017/RP-26-90 filed May 15, 2026, the filed plan, Appendix C existing resources, Appendix D potential resources and Appendix I sensitivities. Astoria is 245 MW summer and 286 MW at the interconnection limit. Lake Preston is a 20.4 MW fuel oil turbine. The preferred plan adds 50 MW of natural gas in 2031 or 2032 with no site named, and the ten-year plan says Otter Tail has no proposed facility in South Dakota. The gas is a watch item with case not committed. Astoria capacity in GEM is 349 MW and is staged as a question.",
+   "pages": "Ten-year plan pages 5 to 8, 23, 24 read, rest searched. Minnesota plan pages 6, 10, 20, 21, 28, 41, 60 read, rest searched. Appendix C pages 5 and 6, Appendix D pages 4 to 9, Appendix I pages 1 to 5.",
+   "date": "2026-05-15",
+   "documents": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+    "https://efiling.web.commerce.state.mn.us/documents/%7B40DA2C9E-0000-C931-8D60-70AABDFE9491%7D/download?contentSequence=0&rowIndex=3&r=5",
+    "https://efiling.web.commerce.state.mn.us/documents/%7B30DA2C9E-0000-CE96-B999-B1EEFB1BB29D%7D/download?contentSequence=0&rowIndex=8&r=5"
+   ],
+   "read_by_hand": "The harvest had only the ten-year plan. The Minnesota plan was found on the company page and the Minnesota eFiling site and read.",
+   "newer_checked": "The Minnesota plan filed May 15, 2026 is the newest. The next plan is due in North Dakota in 2027.",
+   "gas_resources": [
+    "Astoria 245 MW summer 286 MW limit",
+    "Lake Preston 20.4 MW fuel oil",
+    "new 50 MW natural gas 2031 to 2032, no site"
+   ],
+   "names_checked": [
+    "Astoria at L100000402392",
+    "Lake Preston is 20.4 MW, under the threshold, no GEM plant"
+   ],
+   "additions": [
+    {
+     "what": "Astoria turbine, existing",
+     "plant_id": "L100000402392"
+    }
+   ],
+   "options": [
+    {
+     "what": "New 50 MW natural gas plant, 2031 to 2032",
+     "why_not": "No site is named and the commission has not approved it, so it is a watch item named Otter Tail Power 2031 natural gas plant with case not committed."
+    }
+   ]
+  },
+  "plan Montana-Dakota Utilities Co": {
+   "status": "read",
+   "evidence": "Read the 2026 ten-year plan. Montana-Dakota owns no gas or oil plant in South Dakota. Its South Dakota interest is 22.7 percent of the coal Big Stone plant. Its turbines and engines are in North Dakota and Montana. The only proposed plant is a wind purchase. The large data center loads are in North Dakota.",
+   "pages": "Pages 4 to 10, 13 and 14 read in full; 11, 12 and 15 to 17 read as text.",
+   "date": "2026-07-01",
+   "documents": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/mdu2026.pdf"
+   ],
+   "read_by_hand": "The document loaded.",
+   "newer_checked": "The 2026 ten-year plan is the newest. The company's North Dakota and Montana resource plans of 2024 cover plants outside South Dakota and the next plan is due in July 2027.",
+   "gas_resources": [
+    "Heskett 3 and 4 88 MW each in North Dakota",
+    "Montana engines and turbines"
+   ],
+   "names_checked": [
+    "Big Stone Power Plant at L100000104183 is coal and needs no action"
+   ],
+   "additions": [],
+   "options": []
+  },
+  "plan Basin Electric Power Cooperative": {
+   "status": "read",
+   "evidence": "Read the 2024 South Dakota ten-year plan and the 2026 optional resource plan filed June 25, 2026 in Minnesota docket 25-266, which contains the 2026 South Dakota ten-year plan filing. New South Dakota gas: a 250 MW simple cycle natural gas project in Brookings County entered in the Midcontinent expedited study, with a decision expected in July 2026. It is staged as a new plant. New gas elsewhere: Bison in North Dakota (2029 and 2030) and a study with NextEra in North Dakota. Spirit Mound drops out of the 2026 resource tables from 2036 with no retirement decision, so a question is staged.",
+   "pages": "2024 plan pages 6 to 8, 17 to 23, 29, 30. 2026 plan pages 3 to 12, 17 to 19, 101 to 107.",
+   "date": "2026-06-25",
+   "documents": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BasinElectric2024.pdf",
+    "https://efiling.web.commerce.state.mn.us/documents/%7BD04A009F-0000-C415-B1B5-74B2533C247F%7D/download?contentSequence=0&rowIndex=1&r=4"
+   ],
+   "read_by_hand": "The 2026 plan was not in the harvest. It was downloaded from the Minnesota eFiling site and read.",
+   "newer_checked": "The 2023 resource plan itself was not found on Basin's site or in a docket. The June 2026 optional plan is the newest found and the next full plan is due in Minnesota in October 2027. The commission's copy of the 2026 South Dakota ten-year plan is not at the usual address; the same text is inside the Minnesota filing.",
+   "gas_resources": [
+    "Brookings County 250 MW simple cycle",
+    "Spirit Mound 135 MW fuel oil",
+    "Groton 188 MW",
+    "Deer Creek 297 MW"
+   ],
+   "names_checked": [
+    "Spirit Mound L100000408874, Groton L100000401739 and Deer Creek L100000401738 are in GEM",
+    "Madison 10 MW diesel purchase is municipal and under the threshold"
+   ],
+   "additions": [
+    {
+     "what": "Brookings County 250 MW simple cycle natural gas project",
+     "record_id": "us-sd:new:basin-electric-brookings-county-power-station"
+    }
+   ],
+   "options": [
+    {
+     "what": "Combined cycle with NextEra for a data center in North Dakota",
+     "why_not": "The project is in Basin Electric's North Dakota service area, outside South Dakota, and no site or size is given."
+    },
+    {
+     "what": "Bison Generation Station, North Dakota, 2029 and 2030",
+     "why_not": "The plant is near Epping, North Dakota, outside South Dakota, and belongs to another state's batch."
+    }
+   ]
+  },
+  "plan Missouri River Energy Services": {
+   "status": "read",
+   "evidence": "Found and read the 2027 to 2041 resource plan filed July 1, 2026 in Minnesota docket ET10/RP-26-241. Toronto Power Plant in Deuel County is a 142 MW natural gas turbine permitted up to 145 MW, approved by the MRES board, in service late 2029 with fuel oil backup, in every case. Watertown Power Plant has 55 MW winter capacity and is expected to retire in 2036. No case adds other gas. Municipal diesel units are in Iowa and Minnesota. A question on the Watertown retirement is staged.",
+   "pages": "Plan body pages 1 to 106 read, with Toronto on 18, 33 and 98, Watertown on 26, 81 and 127; appendices D to M searched.",
+   "date": "2026-07-01",
+   "documents": [
+    "https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2"
+   ],
+   "read_by_hand": "The harvest had no document. The plan was found on the Minnesota commission list and downloaded from the Minnesota eFiling site.",
+   "newer_checked": "The harvest said the 2026 plan was overdue. The Minnesota list shows docket 26-241 filed July 1, 2026, pending, and the public version was downloaded and read on 2026-12-08.",
+   "gas_resources": [
+    "Toronto 141.7 MW 2029",
+    "Watertown 55 MW retire 2036",
+    "municipal diesel in Iowa and Minnesota"
+   ],
+   "names_checked": [
+    "Toronto Power Plant at L100001025778",
+    "Watertown Power Plant at L100000409228"
+   ],
+   "additions": [
+    {
+     "what": "Toronto Power Plant, up to 145 MW, late 2029",
+     "plant_id": "L100001025778"
+    },
+    {
+     "what": "Watertown Power Plant, existing, retire 2036",
+     "plant_id": "L100000409228"
+    }
+   ],
+   "options": []
+  },
+  "plan Heartland Consumers Power District": {
+   "status": "read",
+   "evidence": "Read the June 2024 resource plan. Heartland owns no gas or oil plant and the plan adds none. It buys the Wessington Springs wind farm and a share of a coal unit in Nebraska, contracts 28.5 MW of customer diesel generators and expects a need for 10 to 20 MW of capacity in MISO after the plan period.",
+   "pages": "Pages 4 and 14 to 16 read, the rest searched.",
+   "date": "2024-06",
+   "documents": [
+    "https://heartlandenergy.com/wp-content/uploads/2024/07/Heartland-IRP-Final-Approved-24.pdf"
+   ],
+   "read_by_hand": "The document loaded.",
+   "newer_checked": "The company page lists the June 2024 plan as the newest. No later plan was found on 2026-12-08.",
+   "gas_resources": [
+    "customer diesel generators 28.5 MW under contract"
+   ],
+   "names_checked": [
+    "Wessington Springs diesel units are small customer units with no GEM plant"
+   ],
+   "additions": [],
+   "options": []
+  }
+ },
+ "dedup": {
+  "us-sd:new:ben-french-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearby GEM plant is Lange Generating Station L100001047892 in Rapid City, a 40 MW turbine and the six engine Lange II. Ben French is a separate site at 409 Deadwood Avenue with its own air facility ID. EIA lists it as plant 3325 and Lange as 55478. No other add is in Pennington County. The gem.wiki page named Ben French Power Plant is about the old 25 MW coal unit at this site, which the federal table lists as retired in March 2014. No plant of any fuel in the full database export carries the Ben French name, so the gas turbines need a new plant record."
+  },
+  "us-sd:new:astoria-345kv-substation-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Nearby GEM plants are Astoria (Otter Tail) power station L100000402392, 349 MW, and MRES Toronto Power Plant L100001025778, 145.2 MW, both in Deuel County. J3941 is a different queue request at 1,144 MW and neither source ties it to either plant. No other add in this batch is in Deuel County. The point is set at the existing Astoria plant because the substation sits there, so the distance is zero. The existing plant is one 349 MW turbine from 2021 and J3941 is a separate 1,144 MW request queued in 2025. Toronto, 6.6 km away, holds request J3400, not J3941."
+  },
+  "us-sd:new:basin-electric-brookings-county-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the twelve South Dakota GEM plants and the other adds in this batch. Deer Creek in Brookings County is a 297 MW combined cycle plant that has operated since 2012 and is not a 250 MW simple cycle project. The records task adds the Astoria 345 kV substation project in Deuel County and the Ben French plant in Pennington County, neither in Brookings County. The queue harvest lists no expedited Basin Electric row for this state."
+  }
+ }
+}

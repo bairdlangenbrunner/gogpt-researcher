@@ -1,0 +1,447 @@
+{
+  "_about": "Queue settings for pull_queues.py --state CA. name is the State/Province value in the GEM export. California's grid is run by the California ISO (CAISO), which has no reader in pull_queues.py: its public queue report is an Excel file read by hand and answered in coverage.json under queues as market CAISO. The Berkeley Lab Queued Up file is read for the California rows of CAISO, LADWP (Los Angeles Department of Water and Power), IID (Imperial Irrigation District), SMUD (Sacramento Municipal Utility District), and the neighbors that list California projects (PacifiCorp, WAPA-SN, NVE, BPA). The file runs about a year behind, so each public utility's own queue is checked by hand for newer requests and answered under queues as market LADWP, market SMUD and market IID. Entity codes were read from work/lbnl/LBNL_Ix_Queue_Data_File_thru2025.xlsx on 2026-12-08 (rows with state CA). owner is the California transmission owners and public utilities whose state-blank entries are California's. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. A county-only match is never a known match. The known table below is generated from plant names; Stage B should hand-check the ones that are common words.",
+  "state": "CA",
+  "name": "California",
+  "markets": [
+    "CAISO",
+    "LADWP",
+    "IID",
+    "SMUD",
+    "PacifiCorp",
+    "WAPA-SN",
+    "NVE",
+    "BPA"
+  ],
+  "lbnl_entities": {
+    "CAISO": "CAISO",
+    "LADWP": "LADWP",
+    "IID": "IID",
+    "SMUD": "SMUD",
+    "PacifiCorp": "PacifiCorp",
+    "WAPA-SN": "WAPA-SN",
+    "NVE": "NVE",
+    "BPA": "BPA"
+  },
+  "owner": "pacific gas|^pg&e|southern california edison|^sce\\b|san diego gas|^sdg&e|los angeles department of water|^ladwp|sacramento municipal|^smud|imperial irrigation|^iid\\b|silicon valley power|city of santa clara|glendale|burbank|pasadena|riverside public|anaheim|turlock|modesto|northern california power|southern california public power|roseville|redding|vernon|colton",
+  "shared_owner": "",
+  "pjm_states": [],
+  "known": {
+    "L100001080999": [
+      "1977 saturn"
+    ],
+    "L100000401551": [
+      "agua mansa"
+    ],
+    "L100000402390": [
+      "alamitos"
+    ],
+    "L100000402531": [
+      "algonquin power sanger"
+    ],
+    "L100000402333": [
+      "almond"
+    ],
+    "L100000407495": [
+      "altagas ripon"
+    ],
+    "L100001048030": [
+      "badger creek"
+    ],
+    "L100000407493": [
+      "barre"
+    ],
+    "L100001048029": [
+      "bear mountain"
+    ],
+    "L100000401701": [
+      "blythe"
+    ],
+    "L100000407482": [
+      "ce\\&p imperial valley 1"
+    ],
+    "L100000401776": [
+      "ces placerita"
+    ],
+    "L100001042966": [
+      "ctv net"
+    ],
+    "L100000401531": [
+      "calpeak power border"
+    ],
+    "L100000401532": [
+      "calpeak power enterprise"
+    ],
+    "L100000401533": [
+      "calpeak power panoche"
+    ],
+    "L100000401534": [
+      "calpeak power vaca dixon"
+    ],
+    "L100000401539": [
+      "canyon power plant"
+    ],
+    "L100000401588": [
+      "carlsbad"
+    ],
+    "L100000401605": [
+      "carson ice\\-gen"
+    ],
+    "L100000401648": [
+      "carson cogeneration power station"
+    ],
+    "L100000407481": [
+      "center hybrid power station"
+    ],
+    "L100001048041": [
+      "chalk cliff"
+    ],
+    "L100000409215": [
+      "chowchilla ii"
+    ],
+    "L100001048104": [
+      "clearwater"
+    ],
+    "L100000402183": [
+      "colusa"
+    ],
+    "L100000401606": [
+      "cosumnes"
+    ],
+    "L100001048081": [
+      "creed"
+    ],
+    "L100000401645": [
+      "crockett"
+    ],
+    "L100001048079": [
+      "cuyamaca peak energy plant"
+    ],
+    "L100000407470": [
+      "delano energy center"
+    ],
+    "L100000401845": [
+      "delta"
+    ],
+    "L100000401809": [
+      "donald von raesfeld"
+    ],
+    "L100000401887": [
+      "dynegy moss landing"
+    ],
+    "L100000409273": [
+      "dynegy oakland"
+    ],
+    "L100001048040": [
+      "e f oxnard"
+    ],
+    "L100000407461": [
+      "el cajon"
+    ],
+    "L100000402010": [
+      "el centro"
+    ],
+    "L100000401650": [
+      "el segundo"
+    ],
+    "L100000401543": [
+      "el segundo"
+    ],
+    "L100000401686": [
+      "elk hills"
+    ],
+    "L100000401965": [
+      "ellwood"
+    ],
+    "L100001023563": [
+      "enchanted rock lodi"
+    ],
+    "L100000407460": [
+      "escondido"
+    ],
+    "L100001048099": [
+      "feather river"
+    ],
+    "L100000401651": [
+      "foster wheeler martinez"
+    ],
+    "L100000401647": [
+      "fresno cogeneration partners"
+    ],
+    "L100000402184": [
+      "gateway"
+    ],
+    "L100001081002": [
+      "gilroy data center power station"
+    ],
+    "L100000402470": [
+      "gilroy power plant"
+    ],
+    "L100000401801": [
+      "glenarm"
+    ],
+    "L100000402509": [
+      "goal line"
+    ],
+    "L100001048089": [
+      "goose haven"
+    ],
+    "L100000407446": [
+      "grapeland"
+    ],
+    "L100000401786": [
+      "grayson"
+    ],
+    "L100000407445": [
+      "greenleaf 2"
+    ],
+    "L100000407715": [
+      "hanford energy park emergency"
+    ],
+    "L100000401998": [
+      "harbor cogeneration power station"
+    ],
+    "L100000402051": [
+      "harbor power station"
+    ],
+    "L100000402052": [
+      "haynes"
+    ],
+    "L100000407714": [
+      "henrietta"
+    ],
+    "L100000402105": [
+      "high desert"
+    ],
+    "L100000409208": [
+      "humboldt bay"
+    ],
+    "L100000401692": [
+      "huntington beach"
+    ],
+    "L100000407441": [
+      "indigo"
+    ],
+    "L100000402015": [
+      "inland empire"
+    ],
+    "L100000407437": [
+      "ivanpah 1"
+    ],
+    "L100000407436": [
+      "ivanpah 2"
+    ],
+    "L100000407435": [
+      "ivanpah 3"
+    ],
+    "L100000402439": [
+      "kern river"
+    ],
+    "L100001048096": [
+      "king city"
+    ],
+    "L100000402471": [
+      "king city"
+    ],
+    "L100000401841": [
+      "la paloma"
+    ],
+    "L100000401780": [
+      "lake one"
+    ],
+    "L100001048088": [
+      "lambie"
+    ],
+    "L100000407429": [
+      "larkspur"
+    ],
+    "L100000402132": [
+      "lodi energy center"
+    ],
+    "L100000401590": [
+      "long beach generation"
+    ],
+    "L100000407428": [
+      "los angeles refinery wilmington"
+    ],
+    "L100000402055": [
+      "los esteros"
+    ],
+    "L100000402520": [
+      "los medanos"
+    ],
+    "L100000401540": [
+      "magnolia"
+    ],
+    "L100000401535": [
+      "malaga"
+    ],
+    "L100000401525": [
+      "malburg"
+    ],
+    "L100000407419": [
+      "mariposa"
+    ],
+    "L100000402077": [
+      "marsh landing"
+    ],
+    "L100000407418": [
+      "martinez refining"
+    ],
+    "L100000401607": [
+      "mcclellan"
+    ],
+    "L100000402099": [
+      "mcclure"
+    ],
+    "L100000407417": [
+      "mcgrath"
+    ],
+    "L100001048066": [
+      "mckittrick"
+    ],
+    "L100000401761": [
+      "metcalf"
+    ],
+    "L100000401536": [
+      "midway peaking power station"
+    ],
+    "L100000401643": [
+      "midway sunset"
+    ],
+    "L100000407412": [
+      "mira loma"
+    ],
+    "L100000402267": [
+      "miramar"
+    ],
+    "L100000402278": [
+      "mountainview"
+    ],
+    "L100000402011": [
+      "niland gas turbine plant"
+    ],
+    "L100000402131": [
+      "northern california power agency ct project 2"
+    ],
+    "L100000401781": [
+      "olive power station"
+    ],
+    "L100000402176": [
+      "orange grove"
+    ],
+    "L100000401966": [
+      "ormond beach"
+    ],
+    "L100000402181": [
+      "otay mesa generating"
+    ],
+    "L100000407402": [
+      "oxnard power station"
+    ],
+    "L100000402268": [
+      "palomar"
+    ],
+    "L100000407399": [
+      "panoche peaker power station"
+    ],
+    "L100000402194": [
+      "panoche energy center"
+    ],
+    "L100000401762": [
+      "pastoria"
+    ],
+    "L100000402202": [
+      "pio pico"
+    ],
+    "L100001048103": [
+      "red bluff"
+    ],
+    "L100000402468": [
+      "redding"
+    ],
+    "L100000401693": [
+      "redondo beach"
+    ],
+    "L100000402500": [
+      "richmond"
+    ],
+    "L100000402100": [
+      "ripon generation station"
+    ],
+    "L100000401802": [
+      "riverside"
+    ],
+    "L100000401803": [
+      "roseville energy park"
+    ],
+    "L100000402257": [
+      "russell city"
+    ],
+    "L100000409258": [
+      "sc 1 data center power station"
+    ],
+    "L100000401646": [
+      "sca cogeneration 2"
+    ],
+    "L100000407396": [
+      "segs ix"
+    ],
+    "L100000407395": [
+      "segs viii"
+    ],
+    "L100000401608": [
+      "spa cogeneration 3"
+    ],
+    "L100000402053": [
+      "scattergood"
+    ],
+    "L100000401547": [
+      "sentinel"
+    ],
+    "L100000401641": [
+      "stanton energy reliability center"
+    ],
+    "L100000402307": [
+      "sunrise"
+    ],
+    "L100000401764": [
+      "sutter"
+    ],
+    "L100000402443": [
+      "sycamore"
+    ],
+    "L100000402326": [
+      "thums"
+    ],
+    "L100000402106": [
+      "tracy combined cycle"
+    ],
+    "L100001048072": [
+      "ucla so campus cogen"
+    ],
+    "L100000402456": [
+      "valero refinery cogeneration unit 1"
+    ],
+    "L100000402054": [
+      "valley power station"
+    ],
+    "L100000402365": [
+      "walnut creek energy park"
+    ],
+    "L100000402334": [
+      "walnut"
+    ],
+    "L100000401654": [
+      "watson"
+    ],
+    "L100000402101": [
+      "woodland"
+    ],
+    "L100001048102": [
+      "yuba city"
+    ],
+    "L100000407370": [
+      "yuba city cogeneration partners"
+    ]
+  }
+}

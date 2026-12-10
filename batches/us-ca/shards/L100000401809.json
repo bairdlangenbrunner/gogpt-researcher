@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "plant_id": "L100000401809",
+  "plant_name": "Donald Von Raesfeld power plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:35:54-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401993",
+   "unit_name": "DVR1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 56026, generators CTG1, CTG2 and STG, unit code DVR1, are all listed as Natural Gas Fired Combined Cycle at 50.0, 50.0 and 54.0 MW nameplate. The sum is 154 MW, which matches GEM. No retirement or planned retirement date is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still operating in the October 2026 EIA table, and the capacity matches. Nothing was found on a retirement, mothballing or owner change. The EIA-860M table has no column that says whether a unit is backup power, and I did not find another document that states it. The current value of no was left as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, read from the downloaded file. The Energy Commission dockets, the city records, the queues and the resource plans were read by the scope-wide search for California, which found nothing new for this plant."
+  }
+ ]
+}

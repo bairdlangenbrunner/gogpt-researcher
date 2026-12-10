@@ -158,11 +158,12 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from build_review_package import (_split_urls, additive_value, inline_value,  # noqa: E402
-                                  ref_col_for, validated_tier)
+                                  ref_col_for, validated_tier, value_cols_for)
 from geo import distance_m, fmt5, parse_coord, pin_link, pin_point, valid_point  # noqa: E402
 from paths import gogpt_scoped_csv  # noqa: E402
-from schema_constants import (ADDITIVE_TEXT_COLUMNS, INLINE_SOURCE_COLUMNS,  # noqa: E402
-                              LOCATION_METHODS, RESEARCH_FIELDS)
+from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, INLINE_SOURCE_COLUMNS,  # noqa: E402
+                              LOCATION_METHODS, RESEARCH_FIELDS, is_data_source_column,
+                              milestone_label)
 from review_app.checklist import (  # noqa: E402
     CONCERN_VOCAB, MONITOR_KINDS, name_key, normalize_concern_type)
 
@@ -187,7 +188,7 @@ LOCATION_MOVE_M = 500
 TIER_RANK = {"high": 2, "medium": 1, "low": 0}
 ENTITY_FIELDS = {"Owner(s)", "Operator(s)"}
 TECH_ABBR = {"CC": "combined cycle", "GT": "gas turbine",
-             "AGT": "aeroderivative gas turbine", "ST": "steam turbine",
+             "AGT": "gas turbine", "ST": "steam turbine",
              "IC": "internal combustion",
              "ICCC": "internal combustion combined cycle",
              "ISCC": "integrated solar combined cycle",
@@ -256,6 +257,8 @@ def norm_fuel(v):
 
 def norm_tech(v) -> str:
     s = ws(v)
+    if s.lower() == "aeroderivative gas turbine":
+        return "gas turbine"   # the web form has no aeroderivative option
     return TECH_ABBR.get(s.upper(), s.lower())
 
 
@@ -457,6 +460,11 @@ def build_action(kind, field, value, current, target, ref_col, n_urls,
         # Status Detail carries its own link (Baird 2026-10-08)
         s += (" The source link is part of this text. Do not add it to the "
               "Status Data Source box.")
+    elif n_urls and ref_col == EVIDENCE_KEY:
+        # a name has no Data Source box (schema_constants.IDENTITY_COLUMNS)
+        s += (f" {link_phrase(n_urls).capitalize()} {'are' if n_urls > 1 else 'is'} the "
+              "evidence for the name. A name has no Data Source box, so there is "
+              "no link to add.")
     elif n_urls:
         s += (f" Add {link_phrase(n_urls)} to the {ref_col} box"
               f"{' on each unit' if each_unit else ''}. "
@@ -465,6 +473,43 @@ def build_action(kind, field, value, current, target, ref_col, n_urls,
         s += (" There is no link to add. The note explains how this status "
               "was worked out.")
     return s
+
+
+def split_status_detail(rec):
+    """A Status Detail edit that also dates status steps becomes two records (Baird
+    2026-11-06, after Cooper Unit 3): the Status Detail text alone, which the review page
+    files as minor, and a `<plant>:<unit>:status-timeline` record that holds the milestone
+    entries and the validation answer (check 7), which it files as major. Any other record
+    comes back unchanged, in a list of one. Status records keep their milestones."""
+    if list(rec.get("fields") or {}) != ["Status Detail"] or not rec.get("milestones"):
+        return [rec]
+    rid = rec["record_id"]
+    tl_id = (rid[: -len(":status-detail")] if rid.endswith(":status-detail") else rid) + ":status-timeline"
+    ms = list(rec["milestones"])
+    srcs = [u for m in ms for u in (m.get("sources") or []) if u]
+    steps = "; ".join(f"{m.get('status', '')}, {milestone_label(m) or 'no date'}" for m in ms)
+    timeline = {k: v for k, v in rec.items()
+                if k not in ("fields", "current", "refs", "additive", "action", "researcher_notes",
+                             "applies_to_all_units", "sibling_unit_ids", "sibling_current")}
+    timeline.update({
+        "record_id": tl_id, "fields": {}, "current": {}, "refs": {},
+        "verifications": [v for v in rec.get("verifications") or [] if v.get("url") in srcs],
+        # independent only when the steps' own links come from two publishers
+        "independent": bool(rec.get("independent")) and len({host_of(u) for u in srcs}) > 1,
+        "milestones": ms,
+        "researcher_notes": " ".join(
+            [m.get("note", "") for m in ms if m.get("note")]
+            + [f"The date is in {u}." for u in dict.fromkeys(srcs)]) or rec.get("researcher_notes", ""),
+        "action": (f"In the unit's Milestone Timeline, add this dated step: {steps}. "
+                   "Put the link in the entry's source."),
+    })
+    detail = {k: v for k, v in rec.items() if k != "milestones"}
+    checks = [c for c in rec.get("checks") or [] if c != 7]
+    if checks:
+        detail["checks"] = checks
+    else:
+        detail.pop("checks", None)
+    return [detail, timeline]
 
 
 def merge_plant_question(rec, qa_records, plant_unit_ids):
@@ -542,6 +587,8 @@ class Assembler:
         self.match_no_new_url = 0
         self.downgraded = 0
         self.promoted = 0
+        self.misplaced_remapped = 0
+        self.misplaced_dropped = 0
         self.comparison: dict = {}
         self.unit_notes_used: set[str] = set()
         self.shards: dict = {}
@@ -676,6 +723,34 @@ class Assembler:
             "scope": scope, "note": (fd or {}).get("note", "")}
         self.verdicts[verdict] += 1
 
+    # -- a finding keyed on a Data Source box instead of its value column
+    def remap_finding(self, pid, uid, field, fd, row):
+        """A finding keyed on "Fuel Data Source" is the agent offering a link
+        for that box, usually to replace a dead one (North Dakota, 2026-11-03).
+        It is rekeyed to the value column the box backs, carrying the export's
+        own value, so it stages as a re-verification that merges the link and
+        never changes a value. Returns (value_column, finding, remapped);
+        the column is None when no value column of that box holds the value."""
+        if not is_data_source_column(field):
+            return field, fd, False
+        value = ws(fd.get("value"))
+        fits = [c for c in value_cols_for(field)
+                if not is_blank(row.get(c))
+                and (not value or values_equal(c, row.get(c), value))]
+        if not fits:
+            self.misplaced_dropped += 1
+            self.warnings.append(
+                f"{pid}/{uid}: finding keyed on the {field} box with value {value!r} "
+                "matches no value in the export; skipped")
+            return None, fd, True
+        col = fits[0]
+        self.misplaced_remapped += 1
+        self.warnings.append(f"{pid}/{uid}: finding keyed on the {field} box rekeyed "
+                             f"to {col} as a re-verification")
+        new = dict(fd)
+        new["value"] = row.get(col)
+        return col, new, True
+
     # -- one finding against one unit
     def evaluate(self, field, fd, row):
         value = ws(fd.get("value"))
@@ -802,7 +877,8 @@ class Assembler:
             if additive:
                 rec["additive"] = True
             # a staged status carries its dated milestone entries (Baird 2026-11-02)
-            if field == "Status" and fd.get("milestones"):
+            # (a dated status step staged through Status Detail carries it too, 2026-11-06)
+            if field in ("Status", "Status Detail") and fd.get("milestones"):
                 rec["milestones"] = list(fd["milestones"])
         else:
             return
@@ -815,7 +891,7 @@ class Assembler:
             rec["sibling_unit_ids"] = list(siblings)
             rec["sibling_current"] = {u: (self.export.get(u) or {}).get(field, "")
                                       for u in siblings}
-        self.lanes["updates"].append(rec)
+        self.lanes["updates"].extend(split_status_detail(rec))
 
     # -- per plant
     def plant(self, p):
@@ -845,13 +921,29 @@ class Assembler:
                 self.warnings.append(f"{pid}/{uid}: unit not reported in shard")
                 continue
             row = self.export[uid]
-            findings = su.get("findings") or {}
+            findings = dict(su.get("findings") or {})
+            # a plant-level finding keyed on a Data Source box is answered
+            # unit by unit, since the units may hold different values
+            for field, fd in list(plant_findings.items()):
+                if is_data_source_column(field):
+                    findings.setdefault(field, fd)
             reported = set()
             for field, fd in findings.items():
                 fd = fd or {}
+                field, fd, remapped = self.remap_finding(pid, uid, field, fd, row)
+                if field is None:
+                    continue
                 ev = self.evaluate(field, fd, row)
                 if is_blank(ev["value"]):
                     continue        # an empty finding is treated as not found
+                if remapped:
+                    # only ever a re-verification that merges the new link
+                    if ev["new_urls"]:
+                        self.stage(pid, plant_name, field, fd, uid, ev,
+                                   self.unit_notes_once(uid, su.get("notes")))
+                    else:
+                        self.match_no_new_url += 1
+                    continue
                 reported.add(field)
                 self.compare(pid, plant_name, uid, field, ev["value"], None,
                              fd, "unit")
@@ -880,6 +972,8 @@ class Assembler:
 
         for field, fd in plant_findings.items():
             fd = fd or {}
+            if is_data_source_column(field):
+                continue        # answered per unit above
             evs = {uid: self.evaluate(field, fd, self.export[uid]) for uid in order}
             if not evs:
                 continue
@@ -964,9 +1058,11 @@ class Assembler:
         cur_acc = ws(current["Location accuracy"]).lower()
         lat, lon = parse_coord(values["Latitude"]), parse_coord(values["Longitude"])
         acc = values["Location accuracy"].lower()
+        point_kept = False
         if lat is None or lon is None:
             if (acc or place_new) and cur_lat is not None and cur_lon is not None:
                 lat, lon = cur_lat, cur_lon      # only the accuracy or the place changes
+                point_kept = not acc or acc == cur_acc
             else:
                 self.warnings.append(f"{pid}: location finding without a full point; skipped")
                 return
@@ -1133,6 +1229,9 @@ class Assembler:
             "location_route": ws(meta.get("location_route") or meta.get("route")),
             "location_moved_m": None if moved is None else int(round(moved)),
             "location_needs_review": bool(meta.get("needs_review"))})
+        if point_kept:
+            # only City or county changes; GEM's point and accuracy are carried as they are
+            rec["location_point_kept"] = True
         if checks:
             rec["checks"] = checks
         if any(fds[f].get("irp") for f in keys):
@@ -1338,7 +1437,9 @@ class Assembler:
                     "reverified": sum(bool(r.get("reverified")) for r in recs),
                     "match_no_new_url": self.match_no_new_url,
                     "status_downgraded": self.downgraded,
-                    "tier_promoted": self.promoted})
+                    "tier_promoted": self.promoted,
+                    "box_findings_rekeyed": self.misplaced_remapped,
+                    "box_findings_dropped": self.misplaced_dropped})
             env = {"meta": {"lane": lane, "scope": self.scope(),
                             "generated": generated, "mode": self.mode,
                             "counts": counts},
@@ -1502,6 +1603,9 @@ def main():
     print(f"  match with no new link (no record): {a.match_no_new_url}")
     print(f"  status changes lowered from high to medium: {a.downgraded}")
     print(f"  one fully validated source raised from medium to high: {a.promoted}")
+    if a.misplaced_remapped or a.misplaced_dropped:
+        print(f"  findings keyed on a Data Source box: {a.misplaced_remapped} rekeyed to the "
+              f"value column as re-verifications, {a.misplaced_dropped} dropped")
     print("  records: " + ", ".join(f"{lane}={len(r)}"
                                     for lane, r in a.lanes.items()))
     n_checks = sum(1 for lane in ("updates", "qa") for r in a.lanes[lane] if r.get("checks"))

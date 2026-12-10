@@ -1,0 +1,2968 @@
+{
+  "state": "South Dakota",
+  "postal": "sd",
+  "where": {
+    "kind": "state",
+    "name": "South Dakota",
+    "slug": "south-dakota",
+    "country": "United States",
+    "postal": "sd"
+  },
+  "mode": "update",
+  "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv",
+  "scope": "all",
+  "focus": null,
+  "generated": "2026-12-08T21:36:39-05:00",
+  "plants": [
+    {
+      "plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "brief_path": "batches/us-sd/briefs/L100000402140.md",
+      "unit_ids": [
+        "G100000403256",
+        "G100001093568"
+      ],
+      "n_units": 2,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/Aberdeen_power_station",
+      "n_tasks": 23,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000403256": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100001093568": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"pre-construction\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL25-013 (NorthWestern Energy Public Service Corporation dba NorthWestern Energy’s, filed 2025-04-01): In the Matter of the Filing by NorthWestern Energy Public Service Corporation dba NorthWestern Energy’s Request to Implement a Phase-In Rate Plan Rider. megawatts: Aberdeen Generation Station Replacement of the Aberdeen 1 diesel oil-fueled generation unit (33 MW) was needed due to its age and cost of keeping it operational. in service: The total project cost represents estimated installed cost for a 2022 COD and include Owner’s costs.. retirements: The 2024 IRP contains an evaluation of alternative generation resources to replace base load coal generation units as those plants reach retirement age.. Match: named 20 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL25-038 (applicant not shown, filed 2025-10-31): In the Matter of NorthWestern Energy Public Service Corporation dba NorthWestern Energy’s Notice of Intent to Apply for Permit for an Energy Conversion Facility at Aberdeen, South Dakota. megawatts: NorthWestern proposes to construct, own, and operate a natural gas energy conversion facility consisting of three Solar Titan 350 simple-cycle combustion turbin. in service: Application for Construction Permit On or before April 1, 2026 Begin Pre-Construction Q2 2027 Generation Testing Q4 2029 Commercial Operation Q2 2030 (6) All re. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL26-019 (NorthWestern Energy Public Service Corporation’s dba NorthWestern Energy’s, filed 2026-06-01): In the Matter of NorthWestern Energy Public Service Corporation’s dba NorthWestern Energy’s Petition for Approval of Its 2026 Phase-In Rate Plan Rider Tariff Revisions. megawatts: Aberdeen Generation Station Replacement of the Aberdeen 1 diesel oil-fueled generation unit (28 MW) was needed due to its age and cost of keeping it operational. retirements: The 2024 IRP contains an evaluation of alternative generation resources to replace base load coal generation units as those plants reach retirement age.. Match: named 26 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL26-031 (NorthWestern Energy Public Service Corporation, dba NorthWestern Energy, filed 2026-10-02): In the Matter of NorthWestern Energy Public Service Corporation, dba NorthWestern Energy, for an Energy Conversion Facility Permit to Construct the Hub City Energy Park Natural Gas Generation Facility. megawatts: Project construction costs are subject to change based on the final Project design. 10 DEMAND FOR FACILITY (ARSD CH. 20:10:22:10) 10.1 FACILITY DEMAND NorthWest. in service: With procurements advancing and permitting well underway, construction activities are anticipated to begin in late 2027 or early 2028, with the Project coming o. retirements: The cost of decommissioning the Project is estimated to be in the range of $4 million to $6 million in 2026 dollars, excluding any scrap value.. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: SPP queue entry ERAS-2025-035; Combustion Turbine; 127.7 MW; IA FULLY EXECUTED/ON SCHEDULE; queued 2025-10-02; in service 2029-06-14; point of interconnection Siebrecht 115 kV Substation. A queue entry is a lead, not proof. Cite the queue page: https://opsportal.spp.org/Studies/GIActive",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-12-07 agenda: December 7, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Referral to Planning Commission of proposed ordinance prohibiting data centers and cryptocurrency mining C.\" \"VL-1095. 30 Voice vote to approve, all present voting aye, motion carried. 31 APPROVAL OF THE CITY’S PARTICIPATION IN THE HUB CITY ENERGY PARK City of Aberdeen Council Agenda Page 6 of 121 December 7, 2026 19268 1 LOCAL REVIEW COMMITTEE AT \" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_12072026-1502",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-11-23 agenda: November 23, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Possible approval of the City’s participation in the Hub City Energy Park Local Review Committee at PUC Docket EL26-031 C.\" \"Additional discussion included the format for presenting bills to the Council and 27 recognition of employee milestones. 28 City Attorney Wager provided a recap of the Data Center Ordinance and reviewed the 29 associated timeline.\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_11232026-1498",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-11-23 minutes: November 23, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"VL-1095. 30 Voice vote to approve, all present voting aye, motion carried. 31 APPROVAL OF THE CITY’S PARTICIPATION IN THE HUB CITY ENERGY PARK 19268 1 LOCAL REVIEW COMMITTEE AT PUC DOCKET EL26-031 2 City Attorney Wager discussed the possibl\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_11232026-1498",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-21 agenda: September 21, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Discussion regarding staff reports and direction on drafting data center ordinances B.\" \"Aspire Foundation Inc., Aberdeen 3 Family YMCA, NSU Foundation, Catholic Daughters of the Americas 4 SET PUBLIC HEARING ON SEPTEMBER 21, 2026, at 5:30 p.m. for a Special One-Day 5 License to Sell Alcoholic Beverages:\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_09212026-1476",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-08 minutes: September 8, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Aspire Foundation Inc., Aberdeen 3 Family YMCA, NSU Foundation, Catholic Daughters of the Americas 4 SET PUBLIC HEARING ON SEPTEMBER 21, 2026, at 5:30 p.m. for a Special One-Day 5 License to Sell Alcoholic Beverages:\" \"Roll call vote to approve, 15 all present voting aye, motion carried. 16 APPROVAL OF PUBLIC PARTICIPATION PROCEDURES FOR DATA CENTER 17 PUBLIC INPUT MEETING 18 Deputy Mayor Johnson provided information and discussed guidelines and procedure\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_09082026-1472",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-24 agenda: August 24, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Notice of Special Meeting on Monday, August 31, 2026, at 5:30 p.m. for Input from Business Interests on a Potential Ordinance Regarding Data Centers B.\" \"Roll call vote to approve, 6 all present voting aye, motion carried. 7 DISCUSSION WITH DATA CENTER INDUSTRY REPRESENTATIVES 8 Scott Sandal, Vice President of Sunbird Software, presented information on data center 9 infrastructure.\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08242026-1464",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-17 minutes: August 17, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Roll call vote to approve, 6 all present voting aye, motion carried. 7 DISCUSSION WITH DATA CENTER INDUSTRY REPRESENTATIVES 8 Scott Sandal, Vice President of Sunbird Software, presented information on data center 9 infrastructure.\" \"South Dakota Public Utilities Commission Chairman Chris Nelson discussed 10 electric supply and generation needs for data centers.\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_08172026-1463",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-03 agenda: August 3, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Roll call vote to approve, all 29 present voting aye, motion carried. 30 DISCUSSION AND APPROVAL OF A WORKING TIMELINE FOR POSSIBLE 31 ADOPTION OF A DATA CENTER ORDINANCE City of Aberdeen Council Agenda Page 5 of 67 August 3, 2026 19177 1 C\" \"Hub City Radio, 5 1,695.00;\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08032026-1459",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: 34 more local records name this plant; they are listed under the plant in batches/<tag>/harvest/local_records.md",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "brief_path": "batches/us-sd/briefs/L100001047892.md",
+      "unit_ids": [
+        "G100001054709",
+        "G100001054699"
+      ],
+      "n_units": 2,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/Lange_Generating_Station",
+      "n_tasks": 13,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City",
+        "Major area (prefecture, district)"
+      ],
+      "tasks": {
+        "G100001054709": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100001054699": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10,
+              49
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"construction\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "GEM's point is marked exact, so leave the coordinates alone. These place fields are blank: City, Major area (prefecture, district). Fill them from a document or the project's location. Local area and Major area never carry the words county, township or district. Choose the one nearest city. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.12180,-103.26410&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=44.12180,-103.26410). The EIA-860M october_generator2026.xlsx point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.12180,-103.26410&zoom=17&basemap=satellite. The EIA-860 2024 Plant table point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.12180,-103.26410&zoom=17&basemap=satellite. Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "City",
+            "Major area (prefecture, district)"
+          ],
+          "checks": [
+            25,
+            26
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL24-026 (Black Hills Power, Inc. dba Black Hills Energy, filed 2024-08-02): In the Matter of the Filing by Black Hills Power, Inc. dba Black Hills Energy regarding its Notification of Intent to Apply for a Permit for an Energy Conversion Facility for the Proposed Lange 2 Powe. in service: Construction will take place over a period of 12-15 months with a targeted commercial operation date of July 1, 2026. 6.. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL26-024 (Black Hills Power, Inc. dba Black Hills Energy, filed 2026-08-05): In the Matter of the Application of Black Hills Power, Inc. dba Black Hills Energy for Approval to Amend its Phase In Plan Rate. megawatts: The Lange II Project is a generating plant that will produce a total of 97.4 MW net capacity (99.6 MW of nameplate capacity) to serve Black Hills Power customer. in service: If the Commission has not issued a final order by December 1, 2026, and the Lange II Project has been placed in service, Black Hills Power requests authority to. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket TEN-YEAR-PLAN-Black_Hills_Power-2026 (Black Hills Power, filed 2026-07-01): Black Hills Power Ten-Year Plan, 2026. megawatts: The name plate rating and net capacity of the units are: # OF GENERATOR NET PRIMARY UNIT TYPE UNITS RATING RATING FUEL Combustion 25 MW 20 MW Diesel Fuel Oil Tu. retirements: The Ben French units, both the combustion turbines and the internal combustion diesels, are planned to be retired in 2027.. Match: named 18 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "brief_path": "batches/us-sd/briefs/L100001025778.md",
+      "unit_ids": [
+        "G100001030666"
+      ],
+      "n_units": 1,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/MRES_Toronto_Power_Plant",
+      "n_tasks": 17,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100001030666": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has a \"pre-construction\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "This plant has no EIA plant code. The EIA-860M file for October 2026 has plant 69102 \"Toronto Power Plant\" in Deuel County, 3.2 km from GEM's coordinates, with generator U1, 36.3 MW, natural gas fired combustion turbine, regulatory approvals pending. not under construction, planned for 2029; generator U2, 36.3 MW, natural gas fired combustion turbine, regulatory approvals pending. not under construction, planned for 2029; generator U3, 36.3 MW, natural gas fired combustion turbine, regulatory approvals pending. not under construction, planned for 2029; generator U4, 36.3 MW, natural gas fired combustion turbine, regulatory approvals pending. not under construction, planned for 2029. If that is this plant, say so in a question that gives the plant code and the generator IDs for each unit. Do not report the codes as values.",
+          "fields": [],
+          "checks": [
+            38
+          ]
+        },
+        {
+          "text": "Location accuracy is approximate. GEM's point is 44.57000, -96.64200. Find the plant's address or a sentence that places the site in a primary document, turn it into a point, and check it in satellite imagery. No EIA or permit point is available. Stage new coordinates only when the point moves more than 500 m, fills a blank, or becomes exact. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.57000,-96.64200&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=44.57000,-96.64200). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            25
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL24-021 (Western Minnesota Municipal Power Agency,, filed 2024-06-13): In the Matter of the Filing by Western Minnesota Municipal Power Agency, through its agent Missouri River Energy Services, regarding Its Notification of Intent to Apply for a Permit for an Energy Conv. in service: It is anticipated that the Project will reach commercial operation by the end of 2029.. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL25-028 (Western Minnesota Municipal Power Agency, filed 2025-08-07): In the Matter of the Application by Western Minnesota Municipal Power Agency and Missouri River Energy Services for a Facility Permit for an Energy Conversion Facility and Associated Facilities Includ. megawatts: The addition of 145 MW of natural gas generation to its existing energy resources will enable MRES to expand its generation portfolio in a fiscally responsible . in service: Preliminary Design Layout of the Power Plant Site August 2025 Page 6 Toronto Power Plant 1.1.1 Project Design The Project’s design avoids or minimizes impacts o. retirements: The estimated cost of decommissioning is $8 million (2024-dollar estimate). 21.0 Transmission Facility Layout and Construction (ARSD 20:10:22:34) 21.1 Route Cle. Match: name in the docket title or the reason it is listed.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: MISO queue entry J3400; Hybrid; 142.2 MW; Active; queued 2024-03-20; in service 2028-04-19; point of interconnection Astoria 345kV substation. A queue entry is a lead, not proof. Cite the queue page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: MISO queue entry J3941; Gas; 1144.0 MW; Active; queued 2025-03-26; in service 2030-05-01; point of interconnection Astoria 345kV substation. A queue entry is a lead, not proof. Cite the queue page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: MISO queue entry J4032; Gas; 442.0 MW; Withdrawn; queued 2025-05-30; in service 2030-12-01; point of interconnection Astoria - Brookings County 345.0kV. A queue entry is a lead, not proof. Cite the queue page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2025-10-07 minutes: PDF. \"East River Psychological Services, Psychosexual Evaluation, $2,500.00;\" \"Commissioner Miller attended the Brookings Behavioral Health & Wellness Open House; attended the City Work Session on Elections; attended a Joint City Council/County Commission Meeting; attended a roundtable with Dusty Johnson; and attended\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_10072025-1198",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2025-09-16 agenda: PDF. \"PUC Public Meeting on proposed Toronto Power Plant, 5:30 PM, Deubrook Elementary School, Toronto l September 25, Thursday:\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Agenda/_09162025-1194",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2025-09-02 agenda: PDF. \"September 24, Wednesday – PUC Public Meeting on proposed Toronto Power Plant, 5:30 PM, Deubrook Elementary School, Toronto g.\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Agenda/_09022025-1189",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001047907",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 1",
+      "brief_path": "batches/us-sd/briefs/L100001047907.md",
+      "unit_ids": [
+        "G100001054723"
+      ],
+      "n_units": 1,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/NorthWestern_Energy_2024_IRP_power_station_1",
+      "n_tasks": 10,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City"
+      ],
+      "tasks": {
+        "G100001054723": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "City is blank. Fill it from a source that places the plant; the source goes in Location Data Source.",
+            "fields": [
+              "City"
+            ],
+            "checks": [
+              26
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Location accuracy is approximate. GEM's point is 44.91309, -100.24168. Find the plant's address or a sentence that places the site in a primary document, turn it into a point, and check it in satellite imagery. No EIA or permit point is available. Stage new coordinates only when the point moves more than 500 m, fills a blank, or becomes exact. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.91309,-100.24168&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=44.91309,-100.24168). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            25
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket TEN-YEAR-PLAN-NorthWestern_Energy-2026 (NorthWestern Energy, filed 2026-07-01): NorthWestern Energy Ten-Year Plan, 2026. megawatts: Project 1 An “energy conversion facility” is a facility or facility expansion designed for or capable of generation of 100 MW or more of electricity,but does no. Match: resource or ten-year plan of the plant's utility; the plan placeholder plants stand for its planned units.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100001082471",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 2",
+      "brief_path": "batches/us-sd/briefs/L100001082471.md",
+      "unit_ids": [
+        "G100001092805"
+      ],
+      "n_units": 1,
+      "max_priority": 1,
+      "wiki_url": "https://www.gem.wiki/NorthWestern_Energy_2024_IRP_power_station_2",
+      "n_tasks": 10,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City"
+      ],
+      "tasks": {
+        "G100001092805": [
+          {
+            "text": "This unit is in development. Has the status moved? Look for a start year or a scheduled operating date, the turbine make and model, the owner and the capacity. A projected start year is a scheduled event: the Event Year is the projected year and the Source Year is the year the source reported it, and the human adds it as a new entry, never by changing an existing one. A shelved or cancelled unit gets no scheduled operating event. Add a Latest Activity entry only if the project has gone quiet, meaning the newest report you can find is more than a year old. Then give the date and the source of that report. If the project is visibly moving, leave Latest Activity alone.",
+            "fields": [
+              "Status",
+              "Status Detail",
+              "Start year",
+              "Equipment Manufacturer/Model",
+              "Turbine/Engine Technology",
+              "Owner(s)",
+              "Capacity (MW)",
+              "Latest Activity"
+            ],
+            "checks": [
+              10
+            ]
+          },
+          {
+            "text": "City is blank. Fill it from a source that places the plant; the source goes in Location Data Source.",
+            "fields": [
+              "City"
+            ],
+            "checks": [
+              26
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The unit's status history has an \"announced\" step with no date. Find the year, and the month if a document gives it, when the unit reached that step. Stage it as an edit to Status Detail (a new line on top that gives the date and says what happened, with the document's link), and put the same date in the finding's milestones list with its source.",
+            "fields": [
+              "Status Detail"
+            ],
+            "checks": [
+              7
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Location accuracy is approximate. GEM's point is 44.17704, -98.36685. Find the plant's address or a sentence that places the site in a primary document, turn it into a point, and check it in satellite imagery. No EIA or permit point is available. Stage new coordinates only when the point moves more than 500 m, fills a blank, or becomes exact. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.17704,-98.36685&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=44.17704,-98.36685). Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "Latitude",
+            "Longitude",
+            "Location accuracy"
+          ],
+          "checks": [
+            25
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket TEN-YEAR-PLAN-NorthWestern_Energy-2026 (NorthWestern Energy, filed 2026-07-01): NorthWestern Energy Ten-Year Plan, 2026. megawatts: Project 1 An “energy conversion facility” is a facility or facility expansion designed for or capable of generation of 100 MW or more of electricity,but does no. Match: resource or ten-year plan of the plant's utility; the plan placeholder plants stand for its planned units.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "brief_path": "batches/us-sd/briefs/L100000402135.md",
+      "unit_ids": [
+        "G100000403250",
+        "G100000403251",
+        "G100000403252"
+      ],
+      "n_units": 3,
+      "max_priority": 4,
+      "wiki_url": "https://www.gem.wiki/Angus_Anson_power_station",
+      "n_tasks": 15,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000403250": [
+          {
+            "text": "The planned retirement year 2025 is in the past. Did the unit retire? If so the status is retired with a retired year. If the plan moved, give the new year and its source; it is a new scheduled retirement event (Event Year the new year, Source Year the year the source reported it), never a change to the old entry.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire"
+            ],
+            "checks": [
+              21,
+              23
+            ]
+          },
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The EIA-860M file for October 2026 (plant 7237) gives a planned retirement year of 2040, while GEM says 2025. Check the plan and report it with a source.",
+            "fields": [
+              "Planned retire"
+            ],
+            "checks": [
+              38
+            ]
+          }
+        ],
+        "G100000403251": [
+          {
+            "text": "The planned retirement year 2025 is in the past. Did the unit retire? If so the status is retired with a retired year. If the plan moved, give the new year and its source; it is a new scheduled retirement event (Event Year the new year, Source Year the year the source reported it), never a change to the old entry.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire"
+            ],
+            "checks": [
+              21,
+              23
+            ]
+          },
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The EIA-860M file for October 2026 (plant 7237) gives a planned retirement year of 2040, while GEM says 2025. Check the plan and report it with a source.",
+            "fields": [
+              "Planned retire"
+            ],
+            "checks": [
+              38
+            ]
+          }
+        ],
+        "G100000403252": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          },
+          {
+            "text": "The EIA-860M file for October 2026 (plant 7237) gives a planned retirement year of 2029, and GEM has none. Check the plan and report it with a source.",
+            "fields": [
+              "Planned retire"
+            ],
+            "checks": [
+              38
+            ]
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000402392",
+      "plant_name": "Astoria (Otter Tail) power station",
+      "brief_path": "batches/us-sd/briefs/L100000402392.md",
+      "unit_ids": [
+        "G100000403789"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Astoria_(Otter_Tail)_power_station",
+      "n_tasks": 16,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000403789": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL24-020 (Otter Tail Power Company’s, filed 2024-06-03): In the Matter of Otter Tail Power Company’s Petition for Approval of Rate Schedule, Section 13.09, Phase-In Rider. megawatts: A Large General Service (LGS) customer using 486 kW and 222,350 kWh per month will see a decrease of $33.15 per month.. in service: Astoria Station was deemed “in-service” on an accounting basis as of February 2021.. retirements: Decommissioning of equipment and abatement of hazardous materials, such as asbestos, was substantially complete in 2021.. Match: named 66 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL24-038 (Otter Tail Power Company’s, filed 2024-12-20): In the Matter of Otter Tail Power Company’s Petition for Approval of Rate Schedule, Section 13.09, Phase-In Rider. megawatts: A Large General Service (LGS) customer with one meter and using 486 kW and 222,350 kWh per month will see a bill decrease of $81.40 per month.. in service: Otter Tail Power’s Energy Conversion Facility Permit Application for Astoria Station (Permit Application) provides a complete description of the project and ana. retirements: Decommissioning of equipment and abatement of hazardous materials was substantially complete in 2021.. Match: named 61 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: MISO queue entry J3400; Hybrid; 142.2 MW; Active; queued 2024-03-20; in service 2028-04-19; point of interconnection Astoria 345kV substation. A queue entry is a lead, not proof. Cite the queue page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: MISO queue entry J3941; Gas; 1144.0 MW; Active; queued 2025-03-26; in service 2030-05-01; point of interconnection Astoria 345kV substation. A queue entry is a lead, not proof. Cite the queue page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: MISO queue entry J4032; Gas; 442.0 MW; Withdrawn; queued 2025-05-30; in service 2030-12-01; point of interconnection Astoria - Brookings County 345.0kV. A queue entry is a lead, not proof. Cite the queue page: https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2026-08-18 minutes: PDF. \"East River Psychological Services, Psychosexual Evaluation, $2,500.00;\" \"Astoria Fire Dept, $993.29;\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_08182026-1285",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2026-05-05 agenda: PDF. \"The property is described as: “N1/2 NW1/4 of Section 7, T112N, R48W (Oak Lake Township)” ~~ located at 47809 197 th St, Astoria, SD 57213.\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Agenda/_05052026-1259",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2026-05-05 minutes: PDF. \"The property is described as: “N1/2 NW1/4 of Section 7, T112N, R48W (Oak Lake Township)” ~~ located at 47809 197th St, Astoria, SD 57213.\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_05052026-1259",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2026-04-07 minutes: PDF. \"Commissioner Jensen attended the Community Open House at the Dacotah Bank Center; attended the Republican’s Lincoln Day Dinner; attended Sinai’s Fundraising event; attended a BCOAC Advisory Board Meeting; attended Astoria’s morning breakfas\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_04072026-1252",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2025-08-05 minutes: PDF. \"Astoria Fire Dept, $828.76;\" \"Motion by Post, seconded by Miller to approve and authorize Chairperson Jensen to sign Agreement #25-63: an Application for Occupancy of Right-of-Way of County Highways made by East River Electric Cooperative, Inc. in Winsor and Laketon Tow\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_08052025-1179",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000409280",
+      "plant_name": "Bob Glanzer Generating Station",
+      "brief_path": "batches/us-sd/briefs/L100000409280.md",
+      "unit_ids": [
+        "G100000414300"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Bob_Glanzer_Generating_Station",
+      "n_tasks": 15,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?",
+        "City",
+        "Major area (prefecture, district)"
+      ],
+      "tasks": {
+        "G100000414300": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "GEM's point is marked exact, so leave the coordinates alone. These place fields are blank: City, Major area (prefecture, district). Fill them from a document or the project's location. Local area and Major area never carry the words county, township or district. Choose the one nearest city. GEM's point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.36951,-98.17223&zoom=17&basemap=satellite (pin: https://www.google.com/maps/search/?api=1&query=44.36951,-98.17223). The EIA-860M october_generator2026.xlsx point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.36951,-98.17223&zoom=17&basemap=satellite. The EIA-860 2024 Plant table point in satellite view: https://www.google.com/maps/@?api=1&map_action=map&center=44.36951,-98.17223&zoom=17&basemap=satellite. Follow the location ladder in the sweep instructions and report the method, the distance moved and whether a second look is needed.",
+          "fields": [
+            "City",
+            "Major area (prefecture, district)"
+          ],
+          "checks": [
+            25,
+            26
+          ]
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket EL25-013 (NorthWestern Energy Public Service Corporation dba NorthWestern Energy’s, filed 2025-04-01): In the Matter of the Filing by NorthWestern Energy Public Service Corporation dba NorthWestern Energy’s Request to Implement a Phase-In Rate Plan Rider. megawatts: Aberdeen Generation Station Replacement of the Aberdeen 1 diesel oil-fueled generation unit (33 MW) was needed due to its age and cost of keeping it operational. in service: The total project cost represents estimated installed cost for a 2022 COD and include Owner’s costs.. retirements: The 2024 IRP contains an evaluation of alternative generation resources to replace base load coal generation units as those plants reach retirement age.. Match: named 13 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-31 agenda: August 31, 2026 - Agenda for Special City Council Meeting at 5:30 P.M.. \"INPUT FROM BUSINESS INTERESTS ON A POTENTIAL ORDINANCE REGARDING DATA CENTERS. 5.\" \"Discussion by the City Council with business organizations and related commercial interests regarding a potential ordinance limiting, prohibiting, or otherwise regulating the construction, development, or operation of data centers.\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08312026-1468",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-24 agenda: August 24, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Notice of Special Meeting on Monday, August 31, 2026, at 5:30 p.m. for Input from Business Interests on a Potential Ordinance Regarding Data Centers B.\" \"Roll call vote to approve, 6 all present voting aye, motion carried. 7 DISCUSSION WITH DATA CENTER INDUSTRY REPRESENTATIVES 8 Scott Sandal, Vice President of Sunbird Software, presented information on data center 9 infrastructure.\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08242026-1464",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-17 minutes: August 17, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Roll call vote to approve, 6 all present voting aye, motion carried. 7 DISCUSSION WITH DATA CENTER INDUSTRY REPRESENTATIVES 8 Scott Sandal, Vice President of Sunbird Software, presented information on data center 9 infrastructure.\" \"South Dakota Public Utilities Commission Chairman Chris Nelson discussed 10 electric supply and generation needs for data centers.\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_08172026-1463",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-27 agenda: July 27, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M.. \"Discussion and possible approval of a working timeline for possible adoption of a data center ordinance D.\" \"Roll call vote to approve, all present voting aye, motion 2 carried. 3 FIRST READING AND PASSAGE OF RESOLUTION 26-07-04R, AN EMERGENCY 4 RESOLUTION ESTABLISHING A MORATORIUM ON ISSUANCE OF BUILDING AND 5 ZONING PERMITS REGARDING DATA CENTER\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_07272026-1458",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-09 agenda: Agenda. \"BUILDING VARIANCES CONDITIONALLY APPROVED. 2) Mark Glanzer requested permission, as per site plan submitted, to construct a 24’ x 24’ detached garage 21’ from the South lot line rather than the required 25’, which would be a 4’ Building Var\" \"Mark Glanzer was present to represent the property.\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_07092026-1452",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2026-07-07 minutes: PDF. \"Citing a 2000 Supreme Court case in South Dakota in Huron in which as gas station asked to have a gas station in a district were a gas station wasn’t allowed.\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_07072026-1274",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Aberdeen city council, planning commission and zoning board (Brown County), 2026-06-11 minutes: Agenda. \"Mark Glanzer requested permission, as per site plan submitted, to construct a 24’ x 24’ detached garage 21’ from the South lot line rather than the required 25’, which would be a 4’ Building Variance in the (R-3) High Density Residential Di\" \"Mark Glanzer was present to represent the property.\" A local record is a lead. Open it and cite it at https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_06112026-1447",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401738",
+      "plant_name": "Deer Creek station",
+      "brief_path": "batches/us-sd/briefs/L100000401738.md",
+      "unit_ids": [
+        "G100000402029"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Deer_Creek_station",
+      "n_tasks": 9,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402029": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket TEN-YEAR-PLAN-Basin_Electric_Power_Cooperative-2024 (Basin Electric Power Cooperative, filed 2024-07-01): Basin Electric Power Cooperative Ten-Year Plan, 2024. megawatts: The nameplate capacity of each unit is 67.5 MW; the units currently have a net rating of 60 MW each. 3.. in service: This facility is targeting a commercial operation date in 2030 or earlier.. retirements: For units that have a federally enforceable commitment to cease operations prior to January 1, 2032, the units are exempt from the final rule.. Match: named 8 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brookings County Commission (Deer Creek), 2025-10-21 minutes: PDF. \"East River Psychological Services, Psychosexual Evaluation, $2,500.00;\" \"Hil said his department will also be attending a safety meeting conducted by Basin Electric Power Cooperative at the Deer Creek Station near White.\" A local record is a lead. Open it and cite it at https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_10212025-1200",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brown County planning and zoning meetings, date not shown record: Township Officials. \"Groton 57445 605-294-7575 [email removed] Supervisor Larry Cutler 12194 412th Ave.\" \"Groton 57446 605-294-7805 [email removed] Treasurer Donald J.\" A local record is a lead. Open it and cite it at https://www.brown.sd.us/sites/default/files/2024-05/2024_Township_Officials_0.pdf",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000401739",
+      "plant_name": "Groton generating station",
+      "brief_path": "batches/us-sd/briefs/L100000401739.md",
+      "unit_ids": [
+        "G100000402502",
+        "G100000402503"
+      ],
+      "n_units": 2,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Groton_generating_station",
+      "n_tasks": 13,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000402502": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000402503": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: PSC docket TEN-YEAR-PLAN-Basin_Electric_Power_Cooperative-2024 (Basin Electric Power Cooperative, filed 2024-07-01): Basin Electric Power Cooperative Ten-Year Plan, 2024. megawatts: The nameplate capacity of each unit is 67.5 MW; the units currently have a net rating of 60 MW each. 3.. in service: This facility is targeting a commercial operation date in 2030 or earlier.. retirements: For units that have a federally enforceable commitment to cease operations prior to January 1, 2032, the units are exempt from the final rule.. Match: named 15 times in the filings read, check the docket is about this plant.",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brown County planning and zoning meetings, date not shown record: Township Officials. \"Groton 57445 605-294-7575 [email removed] Supervisor Larry Cutler 12194 412th Ave.\" \"Groton 57446 605-294-7805 [email removed] Treasurer Donald J.\" A local record is a lead. Open it and cite it at https://www.brown.sd.us/sites/default/files/2024-05/2024_Township_Officials_0.pdf",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brown County planning and zoning meetings, date not shown record: Tax Mill Levies. \"Cattail Drive Road District Levy 0.759 Part of Lincoln Township Mud Creek Watershed District Levy 0.234 Ravinia, Groton, E.\" \"Rondell Richmond Sanitary District Levy 0.412 Ravinia, Lincoln Twps Prairiewood Sanitary District Levy 0.199 Prairiewood Twp Aberdeen Rural Fire Levy (F1) 0.374 Aberdeen, Carlisle, Lincoln, Mercier, Prairiewood, Ravinia Twps Groton Fire Dis\" A local record is a lead. Open it and cite it at https://www.brown.sd.us/sites/default/files/2024-03/LevySheet2023PY2024.pdf",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brown County planning and zoning meetings, date not shown record: Comprehensive Plan 2020 - 2040. \"Aberdeen, Claremont, Columbia, Frederick, Groton, Hecla, Stratford, Verdon, Warner, and Westport.\" \"Census Bureau The “communities” subset is defined to include Aberdeen, Claremont, Columbia, Frederick, Groton, Hecla, Stratford, Verdon, Warner and Westport.\" A local record is a lead. Open it and cite it at https://www.brown.sd.us/sites/default/files/2024-02/2020_BrownCountyDraftCompPlan_0.pdf",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Pre-sweep harvest found this for the plant, read the source and use it when it is evidence for a value: Brown County planning and zoning meetings, date not shown record: Rural Analysis. \"Joint Jurisdiction Brown County shares zoning jurisdiction with the City of Aberdeen (3 miles), Groton and Hecla (1 mile), Frederick (1/2 Mile) and Warner (1 and ½ miles).\" A local record is a lead. Open it and cite it at https://www.brown.sd.us/sites/default/files/2024-02/BrownCountyRuralDevSiteAnalysis063014.pdf",
+          "fields": [],
+          "checks": []
+        },
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000408874",
+      "plant_name": "Spirit Mound Station",
+      "brief_path": "batches/us-sd/briefs/L100000408874.md",
+      "unit_ids": [
+        "G100000413045",
+        "G100000413044"
+      ],
+      "n_units": 2,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Spirit_Mound_Station",
+      "n_tasks": 8,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000413045": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ],
+        "G100000413044": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "plant_id": "L100000409228",
+      "plant_name": "Watertown Power Plant",
+      "brief_path": "batches/us-sd/briefs/L100000409228.md",
+      "unit_ids": [
+        "G100000414072"
+      ],
+      "n_units": 1,
+      "max_priority": 5,
+      "wiki_url": "https://www.gem.wiki/Watertown_Power_Plant",
+      "n_tasks": 6,
+      "fields": [
+        "Status",
+        "Capacity (MW)",
+        "Fuel",
+        "Turbine/Engine Technology",
+        "Equipment Manufacturer/Model",
+        "Number Of Engines",
+        "Capacity Per Engine",
+        "Start year",
+        "Retired year",
+        "Planned retire",
+        "Cancellation year",
+        "Latest Activity",
+        "Status Detail",
+        "CHP",
+        "Owner(s)",
+        "Operator(s)",
+        "Latitude",
+        "Longitude",
+        "Location accuracy",
+        "Captive industry use",
+        "Captive industry type",
+        "Captive non-industry use",
+        "Backup Power",
+        "Conversion/replacement?"
+      ],
+      "tasks": {
+        "G100000414072": [
+          {
+            "text": "Last check on an operating unit. Is it still operating? Look for a retirement, a planned retirement date, a mothballing, or a change of owner announced since the last update. Do not research anything else on this unit.",
+            "fields": [
+              "Status",
+              "Retired year",
+              "Planned retire",
+              "Owner(s)"
+            ],
+            "checks": [
+              50,
+              43
+            ]
+          },
+          {
+            "text": "Backup Power (currently no): the value is present but Backup Power Data Source is empty. Find a document that states it and report the value with that document. If the document gives a different value, say so.",
+            "fields": [
+              "Backup Power"
+            ],
+            "checks": []
+          }
+        ]
+      },
+      "plant_tasks": [
+        {
+          "text": "Warda Ajaz edited many South Dakota rows on 2026-12-07. A value she set this cycle changes only when a verified document disagrees, and the note must say so and name both values.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Settle every lead in the Known leads section of scopes/us-sd/plan.md: Hub City Energy Park in Aberdeen (commission docket EL26-031, up to 131 MW, SPP request ERAS-2025-035; likely Aberdeen unit 3), Lange II at Rapid City, the Toronto site in Deuel County (docket EL25-028), MISO request J3941 (1,144 MW gas at the Astoria substation, a new project and not the existing Astoria plant), the Leola data center (docket EL24-027), Black Hills large-load tariffs, and the Ben French plant planned for decommissioning in 2027. Each is an add, an edit, a question or a watch item with a reason.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Read the unmatched power facilities in the Department of Agriculture and Natural Resources registry (scopes/us-sd/work/permits/_unmatched.md): the Southeastern Electric Cooperative engine sites, West River Electric sites, Otter Tail Lake Preston, NorthWestern Faulkton, Northern States Power Brandon, Wessington Springs Diesel, Remuda Energy in Harding County. Sum each site's generator nameplate; any gas or oil site at 50 MW or more that GEM lacks is an add.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        },
+        {
+          "text": "Western Area Power Upper Great Plains queue has no public file: say what was searched and answer it as market WAPA UGP. Missouri River Energy Services has no plan on file: find its newest resource plan. Deer Creek appears in EPA ECHO but not in the state registry: find its permit.",
+          "fields": [
+            "Status",
+            "Capacity (MW)",
+            "Fuel",
+            "Turbine/Engine Technology",
+            "Equipment Manufacturer/Model",
+            "Number Of Engines",
+            "Capacity Per Engine",
+            "Start year",
+            "Retired year",
+            "Planned retire",
+            "Cancellation year",
+            "Latest Activity",
+            "Status Detail",
+            "CHP",
+            "Owner(s)",
+            "Operator(s)",
+            "Latitude",
+            "Longitude",
+            "Location accuracy",
+            "Captive industry use",
+            "Captive industry type",
+            "Captive non-industry use",
+            "Backup Power",
+            "Conversion/replacement?"
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ],
+  "not_tasked": [],
+  "promoted_new": [],
+  "irp": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/irp_us-south-dakota.json",
+    "brief_path": "batches/us-sd/briefs/_irp.md",
+    "read": "2026-12-08",
+    "skipped": false,
+    "utilities": [
+      {
+        "utility": "Northwestern Energy's South Dakota 2024 IRP",
+        "irp_year": "2024 IRP",
+        "is_draft": false,
+        "links": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf"
+        ],
+        "next_irp_due": "",
+        "plant_ids": []
+      }
+    ],
+    "links": [
+      "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2024.pdf",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/mdu2026.pdf",
+      "https://puc.sd.gov/commission/commissionaction/10yearplan/BasinElectric2024.pdf"
+    ],
+    "irp_box_units": [
+      "G100001054723",
+      "G100001092805"
+    ],
+    "plans": {
+      "file": "batches/us-sd/harvest/irp_plans.json",
+      "generated": "2026-12-08",
+      "needs_answer": [
+        "plan Black Hills Power",
+        "plan Xcel Energy (Northern States Power Company, Minnesota)",
+        "plan NorthWestern Energy South Dakota",
+        "plan Otter Tail Power Company",
+        "plan Montana-Dakota Utilities Co",
+        "plan Basin Electric Power Cooperative",
+        "plan Missouri River Energy Services"
+      ]
+    }
+  },
+  "captive": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/captive_us-south-dakota.json",
+    "brief_path": "batches/us-sd/briefs/_captive.md",
+    "read": "2026-12-08",
+    "threshold_mw": 50,
+    "terminals": [],
+    "new_candidates": [],
+    "gem_only": [],
+    "data_center": true
+  },
+  "harvest": {
+    "folder": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/batches/us-sd/harvest",
+    "plant_tasks": 53,
+    "unmatched_dockets": [
+      "EL24-002",
+      "EL24-022",
+      "EL24-027",
+      "EL24-028",
+      "EL25-002",
+      "EL25-015",
+      "EL25-022",
+      "EL25-025",
+      "EL25-030",
+      "EL26-001",
+      "EL26-008",
+      "EL26-013",
+      "EL26-016",
+      "EL26-020",
+      "EL26-021",
+      "TEN-YEAR-PLAN-Montana-Dakota_Utilities-2026",
+      "TEN-YEAR-PLAN-Otter_Tail_Power-2026",
+      "TEN-YEAR-PLAN-Xcel_Energy-2026"
+    ],
+    "unmatched_queue_entries": []
+  },
+  "data_centers": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scopes/us-sd/work/permits/_data_centers.json",
+    "brief_path": "batches/us-sd/briefs/_data_centers.md",
+    "threshold_mw": 50.0,
+    "answer_sites": [],
+    "plant_tasks": 0
+  },
+  "location": {
+    "file": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/work/location_us-sd.json",
+    "read": "2026-12-08T20:41:59-05:00",
+    "sources": {
+      "eia860m": "october_generator2026.xlsx",
+      "eia860": "eia8602024.zip"
+    },
+    "plants_checked": 12,
+    "candidates": [
+      "L100000409280",
+      "L100001025778",
+      "L100001047892",
+      "L100001047907",
+      "L100001082471"
+    ]
+  },
+  "ids_followup": [
+    {
+      "eia_id": "3325",
+      "register": "EIA plant",
+      "name": "Ben French",
+      "capacity_mw": 110.0,
+      "status": "operating"
+    },
+    {
+      "eia_id": "69102",
+      "register": "EIA plant",
+      "name": "Toronto Power Plant",
+      "capacity_mw": 145.2,
+      "status": "pre-construction"
+    }
+  ],
+  "coverage_list": "scopes/us-sd/coverage.json",
+  "coverage_ids": [
+    "danr-registry",
+    "danr-documents",
+    "danr-notices",
+    "puc-dockets",
+    "puc-ten-year-plans",
+    "puc-siting",
+    "epa-echo",
+    "queues-miso",
+    "queues-spp",
+    "queues-wapa-ugp",
+    "irp-plans",
+    "local-records",
+    "sd-large-load-law",
+    "eia-860m",
+    "data-centers",
+    "industrial-cogeneration",
+    "state-news"
+  ]
+}

@@ -1,0 +1,120 @@
+[
+ {
+  "id": "dep-nsr-applications",
+  "role": "permit_record",
+  "name": "WV DEP Division of Air Quality, NSR permit applications page and the published active applications sheet",
+  "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx",
+  "what": "The complete record of construction (R13, R14, R19) permit applications. Use scopes/us-wv/work/permits/*.md and batches/us-wv/harvest/facilities.json from scopes/us-wv/harvest_permits.py, which reads the page, the published sheet of active applications (permit number, facility ID, company, type, received date), and the draft and final documents in the apps.dep.wv.gov NSRPermits folders. Searched by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "Facility ID"
+  }
+ },
+ {
+  "id": "dep-nsr-folders",
+  "role": "permit_record",
+  "name": "WV DEP NSR permit document folders (apps.dep.wv.gov/Documents/DAQ/NSRPermits)",
+  "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/",
+  "what": "A folder per facility ID (the first three digits are the county code) with Draft and Final subfolders holding the permit, the engineering evaluation and the application. Older projects sit under dep.wv.gov/daq/permitting/Documents/<project>/. The harvester lists a folder for each plant and lead and reads the documents.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The older project folders under dep.wv.gov/daq/permitting/Documents/ answer 401 when listed. A person opens a project folder only when a link from a notice or the sheet points to it, or asks DEP Division of Air Quality records for the file."
+ },
+ {
+  "id": "dep-titlev",
+  "role": "permit_record",
+  "name": "WV DEP Title V operating permits page",
+  "url": "https://dep.wv.gov/daq/permitting/titlevpermits/Pages/default.aspx",
+  "what": "Title V permits, fact sheets and applications by month, read by harvest_permits.py for the operating plants (Pleasants, Ceredo, Natrium, Longview, Fort Martin, Harrison, Moundsville).",
+  "proof": {
+   "kind": "html",
+   "expect": "Title V"
+  }
+ },
+ {
+  "id": "dep-ess-query",
+  "role": "permit_record",
+  "name": "WV DEP ESS public query (applications by applicant name)",
+  "url": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/publicLogin.cfm",
+  "what": "A cookie from publicLogin.cfm, then a POST to ApQuery.cfm with the applicant name. It holds general permits, emergency generators and registrations that the NSR sheet does not. The harvester searches it for every owner and lead name.",
+  "proof": {
+   "kind": "html",
+   "warm": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/publicLogin.cfm",
+   "method": "POST"
+  },
+  "human_wall": "The documents behind an ESS row sit in DEP's Application Enhancer (documents.dep.wv.gov), which asks for a sign-in. DEP posts a shared guest login on its own pages, but no script signs in. A person opens Application Enhancer and saves the permit for any plant where the ESS row is the only record."
+ },
+ {
+  "id": "dep-notice-archive",
+  "role": "permit_notices",
+  "name": "WV DEP Public Notice mailing list archive (every air quality notice)",
+  "url": "https://apps.dep.wv.gov/listserv/?window=archive&listID=1&keyword=Division%20of%20Air%20Quality",
+  "what": "Every public notice DEP sends, searchable by company, county and date through api.cfc?method=searchArchive (JSON). harvest_permits.py reads every Air Quality notice since 2025 and lists the company and county. It names permits that went to public comment, so the permit_record entries above stay the complete record.",
+  "proof": {
+   "kind": "html",
+   "expect": "Mailing List"
+  }
+ },
+ {
+  "id": "psc-webdocket",
+  "name": "WV Public Service Commission WebDocket (cases, activities, filed documents)",
+  "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebList.cfm?txtCaseNumberOperator=CONTAINS&txtCaseNumberCriteria=26-0108",
+  "what": "Case search by number or description, the activity list of each case and the filed PDFs. Use batches/us-wv/harvest/psc_dockets.md from scopes/us-wv/harvest_psc.py, which searches the E-CN, E-ACN, E-CS, E-SCS and E-GI case types and reads the application or order of each gas or large load case (Fort Martin 26-0108-E-CN first).",
+  "proof": {
+   "kind": "html",
+   "expect": "26-0108"
+  }
+ },
+ {
+  "id": "psc-filed-pdf",
+  "name": "WV PSC WebDocket filed document (PDF)",
+  "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket",
+  "what": "ViewDocument.cfm serves the filed PDF for an activity. ViewText.cfm fails and is not used.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=649716&NotType=WebDocket"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "County commission and planning records (agendas, packets, minutes, zoning, development and tax agreements)",
+  "url": "https://www.grantcountywv.org/agencies/agendas/CommissionAgendas.php",
+  "what": "Use batches/us-wv/harvest/local_records.md from scopes/us-wv/harvest_local.py, which reads every agenda and minutes file since 2024-01-01 posted by the Tucker, Monongalia (commission and planning commission), Mason, Grant and Wayne bodies and searches each for every GEM plant and lead and the power and data center terms. Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Mingo, Doddridge, Harrison, Marshall, Brooke, Pleasants, Putnam and Hancock counties, and the Tucker County planning commission, post nothing a script can list (no site, a calendar page per meeting, or a separate portal). They are named under not_posted in local_records.json with what to ask for. A person asks each clerk for the records that name the plant or lead in that county, Mingo (the two Adams Fork campuses) and Putnam (Cumulus) first. No script signs in."
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility search (SIC 4911, 4931, 7374 in West Virginia)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=WV&p_sic=4911",
+  "what": "Cross-check of permitted electric generation and data processing sites, read by harvest_permits.py. A lead list only.",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "queues-pjm",
+  "name": "PJM interconnection queue (all of West Virginia is in PJM)",
+  "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+  "what": "Use batches/us-wv/harvest/queues.json from pull_queues.py --state WV, which reads the PJM serial and cycle queue files and lists every live gas, oil or fuel-blank request in West Virginia (13 to answer on 2026-12-08). Settings in scopes/us-wv/queues.json.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Resource plans filed with the Public Service Commission of West Virginia",
+  "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebList.cfm?txtCaseNumberOperator=CONTAINS&txtCaseNumberCriteria=26-0108",
+  "what": "scopes/us-wv/irp_plans.json lists the newest plan of each planner (Appalachian Power, Wheeling Power, Mon Power and Potomac Edison, New Martinsville, Harrison REA, Philippi, Craig-Botetourt, Dominion Energy Virginia). irp_plans.py downloads and indexes them and each is read in full.",
+  "proof": {
+   "kind": "html",
+   "expect": "26-0108"
+  }
+ }
+]

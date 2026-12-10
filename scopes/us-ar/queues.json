@@ -1,0 +1,93 @@
+{
+ "_about": "Queue settings for pull_queues.py --state AR. name is the State/Province value in the GEM export. Markets are MISO (Entergy Arkansas and AECC sit in MISO South, about 395 Arkansas rows) and SPP (SWEPCO, OG&E, Empire and some AECC territory, with Arkansas rows read from the SPP list). owner is the transmission owner text MISO shows (ENTERGY ARKANSAS, LLC EATO, EAI and ARKANSAS ELECTRIC COOPERATIVE CORPORATION AECT) so state-blank MISO rows of those owners are kept as leads, fuel unknown. shared_owner holds the generic Entergy label and Entergy Services, whose blank rows can belong to Louisiana, Mississippi or Texas, so they are counted and not kept. pjm_states is empty. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. A county-only match is never a known match. J3829 (ETTA, Hot Spring County, 770 MW gas, active) and J3874 (White Bluff EHV, Union County, 770 MW gas, active) are new MISO gas requests with no GEM plant and must be answered as leads, not matched to Hot Spring Generating, Magnet Cove or White Bluff.",
+ "state": "AR",
+ "name": "Arkansas",
+ "markets": [
+  "MISO",
+  "SPP"
+ ],
+ "owner": "arkansas|entergy arkansas|\\beato\\b|\\beai\\b|\\baect\\b",
+ "shared_owner": "^entergy$|entergy services|^entergy,? llc$",
+ "pjm_states": [],
+ "known": {
+  "L100000401715": [
+   "carl bailey",
+   "\\bbailey\\b"
+  ],
+  "L100000401724": [
+   "\\bdell\\b"
+  ],
+  "L100000401716": [
+   "fulton"
+  ],
+  "L100000402292": [
+   "mattison",
+   "tontitown"
+  ],
+  "L100000401717": [
+   "oswald"
+  ],
+  "L100000401909": [
+   "hot spring generating",
+   "\\bhsgf\\b"
+  ],
+  "L100001048210": [
+   "jefferson power",
+   "\\bjps\\b"
+  ],
+  "L100000103797": [
+   "white bluff"
+  ],
+  "L100000401818": [
+   "jonesboro",
+   "city water"
+  ],
+  "L100000401910": [
+   "lake catherine",
+   "ironwood"
+  ],
+  "L100000401718": [
+   "magnet cove"
+  ],
+  "L100000401719": [
+   "mcclellan"
+  ],
+  "L100000402514": [
+   "pine bluff energy",
+   "international paper"
+  ],
+  "L100001084866": [
+   "solaris"
+  ],
+  "L100000408879": [
+   "syntex"
+  ],
+  "L100000401720": [
+   "fitzhugh"
+  ],
+  "L100000401911": [
+   "union power",
+   "\\bunion\\b.*power"
+  ]
+ },
+ "known_set": "2026-12-08, from the MISO list read that day (J1425 Pine Bluff International Paper 114 MW gas is Done, J4111 Sheridan EHV to Magnet Cove 650 MW gas is Withdrawn); SPP Arkansas rows were not yet checked by hand",
+ "known_names": {
+  "L100000401715": "Carl Bailey power station",
+  "L100000401724": "Dell power station",
+  "L100000401716": "Fulton (AR) power station",
+  "L100000402292": "Harry D Mattison power station",
+  "L100000401717": "Harry L. Oswald power station",
+  "L100000401909": "Hot Spring Generating Facility",
+  "L100001048210": "Jefferson Power Station",
+  "L100000103797": "White Bluff Generating Plant",
+  "L100000401818": "Jonesboro City Water & Light power station",
+  "L100000401910": "Lake Catherine power station",
+  "L100000401718": "Magnet Cove power station",
+  "L100000401719": "McClellan (AR) power station",
+  "L100000402514": "Pine Bluff energy center",
+  "L100001084866": "Solaris Power Plant",
+  "L100000408879": "Syntex power station",
+  "L100000401720": "Thomas Fitzhugh power station",
+  "L100000401911": "Union power station"
+ }
+}

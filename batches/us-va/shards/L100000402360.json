@@ -1,0 +1,280 @@
+{
+ "meta": {
+  "plant_id": "L100000402360",
+  "plant_name": "Remington power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403728",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power check.\n\nPermit:\n- Open the Virginia Department of Environmental Quality Title V permit from June 9, 2026 at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 and go to page 5 of 71, the Emission Units table.\n- It lists Units 1 to 4 as four simple-cycle dual fuel combustion turbines, each a GE Model PG7241 (FA), rated 187.10 MWe on natural gas. The three diesel engine sets EDG1 to EDG3 are the black start and emergency sets.\n- The turbines supply grid power and are not described as backup units, so Backup Power stays no. The permit does not use the words backup power for the turbines, so this rests on how the permit describes them."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE PG7241 (FA)",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 and go to page 5 of 71, the Emission Units table. The row for Units 1 to 4 reads 'Each CT is a GE Model PG7241 (FA) simple cycle CT. Constructed in 2000.'"
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The EIA table for October 2026 lists this unit as operating with no planned retirement, so no change of status. No owner change or mothballing was found in the permit or the EIA table. Nameplate in EIA is 178.5 MW against GEM's 190.0 MW."
+  },
+  {
+   "gem_unit_id": "G100000403729",
+   "unit_name": "2",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power check.\n\nPermit:\n- Open the Virginia Department of Environmental Quality Title V permit from June 9, 2026 at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 and go to page 5 of 71, the Emission Units table.\n- It lists Units 1 to 4 as four simple-cycle dual fuel combustion turbines, each a GE Model PG7241 (FA), rated 187.10 MWe on natural gas. The three diesel engine sets EDG1 to EDG3 are the black start and emergency sets.\n- The turbines supply grid power and are not described as backup units, so Backup Power stays no. The permit does not use the words backup power for the turbines, so this rests on how the permit describes them."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE PG7241 (FA)",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 and go to page 5 of 71, the Emission Units table. The row for Units 1 to 4 reads 'Each CT is a GE Model PG7241 (FA) simple cycle CT. Constructed in 2000.'"
+    },
+    "Capacity (MW)": {
+     "value": "170.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Capacity of unit 2.\n\nEIA table:\n- Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 7838, generator 2. The row reads status OP, nameplate 170.0 MW, net winter 190, net summer 150.7, operating year 2000.\n- GEM shows 190.0 MW, which matches the EIA net winter figure, not the nameplate.\n\nConflict:\n- The Virginia air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 on page 5 of 71 rates each turbine at 187.10 MWe on natural gas. That is a permit rating, not a nameplate.\n- The other three units show 178.5 MW nameplate in EIA, so 170.0 for unit 2 may be a data entry difference. I kept EIA's nameplate because it is the stated nameplate."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The EIA table for October 2026 lists this unit as operating with no planned retirement, so no change of status. No owner change or mothballing was found in the permit or the EIA table."
+  },
+  {
+   "gem_unit_id": "G100000403730",
+   "unit_name": "3",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power check.\n\nPermit:\n- Open the Virginia Department of Environmental Quality Title V permit from June 9, 2026 at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 and go to page 5 of 71, the Emission Units table.\n- It lists Units 1 to 4 as four simple-cycle dual fuel combustion turbines, each a GE Model PG7241 (FA), rated 187.10 MWe on natural gas. The three diesel engine sets EDG1 to EDG3 are the black start and emergency sets.\n- The turbines supply grid power and are not described as backup units, so Backup Power stays no. The permit does not use the words backup power for the turbines, so this rests on how the permit describes them."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE PG7241 (FA)",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 and go to page 5 of 71, the Emission Units table. The row for Units 1 to 4 reads 'Each CT is a GE Model PG7241 (FA) simple cycle CT. Constructed in 2000.'"
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The EIA table for October 2026 lists this unit as operating with no planned retirement, so no change of status. No owner change or mothballing was found in the permit or the EIA table. Nameplate in EIA is 178.5 MW against GEM's 190.0 MW."
+  },
+  {
+   "gem_unit_id": "G100000403731",
+   "unit_name": "4",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power check.\n\nPermit:\n- Open the Virginia Department of Environmental Quality Title V permit from June 9, 2026 at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 and go to page 5 of 71, the Emission Units table.\n- It lists Units 1 to 4 as four simple-cycle dual fuel combustion turbines, each a GE Model PG7241 (FA), rated 187.10 MWe on natural gas. The three diesel engine sets EDG1 to EDG3 are the black start and emergency sets.\n- The turbines supply grid power and are not described as backup units, so Backup Power stays no. The permit does not use the words backup power for the turbines, so this rests on how the permit describes them."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "GE PG7241 (FA)",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 and go to page 5 of 71, the Emission Units table. The row for Units 1 to 4 reads 'Each CT is a GE Model PG7241 (FA) simple cycle CT. Constructed in 2000.'"
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The EIA table for October 2026 lists this unit as operating with no planned retirement, so no change of status. No owner change or mothballing was found in the permit or the EIA table. Nameplate in EIA is 178.5 MW against GEM's 190.0 MW."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403728",
+   "concern_type": "Capacity (MW)",
+   "question": "Should unit 1 capacity change from 190 MW to 178.5 MW?",
+   "finding": "The EIA-860M table for October 2026 (plant 7838, generator 1) gives nameplate 178.5 MW and net winter 190 MW. GEM's 190.0 MW matches the winter figure.",
+   "recommendation": "Change capacity to 178.5 MW if the project manager agrees nameplate is the rule here. Otherwise leave it as is.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to sheet Operating, plant 7838, column Nameplate Capacity (MW). The air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 on page 5 rates each turbine at 187.10 MWe on natural gas, which is a third figure.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "178.5"
+   }
+  },
+  {
+   "gem_unit_id": "G100000403730",
+   "concern_type": "Capacity (MW)",
+   "question": "Should unit 3 capacity change from 190 MW to 178.5 MW?",
+   "finding": "The EIA-860M table for October 2026 (plant 7838, generator 3) gives nameplate 178.5 MW and net winter 190 MW. GEM's 190.0 MW matches the winter figure.",
+   "recommendation": "Change capacity to 178.5 MW if the project manager agrees nameplate is the rule here. Otherwise leave it as is.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to sheet Operating, plant 7838, column Nameplate Capacity (MW). The air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 on page 5 rates each turbine at 187.10 MWe on natural gas, which is a third figure.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "178.5"
+   }
+  },
+  {
+   "gem_unit_id": "G100000403731",
+   "concern_type": "Capacity (MW)",
+   "question": "Should unit 4 capacity change from 190 MW to 178.5 MW?",
+   "finding": "The EIA-860M table for October 2026 (plant 7838, generator 4) gives nameplate 178.5 MW and net winter 190 MW. GEM's 190.0 MW matches the winter figure.",
+   "recommendation": "Change capacity to 178.5 MW if the project manager agrees nameplate is the rule here. Otherwise leave it as is.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to sheet Operating, plant 7838, column Nameplate Capacity (MW). The air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000 on page 5 rates each turbine at 187.10 MWe on natural gas, which is a third figure.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "178.5"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 7838 rows in the Operating sheet."
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36771/639172951570700000",
+   "used_for": [
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit 40961-16 from June 2026."
+  }
+ ]
+}

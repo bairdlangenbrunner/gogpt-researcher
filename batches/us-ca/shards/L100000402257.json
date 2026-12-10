@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "plant_id": "L100000402257",
+  "plant_name": "Russell City energy center",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:45:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402024",
+   "unit_name": "CC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists plant 56467, generators CTG1, CTG2 and STG1, as '(OP) Operating', so none is a standby unit. This is an Excel file: the rows were read directly. No sentence states Backup Power; it follows from the status."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating per the October 2026 EIA-860M table and the Energy Commission project page. No retirement, mothballing or owner change found. The capacity in GEM is 655 MW and the EIA rows sum to 655 MW."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read rows for plant 56467 in the Operating sheet. Rows: CTG1 200.0 MW, CTG2 200.0 MW, STG1 255.0 MW, all operating, August 2013."
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/combined-cycle/russell-city-energy-center",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Energy Commission project page says Operational (Natural Gas-Fired)."
+  },
+  {
+   "url": "https://www.interconnection.fyi/eia/plant/56467",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Lead site, not opened."
+  }
+ ]
+}

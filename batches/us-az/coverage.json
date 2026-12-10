@@ -1,0 +1,1251 @@
+{
+ "sources": {
+  "acc-docket-search": {
+   "status": "searched",
+   "how": "Read the harvested list of 506 Arizona Corporation Commission dockets and pulled the full document lists for the Sunridge, Saguaro, Steele and Eagle Eye dockets from the eDocket service.",
+   "found": "Three gas plants GEM lacks: Steele Energy Center, Sunridge Power and Eagle Eye. Two new Saguaro turbines at an existing GEM plant. Marigold, Redhawk, Black Mountain and Cazador del Sol are already in GEM. Every other docket is solar, storage, power lines, nuclear, coal or rules.",
+   "read": [
+    "batches/us-az/harvest/psc_dockets.json",
+    "https://efiling.azcc.gov/api/edocket/docket/30057",
+    "https://efiling.azcc.gov/api/edocket/docket/30189",
+    "https://efiling.azcc.gov/api/edocket/docket/30177",
+    "https://efiling.azcc.gov/api/edocket/docket/29985"
+   ],
+   "date": "2026-12-01"
+  },
+  "acc-filed-pdf": {
+   "status": "searched",
+   "how": "Downloaded each filed document from docket.images.azcc.gov, read the text, and read the scanned applications page by page with text recognition.",
+   "found": "Capacity, turbines, owners, locations and schedules for Steele, Sunridge, Eagle Eye and the Saguaro expansion. Mariposa and the Salt River Project lines serve solar and batteries.",
+   "read": [
+    "https://docket.images.azcc.gov/E000054997.pdf",
+    "https://docket.images.azcc.gov/E000053294.pdf",
+    "https://docket.images.azcc.gov/E000053373.pdf",
+    "https://docket.images.azcc.gov/E000055535.pdf",
+    "https://docket.images.azcc.gov/E000054106.pdf",
+    "https://docket.images.azcc.gov/E000055587.pdf",
+    "https://docket.images.azcc.gov/E000055285.pdf",
+    "https://docket.images.azcc.gov/E000052281.pdf",
+    "https://docket.images.azcc.gov/E000053762.pdf",
+    "https://docket.images.azcc.gov/0000217557.pdf",
+    "https://docket.images.azcc.gov/E000055265.pdf",
+    "https://docket.images.azcc.gov/E000055416.pdf",
+    "https://docket.images.azcc.gov/E000055942.pdf",
+    "https://docket.images.azcc.gov/E000053115.pdf",
+    "https://docket.images.azcc.gov/E000053734.pdf"
+   ],
+   "date": "2026-12-01"
+  },
+  "acc-ecorp": {
+   "status": "blocked",
+   "how": "Tried three ways: the old ecorp.azcc.gov address, which redirects to arizonabusinesscenter.azcc.gov; that page, which shows a Cloudflare Turnstile check; and its search service at api-azbusinessconnectonline.azcc.gov/api/businesssearch/get, which returns 401 Authentication Failed.",
+   "found": "Nothing could be read.",
+   "human_wall": "The Arizona Corporation Commission business search at arizonabusinesscenter.azcc.gov needs a Cloudflare Turnstile check, and its search service returns Authentication Failed without it, so a person must open the site in a browser and search Steele Energy Center LLC, Sunridge Power LLC and EAGL LLC.",
+   "read": [
+    "https://ecorp.azcc.gov/",
+    "https://arizonabusinesscenter.azcc.gov/",
+    "https://api-azbusinessconnectonline.azcc.gov/api/businesssearch/get"
+   ],
+   "date": "2026-12-01",
+   "access": "fetch.py on December 1, 2026 reached arizonabusinesscenter.azcc.gov but got a Cloudflare Turnstile check on every route, including the real-Chrome load; the search service answers 401 Authentication Failed. The Wayback lookup holds only the landing page, with no company records."
+  },
+  "queues-lbnl": {
+   "status": "searched",
+   "how": "Read batches/us-az/harvest/queues.json from pull_queues.py --state AZ and the Berkeley Lab file itself, tab 03. Complete Queue Data.",
+   "found": "78 requests needed an answer. 8 are gas at plants GEM already has, 2 are the Saddleback add, 6 are withdrawn and 62 are solar, wind or battery requests with no gas.",
+   "read": [
+    "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+   ],
+   "date": "2026-12-01"
+  },
+  "queues-oati": {
+   "status": "searched",
+   "how": "The OATI OASIS pages for APS, SRP and TEP failed: one gave error 411, others sent the browser to a sign-in page, and the old oatioasis.com host failed its security certificate. The interconnection.fyi page for each request was read instead, which covered every APS and TEP request. SRP and WAPA requests have no such page and were answered from the Berkeley Lab file as market SRP and market WAPA.",
+   "found": "No gas request beyond the Berkeley Lab list. The answers are under queues.",
+   "read": [
+    "https://www.oatioasis.com/AZPS/index.html",
+    "https://www.interconnection.fyi/project/arizona-public-service-q474"
+   ],
+   "date": "2026-12-01",
+   "access": "OASIS needs a signed-in session; a person can sign in to read the APS, SRP and TEP queue pages directly."
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "Read every planner's newest plan in the plan list, plus the 2026 UNS Electric plan, SRP board packets and Mesa's plan from the city page; searched the eight planners with no document.",
+   "found": "Two Cholla gas conversion units added. Five unsited gas or diesel resources held as watch items. One question on SRP's gas tolls. Every named site is already in GEM or in a plant task.",
+   "read": [
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+    "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+    "https://docs.uesaz.com/wp-content/uploads/UniSource-2026-IRP-Report.pdf",
+    "https://www.uesaz.com/2026-irp/",
+    "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltbadf8fd7923f3abe/SRP-2023-Integrated-System-Plan-Report.pdf",
+    "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltd708f9227acdf57e/SRP-2025-ISP-Actions-Progress-Report.pdf",
+    "https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20260219_Power_packet.pdf",
+    "http://web.archive.org/web/20250830040751/https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20250424_Power_packet.pdf",
+    "http://web.archive.org/web/20260714123812/https://www.srpnet.com/assets/srpnet/pdf/about/governance-leadership/district-meetings/20260618_Power_packet.pdf",
+    "https://www.mesaaz.gov/files/assets/public/v/1/utilities/energy/city-of-mesa-2024-2029-irp-final.pdf",
+    "https://www.mesaaz.gov/Utilities/Energy/Energy-Supply-Conservation/Integrated-Resource-Planning",
+    "https://www.govinfo.gov/content/pkg/FR-2024-11-12/pdf/2024-26162.pdf",
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/AEPCO%202026%20APR.pdf",
+    "https://tristate.coop/resource-planning",
+    "https://www.utilitydive.com/press-release/20250429-navopache-electric-cooperative-request-for-proposals-for-power-supply",
+    "https://www.mohaveelectric.com/",
+    "https://www.trico.coop/",
+    "https://www.ssvec.org/",
+    "https://www.navopache.org/",
+    "https://www.dvec.org/",
+    "https://www.cityofsafford.us/",
+    "https://www.azgt.coop/"
+   ],
+   "date": "2026-12-01"
+  },
+  "adeq-notices": {
+   "status": "searched",
+   "how": "Read the ADEQ notices in the permit harvest, then the live public notices list at air.azdeq.gov/PublicNotices through fetch.py with the Chrome fingerprint and clearance cookie.",
+   "found": "One power-like notice, the Lhoist Douglas lime plant, which is not a power plant. The current air notices are for the Marine Corps Air Station Yuma, South32 Hermosa, CalPortland Rillito and the Maricopa dust general permit. No power plant or data center notice.",
+   "read": [
+    "batches/us-az/harvest/facilities.json",
+    "https://air.azdeq.gov/PublicNotices"
+   ],
+   "date": "2026-12-01"
+  },
+  "adeq-azurite": {
+   "status": "searched",
+   "how": "Read every AZURITE Class I and Class II facility and application in the permit harvest, and searched by name for each lead.",
+   "found": "BrightNight Power Plant, Class I application 114112, which is the Eagle Eye Energy Center added by the docket task. Powell Substation Diesel Project in Page, a Class II renewal under the bar. Valencia and Cholla are GEM plants. Compressor stations and industrial plants are not power plants. No data center permit is held by ADEQ; the data centers are permitted by the county agencies.",
+   "read": [
+    "batches/us-az/harvest/facilities.json",
+    "https://legacy.azdeq.gov/cgi-bin/databases/ltf.pl?Application+ID=&Applicant=&Place+Name=&Place+City=&Category=Class+I&pagenum=1&cgifunction=Search",
+    "https://legacy.azdeq.gov/cgi-bin/databases/ltf.pl?Application+ID=&Applicant=&Place+Name=&Place+City=&Category=Class+II&pagenum=1&cgifunction=Search"
+   ],
+   "date": "2026-12-01"
+  },
+  "adeq-megasearch": {
+   "status": "searched",
+   "how": "Read the MegaSearch results in the permit harvest, searched by facility name for every GEM plant and lead.",
+   "found": "No document for a gas plant or data center GEM lacks beyond the AZURITE entries above.",
+   "read": [
+    "batches/us-az/harvest/facilities.json"
+   ],
+   "date": "2026-12-01"
+  },
+  "adeq-nodes": {
+   "status": "searched",
+   "how": "Ran the fetch ladder on air.azdeq.gov: plain curl answered 403, and fetch.py passed with the Chrome fingerprint and a clearance cookie. Read the home page, the air permits page and the public notices page.",
+   "found": "The site is readable through fetch.py, so no person is needed. No power plant or data center permit page was listed.",
+   "read": [
+    "https://air.azdeq.gov/",
+    "https://air.azdeq.gov/air-permits-comp",
+    "https://air.azdeq.gov/PublicNotices"
+   ],
+   "date": "2026-12-01"
+  },
+  "maricopa-air": {
+   "status": "searched",
+   "how": "Read the Maricopa County entries in the permit harvest, then the county DocumentCenter files for each data center permit, and Wayback Machine saved copies of older permit documents that the county has removed.",
+   "found": "ME-PHX Tech Campus, 72 diesel generators, added. Iron Mountain Phoenix, 36 diesel generators, added. LMK-PHX, 19 generator sets, about 46 megawatts, under the bar. Aligned Data Centers on Union Hills Drive, permit P0013535, documents did not open, kept as a watch item. MECP1 Mesa 1, EdgeCore, saved copy not readable, kept as a watch item. Project Baccara draft permit P0013417 matches GEM.",
+   "read": [
+    "batches/us-az/harvest/facilities.json",
+    "https://www.maricopa.gov/DocumentCenter/View/124799",
+    "https://www.maricopa.gov/DocumentCenter/View/124800/F057422-ME-PHX-Tech-Campus-LLC-Application-PDF",
+    "https://www.maricopa.gov/DocumentCenter/View/124802",
+    "https://www.maricopa.gov/DocumentCenter/View/124803",
+    "https://web.archive.org/web/20211014024724/https://www.maricopa.gov/DocumentCenter/View/71087/F002655-Iron-Mountain-Data-Centers-Permit-DRAFT-PDF",
+    "https://web.archive.org/web/20211014024723/https://www.maricopa.gov/DocumentCenter/View/71091/F003678-LMK-PHX-TSD-DRAFT-PDF"
+   ],
+   "date": "2026-12-01"
+  },
+  "pima-air": {
+   "status": "searched",
+   "how": "Read the Pima County Department of Environmental Quality entries in the permit harvest and searched them for Project Blue, Beale and every Pima County GEM plant.",
+   "found": "No air permit for Project Blue was listed. The Project Blue add rests on a KJZZ story naming its diesel backup generator fleet. No other data center or gas plant permit GEM lacks.",
+   "read": [
+    "batches/us-az/harvest/facilities.json"
+   ],
+   "date": "2026-12-01"
+  },
+  "pinal-air": {
+   "status": "searched",
+   "how": "Read the Pinal County permit entries in the permit harvest and the Grande Valley Data Center technical support document through fetch.py, since pinal.gov answers 403 to plain curl.",
+   "found": "Grande Valley Data Center, Sonoran Outrider LLC, 16 diesel generators of 1,000 kilowatts, under the bar. Casa Grande and Oracle compressor stations are mechanical drive. No air permit for Griffin or Vermaland La Osa.",
+   "read": [
+    "batches/us-az/harvest/facilities.json",
+    "https://pinal.gov/DocumentCenter/View/31837/C31530TSD?bidId="
+   ],
+   "date": "2026-12-01"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Read the EPA ECHO Arizona power facility list in the permit harvest and matched every facility to GEM.",
+   "found": "All 13 ECHO facilities with no GEM match by name are answered one by one in the searched list. Most are GEM plants under another name. The others are nuclear, biomass, landfill gas, compressor stations, a pond, or the 26 megawatt Douglas oil unit under the bar.",
+   "read": [
+    "batches/us-az/harvest/facilities.json"
+   ],
+   "date": "2026-12-01"
+  },
+  "local-planning-records": {
+   "status": "searched",
+   "how": "Read batches/us-az/local_records.md and local_records.json: 607 records from Pinal, Maricopa, Navajo and Cochise counties, Gila Bend, Mesa and Pima County. Opened the full text of the hits for gas plants and data centers. Retried Pima County events 1746 and 1713, which now open. Read the Maricopa County staff report for Painted Rock Energy Center.",
+   "found": "Project Baccara, Desert Sun and Griffin approvals, already in GEM. Painted Rock Energy Center is solar and storage. Ellsworth and Solace are storage. Project Blue diesel generators led to an add. The El Mirage packet for Microsoft PHX83 led to an add. Bodies with nothing posted that a script can read: Casa Grande City Council and Planning and Zoning Commission: contact the Casa Grande City Clerk, www.casagrandeaz.gov, listed on the city's contact page. Eloy City Council and Planning Commission: contact the Eloy City Clerk, www.eloyaz.gov. Coolidge City Council and Planning Commission: contact the Coolidge City Clerk, www.coolidgeaz.com. Town of Florence Council and Planning and Zoning Commission: contact the Florence Town Clerk, www.florenceaz.gov. City of Buckeye City Council and Planning and Zoning Commission: contact the Buckeye City Clerk, www.buckeyeaz.gov. Town of Queen Creek Council and Planning Commission: contact the Queen Creek Town Clerk, www.queencreekaz.gov. Mohave County Board of Supervisors: contact the Mohave County Clerk of the Board, www.mohave.gov. Yuma County Board of Supervisors: contact the Yuma County Clerk of the Board, www.yumacountyaz.gov. La Paz County Board of Supervisors: contact the La Paz County Clerk of the Board, listed in the Arizona Association of Counties directory.",
+   "read": [
+    "batches/us-az/local_records.md",
+    "batches/us-az/local_records.json",
+    "https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_11052026-3886?packet=true",
+    "https://www.maricopa.gov/AgendaCenter/ViewFile/Item/10600?fileID=103346",
+    "https://www.maricopa.gov/AgendaCenter/ViewFile/Item/10601?fileID=103347",
+    "https://legistar.granicus.com/pima/meetings/2025/2/1746_M_Board_of_Supervisors_25-02-18_Meeting_Summary.pdf",
+    "https://legistar.granicus.com/pima/meetings/2024/12/1713_M_Board_of_Supervisors_24-12-17_Meeting_Summary.pdf",
+    "https://public.destinyhosted.com/elmirdocs/2024/CC/20241203_294/2262_02_Deve_App_SPA24-09-01_MS_PHX83.pdf"
+   ],
+   "date": "2026-12-01"
+  }
+ },
+ "queues": {
+  "APS Q474": {
+   "decision": "add",
+   "record_id": "us-az:new:saddleback-generation-station",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q474 as Solar+Gas+Battery, 1000 MW, connecting at Delaney 500kV in Maricopa County, queued 2022-03-31. The interconnection.fyi page at https://www.interconnection.fyi/project/arizona-public-service-q474 gives Battery, Gas, Solar, 1000 MW at Delaney 500kV. Copia Power is building the Belmont Energy Center near Tonopah with a gas generation facility in 2026 articles from ABC15 and ConnectCRE, and the Belmont project connects at the Delaney substation according to Energy-Storage.news. EIA lists Copia's gas plant there as Saddleback Generation Station, about 15 kilometers from the Delaney substation, so this request is answered with the Saddleback add. The gas share of the 1000 MW is not stated anywhere."
+  },
+  "APS Q519": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000401711",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q519 as Gas, 350 MW, connecting at Redhawk 500 kV Switchyard in Maricopa County, queued 2023-03-31. The interconnection.fyi page at https://www.interconnection.fyi/project/arizona-public-service-q519 gives gas, 350 MW at the Redhawk 500 kV switchyard. That is the Red Hawk power station site. No document says whether it is an uprate or a new unit. The plant brief carries it, so the plant agent answers it there."
+  },
+  "APS Q548": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q548 as Other, 145 MW, connecting at San Manuel 115kV in Pinal County, queued 2024-04-08. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q548, gives the generation type as Battery, Solar, 145 MW. No gas unit is part of it."
+  },
+  "APS Q553": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q553 as Other, 340 MW, connecting at Sitgreaves substation in Navajo County, queued 2024-05-02. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q553, gives the generation type as Wind, 340 MW. No gas unit is part of it."
+  },
+  "APS Q554": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q554 as Other, 200 MW, connecting at Bianco 230 kV Substation East of Bianco Road, between Clayton Road and SR84 in Casa Grande in Pinal County, queued 2024-05-02. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q554, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+  },
+  "APS Q557": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q557 as Other, 75 MW, connecting at Zeniff 69kV in Navajo County, queued 2024-05-06. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q557, gives the generation type as Battery, Solar, 72 MW. No gas unit is part of it."
+  },
+  "APS Q558": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q558 as Other, 250 MW, connecting at 230KV PANDA SUBSTATION ( 32.973169¬∞ , - 112.690040¬∞) in Maricopa County, queued 2024-05-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q558, gives the generation type as Solar, 250 MW. No gas unit is part of it."
+  },
+  "APS Q559": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q559 as Other, 80 MW, connecting at 230KV PANDA SUBSTATION ( 32.973169¬∞ , - 112.690040¬∞) in Maricopa County, queued 2024-05-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q559, gives the generation type as Solar, 80 MW. No gas unit is part of it."
+  },
+  "APS Q560": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q560 as Other, 425 MW, connecting at Stratus 230kV Substation in Maricopa County, queued 2024-05-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q560, gives the generation type as Battery, 425 MW. No gas unit is part of it."
+  },
+  "APS Q561": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q561 as Other, 600 MW, connecting at Panda 230kV Substation in Maricopa County, queued 2024-05-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q561, gives the generation type as Battery, Solar, 600 MW. No gas unit is part of it."
+  },
+  "APS Q564": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q564 as Other, 500 MW, connecting at Hassayampa- North Gila 500kV in Maricopa County, queued 2024-05-10. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q564, gives the generation type as Battery, Solar, 500 MW. No gas unit is part of it."
+  },
+  "APS Q565": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q565 as Other, 161 MW, connecting at Lat 35.373941, Long - 111.515288 in Coconino County, queued 2024-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q565, gives the generation type as Wind, 161 MW. No gas unit is part of it."
+  },
+  "APS Q567": {
+   "decision": "add",
+   "record_id": "us-az:new:saddleback-generation-station",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q567 as Other, 450 MW, connecting at Delaney 500 kV Substation via Q360 Gen-Tie in Maricopa County, queued 2024-05-14. The interconnection.fyi page at https://www.interconnection.fyi/project/arizona-public-service-q567 gives Battery, Gas, Solar, 450 MW at the Delaney 500 kV substation through the Q360 line. It is the same Copia campus near Tonopah, answered with the Saddleback Generation Station add. The gas share is not stated."
+  },
+  "APS Q568": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q568 as Other, 200 MW, connecting at North Gila 230kV (32.745232, - 114.491760) in Yuma County, queued 2024-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q568, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+  },
+  "APS Q570": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q570 as Other, 300 MW, connecting at 500kV Hoodoo Wash Substation in Yuma County, queued 2024-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q570, gives the generation type as Battery, Solar, 300 MW. No gas unit is part of it."
+  },
+  "APS Q573": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q573 as Other, 200 MW, connecting at tap on Milligan to Casa Grande 230 kV line in Pinal County, queued 2024-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q573, gives the generation type as Battery, Solar, 200 MW. No gas unit is part of it."
+  },
+  "APS Q574": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q574 as Other, 220 MW, connecting at Lat: 33.4367050882, Long: - 112.592569119 (Buckeye 230KV Substation) in Maricopa County, queued 2024-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q574, gives the generation type as Battery, 220 MW. No gas unit is part of it."
+  },
+  "APS Q578": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q578 as Other, 300 MW, connecting at Santa Rosa 230kV in Pinal County, queued 2025-04-25. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q578, gives the generation type as Battery, 300 MW. No gas unit is part of it."
+  },
+  "APS Q580": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q580 as Other, 500 MW, connecting at Delaney 500kV Substation in Maricopa County, queued 2025-05-05. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q580, gives the generation type as Battery, Solar, 500 MW. No gas unit is part of it."
+  },
+  "APS Q581": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q581 as Other, 400 MW, connecting at Hazen 230kV Substation (33.357342, - 112.601517) in Maricopa County, queued 2025-05-06. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q581, gives the generation type as Battery, 400 MW. No gas unit is part of it."
+  },
+  "APS Q582": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q582 as Other, 275 MW, connecting at New Switchyard on the Palo Verde - Delaney 500 kV Line in Maricopa County, queued 2025-05-07. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q582, shows it as Withdrawn, a battery, solar request of 275 MW. No gas is named."
+  },
+  "APS Q585": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q585 as Other, 200 MW, connecting at Freedom Valley 230kV Substation (33.417858, - 112.499852) in Maricopa County, queued 2025-05-07. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q585, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+  },
+  "APS Q586": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q586 as Other, 300 MW, connecting at Westwing 230kV Substation (33.706442, - 112.318347) in Maricopa County, queued 2025-05-07. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q586, gives the generation type as Battery, 300 MW. No gas unit is part of it."
+  },
+  "APS Q587": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q587 as Other, 150 MW, connecting at Milligan Substation in Pinal County, queued 2025-05-07. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q587, gives the generation type as Battery, Solar, 150 MW. No gas unit is part of it."
+  },
+  "APS Q588": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q588 as Other, 130 MW, connecting at Proposed project substation for Rylee BESS Q554 in Pinal County, queued 2025-05-07. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q588, gives the generation type as Battery, 130 MW. No gas unit is part of it."
+  },
+  "APS Q589": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q589 as Other, 400 MW, connecting at Biaco 230kV in Pinal County, queued 2025-05-08. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q589, gives the generation type as Battery, 400 MW. No gas unit is part of it."
+  },
+  "APS Q590": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q590 as Other, 180 MW, connecting at Honeywell 69kV in Maricopa County, queued 2025-05-12. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q590, gives the generation type as Battery, 180 MW. No gas unit is part of it."
+  },
+  "APS Q591": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001064458",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q591 as Other, 535.05 MW, connecting at New on site Sub in Maricopa County, queued 2025-05-12. The interconnection.fyi page at https://www.interconnection.fyi/project/arizona-public-service-q591 names the connection Baccara 230kV Yard, gas, 535.05 MW. That is Project Baccara power station, already in GEM."
+  },
+  "APS Q592": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q592 as Other, 50 MW, connecting at Paloma 69kV in Maricopa County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q592, gives the generation type as Battery, Solar, 50 MW. No gas unit is part of it."
+  },
+  "APS Q593": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q593 as Other, 250 MW, connecting at Parkway 230kV in Maricopa County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q593, gives the generation type as Battery, 250 MW. No gas unit is part of it."
+  },
+  "APS Q594": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q594 as Other, 250 MW, connecting at Santa Rosa 230kV in Pinal County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q594, gives the generation type as Battery, 250 MW. No gas unit is part of it."
+  },
+  "APS Q595": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q595 as Other, 250 MW, connecting at 29110 Sun Valley Pkwy Buckeye, AZ 85396 in Maricopa County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q595, gives the generation type as Battery, 250 MW. No gas unit is part of it."
+  },
+  "APS Q596": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q596 as Other, 330 MW, connecting at North Gila - Hassayampa 500kV TL (32.831681¬∞, - 113.787946¬∞) in Yuma County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q596, gives the generation type as Battery, Solar, 330 MW. No gas unit is part of it."
+  },
+  "APS Q597": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q597 as Other, 300 MW, connecting at North Gila 500kV in Yuma County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q597, gives the generation type as Battery, 300 MW. No gas unit is part of it."
+  },
+  "APS Q598": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q598 as Other, 250 MW, connecting at Approximate Coordinates: 33.567, -112.42 in Maricopa County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q598, gives the generation type as Battery, 250 MW. No gas unit is part of it."
+  },
+  "APS Q599": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q599 as Other, 500 MW, connecting at HASS N Gila 500kV line in Yuma County, queued 2025-05-14. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q599, shows it as Withdrawn, a battery, solar request of 500 MW. No gas is named."
+  },
+  "APS Q603": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q603 as Other, 500 MW, connecting at HANG 1 500kV line in Yuma County, queued 2025-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q603, gives the generation type as Battery, Solar, 500 MW. No gas unit is part of it."
+  },
+  "APS Q604": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q604 as Other, 200 MW, connecting at Santa Rosa Tot Momoli 230kV line in Pinal County, queued 2025-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q604, gives the generation type as Battery, Solar, 200 MW. No gas unit is part of it."
+  },
+  "APS Q605": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q605 as Other, 200 MW, connecting at Redhawk in Maricopa County, queued 2025-05-15. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q605, shows it as Withdrawn, a battery request of 200 MW. No gas is named."
+  },
+  "APS Q606": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q606 as Other, 350 MW, connecting at NW Corner of the Intersection of W Broadway and S Tuthil Rd in Maricopa County, AZ. Lat: 33.408564, Long: - 112.498040 in Maricopa County, queued 2025-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q606, gives the generation type as Battery, 350 MW. No gas unit is part of it."
+  },
+  "APS Q607": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q607 as Other, 300 MW, connecting at W Deer Valley Rd and Landfill in Maricopa County, queued 2025-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q607, gives the generation type as Battery, 300 MW. No gas unit is part of it."
+  },
+  "APS Q608": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q608 as Other, 55 MW, connecting at 8.6 miles from Milligan along the future Milligan - Sundance 230kV APS transmission line in Pinal County, queued 2025-05-16. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q608, shows it as Withdrawn, a battery, solar request of 55 MW. No gas is named."
+  },
+  "APS Q609": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q609 as Other, 500 MW, connecting at 8.6 miles North East of North Porter Road, Joseph City, AZ 86032 and 9.0 miles North of 2000 Davis Road, Holbrook, AZ 86025 in Navajo County, queued 2025-05-16. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q609, gives the generation type as Battery, Solar, 500 MW. No gas unit is part of it."
+  },
+  "APS Q612": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q612 as Other, 161 MW, connecting at Q195 POI in Coconino County, queued 2025-05-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q612, gives the generation type as Battery, 161 MW. No gas unit is part of it."
+  },
+  "APS Q614": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q614 as Other, 125 MW, connecting at Three Rivers 230kV in Maricopa County, queued 2025-05-21. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q614, shows it as Withdrawn, a battery request of 125 MW. No gas is named."
+  },
+  "APS Q615": {
+   "decision": "withdrawn",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q615 as Other, 330 MW, connecting at Dromedary 230kV in Maricopa County, queued 2025-05-21. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q615, shows it as Withdrawn, a battery request of 330 MW. No gas is named."
+  },
+  "APS Q616": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q616 as Other, 500 MW, connecting at Komatke Road & Phoenix Bypass Route 85 in Maricopa County, queued 2025-05-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q616, gives the generation type as Battery, 500 MW. No gas unit is part of it."
+  },
+  "APS Q617": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q617 as Other, 1000 MW, connecting at Approximate coordinates 33.541418, - 113.045095 in Mohave County, queued 2025-05-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q617, gives the generation type as Battery, Solar, 1000 MW. No gas unit is part of it."
+  },
+  "APS Q618": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q618 as Other, 250 MW, connecting at Tat Momoli - Saguaro 230 kV in Pima County, queued 2025-05-30. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q618, gives the generation type as Battery, Solar, 250 MW. No gas unit is part of it."
+  },
+  "TEP 100": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 100 as Other, 250 MW, connecting at North Loop 138kV Substation in Pima County, queued 2021-10-30. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-100, gives the generation type as Battery, 250 MW. No gas unit is part of it. The page shows the request as Suspended."
+  },
+  "TEP 103": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 103 as Other, 768 MW, connecting at Springerville 345kV Substation in Apache County, queued 2021-11-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-103, gives the generation type as Wind, 768 MW. No gas unit is part of it."
+  },
+  "TEP 106": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 106 as Other, 320 MW, connecting at North Loop 138kV Substation in Pima County, queued 2021-12-08. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-106, gives the generation type as Battery, 320 MW. No gas unit is part of it. The page shows the request as Suspended."
+  },
+  "TEP 107": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 107 as Other, 400 MW, connecting at Tortolita 138kV in Pima County, queued 2021-12-08. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-107, gives the generation type as Battery, 400 MW. No gas unit is part of it. The page shows the request as Suspended."
+  },
+  "TEP 108": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 108 as Other, 200 MW, connecting at North Loop 138kV Substation in Pima County, queued 2021-12-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-108, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+  },
+  "TEP 109": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 109 as Other, 200 MW, connecting at Vail 138kV Substation in Pima County, queued 2021-12-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-109, gives the generation type as Battery, 200 MW. No gas unit is part of it. The page shows the request as Unknown."
+  },
+  "TEP 110": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 110 as Other, 200 MW, connecting at Vail 138kV Substation in Pima County, queued 2021-12-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-110, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+  },
+  "TEP 112": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 112 as Other, 250 MW, connecting at Springerville 345kV Substation in Apache County, queued 2022-01-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-112, gives the generation type as Solar, Battery, 250 MW. No gas unit is part of it."
+  },
+  "TEP 115": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 115 as Other, 100 MW, connecting at DMP 138kV in Pima County, queued 2022-03-28. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-115, gives the generation type as Battery, 100 MW. No gas unit is part of it."
+  },
+  "TEP 116": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 116 as Other, 100 MW, connecting at Cisne 138kV in Pima County, queued 2022-03-29. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-116, gives the generation type as Battery, Solar, 100 MW. No gas unit is part of it. The page shows the request as Unknown."
+  },
+  "TEP 174": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000103790",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 174 as Gas, 800 MW, connecting at Irvington 138kV Substation in Pima County, queued 2024-06-14. The interconnection.fyi page at https://www.interconnection.fyi/project/tucson-electric-power-174 gives gas, 800 MW at the Irvington 138kV substation, which is the H. Wilson Sundt Generating Station site. EPA Clean Air Markets still lists Sundt as Irvington Generating Station. The TEP 2026 resource plan names no new gas at Sundt. The plant brief carries it, so the plant agent answers it there."
+  },
+  "TEP 62": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 62 as Other, 300 MW, connecting at Pinal West 345 kV in Pima County, queued 2018-09-27. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-62, gives the generation type as Solar, Battery, 300 MW. No gas unit is part of it."
+  },
+  "TEP 72": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 72 as Other, 80 MW, connecting at Tortolita 138kV in Pima County, queued 2020-01-24. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-72, gives the generation type as Solar, 80 MW. No gas unit is part of it. The page shows the request as Suspended."
+  },
+  "TEP 77": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 77 as Other, 200 MW, connecting at Springerville 345kV Substation in Apache County, queued 2020-02-27. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-77, gives the generation type as Solar, Battery, 200 MW. No gas unit is part of it."
+  },
+  "TEP 78": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 78 as Other, 300 MW, connecting at Springerville 345kV Substation in Apache County, queued 2020-02-27. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-78, gives the generation type as Wind, Solar, 300 MW. No gas unit is part of it."
+  },
+  "TEP 86": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 86 as Other, 250 MW, connecting at Springerville 345kV Substation in Apache County, queued 2020-12-16. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-86, gives the generation type as Solar, Battery, 250 MW. No gas unit is part of it."
+  },
+  "TEP 87": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 87 as Other, 250 MW, connecting at Springerville 345kV Substation in Apache County, queued 2020-12-16. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-87, gives the generation type as Solar, Battery, 250 MW. No gas unit is part of it. The page shows the request as Suspended."
+  },
+  "TEP 95": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 95 as Other, 250 MW, connecting at Coronado 345kV Substation in Apache County, queued 2021-06-17. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-95, gives the generation type as Solar, Battery, 250 MW. No gas unit is part of it."
+  },
+  "TEP 98": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 98 as Other, 241 MW, connecting at Pinal West - West Wing 345kV in Pinal County, queued 2021-09-28. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-98, gives the generation type as Solar, Battery, 241 MW. No gas unit is part of it."
+  },
+  "SRP_PV-PC Q32": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083391",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP_PV-PC Q32 as Gas+Battery, 488 MW, connecting at Pinal Central-Duke 500 kV Line in Pinal County, queued 2023-08-17. Marigold Energy Center is SRP's gas and storage plant near Stanfield in Pinal County, with a new 230 and 500 kilovolt substation according to a 2026 Arizona Technology Council article. It is the likely match. No source names the queue number. The plant brief carries it, so the plant agent answers it there."
+  },
+  "SRP Q76": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401832",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP Q76 as Gas, 332 MW, connecting at Pinal Central-Browning 500 kV Line in Pinal County, queued 2021-05-06. The in-service date in the file is 2026-06-01. This is the Coolidge expansion, already in GEM as Coolidge generation station. The plant brief carries it, so the plant agent answers it there."
+  },
+  "WAPA 2023-G2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401713",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists WAPA 2023-G2 as Gas, 90 MW, connecting at Coolidge ‚Äì Sundance 230kV in Pinal County, queued 2023-01-12. The in-service date in the file is 2024-05-01. The likely match is the Sundance power station expansion on the same line. The other plant on that line is Copper Crossing, two 49.9 MW units that EPA Clean Air Markets lists from May 2024. The interconnection.fyi page for 2023-G2 is a California project, so it was not used. The plant brief carries it, so the plant agent answers it there."
+  },
+  "WAPA 2024-G2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402344",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists WAPA 2024-G2 as Gas, 200 MW, connecting at Griffith Switchyard 230kV in Mohave County, queued 2024-02-07. UniSource Energy Services says Black Mountain has four 50 MW turbines tied at the Griffith Substation, 200 MW in all at https://www.uesaz.com/black-mountain/. The interconnection.fyi page for 2024-G2 is a California project, so it was not used."
+  },
+  "WAPA 2024-G6": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402304",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists WAPA 2024-G6 as Gas, 50 MW, connecting at Griffith Switchyard 230kV in Mohave County, queued 2024-08-23. The Griffith switchyard is the Griffith Energy power station site. No document says whether it is an uprate or a new unit. The plant brief carries it, so the plant agent answers it there."
+  },
+  "WAPA 2023-G13": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402277",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists WAPA 2023-G13 as Gas, 452.86 MW, connecting at Southpoint Switchyard 230kV in La Paz County, queued 2023-10-25. The Southpoint switchyard is the South Point energy center site near Mohave Valley; the file gives the county as La Paz, which looks like an error. No document says whether it is an uprate or a new unit. No plant brief lists this request, so the reviewer should send it to the South Point plant check."
+  },
+  "SRP_ANPP Q31": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000401721",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP_ANPP Q31 as Gas, 77 MW, connecting at Hassayampa 500 kV in Maricopa County, queued 2022-09-02. Hassayampa is the switchyard for Arlington Valley. Capital Power says the Arlington Valley uprate brings the plant up to 625 MW by the end of 2027 at https://www.capitalpower.com/operations/arlington-valley/. The plant brief carries it, so the plant agent answers it there."
+  },
+  "SRP_ANPP Q37": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000401721",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP_ANPP Q37 as Gas, 130 MW, connecting at Hassayampa 500 kV in Maricopa County, queued 2023-02-03. Hassayampa is the switchyard for Arlington Valley. Capital Power says the Arlington Valley uprate brings the plant up to 625 MW by the end of 2027 at https://www.capitalpower.com/operations/arlington-valley/. The plant brief carries it, so the plant agent answers it there."
+  },
+  "SRP_ANPP Q40": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402124",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP_ANPP Q40 as Gas, 425 MW, connecting at Hassayampa 500 kV in Maricopa County, queued 2023-08-18. Hassayampa is also the switchyard for Harquahala. Capital Power gives Harquahala as 975 MW with a peaker expansion planned at https://www.capitalpower.com/operations/harquahala/. The plant brief carries it, so the plant agent answers it there."
+  },
+  "SRP Q2403": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402124",
+   "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP Q2403 as Gas, 398.14 MW, connecting at Hassayampa 500 kV in Maricopa County, queued 2024-02-05. Hassayampa is also the switchyard for Harquahala. Capital Power gives Harquahala as 975 MW with a peaker expansion planned at https://www.capitalpower.com/operations/harquahala/. The plant brief carries it, so the plant agent answers it there."
+  }
+ },
+ "queues_other": {},
+ "ids_followup": {
+  "6088": {
+   "decision": "add",
+   "evidence": "Added as North Loop power station: four gas turbines, 107.8 MW, owned by Tucson Electric Power. The EIA-860M October 2026 Operating sheet lists them in rows 6022 to 6025, and the TEP 2026 resource plan lists them in Appendix H, Table 12.",
+   "gem_plant_id": ""
+  },
+  "69595": {
+   "decision": "add",
+   "evidence": "Added as Saddleback Generation Station: two combined cycle blocks, 1250 MW, Copia Power, planned for December 2030. The EIA-860M October 2026 Planned sheet lists it in rows 2128 to 2131. It is not Desert Sun, which APS places in Gila Bend.",
+   "gem_plant_id": ""
+  }
+ },
+ "data_centers": {
+  "az-dc-me-phx-tech-campus": {
+   "decision": "add",
+   "record_id": "us-az:new:me-phx-tech-campus-data-center-power-station",
+   "plant_id": "",
+   "note": "72 Caterpillar C175-16 diesel generators at 3,000 kilowatts each, 216 megawatts, in the Maricopa County permit application and technical support document for facility F057422.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-iron-mountain-phoenix": {
+   "decision": "add",
+   "record_id": "us-az:new:iron-mountain-phoenix-data-center-power-station",
+   "plant_id": "",
+   "note": "36 diesel generator engines in the Maricopa County draft permit P0008382, about 115 megawatts by horsepower; capacity left blank.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-microsoft-el-mirage": {
+   "decision": "add",
+   "record_id": "us-az:new:microsoft-el-mirage-data-center-power-station",
+   "plant_id": "",
+   "note": "21 diesel emergency generators for the PHX83 building in the El Mirage site plan narrative; no rating, capacity blank.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-beale-project-blue": {
+   "decision": "add",
+   "record_id": "us-az:new:beale-infrastructure-tucson-data-center-power-station",
+   "plant_id": "",
+   "note": "Project Blue near the Pima County Fairgrounds: a fleet of diesel backup generators for a 286 megawatt first phase, per KJZZ; no count or rating, capacity blank.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-aligned-phoenix-union-hills": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Maricopa County notice of June 24, 2026 for permit P0013535 at 2500 West Union Hills Drive. The documents did not open, so the size is unknown. Kept as a watch item to read the permit.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-edgecore-mesa": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "A Maricopa County draft permit for MECP1 Mesa 1 LLC, facility F004157, exists only as a Wayback Machine entry that answered with rate limit errors. Kept as a watch item.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-lmk-phx": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Maricopa County draft technical support document for LMK-PHX, facility F003678, permit P0007830, lists 19 emergency engine generator sets, the largest 4,423 horsepower. About 67,600 horsepower in all, roughly 46 megawatts electrical by estimate. It straddles the bar: 50.4 megawatts if counted as mechanical power. Source: https://web.archive.org/web/20211014024723/https://www.maricopa.gov/DocumentCenter/View/71091/F003678-LMK-PHX-TSD-DRAFT-PDF",
+   "checked": "2026-12-01",
+   "summed_nameplate_mw": 46
+  },
+  "az-dc-grande-valley-casa-grande": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Pinal County draft permit C31530.000 for Sonoran Outrider LLC, the Grande Valley Data Center at 25586 Maricopa Casa Grande Highway. The technical support document table lists 16 Caterpillar C32 Tier 2 diesel emergency generators at 1,000 kilowatts each, 16 megawatts. Its 1.2 gigawatts of Bloom fuel cells are out of scope. Source: https://pinal.gov/DocumentCenter/View/31837/C31530TSD?bidId=",
+   "checked": "2026-12-01",
+   "summed_nameplate_mw": 16
+  },
+  "copia-power-devco-llc-10-griffin-energy-": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083390",
+   "note": "GEM has Griffin at 500 megawatts announced. The Pinal County comprehensive plan amendment was recommended 6 to 2 on October 16, 2025 for gas up to 500 megawatts with solar and storage southwest of Casa Grande. No air permit was found in the Pinal County or ADEQ records.",
+   "checked": "2026-12-01"
+  },
+  "takanock-project-baccara-power-station": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001064458",
+   "note": "GEM has Baccara as 18 engines of 39 megawatts, 702 megawatts. The Maricopa County draft permit P0013417 for facility F053690, out for comment March 4 to April 8, 2026, lists 18 simple cycle turbines CT1 to CT18 plus 4 small emergency diesels. The Board of Supervisors approved the zoning in 2026; the April 9, 2026 Planning and Zoning minutes describe the 18 turbines. The per-plant brief covers the permit; the turbine versus engine technology is for that brief.",
+   "checked": "2026-12-01"
+  },
+  "vermaland-vermaland-la-osa-power-station": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083285",
+   "note": "GEM has Vermaland La Osa at 2,000 megawatts announced. News from KJZZ, KTAR and azfamily says the Pinal County Board of Supervisors rejected the rezoning 4 to 1 on August 26, 2026, after the gas plant had been cut to 500 megawatts. No air permit was found. The per-plant brief should weigh the rejection.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-microsoft-goodyear": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Microsoft Goodyear: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-google-mesa": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Google Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-meta-mesa": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Meta Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-apple-mesa": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Apple Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-novva-mesa": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Novva Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-cyrusone-chandler": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "CyrusOne Chandler at 2335 South Ellis Street: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-qts-phoenix": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "QTS Phoenix: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-stream-goodyear": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Stream Data Centers Goodyear: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-vantage-goodyear": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Vantage Goodyear: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-ntt-phoenix-ph1": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "NTT PH1 at 10256 East Elliot Road, Mesa: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-compass-goodyear": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Compass Goodyear: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-tract-buckeye": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Tract Buckeye: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-prime-phoenix": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Prime Phoenix: searched the Maricopa County permit lists and notices, the saved copies of old county permit documents, ADEQ notices and AZURITE, and news for a generator count or rating. None was found. No permit document for the site could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-zayo-phoenix": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Zayo, Maricopa County facility F003358: listed in the county permit index; no document with a generator count or rating could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-scottsdale-azs-1": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Scottsdale AZS-1, Maricopa County facility F002278: listed in the county permit index; no document with a generator count could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-dish-network": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Dish, Maricopa County facility F043813: listed in the county permit index; no document with a generator count or rating could be read.",
+   "checked": "2026-12-01"
+  },
+  "az-dc-harquahala-valley-cpa250009": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "A 638 acre data center campus in the Harquahala Valley next to an Arizona Public Service gas plant, Maricopa County cases CPA250009 and Z250027, in the Planning and Zoning packet of February 11, 2026. The staff report mentions generators only in general terms and names no fleet, count or developer. No air permit for the site was found in the Maricopa County records.",
+   "checked": "2026-12-01"
+  }
+ },
+ "irp_plans": {
+  "plan Arizona Public Service Company": {
+   "decision": "read",
+   "address": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+   "date": "2026-10-30",
+   "evidence": "Read the Arizona Public Service 2026 Integrated Resource Plan, filed October 30, 2026 in docket E-99999A-25-0058, 709 PDF pages, with the focus on gas and oil. Page 11 says the plan adds about 4,000 MW of net new gas: Cholla repowered as 387 MW of gas by 2030, 1,107 MW of new combustion turbines and uprates from 2026 to 2030, and the 1,238 MW Desert Sun combined cycle in 2032. Table 7-1 on PDF page 130 lists Redhawk turbines 397 MW in 2028, Cholla Unit 1 116 MW in 2029, Cholla Unit 3 271 MW in 2030, Saguaro turbines 710 MW in 2030 and Desert Sun 1,238 MW in 2032. Attachment D.1(A)(1) on PDF pages 237 to 240 adds unsited Future CT 3 to 8 at 355 MW each in 2033, 2036 and 2038, two 307 MW turbine tolls in 2039, and diesel microgrid sets and contracts from 2027 to 2031. Pages 78 and 133 say the 2023 and 2024 requests for proposals contracted 8,460 MW, and the 2025 request, issued April 2026 for at least 1,000 MW, is still in negotiation. No gas winner is named. Page 44 says six 501AA peaking units of 330 MW retire in 2035. None of the 2030 to 2037 gas matches the seven 2023 placeholder plants in GEM.",
+   "pages": "11 summary of new gas; 37 Redhawk; 44 peaker retirements; 51 Saguaro and Cholla; 78 and 133 request for proposals results; 84 to 94 base case and portfolio comparison; 130 Table 7-1 preferred plan; 131 Desert Sun site up to 2,000 MW; 237 to 240 Attachment D.1(A)(1) future units",
+   "gas_mw": "About 4,000 MW net new gas in the preferred plan through 2032, plus 2,130 MW of later unsited turbines, 614 MW of turbine tolls and 320 MW of diesel microgrid supply.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [
+    {
+     "what": "Redhawk combustion turbines, 397 MW, eight units of 43 MW, 2028",
+     "plant_id": "L100000401711"
+    },
+    {
+     "what": "Cholla Unit 1 gas repower, 116 MW, 2029",
+     "plant_id": "L100000103788"
+    },
+    {
+     "what": "Cholla Unit 3 gas repower, 271 MW, 2030",
+     "plant_id": "L100000103788"
+    },
+    {
+     "what": "Saguaro combustion turbines, two of up to 355 MW, 710 MW, 2030 to 2031",
+     "plant_id": "L100000401712"
+    },
+    {
+     "what": "Desert Sun combined cycle, 1,238 MW, 2032 to 2033",
+     "plant_id": "L100001064399"
+    }
+   ],
+   "options": [
+    {
+     "what": "Future CT 3 to 8, six unsited turbines of 355 MW, 2033 to 2038",
+     "watch_name": "APS 2026 IRP future combustion turbines",
+     "why_not": "The plan names no site, project or seller for these turbines; they are model placeholders, held as a watch item.",
+     "record_id": "us-az:plant:monitor-3"
+    },
+    {
+     "what": "Future CT Toll 1 and 2, 307 MW each, 2039",
+     "watch_name": "APS 2026 IRP future combustion turbine tolls",
+     "why_not": "Purchased output from unnamed plants, no site or seller named; held as a watch item.",
+     "record_id": "us-az:plant:monitor-4"
+    },
+    {
+     "what": "Future microgrid diesel set and five diesel purchase contracts, 320 MW, 2027 to 2031",
+     "watch_name": "APS 2026 IRP future microgrid diesel generation",
+     "why_not": "No customer, site or seller is named; held as a watch item.",
+     "record_id": "us-az:plant:monitor-5"
+    },
+    {
+     "what": "Seven APS 2023 plan placeholder plants, L100001081907 to L100001081913",
+     "why_not": "The 2026 plan replaces the 2023 plan; the plant tasks ask whether each placeholder stays, and no edit is staged here."
+    }
+   ]
+  },
+  "plan Tucson Electric Power Company": {
+   "decision": "read",
+   "address": "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+   "date": "2026-10-30",
+   "evidence": "Read the Tucson Electric Power 2026 Integrated Resource Plan, filed October 30, 2026, 227 pages, start to end. The preferred portfolio, Least-Cost Technology Neutral, adds 300 MW of new natural gas combined cycle in 2031 with no site, plus 680 MW of solar and 680 MW of storage, on pages 2, 9, 63, 77 and 78. Springerville Units 1 and 2 convert from 734 MW of coal to 730 MW of gas in 2030, with work starting in 2029, on pages 9, 20 to 22, 29, 85 and 133; page 62 says every portfolio includes it. Alternatives: the Clean Energy Buildout adds no new gas; the High Load Factor portfolio adds 400 MW more gas on page 64; the pumped hydro, geothermal and nuclear portfolios add 100, about 100 and 200 MW less gas. The figures on pages 93 to 99 show gas additions of 1,030, 730, 1,430, 730, 930, 930 and 830 MW across the portfolios. Page 34 describes a December 2024 request for 2026 to 2027 and a March 2026 request for 2028 to 2029; no gas award is named.",
+   "pages": "2 and 9 summary; 13 footnote 4; 20 to 22 and 29 Springerville conversion; 34 requests for proposals; 62 to 64 portfolio list; 77 and 78 preferred portfolio; 85 and 133 conversion timing; 93 to 99 portfolio figures",
+   "gas_mw": "300 MW new combined cycle in 2031 and the 730 MW Springerville conversion in 2030.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "Develop New Natural Gas Plant is the title of an Arizona Public Service press release of October 30, 2025, cited in footnote 4 on page 13. It is not a Tucson Electric Power project and needs no record. Every other gas site the plan names is Springerville, Sundt, Gila River or Luna, all GEM plants.",
+   "additions": [
+    {
+     "what": "Springerville Units 1 and 2 coal to gas conversion, 730 MW, 2030",
+     "plant_id": "L100000103792"
+    }
+   ],
+   "options": [
+    {
+     "what": "New natural gas combined cycle, 300 MW, 2031, no site",
+     "watch_name": "TEP 2026 IRP new combined cycle",
+     "why_not": "The plan names no site or project for the combined cycle; it is a model resource, held as a watch item.",
+     "record_id": "us-az:plant:monitor-6"
+    },
+    {
+     "what": "Alternative portfolios with 0 to 700 MW of new gas",
+     "why_not": "Alternative portfolios only, no site or project named; the preferred plan's 300 MW is the watch item."
+    }
+   ]
+  },
+  "plan UNS Electric, Inc.": {
+   "decision": "read",
+   "address": "https://docs.uesaz.com/wp-content/uploads/UniSource-2026-IRP-Report.pdf",
+   "date": "2026-10-26",
+   "evidence": "Read the UniSource Energy Services 2026 Integrated Resource Plan, 188 pages, start to end. It is newer than the 2023 plan in the plan list. The preferred portfolio, Least-Cost Technology Neutral, adds 321 MW of new gas, on pages 8, 69 and 70: the Black Mountain expansion of four 49 MW combustion turbines, 196 MW, in 2030, on pages 8, 55 and 70, and 125 MW of new combined cycle in 2031 with no site, on page 55. Alternatives: P02 adds no gas and 225 MW each of storage and solar; P03 adds 125 MW more gas; P07 nuclear adds 25 MW less gas. The figures on pages 84 to 90 show gas of 321, 196, 446, 196, 321, 321 and 296 MW. Page 139 lists the two existing Black Mountain units at 45 MW each from 2008. GEM has the expansion as units 3 to 6 at 50 MW each for 2028; the plan says 49 MW each in 2030.",
+   "pages": "8 summary; 55 Black Mountain and combined cycle; 69 and 70 preferred portfolio; 84 to 90 portfolio figures; 139 existing units",
+   "gas_mw": "321 MW: 196 MW Black Mountain expansion in 2030 and 125 MW unsited combined cycle in 2031.",
+   "read_by_hand": "",
+   "newer_checked": "The plan list held the 2023 plan. On December 1, 2026 the utility's 2026 plan page, https://www.uesaz.com/2026-irp/, links the 2026 plan PDF, created October 21 and changed October 26, 2026. That 2026 plan was read in full and is the newest.",
+   "names_checked": "",
+   "additions": [
+    {
+     "what": "Black Mountain expansion, four 49 MW turbines, 196 MW, 2030",
+     "plant_id": "L100000402344"
+    }
+   ],
+   "options": [
+    {
+     "what": "New combined cycle, 125 MW, 2031, no site",
+     "watch_name": "UNS Electric 2026 IRP new combined cycle",
+     "why_not": "The plan names no site or project; it is a model resource, held as a watch item.",
+     "record_id": "us-az:plant:monitor-7"
+    },
+    {
+     "what": "Alternative portfolios with 0 to 446 MW of gas",
+     "why_not": "Alternative portfolios only; the only named gas site is Black Mountain, already in GEM."
+    }
+   ]
+  },
+  "plan Salt River Project Agricultural Improvement and Power District": {
+   "decision": "read",
+   "address": "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/bltbadf8fd7923f3abe/SRP-2023-Integrated-System-Plan-Report.pdf",
+   "date": "2023-10",
+   "evidence": "Read the SRP 2023 Integrated System Plan and the 2025 actions progress report start to end, plus the SRP Power board packets of April 24, 2025, February 19, 2026 and June 18, 2026. The 2023 plan's Balanced System Plan on pages 156 and 157 adds 2,000 MW of new gas by 2035, replacing 1,300 MW of retiring coal and a 975 MW toll ending in 2031. Page 27 gives Coronado's 773 MW retirement in 2032. The 2025 progress report says on page 7 that the Coolidge expansion, 575 MW, is under construction and the 2024 request selected more than 1,400 MW of gas, and on page 8 that the board approved the Coronado gas conversion on June 24, 2025 for late 2029. Page 9 says Springerville Unit 4 is still being studied. The February 2026 packet lists the Coolidge expansion, the Coronado conversion and the Springerville conversion on page 70 and 1,455 MW of gas tolls on page 78, with no plant named. The June 2026 packet, page 16, lists the Marigold Energy Center, 675 MW of SRP gas, in service in the second quarter of 2032.",
+   "pages": "2023 plan: 27 Coronado and Springerville, 28 Coolidge permit, 156 and 157 Balanced System Plan; progress report 7 to 9; April 2025 packet 23 to 32 and 40; February 2026 packet 70, 78 and 79; June 2026 packet 8 and 16",
+   "gas_mw": "2,000 MW of new gas by 2035 in the plan; named: Coolidge expansion 575 MW, Coronado conversion, Springerville Unit 4 conversion, Marigold 675 MW; 1,455 MW of unnamed gas tolls.",
+   "read_by_hand": "The plan list's two documents loaded. The board packets came from SRP's site, and the April 2025 and June 2026 packets from saved copies in the Wayback Machine because the live addresses now return a web page.",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [
+    {
+     "what": "Coolidge expansion, 575 MW, under construction",
+     "plant_id": "L100000401832"
+    },
+    {
+     "what": "Coronado Units 1 and 2 coal to gas conversion, late 2029",
+     "plant_id": "L100000103789"
+    },
+    {
+     "what": "Springerville Unit 4 coal to gas conversion",
+     "plant_id": "L100000103792"
+    },
+    {
+     "what": "Marigold Energy Center, 675 MW, second quarter 2032",
+     "plant_id": "L100001083391"
+    }
+   ],
+   "options": [
+    {
+     "what": "1,455 MW of gas tolling contracts from the 2024 request, plants not named",
+     "why_not": "No plant is named in any SRP document found; a question asks which plants they are."
+    },
+    {
+     "what": "2026 all-source request for 2031 to 2033 supply",
+     "why_not": "The February 2026 packet page 79 names no project; results are not public yet."
+    }
+   ]
+  },
+  "plan Arizona Electric Power Cooperative": {
+   "decision": "no_current_plan",
+   "address": "https://www.wecc.org/sites/default/files/documents/progress_report/2026/AEPCO%202026%20APR.pdf",
+   "date": "2026-02-24",
+   "evidence": "No resource plan newer than the 2020 filing under the commission's rule R14-2-703 was found. Searched the commission e-docket by web search, the cooperative's own site at aepco.coop and azgt.coop, Rural Utilities Service environmental reviews and news. The newest planning document found is AEPCO's 2026 annual progress report to the Western Electricity Coordinating Council of February 24, 2026, which lists only the Apache Solar 2 solar and storage project. The Rural Utilities Service environmental reviews of June 2025 and August 2025 describe Apache GT5 and GT6, two refurbished LM6000 turbines, and Apache GT7 and GT8, which the Apache plant task covers. AEPCO also plans the Mohave Energy Park turbines with Mohave Electric; that plant is in GEM.",
+   "pages": "Annual progress report, 1 page, read in full; Rural Utilities Service review titles and summaries",
+   "gas_mw": "None in a plan; the Apache and Mohave Energy Park projects are in GEM or in plant tasks.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": [
+    {
+     "what": "Apache GT5 to GT8 turbines",
+     "plant_id": "L100000103787"
+    },
+    {
+     "what": "Mohave Energy Park turbines",
+     "plant_id": "L100001025638"
+    }
+   ]
+  },
+  "plan Mohave Electric Cooperative": {
+   "decision": "no_plan_posted",
+   "address": "",
+   "date": "",
+   "evidence": "No resource plan found for Mohave Electric Cooperative. Searched the cooperative's own site, the commission e-docket by web search, AEPCO's planning documents, the Rural Utilities Service environmental reviews and news on December 1, 2026. It is an AEPCO member and buys power through AEPCO. Its home page, https://www.mohaveelectric.com/, promotes the Mohave Energy Park gas plant it is building with AEPCO; that plant is GEM plant L100001025638 and its plant task covers it.",
+   "pages": "Home page and news read; no plan document exists to read",
+   "gas_mw": "None named.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": [
+    {
+     "what": "Mohave Energy Park turbines",
+     "plant_id": "L100001025638"
+    }
+   ]
+  },
+  "plan Trico Electric Cooperative": {
+   "decision": "no_plan_posted",
+   "address": "",
+   "date": "",
+   "evidence": "No resource plan found for Trico Electric Cooperative. Searched the cooperative's own site, the commission e-docket by web search, AEPCO's planning documents, the Rural Utilities Service environmental reviews and news on December 1, 2026. It is an AEPCO member and buys power through AEPCO. Its home page at trico.coop names no plan, request or gas project.",
+   "pages": "Home page and news read; no plan document exists to read",
+   "gas_mw": "None named.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": []
+  },
+  "plan Sulphur Springs Valley Electric Cooperative": {
+   "decision": "no_plan_posted",
+   "address": "",
+   "date": "",
+   "evidence": "No resource plan found for Sulphur Springs Valley Electric Cooperative. Searched the cooperative's own site, the commission e-docket by web search, AEPCO's planning documents, the Rural Utilities Service environmental reviews and news on December 1, 2026. It is an AEPCO member and buys power through AEPCO. Its home page at ssvec.org names no plan, request or gas project.",
+   "pages": "Home page and news read; no plan document exists to read",
+   "gas_mw": "None named.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": []
+  },
+  "plan Duncan Valley Electric Cooperative": {
+   "decision": "no_plan_posted",
+   "address": "",
+   "date": "",
+   "evidence": "No resource plan found for Duncan Valley Electric Cooperative. Searched the cooperative's own site, the commission e-docket by web search, AEPCO's planning documents, the Rural Utilities Service environmental reviews and news on December 1, 2026. It is an AEPCO member and buys power through AEPCO. Its home page at dvec.org names no plan; Duncan Valley buys all its power from AEPCO, which plans for it.",
+   "pages": "Home page and news read; no plan document exists to read",
+   "gas_mw": "None named.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": []
+  },
+  "plan Navopache Electric Cooperative": {
+   "decision": "no_plan_posted",
+   "address": "https://www.utilitydive.com/press-release/20250429-navopache-electric-cooperative-request-for-proposals-for-power-supply",
+   "date": "2025-04-29",
+   "evidence": "No resource plan found. The cooperative issued an all-source request for up to 135 MW of wholesale supply starting May 2027, announced April 29, 2025 in a press release on Utility Dive. The request page at guernsey.us/nec2025rfp now returns not found, and the Wayback Machine was offline on December 1, 2026, so no saved copy could be checked. Searched the cooperative's home page, news and the press release; no winner and no gas plant is named.",
+   "pages": "Press release read in full; cooperative home page",
+   "gas_mw": "None named.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": [
+    {
+     "what": "2025 all-source request for up to 135 MW from May 2027",
+     "why_not": "A market supply request with no winner or plant named in any source found."
+    }
+   ]
+  },
+  "plan Western Area Power Administration Desert Southwest": {
+   "decision": "read",
+   "address": "https://www.govinfo.gov/content/pkg/FR-2024-11-12/pdf/2024-26162.pdf",
+   "date": "2024-11-12",
+   "evidence": "Read the Federal Register notice of November 12, 2024 for the Parker-Davis Project 2028 power marketing plan in full. It markets federal hydropower. It mentions gas once, in general terms, and names no gas or oil plant.",
+   "pages": "All pages of the notice",
+   "gas_mw": "None.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": []
+  },
+  "plan Tri-State Generation and Transmission Association": {
+   "decision": "read",
+   "address": "https://tristate.coop/resource-planning",
+   "date": "2023",
+   "evidence": "Read Tri-State's resource planning page. Its plan is filed in Colorado. The gas it adds is new turbines at Craig in Moffat County, Colorado, per news on the Colorado approval. The page names no Arizona member or resource, and no Arizona gas plant is in the plan.",
+   "pages": "Resource planning page read in full",
+   "gas_mw": "None in Arizona.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": [
+    {
+     "what": "Craig gas turbines in Colorado",
+     "why_not": "In Colorado, outside the Arizona scope; the Colorado batch covers it."
+    }
+   ]
+  },
+  "plan City of Mesa": {
+   "decision": "read",
+   "address": "https://www.mesaaz.gov/files/assets/public/v/1/utilities/energy/city-of-mesa-2024-2029-irp-final.pdf",
+   "date": "2024",
+   "evidence": "Read the City of Mesa 2024 Integrated Resource Plan, 70 pages, start to end, including the preferred scenario on pages 48 to 51, the conventional resources alternative on pages 51 and 52, the solar focused alternative on page 53 and the action plan on pages 54 and 55. Mesa owns no power plant and buys from the market and federal hydropower. The only gas generation named is a 3 MW gas generator for the public safety campus microgrid, on page 17, carried as 3 MW of microgrid resources in Tables 6 and 7 on pages 51 and 52. The action plan on page 55 says Mesa will evaluate the Rogers substation site and its gas transport capacity for future gas generation, with no size or date.",
+   "pages": "17 microgrid generator; 34 and 35 local conventional options; 48 to 53 scenarios; 54 and 55 action plan",
+   "gas_mw": "3 MW microgrid generator; no gas plant at the 50 MW threshold.",
+   "read_by_hand": "The plan list's link was the council resolution, which did not load. The plan itself was read from the link on the city's planning page, https://www.mesaaz.gov/Utilities/Energy/Energy-Supply-Conservation/Integrated-Resource-Planning, at https://www.mesaaz.gov/files/assets/public/v/1/utilities/energy/city-of-mesa-2024-2029-irp-final.pdf.",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": [
+    {
+     "what": "Public safety campus microgrid gas generator, 3 MW",
+     "why_not": "Far below the 50 MW threshold for a gas plant."
+    },
+    {
+     "what": "Evaluate gas generation at the Rogers substation site",
+     "why_not": "A study item only, with no size, date or project named."
+    }
+   ]
+  },
+  "plan City of Safford": {
+   "decision": "no_plan_posted",
+   "address": "",
+   "date": "",
+   "evidence": "No electric resource plan found for the City of Safford. Searched the city's home page at cityofsafford.us, which has no electric planning page, web searches for a Safford power supply or resource plan, council agendas found by search, and the commission e-docket by search. Nothing names a gas or oil plant for Safford.",
+   "pages": "City home page; no plan document exists to read",
+   "gas_mw": "None named.",
+   "read_by_hand": "",
+   "newer_checked": "",
+   "names_checked": "",
+   "additions": [],
+   "options": []
+  }
+ },
+ "dedup": {
+  "us-az:new:steele-energy-center": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the full export by name and by distance. The nearest GEM plants are the Coolidge generation station, 5.9 km away, and Sundance, 13.5 km away. Both are operating plants of other owners, Salt River Project and Arizona Public Service. The only name match is Steele Energy Station in Minnesota, which is unrelated. No other add in Pinal County from this task is within 30 km."
+  },
+  "us-az:new:sunridge-power": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the full export by name and by distance. The nearest GEM plant is Saguaro, 8.6 km away, owned by Arizona Public Service, which gets its own new units in this batch. Vermaland La Osa near Eloy is about 25 km away, from another developer, and Pinal County denied its rezoning on August 26, 2026. Steele Energy Center, the other Pinal County add, is about 37 km north."
+  },
+  "us-az:new:eagle-eye-energy-center": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the full export by name and by distance. No GEM plant is within 15 km of the site north of Wenden in La Paz County. Name matches are unrelated Eagle plants in other states. No other add in La Paz County."
+  },
+  "us-az:new:north-loop-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant in the full export is named North Loop or carries EIA plant ID 6088. The nearest Tucson Electric Power gas plants in GEM are H. Wilson Sundt and Irvington, both in Tucson and more than 25 kilometers away."
+  },
+  "us-az:new:saddleback-generation-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant is named Saddleback or carries EIA plant ID 69595. Desert Sun power station in GEM has the same point, but APS's own Title V permit application of 2026-05-14 puts Desert Sun near Painted Rock Road and West Powerline Road in Gila Bend, a different site with a different owner; a question on Desert Sun asks for its point to be moved. Harquahala generating project is about 9 kilometers away and is an operating plant. Griffin Energy Project, another Copia gas project in GEM, has no point and is 500 MW, so it does not match."
+  },
+  "us-az:newunit:cholla-g1": {
+   "decision": "not_a_duplicate",
+   "evidence": "Cholla Generating Station in GEM holds only its four coal units. No gas unit exists there."
+  },
+  "us-az:newunit:cholla-g2": {
+   "decision": "not_a_duplicate",
+   "evidence": "Cholla Generating Station in GEM holds only its four coal units. No gas unit exists there."
+  },
+  "us-az:new:me-phx-tech-campus-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the unfiltered GEM export for ME-PHX, MD-PHX1, Menlo, Thistle Landing and every Maricopa County plant. GEM's only Maricopa County data center plant is Project Baccara, L100001064458, a gas turbine site in the west of the county. The nearest GEM gas plants, Ocotillo in Tempe and Santan in Gilbert, are utility plants on other sites. No other Arizona part adds a plant in Phoenix."
+  },
+  "us-az:new:iron-mountain-phoenix-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the unfiltered GEM export for Iron Mountain, 48th Street and every Maricopa County plant. GEM's only Maricopa County data center plant is Project Baccara, L100001064458, on another site. West Phoenix power station, the nearest GEM gas plant, is a utility plant at 4606 West Hadley Street, a different site."
+  },
+  "us-az:new:microsoft-el-mirage-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the unfiltered GEM export for Microsoft, El Mirage, Olive and Dysart. GEM's Microsoft plants are in Georgia, Virginia and other states, none in Arizona. GEM's only Maricopa County data center plant is Project Baccara, L100001064458, on another site."
+  },
+  "us-az:new:beale-infrastructure-tucson-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Searched the unfiltered GEM export for Beale, Project Blue and every Pima County plant. GEM's Pima County plants are H. Wilson Sundt, L100000103790, and DeMoss Petrie, L100000402331, both Tucson Electric Power utility plants; neither is a data center. No other Arizona part adds a plant in Pima County."
+  }
+ }
+}

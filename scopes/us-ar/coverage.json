@@ -1,0 +1,223 @@
+[
+ {
+  "id": "deq-pds",
+  "role": "permit_record",
+  "name": "Arkansas Division of Environmental Quality Permit Data System (PDS), the complete record of issued air permits and registrations (adeq.state.ar.us)",
+  "url": "https://adeq.state.ar.us/home/pdssql/pds.aspx",
+  "what": "Use scopes/us-ar/work/permits/<plant_id>.md from scopes/us-ar/harvest_permits.py. It posts the search form (T_Name, T_City, D_County, T_SICCode, T_NAICSCode, 100 rows a page) by name for every GEM plant and every lead and owner, then by SIC 4911 and NAICS 221112, 221118 and 518210 statewide, keeps every air permit row (status, type, permit number) and downloads the permit PDF at /downloads/WebDatabases/PermitsOnline/Air/<permit>.pdf for the newest revision of each permit. A permit whose status is In SEEK is not kept here; open it in SEEK.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permit Data System"
+  }
+ },
+ {
+  "id": "deq-applications",
+  "role": "permit_record",
+  "name": "DEQ Air Permit Applications Processing Data (every application with dates, request type, description, PSD flag and status)",
+  "url": "https://adeq.state.ar.us/air/permits/applications.aspx",
+  "what": "harvest_permits.py posts form 1 (T_FacName, T_FacCity, D_County, T_NAICSCode) by facility name for every GEM plant, lead and owner and by NAICS 221112, 221118, 518210 and 221210 statewide. It is where a new plant or engine fleet shows first, before any permit exists. Rows that name a power plant or data center and match no GEM plant are listed in work/permits/_unmatched.md.",
+  "proof": {
+   "kind": "html",
+   "expect": "Air Permit Applications Processing Data"
+  }
+ },
+ {
+  "id": "deq-drafts",
+  "role": "permit_notices",
+  "name": "DEQ draft air permits and general permit notices of intent (the public notice feed, last 75 days)",
+  "url": "https://adeq.state.ar.us/air/permits/draft_noi.aspx",
+  "what": "harvest_permits.py posts the list with 100 rows per page and keeps every draft for a power plant, an engine fleet or a data center, with the draft permit and statement of basis PDFs under /downloads/WebDatabases/PermitsOnline/AirDrafts/. The notice feed holds only drafts issued in the last 75 days and only permits that go to public notice, so the two permit record entries above cover the rest. Entergy Arkansas's Jefferson Power Station draft (0263-AOP-R18) was on it.",
+  "proof": {
+   "kind": "html",
+   "expect": "Draft Air Permit"
+  }
+ },
+ {
+  "id": "seek-public-notices",
+  "role": "permit_notices",
+  "name": "SEEK public notice list (Arkansas Energy and Environment Portal, Windsor Solutions NCORE)",
+  "url": "https://seek.ee.arkansas.gov/ext/ncore/ss/publicnoticeslist",
+  "what": "harvest_permits.py reads this anonymous JSON (gzip) of every public notice open now, all programs, and keeps the air notices with applicant, county, comment dates and coordinates.",
+  "proof": {
+   "kind": "json",
+   "expect": "queryResults",
+   "headers": {
+    "Accept": "application/json"
+   }
+  }
+ },
+ {
+  "id": "seek-documents",
+  "name": "SEEK permit, facility and document search (the record of permits issued since the move to SEEK)",
+  "url": "https://seek.ee.arkansas.gov/ext/ncore/",
+  "what": "The Angular site calls /ext/ncore/ss/<list> services. Only publicnoticeslist answers anonymously; siteslist, permitslist, permitdocuments, sitedocuments, documents and advancedsiteslist all answer 401 without an account. Tried 2026-12-08: the JSON services, the /files/ folder (directory listing is 403 except Air/General_Permits/Renewal_Files) and the ADEQ site's own pages. Permits issued after the move are In SEEK in PDS.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person signs in to SEEK (a free account) or asks DEQ Air Permits (501-682-0762) for the permit and statement of basis of any plant whose PDS row says In SEEK, then saves the PDF. No script signs in with anyone's account."
+ },
+ {
+  "id": "apsc-ols",
+  "name": "Arkansas Public Service Commission Online Services: docket search, action search, docket pages and filed documents (apps.apsc.arkansas.gov/olsv2)",
+  "url": "https://apps.apsc.arkansas.gov/olsv2/Docket_Search_results.asp?CaseNumber=25-047-U&docnumval=25-047-U",
+  "what": "Use batches/us-ar/harvest/psc_dockets.json and .md from scopes/us-ar/harvest_psc.py. It posts ActionSearch.asp (Description=<words>) for every plant, owner and project word, reads each hit's docket page (style, parties, every action) and downloads the filed PDFs of the actions that matter from /olsv2/viewdoc/pdfview.asp?document=<docket>_<action>_<part>.pdf. Covers certificates of environmental compatibility and public need, resource plans, generation acquisitions and rider cases. Seeds: 25-047-U Jefferson Power Station, 24-072-U Lake Catherine 5 and Ironwood, 25-054-U, 26-033-U, 26-082-U OG&E, and the resource plan dockets 07-006-U, 07-011-U, 07-014-U, 07-016-U, 07-017-U.",
+  "proof": {
+   "kind": "html",
+   "expect": "25-047-U"
+  }
+ },
+ {
+  "id": "apsc-daily-filings",
+  "name": "APSC daily filings log (new dockets before the action search lists them)",
+  "url": "https://apps.apsc.arkansas.gov/olsv2/dailyfilings/daily_log.asp",
+  "what": "Read by date range for the newest filings, to catch a certificate application filed in the last days. Opens without a login.",
+  "proof": {
+   "kind": "html",
+   "expect": "Daily"
+  }
+ },
+ {
+  "id": "apsc-filed-pdf",
+  "name": "APSC filed document PDFs",
+  "url": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=26-082-U_1_1.pdf",
+  "what": "Every filed PDF is an anonymous download at this address pattern. Read each in full (OCR for a scan) and cite the address.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=26-082-U_1_1.pdf"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list and detailed facility reports for Arkansas electric power facilities",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=AR&p_sic=4911&p_act=Y",
+  "what": "A cross-check of the permit lists, never a citation for a plant value. The air facility service answers without a key (20 active SIC 4911 facilities on 2026-12-08); get_qid pages through them and dfr_rest_services.get_dfr gives each facility's program and permit numbers.",
+  "proof": {
+   "kind": "json",
+   "expect": "Success"
+  }
+ },
+ {
+  "id": "queues-miso",
+  "name": "MISO generator interconnection queue (Entergy Arkansas and AECC are in MISO South)",
+  "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+  "what": "Use batches/us-ar/harvest/queues.json from pull_queues.py --state AR (anonymous JSON, 395 rows with state AR on 2026-12-08). Answer every live gas, oil or fuel-blank request at 50 MW or of unknown size under queues. New gas requests on 2026-12-08: J3829 (ETTA, Hot Spring County, 770 MW, active) and J3874 (White Bluff EHV, Union County, 770 MW, active), neither in GEM.",
+  "proof": {
+   "kind": "json",
+   "expect": "projectNumber",
+   "sample": "https://www.misoenergy.org/api/giqueue/getprojects"
+  }
+ },
+ {
+  "id": "queues-spp",
+  "name": "SPP generator interconnection active queue (SWEPCO, OG&E, Empire and part of AECC territory)",
+  "url": "https://opsportal.spp.org/Studies/GIActive",
+  "what": "pull_queues.py --state AR reads the open CSV https://opsportal.spp.org/Studies/GenerateActiveCSV (21 Arkansas rows, 2 gas or oil on 2026-12-08) and answers them under queues as market SPP.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "Arkansas utility and cooperative resource plans",
+  "url": "https://apps.apsc.arkansas.gov/olsv2/Docket_Search_results.asp?CaseNumber=07-016-U&docnumval=07-016-U",
+  "what": "Use scopes/us-ar/irp_plans.json: Entergy Arkansas (07-016-U), SWEPCO (07-011-U), OG&E (07-006-U), Empire (07-014-U), AECC (07-017-U), Black Hills (25-061-U) and the municipal systems with none found, read in full by irp_plans.py with every alternative portfolio.",
+  "proof": {
+   "kind": "html",
+   "expect": "07-016-U"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Arkansas in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM does not list, every planned unit at a plant it does, and every retirement since 2020.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "entergy-arkansas",
+  "name": "Entergy Arkansas project pages and releases (Jefferson Power Station, Ironwood, Next Generation Arkansas, mid-cycle report)",
+  "url": "https://www.entergyarkansas.com/jeffersonpowerstation",
+  "what": "Read for capacity, technology, site, in-service year and the commission case. Cite the commission filing for a value, not the release.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "aecc",
+  "name": "Arkansas Electric Cooperative Corporation news and the Independence plant release",
+  "url": "https://www.aecc.com/",
+  "what": "Read for the planned Independence gas plant (about 1,499 MW combined cycle, Independence County, commission approval June 2026), the Naples Texas plant (outside Arkansas) and any change at Fitzhugh, Oswald, Magnet Cove or McClellan.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "swepco-rfp",
+  "name": "SWEPCO 2026 all-source request for proposals pages",
+  "url": "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/PSA_RFP_Draft.pdf",
+  "what": "Read the draft agreements and the question and answer file for the procurement that fills the SWEPCO placeholders.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Arkansas data center gas generation and backup fleets",
+  "url": "https://www.cleanview.co/data-centers/arkansas",
+  "what": "Use work/permits/_data_centers.md from data_center_fleets.py --state Arkansas, then the news and filings for AVAIO Digital (Wrightsville, Pulaski County, about 1 GW with onsite power) and the Benthaus campus in Miller County near Texarkana. Cleanview is a lead site and never the only support for a value. Every site at the threshold is answered under data_centers.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "industrial-cogeneration",
+  "name": "Industrial cogeneration and captive plants in Arkansas (paper mills, steel, chemical, poultry)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "From the EIA-860M operating sheet and the PDS permit record by NAICS, list every industrial site with gas or oil generators at 50 MW summed nameplate (the unfiltered export holds Arkansas paper mills as bioenergy only) and settle each as an add, in GEM, or under threshold.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "captive-lng-sheet",
+  "name": "Captive LNG workbook rows for Arkansas",
+  "url": "https://www.eia.gov/",
+  "what": "Use work/captive_us-arkansas.json from captive_lng.py --state Arkansas.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "business-registry",
+  "name": "Arkansas Secretary of State business entity search (owners of new project companies)",
+  "url": "https://www.ark.org/corp-search/",
+  "what": "Entity search for a project company. Open it by hand for each new owner name.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person opens the Secretary of State corporation search in a browser and searches the project company name if the script read of the page is blocked by a CAPTCHA."
+ },
+ {
+  "id": "local-records",
+  "role": "local_records",
+  "name": "City and county meeting records (agendas, packets, minutes, rezonings, conditional use permits, tax abatements)",
+  "url": "https://webapi.legistar.com/v1/jonesboro/events",
+  "what": "Use batches/us-ar/harvest/local_records.md from scopes/us-ar/harvest_local.py: the Jonesboro Legistar API (council and committees), Conway's meetings page, the Pulaski County quorum court, meetings and planning pages and Jonesboro's Agenda Center, every file since 2024-01-01 searched for each GEM plant, lead and power or data center term. Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "json",
+   "expect": "EventId"
+  },
+  "human_wall": "Little Rock and North Little Rock agendas (Legistar answers 403 to every route), Jefferson County and Pine Bluff, Union County and El Dorado, Miller County and Texarkana, Hot Spring County and Malvern, Mississippi County and Osceola, Independence County and Newark, Johnson County and Clarksville have no archive a script reaches. A person (or the sweep, by hand, for the leads in that county only) opens each body's meeting page and searches for the plant or lead name."
+ },
+ {
+  "id": "state-news",
+  "name": "Arkansas news for power plant and data center announcements (Talk Business and Politics, Arkansas Business, Arkansas Democrat-Gazette, Arkansas Advocate, KATV, THV11, local papers in Jonesboro, Pine Bluff, Texarkana)",
+  "url": "https://talkbusiness.net/?s=natural+gas+plant",
+  "what": "Search each for gas plant, power plant, combined cycle, generators and data center since 2024-01-01, and chase every story to the primary document.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

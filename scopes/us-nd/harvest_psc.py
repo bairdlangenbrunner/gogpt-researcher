@@ -69,7 +69,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
 from harvest_lib import (DOCKET_MAKER, DOCKET_SIZE, REPO, YEAR, clean, clean_ws, docket_cache, get,  # noqa: E402
-                         merge_facts, sentences)
+                         log_download, merge_facts, sentences)
 
 from paths import load_scope_module  # noqa: E402
 
@@ -318,7 +318,10 @@ class Psc:
             if n > max_bytes:
                 path.unlink(missing_ok=True)
                 return False
-            return path.read_bytes()[:5] == b"%PDF-"
+            ok = path.read_bytes()[:5] == b"%PDF-"
+            if ok:
+                log_download(path, url, "harvest_psc: plain request")
+            return ok
         except requests.RequestException:
             path.unlink(missing_ok=True)
             return False
@@ -423,6 +426,7 @@ def read_case(psc, d, cap, max_bytes):
             text = txt.read_text(errors="replace") if txt.exists() else pdf_text(path)
             if not txt.exists():
                 txt.write_text(text)
+                log_download(txt, url, "harvest_psc: text taken from the saved PDF")
             rec["saved"] = str(path.relative_to(REPO))
             rec["read"] = len(text.strip()) >= 300
             if rec["read"]:

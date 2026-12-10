@@ -1,0 +1,530 @@
+# South Dakota local records, 2026-12-08
+
+Records filed since 2024-01-01. Every file address below is citable as it stands. A record is a lead: open it and cite it there.
+
+## Bodies read
+
+- Aberdeen city council, planning commission and zoning board (Brown County): 120 meetings listed since the start date, 237 files read
+- Brookings County Commission (Deer Creek): 226 meetings listed since the start date, 216 files read
+- Watertown city council, planning commission and board of adjustment (Codington County): 120 meetings listed since the start date, 120 files read
+- Pennington County commission and planning commission (Lange, Rapid City): 16 meetings listed since the start date, 16 files read
+- Brookings city meetings (Legistar calendar): 110 meetings listed since the start date, 40 files read
+- Minnehaha County commission agendas and packets (Sioux Falls): 6 meetings listed since the start date, 6 files read
+- Minnehaha County commission archive: 6 meetings listed since the start date, 6 files read
+- Rapid City council agendas: 66 meetings listed since the start date, 40 files read
+- Rapid City planning commission and zoning board agendas: 64 meetings listed since the start date, 40 files read
+- Brown County planning and zoning meetings: 16 meetings listed since the start date, 11 files read
+
+## Records that name a GEM plant
+
+### Aberdeen power station (L100000402140)
+
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-12-07, agenda: December 7, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_12072026-1502
+  - Leads named: Hub City
+  - "Referral to Planning Commission of proposed ordinance prohibiting data centers and cryptocurrency mining C."
+  - "VL-1095. 30 Voice vote to approve, all present voting aye, motion carried. 31 APPROVAL OF THE CITY’S PARTICIPATION IN THE HUB CITY ENERGY PARK City of Aberdeen Council Agenda Page 6 of 121 December 7, 2026 19268 1 LOCAL REVIEW COMMITTEE AT PUC DOCKET EL26-031 2 City Attorney Wager discussed the poss"
+  - "Referral to Planning Commission of proposed ordinance prohibiting data centers and cryptocurrency mining."
+  - "Motion by __________, second by __________ to refer the proposed Ordinance No. 27- 01-01 prohibiting data centers and cryptocurrency mining to the Planning Commission for public hearing, review, and recommendation to the City Council."
+  - "Councilman Ronayne proposes an ordinance amending Chapter 60 – ZONING of the Aberdeen City Code to prohibit data centers and cryptocurrency mining in all zoning districts while preserving accessory computing equipment that serves other lawful uses."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-11-23, agenda: November 23, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_11232026-1498
+  - Leads named: Aberdeen III, Hub City, Siebrecht
+  - "Possible approval of the City’s participation in the Hub City Energy Park Local Review Committee at PUC Docket EL26-031 C."
+  - "Additional discussion included the format for presenting bills to the Council and 27 recognition of employee milestones. 28 City Attorney Wager provided a recap of the Data Center Ordinance and reviewed the 29 associated timeline."
+  - "Council Member Ronayne shared his thoughts regarding data centers and 30 proposed an ordinance that would prohibit data centers and cryptocurrency mining operations 31 within the city, with a possible exception for micro data centers."
+  - "Possible approval of the City’s participation in the Hub City Energy Park Local Review Committee at PUC Docket EL26-031."
+  - "NorthWestern Energy filed its Hub City Energy Park permit application on October 2, 2026, in PUC Docket EL26-031."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-11-23, minutes: November 23, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_11232026-1498
+  - Leads named: Hub City
+  - "VL-1095. 30 Voice vote to approve, all present voting aye, motion carried. 31 APPROVAL OF THE CITY’S PARTICIPATION IN THE HUB CITY ENERGY PARK 19268 1 LOCAL REVIEW COMMITTEE AT PUC DOCKET EL26-031 2 City Attorney Wager discussed the possible participation."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-21, agenda: September 21, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_09212026-1476
+  - "Discussion regarding staff reports and direction on drafting data center ordinances B."
+  - "Aspire Foundation Inc., Aberdeen 3 Family YMCA, NSU Foundation, Catholic Daughters of the Americas 4 SET PUBLIC HEARING ON SEPTEMBER 21, 2026, at 5:30 p.m. for a Special One-Day 5 License to Sell Alcoholic Beverages:"
+  - "Roll call vote to approve, 15 all present voting aye, motion carried. 16 APPROVAL OF PUBLIC PARTICIPATION PROCEDURES FOR DATA CENTER 17 PUBLIC INPUT MEETING 18 Deputy Mayor Johnson provided information and discussed guidelines and procedures for 19 the upcoming special meeting regarding data centers"
+  - "Motion by Ekanger, second by Novstrup, to approve the Public 21 Participation Procedures for Data Center Public Input Meeting with modifications."
+  - "Voice vote to approve, all 16 present voting aye, motion carried. 17 NEW BUSINESS 18 INPUT FROM THE GENERAL PUBLIC ON A POTENTIAL ORDINANCE 19 REGARDING DATA CENTERS 20 Deputy Mayor Johnson recapped meeting procedures and reviewed the ordinance schedule. 21 The following individuals provided public "
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-08, minutes: September 8, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_09082026-1472
+  - "Aspire Foundation Inc., Aberdeen 3 Family YMCA, NSU Foundation, Catholic Daughters of the Americas 4 SET PUBLIC HEARING ON SEPTEMBER 21, 2026, at 5:30 p.m. for a Special One-Day 5 License to Sell Alcoholic Beverages:"
+  - "Roll call vote to approve, 15 all present voting aye, motion carried. 16 APPROVAL OF PUBLIC PARTICIPATION PROCEDURES FOR DATA CENTER 17 PUBLIC INPUT MEETING 18 Deputy Mayor Johnson provided information and discussed guidelines and procedures for 19 the upcoming special meeting regarding data centers"
+  - "Motion by Ekanger, second by Novstrup, to approve the Public 21 Participation Procedures for Data Center Public Input Meeting with modifications."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-24, agenda: August 24, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08242026-1464
+  - Leads named: Glanzer, Hub City
+  - "Notice of Special Meeting on Monday, August 31, 2026, at 5:30 p.m. for Input from Business Interests on a Potential Ordinance Regarding Data Centers B."
+  - "Roll call vote to approve, 6 all present voting aye, motion carried. 7 DISCUSSION WITH DATA CENTER INDUSTRY REPRESENTATIVES 8 Scott Sandal, Vice President of Sunbird Software, presented information on data center 9 infrastructure."
+  - "South Dakota Public Utilities Commission Chairman Chris Nelson discussed 10 electric supply and generation needs for data centers."
+  - "Michael Feinblatt of TRC Environmental 11 Corporation provided an overview of data center noise and vibration studies."
+  - "Tom Glanzer and 12 Brian Kemnitz of Northwestern Energy discussed the power requirements of data centers."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-17, minutes: August 17, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_08172026-1463
+  - Leads named: Glanzer, Hub City
+  - "Roll call vote to approve, 6 all present voting aye, motion carried. 7 DISCUSSION WITH DATA CENTER INDUSTRY REPRESENTATIVES 8 Scott Sandal, Vice President of Sunbird Software, presented information on data center 9 infrastructure."
+  - "South Dakota Public Utilities Commission Chairman Chris Nelson discussed 10 electric supply and generation needs for data centers."
+  - "Michael Feinblatt of TRC Environmental 11 Corporation provided an overview of data center noise and vibration studies."
+  - "Tom Glanzer and 12 Brian Kemnitz of Northwestern Energy discussed the power requirements of data centers."
+  - "South 13 Dakota District 23 Senator Mark Lapka reviewed Senate Bill 135, the Data Center Bill of Rights. 14 REVIEW AND APPROVAL OF CLAIMS AND PAYROLL 15 Motion by Liebelt, second by Ekanger, to approve payment of the bills listed for August 16 17, 2026. 17 Bills having been audited by the Finance Of"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-03, agenda: August 3, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08032026-1459
+  - Leads named: Hub City
+  - "Roll call vote to approve, all 29 present voting aye, motion carried. 30 DISCUSSION AND APPROVAL OF A WORKING TIMELINE FOR POSSIBLE 31 ADOPTION OF A DATA CENTER ORDINANCE City of Aberdeen Council Agenda Page 5 of 67 August 3, 2026 19177 1 City Attorney Wager reviewed and discussed with the Council a"
+  - "Hub City Radio, 5 1,695.00;"
+  - "Hub City Apartments Fee Waiver Request You bet."
+  - "Hub City Apartments Fee Waiver Request Ben, Thank you for the phone call this morning."
+  - "Hub City Apartments Fee Waiver Request Hi Dave, 1 City of Aberdeen Council Agenda Page 49 of 67 August 3, 2026 I spoke with Marie this morning regarding a formal request we would like to submit for the upcoming July 27 City Council meeting, if the schedule permits."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-27, agenda: July 27, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_07272026-1458
+  - Leads named: Glanzer, Hub City
+  - "Discussion and possible approval of a working timeline for possible adoption of a data center ordinance D."
+  - "Roll call vote to approve, all present voting aye, motion 2 carried. 3 FIRST READING AND PASSAGE OF RESOLUTION 26-07-04R, AN EMERGENCY 4 RESOLUTION ESTABLISHING A MORATORIUM ON ISSUANCE OF BUILDING AND 5 ZONING PERMITS REGARDING DATA CENTERS 6 City Attorney Wager presented the resolution."
+  - "Motion by Liebelt, second by Ronayne, to 7 approve first reading and passage of Resolution No. 26-07-04R (a) establishing a moratorium on 8 the issuance by City zoning and building officials of any permit or license related to the 9 construction, development, or operation of a data center, (b) sunse"
+  - "BUILDING VARIANCES CONDITIONALLY APPROVED. 2) Mark Glanzer requested permission, as per site plan submitted, to construct a 24’ x 24’ detached garage 21’ from the South lot line rather than the required 25’, which would be a 4’ Building Variance in the (R-3) High Density Residential District, all on"
+  - "Mark Glanzer was present to represent the property."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-27, minutes: July 27, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_07272026-1458
+  - Leads named: Hub City
+  - "Roll call vote to approve, all 29 present voting aye, motion carried. 30 DISCUSSION AND APPROVAL OF A WORKING TIMELINE FOR POSSIBLE 31 ADOPTION OF A DATA CENTER ORDINANCE 19177 1 City Attorney Wager reviewed and discussed with the Council a working timeline for a 2 possible adoption of a data center"
+  - "Hub City Radio, 5 1,695.00;"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-20, agenda: July 20, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_07202026-1457
+  - Leads named: Hub City
+  - "Possible first reading and passage of Resolution 26-07-04R, an emergency resolution establishing a moratorium on issuance of building and zoning permits regarding data centers City of Aberdeen Council Agenda Page 2 of 226 July 20, 2026 J."
+  - "Hub City Street Vault, 3."
+  - "Fallout Creative 13 Community – contingent upon department approvals 14 SPECIAL EVENT ONE-DAY ALCOHOL SALE application for Three22 Kitchen & 15 Cocktails in conjunction with the Hub City Street Vault event 16 SET BID DATE ON JULY 21, 2026, until 2:00 p.m. for the 2300 Tons Roadway Deicing 17 Salt fo"
+  - "Bank 108,808.71, Abdn Downtown Assoc. 27,500.00, Aberdeen Chamber of 2 Commerce 31,250.00, Aberdeen Family YMCA 50,000.00, Aberdeen Insider 595.84, Aberdeen 3 School Dist. 6-1 4,037.47, Absolute Science 3,725.00, Airgas USA LLC 354.90, All Over Roofing 4 LLC 183.14, Amazon Capital Services 6.99, Ame"
+  - "Possible first reading and passage of emergency resolution establishing a moratorium on issuance of building and zoning permits regarding data centers."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-06, agenda: July 6, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_07062026-1453
+  - Leads named: Hub City
+  - "Special Event One-Day Alcohol Sale application for Three22 Kitchen & Cocktails in conjunction with the Hub City Street Vault event D."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-06, minutes: July 6, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_07062026-1453
+  - Leads named: Hub City
+  - "Hub City Street Vault, 3."
+  - "Fallout Creative 13 Community – contingent upon department approvals 14 SPECIAL EVENT ONE-DAY ALCOHOL SALE application for Three22 Kitchen & 15 Cocktails in conjunction with the Hub City Street Vault event 16 SET BID DATE ON JULY 21, 2026, until 2:00 p.m. for the 2300 Tons Roadway Deicing 17 Salt fo"
+  - "Bank 108,808.71, Abdn Downtown Assoc. 27,500.00, Aberdeen Chamber of 2 Commerce 31,250.00, Aberdeen Family YMCA 50,000.00, Aberdeen Insider 595.84, Aberdeen 3 School Dist. 6-1 4,037.47, Absolute Science 3,725.00, Airgas USA LLC 354.90, All Over Roofing 4 LLC 183.14, Amazon Capital Services 6.99, Ame"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-06-22, agenda: June 22, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_06222026-1451
+  - Leads named: Hub City
+  - "Hub City Softball Association Inc."
+  - "Inc. 346.70, City of Aberdeen Council Agenda Page 8 of 186 June 22, 2026 19146 1 AT&T Cell 669.31, Atco International 1,792.34, Auto Value–Aberdeen 3,669.05, Automated 2 Maintenance Systems Inc. 6,120.00, Ava Rott 178.76, Avera St."
+  - "Aberdeen, called the Hub City for decades, serves as a regional hub for commerce, education, shopping, and medical services for Northeast South Dakota and Southern North Dakota. 1.3."
+  - "Aberdeen Water Treatment Plant PRIME CONTRACTOR PERIOD TO:"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-06-15, agenda: June 15, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_06152026-1450
+  - Leads named: Hub City
+  - "List of businesses with (RB) On-Off Sale Malt Beverage & SD Farm Wine renewals for July 2026 – June 2027: • Hub City Softball Association Inc."
+  - "List of businesses with (RB) On-Off Sale Malt Beverage & SD Farm Wine renewals for July 2026 – June 2027:  Hub City Softball Association Inc."
+  - "Hub City Softball Association Inc. 1202 10th Ave SE RB-2218 2."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-06-15, minutes: June 15, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_06152026-1450
+  - Leads named: Hub City
+  - "Hub City Softball Association Inc."
+  - "Inc. 346.70, 19146 1 AT&T Cell 669.31, Atco International 1,792.34, Auto Value–Aberdeen 3,669.05, Automated 2 Maintenance Systems Inc. 6,120.00, Ava Rott 178.76, Avera St."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-05-26, agenda: May 26, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_05262026-1442
+  - "Inc. 87.92, ATCO International 5,525.40, Audrey Oliver 60.03, 3 Austin Fischbach 102.00, Auto Value - Aberdeen 3,217.04, AutoZone 223.06, Ava Nannenga 4 63.56, Avera St."
+  - "He announced a surplus auction on May 21st at 3 p.m. and proposed a May 26th work 21 session to discuss the 6th Avenue bridge project, including design input, as well as updates to CAPS 22 (Community Area ProjectS, also known as House Bill 1245), TIF policies, and data center 23 regulations."
+  - "Town/City in South Daokota Where Project is Located emergency Mina and Aberdeen 3."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-05-18, agenda: May 18, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_05182026-1440
+  - "Bid Tabulation City of Aberdeen Council Agenda Page 109 of 172 May 18, 2026 PAGE 1 OF 1 BIDS RECIEVED MAY 5, 2026 2PM AT ABERDEEN SOUTH DAKOTA FOR 2026 WATER TREATEMENT PLANT LIME SLAKER REPLACEMENT NAME OF BIDDER - CC Steel, LLC Northern Plains Contracting, Inc."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-05-18, minutes: May 18, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_05182026-1440
+  - "Inc. 87.92, ATCO International 5,525.40, Audrey Oliver 60.03, 3 Austin Fischbach 102.00, Auto Value - Aberdeen 3,217.04, AutoZone 223.06, Ava Nannenga 4 63.56, Avera St."
+  - "He announced a surplus auction on May 21st at 3 p.m. and proposed a May 26th work 21 session to discuss the 6th Avenue bridge project, including design input, as well as updates to CAPS 22 (Community Area ProjectS, also known as House Bill 1245), TIF policies, and data center 23 regulations."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-04-20, agenda: April 20, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_04202026-1431
+  - Leads named: Hub City
+  - "Swanson O’Connor Unit #13 27 Auxiliary, Aberdeen Child Protection Team, Hub City Soccer, and Make-A-Wish 28 SET BID DATE ON APRIL 21, 2026, at 2:00 p.m. for the 2026 Watermain & Sewer Pipe, 29 Fittings & Accessories, Manhole Covers, Inlet Frames & Grates 30 RESIDENTIAL BUILDING CONTRACTORS LICENSE:"
+  - "Power Plant and Industrial Fuel Use Act of 1978, P.L. 100-42 - Section 403 – 42 U.S.C. 8373 t."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-04-06, agenda: April 6, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_04062026-1422
+  - Leads named: Hub City
+  - "Swanson O’Connor Unit #13 Auxiliary, Aberdeen Child Protection Team, Hub City Soccer, and Make-A-Wish C."
+  - "Total Tax Mill Levy 19.529 % of Levy Brown County 3.868 19.81% School District 10.268 52.57% James River Valley Water District 0.056 0.29% City of Aberdeen 5.337 27.33% The Project will likely generate the following anticipated annual property tax revenue (as shown cumulatively and by taxing entity)"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-04-06, minutes: April 6, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_04062026-1422
+  - Leads named: Hub City
+  - "Swanson O’Connor Unit #13 27 Auxiliary, Aberdeen Child Protection Team, Hub City Soccer, and Make-A-Wish 28 SET BID DATE ON APRIL 21, 2026, at 2:00 p.m. for the 2026 Watermain & Sewer Pipe, 29 Fittings & Accessories, Manhole Covers, Inlet Frames & Grates 30 RESIDENTIAL BUILDING CONTRACTORS LICENSE:"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-02-23, agenda: February 23, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_02232026-1413
+  - "Bid Tabulation City of Aberdeen Council Agenda Page 119 of 138 February 23, 2026 PAGE 1 OF 1 BIDS RECIEVED FEBRUARY 17, 2026 2PM AT ABERDEEN SOUTH DAKOTA FOR 2026 WATER TREATEMENT PLANT PIPE GALLERY VALVE REPLACEMENT NAME OF BIDDER - HYDRO TECH SERVICE ADDRESS OF BIDDER - PO BOX 303 PIPESTONE, MN 56"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-02-17, agenda: February 17, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_02172026-1412
+  - "Bid Tabulation City of Aberdeen Council Agenda Page 152 of 231 February 17, 2026 PAGE 1 OF 1 BIDS RECIEVED FEBRUARY 3, 2026 2PM AT ABERDEEN SOUTH DAKOTA FOR 2026 WATER TREATEMENT PLANT PIPE GALLERY DECKING/WALKWAY NAME OF BIDDER - APEX IRONWORKS ADDRESS OF BIDDER - 906 S MADISON ST MILBANK, SD 57252"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-01-26, agenda: January 26, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_01262026-1406
+  - "Bid Tabulation City of Aberdeen Council Agenda Page 48 of 62 January 26, 2026 PAGE 1 OF 1 BIDS RECIEVED JANUARY 20, 2026 2PM AT ABERDEEN SOUTH DAKOTA FOR 2026 WATER TREATEMENT PLANT ROOF IMPROVEMENTS NAME OF BIDDER - SKINNER ROOFING ADDRESS OF BIDDER - PO BOX 13091 GRAND FORKS, ND 58208 ITEM DESCRIP"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-01-05, agenda: January 5, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_01052026-1403
+  - Leads named: Hub City
+  - "Hub City Soccer 6 Voice vote to approve, all present voting aye, motion carried. 7 OLD BUSINESS 8 APPROVAL OF SECOND READING AND FINAL ADOPTION OF ORDINANCE 25- 9 12-01 CONSOLIDATING FINANCIAL REPORTING INTO THE GENERAL FUND AND 10 SUPPLEMENTING THE 2025 BUDGET FOR VARIOUS UNANTICIPATED PROJECTS, 11"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-12-22, agenda: December 22, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_12222025-1396
+  - Leads named: Hub City
+  - "Hub City Soccer • Council members may abstain regarding an identified item in the consent calendar and vote to approve the remainder of the items. 6."
+  - "Hub City Softball Operates Players Field South Concession stand and donates 10% of gross revenues to gift fund ADULT SOFTBALL EXPENSES 2025 Anticipated Players Players Expenses Field North Field South Total 2026 Utilities $1,361.00 $8,368.00 $9,729.00 $9,729.00 Light Fixture Replacement Labor (Exclu"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-12-22, minutes: December 22, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_12222025-1396
+  - Leads named: Hub City
+  - "Hub City Soccer 6 Voice vote to approve, all present voting aye, motion carried. 7 OLD BUSINESS 8 APPROVAL OF SECOND READING AND FINAL ADOPTION OF ORDINANCE 9 25-12-01 CONSOLIDATING FINANCIAL REPORTING INTO THE GENERAL FUND AND 10 SUPPLEMENTING THE 2025 BUDGET FOR VARIOUS UNANTICIPATED PROJECTS, 11 "
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-12-15, agenda: December 15, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_12152025-1395
+  - Leads named: Hub City
+  - "Hub City Softball Operates Players Field South Concession stand and donates 10% of gross revenues to gift fund ADULT SOFTBALL EXPENSES 2025 Anticipated Players Players Expenses Field North Field South Total 2026 Utilities $1,361.00 $8,368.00 $9,729.00 $9,729.00 Light Fixture Replacement Labor (Exclu"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-07-07, agenda: July 7, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_07072025-1341
+  - Leads named: Hub City
+  - "Hub 10 City Softball Association RB- , and Hub City Softball Association RB - 11 Voice vote to approve, all present voting aye, motion carried. 12 NEW BUSINESS 13 REAPPOINTMENT OF MIKE ERICKSON TO THE ABERDEEN AIRPORT BOARD 14 FOR ANOTHER FIVE-YEAR TERM ENDING JUNE 30, 2030 15 Mayor Schaunaman prese"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-06-23, agenda: June 23, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_06232025-1338
+  - Leads named: Hub City
+  - "Voice vote to approve, all present voting aye, motion carried. 5 APPROVAL OF THE TRANSFER OF RETAIL ON-OFF SALE MALT BEVERAGE 6 AND SD FARM WINE LICENSE NUMBER RB-2218 FROM ACE BOSCHEE DBA 7 MOCCASIN CREEK CONCESSIONS, 1202 10TH AVE SE, TO HUB CITY SOFTBALL 8 ASSOCIATION, INC."
+  - "Motion by 10 Ward, second by Novstrup, to approve the transfer of Retail On-Off Sale Malt Beverage and SD 11 Farm Wine License number RB-2218 from Ace Boschee dba Moccasin Creek Concessions, 1202 12 10th Ave SE, to Hub City Softball Association, Inc. dba Players Field SB Concessions, 1202 10th 13 Av"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-06-23, minutes: June 23, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_06232025-1338
+  - Leads named: Hub City
+  - "Hub 10 City Softball Association RB- , and Hub City Softball Association RB - 11 Voice vote to approve, all present voting aye, motion carried. 12 NEW BUSINESS 13 REAPPOINTMENT OF MIKE ERICKSON TO THE ABERDEEN AIRPORT BOARD 14 FOR ANOTHER FIVE-YEAR TERM ENDING JUNE 30, 2030 15 Mayor Schaunaman prese"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-06-16, agenda: June 16, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_06162025-1336
+  - Leads named: Hub City
+  - "Public hearing and possible approval of the Transfer of Retail On-Off Sale Malt Beverage and SD Farm Wine License number RB-2218 from Ace Boschee dba Moccasin Creek Concessions, 1202 10th Ave SE, to Hub City Softball Association, Inc. dba Players Field SB Concessions, 1202 10th Ave SE E."
+  - "Hub City 29 Axe Throwing RB-27278, 4."
+  - "Public Hearing and possible approval of the transfer of Retail On-Off Sale Malt Beverage and SD Farm Wine License number RB-2218 from Ace Boschee dba Moccasin Creek Concessions, 1202 10th Ave SE, to Hub City Softball Association, Inc. dba Players Field SB Concessions, 1202 10th Ave SE Proposed or Po"
+  - "Motion and second to to approve of the transfer of the Retail On-Off Sale Malt Beverage and SD Farm Wine License number RB-2218 from Ace Boschee dba Moccasin Creek Concessions, 1202 10th Ave SE, to Hub City Softball Association, Inc. dba Players Field SB Concessions, 1202 10th Ave SE Overview:"
+  - "Hub City Softball Association, Inc. dba Players Field SB Concessions submitted an application to transfer the Retail On-Off Sale Malt Beverage and SD Farm Wine License number RB-2218."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-06-16, minutes: June 16, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_06162025-1336
+  - Leads named: Hub City
+  - "Voice vote to approve, all present voting aye, motion carried. 5 APPROVAL OF THE TRANSFER OF RETAIL ON-OFF SALE MALT BEVERAGE 6 AND SD FARM WINE LICENSE NUMBER RB-2218 FROM ACE BOSCHEE DBA 7 MOCCASIN CREEK CONCESSIONS, 1202 10TH AVE SE, TO HUB CITY SOFTBALL 8 ASSOCIATION, INC."
+  - "Motion by 10 Ward, second by Novstrup, to approve the transfer of Retail On-Off Sale Malt Beverage and SD 11 Farm Wine License number RB-2218 from Ace Boschee dba Moccasin Creek Concessions, 1202 12 10th Ave SE, to Hub City Softball Association, Inc. dba Players Field SB Concessions, 1202 10th 13 Av"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-06-02, agenda: June 2, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_06022025-1331
+  - Leads named: Hub City
+  - "Hub City Axe Throwing RB-27278 4."
+  - "Set public hearing date on June 16, 2025, at 5:30 p.m. for the transfer of Retail On-Off Sale Malt Beverage and SD Farm Wine License number RB-2218 from Ace Boschee dba Moccasin Creek Concessions, 1202 10th Ave SE, to Hub City Softball Association, Inc. dba Players Field SB Concessions, 1202 10th Av"
+  - "Hub City Axe Throwing 210 S Main St RB-27278 4."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-06-02, minutes: June 2, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_06022025-1331
+  - Leads named: Hub City
+  - "Hub City 29 Axe Throwing RB-27278, 4."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-04-28, agenda: April 28, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_04282025-1323
+  - "Motion by Johnson, second by Ward, April 28, 2025 Page 6 of 161 City of Aberdeen Council Agenda 18841 1 to approve the appointment of Matt Braun as Parks, Recreation and Forestry Director beginning 2 April 28, 2025, at the starting annual salary of $109,828.97, as recommended by the Aberdeen 3 Parks"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-04-21, minutes: April 21, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_04212025-1321
+  - "Motion by Johnson, second by Ward, 18841 1 to approve the appointment of Matt Braun as Parks, Recreation and Forestry Director beginning 2 April 28, 2025, at the starting annual salary of $109,828.97, as recommended by the Aberdeen 3 Parks, Recreation and Forestry Board."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-03-24, agenda: March 24, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_03242025-1302
+  - Leads named: Hub City
+  - "Hub City Soccer and Sertoma Club 14 Voice vote to approve, all present voting aye, motion carried. 15 NEW BUSINESS 16 DISCUSSION REGARDING FILLING VACANCY ON COUNCIL FROM SW 17 DISTRICT 18 City Attorney Wager informed and advised council members about filling the vacancy. 19 APPROVAL AND ACCEPTANCE "
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-03-17, agenda: March 17, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_03172025-1301
+  - Leads named: Hub City
+  - "Hub City Soccer and Sertoma Club • Council members may abstain regarding an identified item in the consent calendar and vote to approve the remainder of the items 6."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-03-17, minutes: March 17, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_03172025-1301
+  - Leads named: Hub City
+  - "Hub City Soccer and Sertoma Club 14 Voice vote to approve, all present voting aye, motion carried. 15 NEW BUSINESS 16 DISCUSSION REGARDING FILLING VACANCY ON COUNCIL FROM SW 17 DISTRICT 18 City Attorney Wager informed and advised council members about filling the vacancy. 19 APPROVAL AND ACCEPTANCE "
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-01-06, agenda: January 6, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_01062025-1279
+  - Leads named: Hub City
+  - "Pet Rescue League and Hub City Soccer CITY LICENSE RENEWALS: 1."
+  - "ADDITIONAL SERVICES We can generate the image for you based on your If your organization has barcodes or asset tags you apply to devices, you specified requirements, encompassing software can send them to us and we’ll apply to the machines and also create a co- and user accounts, among other details"
+
+### Astoria (Otter Tail) power station (L100000402392)
+
+- Brookings County Commission (Deer Creek), 2026-08-18, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_08182026-1285
+  - Leads named: Astoria, East River
+  - "East River Psychological Services, Psychosexual Evaluation, $2,500.00;"
+  - "Astoria Fire Dept, $993.29;"
+- Brookings County Commission (Deer Creek), 2026-05-05, agenda: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Agenda/_05052026-1259
+  - Leads named: Astoria
+  - "The property is described as: “N1/2 NW1/4 of Section 7, T112N, R48W (Oak Lake Township)” ~~ located at 47809 197 th St, Astoria, SD 57213."
+- Brookings County Commission (Deer Creek), 2026-05-05, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_05052026-1259
+  - Leads named: Astoria
+  - "The property is described as: “N1/2 NW1/4 of Section 7, T112N, R48W (Oak Lake Township)” ~~ located at 47809 197th St, Astoria, SD 57213."
+- Brookings County Commission (Deer Creek), 2026-04-07, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_04072026-1252
+  - Leads named: Astoria
+  - "Commissioner Jensen attended the Community Open House at the Dacotah Bank Center; attended the Republican’s Lincoln Day Dinner; attended Sinai’s Fundraising event; attended a BCOAC Advisory Board Meeting; attended Astoria’s morning breakfast; attended the Brookings Fire Department Annual Feed; atten"
+- Brookings County Commission (Deer Creek), 2025-08-05, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_08052025-1179
+  - Leads named: Astoria, East River
+  - "Astoria Fire Dept, $828.76;"
+  - "Motion by Post, seconded by Miller to approve and authorize Chairperson Jensen to sign Agreement #25-63: an Application for Occupancy of Right-of-Way of County Highways made by East River Electric Cooperative, Inc. in Winsor and Laketon Townships."
+
+### Bob Glanzer Generating Station (L100000409280)
+
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-31, agenda: August 31, 2026 - Agenda for Special City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08312026-1468
+  - Leads named: Gemini, Glanzer
+  - "INPUT FROM BUSINESS INTERESTS ON A POTENTIAL ORDINANCE REGARDING DATA CENTERS. 5."
+  - "Discussion by the City Council with business organizations and related commercial interests regarding a potential ordinance limiting, prohibiting, or otherwise regulating the construction, development, or operation of data centers."
+  - "The City’s current zoning regulations do not adequately address the unique needs and impacts on the community by the potential construction or operation of data centers, nor do they provide guidance to City officials in assessing data center building permit applications."
+  - "This is the second of three informational meetings conducted by the City Council to assist it in drafting and referring to the Planning Commission an ordinance limiting, prohibiting, or regulating data centers within the city limits."
+  - "Aberdeen business interests led by the Aberdeen Development Corporation and Chamber of Commerce will have an opportunity to provide information regarding data centers to the Council at this special meeting."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-24, agenda: August 24, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08242026-1464
+  - Leads named: Glanzer, Hub City
+  - "Notice of Special Meeting on Monday, August 31, 2026, at 5:30 p.m. for Input from Business Interests on a Potential Ordinance Regarding Data Centers B."
+  - "Roll call vote to approve, 6 all present voting aye, motion carried. 7 DISCUSSION WITH DATA CENTER INDUSTRY REPRESENTATIVES 8 Scott Sandal, Vice President of Sunbird Software, presented information on data center 9 infrastructure."
+  - "South Dakota Public Utilities Commission Chairman Chris Nelson discussed 10 electric supply and generation needs for data centers."
+  - "Michael Feinblatt of TRC Environmental 11 Corporation provided an overview of data center noise and vibration studies."
+  - "Tom Glanzer and 12 Brian Kemnitz of Northwestern Energy discussed the power requirements of data centers."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-17, minutes: August 17, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_08172026-1463
+  - Leads named: Glanzer, Hub City
+  - "Roll call vote to approve, 6 all present voting aye, motion carried. 7 DISCUSSION WITH DATA CENTER INDUSTRY REPRESENTATIVES 8 Scott Sandal, Vice President of Sunbird Software, presented information on data center 9 infrastructure."
+  - "South Dakota Public Utilities Commission Chairman Chris Nelson discussed 10 electric supply and generation needs for data centers."
+  - "Michael Feinblatt of TRC Environmental 11 Corporation provided an overview of data center noise and vibration studies."
+  - "Tom Glanzer and 12 Brian Kemnitz of Northwestern Energy discussed the power requirements of data centers."
+  - "South 13 Dakota District 23 Senator Mark Lapka reviewed Senate Bill 135, the Data Center Bill of Rights. 14 REVIEW AND APPROVAL OF CLAIMS AND PAYROLL 15 Motion by Liebelt, second by Ekanger, to approve payment of the bills listed for August 16 17, 2026. 17 Bills having been audited by the Finance Of"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-27, agenda: July 27, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_07272026-1458
+  - Leads named: Glanzer, Hub City
+  - "Discussion and possible approval of a working timeline for possible adoption of a data center ordinance D."
+  - "Roll call vote to approve, all present voting aye, motion 2 carried. 3 FIRST READING AND PASSAGE OF RESOLUTION 26-07-04R, AN EMERGENCY 4 RESOLUTION ESTABLISHING A MORATORIUM ON ISSUANCE OF BUILDING AND 5 ZONING PERMITS REGARDING DATA CENTERS 6 City Attorney Wager presented the resolution."
+  - "Motion by Liebelt, second by Ronayne, to 7 approve first reading and passage of Resolution No. 26-07-04R (a) establishing a moratorium on 8 the issuance by City zoning and building officials of any permit or license related to the 9 construction, development, or operation of a data center, (b) sunse"
+  - "BUILDING VARIANCES CONDITIONALLY APPROVED. 2) Mark Glanzer requested permission, as per site plan submitted, to construct a 24’ x 24’ detached garage 21’ from the South lot line rather than the required 25’, which would be a 4’ Building Variance in the (R-3) High Density Residential District, all on"
+  - "Mark Glanzer was present to represent the property."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-09, agenda: Agenda, https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_07092026-1452
+  - Leads named: Glanzer
+  - "BUILDING VARIANCES CONDITIONALLY APPROVED. 2) Mark Glanzer requested permission, as per site plan submitted, to construct a 24’ x 24’ detached garage 21’ from the South lot line rather than the required 25’, which would be a 4’ Building Variance in the (R-3) High Density Residential District, all on"
+  - "Mark Glanzer was present to represent the property."
+  - "Mark Glanzer verbally accepted the conditions of approval."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-06-11, minutes: Agenda, https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_06112026-1447
+  - Leads named: Glanzer
+  - "Mark Glanzer requested permission, as per site plan submitted, to construct a 24’ x 24’ detached garage 21’ from the South lot line rather than the required 25’, which would be a 4’ Building Variance in the (R-3) High Density Residential District, all on Glanzer First Addition to the City of Aberdee"
+  - "Mark Glanzer was present to represent the property."
+  - "Mark Glanzer verbally accepted the conditions of approval."
+- Brookings County Commission (Deer Creek), 2026-07-07, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_07072026-1274
+  - "Citing a 2000 Supreme Court case in South Dakota in Huron in which as gas station asked to have a gas station in a district were a gas station wasn’t allowed."
+
+### Deer Creek station (L100000401738)
+
+- Brookings County Commission (Deer Creek), 2025-10-21, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_10212025-1200
+  - Leads named: Deer Creek, East River
+  - "East River Psychological Services, Psychosexual Evaluation, $2,500.00;"
+  - "Hil said his department will also be attending a safety meeting conducted by Basin Electric Power Cooperative at the Deer Creek Station near White."
+- Brown County planning and zoning meetings, date not shown, record: Township Officials, https://www.brown.sd.us/sites/default/files/2024-05/2024_Township_Officials_0.pdf
+  - Leads named: Deer Creek, Groton
+  - "Groton 57445 605-294-7575 [email removed] Supervisor Larry Cutler 12194 412th Ave."
+  - "Groton 57446 605-294-7805 [email removed] Treasurer Donald J."
+  - "Groton 57445 605-216-0342 Supervisor Ronald Krueger 12848 409th Ave."
+  - "Groton 57445 605-397-8578 Supervisor Loren Johnson 12698 410th Ave."
+  - "Groton 57445 605-294-5835 Treasurer Steve Simon 40756 130th St."
+
+### Groton generating station (L100000401739)
+
+- Brown County planning and zoning meetings, date not shown, record: Township Officials, https://www.brown.sd.us/sites/default/files/2024-05/2024_Township_Officials_0.pdf
+  - Leads named: Deer Creek, Groton
+  - "Groton 57445 605-294-7575 [email removed] Supervisor Larry Cutler 12194 412th Ave."
+  - "Groton 57446 605-294-7805 [email removed] Treasurer Donald J."
+  - "Groton 57445 605-216-0342 Supervisor Ronald Krueger 12848 409th Ave."
+  - "Groton 57445 605-397-8578 Supervisor Loren Johnson 12698 410th Ave."
+  - "Groton 57445 605-294-5835 Treasurer Steve Simon 40756 130th St."
+- Brown County planning and zoning meetings, date not shown, record: Tax Mill Levies, https://www.brown.sd.us/sites/default/files/2024-03/LevySheet2023PY2024.pdf
+  - Leads named: Groton
+  - "Cattail Drive Road District Levy 0.759 Part of Lincoln Township Mud Creek Watershed District Levy 0.234 Ravinia, Groton, E."
+  - "Rondell Richmond Sanitary District Levy 0.412 Ravinia, Lincoln Twps Prairiewood Sanitary District Levy 0.199 Prairiewood Twp Aberdeen Rural Fire Levy (F1) 0.374 Aberdeen, Carlisle, Lincoln, Mercier, Prairiewood, Ravinia Twps Groton Fire District Levy (F2) 0.419 East Hanson, Bath Twp, Groton Twp, Gro"
+- Brown County planning and zoning meetings, date not shown, record: Comprehensive Plan 2020 - 2040, https://www.brown.sd.us/sites/default/files/2024-02/2020_BrownCountyDraftCompPlan_0.pdf
+  - Leads named: Groton
+  - "Aberdeen, Claremont, Columbia, Frederick, Groton, Hecla, Stratford, Verdon, Warner, and Westport."
+  - "Census Bureau The “communities” subset is defined to include Aberdeen, Claremont, Columbia, Frederick, Groton, Hecla, Stratford, Verdon, Warner and Westport."
+  - "As indicated in Table 4 between 2000 and 2010, with the exception of the City of Aberdeen, the population of the remaining communities was relatively stable with moderate increases for three communities (Groton, Warner and Westport) and decreases for six communities (Claremont, Columbia, Frederick, "
+- Brown County planning and zoning meetings, date not shown, record: Rural Analysis, https://www.brown.sd.us/sites/default/files/2024-02/BrownCountyRuralDevSiteAnalysis063014.pdf
+  - Leads named: Groton
+  - "Joint Jurisdiction Brown County shares zoning jurisdiction with the City of Aberdeen (3 miles), Groton and Hecla (1 mile), Frederick (1/2 Mile) and Warner (1 and ½ miles)."
+
+### MRES Toronto Power Plant (L100001025778)
+
+- Brookings County Commission (Deer Creek), 2025-10-07, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_10072025-1198
+  - Leads named: East River
+  - "East River Psychological Services, Psychosexual Evaluation, $2,500.00;"
+  - "Commissioner Miller attended the Brookings Behavioral Health & Wellness Open House; attended the City Work Session on Elections; attended a Joint City Council/County Commission Meeting; attended a roundtable with Dusty Johnson; and attended the PUC meeting in Toronto regarding a proposed new power p"
+- Brookings County Commission (Deer Creek), 2025-09-16, agenda: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Agenda/_09162025-1194
+  - Leads named: Toronto Power
+  - "PUC Public Meeting on proposed Toronto Power Plant, 5:30 PM, Deubrook Elementary School, Toronto l September 25, Thursday:"
+- Brookings County Commission (Deer Creek), 2025-09-02, agenda: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Agenda/_09022025-1189
+  - Leads named: Toronto Power
+  - "September 24, Wednesday – PUC Public Meeting on proposed Toronto Power Plant, 5:30 PM, Deubrook Elementary School, Toronto g."
+
+## Records that name a lead
+
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-10-26, agenda: October 26, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_10262026-1488
+  - Leads named: East River
+  - "Voice vote to approve, all present voting aye, motion carried. 22 OPEN FORUM 23 Tim Hannigan appeared to address council regarding the data center moratorium. 24 CONSENT CALENDAR 25 Motion by Nilson, second by Ward, to approve the following items on the consent calendar: 26 LOTTERY NOTICE – Receive "
+  - "Clark Thares, Janell Mayer, and Jason Svatos addressed the council 3 regarding data centers."
+  - "Motion by Ronayne, second by Novstrup to amend the 7 resolution to add the phrase, “including a cryptomining facility” at the end of the first sentence of 8 Section 2 defining a data center."
+  - "This substation serves the 3M factory and has an existing tower that transmits usage data to East River Electric’s offices in Madison South Dakota."
+  - "Recently, there has been inconsistent communication between the tower and East River Electric’s office due to nearby tree growth and the installation of the city’s new water tower."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-10-20, agenda: Agenda, https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_10202026-1485
+  - Leads named: East River
+  - "This substation serves the 3M factory and has an existing tower that transmits usage data to East River Electric’s offices in Madison South Dakota."
+  - "Recently, there has been inconsistent communication between the tower and East River Electric’s office due to nearby tree growth and the installation of the city’s new water tower."
+  - "East River Electric believes that increasing the height of their tower will alleviate communication issues."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-10-19, agenda: October 19, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_10192026-1486
+  - Leads named: Applied Digital
+  - "Public hearing and possible approval of resolution extending the data center moratorium to July 1, 2027 H."
+  - "Roll call vote to approve, all present voting aye, motion carried. 24 NEW BUSINESS 25 APPROVAL OF NOTICE OF PUBLIC HEARING REGARDING A PROPOSED 26 RESOLUTION EXTENDING THE DATA CENTER MORATORIUM TO JULY 1, 2027 27 City Attorney Wager presented the proposed notice of public hearing."
+  - "Motion by Ronayne, 28 second by Johnson, to approve the publication of the Notice of Public Hearing on a proposed 29 resolution extending the data center moratorium to July 1, 2027, and to set the hearing for October 30 19, 2026."
+  - "Public hearing and possible approval of resolution extending the data center moratorium to July 1, 2027."
+  - "Following a public hearing, motion by _________, second by _________ to approve first reading and passage of Resolution No. 26-20-01R extending the data center moratorium to July 1, 2027."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-15, agenda: Agenda, https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_09152026-1473
+  - Leads named: East River
+  - "This substation serves the 3M factory and has an existing tower that transmits usage data to East River Electric’s offices in Madison South Dakota."
+  - "Recently, there has been inconsistent communication between the tower and East River Electric’s office due to nearby tree growth and the installation of the city’s new water tower."
+  - "East River Electric believes that increasing the height of their tower will alleviate communication issues."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-15, minutes: Agenda, https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_09152026-1473
+  - Leads named: East River
+  - "This substation serves the 3M factory and has an existing tower that transmits usage data to East River Electric’s offices in Madison South Dakota."
+  - "Recently, there has been inconsistent communication between the tower and East River Electric’s office due to nearby tree growth and the installation of the city’s new water tower."
+  - "East River Electric believes that increasing the height of their tower will alleviate communication issues."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-14, agenda: September 14, 2026 - Agenda for Special City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_09142026-1474
+  - Leads named: Gemini
+  - "Input from the general public on a potential ordinance regarding data centers 5."
+  - "Discussion by the City Council with the general public regarding a potential ordinance limiting, prohibiting, or otherwise regulating the construction, development, or operation of data centers."
+  - "The City’s current zoning regulations do not adequately address the unique needs and impacts on the community by the potential construction or operation of data centers, nor do they provide guidance to City officials in assessing data center building permit applications."
+  - "This is the third of three informational meetings conducted by the City Council to assist it in drafting and referring to the Planning Commission an ordinance limiting, prohibiting, or regulating data centers within the city limits."
+  - "The Council heard from data center industry representatives on August 17th and from business organizations on August 31st."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-08-17, agenda: August 17, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_08172026-1463
+  - Leads named: Gemini
+  - "Discussion with data center industry representatives B."
+  - "Discussion with data center industry representatives."
+  - "Discussion by the City Council with data center industry representatives regarding a potential ordinance limiting, prohibiting, or otherwise regulating the construction, development, or operation of data centers."
+  - "The City’s current zoning regulations do not adequately address the unique needs and impacts on the community by the potential construction or operation of data centers, nor do they provide guidance to City officials in assessing data center building permit applications."
+  - "This is the first of three public information meetings to assist the City Council in referring to the Planning Commission an ordinance that limits, prohibits, or regulates data centers within the city limits."
+- Brookings County Commission (Deer Creek), 2026-12-01, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_12012026-1308
+  - Leads named: East River
+  - "East River Psychological Services, Psychosexual Evaluation, $5,000.00;"
+- Brookings County Commission (Deer Creek), 2026-07-21, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_07212026-1279
+  - Leads named: East River
+  - "East River Psychological, Psyshosexual Evaluation, $2,500.00;"
+- Brookings County Commission (Deer Creek), 2026-05-19, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_05192026-1264
+  - Leads named: East River
+  - "East River Psychological, Psychosexual Evaluation, $2,500.00;"
+- Brookings County Commission (Deer Creek), 2026-05-05, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_05052026-1261
+  - Leads named: East River
+  - "East River Psychological Services, Psychosexual Evaluation 23-225, $2,500.00;"
+- Brookings County Commission (Deer Creek), 2026-03-03, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_03032026-1242
+  - Leads named: Big Stone, East River
+  - "East River Psychological Services, Psychosexual Evaluation CRI24-295, $2,500.00;"
+  - "January said he asked representatives of Otter Tail Power Company what their plans are once Big Stone Power Plant retires in 2040."
+- Brookings County Commission (Deer Creek), 2026-01-20, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_01202026-1231
+  - Leads named: Big Stone
+  - "COMMISSIONERS’ REPORTS & DISCUSSION ITEMS Commissioner VanderWal said he attended the Volga Annual Fireman’s Feed; attended the Highway 14 Improvement Drive-thru; and attended the Big Stone Brookings Powerline Presentation."
+  - "Commissioner Jensen met with Matt Brey; attended the Conservation District Meeting; and attended the Big Stone Brookings Powerline Presentation."
+- Brookings County Commission (Deer Creek), 2025-11-18, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_11182025-1204
+  - Leads named: East River
+  - "East River Psychological, Psychosexual Evaluations, $7,500.00;"
+- Brookings County Commission (Deer Creek), 2025-08-05, agenda: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Agenda/_08052025-1179
+  - Leads named: East River
+  - "Action to approve Agreement #25-63: an Application for Occupancy of Right-of-Way of County Highways made by East River Electric Cooperative, Inc. in Winsor and Laketon Townships."
+  - "Agr 25-63 ROW East River Electric.pdf F."
+- Brookings County Commission (Deer Creek), 2025-06-17, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_06172025-1166
+  - Leads named: East River
+  - "East River Psychological Services, Psychosexual Evaluation, $2,500.00;"
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-12-10, agenda: Planning Commission - Dec 10 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/268733
+  - Leads named: East River
+  - "EAST RIVER ELECTRIC TRANSMISSION LINE LOT H1 0 CURVE CH."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-09-21, agenda: City Council - Sep 21 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/266432
+  - Leads named: East River
+  - "Motion by Heuer, seconded by Mohrmann, to approve Resolution No. 26-33, Resolution of Acceptance for Jurrens-Schulte Industrial Addition, installed by Clausen & Sons Construction LLC, LL & Sons Excavating, Inc, East River Contracting, and Duininck Inc. on behalf of the developers, AMB Holdings, LLC,"
+  - "Motion by Schutte, seconded by Mohrmann, to approve Resolution No. 26-34, Resolution of Acceptance for Calvin Industrial Park 2nd Addition, installed by LL & Sons Excavating, Inc, East River Contracting, and Duininck, Inc. on behalf of the developer, Watertown Development Company."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-09-08, agenda: City Council - Sep 08 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/266107
+  - Leads named: East River
+  - "OTHER BUSINESS (a) Approval of the Resolution 26-33, Resolution of Acceptance for Jurrens- 75 - 79 Schulte Industrial Addition, installed by Clausen & Sons Construction LLC, LL & Sons Excavating, Inc, East River Contracting, and Duininck Inc. on behalf of the developers, AMB Holdings, LLC, Lake City"
+  - "Resolution No. 26-33 (b) Approval of the Resolution 26-34, Resolution of Acceptance for Calvin 80 - 84 Industrial Park 2nd Addition, installed by LL & Sons Excavating, Inc, East River Contracting, and Duininck, Inc. on behalf of the developer, Watertown Development Company."
+  - "Approval of the Resolution 26-33, Resolution of Acceptance for Jurrens-Schulte Industrial Addition, installed by Clausen & Sons Construction LLC, LL & Sons Excavating, Inc, East River Contracting, and Duininck Inc. on behalf of the developers, AMB Holdings, LLC, Lake City Motors, and TJN Properties "
+  - "I move to accept the Resolution 26-33, Resolution of Acceptance for Jurrens-Schulte Industrial Addition, installed by Clausen & Sons Construction LLC, LL & Sons Excavating, Inc, East River Page 75 of 87 Agenda Item 13.(a) Approval of the Resolution 26-33, Resolution of Accep..."
+  - "Approval of the Resolution 26-34, Resolution of Acceptance for Calvin Industrial Park 2nd Addition, installed by LL & Sons Excavating, Inc, East River Contracting, and Duininck, Inc. on behalf of the developer, Watertown Development Company."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-08-17, agenda: City Council - Aug 17 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/265632
+  - Leads named: East River
+  - "SUPPLIES 1,303.70 DUININCK, INC CONSTR 126,491.68 RRR HVAC RESCUE LLC SERVICE 1,240.00 DYLAN SMUNK REIMB 43.00 RUNNINGS FARM AND FLEET SUPPLIES 2,449.23 EAST RIVER CONTRACTING, LLC CONSTR 27,245.65 RYAN REGNIER REFUND 969.57 EASTERN FUNDING LLC LEASE 34,046.00 SAFE-N-SECURE SERVICE 5,288.79 EASTSIDE"
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-04-06, agenda: City Council - Apr 06 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/261868
+  - Leads named: Big Stone, East River
+  - "Beyond Concrete Inc. of Big Stone, SD had the low bid of $125,928.20, which was 22% lower than the Engineer's Estimate of $161,050.00."
+  - "Wright & Sudlow Construction East River Contracting Duininck, Inc."
+  - "(2) Any new industrial structure, including a power generation facility, or an addition to an existing structure, if the new structure or addition has a full and true value of thirty thousand dollars or more;"
+
+## Other power or data center mentions
+
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-11-16, minutes: November 16, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_11162026-1494
+  - "Additional discussion included the format for presenting bills to the Council and 27 recognition of employee milestones. 28 City Attorney Wager provided a recap of the Data Center Ordinance and reviewed the 29 associated timeline."
+  - "Council Member Ronayne shared his thoughts regarding data centers and 30 proposed an ordinance that would prohibit data centers and cryptocurrency mining operations 31 within the city, with a possible exception for micro data centers. 19264 1 Council Member Johnson announced his resignation as Counc"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-10-19, minutes: October 19, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_10192026-1486
+  - "Voice vote to approve, all present voting aye, motion carried. 22 OPEN FORUM 23 Tim Hanigan appeared to address council regarding the data center moratorium. 24 CONSENT CALENDAR 25 Motion by Nilson, second by Ward, to approve the following items on the consent calendar: 26 LOTTERY NOTICE – Receive a"
+  - "Clark Thares, Janell Mayer, and Jason Svatos addressed the council 3 regarding data centers."
+  - "Motion by Ronayne, second by Novstrup to amend the 7 resolution to add the phrase, “including a cryptomining facility” at the end of the first sentence of 8 Section 2 defining a data center."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-10-05, agenda: October 5, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_10052026-1478
+  - "Approval of notice of public hearing regarding a proposed resolution extending the data center moratorium to July 1, 2027 B."
+  - "Approval of notice of public hearing regarding a proposed resolution extending the data center moratorium to July 1, 2027."
+  - "Motion by _________, second by _________ to approve publication of the Notice of Public Hearing on a proposed resolution extending the data center moratorium to July 1, 2027, and to set the hearing for October 19, 2026."
+  - "Resolution No. 26-07-04R established a moratorium on issuance of City permits and licenses related to the construction, development, or operation of data centers, with an expiration date of November 18, 2026."
+  - "Following a public hearing on October 19, 2026, the City Attorney intends to propose a resolution to extend the moratorium to July 1, 2027, or the earlier effective date of the permanent data center zoning ordinance, in order to provide additional time to study data center impacts, receive public in"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-10-05, minutes: October 5, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_10052026-1478
+  - "Roll call vote to approve, all present voting aye, motion carried. 24 NEW BUSINESS 25 APPROVAL OF NOTICE OF PUBLIC HEARING REGARDING A PROPOSED 26 RESOLUTION EXTENDING THE DATA CENTER MORATORIUM TO JULY 1, 2027 27 City Attorney Wager presented the proposed notice of public hearing."
+  - "Motion by Ronayne, 28 second by Johnson, to approve the publication of the Notice of Public Hearing on a proposed 29 resolution extending the data center moratorium to July 1, 2027, and to set the hearing for October 30 19, 2026."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-28, agenda: September 28, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_09282026-1477
+  - "Discussion regarding working drafts of data center ordinances and timeline for adoption 8."
+  - "City of Aberdeen Council Agenda Page 5 of 138 September 28, 2026 19214 1 DISCUSSION REGARDING STAFF REPORTS AND DIRECTION ON DRAFTING 2 DATA CENTER ORDINANCES 3 City Manager McNeil and City Attorney Wager opened discussion regarding potential data 4 center ordinances and presented staff reports for "
+  - "Discussion regarding working drafts of data center ordinances and timeline for adoption."
+  - "Discussion of working drafts of ordinances regarding data center and timeline for adoption."
+  - "Following the discussion by the Council regarding data center ordinances at its regular meeting on September 21, the City Attorney will present working drafts of ordinances to the Council for discussion."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-21, minutes: September 21, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_09212026-1476
+  - "Roll call vote to approve, all present voting aye, motion carried. 19214 1 DISCUSSION REGARDING STAFF REPORTS AND DIRECTION ON DRAFTING 2 DATA CENTER ORDINANCES 3 City Manager McNeil and City Attorney Wager opened discussion regarding potential data 4 center ordinances and presented staff reports fo"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-14, minutes: September 14, 2026 - Agenda for Special City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_09142026-1474
+  - "Voice vote to approve, all 16 present voting aye, motion carried. 17 NEW BUSINESS 18 INPUT FROM THE GENERAL PUBLIC ON A POTENTIAL ORDINANCE 19 REGARDING DATA CENTERS 20 Deputy Mayor Johnson recapped meeting procedures and reviewed the ordinance schedule. 21 The following individuals provided public "
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-10, agenda: Agenda, https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_09102026-1470
+  - "Area or Structure Describe Protection Needed Date Completed Houses, Barns, and Other Buildings Feeders, Pens, Corrals Watering Systems Utility Poles, Power Lines, Other Hazards Fences Equipment Hay/Feed Hunting Facilities Wind Turbines Oil or Gas Structures Desirable Wooded Areas Mow around tree bel"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-09-08, agenda: September 8, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_09082026-1472
+  - "Possible Approval of Public Participation Procedures for Data Center Public Input Meeting F."
+  - "Possible Approval of Public Participation Procedures for Data Center Public Input Meeting Proposed or Possible Action:"
+  - "The September 14, 2026 Special City Council Meeting is intended to provide an opportunity for citizen input regarding potential regulations for data centers."
+  - "Proposed Data Center Public Input Meeting Procedures (3 Pages) City of Aberdeen Council Agenda Page 54 of 116 September 8, 2026 CITY OF ABERDEEN PROPOSED DATA CENTER PUBLIC INPUT MEETING PROCEDURES September 14, 2026 The September 14 special meeting is intended to provide the City Council an opportu"
+  - "Speakers are encouraged to provide comments, concerns, experiences, recommendations, or other information that may assist the City Council as it considers potential data center regulations."
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-07-20, minutes: July 20, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_07202026-1457
+  - "Roll call vote to approve, all present voting aye, motion 2 carried. 3 FIRST READING AND PASSAGE OF RESOLUTION 26-07-04R, AN EMERGENCY 4 RESOLUTION ESTABLISHING A MORATORIUM ON ISSUANCE OF BUILDING AND 5 ZONING PERMITS REGARDING DATA CENTERS 6 City Attorney Wager presented the resolution."
+  - "Motion by Liebelt, second by Ronayne, to 7 approve first reading and passage of Resolution No. 26-07-04R (a) establishing a moratorium on 8 the issuance by City zoning and building officials of any permit or license related to the 9 construction, development, or operation of a data center, (b) sunse"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-06-01, agenda: June 1, 2026 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_06012026-1445
+  - "Discussion included bridge design, road closures and alternate routes. 18 OTHER MATTERS 19 Discussion covered House Bill 1245 and Senate Bill 135 (“Data Center Bill of Rights for 20 Citizens”), led by City Manager McNeil. 21 ADJOURNMENT 22 There being no further business, motion by Ward, second by N"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2026-05-26, minutes: May 26, 2026 - Agenda for City Council Work Session at 4:00 P.M. - Discussion - SD DOT Bridge Reconstruction and Other M, https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Minutes/_05262026-1441
+  - "Discussion included bridge design, road closures and alternate routes. 18 OTHER MATTERS 19 Discussion covered House Bill 1245 and Senate Bill 135 (“Data Center Bill of Rights for 20 Citizens”), led by City Manager McNeil. 21 ADJOURNMENT 22 There being no further business, motion by Ward, second by N"
+- Aberdeen city council, planning commission and zoning board (Brown County), 2025-10-20, agenda: October 20, 2025 - Agenda for Regular City Council Meeting at 5:30 P.M., https://www.aberdeen.sd.us/AgendaCenter/ViewFile/Agenda/_10202025-1369
+  - "Power Plant and Industrial Fuel Use Act of 1978, P.L. 100-42 - Section 403 – 42 U.S.C. 8373 t."
+- Brookings County Commission (Deer Creek), 2026-11-17, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_11172026-1304
+  - "Commissioner Miller attended the county road and bridge tour; attended a Data Center presentation; toured a solar farm near Canistota; and attended a SDACC Executive Board Meeting."
+- Brookings County Commission (Deer Creek), 2026-11-05, agenda: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Agenda/_11052026-1303
+  - "Data Center Conversations, 8:30 AM - 10:30 AM, Dacotah Bank Center (Registration required through the Brookings Regional Growth Alliance.) l November 11, Wednesday:"
+- Brookings County Commission (Deer Creek), 2026-10-06, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_10062026-1296
+  - "He described who is served, need due to growth, current grid, phasing out of old power plants."
+- Brookings County Commission (Deer Creek), 2026-09-01, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_09012026-1291
+  - "We are head quartered in Philadelphia, Pennsylvania, with our development portfolio spans over 16 states, with 700 megawatts operational, 1.3 gigawatts under construction."
+  - "Locally the Six Mile Project is a 1,000 megawatt, which will be 1-gigawatt solar project located 13 miles east of Brookings, south of Highway 14, in the City of Elkton area."
+- Brookings County Commission (Deer Creek), 2025-12-02, minutes: PDF, https://www.brookingscountysd.gov/AgendaCenter/ViewFile/Minutes/_12022025-1209
+  - "COMMISSIONERS’ REPORTS & DICSUSSION ITEMS Commissioner VanderWal attended 4-H Recognition Night and attended a webinar with the State Association regarding data centers."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-12-10, agenda: Board of Adjustment - Dec 10 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/268731
+  - "Ofﬁce and support activities will take place indoors, and no outdoor activity generating noise, glare, or odors is proposed. https://watertownsd.workflow.opengov.com/#/explore/records/12381/details Page 11 of 4/7 24 12/3/26, 4:35 PM CU-26-15 Agenda Item 8.(a) Board Consideration of a Conditional Use"
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-10-27, agenda: Parks, Recreation and Forestry Board - Oct 27 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/267355
+  - "The proposal would include charging a gate admission fee, with the goal of generating enough revenue to cover the costs of entertainment and the staff needed to operate each event."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-06-30, agenda: Parks, Recreation and Forestry Board - Jun 30 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/264160
+  - "This level of visitation not only reflects the Zoo’s role as a valuable recreational destination but also contributes meaningfully to the local economy, generating an estimated economic impact exceeding $1 million annually."
+  - "Concepts such as “Round Up for Conservation” programs—where guests voluntarily round purchases to support conservation, animal rehabilitation, or wildlife care efforts—can help reinforce conservation messaging while generating incremental support for mission-driven initiatives."
+  - "Exclusive member events, behind-the-scenes experiences, seasonal programs, educational workshops, and premium encounters can help deepen community engagement while generating additional recurring revenue. 9."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-06-15, agenda: City Council - Jun 15 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/263955
+  - "City Manager Stager updated the City Council on data center regulations, noting that any zoning-related changes would first need to be presented to the Planning Commission."
+  - "Dated at Watertown, South Dakota, this K gday of /7’&L: , zogé By Je r ta eim MW BMW Sandra Stadheim State of South Dakota) )SS:"
+  - "However, the 3% annual appreciation partially offsets this by generating higher increments in later years."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-06-04, agenda: Planning Commission - Jun 04 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/263560
+  - "However, the 3% annual appreciation partially offsets this by generating higher increments in later years."
+  - "Dated at Watertown, South Dakota, this K gday of /7’&L: , zogé By Je r ta eim MW BMW Sandra Stadheim State of South Dakota) )SS:"
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-06-01, agenda: City Council - Jun 01 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/263427
+  - "OP PLAT PAGE: 1011 ’ VincentA/ oley 10/10/2023 2:16:00 PM ‘?é?e?mw M ."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-05-21, agenda: Planning Commission - May 21 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/263108
+  - "OP PLAT PAGE: 1011 ’ VincentA/ oley 10/10/2023 2:16:00 PM ‘?é?e?mw M ."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-03-19, agenda: Planning Commission - Mar 19 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/261444
+  - "(2) Any new industrial structure, including a power generation facility, or an addition to an existing structure, if the new structure or addition has a full and true value of thirty thousand dollars or more;"
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-03-16, agenda: City Council - Mar 16 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/261318
+  - "(2) Any new industrial structure, including a power generation facility, or an addition to an existing structure, if the new structure or addition has a full and true value of thirty thousand dollars or more;"
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-03-02, agenda: City Council - Mar 02 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/261127
+  - "(2) Any new industrial structure, including a power generation facility, or an addition to an existing structure, if the new structure or addition has a full and true value of thirty thousand dollars or more;"
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-02-19, agenda: Planning Commission - Feb 19 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/260738
+  - "(2) Any new industrial structure, including a power generation facility, or an addition to an existing structure, if the new structure or addition has a full and true value of thirty thousand dollars or more;"
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-02-03, agenda: Airport Board - Feb 03 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/260279
+  - "AIRFRAME AND / OR POWER PLANT REPAIR (back to Chapter contents) Any person, firm or corporation desiring to engage in airframe and/or power plant repair service must provide as a minimum the following:"
+  - "One person currently certified by FAA with ratings appropriate for work being performed who may hold an airframe and/or power plant rating. 3."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-02-02, agenda: City Council - Feb 02 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/260434
+  - "Treasurer Codington County, SD DIRECTOR OF EQUALIZATION CERTIFICATE I, the Director of Equalization of Codington County, South Dakota, do hereby certify that a copy of this plat has been filed in my office on this aTI day MW; 202s;"
+  - "Director of Equalizatio Codington County, SD MW % **>I<>I<*>I<*>I<*****>I<**>I<*>I<=I<************************ REGISTER OF DEEDS CERTIFICATE . magi II 9 M . ."
+- Watertown city council, planning commission and board of adjustment (Codington County), 2026-01-22, agenda: Planning Commission - Jan 22 2026 - Agenda - Pdf, https://watertown.civicweb.net/document/260034
+  - "Treasurer Codington County, SD DIRECTOR OF EQUALIZATION CERTIFICATE I, the Director of Equalization of Codington County, South Dakota, do hereby certify that a copy of this plat has been filed in my office on this aTI day MW; 202s;"
+  - "Director of Equalizatio Codington County, SD MW % **>I<>I<*>I<*>I<*****>I<**>I<*>I<=I<************************ REGISTER OF DEEDS CERTIFICATE . magi II 9 M . ."
+- Pennington County commission and planning commission (Lange, Rapid City), 2026-12-01, agenda: Board of Commissioners Regular Meeting - Dec 01 2026 - Agenda - Pdf, https://pennco.community.highbond.com/document/74140/Board%20of%20Commissioners%20Regular%20Meeting%20-%20Dec%2001.docx?handle=C1E2A5AD94194C77B522D9EAD040F605
+  - "(P&Z) CU26-0017 Nodiac Development Data Center_23November2026.pdf Recommended Motion - Move to continue Conditional Use Permit / COCU 26-0017 to the February 2, 2027, Board of Commissioner’s meeting. g."
+- Pennington County commission and planning commission (Lange, Rapid City), 2026-11-23, agenda: Planning Commission Regular Meeting - Nov 23 2026 - Agenda - Pdf, https://pennco.community.highbond.com/document/72406/Planning%20Commission%20Regular%20Meeting%20-%20Nov%2023%2020.docx?handle=160B3592F5894DE88FB0918CA0711DBF
+  - "CU26-0017 Nodiac Development Data Center_23November2026.pdf 6."
+- Brookings city meetings (Legistar calendar), date not shown, agenda: Agenda, https://cityofbrookings.legistar.com/View.ashx?M=A&ID=1460990&GUID=532D4494-0D49-4509-9E97-9EA72227744D
+  - "Notice of Quorum It is possible that at least four (4) City Council members may be present at the Brookings Regional Growth Alliance's Perspectives presentation and discussion panel about Data Centers to be held at the Dacotah Bank Center on Monday, November 9, 2026 from 8:30 a.m. - 11:00 a.m."
+- Rapid City council agendas, date not shown, agenda: Subscribe to this RSS feed, https://www.rcgov.org/agendas/city-council-agendas.html?format=feed
+  - "Authorize Staff to Seek Proposals for Engineering Services for E Anamosa Street Extension – Diamond Ridge Blvd to Turbine Dr TIFD 103 Project 2919 CIP 51456<br />13. <a href="https://www.rcgov.org/agenda-items/public-works-committee-agenda-items/2026-pw-agenda-items/pw092926-09-15828.html" target="_"
+- Rapid City council agendas, date not shown, agenda: 2026 12 07 City Council Meeting Agenda, https://www.rcgov.org/agendas/city-council-agendas/2026-city-council-agendas/2026-12-07-city-council-meeting-agenda-16049.html
+  - "(This item was continued from the November 16, 2026, City Council Meeting.) Continued Consent Items (NONE) END OF CONSENT ITEMS NON-CONSENT ITEMS – Items 40 – 48 Open Public Comment – Items 40 – 48 Close Public Comment Ordinances 40. 26OA008 – First Reading of Ordinance No. 6762, an Ordinance Amendi"
+- Rapid City council agendas, date not shown, agenda: 2026 10 05 City Council Meeting Agenda, https://www.rcgov.org/agendas/city-council-agendas/2026-city-council-agendas/2026-10-05-city-council-meeting-agenda-15849.html
+  - "Authorize Staff to Seek Proposals for Engineering Services for E Anamosa Street Extension – Diamond Ridge Blvd to Turbine Dr TIFD 103 Project 2919 CIP 51456 13."
+- Rapid City council agendas, date not shown, agenda: 2025 12 15 City Council Meeting Agenda, https://www.rcgov.org/agendas/city-council-agendas/2025-city-council-agendas/2025-12-15-city-council-meeting-agenda-14922.html
+  - "Approve Change Order 1F To Dakota Asphalt, LLC For Pavement Rehabilitation Project - Jet Drive & Turbine Drive, Project No. 2852 / CIP No.50549.25C For A Decrease Of $31,444.70. 4."
+- Rapid City planning commission and zoning board agendas, date not shown, agenda: 2026 11 25 Zoning Board of Adjustment and City of Rapid City Planning Commission Agenda, https://www.rcgov.org/agendas/zoning-board-of-adjustment-planning-commission-agendas/2026-zoning-board-of-adjustment-planning-commission-agendas/2026-11-25-zoning-board-of-adjustment-and-city-of-rapid-city-planning-commission-agenda-15999.html
+  - "No. 26OA008 – Ordinance 6762 A request by City of Rapid City to consider an application for An Ordinance Amending Title 17 of the Rapid City Municipal Code to Amend Regulations Regarding Data Centers. 11."
+- Rapid City planning commission and zoning board agendas, date not shown, agenda: 2026 11 05 Zoning Board of Adjustment and City of Rapid City Planning Commission Agenda, https://www.rcgov.org/agendas/zoning-board-of-adjustment-planning-commission-agendas/2026-zoning-board-of-adjustment-planning-commission-agendas/2026-11-05-zoning-board-of-adjustment-and-city-of-rapid-city-planning-commission-agenda-15927.html
+  - "No. 26OA006 – Ordinance 6746 A request by City of Rapid City to consider an application for an Ordinance Amending Chapter 17.04, Chapter 17.22 and Chapter 17.24 of the Rapid City Municipal Code - Data Center Regulations."
+  - "Staff recommends that the Ordinance Amending Chapter 17.04, Chapter 17.22 and Chapter 17.24 of the Rapid City Municipal Code - Data Center Regulations be continued to the December 10, 2026 Planning Commission Meeting. 9."
+- Rapid City planning commission and zoning board agendas, date not shown, agenda: 2026 09 10 Zoning Board of Adjustment and City of Rapid City Planning Commission Agenda, https://www.rcgov.org/agendas/zoning-board-of-adjustment-planning-commission-agendas/2026-zoning-board-of-adjustment-planning-commission-agendas/2026-09-10-zoning-board-of-adjustment-and-city-of-rapid-city-planning-commission-agenda-15743.html
+  - "No. 26OA006 – Ordinance 6746 A request by City of Rapid City to consider an application for an Ordinance Amending Chapter 17.04, Chapter 17.22 and Chapter 17.24 of the Rapid City Municipal Code - Data Center Regulations."
+  - "Staff recommends approval of the Ordinance Amending Chapter 17.04, Chapter 17.22 and Chapter 17.24 of the Rapid City Municipal Code - Data Center Regulations. 8."
+
+## Not read by a script
+
+- Sioux Falls city council and planning commission (Minnehaha County; the Gemini data center): siouxfalls.gov loads only through the Chrome step and its council page lists no files; sioux-falls.municodemeetings.com answers a 751 byte script shell; the Legistar API answers 403
+- Brown County commission (Aberdeen, Groton): brown.sd.us posts one page per meeting (commission-meeting-<date>) with no archive list a script can page; planning and zoning meetings are read above
+- Deuel County commission and planning (Toronto, Astoria; the Applied Digital campus): deuelcounty.org and deuelcountysd.gov fail to connect; the county clerk posts agendas in the Clear Lake paper only
+- Beadle County and Huron (Bob Glanzer): beadlesd.com fails to connect; huronsd.com has no agenda archive
+- Codington County commission: codington.org fails to connect
+- Clay County commission and Vermillion (Spirit Mound): claycountysd.org posts commissioner agendas as loose PDFs with no listing; Vermillion's Agenda Center answers 403 to curl and was not scripted
+- Yankton, Madison, Lake County, Hand and McPherson counties (Leola data center): no agenda archive found in the time allowed

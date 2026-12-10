@@ -1,0 +1,53 @@
+{
+ "_about": "Queue settings for pull_queues.py --state SD. name is the State/Province value in the GEM export. South Dakota is split between three grids: SPP covers most of the state (Basin Electric, NorthWestern and Western Area Power Administration territory, 12 South Dakota rows on 2026-12-08), MISO covers the east (Otter Tail Power, Xcel's Northern States Power in Sioux Falls, Missouri River Energy Services and Great River Energy, about 25 South Dakota rows with the state shown and about 30 more rows whose state MISO blanks), and the Western Area Power Administration Upper Great Plains region runs its own transmission queue with no public file (market WAPA UGP has no reader and is read by hand, see coverage.json queues-wapa-ugp). owner is the transmission owner text MISO shows for blank-state rows of owners that are mostly South Dakota or North Dakota (Otter Tail Power, Missouri River Energy Services, Montana-Dakota Utilities, Basin Electric, Western Area Power, Black Hills Power, NorthWestern). shared_owner is Northern States Power, Great River Energy, Minnesota Power and the Wisconsin and Iowa owners, whose blank-state rows are mostly Minnesota, Iowa or Wisconsin projects: they are counted and not kept here, and the Minnesota scope (us-mn) answers them. If a blank-state Northern States Power row turns out to sit at a Sioux Falls point of interconnection, move the row to this scope by hand. pjm_states is empty. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. Two MISO requests are county-only matches to the Deuel County plants (Astoria and MRES Toronto) and must be answered as leads, not read as those plants: J3941 (Deuel County, 1,144 MW gas, active, Astoria 345 kV substation, Otter Tail Power) and J4032 (Deuel County, 442 MW gas, withdrawn, Astoria to Brookings County 345 kV line, Northern States Power). The existing Astoria plant is 349 MW and a request of that size at the same substation is a new project. SPP ERAS-2025-035 (Aberdeen, 127.7 MW combustion turbine, NorthWestern, Siebrecht 115 kV substation, in service agreement executed) is the Hub City Energy Park and matches Aberdeen power station unit 3.",
+ "state": "SD",
+ "name": "South Dakota",
+ "markets": [
+  "MISO",
+  "SPP",
+  "WAPA UGP"
+ ],
+ "owner": "otter tail|missouri river|montana-dakota|basin electric|western area|black hills|northwestern|heartland|east river",
+ "shared_owner": "northern states|great river|minnesota power|southern minnesota|dairyland|itc midwest|american transmission|^atc\\b",
+ "pjm_states": [],
+ "known": {
+  "L100000402140": [
+   "aberdeen",
+   "siebrecht",
+   "hub city"
+  ],
+  "L100001025778": [
+   "toronto"
+  ],
+  "L100000401739": [
+   "groton"
+  ],
+  "L100000401738": [
+   "deer creek"
+  ],
+  "L100000408874": [
+   "spirit mound"
+  ],
+  "L100000409280": [
+   "glanzer",
+   "huron"
+  ],
+  "L100001047892": [
+   "lange"
+  ],
+  "L100000409228": [
+   "watertown"
+  ]
+ },
+ "known_set": "2026-12-08, from the SPP active queue (ERAS-2025-035 is the Aberdeen row) and the MISO list read that day; no MISO row names a GEM plant yet",
+ "known_names": {
+  "L100000402140": "Aberdeen power station",
+  "L100001025778": "MRES Toronto Power Plant",
+  "L100000401739": "Groton generating station",
+  "L100000401738": "Deer Creek station",
+  "L100000408874": "Spirit Mound Station",
+  "L100000409280": "Bob Glanzer Generating Station",
+  "L100001047892": "Lange Generating Station",
+  "L100000409228": "Watertown Power Plant"
+ }
+}

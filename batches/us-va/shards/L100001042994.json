@@ -1,0 +1,215 @@
+{
+ "meta": {
+  "plant_id": "L100001042994",
+  "plant_name": "Pittsylvania power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:32:06-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001048424",
+   "unit_name": "1",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "gas turbine",
+     "refs": [
+      "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Power magazine article from October 2024 at https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/ says the plan includes a second-phase permanent plant with 'Mitsubishi M501JAC gas turbines, in a simple-cycle configuration'. Simple cycle means gas turbine in the web form's list."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Mitsubishi Heavy Industries: FT8 Mobilepac",
+     "refs": [
+      "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same Power magazine article at https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/ says 'Documents filed with the county show the site initially would have 15 Mitsubishi FT8 Mobilepac mobile gas turbines, each capable of generating 30 MW'. The permanent phase would use Mitsubishi M501JAC turbines. The current value names only the first phase."
+    }
+   },
+   "not_found": [],
+   "notes": "Technology and equipment are now sourced from the October 2024 Power magazine article. The unit stays cancelled."
+  },
+  {
+   "gem_unit_id": "G100001048425",
+   "unit_name": "IC",
+   "findings": {
+    "Equipment Manufacturer/Model": {
+     "value": "Mitsubishi Heavy Industries",
+     "refs": [
+      "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The Power magazine article at https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/ names Mitsubishi FT8 Mobilepac mobile turbines for the first phase of the original filing. The revised 300 MW plan is described as 'mobile gas turbines' in the Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/, which does not name the maker. So the maker is implied for the revised plan, not stated."
+    },
+    "Latest Activity": {
+     "value": "Year: 2025, Month: 4, Day: 15",
+     "refs": [
+      "https://www.datacenterdynamics.com/en/news/plan-for-gas-powered-data-center-campus-in-pittsylvania-county-virginia-withdrawn-again/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/plan-for-gas-powered-data-center-campus-in-pittsylvania-county-virginia-withdrawn-again/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Data Center Dynamics article at https://www.datacenterdynamics.com/en/news/plan-for-gas-powered-data-center-campus-in-pittsylvania-county-virginia-withdrawn-again/ says the Pittsylvania County Board of Supervisors voted 6 to 1 on 'Tuesday, April 15' to reject the rezoning, and that Balico said it would withdraw its application in any case. This is the newest dated report I found, which matches the value already in GEM. A search for 2026 news found none and the county note from Amalia Llano on November 24, 2026 also found no new application."
+    }
+   },
+   "not_found": [],
+   "notes": "Still shelved. I found no revival or new application. The newest dated report is April 15, 2025, about 20 months ago, so the status is not yet old enough for an inferred cancellation under the four year rule."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001048425",
+   "concern_type": "Turbine/Engine Technology",
+   "question": "Is internal combustion the right technology for the 300 MW Mitsubishi mobile turbines?",
+   "finding": "Data Center Dynamics at https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/ says the first phase would use 'mobile gas turbines providing 300MW'. Power magazine at https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/ says the original filing named Mitsubishi FT8 Mobilepac units. The FT8 is an aeroderivative gas turbine, not an engine.",
+   "recommendation": "Change Turbine/Engine Technology to gas turbine, and fill Number Of Engines and Capacity Per Engine if the county filing gives them.",
+   "note": "Amalia Llano set internal combustion. I did not find the county filing, so the engine count is not found.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/",
+    "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/"
+   ],
+   "proposed_value": {
+    "Turbine/Engine Technology": "gas turbine"
+   }
+  },
+  {
+   "gem_unit_id": "G100001048425",
+   "concern_type": "location",
+   "question": "Can the Pittsylvania site point be made exact?",
+   "finding": "Articles at https://www.datacenterdynamics.com/en/news/plan-for-gas-powered-data-center-campus-in-pittsylvania-county-virginia-withdrawn-again/ say most of the land is next to Mill Creek Road near Chatham. No document I read gives a parcel number or coordinates. The geocoding tool failed with a network error, so I could not turn the road into a point.",
+   "recommendation": "Leave the point and the approximate accuracy as they are. A county rezoning staff report would give the parcel numbers.",
+   "note": "I did not run the satellite step because no new point was found. The Pittsylvania County rezoning packet was not located in the time available.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/plan-for-gas-powered-data-center-campus-in-pittsylvania-county-virginia-withdrawn-again/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001048425",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does a DEQ permit exist for the Pittsylvania data center engines?",
+   "finding": "The permit harvest in scopes/us-va/work/permits/L100001042994.md matched no Department of Environmental Quality facility. The plant was never built and its rezoning was withdrawn, so no permit is expected.",
+   "recommendation": "Leave the fleet size, phases and Backup Power as they are. No newer permit was found to compare against.",
+   "note": "I read the harvest file and found no match under the owner name Balico either.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001048424",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which document states the backup power value for unit 1?",
+   "finding": "Neither Power magazine at https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/ nor Data Center Dynamics describes backup generators. The plant is a prime power plant for the data centers.",
+   "recommendation": "Leave Backup Power as no. No document found states it.",
+   "note": "Backup Power is recorded as no. I looked for a document that states the unit's backup role.",
+   "refs": [
+    "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001048425",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which document states the backup power value for unit IC?",
+   "finding": "Data Center Dynamics at https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/ says Balico would operate the power plant and the turbines would power the data centers. It does not mention backup generators.",
+   "recommendation": "Leave Backup Power as no. No document found states it.",
+   "note": "Backup Power is recorded as no. I looked for a document that states the unit's backup role.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.powermag.com/group-files-plans-for-massive-gas-fired-plant-data-center-complex-in-virginia/",
+   "used_for": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Names FT8 Mobilepac and M501JAC simple cycle."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/plan-for-gas-powered-data-center-campus-in-pittsylvania-county-virginia-withdrawn-again/",
+   "used_for": [
+    "Latest Activity",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Withdrawal and 6 to 1 vote on April 15, 2025."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/natural-gas-powered-data-center-campus-planned-for-pittsylvania-county-virginia-recommended-for-refusal/",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Revised plan, 300 MW mobile gas turbines, January 2025."
+  },
+  {
+   "url": "https://virginiabusiness.com/developer-downscales-plans-for-pittsylvania-power-plant-data-center-campus/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Read in full, no turbine or backup detail."
+  },
+  {
+   "url": "https://cardinalnews.org/2024/11/01/details-emerge-about-balico-data-center-and-power-plant-proposal-and-the-jobs-and-tax-revenue-it-could-bring/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Read in full, no turbine maker named."
+  }
+ ]
+}

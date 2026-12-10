@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "plant_id": "L100001048040",
+  "plant_name": "E F Oxnard Energy Facility power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054953",
+   "unit_name": "GTG",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 10776, generator GTG, status '(OP) Operating', nameplate 48.5 MW, operating year 1990. No planned retirement is listed. The status is unchanged."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Major area"
+   ],
+   "notes": "Backup Power: I found no document that states this value. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The plant is a grid-connected power plant, not a data center, but no source says so in words, so the value is left unchanged. Major area was left blank because no document names one."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Oxnard",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=34.19580,-119.16640"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=34.19580,-119.16640",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The pin link https://www.google.com/maps/search/?api=1&query=34.19580,-119.16640 places the plant in the city of Oxnard, Ventura County. The plant name also says Oxnard. I did not find an address document, so this rests on the pin."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating, Planned and Retired sheets with python and filtered on the plant code."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=34.19580,-119.16640",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Pin link only."
+  }
+ ]
+}

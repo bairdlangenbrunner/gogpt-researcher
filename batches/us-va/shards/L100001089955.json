@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "plant_id": "L100001089955",
+  "plant_name": "Iron Mountain Henrico Data Center power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:28:40-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001102648",
+   "unit_name": "EG1-EG126",
+   "findings": {},
+   "not_found": [],
+   "notes": "I read the newest air permit for this site, permit 53266-1 issued by the Virginia Department of Environmental Quality on May 7, 2026. It lists 126 engines in the group EG1 to EG126, each rated 3,000 kilowatts, either a Caterpillar C175-16 or a Cummins C3000 D6e, which matches GEM's count, rating, maker and 378 megawatts. The approved fuel is diesel and each engine is limited to 26 hours a year. The permit also lists four Caterpillar 3512C emergency engines at 1,500 kilowatts each, labeled LS1 to LS4. GEM's notes already record these four as a separate set below the threshold. I found no later permit or open application for registration 53266. No GEM value differs from the permit, so nothing is changed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001102648",
+   "concern_type": "Status",
+   "question": "Has Iron Mountain RCH-1 moved from pre-construction to construction?",
+   "finding": "Two trade sources say construction is under way at 6110 Technology Creek Drive, with the first capacity now targeted for 2028 instead of 2027. Neither is an independent report from the company or the county, and a status change needs two independent publishers for a high rating.",
+   "recommendation": "Leave the status as pre-construction. Look for a county building permit or an Iron Mountain news release before changing it, and revisit the 2027 start year at the same time.",
+   "note": "Open https://www.datacenterdynamics.com/en/news/iron-mountain-starts-work-on-data-center-campus-near-richmond-virginia/ for the report that Iron Mountain began work on the campus, and https://www.lowvoltagenation.com/posts/iron-mountain-richmond-rch1-data-center-construction-watch for the construction watch page that gives Clark Construction as general contractor and first delivery in the first quarter of 2028. The air permit at https://www.deq.virginia.gov/home/showpublisheddocument/36251/639149773966430000 is dated May 7, 2026 and general condition 18 says construction must begin within 18 months of the permit date.",
+   "refs": [
+    "https://www.datacenterdynamics.com/en/news/iron-mountain-starts-work-on-data-center-campus-near-richmond-virginia/",
+    "https://www.lowvoltagenation.com/posts/iron-mountain-richmond-rch1-data-center-construction-watch"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001102648",
+   "concern_type": "other",
+   "question": "Should the four 1,500 kilowatt LS engines be added to this unit or left out?",
+   "finding": "Permit 53266-1 approves four Caterpillar 3512C emergency engines of 1,500 kilowatts each, 6 megawatts in all, on top of the 126 engines. GEM's notes already say they were left out as below the threshold.",
+   "recommendation": "Leave them out. They add 6 megawatts to a 378 megawatt fleet and the unit name and engine count stay clean.",
+   "note": "Open https://www.deq.virginia.gov/home/showpublisheddocument/36251/639149773966430000 and read the equipment list on page 2, rows LS1 to LS4 and EG1 to EG126.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/36251/639149773966430000"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36251/639149773966430000",
+   "used_for": [
+    "Number Of Engines",
+    "Capacity (MW)",
+    "Equipment Manufacturer/Model",
+    "Fuel",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Department of Environmental Quality permit 53266-1 issued May 7, 2026."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/iron-mountain-starts-work-on-data-center-campus-near-richmond-virginia/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Trade news report of the campus start."
+  },
+  {
+   "url": "https://www.lowvoltagenation.com/posts/iron-mountain-richmond-rch1-data-center-construction-watch",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Trade construction watch page."
+  },
+  {
+   "url": "https://www.datacenters.com/iron-mountain-rch-1-richmond",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Existing start year source, still loads."
+  }
+ ]
+}

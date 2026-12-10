@@ -1,0 +1,570 @@
+{
+ "meta": {
+  "plant_id": "L100000103792",
+  "plant_name": "Springerville power station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:36:51-05:00",
+  "done": true,
+  "urls_attempted": 12,
+  "urls_verified": 10
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001073481",
+   "unit_name": "Unit 1, Timepoint 2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "424.8",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 8223, generator 1, lists nameplate capacity 424.8 MW (coal steam unit that is being converted). This matches GEM."
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- The TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/ says conversion 'by 2030'. A projected start year is a scheduled event; the human adds it as a new scheduled event with source year 2025."
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+      "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status:\n- EIA-860M for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 1 as 'Conventional Steam Coal', operating. That is the existing coal unit. The gas conversion has not happened: the SRP page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project says conversion completes by late 2029 (Unit 4) and TEP says by 2030 (Units 1 and 2). GEM's 'announced' row is the future gas conversion unit, so it stays announced. EIA still describes the coal unit, so no status change.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+       ],
+       "note": "TEP published its press release on July 29, 2025 announcing the conversion of Units 1 and 2 by 2030"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Added July 2025: TEP announced it plans to convert Units 1 and 2 to natural gas by 2030. Source: https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail:\n- Open the TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/. The 'At a Glance' paragraph says TEP 'plans to convert Units 1 and 2 at the coal-fired Springerville Generating Station to operate on natural gas by 2030.' The article is dated July 2025 and updated September 2025.\n- The Arizona Corporation Commission approved the certificate amendment for TEP's units on March 4, 2026, according to the SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project under 'About the project'.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+       ],
+       "note": "TEP published its press release on July 29, 2025 announcing the conversion of Units 1 and 2 by 2030"
+      }
+     ]
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Conversion:\n- The TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/ says TEP 'plans to convert two units at the coal-fired Springerville Generating Station (SGS) to run on natural gas by 2030.' The SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project says the plant will be converted from coal to natural gas. So these units are conversions."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- The units are planned to supply routine grid power. The source at the first link describes a grid capacity resource and does not describe backup duty. So backup power stays no."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "CHP",
+    "Captive industry use"
+   ],
+   "notes": "Conversion of an existing coal steam unit. No turbine maker applies because the existing steam turbine is kept. Latest Activity left alone because reports are recent."
+  },
+  {
+   "gem_unit_id": "G100001073482",
+   "unit_name": "Unit 2, Timepoint 2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "424.8",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 8223, generator 2, lists nameplate capacity 424.8 MW (coal steam unit that is being converted). This matches GEM."
+    },
+    "Start year": {
+     "value": "2030",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- The TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/ says conversion 'by 2030'. A projected start year is a scheduled event; the human adds it as a new scheduled event with source year 2025."
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+      "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status:\n- EIA-860M for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 2 as 'Conventional Steam Coal', operating. That is the existing coal unit. The gas conversion has not happened: the SRP page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project says conversion completes by late 2029 (Unit 4) and TEP says by 2030 (Units 1 and 2). GEM's 'announced' row is the future gas conversion unit, so it stays announced. EIA still describes the coal unit, so no status change.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+       ],
+       "note": "TEP published its press release on July 29, 2025 announcing the conversion of Units 1 and 2 by 2030"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Added July 2025: TEP announced it plans to convert Units 1 and 2 to natural gas by 2030. Source: https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail:\n- Open the TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/. The 'At a Glance' paragraph says TEP 'plans to convert Units 1 and 2 at the coal-fired Springerville Generating Station to operate on natural gas by 2030.' The article is dated July 2025 and updated September 2025.\n- The Arizona Corporation Commission approved the certificate amendment for TEP's units on March 4, 2026, according to the SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project under 'About the project'.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "July",
+       "sources": [
+        "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+       ],
+       "note": "TEP published its press release on July 29, 2025 announcing the conversion of Units 1 and 2 by 2030"
+      }
+     ]
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Conversion:\n- The TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/ says TEP 'plans to convert two units at the coal-fired Springerville Generating Station (SGS) to run on natural gas by 2030.' The SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project says the plant will be converted from coal to natural gas. So these units are conversions."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- The units are planned to supply routine grid power. The source at the first link describes a grid capacity resource and does not describe backup duty. So backup power stays no."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "CHP",
+    "Captive industry use"
+   ],
+   "notes": "Conversion of an existing coal steam unit. No turbine maker applies because the existing steam turbine is kept. Latest Activity left alone because reports are recent."
+  },
+  {
+   "gem_unit_id": "G100001094251",
+   "unit_name": "Unit 4, Timepoint 2",
+   "findings": {
+    "Planned retire": {
+     "value": "2029",
+     "refs": [
+      "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retire:\n- The SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project under 'Project timeline' says coal generation ceases and conversion completes by late 2029. The 2029 coal retirement plan still holds."
+    },
+    "Start year": {
+     "value": "2029",
+     "refs": [
+      "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- Same page, 'Project timeline': conversion to natural gas by late 2029. Matches GEM."
+    },
+    "Capacity (MW)": {
+     "value": "458.1",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 8223, generator 4, lists nameplate 458.1 MW. Matches GEM."
+    },
+    "Status": {
+     "value": "announced",
+     "refs": [
+      "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+      "https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status:\n- EIA-860M for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 1 as 'Conventional Steam Coal', operating. That is the existing coal unit. The gas conversion has not happened: the SRP page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project says conversion completes by late 2029 (Unit 4) and TEP says by 2030 (Units 1 and 2). GEM's 'announced' row is the future gas conversion unit, so it stays announced. EIA still describes the coal unit, so no status change.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas"
+       ],
+       "note": "SRP board approved the Unit 4 gas conversion on November 3, 2025"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Added November 2025: the Salt River Project board approved converting Unit 4 to natural gas, with conversion complete by late 2029. Source: https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas",
+     "refs": [
+      "https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas",
+      "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "Status Detail:\n- The American Public Power Association article at https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas reports the SRP board approved converting Unit 4 on Nov. 3, 2025.\n- The SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project under 'Project timeline' says SRP 'plans to cease coal generation at the site and complete the conversion to natural gas by late 2029.'",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas"
+       ],
+       "note": "SRP board approved the Unit 4 gas conversion on November 3, 2025"
+      }
+     ]
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Conversion:\n- The TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/ says TEP 'plans to convert two units at the coal-fired Springerville Generating Station (SGS) to run on natural gas by 2030.' The SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project says the plant will be converted from coal to natural gas. So these units are conversions."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- The units are planned to supply routine grid power. The source at the first link describes a grid capacity resource and does not describe backup duty. So backup power stays no."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "CHP",
+    "Captive industry use"
+   ],
+   "notes": "Conversion of an existing coal steam unit. No turbine maker applies because the existing steam turbine is kept. Latest Activity left alone because reports are recent."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001073481",
+   "concern_type": "Unit name",
+   "question": "What should the name of Unit 1, Timepoint 2 be under the timepoint form?",
+   "finding": "The name 'Unit 1, Timepoint 2' puts the unit number before the word timepoint, which the naming form allows only as '<name>, timepoint N'. I found no document that suggests another name.",
+   "recommendation": "Rename it to 'Springerville Unit 1, timepoint 2' if the conversion row should follow the form, or leave as is.",
+   "note": "Naming question only. Open the SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project for how the owners name the units: 'SGS Unit 4' and 'units 1 and 2'.",
+   "refs": [
+    "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001073482",
+   "concern_type": "Unit name",
+   "question": "What should the name of Unit 2, Timepoint 2 be under the timepoint form?",
+   "finding": "The name 'Unit 2, Timepoint 2' puts the unit number before the word timepoint, which the naming form allows only as '<name>, timepoint N'. I found no document that suggests another name.",
+   "recommendation": "Rename it to 'Springerville Unit 2, timepoint 2' if the conversion row should follow the form, or leave as is.",
+   "note": "Naming question only. Open the SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project for how the owners name the units: 'SGS Unit 4' and 'units 1 and 2'.",
+   "refs": [
+    "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094251",
+   "concern_type": "Unit name",
+   "question": "What should the name of Unit 4, Timepoint 2 be under the timepoint form?",
+   "finding": "The name 'Unit 4, Timepoint 2' puts the unit number before the word timepoint, which the naming form allows only as '<name>, timepoint N'. I found no document that suggests another name.",
+   "recommendation": "Rename it to 'Springerville Unit 4, timepoint 2' if the conversion row should follow the form, or leave as is.",
+   "note": "Naming question only. Open the SRP project page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project for how the owners name the units: 'SGS Unit 4' and 'units 1 and 2'.",
+   "refs": [
+    "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094251",
+   "concern_type": "Owner(s)",
+   "question": "Is Unit 4 still owned fully by Salt River Project?",
+   "finding": "The TEP press release at https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/ says Unit 4 is a 400 MW unit owned by Salt River Project, and TEP operates it. The SRP page at https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project calls it SRP's unit.",
+   "recommendation": "Leave the owner as is. Consider adding Tucson Electric Power as operator, since the TEP release says it operates all four units.",
+   "note": "Operator field is blank in all three rows. I did not fill it because operator needs a separate review.",
+   "refs": [
+    "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.tep.com/news/tep-to-convert-coal-fired-springerville-generating-station-units-to-natural-gas/",
+   "used_for": [
+    "Status",
+    "Status Detail",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/springerville-repower-project",
+   "used_for": [
+    "Status",
+    "Status Detail",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.publicpower.org/periodical/article/srp-board-directors-approves-converting-coal-unit-natural-gas",
+   "used_for": [
+    "Status",
+    "Status Detail",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 8223 rows from the downloaded file."
+  },
+  {
+   "url": "https://www.sierraclub.org/press-releases/2025/11/advocates-pleased-deadly-springerville-plant-will-stop-burning-coal-raise",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "blocked",
+   "note": "Fetch ladder returned a 302 redirect; the SRP page supplies the same date."
+  }
+ ]
+}

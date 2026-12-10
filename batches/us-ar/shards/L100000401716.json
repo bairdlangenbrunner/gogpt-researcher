@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "plant_id": "L100000401716",
+  "plant_name": "Fulton (AR) power station",
+  "state": "Arkansas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T18:12:24-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402462",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 7825, generator 1, status OP, nameplate 154.8 MW, operating year 2001, no planned retirement."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The October 2026 EIA table still lists this unit as operating with no planned retirement. I found no retirement, mothballing or owner change. I found no document that states the Backup Power value, so it is left as it stands."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402462",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is any document available that states Backup Power for this unit?",
+   "finding": "I searched the EIA-860M table for October 2026 and the harvested Arkansas air permit index for this plant. Neither states a Backup Power value.",
+   "recommendation": "Leave Backup Power as no. The Title V air permit documents are kept in the SEEK portal, which needs a login, so a person could check there.",
+   "note": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The permit index lists permit records but the Title V documents were not readable without a login.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA row for plant 7825 read from the downloaded file."
+  }
+ ]
+}

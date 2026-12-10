@@ -1,0 +1,1502 @@
+{
+  "meta": {
+    "lane": "newplants",
+    "scope": {
+      "country": "United States",
+      "state": "Wyoming",
+      "postal": "wy",
+      "kind": "state",
+      "slug": "wyoming",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-02T10:42:47-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 6
+    }
+  },
+  "records": [
+    {
+      "plant_name": "Microsoft Cheyenne Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Wyoming",
+        "Local area (taluk, county)": "Laramie County",
+        "City": "Cheyenne",
+        "Latitude": "41.12622",
+        "Longitude": "-104.90065",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Microsoft Corp [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+        ],
+        "Owners Data Source": [
+          "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Title V operating permit for the Microsoft Cheyenne Data Center at 644 Logistics Drive, issued April 7, 2026. It gives Latitude/Longitude 41.12622/-104.90065 and lists twenty 3.0 MW Kawasaki GPS3750-Z gas turbines, twenty GE Jenbacher gas engines and the diesel emergency generators in its equipment table. Verifier passed on 644 Logistics Drive, 3.0 MW Kawasaki GPS3750-Z and April 7, 2026."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/28584/372053.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality analysis for the Microsoft Cheyenne Data Center that permits GE Jenbacher natural gas engines rated 3.1 MW each. Verifier passed on Microsoft Cheyenne Data Center, 3.1 MW and Jenbacher."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality analysis for the CYS07 expansion at the Microsoft Cheyenne campus. It permits thirty GE Jenbacher JMC 620 gas engines at 3.2 MW each and two diesel generators at 3.1 MW each (engines ENG176 and ENG177). Its modeling section lists the existing campus engines: two Caterpillar C27, seventeen Caterpillar 3516C, thirty-two Caterpillar C175-16, twenty Kawasaki GPS3750-Z, twenty GE JMC 620 and ten Cummins. Verifier passed on seventeen (17) CAT 3516C, thirty-two (32) and 3.2 MW."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Final permit P0039951 for the CYS07 engines, issued April 2, 2026. Verifier passed on P0039951, 3.2 MW and April 2, 2026."
+        },
+        {
+          "url": "https://webapi.legistar.com/v1/laramiecounty/Matters/18610/Attachments/17797/File",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Laramie County Planning Commission staff report for January 22, 2026 on a conditional use permit for a parking area and construction laydown yard for Microsoft CYS07, filed by the builder Hensel Phelps. Verifier passed on CYS07 and Microsoft."
+        }
+      ],
+      "tier": "high",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "2026",
+          "period": "April",
+          "sources": [
+            "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the Title V permit, the air permit analyses and Laramie County records. None gives the year the first generators started."
+      },
+      "researcher_notes": "The Title V operating permit for the Microsoft Cheyenne Data Center, issued April 7, 2026, https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf, covers the campus at 644 Logistics Drive. Page 1 gives the point 41.12622, -104.90065. The campus holds buildings CYS01, 04, 05, 06, 08, 41 and 42, and CYS07 is being built. It runs twenty Kawasaki gas turbines and twenty Jenbacher gas engines plus 61 diesel backup generators. The gas units total 122 MW and CYS07 adds 102.2 MW. All are backup and peak power for the data center. The point is the permit's point, so accuracy is approximate.",
+      "action": "Add a new plant, Microsoft Cheyenne Data Center power station, in Laramie County with five units as listed. Set Backup Power to yes on each unit.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Number Of Engines": "20",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "60",
+            "Equipment Manufacturer/Model": "Kawasaki GPS3750-Z",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Status Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Captive Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V operating permit for the Microsoft Cheyenne Data Center at 644 Logistics Drive, issued April 7, 2026. It gives Latitude/Longitude 41.12622/-104.90065 and lists twenty 3.0 MW Kawasaki GPS3750-Z gas turbines, twenty GE Jenbacher gas engines and the diesel emergency generators in its equipment table. Verifier passed on 644 Logistics Drive, 3.0 MW Kawasaki GPS3750-Z and April 7, 2026."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "The Title V operating permit of April 7, 2026 lists twenty Kawasaki GPS3750-Z gas turbine generators rated 3.0 MW each, 60 MW in all. See the equipment table in the permit. The CYS07 analysis lists the same twenty Kawasaki units in its modeling section."
+        },
+        {
+          "unit_name": "2",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "20",
+            "Capacity Per Engine": "3.1",
+            "Capacity (MW)": "62",
+            "Equipment Manufacturer/Model": "GE Jenbacher JMC 620",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/28584/372053.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Status Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/28584/372053.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Captive Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/28584/372053.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/28584/372053.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/28584/372053.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/28584/372053.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/28584/372053.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for the Microsoft Cheyenne Data Center that permits GE Jenbacher natural gas engines rated 3.1 MW each. Verifier passed on Microsoft Cheyenne Data Center, 3.1 MW and Jenbacher."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for the CYS07 expansion at the Microsoft Cheyenne campus. It permits thirty GE Jenbacher JMC 620 gas engines at 3.2 MW each and two diesel generators at 3.1 MW each (engines ENG176 and ENG177). Its modeling section lists the existing campus engines: two Caterpillar C27, seventeen Caterpillar 3516C, thirty-two Caterpillar C175-16, twenty Kawasaki GPS3750-Z, twenty GE JMC 620 and ten Cummins. Verifier passed on seventeen (17) CAT 3516C, thirty-two (32) and 3.2 MW."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V operating permit for the Microsoft Cheyenne Data Center at 644 Logistics Drive, issued April 7, 2026. It gives Latitude/Longitude 41.12622/-104.90065 and lists twenty 3.0 MW Kawasaki GPS3750-Z gas turbines, twenty GE Jenbacher gas engines and the diesel emergency generators in its equipment table. Verifier passed on 644 Logistics Drive, 3.0 MW Kawasaki GPS3750-Z and April 7, 2026."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "An earlier Division of Air Quality analysis permits GE Jenbacher gas engines at 3.1 MW each. The CYS07 analysis lists twenty GE JMC 620 engines at the existing campus, so 20 times 3.1 MW is 62 MW. That analysis also says the construction permit P0025522 for these engines expired on June 6, 2025. The Title V operating permit of April 2026 still lists the engines, so they are treated as operating."
+        },
+        {
+          "unit_name": "3",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "operating",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "61",
+            "Capacity Per Engine": "",
+            "Capacity (MW)": "",
+            "Equipment Manufacturer/Model": "Caterpillar 3516C, Caterpillar C175-16, Cummins QSK95, Caterpillar C27",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Status Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Captive Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for the CYS07 expansion at the Microsoft Cheyenne campus. It permits thirty GE Jenbacher JMC 620 gas engines at 3.2 MW each and two diesel generators at 3.1 MW each (engines ENG176 and ENG177). Its modeling section lists the existing campus engines: two Caterpillar C27, seventeen Caterpillar 3516C, thirty-two Caterpillar C175-16, twenty Kawasaki GPS3750-Z, twenty GE JMC 620 and ten Cummins. Verifier passed on seventeen (17) CAT 3516C, thirty-two (32) and 3.2 MW."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Title V operating permit for the Microsoft Cheyenne Data Center at 644 Logistics Drive, issued April 7, 2026. It gives Latitude/Longitude 41.12622/-104.90065 and lists twenty 3.0 MW Kawasaki GPS3750-Z gas turbines, twenty GE Jenbacher gas engines and the diesel emergency generators in its equipment table. Verifier passed on 644 Logistics Drive, 3.0 MW Kawasaki GPS3750-Z and April 7, 2026."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38450/763775.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "The CYS07 analysis modeling section lists the diesel emergency generators at the existing campus: seventeen Caterpillar 3516C, thirty-two Caterpillar C175-16, ten Cummins and two Caterpillar C27, 61 engines. No permit document gives their electrical rating in kilowatts. The state air permit facility page lists the 3516C at 2.5 MW, the Cummins QSK95 at 2.5 MW and the C175-16 at 3.1 MW, which would make about 167 MW plus the two C27 sets. That page has no stable address, so capacity is left blank.",
+          "not_found": {
+            "Capacity (MW)": "The Title V permit and the air permit analyses list 61 diesel engines by model and horsepower but give no electrical rating for most of them, so no summed nameplate could be computed. Searched every analysis for the campus and the Title V permit."
+          }
+        },
+        {
+          "unit_name": "4",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "30",
+            "Capacity Per Engine": "3.2",
+            "Capacity (MW)": "96",
+            "Equipment Manufacturer/Model": "GE Jenbacher JMC 620",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Status Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf",
+              "https://webapi.legistar.com/v1/laramiecounty/Matters/18610/Attachments/17797/File"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Captive Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for the CYS07 expansion at the Microsoft Cheyenne campus. It permits thirty GE Jenbacher JMC 620 gas engines at 3.2 MW each and two diesel generators at 3.1 MW each (engines ENG176 and ENG177). Its modeling section lists the existing campus engines: two Caterpillar C27, seventeen Caterpillar 3516C, thirty-two Caterpillar C175-16, twenty Kawasaki GPS3750-Z, twenty GE JMC 620 and ten Cummins. Verifier passed on seventeen (17) CAT 3516C, thirty-two (32) and 3.2 MW."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Final permit P0039951 for the CYS07 engines, issued April 2, 2026. Verifier passed on P0039951, 3.2 MW and April 2, 2026."
+            },
+            {
+              "url": "https://webapi.legistar.com/v1/laramiecounty/Matters/18610/Attachments/17797/File",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Laramie County staff report of January 22, 2026 on the CYS07 construction laydown yard, read December 1, 2026. url_verifier passed on Microsoft."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+              ]
+            },
+            {
+              "status": "construction",
+              "year": "2026",
+              "period": "January",
+              "sources": [
+                "https://webapi.legistar.com/v1/laramiecounty/Matters/18610/Attachments/17797/File"
+              ],
+              "note": "Laramie County staff report of January 22, 2026 on the CYS07 construction laydown yard."
+            }
+          ],
+          "researcher_notes": "The CYS07 analysis permits thirty GE Jenbacher JMC 620 gas engines at 3.2 MW each, 96 MW. Final permit P0039951 was issued April 2, 2026. A Laramie County staff report for January 22, 2026 covers the construction laydown yard for CYS07, built by Hensel Phelps, so construction has started."
+        },
+        {
+          "unit_name": "5",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "2",
+            "Capacity Per Engine": "3.1",
+            "Capacity (MW)": "6.2",
+            "Equipment Manufacturer/Model": "",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Status Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf",
+              "https://webapi.legistar.com/v1/laramiecounty/Matters/18610/Attachments/17797/File"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Captive Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/737863.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for the CYS07 expansion at the Microsoft Cheyenne campus. It permits thirty GE Jenbacher JMC 620 gas engines at 3.2 MW each and two diesel generators at 3.1 MW each (engines ENG176 and ENG177). Its modeling section lists the existing campus engines: two Caterpillar C27, seventeen Caterpillar 3516C, thirty-two Caterpillar C175-16, twenty Kawasaki GPS3750-Z, twenty GE JMC 620 and ten Cummins. Verifier passed on seventeen (17) CAT 3516C, thirty-two (32) and 3.2 MW."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Final permit P0039951 for the CYS07 engines, issued April 2, 2026. Verifier passed on P0039951, 3.2 MW and April 2, 2026."
+            },
+            {
+              "url": "https://webapi.legistar.com/v1/laramiecounty/Matters/18610/Attachments/17797/File",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Laramie County staff report of January 22, 2026 on the CYS07 construction laydown yard, read December 1, 2026. url_verifier passed on Microsoft."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "April",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F025213/Permits/38949/762793.pdf"
+              ]
+            },
+            {
+              "status": "construction",
+              "year": "2026",
+              "period": "January",
+              "sources": [
+                "https://webapi.legistar.com/v1/laramiecounty/Matters/18610/Attachments/17797/File"
+              ],
+              "note": "Laramie County staff report of January 22, 2026 on the CYS07 construction laydown yard."
+            }
+          ],
+          "researcher_notes": "The CYS07 analysis permits two diesel generators at 3.1 MW each (4,376 horsepower), engines ENG176 and ENG177, 6.2 MW. Their make is listed as to be decided."
+        }
+      ],
+      "record_id": "us-wy:new:microsoft-cheyenne-data-center-power-station",
+      "dedup": {
+        "decision": "not_a_duplicate",
+        "evidence": "No GEM plant in the full export names Microsoft, CYS or Logistics Drive except Microsoft power station L100001047687, which is the CYS43 to CYS46 site at 41.12181, -104.72914, about 15 km east under a different air permit. No GEM plant lies within 5 km of 41.12622, -104.90065."
+      },
+      "captive": {
+        "industry_use": "power",
+        "industry_type": "data center",
+        "non_industry_use": "none"
+      },
+      "source_task": "wy-datacenters"
+    },
+    {
+      "plant_name": "Microsoft Cheyenne CYS13-CYS14 Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Wyoming",
+        "Local area (taluk, county)": "Laramie County",
+        "City": "Cheyenne",
+        "Latitude": "41.14156",
+        "Longitude": "-104.71662",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Microsoft Corp [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/40197/782756.pdf"
+        ],
+        "Owners Data Source": [
+          "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality analysis for Microsoft CYS13 on Commerce Circle, Cheyenne. It permits Caterpillar C175-20 diesel generator engines rated 4,637 horsepower each. Verifier passed on CYS13, 4,637 and Commerce Circle."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality analysis that adds two Caterpillar C18 engines rated 738 horsepower (ENG041 and ENG042) at CYS13 and CYS14, for 42 diesel engines in all. Verifier passed on ENG042, Caterpillar C18 and 738."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/40197/782756.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality analysis A0019752 of July 24, 2026 for a minor source operating permit for CYS13 and CYS14. It says the generators have been installed and gives Latitude 41.14156, Longitude -104.71662, Section 36, Township 14 North, Range 66 West. Verifier passed on A0019752, July 24, 2026, CYS13 and CYS14 and Generators have been installed."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality analysis for Microsoft CYS17 to CYS22, at Latitude 41.06211. It lists 152 Caterpillar C175-20 diesel generators rated 3 megawatts (4,637 horsepower), six Caterpillar C18 generators rated 550 electric kilowatts (738 horsepower), and eight diesel fire pumps, which are left out. It calls the site an existing facility first permitted as P0033450 on March 7, 2022. Verifier passed on CYS17, 3-megawatt, 550 electric kilowatt and 41.06211."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "2026",
+          "period": "July",
+          "sources": [
+            "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/40197/782756.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the three air permit analyses for CYS13 and CYS14. The July 2026 analysis says the generators are installed but gives no start date."
+      },
+      "researcher_notes": "Three Division of Air Quality analyses cover Microsoft buildings CYS13 and CYS14 on Commerce Circle, about 6 miles east of Cheyenne. The first, https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf, permits Caterpillar C175-20 diesel generators at 4,637 horsepower. The second, https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf, adds two Caterpillar C18 engines at 738 horsepower, 42 engines in all. The third, of July 24, 2026, https://openair.wyo.gov/filestore/Facilities/F030296/Permits/40197/782756.pdf, says the generators have been installed and gives the point 41.14156, -104.71662. These permits give horsepower only. The CYS17 to CYS22 analysis, https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf, rates the same two engine models at 3 megawatts and 550 electric kilowatts. So 40 times 3.0 plus 2 times 0.55 is 121.1 MW. The rating comes from a sister permit, so it is medium confidence.",
+      "action": "Add a new plant, Microsoft Cheyenne CYS13-CYS14 Data Center power station, with one diesel unit of 42 engines, 121.1 MW, operating, Backup Power yes.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "operating",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "42",
+            "Capacity Per Engine": "",
+            "Capacity (MW)": "121.1",
+            "Equipment Manufacturer/Model": "Caterpillar C175-20, Caterpillar C18",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Status Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/40197/782756.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Captive Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/30212/399585.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for Microsoft CYS13 on Commerce Circle, Cheyenne. It permits Caterpillar C175-20 diesel generator engines rated 4,637 horsepower each. Verifier passed on CYS13, 4,637 and Commerce Circle."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/35795/578774.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis that adds two Caterpillar C18 engines rated 738 horsepower (ENG041 and ENG042) at CYS13 and CYS14, for 42 diesel engines in all. Verifier passed on ENG042, Caterpillar C18 and 738."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/40197/782756.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis A0019752 of July 24, 2026 for a minor source operating permit for CYS13 and CYS14. It says the generators have been installed and gives Latitude 41.14156, Longitude -104.71662, Section 36, Township 14 North, Range 66 West. Verifier passed on A0019752, July 24, 2026, CYS13 and CYS14 and Generators have been installed."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for Microsoft CYS17 to CYS22, at Latitude 41.06211. It lists 152 Caterpillar C175-20 diesel generators rated 3 megawatts (4,637 horsepower), six Caterpillar C18 generators rated 550 electric kilowatts (738 horsepower), and eight diesel fire pumps, which are left out. It calls the site an existing facility first permitted as P0033450 on March 7, 2022. Verifier passed on CYS17, 3-megawatt, 550 electric kilowatt and 41.06211."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2026",
+              "period": "July",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F030296/Permits/40197/782756.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "Forty Caterpillar C175-20 generators and two Caterpillar C18 generators. The CYS13 permits give 4,637 and 738 horsepower. The CYS17 to CYS22 analysis rates those same models at 3 megawatts and 550 electric kilowatts. Total 121.1 MW. The July 24, 2026 analysis says the generators have been installed."
+        }
+      ],
+      "record_id": "us-wy:new:microsoft-cheyenne-cys13-cys14-data-center-power-station",
+      "dedup": {
+        "decision": "not_a_duplicate",
+        "evidence": "Two GEM plants lie within 5 km. Cheyenne Prairie generating station L100000401690, 2.0 km away, is the Black Hills utility plant. Microsoft power station L100001047687, 2.7 km away at 41.12181, -104.72914, is the CYS43 to CYS46 site under a separate air permit, F032074. No GEM plant names CYS13 or CYS14."
+      },
+      "captive": {
+        "industry_use": "power",
+        "industry_type": "data center",
+        "non_industry_use": "none"
+      },
+      "source_task": "wy-datacenters"
+    },
+    {
+      "plant_name": "Microsoft Cheyenne CYS17-CYS22 Data Center power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Wyoming",
+        "Local area (taluk, county)": "Laramie County",
+        "City": "Cheyenne",
+        "Latitude": "41.06211",
+        "Longitude": "-104.78254",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Microsoft Corp [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+        ],
+        "Owners Data Source": [
+          "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Division of Air Quality analysis for Microsoft CYS17 to CYS22, at Latitude 41.06211. It lists 152 Caterpillar C175-20 diesel generators rated 3 megawatts (4,637 horsepower), six Caterpillar C18 generators rated 550 electric kilowatts (738 horsepower), and eight diesel fire pumps, which are left out. It calls the site an existing facility first permitted as P0033450 on March 7, 2022. Verifier passed on CYS17, 3-megawatt, 550 electric kilowatt and 41.06211."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Final permit P0037796 for CYS17 to CYS22, issued September 2, 2025, covering engines through ENG166. Verifier passed on CYS17, September 2, 2025 and ENG166."
+        }
+      ],
+      "tier": "medium",
+      "checks": [
+        39
+      ],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2022",
+          "period": "March",
+          "sources": [
+            "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched both CYS17 to CYS22 analyses and Laramie County records. None gives a start date."
+      },
+      "researcher_notes": "A Division of Air Quality analysis for Microsoft buildings CYS17 to CYS22, https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf, gives the point 41.06211, -104.78254. It lists 152 Caterpillar diesel generators rated 3 megawatts and six rated 550 electric kilowatts. Eight diesel fire pumps are left out. It calls the site an existing facility first permitted on March 7, 2022 under P0033450. The final permit P0037796, https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf, was issued September 2, 2025. Unit 1 holds CYS17 to CYS20 with 120 large and six small sets, 363.3 MW. Unit 2 holds the 32 large sets for CYS21 and CYS22, 96 MW. The state facility page shows the site as operating, but no document gives a start date, so unit 1 is construction.",
+      "action": "Add a new plant, Microsoft Cheyenne CYS17-CYS22 Data Center power station, with two diesel units, 363.3 MW in construction and 96 MW pre-construction, Backup Power yes.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "126",
+            "Capacity Per Engine": "",
+            "Capacity (MW)": "363.3",
+            "Equipment Manufacturer/Model": "Caterpillar C175-20, Caterpillar C18",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Status Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Captive Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for Microsoft CYS17 to CYS22, at Latitude 41.06211. It lists 152 Caterpillar C175-20 diesel generators rated 3 megawatts (4,637 horsepower), six Caterpillar C18 generators rated 550 electric kilowatts (738 horsepower), and eight diesel fire pumps, which are left out. It calls the site an existing facility first permitted as P0033450 on March 7, 2022. Verifier passed on CYS17, 3-megawatt, 550 electric kilowatt and 41.06211."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality permit of September 2025 to modify and operate, read December 1, 2026. It treats ENG001 to ENG166 as existing engines. url_verifier passed on ENG001."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2022",
+              "period": "March",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf"
+              ]
+            },
+            {
+              "status": "construction",
+              "year": "2025",
+              "period": "September",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+              ],
+              "note": "The September 2025 permit to modify and operate treats engines ENG001 to ENG166 as existing."
+            }
+          ],
+          "researcher_notes": "120 Caterpillar C175-20 sets at 3 megawatts and six Caterpillar C18 sets at 550 electric kilowatts for buildings CYS17 to CYS20, 363.3 MW. See the equipment list in the analysis. Status is construction because the site is called existing and was first permitted in March 2022, but no document confirms the start. One source, so medium confidence."
+        },
+        {
+          "unit_name": "2",
+          "fields": {
+            "Fuel": "fossil liquids: diesel",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "internal combustion",
+            "Number Of Engines": "32",
+            "Capacity Per Engine": "3.0",
+            "Capacity (MW)": "96",
+            "Equipment Manufacturer/Model": "Caterpillar C175-20",
+            "Captive industry use": "power",
+            "Captive industry type": "data center",
+            "Captive non-industry use": "none",
+            "Backup Power": "yes"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+            ],
+            "Status Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+            ],
+            "Captive Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+            ],
+            "Capacity Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+            ],
+            "Backup Power Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/705595.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Division of Air Quality analysis for Microsoft CYS17 to CYS22, at Latitude 41.06211. It lists 152 Caterpillar C175-20 diesel generators rated 3 megawatts (4,637 horsepower), six Caterpillar C18 generators rated 550 electric kilowatts (738 horsepower), and eight diesel fire pumps, which are left out. It calls the site an existing facility first permitted as P0033450 on March 7, 2022. Verifier passed on CYS17, 3-megawatt, 550 electric kilowatt and 41.06211."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Final permit P0037796 for CYS17 to CYS22, issued September 2, 2025, covering engines through ENG166. Verifier passed on CYS17, September 2, 2025 and ENG166."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2025",
+              "period": "September",
+              "sources": [
+                "https://openair.wyo.gov/filestore/Facilities/F030348/Permits/38853/722216.pdf"
+              ]
+            }
+          ],
+          "researcher_notes": "32 Caterpillar C175-20 sets at 3 megawatts for buildings CYS21 and CYS22, 96 MW, added by the modification permitted September 2, 2025 as P0037796."
+        }
+      ],
+      "record_id": "us-wy:new:microsoft-cheyenne-cys17-cys22-data-center-power-station",
+      "dedup": {
+        "decision": "not_a_duplicate",
+        "evidence": "No GEM plant lies within 5 km of 41.06211, -104.78254. The nearest, BFC Power and Cheyenne Power Hub, is about 5.4 km southwest at 41.02229, -104.81981 but is the Crusoe and Tallgrass utility-scale project, not Microsoft. No GEM plant names CYS17 to CYS22."
+      },
+      "captive": {
+        "industry_use": "power",
+        "industry_type": "data center",
+        "non_industry_use": "none"
+      },
+      "source_task": "wy-datacenters"
+    },
+    {
+      "plant_name": "Shute Creek power station",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Wyoming",
+        "Local area (taluk, county)": "Lincoln",
+        "City": "LaBarge",
+        "Other Name(s)": "Shute Creek Facility, LaBarge Shute Creek Power Station",
+        "Latitude": "41.8805",
+        "Longitude": "-110.0904",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Exxon Mobil Corp [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+        ],
+        "Owners Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "EIA-860M October 2026 generator file, sheet Operating, plant ID 56312, Shute Creek Facility, Exxon Mobil Production Co, Lincoln County, sector Industrial CHP. The rows give latitude 41.8805 and longitude -110.0904."
+        },
+        {
+          "url": "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Industrial Info Resources news item of July 9, 2004. The first paragraph names ExxonMobil Corporation and the LaBarge Shute Creek Power Station in La Barge, Lincoln County, Wyoming."
+        }
+      ],
+      "tier": "high",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": "2005",
+          "period": "May",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ]
+        }
+      ],
+      "not_found": {
+        "Operator(s)": "The EIA file and the Industrial Info news item name only the owner. No separate operator was found."
+      },
+      "researcher_notes": "Shute Creek power station is the gas turbine plant at ExxonMobil's Shute Creek gas treating plant south of LaBarge in Lincoln County. The EIA-860M October 2026 generator file, sheet Operating, lists plant 56312, Shute Creek Facility, owned by Exxon Mobil Production Co, with three operating 48 MW gas turbines, 021A, 021B and 021C, 144 MW in all, in service since May 2005. Exxon Mobil Production Co is a unit of Exxon Mobil Corp, which GEM already has as an owner, so that existing name is used. An Industrial Info Resources news item of July 9, 2004 says ExxonMobil finished the LaBarge Shute Creek Power Station in La Barge, with three GE MS6001B gas turbines rated 42 megawatts each and heat recovery boilers. It says full commercial operation began in July 2004. EIA gives May 2005, and EIA's year is used. The coordinates come from the EIA file. The Wyoming Open Air facility record F000327 for the Shute Creek plant gives 41.88517, -110.09006, close to the EIA point. Neither is a building-level point, so the location is approximate. No GEM plant matches by name or lies within 30 kilometers. The Wyoming air permit harvest has no record for this facility.",
+      "action": "Create Shute Creek power station in Lincoln County, Wyoming, with the three operating gas turbine rows below.",
+      "units": [
+        {
+          "unit_name": "021A",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "48.0",
+            "Start year": "2005",
+            "Equipment Manufacturer/Model": "GE Power: MS6001B",
+            "CHP": "yes",
+            "Captive industry use": "both",
+            "Captive industry type": "oil & refining",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "CHP Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "Captive Data Source": [
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA-860M October 2026 generator file, sheet Operating, plant ID 56312, Shute Creek Facility, Exxon Mobil Production Co, Lincoln County, sector Industrial CHP. Row for generator 021A: nameplate 48 MW, technology Natural Gas Fired Combustion Turbine, energy source NG, prime mover GT, status Operating, operating month 5, operating year 2005."
+            },
+            {
+              "url": "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Industrial Info Resources news item of July 9, 2004. The second paragraph says the plant has three 42-megawatt natural gas-fired GE MS6001B combustion turbine generators and three heat recovery steam generators that supply power and steam to the Shute Creek Treating Facility."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2005",
+              "period": "May",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator 021A is one of the three gas turbines. The EIA-860M October 2026 generator file, sheet Operating, row for plant 56312 generator 021A, gives 48 MW nameplate, natural gas, combustion turbine, operating since May 2005. Industrial Info Resources names the turbine model as GE MS6001B and says the turbines feed heat recovery boilers that send steam to the gas plant, so the unit is combined heat and power."
+        },
+        {
+          "unit_name": "021B",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "48.0",
+            "Start year": "2005",
+            "Equipment Manufacturer/Model": "GE Power: MS6001B",
+            "CHP": "yes",
+            "Captive industry use": "both",
+            "Captive industry type": "oil & refining",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "CHP Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "Captive Data Source": [
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA-860M October 2026 generator file, sheet Operating, plant ID 56312, Shute Creek Facility, Exxon Mobil Production Co, Lincoln County, sector Industrial CHP. Row for generator 021B: nameplate 48 MW, technology Natural Gas Fired Combustion Turbine, energy source NG, prime mover GT, status Operating, operating month 5, operating year 2005."
+            },
+            {
+              "url": "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Industrial Info Resources news item of July 9, 2004. The second paragraph says the plant has three 42-megawatt natural gas-fired GE MS6001B combustion turbine generators and three heat recovery steam generators that supply power and steam to the Shute Creek Treating Facility."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2005",
+              "period": "May",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator 021B is one of the three gas turbines. The EIA-860M October 2026 generator file, sheet Operating, row for plant 56312 generator 021B, gives 48 MW nameplate, natural gas, combustion turbine, operating since May 2005. Industrial Info Resources names the turbine model as GE MS6001B and says the turbines feed heat recovery boilers that send steam to the gas plant, so the unit is combined heat and power."
+        },
+        {
+          "unit_name": "021C",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "operating",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "48.0",
+            "Start year": "2005",
+            "Equipment Manufacturer/Model": "GE Power: MS6001B",
+            "CHP": "yes",
+            "Captive industry use": "both",
+            "Captive industry type": "oil & refining",
+            "Captive non-industry use": "none"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Status Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Capacity Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Start Year Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "CHP Data Source": [
+              "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ],
+            "Captive Data Source": [
+              "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "EIA-860M October 2026 generator file, sheet Operating, plant ID 56312, Shute Creek Facility, Exxon Mobil Production Co, Lincoln County, sector Industrial CHP. Row for generator 021C: nameplate 48 MW, technology Natural Gas Fired Combustion Turbine, energy source NG, prime mover GT, status Operating, operating month 5, operating year 2005."
+            },
+            {
+              "url": "https://www.industrialinfo.com/news/article/exxonmobil-completes-construction-of-375-million-cogen-project-in-wyoming--46802",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "Industrial Info Resources news item of July 9, 2004. The second paragraph says the plant has three 42-megawatt natural gas-fired GE MS6001B combustion turbine generators and three heat recovery steam generators that supply power and steam to the Shute Creek Treating Facility."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "operating",
+              "year": "2005",
+              "period": "May",
+              "sources": [
+                "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+              ]
+            }
+          ],
+          "researcher_notes": "Generator 021C is one of the three gas turbines. The EIA-860M October 2026 generator file, sheet Operating, row for plant 56312 generator 021C, gives 48 MW nameplate, natural gas, combustion turbine, operating since May 2005. Industrial Info Resources names the turbine model as GE MS6001B and says the turbines feed heat recovery boilers that send steam to the gas plant, so the unit is combined heat and power."
+        }
+      ],
+      "record_id": "us-wy:new:shute-creek-power-station",
+      "source_task": "wy-federal"
+    },
+    {
+      "plant_name": "Rolling Cedar Power Plant",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Wyoming",
+        "Local area (taluk, county)": "Converse",
+        "City": "Glenrock",
+        "Latitude": "42.85944",
+        "Longitude": "-105.78612",
+        "Location accuracy": "approximate",
+        "Owner(s)": "Rolling Cedar LLC [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps?q=42.85944,-105.78612",
+          "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+        ],
+        "Owners Data Source": [
+          "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t",
+          "https://openair.wyo.gov/filestore/Facilities/F032523/Applications/20232/800422.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Rolling Cedar Industrial Siting permit application to the Wyoming Industrial Siting Council, docket 26-04, dated November 25, 2026. The Executive Summary on page 1 describes an approximately 430 megawatt natural gas-fired plant with two simple-cycle combustion turbine generators about 3 miles east of the Town of Glenrock in Converse County, north of the Dave Johnston Power Plant. It says the project is developed by Kindle Energy with support from 8 Rivers through Rolling Cedar, LLC. Page 6 gives commercial operation in Q2 2030. The verifier passed on 430 MW, Rolling Cedar, Rolling Cedar, LLC, Kindle, Converse County, simple-cycle, Q2 2030 and November 25, 2026."
+        },
+        {
+          "url": "https://openair.wyo.gov/filestore/Facilities/F032523/Applications/20232/800422.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The emissions calculations in the Rolling Cedar, LLC air permit application on Wyoming Open Air, facility F032523, application A0019938. The equipment table on page 1 lists T-1 and T-2 as Siemens SGT6-5000F turbines. The table headed Siemens SGT6-5000F Inputs and Assumptions, Simple Cycle, gives the number of gas turbines. The verifier passed on Rolling Cedar, SGT6-5000F, Number of Gas Turbines and Simple Cycle."
+        },
+        {
+          "url": "https://wyofile.com/natural-gas-leads-race-to-fuel-wyomings-spiking-data-center-driven-electrical-demand/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A WyoFile article by Dustin Bleizeffer on gas power for Wyoming data centers. It says an independent producer proposes a 430-megawatt natural gas power plant just north of the Dave Johnston plant and potentially another gas plant just to the west, and calls Rolling Cedar a partnership of 8 Rivers and Kindle Energy. It also says Prometheus Hyperscale wants a combined 2,500 megawatts for a campus in Natrona County and another planned in Uinta County. The verifier passed on 430-megawatt, Rolling Cedar, Natrona County, Uinta County and Prometheus."
+        },
+        {
+          "url": "https://www.google.com/maps?q=42.85944,-105.78612",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Google Maps pin at 42.85944, -105.78612. This is the Open Air location for facility F032523, in Section 6, Township 33 North, Range 74 West, about 3 miles east of Glenrock and 2.4 kilometers north of the Dave Johnston plant. The point was not matched to buildings in imagery, so accuracy is approximate."
+        }
+      ],
+      "tier": "high",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "November",
+          "sources": [
+            "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+          ]
+        }
+      ],
+      "not_found": {},
+      "researcher_notes": "Rolling Cedar is a new gas plant of about 430 megawatts planned 3 miles east of Glenrock in Converse County. The Industrial Siting application for it, docket 26-04, is dated November 25, 2026. Its Executive Summary on page 1 gives the size, the two simple-cycle turbines and the place, north of the Dave Johnston coal plant. The same page says Kindle Energy is developing it with 8 Rivers through Rolling Cedar, LLC. Kindle Energy is a Blackstone company and already exists as a GEM entity; Rolling Cedar LLC does not, so it is written as a new owner with Kindle Energy as its parent. The Wyoming Air Quality Division received the air permit application, A0019938, on August 14, 2026, according to the Open Air facility page for F032523. That page is not citable on its own, so the milestone uses the Industrial Siting application. The air application calculations name the turbines as Siemens SGT6-5000F. A WyoFile article confirms the 430 megawatts and the partnership. Construction is planned from Q2 2028, page 41 of the Industrial Siting application. No data center is named as the buyer.",
+      "action": "Create the Rolling Cedar Power Plant in Converse County, Wyoming, with the two turbine rows below. Add the owner Rolling Cedar LLC with parent Kindle Energy.",
+      "units": [
+        {
+          "unit_name": "T1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "215.0",
+            "Start year": "2030",
+            "Equipment Manufacturer/Model": "Siemens SGT6-5000F"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+            ],
+            "Status Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+            ],
+            "Capacity Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t",
+              "https://openair.wyo.gov/filestore/Facilities/F032523/Applications/20232/800422.pdf"
+            ],
+            "Start Year Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F032523/Applications/20232/800422.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Rolling Cedar Industrial Siting permit application to the Wyoming Industrial Siting Council, docket 26-04, dated November 25, 2026. The Executive Summary on page 1 describes an approximately 430 megawatt natural gas-fired plant with two simple-cycle combustion turbine generators about 3 miles east of the Town of Glenrock in Converse County, north of the Dave Johnston Power Plant. It says the project is developed by Kindle Energy with support from 8 Rivers through Rolling Cedar, LLC. Page 6 gives commercial operation in Q2 2030. The verifier passed on 430 MW, Rolling Cedar, Rolling Cedar, LLC, Kindle, Converse County, simple-cycle, Q2 2030 and November 25, 2026."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F032523/Applications/20232/800422.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The emissions calculations in the Rolling Cedar, LLC air permit application on Wyoming Open Air, facility F032523, application A0019938. The equipment table on page 1 lists T-1 and T-2 as Siemens SGT6-5000F turbines. The table headed Siemens SGT6-5000F Inputs and Assumptions, Simple Cycle, gives the number of gas turbines. The verifier passed on Rolling Cedar, SGT6-5000F, Number of Gas Turbines and Simple Cycle."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit T1 is turbine T-1 in the equipment table on page 1 of the air permit application calculations, a Siemens SGT6-5000F. The Industrial Siting application gives the plant as approximately 430 megawatts from two simple-cycle combustion turbines, so each is recorded at 215 megawatts. Fuel is natural gas per the Executive Summary. Start year 2030 comes from page 6 of the same application, which expects commercial operation in Q2 2030. Status is pre-construction because the Industrial Siting application, dated November 25, 2026, and an air permit application are both filed."
+        },
+        {
+          "unit_name": "T2",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "pre-construction",
+            "Turbine/Engine Technology": "gas turbine",
+            "Capacity (MW)": "215.0",
+            "Start year": "2030",
+            "Equipment Manufacturer/Model": "Siemens SGT6-5000F"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+            ],
+            "Status Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+            ],
+            "Capacity Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+            ],
+            "Turbine/Engine Technology Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t",
+              "https://openair.wyo.gov/filestore/Facilities/F032523/Applications/20232/800422.pdf"
+            ],
+            "Start Year Data Source": [
+              "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+            ],
+            "Turbine/Engine Equipment Data Source": [
+              "https://openair.wyo.gov/filestore/Facilities/F032523/Applications/20232/800422.pdf"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Rolling Cedar Industrial Siting permit application to the Wyoming Industrial Siting Council, docket 26-04, dated November 25, 2026. The Executive Summary on page 1 describes an approximately 430 megawatt natural gas-fired plant with two simple-cycle combustion turbine generators about 3 miles east of the Town of Glenrock in Converse County, north of the Dave Johnston Power Plant. It says the project is developed by Kindle Energy with support from 8 Rivers through Rolling Cedar, LLC. Page 6 gives commercial operation in Q2 2030. The verifier passed on 430 MW, Rolling Cedar, Rolling Cedar, LLC, Kindle, Converse County, simple-cycle, Q2 2030 and November 25, 2026."
+            },
+            {
+              "url": "https://openair.wyo.gov/filestore/Facilities/F032523/Applications/20232/800422.pdf",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The emissions calculations in the Rolling Cedar, LLC air permit application on Wyoming Open Air, facility F032523, application A0019938. The equipment table on page 1 lists T-1 and T-2 as Siemens SGT6-5000F turbines. The table headed Siemens SGT6-5000F Inputs and Assumptions, Simple Cycle, gives the number of gas turbines. The verifier passed on Rolling Cedar, SGT6-5000F, Number of Gas Turbines and Simple Cycle."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "pre-construction",
+              "year": "2026",
+              "period": "November",
+              "sources": [
+                "https://drive.usercontent.google.com/download?id=1DoUv1Waue9GKcq5i6iEIvG8Y9Lz13Wa2&export=download&confirm=t"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit T2 is turbine T-2 in the equipment table on page 1 of the air permit application calculations, a Siemens SGT6-5000F. The Industrial Siting application gives the plant as approximately 430 megawatts from two simple-cycle combustion turbines, so each is recorded at 215 megawatts. Fuel is natural gas per the Executive Summary. Start year 2030 comes from page 6 of the same application, which expects commercial operation in Q2 2030. Status is pre-construction because the Industrial Siting application, dated November 25, 2026, and an air permit application are both filed."
+        }
+      ],
+      "record_id": "us-wy:new:rolling-cedar-power-plant",
+      "source_task": "wy-records"
+    },
+    {
+      "plant_name": "Deer Creek Natural Gas Generation Project",
+      "gem_plant_id": "",
+      "country": "United States",
+      "fields": {
+        "State/Province": "Wyoming",
+        "Local area (taluk, county)": "Converse",
+        "City": "Glenrock",
+        "Other Name(s)": "Deer Creek Power Plant",
+        "Latitude": "42.87405",
+        "Longitude": "-105.81950",
+        "Location accuracy": "approximate",
+        "Owner(s)": "BrightNight Power Marketing [100%]"
+      },
+      "refs": {
+        "Location Data Source": [
+          "https://www.google.com/maps?q=42.87405,-105.81950",
+          "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_08052026-959"
+        ],
+        "Owners Data Source": [
+          "https://cowboystatedaily.com/2026/08/06/huge-500-mw-solar-project-wants-to-build-natural-gas-power-plant-near-glenrock/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://cowboystatedaily.com/2026/08/06/huge-500-mw-solar-project-wants-to-build-natural-gas-power-plant-near-glenrock/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "A Cowboy State Daily article of August 6, 2026. It says the proposed Deer Creek Natural Gas Generation Project would produce an estimated 255 megawatts of electricity near Glenrock and would be developed by a BrightNight company. The verifier passed on 255 megawatts, Deer Creek Natural Gas Generation Project and BrightNight."
+        },
+        {
+          "url": "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_08052026-959",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Converse County commissioners' minutes of August 5, 2026. They record the Deer Creek Natural Gas Facility presentation, saying the plant would occupy a small portion of the 409 acres and use an existing source of natural gas. The verifier passed on Deer Creek Natural Gas Facility and 409 acres."
+        },
+        {
+          "url": "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Agenda/_12012026-977?packet=true",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Converse County commissioners' meeting packet for December 1, 2026. The Deer Creek Power Plant item says the developer intends to submit its application to construct the plant to the Industrial Siting Council in December 2026, with construction to begin in the third quarter of 2027, and that no data center is planned on the site. The verifier passed on Deer Creek Power Plant and third quarter 2027."
+        },
+        {
+          "url": "https://drive.google.com/uc?export=download&id=1HK45CpkZse51MiGFbbDVrVvd3xb8Tmw4",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The Industrial Siting Council order of November 12, 2026 amending the permit for the Dutchman solar project, docket 22-11. It releases 409 acres from the solar permit area, the land the county minutes name for the Deer Creek gas plant. The verifier passed on 409 acres."
+        },
+        {
+          "url": "https://www.google.com/maps?q=42.87405,-105.81950",
+          "ok": true,
+          "contains_value": true,
+          "name_found": false,
+          "note": "Google Maps pin at 42.87405, -105.81950. This is the Open Air location for facility F033023, held by BrightNight Power Marketing, in Section 35, Township 34 North, Range 75 West, northeast of Glenrock. The point was not matched to buildings in imagery, so accuracy is approximate."
+        }
+      ],
+      "tier": "medium",
+      "checks": [],
+      "irp": false,
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "August",
+          "sources": [
+            "https://cowboystatedaily.com/2026/08/06/huge-500-mw-solar-project-wants-to-build-natural-gas-power-plant-near-glenrock/",
+            "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_08052026-959"
+          ]
+        }
+      ],
+      "not_found": {
+        "Turbine/Engine Technology": "Searched the Cowboy State Daily article, the county minutes of August 5, 2026, the county packet of December 1, 2026 and the Open Air record for facility F033023, which lists no equipment and no permits yet; none says whether the plant uses turbines or engines.",
+        "Start year": "Searched the same county records, the news article and the Open Air record; the packet gives construction from the third quarter of 2027 but no year of operation."
+      },
+      "researcher_notes": "Deer Creek is a 255 megawatt gas plant planned by a BrightNight company near Glenrock in Converse County. A Cowboy State Daily article of August 6, 2026 gives the name and the 255 megawatts. The county minutes of August 5, 2026 say it would use a small part of 409 acres and an existing gas supply. The Industrial Siting Council released those 409 acres from the Dutchman solar permit in an order of November 12, 2026, docket 22-11. The county packet of December 1, 2026 says the developer will file with the Industrial Siting Council in December 2026 and start building in the third quarter of 2027, with no data center on site. Wyoming Open Air lists facility F033023 for BrightNight Power Marketing at the point used here, with no equipment and no permits. Status is announced because no permit application for the plant itself was found. The land release could be read as pre-construction, but it was granted to the solar project, so announced is the safer call. BrightNight Power Marketing already exists as a GEM entity and is the company on the Open Air record. WyoFile calls this another gas plant just west of Rolling Cedar.",
+      "action": "Create the Deer Creek Natural Gas Generation Project in Converse County, Wyoming, with the one unit row below.",
+      "units": [
+        {
+          "unit_name": "1",
+          "fields": {
+            "Fuel": "fossil gas: natural gas",
+            "Status": "announced",
+            "Turbine/Engine Technology": "unknown",
+            "Capacity (MW)": "255.0"
+          },
+          "refs": {
+            "Fuel Data Source": [
+              "https://cowboystatedaily.com/2026/08/06/huge-500-mw-solar-project-wants-to-build-natural-gas-power-plant-near-glenrock/",
+              "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_08052026-959"
+            ],
+            "Status Data Source": [
+              "https://cowboystatedaily.com/2026/08/06/huge-500-mw-solar-project-wants-to-build-natural-gas-power-plant-near-glenrock/",
+              "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_08052026-959"
+            ],
+            "Capacity Data Source": [
+              "https://cowboystatedaily.com/2026/08/06/huge-500-mw-solar-project-wants-to-build-natural-gas-power-plant-near-glenrock/"
+            ]
+          },
+          "verifications": [
+            {
+              "url": "https://cowboystatedaily.com/2026/08/06/huge-500-mw-solar-project-wants-to-build-natural-gas-power-plant-near-glenrock/",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "A Cowboy State Daily article of August 6, 2026. It says the proposed Deer Creek Natural Gas Generation Project would produce an estimated 255 megawatts of electricity near Glenrock and would be developed by a BrightNight company. The verifier passed on 255 megawatts, Deer Creek Natural Gas Generation Project and BrightNight."
+            },
+            {
+              "url": "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_08052026-959",
+              "ok": true,
+              "contains_value": true,
+              "name_found": true,
+              "note": "The Converse County commissioners' minutes of August 5, 2026. They record the Deer Creek Natural Gas Facility presentation, saying the plant would occupy a small portion of the 409 acres and use an existing source of natural gas. The verifier passed on Deer Creek Natural Gas Facility and 409 acres."
+            }
+          ],
+          "milestones": [
+            {
+              "status": "announced",
+              "year": "2026",
+              "period": "August",
+              "sources": [
+                "https://cowboystatedaily.com/2026/08/06/huge-500-mw-solar-project-wants-to-build-natural-gas-power-plant-near-glenrock/",
+                "https://www.conversecountywy.gov/AgendaCenter/ViewFile/Minutes/_08052026-959"
+              ]
+            }
+          ],
+          "researcher_notes": "Unit 1 is the whole plant. The 255 megawatts is in the Cowboy State Daily article of August 6, 2026, in the sentence saying the project would produce an estimated 255 megawatts. Natural gas is named in the article title and in the county minutes of August 5, 2026. No source gives the number of turbines or engines."
+        }
+      ],
+      "record_id": "us-wy:new:deer-creek-natural-gas-generation-project",
+      "source_task": "wy-records"
+    }
+  ]
+}

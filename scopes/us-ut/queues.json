@@ -1,0 +1,55 @@
+{
+  "_about": "Queue settings for pull_queues.py --state UT. Utah has no ISO. PacifiCorp East runs its own OATI OASIS queue and LADWP runs another for Intermountain Power Project output; neither can be read without a browser, so the script reads both from the Berkeley Lab Queued Up file (lbnl_entities maps market PACE to entity PacifiCorp and LADWP to LADWP; entity PacifiCorp also holds PacifiCorp West rows, which the state column separates, 867 Utah rows in the 2025 file). The file runs about a year behind, so the live PacifiCorp OASIS posting is read by hand and answered as market PacifiCorp (a person's step, see human_wall on coverage entry pacificorp-oasis). owner keeps state-blank entries only for the transmission owners listed. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check, and a county-only match is never a known match.",
+  "state": "UT",
+  "name": "Utah",
+  "markets": [
+    "PACE",
+    "LADWP"
+  ],
+  "lbnl_entities": {
+    "PACE": "PacifiCorp",
+    "LADWP": "LADWP"
+  },
+  "owner": "pacificorp|rocky mountain power|^ladwp|los angeles department",
+  "shared_owner": "idaho power|^bpa\\b|bonneville|nevada power|nv energy|arizona public|platte river|tri-state",
+  "pjm_states": [],
+  "known": {
+    "L100000402186": [
+      "currant creek"
+    ],
+    "L100000402188": [
+      "lake ?side"
+    ],
+    "L100000402187": [
+      "gadsby"
+    ],
+    "L100000402346": [
+      "\\bnebo\\b",
+      "payson"
+    ],
+    "L100000104225": [
+      "intermountain",
+      "\\bipp\\b",
+      "delta"
+    ],
+    "L100001046250": [
+      "pavant",
+      "millard county peaking"
+    ],
+    "L100001046336": [
+      "mosida"
+    ],
+    "L100001083286": [
+      "eagle mountain"
+    ],
+    "L100001084833": [
+      "red butte",
+      "three peaks"
+    ],
+    "L100001063347": [
+      "joule"
+    ]
+  },
+  "known_set": "2026-12-01, from the active gas rows of the Berkeley Lab file for Utah (18 PacifiCorp rows, none with a project name): Clover and Mona (Juab) C2-02, C2-05, PIS009, PIS012, PIS093, T2-014 and T2-020 are PacifiCorp's own resource placeholders near Currant Creek; Gadsby PIS091 and T2-015 match Gadsby; Dynamo and Steel Mill substations (Utah County) PIS090, PIS092, T2-018, T2-019 and Mercer and Mercer Annex PIS040, S0021, T2-059 are Utah County requests with no GEM match yet unless the run's check ties Mercer to Eagle Mountain or Mosida; S0035 (Red Butte, Three Peaks and Sigurd line, Washington County) is checked against Red Butte Energy Centre; T2-035 (Pavant substation, Millard) is checked against Millard County Peaking Plant. The run that checks the patterns fills in the rows each one matched.",
+  "known_names": {}
+}

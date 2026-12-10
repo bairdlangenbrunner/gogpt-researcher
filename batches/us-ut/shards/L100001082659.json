@@ -1,0 +1,277 @@
+{
+ "meta": {
+  "plant_id": "L100001082659",
+  "plant_name": "Novva Utah Data Center power station",
+  "state": "Utah",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T12:45:01-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001093093",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "235.6",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The approval order of 19 December 2024 at https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf says on page 4 that Novva will 'install 72 new natural gas-fired IC engines, which will power generators providing primary power'.\n\nCapacity:\n- Section II.A.2 reads 'Seventy-two (72) Jenbacher Model: JGS 620 J715, Rating: 3271.8 kW'.\n- 72 times 3.2718 MW is 235.6 MW. GEM shows 200.0 MW, which is the figure the news article gives."
+    },
+    "Number Of Engines": {
+     "value": "72",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Section II.A.2 of https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf lists seventy-two engines."
+    },
+    "Capacity Per Engine": {
+     "value": "3.27",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Section II.A.2 of https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf rates each engine at 3271.8 kW."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Jenbacher: JGS 620 J715",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Section II.A.2 of https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf reads 'Seventy-two (72) Jenbacher Model: JGS 620 J715'."
+    },
+    "Turbine/Engine Technology": {
+     "value": "internal combustion",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same section lists reciprocating internal combustion engines under 40 CFR 60 Subpart JJJJ."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The 72 gas engines provide 'primary power' for Buildings 2 and 3 per page 4 of https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf. The diesel engines in sections II.A.3 to II.A.6 are the backup fleet and are a separate matter, see the question below."
+    },
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/"
+     ],
+     "verifications": [
+      {
+       "url": "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Grist article of 24 February 2026 at https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/ says Novva's natural gas plant is under construction and 'expected to be operational in the coming months'.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "September",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=150040&contentType=application/pdf"
+       ],
+       "note": "The Division of Air Quality accepted the application on 13 September 2024."
+      },
+      {
+       "status": "construction",
+       "year": 2026,
+       "period": "February",
+       "sources": [
+        "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/"
+       ],
+       "period_note": "No start date found. This is the earliest report I found of work under way. A Grist article of 24 February 2026 says Novva sought an exemption while it 'finishes construction of its natural gas plant'.",
+       "note": "Earliest report of construction."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "24 February 2026: Grist reported the Novva natural gas plant is still being built and is expected to run within months. The Division of Air Quality order for its 72 gas engines was issued 19 December 2024.",
+     "refs": [
+      "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/",
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "New line to add above the existing text, which is blank.\n\nSources:\n- https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/ says Novva sought an exemption 'while it finishes construction of its natural gas plant'.\n- https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf is the approval order.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "September",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=150040&contentType=application/pdf"
+       ],
+       "note": "The Division of Air Quality accepted the application on 13 September 2024."
+      },
+      {
+       "status": "construction",
+       "year": 2026,
+       "period": "February",
+       "sources": [
+        "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/"
+       ],
+       "period_note": "No start date found. This is the earliest report I found of work under way. A Grist article of 24 February 2026 says Novva sought an exemption while it 'finishes construction of its natural gas plant'.",
+       "note": "Earliest report of construction."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Operator(s)",
+    "Latitude"
+   ],
+   "notes": "The permit shows 72 gas engines at 235.6 MW, not 200 MW. The start year of 2027 in GEM was not rechecked and no newer date was found. The Grist article says the plant should run within months of February 2026. The location is already exact and the permit coordinates are about 325 m from GEM's point, so it is left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001093093",
+   "concern_type": "existence",
+   "question": "Should the diesel backup engines at Novva be added as a unit?",
+   "finding": "The order at https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf lists diesel emergency generators in sections II.A.3 to II.A.6, and a compliance evaluation at https://daqpermitting.utah.gov/DocViewer?IntDocID=157795&contentType=application/pdf covers 40 emergency engines. Their summed output was not totaled.",
+   "recommendation": "Add a separate backup power unit with Backup Power yes once the engine counts are totaled from the latest order.",
+   "note": "I did not total the counts because the latest orders change them. The Grist article at https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/ says Novva asked for 96 diesel generators.",
+   "refs": [
+    "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+    "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001093093",
+   "concern_type": "identity",
+   "question": "Is the Oracle Utah Computer Center permit part of this plant?",
+   "finding": "The permit harvest matched Oracle America at 6136 West 10120 South with 4 engines, 14.9 MW. The Novva orders are for 6524 West Old Bingham Highway, a different address and owner.",
+   "recommendation": "Treat the Oracle site as a separate data center backup fleet, below the 50 MW bar, and do not merge it with Novva.",
+   "note": "Novva address is on page 1 of https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf.",
+   "refs": [
+    "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Novva Data Centers",
+   "role": "owner",
+   "lookup_result": "Already the owner in GEM; not rechecked."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+   "used_for": [
+    "Capacity (MW)",
+    "Equipment",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Approval order 19 December 2024."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=150040&contentType=application/pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Engineer review with application date."
+  },
+  {
+   "url": "https://grist.org/regulation/these-data-center-developers-asked-trump-for-an-exemption-from-pollution-rules/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Grist 24 Feb 2026."
+  }
+ ]
+}

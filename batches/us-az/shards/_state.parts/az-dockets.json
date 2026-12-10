@@ -1,0 +1,863 @@
+{
+ "meta": {
+  "task": "az-dockets",
+  "model": "claude-opus-5-5",
+  "generated": "2026-12-01T13:53:27-05:00",
+  "done": true,
+  "urls_attempted": 10,
+  "urls_verified": 9,
+  "searched": [
+   "Read the harvested Arizona Corporation Commission docket list, batches/us-az/harvest/psc_dockets.json, 506 dockets.",
+   "Read the full document lists for the Sunridge, Saguaro, Steele and Eagle Eye dockets through the eDocket service at efiling.azcc.gov.",
+   "L-21424A-26-0431-00271 Steele Energy Center: 1,420 MW gas combined cycle in Pinal County, added as a new plant.",
+   "L-21419A-26-0314-00266 Sunridge Power: 1,360 MW gas combined cycle in Pinal County, added as a new plant.",
+   "L-00000D-26-0441 Arizona Public Service Saguaro expansion: two 360 MW gas turbines, added as GT3 and GT4 at the GEM Saguaro plant.",
+   "L-21418A-26-0282 Eagle Eye: up to 700 MW of LM6000 gas turbines near Wenden, certificate granted, added as a new plant.",
+   "L-00000B-26-0375-00268 Marigold Thermal Plant: three 7F.05 turbines of 225 MW, 675 MW, already in GEM as L100001083391; no change.",
+   "L-00000B-26-0363 Salt River Project 230 kilovolt lines to the new Marigold substation: lines serving solar and batteries, no plant.",
+   "L-21323A-26-0244 Mariposa: a power line for solar and batteries, no gas.",
+   "L-21422A-26-0416 Pegasus: solar, no gas.",
+   "L-21314A-24-0144-00233 Project Bella: matches the GEM plant Cazador del Sol, L100001026094; no change.",
+   "UNS Electric Black Mountain dockets ending 0056 and 0270: the new units are already in GEM as units 3 to 6; the plant check covers them.",
+   "Harquahala dockets 24-0098 and 25-0169: power lines for solar and batteries, no gas.",
+   "ALS-00000A-22-0320, ALS-00000A-23-0063 and RLS-00000A-23-0251: Siting Committee rules and policy, no plant.",
+   "E-01345A-24-0185: accounting for the Cholla closure; Cholla is in GEM as retired.",
+   "E-01345A-84-0303, 86-0062, 86-0105 and 91-0188: Palo Verde nuclear plant, out of scope.",
+   "E-01933A-80-0270, 81-0343 and 82-0259: Tucson Electric Power financing and accounting, no new plant.",
+   "L-00000A, B, D, 21308A and 21309A-75-0127-00022: the Palo Verde nuclear certificate, out of scope.",
+   "L-00000A-77-0036 and L-00000A-80-0281: Southern California Edison power lines, no plant.",
+   "L-00000A-83-0336: a Nevada Power 345 kilovolt line, no plant.",
+   "L-00000C-83-0335: a Tucson Electric Power certificate for a power line, no plant.",
+   "L-00000D-24-0156-00234: Redhawk expansion with eight LM6000 units of 49.6 MW, already in GEM as Red Hawk unit GT, 396.8 MW, under construction.",
+   "L-00000D-73-0000-00007: the Cholla coal units, with a later gas conversion mention; Cholla is retired in GEM.",
+   "L-00000D-79-0006: Cholla unit 5, coal, 1979, out of scope.",
+   "L-00000D-81-0443 and L-00000D-82-0409: Arizona Public Service and San Diego Gas and Electric power lines, no plant.",
+   "L-00000J-99-0092: West Phoenix units CC4 and CC5, built and in GEM as CC1 and CC2.",
+   "L-00000J-99-0095: four 530 MW combined cycle units near Wintersburg, which became Redhawk; two were built and the rest were dropped well before 2020, outside GEM's window.",
+   "L-00000N-99-0097: Morenci Water and Electric; despite the title it is a 345 kilovolt line and the Copper Verde substation, amended in 2023 by Decision 78998; no plant.",
+   "L-00000Z-83-0334: a 161 kilovolt line, no plant.",
+   "L-21185A-22-0072 and L-21185A-22-0273: power line for the HV Sunrise solar project, no gas.",
+   "L-21206A-22-0243: Maricopa Energy Center, 550 MW of solar, no gas.",
+   "L-21229A-23-0050: Centennial Flats, a line for solar and storage, no gas.",
+   "L-21234A-23-0076: Belmont, solar, no gas.",
+   "L-21254A-23-0184: Aurora Solar, no gas.",
+   "L-21282A-23-0326: Wilmot, solar and storage, no gas.",
+   "L-21284A-23-0335: Sundog, solar, no gas.",
+   "L-21322A-24-0208: Atlas North, solar, no gas.",
+   "L-21324A-24-0210: Selma, 150 MW of solar, no gas.",
+   "L-21344A-24-0273: Ranegras Plains, a 500 kilovolt line, no plant.",
+   "L-21375A-25-0252: Eloy Valley III, 400 MW of solar and storage, no gas.",
+   "L-21381A-26-0001: Vulcan Solar, no gas.",
+   "L-21390A-26-0045: Silver King Solar, no gas.",
+   "Tried the Arizona business entity search three ways for Steele Energy Center LLC, Sunridge Power LLC and EAGL LLC: the old ecorp address redirects to arizonabusinesscenter.azcc.gov, that page needs a Cloudflare Turnstile check, and its search service at api-azbusinessconnectonline.azcc.gov returns 401 Authentication Failed.",
+   "Ran entity_lookup.py on Steele Energy Center, Southwestern Power Group, Sunridge Power, Kindle Energy, EAGL, BNC DEVCO and BrightNight; only Kindle Energy and BrightNight Power Marketing exist in GEM, and neither is the named applicant."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Steele Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Pinal",
+    "City": "Coolidge",
+    "Latitude": "32.8805",
+    "Longitude": "-111.4572",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Steele Energy Center LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://docket.images.azcc.gov/E000054997.pdf"
+    ],
+    "Owners Data Source": [
+     "https://docket.images.azcc.gov/E000054997.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000054997.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Steele Energy Center LLC application for a Certificate of Environmental Compatibility, filed October 15, 2026. The text says the net nameplate capacity of the project is 1,420 megawatts from two one-on-one combined cycle blocks with GE Vernova 7HA.03 turbines. It names Southwestern Power Group as the parent, gives commercial operation in the fourth quarter of 2032, and the air permit form inside gives 32 degrees 52 minutes 49.81 seconds north. The verifier passed on 1,420, 7HA.03, Southwestern Power Group, fourth quarter of, 2032 and the coordinate."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://docket.images.azcc.gov/E000054997.pdf"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "Steele Energy Center LLC filed for a Certificate of Environmental Compatibility with the Arizona Corporation Commission on October 15, 2026. The docket is L-21424A-26-0431-00271. The application is at https://docket.images.azcc.gov/E000054997.pdf. It says the net nameplate capacity of the project is 1,420 megawatts. The plant is two one-on-one combined cycle blocks with GE Vernova 7HA.03 turbines burning natural gas. The application names the applicant as an affiliate of Southwestern Power Group II, LLC. Neither name is in the GEM entity list, so the owner is the project company. Commercial operation is planned for the fourth quarter of 2032, with construction to start by the fourth quarter of 2029. The site is in Section 19, Township 6 South, Range 9 East, southeast of Coolidge in Pinal County, about 0.3 miles east of East Steele Road and Wheeler Road. The point comes from the air permit form inside the application, which gives 32 degrees 52 minutes 49.81 seconds north and 111 degrees 27 minutes 25.97 seconds west. No satellite comparison was made, so accuracy is approximate. Siting Committee hearings were set for November 30 to December 4, 2026, and the docket was still pending on December 1, 2026. The Arizona business entity search needs a person to pass its Cloudflare check, so the company filing record is listed for a person in the drafts file.",
+   "action": "Create the Steele Energy Center plant in Pinal County, Arizona, with the two combined cycle unit rows below.",
+   "units": [
+    {
+     "unit_name": "CC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "710.0",
+      "Equipment Manufacturer/Model": "GE Vernova 7HA.03",
+      "Start year": "2032"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000054997.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Steele Energy Center LLC application for a Certificate of Environmental Compatibility, filed October 15, 2026. The text says the net nameplate capacity of the project is 1,420 megawatts from two one-on-one combined cycle blocks with GE Vernova 7HA.03 turbines. It names Southwestern Power Group as the parent, gives commercial operation in the fourth quarter of 2032, and the air permit form inside gives 32 degrees 52 minutes 49.81 seconds north. The verifier passed on 1,420, 7HA.03, Southwestern Power Group, fourth quarter of, 2032 and the coordinate."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://docket.images.azcc.gov/E000054997.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "CC1 is one of the two one-on-one combined cycle blocks in the application of October 15, 2026. The application gives 1,420 MW net nameplate for the plant, so each block is 710 MW. The turbine model GE Vernova 7HA.03 and natural gas fuel are in the project description section. Commercial operation is planned for the fourth quarter of 2032. The application does not split dates by block, so both blocks carry 2032."
+    },
+    {
+     "unit_name": "CC2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "710.0",
+      "Equipment Manufacturer/Model": "GE Vernova 7HA.03",
+      "Start year": "2032"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://docket.images.azcc.gov/E000054997.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000054997.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Steele Energy Center LLC application for a Certificate of Environmental Compatibility, filed October 15, 2026. The text says the net nameplate capacity of the project is 1,420 megawatts from two one-on-one combined cycle blocks with GE Vernova 7HA.03 turbines. It names Southwestern Power Group as the parent, gives commercial operation in the fourth quarter of 2032, and the air permit form inside gives 32 degrees 52 minutes 49.81 seconds north. The verifier passed on 1,420, 7HA.03, Southwestern Power Group, fourth quarter of, 2032 and the coordinate."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://docket.images.azcc.gov/E000054997.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "CC2 is one of the two one-on-one combined cycle blocks in the application of October 15, 2026. The application gives 1,420 MW net nameplate for the plant, so each block is 710 MW. The turbine model GE Vernova 7HA.03 and natural gas fuel are in the project description section. Commercial operation is planned for the fourth quarter of 2032. The application does not split dates by block, so both blocks carry 2032."
+    }
+   ],
+   "record_id": "us-az:new:steele-energy-center"
+  },
+  {
+   "plant_name": "Sunridge Power",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Pinal",
+    "City": "Red Rock",
+    "Latitude": "32.55311",
+    "Longitude": "-111.391885",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Sunridge Power LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://docket.images.azcc.gov/E000055535.pdf"
+    ],
+    "Owners Data Source": [
+     "https://docket.images.azcc.gov/E000053373.pdf",
+     "https://docket.images.azcc.gov/E000055535.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000053373.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of hearing for the Sunridge Power application, Arizona Corporation Commission docket L-21419A-26-0314-00266. It describes a 1,360 megawatt natural gas combined cycle plant in Pinal County. The verifier passed on 1,360 and Sunridge Power."
+    },
+    {
+     "url": "https://docket.images.azcc.gov/E000055535.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Proposed Certificate of Environmental Compatibility for Sunridge Power. It describes two 680 MW GE Vernova 7HA.03 combined cycle units on land north and south of Sasco Road and names Kindle Energy. The verifier passed on 680 MW GE Vernova, 7HA.03, Sasco Road and Kindle Energy."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "July",
+     "sources": [
+      "https://docket.images.azcc.gov/E000053373.pdf"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "Sunridge Power LLC filed for a Certificate of Environmental Compatibility on July 24, 2026. The docket is L-21419A-26-0314-00266. The notice of hearing at https://docket.images.azcc.gov/E000053373.pdf describes a 1,360 MW natural gas combined cycle plant. The proposed certificate at https://docket.images.azcc.gov/E000055535.pdf describes two 680 MW GE Vernova 7HA.03 units north and south of Sasco Road, about 0.6 miles west of Hollis Road. That is about 3 to 4 miles southwest of Red Rock in Pinal County, in Section 14, Township 10 South, Range 9 East, on about 87 acres. The point 32.55311, -111.391885 is from the Pinal County air permit form on page 43 of the scanned application at https://docket.images.azcc.gov/E000053294.pdf. The Kindle Energy cover letter of February 7, 2026 is on page 42. That file is a large scan the checker cannot read, so the proposed certificate is cited for the location. Accuracy is approximate. The applicant mails through Kindle Energy LLC of Princeton, New Jersey. A hearing exhibit calls Kindle Energy Blackstone's United States power platform. GEM has a Kindle Energy entity, but the documents name Sunridge Power LLC as the applicant, so the owner is the project company. Gas comes from the El Paso Natural Gas pipeline. Power goes out on a 5 mile 500 kilovolt line to the Saguaro substation area, under an arrangement with the Arizona Electric Power Cooperative. Hearings were held September 8 to 11 and November 12 to 13, 2026. The case was still before the Siting Committee on December 1, 2026. The Arizona business entity search could not be read without a person.",
+   "action": "Create the Sunridge Power plant in Pinal County, Arizona, with the two combined cycle unit rows below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "680.0",
+      "Equipment Manufacturer/Model": "GE Vernova 7HA.03",
+      "Start year": "2032"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000053373.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000053373.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://docket.images.azcc.gov/E000054106.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000053373.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of hearing for the Sunridge Power application, Arizona Corporation Commission docket L-21419A-26-0314-00266. It describes a 1,360 megawatt natural gas combined cycle plant in Pinal County. The verifier passed on 1,360 and Sunridge Power."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/E000055535.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Proposed Certificate of Environmental Compatibility for Sunridge Power. It describes two 680 MW GE Vernova 7HA.03 combined cycle units on land north and south of Sasco Road and names Kindle Energy. The verifier passed on 680 MW GE Vernova, 7HA.03, Sasco Road and Kindle Energy."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/E000054106.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Sunridge Power hearing exhibit, a Kindle Energy slide deck. One slide reads Unit 1 expected operational by 2032 and Unit 2 within 18 months. The verifier passed on that sentence."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://docket.images.azcc.gov/E000053373.pdf"
+       ]
+      }
+     ],
+     "not_found": {},
+     "researcher_notes": "Unit 1 is one of the two 680 MW GE Vernova 7HA.03 combined cycle units in the proposed certificate. The notice of hearing gives natural gas fuel and the 1,360 MW plant total. The Kindle Energy hearing exhibit says Unit 1 expected operational by 2032."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "680.0",
+      "Equipment Manufacturer/Model": "GE Vernova 7HA.03"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000053373.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000053373.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000055535.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000053373.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of hearing for the Sunridge Power application, Arizona Corporation Commission docket L-21419A-26-0314-00266. It describes a 1,360 megawatt natural gas combined cycle plant in Pinal County. The verifier passed on 1,360 and Sunridge Power."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/E000055535.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Proposed Certificate of Environmental Compatibility for Sunridge Power. It describes two 680 MW GE Vernova 7HA.03 combined cycle units on land north and south of Sasco Road and names Kindle Energy. The verifier passed on 680 MW GE Vernova, 7HA.03, Sasco Road and Kindle Energy."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "July",
+       "sources": [
+        "https://docket.images.azcc.gov/E000053373.pdf"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "Searched the application, the proposed certificate and the hearing exhibits; the exhibit says only that Unit 2 follows Unit 1 within 18 months, and the proposed certificate ties Unit 2 to a long-term offtake agreement, so no year is given."
+     },
+     "researcher_notes": "Unit 2 is one of the two 680 MW GE Vernova 7HA.03 combined cycle units in the proposed certificate. The notice of hearing gives natural gas fuel and the 1,360 MW plant total. Unit 2 is built only once a long-term offtake agreement is signed, per the proposed certificate."
+    }
+   ],
+   "record_id": "us-az:new:sunridge-power"
+  },
+  {
+   "plant_name": "Eagle Eye Energy Center",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "La Paz",
+    "City": "Wenden",
+    "Other Name(s)": "Eagle Eye Thermal Plant",
+    "Latitude": "33.8773",
+    "Longitude": "-113.4980",
+    "Location accuracy": "approximate",
+    "Owner(s)": "EAGL LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://docket.images.azcc.gov/E000053762.pdf"
+    ],
+    "Owners Data Source": [
+     "https://docket.images.azcc.gov/E000053762.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000053762.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Siting Committee Certificate of Environmental Compatibility for the Eagle Eye project, August 17, 2026. It names the applicant EAGL, LLC, the Eagle Eye Thermal Plant of up to 700 MW with GE LM6000 turbines, and the site near Wenden in La Paz County. The verifier passed on EAGL, LLC, Eagle Eye Thermal Plant, 700, LM6000 and Wenden."
+    },
+    {
+     "url": "https://docket.images.azcc.gov/0000217557.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Arizona Corporation Commission Decision No. 82192 of October 14, 2026, approving the Eagle Eye certificate. The verifier passed on LM6000, Wenden and 700."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "June",
+     "sources": [
+      "https://docket.images.azcc.gov/E000053762.pdf"
+     ]
+    }
+   ],
+   "not_found": {},
+   "researcher_notes": "EAGL, LLC applied on June 16, 2026 for a Certificate of Environmental Compatibility for the Eagle Eye project. The docket is L-21418A-26-0282. The Siting Committee granted the certificate on August 17, 2026, at https://docket.images.azcc.gov/E000053762.pdf. The Arizona Corporation Commission approved it in Decision No. 82192 of October 14, 2026, at https://docket.images.azcc.gov/0000217557.pdf. The certificate runs 10 years. It covers the Eagle Eye Thermal Plant of up to 700 MW, from up to fourteen GE LM6000 simple cycle turbines of about 50 MW each. The scanned application at https://docket.images.azcc.gov/E000052281.pdf adds up to three spare turbines, for up to 17, but the cap stays 700 MW. Fuel is natural gas from a new lateral to the El Paso Havasu Crossover pipeline, with ultra low sulfur diesel as a possible backup. Page 13 of that application says EAGL is a subsidiary of BNC DEVCO, LLC, with BrightNight as lead developer. GEM has a BrightNight Power Marketing entity at a Utah plant, but no EAGL entity, so the owner is the project company. The site is in Section 10, Township 6 North, Range 12 West, about two miles north of Wenden in La Paz County. The point 33.8773, -113.4980 is the plant substation at the start of the power line, from page 23 of the scanned application. No satellite comparison was made, so accuracy is approximate. Page 22 of the application puts construction as early as the third quarter of 2027 and the first unit as early as the first quarter of 2029. The project also has 400 MW of solar and 400 MW of batteries, which are outside this record. The Arizona business entity search could not be read without a person.",
+   "action": "Create the Eagle Eye Energy Center plant in La Paz County, Arizona, with the two gas turbine unit rows below.",
+   "units": [
+    {
+     "unit_name": "GT1-7",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "7",
+      "Capacity Per Engine": "50.0",
+      "Capacity (MW)": "350.0",
+      "Equipment Manufacturer/Model": "GE LM6000"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000053762.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Siting Committee Certificate of Environmental Compatibility for the Eagle Eye project, August 17, 2026. It names the applicant EAGL, LLC, the Eagle Eye Thermal Plant of up to 700 MW with GE LM6000 turbines, and the site near Wenden in La Paz County. The verifier passed on EAGL, LLC, Eagle Eye Thermal Plant, 700, LM6000 and Wenden."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/0000217557.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Arizona Corporation Commission Decision No. 82192 of October 14, 2026, approving the Eagle Eye certificate. The verifier passed on LM6000, Wenden and 700."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://docket.images.azcc.gov/E000053762.pdf"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "Searched the certificate, the commission decision and the scanned application; only the scanned application gives dates, on page 22, with the first unit as early as the first quarter of 2029 and the last online by the fourth quarter of 2030, and the checker cannot read that scan."
+     },
+     "researcher_notes": "GT1-7 is half of the up to fourteen GE LM6000 simple cycle turbines of about 50 MW each in the certificate, which caps the plant at 700 MW. The split into two groups of seven follows the pending state air permit application for a first phase of 350 MW, described in the scanned application."
+    },
+    {
+     "unit_name": "GT8-14",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "7",
+      "Capacity Per Engine": "50.0",
+      "Capacity (MW)": "350.0",
+      "Equipment Manufacturer/Model": "GE LM6000"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf"
+      ],
+      "Status Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://docket.images.azcc.gov/E000053762.pdf",
+       "https://docket.images.azcc.gov/0000217557.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://docket.images.azcc.gov/E000053762.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Siting Committee Certificate of Environmental Compatibility for the Eagle Eye project, August 17, 2026. It names the applicant EAGL, LLC, the Eagle Eye Thermal Plant of up to 700 MW with GE LM6000 turbines, and the site near Wenden in La Paz County. The verifier passed on EAGL, LLC, Eagle Eye Thermal Plant, 700, LM6000 and Wenden."
+      },
+      {
+       "url": "https://docket.images.azcc.gov/0000217557.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Arizona Corporation Commission Decision No. 82192 of October 14, 2026, approving the Eagle Eye certificate. The verifier passed on LM6000, Wenden and 700."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://docket.images.azcc.gov/E000053762.pdf"
+       ]
+      }
+     ],
+     "not_found": {
+      "Start year": "Searched the certificate, the commission decision and the scanned application; only the scanned application gives dates, on page 22, with the first unit as early as the first quarter of 2029 and the last online by the fourth quarter of 2030, and the checker cannot read that scan."
+     },
+     "researcher_notes": "GT8-14 is half of the up to fourteen GE LM6000 simple cycle turbines of about 50 MW each in the certificate, which caps the plant at 700 MW. The split into two groups of seven follows the pending state air permit application for a first phase of 350 MW, described in the scanned application."
+    }
+   ],
+   "record_id": "us-az:new:eagle-eye-energy-center"
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000401712",
+   "plant_name": "Saguaro (AZ) power station",
+   "unit_name": "GT3",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "pre-construction",
+    "Turbine/Engine Technology": "gas turbine",
+    "Capacity (MW)": "360.0",
+    "Equipment Manufacturer/Model": "GE Vernova 7HA.02"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://docket.images.azcc.gov/E000055416.pdf"
+    ],
+    "Status Data Source": [
+     "https://docket.images.azcc.gov/E000055416.pdf"
+    ],
+    "Capacity Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000055416.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of hearing for the Arizona Public Service application to expand the Saguaro plant. It describes about 720 MW of new gas turbines at Saguaro. The verifier passed on 720, Saguaro and Arizona Public Service."
+    },
+    {
+     "url": "https://docket.images.azcc.gov/E000055942.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Proposed Certificate of Environmental Compatibility for the Saguaro expansion. It reads two simple cycle GE Vernova Model 7HA.02 gas turbines units capable of producing 360 megawatts (MW) each. The verifier passed on 360 megawatts, 7HA.02 and Saguaro."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://docket.images.azcc.gov/E000055416.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the notice of hearing, the proposed certificate and the scanned application; only the scanned application, on pages 9 and 15, gives operation in the fourth quarter of 2030 with construction starting in 2028, and the checker cannot read that scan."
+   },
+   "researcher_notes": "GT3 is one of two simple cycle GE Vernova Model 7HA.02 gas turbines capable of producing 360 megawatts each, from the proposed certificate at https://docket.images.azcc.gov/E000055942.pdf. The notice of hearing at https://docket.images.azcc.gov/E000055416.pdf gives about 720 MW in total and names Arizona Public Service. Arizona Public Service filed the application on October 27, 2026, at https://docket.images.azcc.gov/E000055265.pdf. Arizona Public Service has not named the new units, so GT3 and GT4 follow on from the existing GT1 and GT2. The units go on about 210 acres in the northwest part of the site, Sections 14 and 15, Township 10 South, Range 10 East, at 25044 East Camino Adelante Road. Gas comes from a new lateral off the Transwestern pipeline. The hearing was set for December 7 to 11, 2026. These units may overlap one of the seven placeholder stations from the Arizona Public Service 2023 resource plan already in GEM, though none of those is at Saguaro. The resource plan review should settle that."
+  },
+  {
+   "gem_plant_id": "L100000401712",
+   "plant_name": "Saguaro (AZ) power station",
+   "unit_name": "GT4",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "pre-construction",
+    "Turbine/Engine Technology": "gas turbine",
+    "Capacity (MW)": "360.0",
+    "Equipment Manufacturer/Model": "GE Vernova 7HA.02"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://docket.images.azcc.gov/E000055416.pdf"
+    ],
+    "Status Data Source": [
+     "https://docket.images.azcc.gov/E000055416.pdf"
+    ],
+    "Capacity Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://docket.images.azcc.gov/E000055942.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docket.images.azcc.gov/E000055416.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of hearing for the Arizona Public Service application to expand the Saguaro plant. It describes about 720 MW of new gas turbines at Saguaro. The verifier passed on 720, Saguaro and Arizona Public Service."
+    },
+    {
+     "url": "https://docket.images.azcc.gov/E000055942.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Proposed Certificate of Environmental Compatibility for the Saguaro expansion. It reads two simple cycle GE Vernova Model 7HA.02 gas turbines units capable of producing 360 megawatts (MW) each. The verifier passed on 360 megawatts, 7HA.02 and Saguaro."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://docket.images.azcc.gov/E000055416.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the notice of hearing, the proposed certificate and the scanned application; only the scanned application, on pages 9 and 15, gives operation in the fourth quarter of 2030 with construction starting in 2028, and the checker cannot read that scan."
+   },
+   "researcher_notes": "GT4 is one of two simple cycle GE Vernova Model 7HA.02 gas turbines capable of producing 360 megawatts each, from the proposed certificate at https://docket.images.azcc.gov/E000055942.pdf. The notice of hearing at https://docket.images.azcc.gov/E000055416.pdf gives about 720 MW in total and names Arizona Public Service. Arizona Public Service filed the application on October 27, 2026, at https://docket.images.azcc.gov/E000055265.pdf. Arizona Public Service has not named the new units, so GT3 and GT4 follow on from the existing GT1 and GT2. The units go on about 210 acres in the northwest part of the site, Sections 14 and 15, Township 10 South, Range 10 East, at 25044 East Camino Adelante Road. Gas comes from a new lateral off the Transwestern pipeline. The hearing was set for December 7 to 11, 2026. These units may overlap one of the seven placeholder stations from the Arizona Public Service 2023 resource plan already in GEM, though none of those is at Saguaro. The resource plan review should settle that."
+  }
+ ],
+ "monitor": [],
+ "qa": [],
+ "coverage": {
+  "sources": {
+   "acc-docket-search": {
+    "status": "searched",
+    "how": "Read the harvested list of 506 Arizona Corporation Commission dockets and pulled the full document lists for the Sunridge, Saguaro, Steele and Eagle Eye dockets from the eDocket service.",
+    "found": "Three gas plants GEM lacks: Steele Energy Center, Sunridge Power and Eagle Eye. Two new Saguaro turbines at an existing GEM plant. Marigold, Redhawk, Black Mountain and Cazador del Sol are already in GEM. Every other docket is solar, storage, power lines, nuclear, coal or rules.",
+    "read": [
+     "batches/us-az/harvest/psc_dockets.json",
+     "https://efiling.azcc.gov/api/edocket/docket/30057",
+     "https://efiling.azcc.gov/api/edocket/docket/30189",
+     "https://efiling.azcc.gov/api/edocket/docket/30177",
+     "https://efiling.azcc.gov/api/edocket/docket/29985"
+    ],
+    "date": "2026-12-01"
+   },
+   "acc-filed-pdf": {
+    "status": "searched",
+    "how": "Downloaded each filed document from docket.images.azcc.gov, read the text, and read the scanned applications page by page with text recognition.",
+    "found": "Capacity, turbines, owners, locations and schedules for Steele, Sunridge, Eagle Eye and the Saguaro expansion. Mariposa and the Salt River Project lines serve solar and batteries.",
+    "read": [
+     "https://docket.images.azcc.gov/E000054997.pdf",
+     "https://docket.images.azcc.gov/E000053294.pdf",
+     "https://docket.images.azcc.gov/E000053373.pdf",
+     "https://docket.images.azcc.gov/E000055535.pdf",
+     "https://docket.images.azcc.gov/E000054106.pdf",
+     "https://docket.images.azcc.gov/E000055587.pdf",
+     "https://docket.images.azcc.gov/E000055285.pdf",
+     "https://docket.images.azcc.gov/E000052281.pdf",
+     "https://docket.images.azcc.gov/E000053762.pdf",
+     "https://docket.images.azcc.gov/0000217557.pdf",
+     "https://docket.images.azcc.gov/E000055265.pdf",
+     "https://docket.images.azcc.gov/E000055416.pdf",
+     "https://docket.images.azcc.gov/E000055942.pdf",
+     "https://docket.images.azcc.gov/E000053115.pdf",
+     "https://docket.images.azcc.gov/E000053734.pdf"
+    ],
+    "date": "2026-12-01"
+   },
+   "acc-ecorp": {
+    "status": "blocked",
+    "how": "Tried three ways: the old ecorp.azcc.gov address, which redirects to arizonabusinesscenter.azcc.gov; that page, which shows a Cloudflare Turnstile check; and its search service at api-azbusinessconnectonline.azcc.gov/api/businesssearch/get, which returns 401 Authentication Failed.",
+    "found": "Nothing could be read.",
+    "human_wall": "The Arizona Corporation Commission business search at arizonabusinesscenter.azcc.gov needs a Cloudflare Turnstile check, and its search service returns Authentication Failed without it, so a person must open the site in a browser and search Steele Energy Center LLC, Sunridge Power LLC and EAGL LLC.",
+    "read": [
+     "https://ecorp.azcc.gov/",
+     "https://arizonabusinesscenter.azcc.gov/",
+     "https://api-azbusinessconnectonline.azcc.gov/api/businesssearch/get"
+    ],
+    "date": "2026-12-01",
+    "access": "fetch.py on December 1, 2026 reached arizonabusinesscenter.azcc.gov but got a Cloudflare Turnstile check on every route, including the real-Chrome load; the search service answers 401 Authentication Failed. The Wayback lookup holds only the landing page, with no company records."
+   }
+  },
+  "dedup": {
+   "us-az:new:steele-energy-center": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the full export by name and by distance. The nearest GEM plants are the Coolidge generation station, 5.9 km away, and Sundance, 13.5 km away. Both are operating plants of other owners, Salt River Project and Arizona Public Service. The only name match is Steele Energy Station in Minnesota, which is unrelated. No other add in Pinal County from this task is within 30 km."
+   },
+   "us-az:new:sunridge-power": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the full export by name and by distance. The nearest GEM plant is Saguaro, 8.6 km away, owned by Arizona Public Service, which gets its own new units in this batch. Vermaland La Osa near Eloy is about 25 km away, from another developer, and Pinal County denied its rezoning on August 26, 2026. Steele Energy Center, the other Pinal County add, is about 37 km north."
+   },
+   "us-az:new:eagle-eye-energy-center": {
+    "decision": "not_a_duplicate",
+    "evidence": "Searched the full export by name and by distance. No GEM plant is within 15 km of the site north of Wenden in La Paz County. Name matches are unrelated Eagle plants in other states. No other add in La Paz County."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://docket.images.azcc.gov/E000054997.pdf",
+   "used_for": [
+    "Steele Energy Center"
+   ],
+   "outcome": "verified",
+   "note": "Application of October 15, 2026; capacity, turbines, owner, schedule and point."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000053373.pdf",
+   "used_for": [
+    "Sunridge Power"
+   ],
+   "outcome": "verified",
+   "note": "Notice of hearing; 1,360 MW gas combined cycle."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055535.pdf",
+   "used_for": [
+    "Sunridge Power"
+   ],
+   "outcome": "verified",
+   "note": "Proposed certificate; two 680 MW 7HA.03 units, Sasco Road site, Kindle Energy."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000054106.pdf",
+   "used_for": [
+    "Sunridge Power"
+   ],
+   "outcome": "verified",
+   "note": "Hearing exhibit; Unit 1 expected operational by 2032."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000053294.pdf",
+   "used_for": [
+    "Sunridge Power"
+   ],
+   "outcome": "failed",
+   "note": "Scanned application read with text recognition; page 43 gives the point. Too large a scan for the checker, so not cited."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000053762.pdf",
+   "used_for": [
+    "Eagle Eye Energy Center"
+   ],
+   "outcome": "verified",
+   "note": "Siting Committee certificate of August 17, 2026."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/0000217557.pdf",
+   "used_for": [
+    "Eagle Eye Energy Center"
+   ],
+   "outcome": "verified",
+   "note": "Decision No. 82192 of October 14, 2026. A check for the spelling Eagl, LLC failed because the scan reads EAGL. LLC; the certificate was checked for the name instead."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000052281.pdf",
+   "used_for": [
+    "Eagle Eye Energy Center"
+   ],
+   "outcome": "failed",
+   "note": "Scanned application read with text recognition; pages 13, 22 and 23 give the parent, the schedule and the point. Not cited."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055416.pdf",
+   "used_for": [
+    "Saguaro GT3",
+    "Saguaro GT4"
+   ],
+   "outcome": "verified",
+   "note": "Notice of hearing; about 720 MW, Arizona Public Service."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055942.pdf",
+   "used_for": [
+    "Saguaro GT3",
+    "Saguaro GT4"
+   ],
+   "outcome": "verified",
+   "note": "Proposed certificate; two 7HA.02 turbines of 360 MW."
+  },
+  {
+   "url": "https://docket.images.azcc.gov/E000055265.pdf",
+   "used_for": [
+    "Saguaro GT3",
+    "Saguaro GT4"
+   ],
+   "outcome": "failed",
+   "note": "Scanned application read with text recognition; pages 9 and 15 give operation in the fourth quarter of 2030. Not cited."
+  },
+  {
+   "url": "https://api-azbusinessconnectonline.azcc.gov/api/businesssearch/get",
+   "used_for": [
+    "owner check"
+   ],
+   "outcome": "blocked",
+   "note": "Returns 401 Authentication Failed without the Turnstile check."
+  }
+ ]
+}

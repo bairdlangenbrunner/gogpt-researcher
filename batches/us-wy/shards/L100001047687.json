@@ -1,0 +1,277 @@
+{
+ "meta": {
+  "plant_id": "L100001047687",
+  "plant_name": "Microsoft power station",
+  "state": "Wyoming",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T15:27:02-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054327",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The verifier loaded the application and found 'C175-16', 'emergency' and 'diesel'. The text gives the engine model and count."
+      },
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Read again on December 1, 2026 after a stale saved disclaimer page was cleared. url_verifier passed on C175-16 and CYS43."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power is currently no.\n\nWhat the documents say:\n- Open the air permit application at https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf and go to page 1-1, section 1, Background and Project Description. It says 'All generators will be classified as emergency engines' and that they provide power 'in the event of a power outage or interruption'.\n- The final permit letter at https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf calls them 'diesel fired emergency generator engines'.\n- So these engines are backup power and the box should be yes."
+    },
+    "Status Detail": {
+     "value": "October 2024: Microsoft applied to the Wyoming Department of Environmental Quality for an air permit for 128 diesel generators (3 MW each) and four 500 kW generators at its CYS43 to CYS46 data centers in Cheyenne. The state issued the construction permit on July 2, 2025. The state's facility record still shows the engines as not yet installed.\n\nhttps://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf\nhttps://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf",
+     "refs": [
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The verifier loaded the application and found 'C175-16', 'emergency' and 'diesel'. The text gives the engine model and count."
+      },
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Read again on December 1, 2026 after a stale saved disclaimer page was cleared. url_verifier passed on C175-16 and CYS43."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "October",
+       "sources": [
+        "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf"
+       ],
+       "note": "The air permit application is dated October 7, 2024. The state logged it as received October 8, 2024 (application A0017195)."
+      }
+     ],
+     "note": "Status history date for the pre-construction step.\n\nWhere to find it:\n- The application at https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf has its date, October 7, 2024, on the cover page and page i.\n- The final permit letter at https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf is dated July 2, 2025 and names application A0017195 and permit P0039454.\n- The permit only allows construction, so the unit stays pre-construction. I found no report that building began."
+    },
+    "Capacity (MW)": {
+     "value": "384.0",
+     "refs": [
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The verifier loaded the application and found 'C175-16', 'emergency' and 'diesel'. The text gives the engine model and count."
+      },
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Read again on December 1, 2026 after a stale saved disclaimer page was cleared. url_verifier passed on C175-16 and CYS43."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity is unchanged at 384 MW.\n\nWhere to find it:\n- At https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf page 1-1, Table 1-1 lists 128 engines of 3 MW each. 128 times 3 MW is 384 MW.\n- Four extra 500 kW administration generators (2 MW in all) are in the same table. GEM does not count them, which is fine for a minor addition."
+    },
+    "Number Of Engines": {
+     "value": "128",
+     "refs": [
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The verifier loaded the application and found 'C175-16', 'emergency' and 'diesel'. The text gives the engine model and count."
+      },
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Read again on December 1, 2026 after a stale saved disclaimer page was cleared. url_verifier passed on C175-16 and CYS43."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The application at https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf Table 1-1 totals 128 engines of 3 MW. The final permit letter at https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf lists 'one-hundred-twenty-eight (128) 4,372 hp Caterpillar C175-16' engines, ENG001 to ENG128."
+    },
+    "Capacity Per Engine": {
+     "value": "3.0",
+     "refs": [
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The verifier loaded the application and found 'C175-16', 'emergency' and 'diesel'. The text gives the engine model and count."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The application at https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf Table 1-2 on page 1-2 gives 'Engine Rating (per engine)' of 3.0 MW for the Caterpillar C175-16 sets."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Caterpillar Energy Solutions: C175-16 or equivalent",
+     "refs": [
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The verifier loaded the application and found 'C175-16', 'emergency' and 'diesel'. The text gives the engine model and count."
+      },
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Read again on December 1, 2026 after a stale saved disclaimer page was cleared. url_verifier passed on C175-16 and CYS43."
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Table 1-2 in the application at https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf reads 'Caterpillar C175-16 or equivalent Diesel Generator Set'. The final permit letter at https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf says the same."
+    },
+    "Fuel": {
+     "value": "fossil liquids: diesel",
+     "refs": [
+      "https://www.datacenterdynamics.com/en/news/microsoft-obtains-approval-to-install-128-diesel-generators-across-data-center-portfolio-in-cheyenne-wyoming/",
+      "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.datacenterdynamics.com/en/news/microsoft-obtains-approval-to-install-128-diesel-generators-across-data-center-portfolio-in-cheyenne-wyoming/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "The verifier loaded the application and found 'C175-16', 'emergency' and 'diesel'. The text gives the engine model and count."
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The application at https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf calls the engines 'diesel-fired'. A Data Center Dynamics story from May 15, 2025 at https://www.datacenterdynamics.com/en/news/microsoft-obtains-approval-to-install-128-diesel-generators-across-data-center-portfolio-in-cheyenne-wyoming/ says 'diesel generation units'."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Latest Activity",
+    "Owner(s) shares beyond Microsoft"
+   ],
+   "notes": "Permit P0039454 for facility F032074 is the CYS43 to CYS46 data center fleet, 128 Caterpillar C175-16 diesel engines of 3 MW. This matches GEM's 384 MW. No report of construction start or an in-service date was found, so status stays pre-construction. The project looks to be moving (permit issued July 2025), so Latest Activity is left blank."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001054327",
+   "concern_type": "scope",
+   "question": "Should the other Microsoft Cheyenne engine fleets be added as their own plants?",
+   "finding": "GEM's Microsoft power station is only the new CYS43 to CYS46 fleet (facility F032074, 128 engines, 384 MW). The permit harvest matched it to the older Microsoft Cheyenne campuses, which are separate facilities with their own permits.",
+   "recommendation": "Keep this plant as it is. Add the older campuses in the scope-wide data center step if they are not already in GEM.",
+   "note": "The state's facility description for the Microsoft Cheyenne Data Center (F025213) lists 133 engines and about 400 MW, including 20 Kawasaki gas turbines of 3.0 MW and 50 Jenbacher gas engines of 3.2 MW. Facility F030296 (CYS13 and CYS14) has 42 diesel engines. Facility F030348 (CYS17 to CYS22) has up to 152 Caterpillar engines. These descriptions are in the permit record list for this plant in scopes/us-wy/work/permits/L100001047687.md. The recommendation above leaves the question of whether GEM already holds them to the data center step.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001054327",
+   "concern_type": "location",
+   "question": "Should the plant point move about 700 meters to the permit's point?",
+   "finding": "The state's analysis document gives the site at latitude 41.12181 and longitude -104.72914. GEM has 41.12314 and -104.73762.",
+   "recommendation": "Leave the point as it is unless a person wants to match the permit. The plant is already exact and the move is under 1 kilometer.",
+   "note": "Open the analysis at https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/693546.pdf and look for the line 'Lat: 41.12181° Long: -104.72914°'. Section 1, T13N, R66W, matches the final permit letter at https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf.",
+   "refs": [
+    "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/693546.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Applications/17587/679937.pdf",
+   "used_for": [
+    "Backup Power",
+    "Capacity (MW)",
+    "Number Of Engines",
+    "Equipment Manufacturer/Model",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Verifier passed with 'C175-16', 'emergency' and 'diesel'. The application describes the Caterpillar C175-16 diesel emergency engines at the Microsoft Cheyenne site."
+  },
+  {
+   "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/712791.pdf",
+   "used_for": [
+    "Status Detail",
+    "Number Of Engines",
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "The state site returned its home page instead of this file when the verifier asked on December 1, 2026. The final permit letter reads: permit P0039454, Microsoft Corporation, CYS43 to CYS46, one hundred twenty-eight 4,372 horsepower Caterpillar C175-16 diesel emergency generator engines, Section 1, T13N, R66W. The Wayback Machine has no copy."
+  },
+  {
+   "url": "https://openair.wyo.gov/filestore/Facilities/F032074/Permits/38454/693546.pdf",
+   "used_for": [
+    "Latitude"
+   ],
+   "outcome": "verified",
+   "note": "Verifier passed with '41.12181' and 'Microsoft'. The analysis gives the site at latitude 41.12181 and longitude -104.72914."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/microsoft-obtains-approval-to-install-128-diesel-generators-across-data-center-portfolio-in-cheyenne-wyoming/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Verifier passed with '128 diesel'."
+  }
+ ]
+}

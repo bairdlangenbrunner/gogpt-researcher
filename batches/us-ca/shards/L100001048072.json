@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "plant_id": "L100001048072",
+  "plant_name": "UCLA So Campus Cogen Project",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:50:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054993",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 52073 with three Operating rows: GEN-A (16.4 MW, operating March 2025), GEN-B (16.4 MW, operating October 2025) and GEN3 (14.0 MW, operating October 1993). All are status (OP) Operating. The Retired sheet lists GEN2 (14.5 MW) as retired in March 2025. The unit is still operating, so the status stays operating."
+    },
+    "Capacity (MW)": {
+     "value": "46.8",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 52073, shows GEN-A 16.4 MW, GEN-B 16.4 MW and GEN3 14.0 MW, which sum to 46.8 MW. GEM shows 44.9 MW, which was the old sum of GEN-A 16.4, GEN2 14.5 and GEN3 14.0. GEN2 is now on the Retired sheet with retirement March 2025 and GEN-B has been added. Open the file and filter the Operating sheet on Plant ID 52073."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Planned retire"
+   ],
+   "notes": "The cogeneration plant is still operating. Its capacity changed in 2025 when one 14.5 MW set retired and two 16.4 MW sets began operating. I did not find a document that states whether this unit is a backup power unit. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup column. The unit is a grid-connected generator, so the value no looks right, but no document says so."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Los Angeles",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx gives the plant at 34.0692, -118.4439 in Los Angeles County. The point is on the UCLA campus in Westwood, a neighborhood of the City of Los Angeles. Pin: https://www.google.com/maps/search/?api=1&query=34.06920,-118.44390"
+  },
+  "Local area (taluk, county)": {
+   "value": "Los Angeles",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The County column for plant 52073 in the Operating sheet of the October 2026 EIA-860M table reads Los Angeles."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001054993",
+   "concern_type": "Major area (prefecture, district)",
+   "question": "What should Major area hold for UCLA, which has no named district?",
+   "finding": "The plant is on the UCLA campus in Westwood, in the City of Los Angeles. No document names a larger district, and the field must not say county or district.",
+   "recommendation": "Leave Major area blank unless the team has a convention for Los Angeles plants, then follow it.",
+   "note": "I filled City and Local area. I found no source that gives a Major area value. EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001054993",
+   "concern_type": "scope",
+   "question": "Should UCLA's unit note the 2025 retirement of generator GEN2 and the new GEN-B?",
+   "finding": "The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists GEN2 on the Retired sheet (14.5 MW, retired March 2025) and GEN-B on the Operating sheet (16.4 MW, October 2025). GEM's unit IDs still list GEN2 and not GEN-B.",
+   "recommendation": "Replace the EIA unit ID GEN2 with GEN-B in Other IDs (unit) and keep the unit as one combined cycle block.",
+   "note": "This is an identifier edit, which has no data source box.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Loaded with the repo fetcher and read with python. Operating sheet rows for this plant quoted in the unit notes."
+  }
+ ]
+}

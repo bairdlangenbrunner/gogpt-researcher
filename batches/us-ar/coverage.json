@@ -1,0 +1,860 @@
+{
+ "sources": {
+  "queues-miso": {
+   "status": "searched",
+   "how": "Downloaded the public MISO queue JSON (4,122 requests) and read the row for each of the 35 Arkansas keys that needed an answer. Checked each key on the Interconnection.fyi page for project type and technology, and compared the list with Cleanview's eight planned Arkansas gas requests.",
+   "found": "Two active gas requests that GEM lacks by name, J3829 and J3874, both 770 MW Entergy Arkansas requests that probably match Lake Catherine unit 5 and Jefferson Power Station. J1425 is a done 114 MW gas request near Pine Bluff. Two 755 MW requests are in Louisiana. About twenty requests hide the fuel. Surplus and replacement requests are not new plants.",
+   "read": [
+    "https://www.misoenergy.org/api/giqueue/getprojects",
+    "https://www.interconnection.fyi/project/miso-j3829",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas",
+    "batches/us-ar/harvest/queues.json"
+   ],
+   "date": "2026-12-08"
+  },
+  "queues-spp": {
+   "status": "searched",
+   "how": "Downloaded the SPP active queue CSV and read every Arkansas row (21 rows, 2 gas or oil) and the one row that needed an answer.",
+   "found": "GEN-2024-003 is the 102.2 MW AECC turbine addition at Fitzhugh, already in GEM as units 3 and 4. The other Arkansas rows are solar, battery, coal and one 630 MW 2001 turbine plant at Tontitown that is the existing Mattison plant.",
+   "read": [
+    "https://opsportal.spp.org/Studies/GenerateActiveCSV"
+   ],
+   "date": "2026-12-08"
+  },
+  "eia-860m": {
+   "status": "searched",
+   "how": "Read all Arkansas rows of the Operating, Planned, Retired and Canceled sheets.",
+   "found": "Missing from GEM: Elkins Generating Center. Retirements since 2020 beyond GEM: none of 50 MW. Canceled: Genova Arkansas and Hot Spring units 3 and 4, before 2020.",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-08"
+  },
+  "epa-echo": {
+   "status": "searched",
+   "how": "Called the ECHO air facility service for Arkansas with SIC 4911 and active status, paged through all 20 results, and searched ECHO by the name Elkins.",
+   "found": "Every electric power facility matches a GEM plant except Paragould City Light and Water (under 50 MW) and the Elkins CT Plant, which only the name search found. The NAICS code searches return thousands of unrelated facilities and were not used.",
+   "read": [
+    "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=AR&p_sic=4911&p_act=Y"
+   ],
+   "date": "2026-12-08"
+  },
+  "entergy-arkansas": {
+   "status": "searched",
+   "how": "Read the Entergy news release of March 10, 2026 on Ironwood and the Jefferson Power Station project page.",
+   "found": "Ironwood is 446 MW, simple cycle, late 2028, replacing Lake Catherine unit 4. Jefferson is 754 MW combined cycle at White Bluff, 2029.",
+   "read": [
+    "https://www.entergy.com/news/ironwood-power-plant-vendor-fair-for-arkansas-contractors-announced",
+    "https://www.entergyarkansas.com/jeffersonpowerstation"
+   ],
+   "date": "2026-12-08"
+  },
+  "state-news": {
+   "status": "searched",
+   "how": "Ran web searches for Arkansas gas plants, power plants and data center generation since 2024 across Talk Business and Politics, Arkansas Business, Arkansas Democrat-Gazette, Arkansas Advocate and trade press, and read the Arkansas Business piece on new power plants and the Compute Atlas page for the Clarksville gas plant.",
+   "found": "The projects named are Jefferson, Ironwood, the AECC Independence plant, the AECC Texas plant at Naples (outside Arkansas), the Fitzhugh addition and AVAIO. The Clarksville data center gas plant of 40 turbines at 16.5 MW (660 MW, an August 2026 air permit application) sits at the same point as GEM's Solaris Power Plant, which already has 660 MW in five units, so it is already in GEM. No Arkansas Advocate story on onsite turbines was found.",
+   "read": [
+    "https://www.arkansasbusiness.com/article/arkansas-new-power-plants-demand-surge/",
+    "https://www.compute-atlas.com/facilities/serverfarm-clarksville-power-plant-ar"
+   ],
+   "date": "2026-12-08"
+  },
+  "adeq-pds-data-centers": {
+   "status": "searched",
+   "how": "Read the harvest of the state Permit Data System and applications database for codes 518210 and 7374, then read the permits for every data center hit, and searched news for the other named leads.",
+   "found": "Groot LLC (238 engines), SF ARK1 draft permit (55.2 MW), Walmart (under threshold), ADP (pending, no document), VBM Legacy (not a data center). Cold Steppe (biochar, not a data center).",
+   "read": [
+    "batches/us-ar/harvest/facilities.json",
+    "scopes/us-ar/work/permits/_data_centers.md",
+    "scopes/us-ar/work/permits/_unmatched.md",
+    "batches/us-ar/harvest/local_records.json"
+   ],
+   "date": "2026-12-08"
+  },
+  "deq-pds": {
+   "status": "searched",
+   "how": "Opened the harvest summary of 36 unmatched power-like facilities in work/permits/_unmatched.md and the facility list, then downloaded and read the newest permit PDF for each site that could hold generators and checked each against the unfiltered export and the Energy Information Administration retired list.",
+   "found": "Voided and long gone, all before 2020 or never built: Entergy Harvey Couch, Lynch, Mabelvale, Moses, Ritchie (retired 2011 to 2016 in the federal Retired sheet), Blytheville (voided permit 0155-AOP-R0, no federal record), Duke Energy Jackson 1998-AOP-R0 (two GE 7FA turbines, 620 MW proposed near Newport, voided), AES Cypress 1957-AOP-R0 (540 MW proposed at Dell, voided), GenPower Keo 1963-AOP-R0 and Tenaska Arkansas 1959-AOP-R0 (both proposed in Keo around 2001, voided, never built). Osceola city generators were 1.6 MW engines, Paragould is 33 MW in total, PowerSecure Nashville 8 MW, Grannis 2.2 MW and Hot Springs 0.5 MW, all under 50 MW. Plum Point is the coal plant already in GEM. Walmart Bentonville has 12 diesel generators of about 2.4 MW, under 50 MW. Armbruster and the other compressor stations, Liberty foods, North Arkansas Electric Cooperative, River Valley Animal Foods, NLR Energy Logistics (ethanol terminal), VBM Legacy (landfill gas upgrading), Huxtable pumping station and Arkansas Nuclear One have no 50 MW gas or oil generation. Added: Groot LLC and SF ARK1 data center backup fleets.",
+   "read": [
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1957-AOP-R0.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1963-AOP-R0.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1959-AOP-R0.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1998-AOP-R0.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2019-AR-2.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2163-A.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/1988-A.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2273-A.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2392-A.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2512-A.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2507-AOP-R0.pdf",
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2129-AR-1.pdf",
+    "scopes/us-ar/work/permits/_unmatched.md",
+    "batches/us-ar/harvest/facilities.json"
+   ],
+   "date": "2026-12-08"
+  },
+  "deq-applications": {
+   "status": "searched",
+   "how": "Read the application rows inside _unmatched.md for every unmatched facility and the ADP Little Rock Data Hub row.",
+   "found": "ADP Little Rock Data Hub Title V application 2517-AOP-R0 received June 18, 2026, in review, no equipment list available, recorded as a monitor item. Groot LLC R1 modification deemed complete October 2, 2026.",
+   "read": [
+    "scopes/us-ar/work/permits/_unmatched.md"
+   ],
+   "date": "2026-12-08"
+  },
+  "deq-drafts": {
+   "status": "searched",
+   "how": "Read all 18 draft permits in _notices.md and opened the SF ARK1 draft in full.",
+   "found": "SF ARK1, LLC Clarksville draft 2518-A of December 4, 2026 is a data center with 55.2 MW of diesel generators, added. The other 17 drafts are renewals or changes at factories, a landfill, a cement plant and a terminal, with no new generation at 50 MW.",
+   "read": [
+    "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2518-A.pdf",
+    "scopes/us-ar/work/permits/_notices.md"
+   ],
+   "date": "2026-12-08"
+  },
+  "seek-public-notices": {
+   "status": "searched",
+   "how": "Read the four open SEEK notices in _notices.md.",
+   "found": "Two pipeline compressor water permits and two private water planning notices; no power plant.",
+   "read": [
+    "scopes/us-ar/work/permits/_notices.md"
+   ],
+   "date": "2026-12-08"
+  },
+  "seek-documents": {
+   "status": "blocked",
+   "how": "Needs a sign-in. The scope entry records that every list service except the public notices answers 401 without an account.",
+   "found": "The Groot revision 2507-AOP-R1 and the ADP Little Rock Data Hub application 2517-AOP-R0 are held in SEEK behind a sign-in. Both are named in the batch: Groot is a new plant and ADP is a watch item.",
+   "read": [],
+   "date": "2026-12-08",
+   "access": "fetch.py opened the SEEK site shell, and every list service except publicnoticeslist answered 401 without an account. The Wayback lookup for the permit PDF addresses at adeq.state.ar.us under Air and AirDrafts found no saved copy. A person signs in to SEEK or asks DEQ Air Permits at 501-682-0762 for the two files."
+  },
+  "apsc-ols": {
+   "status": "searched",
+   "how": "Opened the docket pages and filed PDFs for 25-066-U in full, the 13 unmatched generation dockets in psc_dockets.json by style and filing list, and downloaded the application documents 17, 19 and 20.",
+   "found": "25-066-U: certificate granted June 15, 2026, added as Independence Gas Plant. 25-040-U and 25-036-U are the ownership and property agreements for Independence and White Bluff, no new units. 22-065-U is the Turk plant certificate, already in GEM as coal. 22-086-U is a useful lives review. 23-039-U, 23-085-U, 24-102-U, 25-026-U and 26-082-U are Oklahoma Gas and Electric turbines built in Oklahoma. 24-045-U is the Naples plant in Morris County, Texas. 25-061-U is Black Hills gas pipelines. 26-060-TF is a self-generation tariff. 81-071-F is a 1981 cogeneration rules case.",
+   "read": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_19_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_20_1.pdf",
+    "batches/us-ar/harvest/psc_dockets.json"
+   ],
+   "date": "2026-12-08"
+  },
+  "apsc-filed-pdf": {
+   "status": "searched",
+   "how": "Downloaded the application and order PDFs for 25-066-U from the filed-document address.",
+   "found": "See apsc-ols.",
+   "read": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf"
+   ],
+   "date": "2026-12-08"
+  },
+  "local-records": {
+   "status": "searched",
+   "how": "Read the local records harvest in full and opened the Conway April 14, 2026 agenda for the Independence ownership shares.",
+   "found": "Conway agenda gives Independence shares: Conway 4 percent, Jonesboro 15 percent, West Memphis 2 percent, Osceola 0.5 percent selling to AECC. The AVAIO leads in Pulaski County records are land use and data center ordinance items with no generation. Little Rock, North Little Rock, Jefferson, Union, Miller, Hot Spring, Mississippi, Independence and Johnson county bodies cannot be reached by script, so Benthaus and the Newark and Clarksville records need a person to open each body's meeting page.",
+   "read": [
+    "https://media.conwayarkansas.gov/media/2025/12/April-14-2026-City-Council-Agenda.pdf",
+    "batches/us-ar/harvest/local_records.md",
+    "batches/us-ar/harvest/local_records.json"
+   ],
+   "date": "2026-12-08"
+  },
+  "industrial-cogeneration": {
+   "status": "searched",
+   "how": "Read the October 2026 Operating, Retired, Planned and Canceled sheets for Arkansas and compared with the unfiltered export.",
+   "found": "Industrial gas generation in Arkansas is Georgia-Pacific Crossett GEN4 at 25 MW (under threshold; its retired GEN5 and GEN6 are in GEM), Ashdown, Pine Bluff mill and Arkansas Pulp and Paper, all already in GEM. No industrial gas or oil plant of 50 MW is missing. The only operating gas plant at 50 MW or more missing from GEM was Elkins Generating Center, added.",
+   "read": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "date": "2026-12-08"
+  },
+  "aecc": {
+   "status": "searched",
+   "how": "Read the commission order, application and quarterly reports for the Independence plant.",
+   "found": "See apsc-ols.",
+   "read": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_17_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_80_1.pdf"
+   ],
+   "date": "2026-12-08"
+  },
+  "apsc-daily-filings": {
+   "status": "searched",
+   "how": "Posted each date to the commission's Daily_Log_Results.asp form, the address the daily filings page calls, for every working day from October 1 to December 8, 2026, and searched each day's list for certificate cases, generation, turbines, data centers, gas plants and resource plans.",
+   "found": "49 working days read, October 1 to December 8, 2026. No new gas plant case in Arkansas. New dockets: 26-073-U, Entergy Arkansas's application of October 29, 2026 for a 250 MW battery at Driver Solar in Mississippi County and a 100 MW battery at Jones Mill in Hot Spring County, batteries only, read at document 9; 26-082-U, Oklahoma Gas and Electric's November 13, 2026 notice of a gas combined cycle plant in Oklahoma, outside Arkansas; 26-071-U, a SWEPCO accounting docket. Filings on plants already in the batch: the cooperative's Independence quarterly report of October 1 in 25-066-U, the White Bluff conversion status report of October 13 and the settlement of November 12 in Entergy's dockets, and the cooperative's implementing report of November 2 in 07-017-U.",
+   "read": [
+    "https://apps.apsc.arkansas.gov/olsv2/dailyfilings/daily_log.asp",
+    "https://apps.apsc.arkansas.gov/olsv2/dailyfilings/Daily_Log_Results.asp (FileDate 10/1/2026 to 12/8/2026)"
+   ],
+   "date": "2026-12-08"
+  },
+  "irp-plans": {
+   "status": "searched",
+   "how": "Read every plan in scopes/us-ar/irp_plans.json from start to end, preferred plan and every alternative portfolio: Entergy Arkansas, Southwestern Electric Power Company, Oklahoma Gas and Electric, Empire District (Liberty), Arkansas Electric Cooperative Corporation, Black Hills Energy Arkansas, and searched for plans of Associated Electric Cooperative, Jonesboro City Water and Light and Conway Corporation.",
+   "found": "One new plant, the Independence Gas Plant, from the cooperative plan and order. Watch items for the Flint Creek, Turk and Independence coal-to-gas options and the Entergy 2025 request for proposals selection. Questions on Jefferson, Lake Catherine, White Bluff, Fitzhugh, Magnet Cove, Mattison and the SWEPCO placeholder that matches Hallsville in Texas.",
+   "read": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-016-U_103_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-016-U_129_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-016-U_121_1.pdf",
+    "https://www.entergy.com/news/next-generation-arkansas-announced",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-047-U_162_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-047-U_163_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-017-U_21_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-017-u_24_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-066-U_78_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_75_2.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_81_1.pdf",
+    "https://apps.apsc.arkansas.gov/pdf/24/24-052-U_132_1.pdf",
+    "https://apps.apsc.arkansas.gov/pdf/24/24-052-U_14_1.pdf",
+    "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/CPA-RFP-Final.pdf",
+    "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/PSA-RFP-Final.pdf",
+    "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/PPA-RFP-Final.pdf",
+    "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/2026_Bidders_Technical_Conference_Slides.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-006-U_60_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-006-U_56_2.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_2.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_3.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_4.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_5.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_6.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_7.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_8.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_9.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-061-U_57_1.pdf",
+    "https://psc.mo.gov/CMSInternetData/ConsumerInformation/AECI.pdf",
+    "https://www.aeci.org/new-gas-generation",
+    "https://www.stephens.com/uploads/shared/transactions-pdf/Jonesboro-Arkansas-CWL-OS_2026-09-14-143441_ndng.pdf",
+    "https://jonesbororightnow.com/news/268862-city-water-and-light-of-jonesboro-board-approves-rate-increases-bonds-to-fund-new-plant-construction/",
+    "https://conwaycorp.com/",
+    "batches/us-ar/harvest/irp_plans.md",
+    "batches/us-ar/harvest/plan_reads/"
+   ],
+   "date": "2026-12-08"
+  },
+  "swepco-rfp": {
+   "status": "searched",
+   "how": "Read the final 2026 all-source request for proposals documents for power sale, power purchase and capacity, and the bidder conference slides, on SWEPCO's AllSource2026 page; the draft agreement address in the source list has been replaced by these final files.",
+   "found": "None of the documents names a project, site or bidder. The request seeks up to 3,000 MW with bids due July 29, 2026. Nothing to add.",
+   "read": [
+    "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/CPA-RFP-Final.pdf",
+    "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/PSA-RFP-Final.pdf",
+    "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/PPA-RFP-Final.pdf",
+    "https://www.swepco.com/lib/docs/business/b2b/rfp/swepco/AllSource2026/2026_Bidders_Technical_Conference_Slides.pdf"
+   ],
+   "date": "2026-12-08"
+  },
+  "data-centers": {
+   "status": "searched",
+   "how": "Read scopes/us-ar/work/permits/_data_centers.md, opened every permit and statement of basis it lists, searched the state permit database for data hosting facilities, and read news for AVAIO, Benthaus, Google West Memphis and Serverfarm.",
+   "found": "Four new plants: Google West Memphis, Serverfarm Clarksville, AVAIO Wrightsville and, from the plans, none other. Two watch items: Benthaus and ADP Little Rock Data Hub. Walmart Bentonville is below the threshold. Solaris is already in GEM.",
+   "read": [
+    "scopes/us-ar/work/permits/_data_centers.json",
+    "batches/us-ar/harvest/facilities.json",
+    "scopes/us-ar/work/permits/_data_centers.md",
+    "scopes/us-ar/work/permits/_unmatched.md",
+    "batches/us-ar/harvest/local_records.json"
+   ],
+   "date": "2026-12-08"
+  },
+  "captive-lng-sheet": {
+   "status": "searched",
+   "how": "Read work/captive_us-arkansas.json and briefs/_captive.md, written by captive_lng.py from the LNG team's workbook and the LNG tracker download on December 8, 2026.",
+   "found": "The workbook has no row for Arkansas and the tracker lists no Arkansas LNG terminal with on-site generation. Nothing to add.",
+   "read": [
+    "work/captive_us-arkansas.json",
+    "batches/us-ar/briefs/_captive.md"
+   ],
+   "date": "2026-12-08"
+  },
+  "business-registry": {
+   "status": "blocked",
+   "how": "Tried to search the Secretary of State corporation search for SF ARK1, Solaris Resolute, Groot, ADP Little Rock Data Hub and AVAIO.",
+   "found": "No result page could be read. Owners are entered as the permits and press releases name them.",
+   "access": "fetch.py loaded the search page at https://www.ark.org/corp-search/ through its browser route, but a direct post of the form to https://sos-corp-search.ark.org/corps/results answered 403 for each name. The Wayback lookup has a February 4, 2026 copy of the empty search page and no copy of any result page. A person opens the search in a browser and looks up the five company names.",
+   "read": [
+    "https://www.ark.org/corp-search/"
+   ],
+   "date": "2026-12-08"
+  }
+ },
+ "queues": {
+  "MISO J3829": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401910",
+   "evidence": "MISO row J3829: gas, combined-cycle steam plant, 770 MW, Hot Spring County, point of interconnection ETTA, Entergy Arkansas transmission, active, queued April 17, 2024, in service December 1, 2028 (https://www.misoenergy.org/api/giqueue/getprojects). The row names no plant and no owner. Entergy Arkansas is building only one new Hot Spring County gas plant for 2028, Ironwood, which GEM already holds as Lake Catherine unit 5 (a 446 MW simple-cycle plant that replaces Lake Catherine unit 4, Entergy news release of March 10, 2026, https://www.entergy.com/news/ironwood-power-plant-vendor-fair-for-arkansas-contractors-announced). No other Entergy Arkansas gas request in the MISO list is in Hot Spring County with a 2028 date. The 770 MW size and the combined-cycle label do not match 446 MW, so the link is a likely match and not proven. A question on Lake Catherine unit 5 asks a person to confirm it. If it proves a separate plant, it is an add at announced with Entergy Arkansas LLC as owner."
+  },
+  "MISO J3874": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001048210",
+   "evidence": "MISO row J3874: gas, combined-cycle steam plant, 770 MW, state shown as AR with county shown as Union, point of interconnection White Bluff EHV, Entergy Arkansas transmission, active, queued December 19, 2024, in service November 1, 2028 (https://www.misoenergy.org/api/giqueue/getprojects). The county looks wrong, because White Bluff is in Jefferson County. Entergy's Jefferson Power Station is a 754 MW combined-cycle plant at the White Bluff site, scheduled for 2029 (https://www.entergyarkansas.com/jeffersonpowerstation), and no other Entergy Arkansas gas request sits at White Bluff. The queue date is before Entergy filed its commission application, so the request is probably Jefferson. This is a likely match and not proven. A question on Jefferson Power Station asks a person to confirm it. If it proves separate, it is an add at announced with Entergy Arkansas LLC as owner."
+  },
+  "MISO J1425": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402514",
+   "evidence": "MISO row J1425: gas, combined cycle, 114 MW, Jefferson County, point of interconnection Pine Bluff International Paper 115 kV substation, Entergy Arkansas transmission, status Done, queued April 29, 2019, in service June 1, 2020 (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page shows it as operational with an actual completion date of May 19, 2022 (https://www.interconnection.fyi/project/miso-j1425). No new plant at the mill is in the federal generator list, which holds only Pine Bluff Energy Center (180 MW combustion turbine and 50.4 MW steam turbine, plant 55075, 2001). GEM's Pine Bluff energy center and Pine Bluff Mill power station sit at this substation. The request is probably an upgrade or a re-rating of one of them and not a new plant. A question on Pine Bluff energy center asks a person to confirm."
+  },
+  "MISO J4182": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4182: Expedited Resource Addition Study cycle 2, Entergy Arkansas, queued October 8, 2025, in service November 1, 2028, with no fuel, size, state or county shown (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page lists it as an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4182). It is not among the eight Arkansas gas requests that Cleanview lists (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas). No document names its fuel. Recheck when MISO publishes the cycle results."
+  },
+  "MISO J4322": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4322: generation request, size 500 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4322). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4520": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4520: generation request, size 250 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4520). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4405": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4405: generation request, size 200 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4405). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4519": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4519: generation request, size 250 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4519). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4491": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4491: generation request, size 400 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4491). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4242": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4242: generation request, size 115 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4242). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4281": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4281: generation request, size 481.2 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4281). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4214": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4214: generation request, size 500 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4214). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4213": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4213: generation request, size 350 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4213). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4215": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4215: generation request, size 500 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4215). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4248": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4248: generation request, size blank MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4248). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4221": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4221: generation request, size 1500 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4221). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4284": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4284: generation request, size 118 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4284). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4285": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4285: generation request, size 189 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4285). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4268": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4268: generation request, size 100 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4268). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO J4211": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4211: generation request, size 0 MW, study cycle as listed in the queue file. MISO shows no fuel, no state and no county for this request, and the owner shown is Entergy Arkansas as transmission owner (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page for the key lists an unnamed project with no technology (https://www.interconnection.fyi/project/miso-j4211). Cleanview's list of eight planned Arkansas gas requests (https://cleanview.co/power-projects/planned/natural-gas-power-plants/arkansas) does not include it. No public document names its fuel, so it cannot be added. Recheck when MISO opens the fuel field after the study phase."
+  },
+  "MISO R5098": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO lists this as a replacement request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as replacement (https://www.interconnection.fyi/project/miso-r5098). A replacement request reuses the interconnection service of an existing plant, so it is not a new generating project. No point of interconnection is shown."
+  },
+  "MISO R5104": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO lists this as a replacement request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as replacement (https://www.interconnection.fyi/project/miso-r5104). A replacement request reuses the interconnection service of an existing plant, so it is not a new generating project. No point of interconnection is shown."
+  },
+  "MISO R5105": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO lists this as a replacement request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as replacement (https://www.interconnection.fyi/project/miso-r5105). A replacement request reuses the interconnection service of an existing plant, so it is not a new generating project. No point of interconnection is shown."
+  },
+  "MISO R5094": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO lists this as a replacement request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as replacement (https://www.interconnection.fyi/project/miso-r5094). A replacement request reuses the interconnection service of an existing plant, so it is not a new generating project. No point of interconnection is shown."
+  },
+  "MISO R5100": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO lists this as a replacement request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as replacement (https://www.interconnection.fyi/project/miso-r5100). A replacement request reuses the interconnection service of an existing plant, so it is not a new generating project. The point of interconnection is Arklahoma 115 kV in Hot Spring County."
+  },
+  "MISO R5096": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "L100000401724",
+   "evidence": "MISO lists this as a replacement request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as replacement (https://www.interconnection.fyi/project/miso-r5096). A replacement request reuses the interconnection service of an existing plant, so it is not a new generating project. The point of interconnection is the AECC Dell East to Blytheville Elm Street 161 kV line, near GEM's Dell power station."
+  },
+  "MISO S1171": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "L100000103797",
+   "evidence": "MISO lists this as a surplus request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as surplus (https://www.interconnection.fyi/project/miso-s1171). A surplus request reuses the interconnection service of an existing plant, so it is not a new generating project. The point of interconnection is White Bluff EHV 500 MW, the White Bluff site where Entergy is converting or replacing coal units."
+  },
+  "MISO S1164": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "L100000401724",
+   "evidence": "MISO lists this as a surplus request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as surplus (https://www.interconnection.fyi/project/miso-s1164). A surplus request reuses the interconnection service of an existing plant, so it is not a new generating project. The point of interconnection is Dell to Manila 161 kV, near GEM's Dell power station."
+  },
+  "MISO S1190": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "L100000401724",
+   "evidence": "MISO lists this as a surplus request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as surplus (https://www.interconnection.fyi/project/miso-s1190). A surplus request reuses the interconnection service of an existing plant, so it is not a new generating project. The point of interconnection is Dell to Manila 161 kV, near GEM's Dell power station."
+  },
+  "MISO S1162": {
+   "decision": "out_of_scope",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO lists this as a surplus request with 0 MW and no fuel (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives its project type as surplus (https://www.interconnection.fyi/project/miso-s1162). A surplus request reuses the interconnection service of an existing plant, so it is not a new generating project. No point of interconnection is shown."
+  },
+  "MISO S1161": {
+   "decision": "fuel_not_published",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row S1161: surplus request of 625 MW, state AR, no point of interconnection, no fuel, queued March 24, 2026 (https://www.misoenergy.org/api/giqueue/getprojects). The Interconnection.fyi page gives the project type as surplus and the technology as not available (https://www.interconnection.fyi/project/miso-s1161). A surplus request reuses an existing interconnection, so it is not a new plant, but the size is large and no plant is named. No document names its fuel. Recheck when MISO shows the point of interconnection."
+  },
+  "MISO S1074": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row S1074: surplus request of 200 MW at the Ritchie Plant 230 kV substation in Phillips County (https://www.misoenergy.org/api/giqueue/getprojects). Interconnection.fyi names it Surplus J834 and lists the technology as battery (https://www.interconnection.fyi/project/miso-s1074)."
+  },
+  "MISO R1016": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "L100000401715",
+   "evidence": "MISO row R1016: 122 MW, Bailey 161 kV substation, status Done (https://www.misoenergy.org/api/giqueue/getprojects). Interconnection.fyi names it as replacing 124.4 MW of existing gas generation with solar at Woodruff County, formerly Bailey, technology solar (https://www.interconnection.fyi/project/miso-r1016). The gas side is GEM's Carl Bailey power station, already listed as retired."
+  },
+  "MISO J4191": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4191: gas, combined cycle, 755 MW, point of interconnection WEBRE, Entergy Arkansas listed as transmission owner, state hidden, county shown as Iberville (https://www.misoenergy.org/api/giqueue/getprojects). Interconnection.fyi places it in Iberville Parish, Louisiana (https://www.interconnection.fyi/project/miso-j4191). WEBRE is a Louisiana location. This is a Louisiana lead and belongs on a Louisiana handoff list. Both J4191 and J4138 are the same 755 MW request at the same point."
+  },
+  "MISO J4138": {
+   "decision": "other_state",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "MISO row J4138: gas, combined cycle, 755 MW, point of interconnection WEBRE, Entergy Arkansas listed as transmission owner, state hidden, county shown as Iberville (https://www.misoenergy.org/api/giqueue/getprojects). Interconnection.fyi places it in Iberville Parish, Louisiana (https://www.interconnection.fyi/project/miso-j4138). WEBRE is a Louisiana location. This is a Louisiana lead and belongs on a Louisiana handoff list. Both J4191 and J4138 are the same 755 MW request at the same point."
+  },
+  "SPP GEN-2024-003": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401720",
+   "evidence": "SPP row GEN-2024-003: thermal, combustion turbine, 102.2 MW, Franklin County, Arkansas, Arkansas Electric Cooperative Corporation, point of interconnection Fitzhugh 161kV, in service September 12, 2025, commercial operation November 7, 2025 (https://opsportal.spp.org/Studies/GenerateActiveCSV). This is the two-turbine addition at Thomas Fitzhugh that GEM already holds as units 3 and 4 (71.2 MW and 69.3 MW in the federal list, plant 201). The queue figure is a net rating and the federal figure is nameplate, which explains the difference."
+  }
+ },
+ "queues_other": {},
+ "ids_followup": {
+  "56489": {
+   "decision": "add",
+   "evidence": "Elkins Generating Center, Washington County, owned by Arkansas Electric Cooperative Corporation. The federal generator list for October 2026 (Operating sheet, rows 13270 to 13272, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) shows three natural gas combustion turbines of 22 MW each, 66 MW in total, operating since May 2010 for A and B and May 2013 for C. GEM has no plant by this name or near this point. Added as Elkins power station in the new plant records.",
+   "gem_plant_id": "",
+   "record_id": "us-ar:new:elkins-power-station"
+  },
+  "69750": {
+   "decision": "already_in_gem",
+   "evidence": "Ironwood Power Station, Hot Spring County, Entergy Arkansas, one gas combustion turbine of 467.3 MW planned for 2028 in the federal list (Planned sheet, row 1582, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx). Entergy's news release of March 10, 2026 says Ironwood is a 446 MW simple-cycle gas turbine plant that replaces Lake Catherine unit 4 (https://www.entergy.com/news/ironwood-power-plant-vendor-fair-for-arkansas-contractors-announced). GEM holds it as Lake Catherine unit 5 with the other name Ironwood Power Station. The federal figure is nameplate and the release gives the rated figure.",
+   "gem_plant_id": "L100000401910"
+  }
+ },
+ "data_centers": {
+  "walmart-edc-dgt-center-8-bentonville": {
+   "decision": "below_threshold",
+   "checked": "2026-12-08",
+   "summed_nameplate_mw": 25.8,
+   "note": "Permit 2273-A, Summary of Permit Activity and Specific Condition 1, lists twelve diesel emergency generator engines at 805 Moberly Lane, Bentonville: six Cat 3516B of 3,210 horsepower, two Cat 3516B of 3,286, one Cat 3512C of 2,206 and three Cat 3512B of 2,172. That is 34,554 horsepower, 25.8 MW even counted as full shaft power, below 50 MW.",
+   "fleet": [
+    "SN-01, 03, 04, 05, 07, 08: Cat 3516B 3,210 bhp",
+    "SN-02, 06: Cat 3516B 3,286 bhp",
+    "SN-09: Cat 3512C 2,206 bhp",
+    "SN-10, 11, 12: Cat 3512B 2,172 bhp"
+   ],
+   "source": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/2273-A.pdf"
+  },
+  "solaris-sa-100-clarksville": {
+   "decision": "already_in_gem",
+   "checked": "2026-12-08",
+   "plant_id": "L100001084866",
+   "note": "GEM has 40 gas turbines at 16.5 MW in five unit rows, 660 MW, which matches the Title V application 2519-AOP-R0 (36 SMT-130 plus 4 PGM-130). The state has not published a permit document. Question sent on the owner name. The two diesel black start engines and one office generator in the application are small and have no size in the pages read."
+  },
+  "groot-llc-west-memphis": {
+   "decision": "add",
+   "checked": "2026-12-08",
+   "record_id": "us-ar:new:google-west-memphis-data-center-power-station",
+   "note": "The script read no generators, but permit 2507-AOP-R0, Section IV on page 9, lists 232 generator engines at SN-01, two at SN-02 and one each at SN-04 and SN-05, 236 in all, plus two fire pumps. Engine size is confidential, so capacity is blank."
+  },
+  "sf-ark1-clarksville": {
+   "decision": "add",
+   "checked": "2026-12-08",
+   "record_id": "us-ar:new:serverfarm-clarksville-data-center-power-station",
+   "note": "Draft permit 2518-A, 14 generators at 3.3 MW plus 4 at 2.25 MW, 55.2 MW. This site was not in the script table because the facility is coded as building construction."
+  },
+  "avaio-digital-wrightsville": {
+   "decision": "add",
+   "checked": "2026-12-08",
+   "record_id": "us-ar:new:avaio-digital-wrightsville-data-center-power-station",
+   "note": "Press release and Talk Business article name on-site gas power of more than 500 MW. Added as announced at 500 MW, with a question on the KATV quote."
+  },
+  "adp-little-rock-data-hub": {
+   "decision": "nothing_found",
+   "checked": "2026-12-08",
+   "note": "Title V application 2517-AOP-R0 received June 18, 2026 and in review in SEEK; no permit document posted and no Wayback copy. City of Little Rock data center ordinance pages and board agendas of June to October 2026 and news were searched and do not name it. Watch item, possible duplicate of the AVAIO add, recheck January 2027.",
+   "watch_name": "ADP Little Rock Data Hub power station",
+   "record_id": "us-ar:plant:monitor-2"
+  },
+  "benthaus-texarkana": {
+   "decision": "nothing_found",
+   "checked": "2026-12-08",
+   "note": "Campus of up to 200 MW demand; the article says gas could support on-site generation. The state permit database, the harvested county records and Miller County Quorum Court coverage were searched; the Quorum Court has not acted. Watch item not_committed, recheck March 2027.",
+   "watch_name": "Benthaus Texarkana Data Center power station",
+   "record_id": "us-ar:plant:monitor-1"
+  },
+  "vbm-legacy-jonesboro": {
+   "decision": "not_data_center",
+   "checked": "2026-12-08",
+   "note": "Permit 2512-A covers a flare and thermal oxidizer at a Jonesboro natural gas facility, industry code 221210, not a data center. The Jonesboro City Council and committee agendas and minutes since 2024 on the city's Legistar site, 354 meetings read by the local records harvest, including the October 13 and October 20, 2026 agendas, were searched for VBM Legacy and the site and do not name it or any data center there."
+  },
+  "cold-steppe-stuttgart": {
+   "decision": "not_data_center",
+   "checked": "2026-12-08",
+   "note": "Cold Steppe, Inc (AFIN 01-00533, Stuttgart, Arkansas County, permit 2504-A-REG315, status Not issued, codes 221117 and 4911) is a veteran-owned biochar maker. A Biochar Today article of October 23, 2025 says it is building a plant in Stuttgart to make a soil amendment from rice hulls, starting with 20,000 tons. It describes no gas or oil generation and no data center. The permit PDF is not published: 2504-A-REG315 and 2504-A return 404 at the Air and AirDrafts addresses, the draft list and the SEEK notice list have no entry. Any electricity would be from rice hulls, which is bioenergy, outside this tracker."
+  }
+ },
+ "irp_plans": {
+  "plan Entergy Arkansas, LLC": {
+   "status": "read",
+   "evidence": "Entergy Arkansas 2024 integrated resource plan, filed October 30, 2024 in docket 07-016-U (142 PDF pages), the 2024 mid-cycle update filed June 17, 2026 (10 PDF pages, page 10 is blank), the draft all-source request for proposals main body filed April 24, 2026 (18 PDF pages), the December 18, 2025 Next Generation Arkansas news release, and the January 2026 and 2026 White Bluff and Jefferson status letters in docket 25-047-U. The preferred portfolio is Portfolio 2A CC (page 92). Its gas is a 733 MW 1x1 combined cycle in 2030, CTs of 428 MW in 2034, 2036, 2038, 2039 and 2045, 856 MW of CTs in 2041 and a 1,230 MW 2x1 combined cycle in 2043. These match the seven GEM plan placeholders. The 2030 combined cycle has no placeholder. The mid-cycle update on page 5 says the 2025 combined cycle request for proposals picked a project with a winter 2031 start and does not name it, so the 2030 combined cycle moved to 2031. Jefferson (754 MW, 2029) and Ironwood (446 MW, 2028) are the 2029 and 2028 planned resources. The mid-cycle update says the 2024 preferred portfolio remains the correct strategy.",
+   "pages": "2024 IRP (170 PDF pages read or skimmed in all): Read by hand: 24 (planned resources), 33, 51 (technology table), 60 (rules), 64 to 93 (futures, every portfolio, results, preferred plan, action plan), 100 (existing resources), 114, 124 to 128 (stakeholder report on the preferred plan). Skimmed with searches for gas, CT, CCCT and MW: pages 1 to 23, 25 to 63 and the load forecast, energy efficiency and appendix pages.. mid-cycle update: pages 3 to 9. draft request for proposals: pages 1 to 9 read, pages 10 to 18 searched for megawatts, gas, dates and site names.",
+   "additions": [
+    {
+     "what": "Jefferson Power Station, 754 MW combined cycle for 2029",
+     "plant_id": "L100001048210"
+    },
+    {
+     "what": "Ironwood combustion turbine of 446 MW replacing Lake Catherine 4 in 2028",
+     "plant_id": "L100000401910"
+    },
+    {
+     "what": "Preferred plan generic combustion turbines and the 1,230 MW combined cycle, 2031 to 2045",
+     "plant_id": "L100001063430"
+    },
+    {
+     "what": "Placeholder 2",
+     "plant_id": "L100001063432"
+    },
+    {
+     "what": "Placeholder 3",
+     "plant_id": "L100001063433"
+    },
+    {
+     "what": "Placeholder 4",
+     "plant_id": "L100001063435"
+    },
+    {
+     "what": "Placeholder 5",
+     "plant_id": "L100001063471"
+    },
+    {
+     "what": "Placeholder 6",
+     "plant_id": "L100001063472"
+    },
+    {
+     "what": "Placeholder 7, 1,230 MW combined cycle",
+     "plant_id": "L100001063473"
+    }
+   ],
+   "options": [
+    {
+     "what": "White Bluff coal-to-gas conversion of unit 1, case 26-055-U, and unit 2 in study",
+     "plant_id": "L100000103797"
+    },
+    {
+     "what": "2025 combined cycle request for proposals selection for 2031, no site named",
+     "record_id": "us-ar:plant:monitor-3"
+    }
+   ],
+   "date": "2026-12-08",
+   "documents": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-016-U_103_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-016-U_129_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-016-U_121_1.pdf"
+   ],
+   "read_by_hand": "The portfolio chapters, action plan and appendices were read from the extracted text on 2026-12-08. The Entergy Arkansas 2024 plan pages 1 to 23, 25 to 63, the load forecast, energy efficiency and appendix pages, and pages 10 to 18 of the draft request for proposals were read in full on 2026-12-08.",
+   "newer_checked": "The mid-cycle update of June 17, 2026 is the newest filing in docket 07-016-U. The next plan is due 2027. The company's Next Generation Arkansas release of December 18, 2025 is the newest plan statement outside the docket. The docket list in the harvest shows the White Bluff conversion certificate case 26-055-U and the independent monitor case 26-033-U.",
+   "names_checked": "[\"Lake Catherine unit 5 and Ironwood: one 446 MW CT, same unit, matched to GEM Lake Catherine power station L100000401910 unit 5. The release says 450 MW and Hot Spring County.\", \"Jefferson Power Station: 754 MW nominal in the docket and the update, 750 MW in the release, matched to GEM L100001048210, 750 MW.\", \"White Bluff: unit 1 conversion application filed August 2026 in docket 26-055-U, settlement filed November 12, 2026, unit 2 still in diligence. Matched to GEM White Bluff unit 1 timepoint 2.\", \"Hot Spring, Union 2, Lake Catherine 4: existing plants, plan lists summer ratings 563, 504 and 521 MW, lower than GEM nameplate, no GEM change.\", \"Unsited 2025 combined cycle selection with a 2031 start: monitor item.\"]"
+  },
+  "plan Southwestern Electric Power Company": {
+   "status": "read",
+   "evidence": "Read the 2024 Arkansas plan (183 pages, filed February 14, 2025, case 07-011-U) from the cover to the stakeholder report, with the gas resource sections, every portfolio write-up (pages 88 to 99 and 101 to 103), the preferred plan (pages 121 to 124) and the stakeholder report (pages 160 to 164). Read the June 3, 2026 midcycle report (5 pages), which is the newest plan filing; SWEPCO says its next full plan is due in December 2027. Read the Commission order of March 27, 2026 and SWEPCO's December 2024 testimony for the Hallsville and Welsh projects, and all three 2026 all-source request for proposals documents (power sale, power purchase and capacity) plus the bidder conference slides. No gas resource in any portfolio is placed in Arkansas. The only sited gas projects are Hallsville (Harrison County, Texas) and the Welsh coal-to-gas conversion (Titus County, Texas). The portfolio tables are images in the filing, so the megawatts by year come from the narrative sentences and the stakeholder report table on page 164.",
+   "pages": "2024 plan (doc 07-011-U_75_2): 12 and 14 (preferred plan and action plan), 37 (Table 2 existing units: Mattison 1 to 4 listed as Arkansas gas combustion turbines of 70, 71, 71 and 71 MW, retirement 2053; Flint Creek 258 MW and Turk 477 MW coal in Arkansas), 66 to 68 (candidate gas resources: Welsh 1 and 3 conversion 1,053 MW, Hallsville two 240 MW units, generic 240 MW frame turbine from 2031, 105 MW aeroderivative, 20 MW engines), 89 (Base Case), 91 (High), 93 (Low), 95 (Enhanced Environmental Regulations), 97 and 99 (commodity sensitivities), 101 and 103 (technology cost sensitivities), 119 (all portfolios choose Welsh 2028 and Hallsville 2029), 121 to 124 (preferred plan), 163 to 164 (stakeholder Table 2, cumulative gas additions 2025 to 2034). 2026 midcycle report (doc 07-011-U_81_1): 2 (seven action items), 3 (Hallsville December 2027, Welsh 3 December 2027, Welsh 1 June 2028; steam turbine not pursued), 4 (life extensions; 3,000 MW all-source request issued May 25, 2026), 5 (bids due July 29, 2026; 2027 plan kickoff, report December 2027).",
+   "additions": [
+    {
+     "what": "Hallsville gas turbines, two 240 MW, Harrison County, Texas",
+     "plant_id": "L100000104209"
+    },
+    {
+     "what": "Welsh units 1 and 3 coal-to-gas conversion, Titus County, Texas",
+     "plant_id": "L100000104218"
+    },
+    {
+     "what": "Unsited 1,100 MW combined cycle in 2032",
+     "plant_id": "L100001063523"
+    },
+    {
+     "what": "Unsited 240 MW combustion turbines after 2032",
+     "plant_id": "L100001063524"
+    }
+   ],
+   "options": [
+    {
+     "what": "Flint Creek gas conversion in the Enhanced Environmental Regulations portfolio",
+     "record_id": "us-ar:plant:monitor-4"
+    },
+    {
+     "what": "Turk gas conversion in the Enhanced Environmental Regulations portfolio",
+     "record_id": "us-ar:plant:monitor-5"
+    },
+    {
+     "what": "Mattison units 1 to 4 kept as operating gas turbines to 2053",
+     "plant_id": "L100000402292"
+    }
+   ],
+   "date": "2026-12-08",
+   "documents": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_75_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_75_2.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_81_1.pdf",
+    "https://www.swepco.com/lib/docs/community/projects/SWEPCO_AR_2024_IRP_Final_Draft_Report_2-14-2025.pdf"
+   ],
+   "read_by_hand": "The files that did not load are the two-page cover letters of each filing (https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_75_1.pdf). The plan volumes themselves were read in full from the other files listed.",
+   "newer_checked": "The 2024 plan says a 2026 plan exists. The newest filing is the June 3, 2026 midcycle report in the same case; no new full plan has been filed. SWEPCO's page https://www.swepco.com/business/b2b/energy-rfps/AllSource2026 lists the three 2026 request for proposals documents. The 2026 request names no project and no site, only a preference for locations near SWEPCO load in Arkansas, Louisiana or Texas and a 180 MW battery option at the Mattison site.",
+   "names_checked": "[\"Hallsville gas turbines (2 x 240 MW, listed as 450 MW in the December 2024 testimony), Harrison County, Texas: GEM already has Hallsville Natural Gas Plant L100000104209. The GEM placeholder SWEPCO 2024 IRP power station 1 (480 MW, Arkansas) duplicates it.\", \"Welsh 1 and 3 conversion (1,053 MW), Titus County, Texas: other state, no Arkansas record\", \"1,100 MW combined cycle in 2032 and 2.4 GW of turbines after 2032 (Preferred Plan): unsited; GEM placeholders SWEPCO 2024 IRP power station 2 (1,100 MW) and 3 (240 MW) carry them in Arkansas\", \"Flint Creek and Turk coal-to-gas conversion in 2030 (Enhanced Environmental Regulations portfolio only): watch item, not committed\", \"Harry D. Mattison 1 to 4 (Arkansas): plan lists them as operating gas turbines through 2053; GEM says mothballed. Plant has its own task.\"]"
+  },
+  "plan Oklahoma Gas and Electric Company": {
+   "status": "read",
+   "evidence": "Read the 2026 plan (40 pages, filed April 23, 2026, case 07-006-U), including the thermal fleet table (page 16 of the PDF), planned additions (pages 18 and 19), capacity position tables (pages 20 and 21), resource options (page 22), action plan (page 23) and the Arkansas stakeholder minutes (pages 38 to 40). Read the 2025 interim update (37 pages, filed July 23, 2025). Every OG&E generating plant in both plans is in Oklahoma: Horseshoe Lake, Seminole, Muskogee, Mustang, Tinker, McClain, Redbud, Frontier. New gas: Horseshoe Lake 11 and 12 (448 MW, 2026), Horseshoe Lake 13 and 14 (2029), Tinker 1 and 2 (two LM6000 turbines, March 2026). The plans give no preferred portfolio table beyond these planned additions and a capacity need that grows to 3,506 MW by 2036; no site for new capacity is named. Arkansas docket 26-082-U (filed November 13, 2026) is a notice to proceed with an Oklahoma combined cycle plant.",
+   "pages": "2026 plan: 16, 18, 19, 20, 21, 22, 23. 2025 update: 13 to 20.",
+   "additions": [
+    {
+     "what": "Horseshoe Lake units 13 to 15, Oklahoma",
+     "plant_id": "L100000402162"
+    },
+    {
+     "what": "Tinker gas units, Oklahoma",
+     "plant_id": "L100001063385"
+    }
+   ],
+   "options": [],
+   "date": "2026-12-08",
+   "documents": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-006-U_60_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-006-U_56_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-006-U_56_2.pdf"
+   ],
+   "read_by_hand": "The files that did not load are the two-page cover letters of each filing (https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-006-U_56_1.pdf). The plan volumes themselves were read in full from the other files listed.",
+   "newer_checked": "The 2026 plan is newest. The tab's 2024 plan and 2025 update are older. The 2025 update is read as well. Docket 26-082-U filings 1 to 4 are only procedural in the harvest, so the combined cycle size is not stated there.",
+   "names_checked": "[\"No OG&E plant in Arkansas in either plan; GEM has no OG&E plant in Arkansas; no record staged\", \"Oklahoma gas projects: other state\"]"
+  },
+  "plan The Empire District Electric Company (Liberty)": {
+   "status": "read",
+   "evidence": "Read all eight volumes filed in case 07-014-U on June 27, 2025: the cover letter, volume 1 executive summary (61 pages), volume 2 rule table (12 pages), volume 3 load forecast (145 pages), volume 4 supply side (100 pages), volume 4.5 transmission (68 pages), volume 5 demand side (129 pages), volume 6 plans and risk (202 pages) and volume 7 strategy (61 pages), 778 pages together. The harvest had read only volumes 1 and 2. I searched volumes 4, 6 and 7 for Arkansas, site and megawatt sentences and read all twelve alternative plans on volume 6 pages 33 to 38. Liberty serves one Arkansas county (Benton County, 3.7 percent of sales) and has no generating plant in Arkansas. The new gas is a 27 MW dual-fuel turbine at Riverton (Kansas, 2026) and two 240 MW frame turbines (2029 and 2036), possibly co-located at the Energy Center or Kings Point sites in Missouri. Liberty's owned share of Plum Point, a coal plant in Arkansas, is retired by 2032 in Plan 12 only.",
+   "pages": "volume 1: 10 to 12, 44 to 47, 56. volume 6: 23, 24, 33 to 38. volume 7: 18 to 20, 41, 47 to 49, 53.",
+   "additions": [
+    {
+     "what": "Riverton turbine of 27 MW, Kansas",
+     "plant_id": "L100000103927"
+    }
+   ],
+   "options": [
+    {
+     "what": "Two unsited 240 MW frame turbines in 2029 and 2036",
+     "why_not": "The plan lists only Missouri sites as candidates, none in Arkansas, so this belongs to the Missouri scope."
+    }
+   ],
+   "date": "2026-12-08",
+   "documents": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_2.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_3.pdf"
+   ],
+   "read_by_hand": "The files that did not load are the two-page cover letters of each filing (https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-014-U_68_1.pdf). The plan volumes themselves were read in full from the other files listed.",
+   "newer_checked": "The 2025 plan is the newest; the previous one was filed June 28, 2022.",
+   "names_checked": "[\"Riverton 10 and 11 replacement, 27 MW dual fuel turbines: Kansas, other state\", \"Two 240 MW frame turbines 2029 and 2036: no site named, Kings Point and Energy Center are Missouri candidates\", \"Aeroderivative 150 to 250 MW and small engines in Plans 1 to 6 and 12: unsited, no Arkansas site\", \"Plum Point coal share: Arkansas, coal, outside gas and oil scope\"]"
+  },
+  "plan Arkansas Electric Cooperative Corporation": {
+   "status": "read",
+   "evidence": "The 2025 resource plan filed February 10, 2025 in docket 07-017-U (101 PDF pages), the interim implementation report filed November 2, 2026 (7 PDF pages), and the commission order of June 15, 2026 in the Independence certificate case 25-066-U (65 PDF pages, pages 1 to 12 read, the remaining pages searched for megawatts, turbines, owners and dates). The plan prefers an 850 to 900 MW simple cycle in the Southwest Power Pool by November 2028, which is the Naples, Texas project and outside Arkansas, and about 1,000 MW or more of AECC share in MISO by the end of 2030. The lowest cost alternative was the gas combined cycle at $660 per firm winter kW, then the simple cycle at $1,050, and solar, wind and batteries above $2,000. The order approved Independence Gas Plant Units Three through Six, two combined cycle blocks of about 1,499 MW, on the existing Independence plant site near Newark, owned 74.935 percent by AECC and the rest by four cities, in service by December 31, 2030.",
+   "pages": "2025 resource plan: read by hand: 5 to 9 (executive summary), 23, 28 to 29, 44 to 53 (alternatives and scenarios), 60 to 64 (preferred plan and action plan), 68 to 70 (existing resources and agreements); other pages searched. interim report: pages 3 to 5. order 25-066-U: pages 1 to 12 read; pages 13 to 65 searched.",
+   "additions": [
+    {
+     "what": "Independence Gas Plant, 1,499 MW combined cycle",
+     "record_id": "us-ar:new:independence-gas-plant"
+    },
+    {
+     "what": "Naples simple cycle of 850 to 900 MW, Morris County, Texas",
+     "plant_id": "L100001023660"
+    },
+    {
+     "what": "Fitzhugh units 3 and 4, two LM6000 turbines",
+     "plant_id": "L100000401720"
+    },
+    {
+     "what": "Magnet Cove turbine upgrade to 762 MW",
+     "plant_id": "L100000401718"
+    },
+    {
+     "what": "Elkins CT listed in Appendix B, missing from GEM",
+     "record_id": "us-ar:new:elkins-power-station"
+    }
+   ],
+   "options": [
+    {
+     "what": "Independence coal units conversion to gas",
+     "record_id": "us-ar:plant:monitor-6"
+    }
+   ],
+   "date": "2026-12-08",
+   "documents": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-017-U_21_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-017-u_24_1.pdf"
+   ],
+   "read_by_hand": "Read from the extracted text on 2026-12-08. The Arkansas Electric Cooperative Corporation plan pages 9 to 22, 24 to 27, 30 to 43, 54 to 59 and 71 to 101, and pages 13 to 65 of the commission order in case 25-066-U, were read in full on 2026-12-08.",
+   "newer_checked": "The interim report of November 2, 2026 is newest. The next plan is due 2028. The tab says no year; the 2025 plan is correct. The ACES request for proposals of September 2025 was for up to 800 MW of MISO credits and no result is public.",
+   "names_checked": "[\"Independence Gas Plant Units 3 to 6: approved June 15, 2026, 1,499 MW, added.\", \"Naples Power Generation Station, Texas: out of scope.\", \"Elkins CT, 60 MW net: absent from GEM, added.\", \"Fitzhugh units 3 and 4: plan says 95 MW, GEM says 140.5 MW, question raised.\", \"White Bluff and Independence coal-to-gas conversion: AECC is still analyzing the Independence conversion, no commitment.\"]"
+  },
+  "plan Black Hills Energy Arkansas": {
+   "status": "read",
+   "evidence": "Read the 196-page gas supply plan filed February 27, 2026 in case 25-061-U, with the summary, expanding gas supply pages 40 to 43 and the Eastern Arkansas section. Black Hills Energy Arkansas is a gas distribution utility. The plan names no generating plant and plans no generation. It says power plant, data center and industrial gas requests are rising and uses 1 GW of generation as an example needing 9,000 to 10,000 dekatherms a day. No site or megawatt figure for a named plant appears.",
+   "pages": "plan: 9, 40 to 43, 53.",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-08",
+   "documents": [
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=25-061-U_57_1.pdf"
+   ],
+   "newer_checked": "The 2026 plan is the only one in the harvest.",
+   "names_checked": "[\"No power plant named\"]"
+  },
+  "plan City Water and Light, Jonesboro": {
+   "status": "read",
+   "evidence": "Jonesboro City Water and Light files no resource plan with the Arkansas commission. Searched: the web for an integrated resource plan or generation plan; the city water and light website (blocked by a Cloudflare challenge on three tries, the Chrome clearance step also returned 403); local news; and the September 10, 2026 official statement for its Series 2026 bonds (112 pages, read in full by search for generation sentences). Findings: CWL holds a 15.357 percent share of the planned Independence combined cycle gas plant in Independence County, Arkansas, with a share cost of $353 million, and the board approved rates and bonds on August 25, 2026. CWL's own units (SN04, SN06, SN07) are in GEM. The Independence plant belongs to Arkansas Electric Cooperative Corporation's plan and GEM has no record of it. A Commission certificate for it was granted June 15, 2026 in case 25-066-U.",
+   "pages": "official statement: 5, 6, 14, 17, 18, 54, 55, 68.",
+   "additions": [
+    {
+     "what": "Share of 15.357 percent in the Independence Gas Plant",
+     "record_id": "us-ar:new:independence-gas-plant"
+    }
+   ],
+   "options": [],
+   "date": "2026-12-08",
+   "documents": [],
+   "newer_checked": "Board packets could not be opened because the site is blocked.",
+   "names_checked": "[\"Independence combined cycle 15.357 percent share: pass to the Arkansas Electric Cooperative task\"]"
+  },
+  "plan Conway Corporation": {
+   "status": "read",
+   "evidence": "Conway Corporation files no resource plan with the Arkansas commission. Searched: the web, the Conway Corporation site (home page loaded, no plan page, about page not found), issuu annual reports 2021 to 2024 in search results, and the Jonesboro official statement. Findings: Conway is a co-owner of White Bluff, Independence Steam Station and the planned Independence combined cycle gas plant, and bought 19 percent of Osceola's interest (official statement page 18). Its percentage in the combined cycle plant was not found. A June 2025 legislative briefing says Conway plans a minority share of replacement generation at Independence.",
+   "pages": "official statement: 17, 18.",
+   "additions": [
+    {
+     "what": "Share of 4.095 percent in the Independence Gas Plant",
+     "record_id": "us-ar:new:independence-gas-plant"
+    }
+   ],
+   "options": [],
+   "date": "2026-12-08",
+   "documents": [],
+   "newer_checked": "Board materials and annual reports were not opened.",
+   "names_checked": "[\"Independence combined cycle: pass to the Arkansas Electric Cooperative task\"]"
+  },
+  "plan Associated Electric Cooperative Inc": {
+   "status": "none_found",
+   "evidence": "Associated Electric Cooperative files no resource plan with the Arkansas commission, and no public resource plan was found. Documents read: a 13-page presentation to Missouri regulators dated August 13, 2024 (candidate sites Turney, Cleveland, Butler, Ripley and Bristow; 418 MW Siemens 9000HL turbine; long-range plan 2023 to 2033), and the company's new gas generation page, which says it is building three simple cycle gas energy centers of 420 to 445 MW, two in Oklahoma (Ripley and Bristow) and one in Missouri (Turney). Dell power station (Mississippi County, Arkansas) is an existing combined cycle plant and no expansion was found. Associated's own page for Dell returned not found; a 2019 news release says it began self-operation of Dell.",
+   "pages": "{\"2024 Missouri presentation\": \"pages 9 to 12 (sites, turbine, long-range plan)\", \"new gas generation page\": \"whole page\"}",
+   "additions": [],
+   "options": [],
+   "date": "2026-12-08"
+  }
+ },
+ "dedup": {
+  "us-ar:new:independence-gas-plant": {
+   "decision": "not_a_duplicate",
+   "evidence": "Independence Steam Station, L100000103794, is the coal plant on the same site, units 1 and 2. The commission order in docket 25-066-U calls the new plant Independence Gas Plant Units Three through Six, two new combined cycle blocks with their own turbines and a different ownership split, not a conversion of the coal units. The watch item on the coal units' possible conversion to gas, us-ar:plant:monitor-6, is a separate idea the order says is only being studied. A question on the coal plant asks whether to keep them separate."
+  },
+  "us-ar:new:elkins-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "No GEM plant of any fuel shares its name or lies within 10 kilometers. Washington County's only GEM gas plant is Harry D Mattison power station, a different plant with federal plant code 56328 near Tontitown; Elkins is federal plant 56489."
+  },
+  "us-ar:new:google-west-memphis-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Allen Fossil Plant, 7.6 km away, and Colossus 1 power station, 8.4 km away, are both across the Mississippi River in Memphis, Tennessee, owned by the Tennessee Valley Authority and xAI. This fleet is Groot LLC's emergency engines at the Google campus on Bollinger Road in West Memphis, Arkansas. No GEM plant is in Crittenden County."
+  },
+  "us-ar:new:serverfarm-clarksville-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Solaris Power Plant, 3.3 km away, is a 660 MW gas turbine plant of Solaris Resolute, LLC at 1130 Big Danger Road that will feed a data center next to it; these are 18 diesel emergency generators of SF ARK1, LLC at 101 Tech River Valley Road, a different owner and machines, and the plant note says the two may serve one campus. Syntex power station, 2.9 km away, is a shelved gas plant with no data center link."
+  },
+  "us-ar:new:avaio-digital-wrightsville-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Harry L. Oswald power station, 1.1 km away, is the Arkansas Electric Cooperative Corporation's operating gas plant near Wrightsville, owned by the cooperative. The AVAIO plan is a new behind-the-meter gas plant of AVAIO Digital Partners for its own campus. The ADP Little Rock Data Hub watch item, us-ar:plant:monitor-2, may be the same site and is held as a possible duplicate."
+  }
+ }
+}

@@ -22,7 +22,12 @@ Hard guarantees enforced here:
     Activity source in Status Data Source (Baird 2026-10-27, manual M621/M637).
     A Status Detail link is keyed under
     "Status Detail" itself and written into the text, never merged into
-    Status Data Source (schema_constants.INLINE_SOURCE_COLUMNS)
+    Status Data Source (schema_constants.INLINE_SOURCE_COLUMNS). A name
+    column (schema_constants.IDENTITY_COLUMNS) has no Data Source column:
+    its evidence sits under "links" and is never merged anywhere.
+  - a `fields` key is never a Data Source column, and a `refs` key is always
+    a real Data Source column, "Status Detail" or "links" (2026-11-03, after
+    the North Dakota batch staged "Fuel Data Source Data Source")
   - blocklist: gem.wiki / globalenergymonitor / abarrelfull / wikidot /
     theodora URLs anywhere in refs are a build ERROR
   - zero-verified-ref updates/newplants/newunits records (same exceptions)
@@ -74,8 +79,9 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from schema_constants import (ADDITIVE_TEXT_COLUMNS, INLINE_SOURCE_COLUMNS,
-                              READ_ONLY_COLUMNS, milestone_label)
+from schema_constants import (ADDITIVE_TEXT_COLUMNS, EVIDENCE_KEY, IDENTITY_COLUMNS,
+                              INLINE_SOURCE_COLUMNS, READ_ONLY_COLUMNS,
+                              RESEARCH_FIELDS, is_data_source_column, milestone_label)
 from colmap import load_colmap
 import geo
 from paths import gem_export_csv
@@ -483,7 +489,12 @@ def load_irp(irp_path, staging_dir=None):
         sp = Path(staging_dir) / "irp_summary.json"
         if sp.exists():
             summary = json.loads(sp.read_text(encoding="utf-8"))
-    return {"data": data, "summary": summary, "path": str(path)}
+    plans = {}
+    if staging_dir is not None:
+        pp = Path(staging_dir).parent / "harvest" / "irp_plans.json"
+        if pp.exists():
+            plans = json.loads(pp.read_text(encoding="utf-8"))
+    return {"data": data, "summary": summary, "path": str(path), "plans": plans}
 
 
 def irp_utility_of(irp, rec):
@@ -567,10 +578,17 @@ def irp_notes_rows(lanes, irp, quarter=None):
         for rec in lanes.get(lane, []):
             if rec.get("irp"):
                 staged.setdefault(irp_utility_of(irp, rec), []).append((lane, rec))
+    # the plans irp_plans.py read in full: the draft names the plan actually read, and the
+    # tab's stale or missing rows become a correction line (the repo never writes the tab)
+    read = {u.get("sheet"): u for u in (irp.get("plans") or {}).get("utilities") or [] if u.get("sheet")}
+    fixes = {}
+    for c in (irp.get("plans") or {}).get("sheet_corrections") or []:
+        fixes.setdefault(c.get("utility"), []).append(c.get("line") or "")
     out = []
     for row in data.get("utilities") or []:
         util = row.get("utility") or ""
         plans = staged.get(util, [])
+        got = read.get(util)
         parts = []
         for lane, rec in plans:
             name = rec.get("plant_name") or rec.get("unit_name") or "?"
@@ -583,8 +601,9 @@ def irp_notes_rows(lanes, irp, quarter=None):
                 parts.append(f"{name} on the watch list")
             elif lane == "qa":
                 parts.append(f"a question about {name}")
-        plan = row.get("irp_year") or "the plan"
-        draft = (f"{quarter}: read {plan}" + (" (draft)" if row.get("is_draft") else "") + ". ")
+        plan = (got.get("plan") if got else None) or row.get("irp_year") or "the plan"
+        draft = (f"{quarter}: read {plan}" + (f" (case {got['case']})" if got and got.get("case") else "")
+                 + (" (draft)" if row.get("is_draft") and not got else "") + " in full. ")
         if parts:
             draft += "Staged in this batch: " + "; ".join(parts) + "."
         else:
@@ -596,12 +615,21 @@ def irp_notes_rows(lanes, irp, quarter=None):
             latest = " ".join(x for x in (latest.get("quarter"), latest.get("text")) if x)
         out.append([util, row.get("irp_year", ""), "yes" if row.get("is_draft") else "",
                     "; ".join(row.get("links") or []), row.get("next_irp_due", ""),
-                    latest, len(plans), draft])
+                    latest, len(plans), draft, " ".join(fixes.get(util, []))])
+    for u in (irp.get("plans") or {}).get("utilities") or []:
+        if u.get("sheet"):
+            continue
+        name = u.get("utility") or ""
+        recs = staged.get(name, [])
+        draft = f"{quarter}: read {u.get('plan') or 'the plan'} in full."
+        out.append([name, u.get("year", ""), "", "; ".join(d.get("url", "") for d in u.get("documents") or []),
+                    u.get("next_due", ""), "", len(recs), draft,
+                    "Not on the tab: add a row for this utility. " + (u.get("sheet_note") or "")])
     return out
 
 
 IRP_NOTES_HEADER = ["utility", "irp_year", "is_draft", "plan_links", "next_irp_due",
-                    "latest_note_on_tab", "records_from_this_plan", "draft_notes_line"]
+                    "latest_note_on_tab", "records_from_this_plan", "draft_notes_line", "sheet_correction"]
 
 
 # capacity_pointer (Dan O'Beirne, 2026-11-17): on a new plant or new unit whose electrical
@@ -654,8 +682,15 @@ def notes_with_pointer(rec):
 def ref_col_for(value_col):
     """Pair a value column with its Data Source column per the export layout.
     A column in INLINE_SOURCE_COLUMNS (Status Detail) is its own source: the
-    link is written into its text."""
+    link is written into its text. An identity column (Plant name, Unit name,
+    Other Name(s)) has no Data Source column: its evidence goes under
+    EVIDENCE_KEY. A Data Source column comes back unchanged, so this can never
+    invent "Fuel Data Source Data Source" (2026-11-03)."""
     if value_col in INLINE_SOURCE_COLUMNS:
+        return value_col
+    if value_col in IDENTITY_COLUMNS:
+        return EVIDENCE_KEY
+    if is_data_source_column(value_col):
         return value_col
     special = {
         "Status": "Status Data Source",
@@ -687,8 +722,38 @@ def ref_col_for(value_col):
         "Captive non-industry use": "Captive Data Source",
         "Employment Notes": "Employment Notes Data Source",
         "Conversion/replacement?": "Conversion/replacement Data Source",
+        **{c: "Conversion/replacement Data Source" for c in CONVERSION_DETAIL_COLUMNS},
     }
     return special.get(value_col, f"{value_col} Data Source")
+
+
+# the four columns that say which unit and fuel a conversion or replacement came
+# from or went to; the validation report asks for them, and they share the
+# Conversion/replacement Data Source box with Conversion/replacement?
+CONVERSION_DETAIL_COLUMNS = (
+    "Conversion from/replacement of (GEM unit ID)",
+    "Conversion from/replacement of (fuel)",
+    "Conversion to (GEM unit ID)",
+    "Conversion to (fuel)",
+)
+
+PLACE_COLUMNS = ("City", "State/Province", "Local area (taluk, county)",
+                 "Major area (prefecture, district)")
+
+
+def value_cols_for(ds_col):
+    """The value columns a Data Source column backs, in export order:
+    "Location Data Source" -> Latitude, Longitude, Location accuracy, City...;
+    "Fuel Data Source" -> Fuel. The reverse of ref_col_for, for a finding that
+    was keyed on the box instead of the value."""
+    seen, out = set(), []
+    for col in list(RESEARCH_FIELDS) + list(PLACE_COLUMNS) + list(CONVERSION_DETAIL_COLUMNS):
+        if col in seen:
+            continue
+        seen.add(col)
+        if ref_col_for(col) == ds_col:
+            out.append(col)
+    return out
 
 
 URL_RE = re.compile(r"https?://\S+")
@@ -863,6 +928,16 @@ def validate(lanes):
                 for col in r.get("fields", {}):
                     if col in READ_ONLY_COLUMNS:
                         errors.append(f"{ident}: staged edit to READ-ONLY column {col!r}")
+                    if is_data_source_column(col):
+                        errors.append(f"{ident}: {col!r} is a Data Source column, not a value "
+                                      "column; key the finding on the value it backs")
+                for key in (r.get("refs") or {}):
+                    if not (is_data_source_column(key) or key in INLINE_SOURCE_COLUMNS
+                            or key == EVIDENCE_KEY):
+                        errors.append(f"{ident}: refs key {key!r} is not a Data Source "
+                                      f"column (or {EVIDENCE_KEY!r} for a name change)")
+                    elif key.count(" Data Source") > 1:
+                        errors.append(f"{ident}: refs key {key!r} doubles the Data Source suffix")
                 errors += additive_errors(rec, r, ident)
                 errors += location_errors(r, ident)
                 urls = [u for us in r.get("refs", {}).values() for u in us]
@@ -1016,6 +1091,8 @@ def backend_format_rows(lanes, export_csv):
         for ref_col, urls in refs.items():
             if ref_col in INLINE_SOURCE_COLUMNS:
                 continue        # the link is already in the text of the box
+            if ref_col == EVIDENCE_KEY:
+                continue        # evidence for a name change; no Data Source cell
             if ref_col not in col_idx:
                 print(f"  WARNING: {ident}: column {ref_col!r} not in export "
                       "header — skipped in edit_backend_format")

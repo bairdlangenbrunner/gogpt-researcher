@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "plant_id": "L100001081908",
+  "plant_name": "APS 2023 IRP power station 2",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:35:43-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001092229",
+   "unit_name": "1 IRP",
+   "findings": {},
+   "not_found": [
+    "City",
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "Status Detail"
+   ],
+   "notes": "This is a generic plan resource from the 2023 Arizona Public Service plan. I found no turbine make, operator, city or backup power statement in either plan. This brief had no validation task, so no Status Detail entry was added."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001092229",
+   "concern_type": "existence",
+   "question": "Should the 448 MW APS 2023 placeholder stay now that the 2026 plan has replaced it?",
+   "finding": "The 2023 plan lists a generic 448 MW gas resource for 2033. The 2026 plan filed October 30, 2026 names different gas additions: 710 MW at Saguaro in 2031, the 1,238 MW Desert Sun plant in 2032 and about 2,700 MW of new turbines from 2033 to 2041.",
+   "recommendation": "Leave this placeholder as it is for now and never delete it. Ask the project manager whether to restate it against the Saguaro and Desert Sun entries once the all-source request for proposals results are public.",
+   "note": "The 2023 plan at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf (PDF page 258, Attachment F.1(A)(9)) lists this resource as Future Resources row 31, Combined Cycle, which goes from 512 MW in 2032 to 960 MW in 2033, an increase of 448 MW.\n\nWhat the newest plan says:\n- Open the 2026 plan filed October 30, 2026 at https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0. On PDF page 94 the paragraph on the Base Case says 'a total of over 4,500 MW of new natural gas capacity, including 710 MW of new combustion turbines at Saguaro supporting 2031 needs, the 1,238 MW Desert Sun combined cycle (2032), and an addition of roughly 2,700 MW of new combustion turbines between 2033 and 2041'.\n- On PDF page 126 the Preferred Plan lists 'Additions of 1,107 MW of new combustion turbines at existing sites of APS-owned natural gas power plants and uprates to existing tolling units'.\n- On PDF page 51 the plan names the Saguaro expansion as two units of 359 MW each, and Desert Sun as a planned plant.\n- The 2026 plan does not list a 448 MW resource in 2033. So it neither confirms nor removes this placeholder.\n\nSite and city:\n- Neither plan names a site for this resource, so I could not fill City or find a better point. I did not run the satellite look because there is no site to look at.\n\nBackup power:\n- Neither plan states whether this resource is backup power, so Backup Power has no source.",
+   "refs": [
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+   ],
+   "irp": true
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/APS_IRP_2023_PUBLIC.pdf",
+   "used_for": [
+    "Status Detail",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Read the preferred portfolio table on PDF page 258 and the cover letter date."
+  },
+  {
+   "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": "Read the Base Case and Preferred Plan text on PDF pages 51, 94 and 126."
+  }
+ ]
+}

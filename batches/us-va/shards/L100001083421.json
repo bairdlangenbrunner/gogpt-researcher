@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "plant_id": "L100001083421",
+  "plant_name": "Vantage Ashburn I Data Center power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:36:48-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094302",
+   "unit_name": "EG1-123 (backup)",
+   "findings": {
+    "Equipment Manufacturer/Model": {
+     "value": "Caterpillar Energy Solutions: 3516E, Caterpillar Energy Solutions: C15",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open DEQ permit 74162-5 (April 20, 2022) at https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000. Page 4 equipment table lists 121 Caterpillar 3516E emergency diesel engine generator sets at 2,750 ekW, 332.75 MW together, and two Caterpillar C15 sets (EG-5 and EG-6) at 500 ekW. Caterpillar Energy Solutions is the maker's current name; the permit says Caterpillar."
+    },
+    "Number Of Engines": {
+     "value": "123",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same permit covers engines EG-1 through EG-123. That is 121 sets of 3516E plus 2 sets of C15, 123 in all."
+    },
+    "Capacity (MW)": {
+     "value": "333.8",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "121 times 2.75 MW plus 2 times 0.5 MW is 333.75 MW, which matches GEM's 333.8 MW."
+    },
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit approves 'emergency diesel engine generator sets' and condition 6, Emergency Power Generation, limits their use to emergencies, so they are backup power."
+    }
+   },
+   "not_found": [
+    "Capacity Per Engine (mixed sizes, 2.75 MW and 0.5 MW)"
+   ],
+   "notes": "No retirement, mothballing or owner change found. The newest DEQ permit in the harvest for registration 74162 is 74162-5 and its fleet matches GEM."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/25863/638628785479200000",
+   "used_for": [
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Backup Power",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Permit 74162-5 for Vantage Data Centers VA11 to VA15, Sterling."
+  }
+ ]
+}

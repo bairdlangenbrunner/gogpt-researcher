@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:00:00-05:00",
+  "done": true,
+  "plant_id": "L100000401654",
+  "plant_name": "Watson cogeneration power station",
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401705",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 50216, generators GN91 to GN96, status OP, nameplate 82.0, 82.0, 82.0, 82.0, 38.5 and 38.5 MW, operating years 1987 and 1988, which sum to 405.0 MW. The file is the monthly generator inventory released November 24, 2026. No planned retirement year is shown. This re-verifies the current status."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The unit is still listed as operating in the newest EIA table, with no retirement or mothballing shown. I found no document that states whether it is a backup unit. The EIA table has no backup power field."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Watson Cogeneration Company [100%]",
+   "refs": [
+    "https://efiling.energy.ca.gov/GetDocument.aspx?tn=264560&DocumentContentId=101433",
+    "https://efiling.energy.ca.gov/GetDocument.aspx?tn=262824&DocumentContentId=99436"
+   ],
+   "verifications": [
+    {
+     "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=264560&DocumentContentId=101433",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Energy Commission docket 85-AFC-01C, petition docketed July 3, 2025, filed by \"Watson Cogeneration Company ('Project Owner')\"."
+    },
+    {
+     "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=262824&DocumentContentId=99436",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Energy Commission docket 85-AFC-01C, 2025 filing by Watson Cogeneration Company as project owner."
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387125000006/nrg-20241231.htm",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "NRG Energy 2024 annual report: \"On June 1, 2022, the Company closed on the sale of its 49% ownership in the Watson natural gas generating facility for $59 million\"."
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Open the Energy Commission filing of July 3, 2025 at https://efiling.energy.ca.gov/GetDocument.aspx?tn=264560&DocumentContentId=101433. The first page names the petitioner as \"Watson Cogeneration Company ('Project Owner')\", the cogeneration plant inside the Marathon Los Angeles refinery, and gives a Marathon contact. A second 2025 filing at https://efiling.energy.ca.gov/GetDocument.aspx?tn=262824&DocumentContentId=99436 is made by the same project owner. NRG Energy's 2024 annual report at https://www.sec.gov/Archives/edgar/data/1013871/000101387125000006/nrg-20241231.htm, in the note on dispositions, says NRG sold its 49 percent share of Watson on June 1, 2022; the buyer is not named there. GEM shows Tesoro SoCal Cogeneration LLC at 51 percent and Camino Energy LLC at 49 percent. Tesoro is now part of Marathon. An open database comment by Sarah Kapp says Camino Energy was dissolved in July 2024 and the filings show Watson Cogeneration Company as owner. The two filings come from the owner itself, so they are not independent of each other."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Watson Cogeneration Company",
+   "role": "owner",
+   "lookup_result": "entity_lookup.py, plain and --pg, found no Watson Cogeneration Company, so this is a new entity. Its parent is Marathon Petroleum through the Los Angeles refinery."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read in the local copy; plant rows read from the Operating sheet."
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=85-AFC-01C",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Docket log lists the ownership change letter of April 30, 2014 and names Watson Cogeneration Company."
+  }
+ ]
+}

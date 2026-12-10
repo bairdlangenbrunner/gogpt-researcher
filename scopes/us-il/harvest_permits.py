@@ -52,7 +52,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-from harvest_lib import REPO, CSV, SIZE, clean_ws, pick, merge_facts, harvest_out  # noqa: E402
+from harvest_lib import REPO, CSV, SIZE, clean_ws, pick, merge_facts, harvest_out, log_download  # noqa: E402
 from iepa_docuware import (Client, de_search, de_record, de_record_url, county_of_site_id,  # noqa: E402
                            AIR_CATEGORIES, PERMIT_CATEGORIES)
 
@@ -382,6 +382,8 @@ def read_docs(client, f, cache_root, cap, max_pages=25):
             d["state"] = f"not read ({e})"
             continue
         d["state"] = "saved" if text.strip() else "saved, no text came out"
+        for ext in (".pdf", ".txt"):
+            log_download(cache_root / f["ai"] / f"{d['id']}{ext}", d["url"], "harvest_permits: DocuWare cabinet through iepa_docuware.py")
         d["facts"] = doc_facts(text) if text.strip() else {}
         d["chars"] = len(text)
     for d in f["docs"]:

@@ -1,0 +1,151 @@
+{
+  "_about": "Queue settings for pull_queues.py --state AZ. name is the State/Province value in the GEM export. Arizona has no regional transmission organization market: the Arizona utilities run their own queues (APS, SRP and TEP each post theirs on an OATI OASIS site that sits behind a sign-in or a page a script cannot read), WAPA Desert Southwest posts its own, and a few Arizona projects sit in the California ISO queue. Every one of those is read from the Berkeley Lab Queued Up file through lbnl_entities (market name to the file's entity code; SRP_ANPP, SRP_PV-PC, SRP_SWV and SRP_Gila are SRP sub-queues, WAPA-MPP is the WAPA Mead-Phoenix queue, N-C is the Northern Colorado entity that lists some Arizona rows). The file runs about a year behind, so the utilities' own posted queue pages are still checked by hand for newer requests and answered in coverage.json under queues, key market <name>. owner is the Arizona transmission owners whose state-blank entries are Arizona's; there is no shared owner list because no regional queue is read. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer. Every match still says check. A county-only match is never a known match.",
+  "state": "AZ",
+  "name": "Arizona",
+  "markets": [
+    "APS",
+    "SRP",
+    "TEP",
+    "WAPA",
+    "SRP_ANPP",
+    "SRP_PV-PC",
+    "SRP_SWV",
+    "SRP_Gila",
+    "WAPA-MPP",
+    "N-C",
+    "CAISO"
+  ],
+  "lbnl_entities": {
+    "APS": "APS",
+    "SRP": "SRP",
+    "TEP": "TEP",
+    "WAPA": "WAPA-DSW",
+    "SRP_ANPP": "SRP_ANPP",
+    "SRP_PV-PC": "SRP_PV-PC",
+    "SRP_SWV": "SRP_SWV",
+    "SRP_Gila": "SRP_Gila",
+    "WAPA-MPP": "WAPA-MPP",
+    "N-C": "N-C",
+    "CAISO": "CAISO"
+  },
+  "owner": "arizona public service|^aps\\b|salt river project|^srp\\b|tucson electric|^tep\\b|uns electric|^uns\\b|unisource|arizona electric power|^aepco\\b",
+  "shared_owner": "",
+  "pjm_states": [],
+  "known": {
+    "L100000103787": [
+      "apache",
+      "cochise",
+      "willcox"
+    ],
+    "L100000103789": [
+      "coronado",
+      "st\\.? johns?|saint johns?"
+    ],
+    "L100000103790": [
+      "sundt",
+      "irvington"
+    ],
+    "L100000103792": [
+      "springerville"
+    ],
+    "L100000401526": [
+      "yucca"
+    ],
+    "L100000401710": [
+      "ocotillo"
+    ],
+    "L100000401711": [
+      "red ?hawk",
+      "arlington"
+    ],
+    "L100000401712": [
+      "saguaro",
+      "red rock"
+    ],
+    "L100000401713": [
+      "sundance"
+    ],
+    "L100000401714": [
+      "west phoenix"
+    ],
+    "L100000401721": [
+      "arlington valley"
+    ],
+    "L100000401832": [
+      "coolidge"
+    ],
+    "L100000402078": [
+      "mesquite"
+    ],
+    "L100000402264": [
+      "mesquite"
+    ],
+    "L100000402124": [
+      "harquahala"
+    ],
+    "L100000402258": [
+      "agua fria"
+    ],
+    "L100000402259": [
+      "desert basin"
+    ],
+    "L100000402260": [
+      "gila river"
+    ],
+    "L100000402263": [
+      "kyrene"
+    ],
+    "L100000402265": [
+      "santan"
+    ],
+    "L100000402277": [
+      "south point"
+    ],
+    "L100000402304": [
+      "griffith"
+    ],
+    "L100000402331": [
+      "demoss ?petrie",
+      "petrie"
+    ],
+    "L100000402344": [
+      "black mountain"
+    ],
+    "L100000402345": [
+      "valencia",
+      "nogales"
+    ],
+    "L100000402398": [
+      "copper crossing"
+    ],
+    "L100000402405": [
+      "gila bend"
+    ],
+    "L100000402508": [
+      "yuma cogeneration"
+    ],
+    "L100001025638": [
+      "mohave energy park"
+    ],
+    "L100001026094": [
+      "cazador"
+    ],
+    "L100001064399": [
+      "desert sun"
+    ],
+    "L100001064458": [
+      "baccara",
+      "takanock"
+    ],
+    "L100001083285": [
+      "la osa",
+      "vermaland"
+    ],
+    "L100001083390": [
+      "griffin energy"
+    ],
+    "L100001083391": [
+      "marigold"
+    ]
+  }
+}

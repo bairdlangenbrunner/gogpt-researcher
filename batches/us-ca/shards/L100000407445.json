@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "plant_id": "L100000407445",
+  "plant_name": "Greenleaf 2 power plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:37:50-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409610",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M generator table for October 2026 lists this unit as operating, with no planned retirement.\n\nStatus:\n- Open the Excel file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, header on row 3.\n- The matching rows read: Plant 10349, generator GEN1, status OP, nameplate 49.5 MW, Natural Gas Fired Combustion Turbine, operating year 1989, sector IPP CHP, no planned retirement year.\n- I read this file myself. The page checker can only prove the file loads, so the value is read by hand.\n- I found no retirement, mothballing or owner change notice for this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still listed as operating. I could not find a document that states whether the unit is backup power. The EIA table does not carry that field and no owner page or permit I opened says so."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409610",
+   "concern_type": "Owner(s)",
+   "question": "Is Greenleaf Energy Unit 2 LLC the right owner for Greenleaf 2?",
+   "finding": "The EIA table for October 2026 names Greenleaf Energy LLC as the entity for this plant. GEM shows Greenleaf Energy Unit 2 LLC at 100 percent.",
+   "recommendation": "Leave the owner as is. Ask the project manager to check whether the Unit 2 company is a subsidiary of the entity EIA names.",
+   "note": "Owner:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 10349, row GEN1. The column 'Entity Name' reads 'Greenleaf Energy LLC'.\n- EIA's entity is the reporting company, which may differ from the legal owner. I found no sale notice.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read by hand: Plant 10349, generator GEN1, status OP, nameplate 49.5 MW, Natural Gas Fired Combustion Turbine, operating year 1989, sector IPP CHP, no planned retirement year"
+  }
+ ]
+}

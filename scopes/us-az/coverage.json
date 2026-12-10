@@ -1,0 +1,156 @@
+[
+ {
+  "id": "acc-docket-search",
+  "name": "Arizona Corporation Commission eDocket, docket search and docket detail (JSON API behind efiling.azcc.gov)",
+  "url": "https://efiling.azcc.gov/api/edocket/docket/30177",
+  "what": "Use batches/us-az/harvest/psc_dockets.json from scopes/us-az/harvest_acc.py, which posts searchByDocketDetailRequest for every GEM plant, lead and owner name and the power plant terms, then reads each docket's document list (GET /api/edocket/docket/<id>) and the filed PDFs at docket.images.azcc.gov. Covers line siting, certificates of environmental compatibility, resource plans and rate cases.",
+  "proof": {
+   "kind": "json",
+   "expect": "docketNumber"
+  }
+ },
+ {
+  "id": "acc-filed-pdf",
+  "name": "ACC filed document images",
+  "url": "https://docket.images.azcc.gov/0000217766.pdf",
+  "what": "Filed documents are anonymous PDFs at docket.images.azcc.gov/<imageNumber>.pdf. The harvester reads each one in full, with OCR for scanned pages. Cite the document address.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://docket.images.azcc.gov/0000217766.pdf"
+  }
+ },
+ {
+  "id": "acc-ecorp",
+  "name": "ACC corporations search (ecorp.azcc.gov), for LLC owners of new projects",
+  "url": "https://ecorp.azcc.gov/EntitySearch/Index",
+  "what": "Entity search for a project company. The form sits behind a CAPTCHA, so no script reads it.",
+  "proof": {
+   "kind": "html",
+   "expect": "Entity"
+  },
+  "human_wall": "A person opens ecorp.azcc.gov in a browser, solves the CAPTCHA and searches the project company name for its members and filing date. No script solves a CAPTCHA."
+ },
+ {
+  "id": "adeq-notices",
+  "role": "permit_notices",
+  "name": "ADEQ air permit public notices",
+  "url": "https://azdeq.gov/PublicNotices",
+  "what": "harvest_permits.py reads the notices list and keeps every notice for a power plant, an engine fleet or a data center. Notices only list permits that went to public notice, so the permit record entries below cover the rest.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notice"
+  }
+ },
+ {
+  "id": "adeq-azurite",
+  "role": "permit_record",
+  "name": "ADEQ AZURITE air permit and facility records (legacy.azdeq.gov)",
+  "url": "https://legacy.azdeq.gov/cgi-bin/databases/ltf.pl",
+  "what": "harvest_permits.py searches AZURITE by facility name for every GEM plant and every lead and reads each permit record it lists, including Class I and Class II permits and their technical support documents.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "adeq-megasearch",
+  "role": "permit_record",
+  "name": "ADEQ MegaSearch document search (megasearch.azdeq.gov)",
+  "url": "https://megasearch.azdeq.gov/megasearch/",
+  "what": "harvest_permits.py calls the MegaSearch search service by facility name for every GEM plant and every lead and downloads each permit, technical support document and application it lists.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "adeq-nodes",
+  "name": "ADEQ air quality permit pages (azdeq.gov and air.azdeq.gov)",
+  "url": "https://azdeq.gov/air-quality",
+  "what": "Permit project pages for large sources, read by harvest_permits.py when the notices or MegaSearch link to them.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A few ADEQ pages (for example air.azdeq.gov/node/11263) answer Access Denied to every script route. A person opens them in a browser and saves the permit PDF for any plant the batch names."
+ },
+ {
+  "id": "maricopa-air",
+  "role": "permit_record",
+  "name": "Maricopa County Air Quality Department permit lists and public notices",
+  "url": "https://www.maricopa.gov/1624",
+  "what": "harvest_permits.py reads the public notices page, the Title V and non-Title V permit lists and the engineering report lists, and keeps every entry for a GEM plant, lead, power plant or data center. Searched by facility name for every GEM plant.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The Maricopa air permit portal needs a login, so permit files that are not on the public lists are not scripted. A person asks the department for the permit by number."
+ },
+ {
+  "id": "pima-air",
+  "role": "permit_record",
+  "name": "Pima County Department of Environmental Quality air permits and public comment notices",
+  "url": "https://www.pima.gov/454/Public-Comments-for-Air-Quality-Permits",
+  "what": "harvest_permits.py reads the public comment page and the permit lists by facility name for every GEM plant and every lead. The site needs the real browser page load.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "pinal-air",
+  "role": "permit_record",
+  "name": "Pinal County Air Quality permit lists",
+  "url": "https://www.pinal.gov/370",
+  "what": "harvest_permits.py reads the Pinal County permit lists and keeps every entry for a GEM plant, lead, power plant or data center, by facility name.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list and detailed facility reports for Arizona",
+  "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=110000378733",
+  "what": "harvest_permits.py reads the Arizona power facility list and the detailed facility report for each GEM plant and lead: Clean Air Act programs, permit numbers and registry id. Cite the report address.",
+  "proof": {
+   "kind": "json",
+   "expect": "Success"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "City and county planning records (agendas, packets, minutes, conditional use permits, rezonings, site plans, tax abatements)",
+  "url": "https://www.pinal.gov/AgendaCenter",
+  "what": "Use batches/us-az/harvest/local_records.md from scopes/us-az/harvest_local.py, which reads every agenda, packet and minutes file since 2024-01-01 from the AgendaCenter bodies (Pinal County, Maricopa County, Navajo County, Cochise County, Gila Bend) and Legistar (Mesa, Pima County), and searches each for every GEM plant and lead name and the power and data center terms. Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Casa Grande, Eloy, Coolidge, Florence, Buckeye, Queen Creek, Mohave County, Yuma and La Paz post nothing a script can list (empty archive, IQM2, Granicus or OpenGov pages). They are named under not_posted in local_records.json with the clerk contact; a person asks each clerk for the records that name the plant. No script signs in."
+ },
+ {
+  "id": "queues-lbnl",
+  "name": "LBNL Queued Up interconnection data for the Arizona entities",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "Use batches/us-az/harvest/queues.json from pull_queues.py --state AZ, which reads the LBNL file for APS, SRP, TEP, WAPA, SRP sub-areas and N-C and lists every live gas, oil or fuel-blank request.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "queues-oati",
+  "name": "APS, SRP and TEP OATI interconnection queue pages",
+  "url": "https://www.oatioasis.com/AZPS/index.html",
+  "what": "The utilities' own queue pages sit on OATI OASIS. They are answered by hand in coverage under queues as market APS, market SRP and market TEP from the LBNL list.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The OATI OASIS pages need a browser session. A person opens each utility's generator interconnection queue page and compares it with the LBNL list."
+ },
+ {
+  "id": "irp-plans",
+  "name": "Arizona utility resource plans",
+  "url": "https://www.azcc.gov/",
+  "what": "Use scopes/us-az/irp_plans.json: APS, TEP, UNS Electric, SRP, AEPCO, co-ops, WAPA, Tri-State and Mesa and Safford, read in full by irp_plans.py with every alternative portfolio. Gaps are listed in the file.",
+  "proof": {
+   "kind": "html",
+   "expect": "Arizona Corporation Commission"
+  }
+ }
+]

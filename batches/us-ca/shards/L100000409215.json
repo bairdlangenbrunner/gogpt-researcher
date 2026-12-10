@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "plant_id": "L100000409215",
+  "plant_name": "Chowchilla II power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:36:48-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414292",
+   "unit_name": "IC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://ceqanet.lci.ca.gov/2001011094"
+     ],
+     "verifications": [
+      {
+       "url": "https://ceqanet.lci.ca.gov/2001011094",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The California environmental review record (https://ceqanet.lci.ca.gov/2001011094) calls this a natural gas powered distributed energy plant of 49.7 MW, which is routine power generation and not a backup fleet. So Backup Power stays no. The record does not use the words backup power, so this is an inference."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "This unit is listed as operating in the October 2026 EIA monthly generator file, with no retirement, mothballing or planned retirement date shown. I found no news of a retirement or owner change in a web search. "
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Chowchilla",
+   "refs": [
+    "https://ceqanet.lci.ca.gov/2001011094"
+   ],
+   "verifications": [
+    {
+     "url": "https://ceqanet.lci.ca.gov/2001011094",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The California environmental review record for Conditional Use Permit 00-47 (https://ceqanet.lci.ca.gov/2001011094) describes a natural gas powered distributed energy plant of 49.7 MW in the City of Chowchilla industrial park, with the city as lead agency and the location listed as Chowchilla, Madera County."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "The October 2026 EIA monthly generator file lists every generator at this plant as operating."
+  },
+  {
+   "url": "https://ceqanet.lci.ca.gov/2001011094",
+   "used_for": [
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Page loads and names the plant."
+  }
+ ]
+}

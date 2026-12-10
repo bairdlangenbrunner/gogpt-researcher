@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "plant_id": "L100001048079",
+  "plant_name": "Cuyamaca Peak Energy Plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:38:20-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054998",
+   "unit_name": "CPP6",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. The row for plant 55512, generator CPP6, reads status Operating, nameplate 48.7 MW, operating year 2002, month 5, owner San Diego Gas & Electric Co."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.globest.com/amp/2002/06/06/peaker-plant-opens-in-east-county/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.globest.com/amp/2002/06/06/peaker-plant-opens-in-east-county/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power: open the GlobeSt article from June 2002 at https://www.globest.com/amp/2002/06/06/peaker-plant-opens-in-east-county/, titled 'Peaker plant opens in East County'. It describes the plant as a peaker plant at El Cajon that serves the grid. That is not a backup unit at a customer site, so no is right. The article does not use the words backup power, so this is implied."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Major area (prefecture, district)",
+    "Major area (prefecture, district): no document found that names a district or area other than the county; left blank"
+   ],
+   "notes": "The unit is still operating. No retirement, planned retirement, mothballing or owner change was found in the EIA-860M table for October 2026 or in the other documents opened."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "El Cajon",
+   "refs": [
+    "https://www.sdapcd.org/content/dam/sdapcd/documents/permits/public-notices/Title-V-Permit-Cuyamaca-006451-Draft.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.sdapcd.org/content/dam/sdapcd/documents/permits/public-notices/Title-V-Permit-Cuyamaca-006451-Draft.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "City: the San Diego air district draft Title V permit at https://www.sdapcd.org/content/dam/sdapcd/documents/permits/public-notices/Title-V-Permit-Cuyamaca-006451-Draft.pdf gives the facility as 'SDG&E Cuyamaca Peak Energy Plant, El Cajon, CA. 92020' on its first page."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55512 generator CPP6 operating."
+  },
+  {
+   "url": "https://www.sdapcd.org/content/dam/sdapcd/documents/permits/public-notices/Title-V-Permit-Cuyamaca-006451-Draft.pdf",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Draft Title V permit names El Cajon."
+  },
+  {
+   "url": "https://www.globest.com/amp/2002/06/06/peaker-plant-opens-in-east-county/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Peaker plant article."
+  }
+ ]
+}

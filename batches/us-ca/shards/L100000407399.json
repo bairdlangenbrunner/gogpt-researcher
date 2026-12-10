@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "plant_id": "L100000407399",
+  "plant_name": "Panoche Peaker power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:42:17-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409536",
+   "unit_name": "8",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit as operating. Open the Operating sheet and find this row: Plant 55874, generator 8, status OP, nameplate 56.7 MW, operating year 1973. The Planned Retirement Year and Month columns are blank, so no retirement is announced."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still listed as operating with no planned retirement in the EIA table. I found no document that states whether it is a backup power unit. The EIA table lists the plant sector as independent power producer, non-combined heat and power, which suggests grid sales but does not state backup use."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409536",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for unit 8 at Panoche Peaker power station?",
+   "finding": "I searched the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and tried the California Energy Commission power plant page. The EIA table has no backup power column. The Energy Commission page returned page not found.",
+   "recommendation": "Leave Backup Power as no. A researcher can add a source from the Energy Commission case file or the air district permit if one is found later.",
+   "note": "Nothing found that states Backup Power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 Operating sheet."
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/natural-gas/panoche-energy-center",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "failed",
+   "note": "404 page not found on the first route; the full ladder was not run."
+  }
+ ]
+}

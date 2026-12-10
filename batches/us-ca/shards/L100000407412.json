@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "plant_id": "L100000407412",
+  "plant_name": "Mira Loma Peaker power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:41:28-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409532",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists Plant 56473, generator 1, as operating, natural gas combustion turbine, nameplate 49.8 MW, in San Bernardino County. No retirement, mothballing or owner change was found. This confirms the current status, so it is not a change."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "Still operating per the October 2026 EIA table. I found no document that states whether the unit is backup power. The South Coast Air Quality Management District 2019 addendum at the AQMD link calls it a peaker plant that serves the grid, so no data center backup role is known. GEM shows 50.0 MW and EIA shows 49.8 MW, which is rounding."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 56473 in sheet Operating."
+  },
+  {
+   "url": "https://www.aqmd.gov/docs/default-source/ceqa/documents/permit-projects/2019/mira-loma-addendum_final.pdf?sfvrsn=6",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Environmental review addendum names the Mira Loma peaker project; does not state a backup power value."
+  }
+ ]
+}

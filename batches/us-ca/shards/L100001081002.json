@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "plant_id": "L100001081002",
+  "plant_name": "Gilroy Data Center power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:35:01-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001091050",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup Power:\n- Open the Bay Area Air District engineering evaluation at https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf and read the Background paragraph on page 1. It says all twenty-seven backup generators 'will be powered by emergency standby diesel engines' and that twenty-five 2.5 MW 'critical backup' generators back up the servers.\n- So the 25 engines are backup, and Backup Power is yes. GEM shows no."
+    },
+    "Equipment Manufacturer/Model": {
+     "value": "Caterpillar 3516C",
+     "refs": [
+      "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Engine model:\n- On page 1 of https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf, the sources S-3 through S-27 are 'Emergency Standby Diesel Engine-Genset (Critical-Gen) Make: Caterpillar; Model: 3516C', 3,634 bhp each.\n- These are the 25 critical backup engines of 2.5 MW each."
+    },
+    "Status Detail": {
+     "value": "Amazon Data Services applied to the Bay Area Air District for permits for 27 diesel backup engines at the Gilroy site. The district deemed the first application complete on November 8, 2024, and its engineering review is dated January 22, 2026.",
+     "refs": [
+      "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail:\n- In https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf the Background section lists the applications, and the section on best available control technology says 'Application #31312 was deemed complete on November 8, 2024'. The review is signed January 22, 2026 on the last page.\n- I did not find the date the application was first filed. The deemed complete date is used.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "November",
+       "sources": [
+        "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf"
+       ],
+       "note": "the air district deemed application 31312 complete on November 8, 2024",
+       "period_note": "The filing date was not found. The deemed complete date is used."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Latest Activity"
+   ],
+   "notes": "Permit check: the newest permit evaluation of February 2026 matches GEM on 25 engines at 2.5 MW each, 62.5 MW, diesel. It also lists a 600 kW life safety engine and a 175 kW security engine, which are under the unit size and not added. Latest Activity is left alone because the permit review is under a year old. No start year is stated."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001091050",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Gilroy stay at 62.5 MW given the 2021 request for fifty engines?",
+   "finding": "A search result for the Energy Commission page for docket 20-SPPE-03 describes an earlier request for fifty 2.5 MW diesel generators that is marked terminated. I could not open that page, it returned not found. The current air permit at https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf covers 25 engines of 2.5 MW for the first building, and the city notice at https://ceqanet.lci.ca.gov/2022110127 says the second phase would use an emerging technology.",
+   "recommendation": "Keep 62.5 MW. Revisit if a second building fleet is permitted.",
+   "note": "The Energy Commission page address is https://www.energy.ca.gov/powerplant/reciprocating-engine/gilroy-backup-generating-facility and it returned 404 on fetch.py and WebFetch. A Wayback lookup was not run.",
+   "refs": [
+    "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf",
+    "https://ceqanet.lci.ca.gov/2022110127"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf",
+   "used_for": [
+    "Backup Power",
+    "Equipment Manufacturer/Model",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Air district evaluation, January 2026."
+  },
+  {
+   "url": "https://ceqanet.lci.ca.gov/2022110127",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "City notice of preparation, November 2022."
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/reciprocating-engine/gilroy-backup-generating-facility",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "404 on fetch.py and WebFetch."
+  }
+ ]
+}

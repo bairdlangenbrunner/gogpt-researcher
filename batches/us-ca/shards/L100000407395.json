@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "plant_id": "L100000407395",
+  "plant_name": "SEGS VIII power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:44:52-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409608",
+   "unit_name": "GEN1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/todayinenergy/detail.php?id=49616"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/todayinenergy/detail.php?id=49616",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power is no. The U.S. Energy Information Administration article at https://www.eia.gov/todayinenergy/detail.php?id=49616 covers the retirement of this solar and gas plant, which sold power to the grid and was not a backup set. The article does not use the words backup power, so this supports the value by implication."
+    }
+   },
+   "not_found": [],
+   "notes": "Only the Backup Power task in the brief was worked. Plant-wide scope tasks such as queue readers and known leads are handled by the scope-wide agent."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=49616",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and passed the check."
+  }
+ ]
+}

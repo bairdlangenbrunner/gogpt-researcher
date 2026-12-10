@@ -1,0 +1,612 @@
+{
+ "meta": {
+  "plant_id": "L100000103787",
+  "plant_name": "Apache Generating Station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:37:41-05:00",
+  "done": true,
+  "urls_attempted": 14,
+  "urls_verified": 13
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402429",
+   "unit_name": "GT3",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "GT3 is still listed as Standby/Backup by EIA in October 2026, so I left the mothballed status alone. No date for the mothball step was found."
+  },
+  {
+   "gem_unit_id": "G100000402430",
+   "unit_name": "GT4",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "GT4 is still listed as Standby/Backup by EIA in October 2026, so I left the mothballed status alone. No date for the mothball step was found."
+  },
+  {
+   "gem_unit_id": "G100000402431",
+   "unit_name": "ST1",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "ST1 is still listed as Standby/Backup by EIA in October 2026, so I left the mothballed status alone. No date for the mothball step was found."
+  },
+  {
+   "gem_unit_id": "G100001094252",
+   "unit_name": "GT7/8",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The environmental assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf says in its project description that the two LM6000 turbines would 'provide additional capacity to the existing power plant'. That describes grid capacity and not backup engines for a site, so Backup Power is no. It does not say the word backup."
+    },
+    "Status Detail": {
+     "value": "August 2025: The U.S. Department of Agriculture Rural Utilities Service issued a Finding of No Significant Impact for the two 42 MW LM6000 gas turbines at Apache. The project was expected to begin in fall 2025 and needs an air permit revision.",
+     "refs": [
+      "https://www.rd.usda.gov/media/file/download/usda-rd-fonsi-aepco-gt7-gt8-apache-station-final.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.rd.usda.gov/media/file/download/usda-rd-fonsi-aepco-gt7-gt8-apache-station-final.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the finding at https://www.rd.usda.gov/media/file/download/usda-rd-fonsi-aepco-gt7-gt8-apache-station-final.pdf and go to the first page, which is dated August 2025. The sentence 'The Project is anticipated to begin in Fall 2025' gives the planned start. The air quality section says the station 'will require a permit revision for the Project'.\n\nDate of the step: the document date is the federal loan environmental decision, not the date an air permit application was filed. ADEQ's list shows a significant revision application 108965 received 2025-04-11, but I could not confirm it is for these turbines.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "August",
+       "sources": [
+        "https://www.rd.usda.gov/media/file/download/usda-rd-fonsi-aepco-gt7-gt8-apache-station-final.pdf"
+       ],
+       "note": "The loan agency's environmental decision for the project is dated August 2025.",
+       "period_note": "This is the environmental decision date. I could not tie an air permit application date to this project."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Latest Activity (not needed, project reports are under a year old)"
+   ],
+   "notes": "The EIA table for October 2026 moved GT7 and GT8 to its Canceled or Postponed sheet at 51.1 MW each. That is a possible status change from one source, so it is raised as a question and not staged."
+  },
+  {
+   "gem_unit_id": "G100001018028",
+   "unit_name": "Unit 2, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA table for October 2026, sheet Operating, plant 160, generator ST2, shows status Operating, 204.0 MW, natural gas steam turbine. No retirement or planned retirement is listed."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.azgt.coop/our-services/generation/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.azgt.coop/our-services/generation/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The cooperative's generation page at https://www.azgt.coop/our-services/generation/ lists '195 MW Steam, Natural Gas (converted)' among its legacy units. It does not name unit 2, but one of the two steam units is the gas conversion and the other still burns coal."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA table for October 2026, plant 160, generator ST2, shows status Operating and not Standby/Backup. So the unit supplies routine power and is not a backup unit. EIA has no Backup Power column, so this is implied."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating. The start year of 2018 is raised as a question because EIA shows 1979 for the generator."
+  },
+  {
+   "gem_unit_id": "G100001048382",
+   "unit_name": "Unit 3, timepoint 2",
+   "findings": {
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The azcentral article from September 2024 at https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/ says the cooperative 'plans to eliminate coal from that turbine entirely by the end of 2027, transition the unit to natural gas'. That is a conversion."
+    },
+    "Status Detail": {
+     "value": "September 2024: Arizona Electric Power Cooperative said it plans to stop burning coal in its last coal unit at Apache by the end of 2027 and move the unit to natural gas.",
+     "refs": [
+      "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the azcentral article from 18 September 2024 at https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/. The sentence that starts 'AEPCO plans to eliminate coal from that turbine entirely by the end of 2027' gives the plan. This is the earliest report of the conversion I found.",
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2024,
+       "period": "September",
+       "sources": [
+        "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/"
+       ],
+       "note": "The cooperative announced its plan to convert the coal unit to natural gas by the end of 2027."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "CCS attachment?",
+    "Backup Power"
+   ],
+   "notes": "A conversion to gas is still planned, but new reports in 2026 raise doubt. Latest Activity is left alone because reports are under a year old."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402429",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated record of when GT3 was mothballed?",
+   "finding": "I looked for a date when GT3 became mothballed and found none. The EIA monthly generator tables list GT3 as Standby/Backup in every file from December 2016 through October 2026, so the table gives no change date.",
+   "recommendation": "Leave the mothballed step undated unless the cooperative can give a date. I looked in the EIA monthly tables and the cooperative's generation page and found no mothball notice.",
+   "note": "Where I looked:\n\n- The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 160, shows GT3 with status 'Standby/Backup: available for service but not normally used'.\n- The EIA table for December 2016 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx, plant 160, shows the same status, so the unit was already on standby before GEM tracks mothballing, which starts in 2020.\n- The cooperative's generation page at https://www.azgt.coop/our-services/generation/ lists the legacy units but says nothing about a mothball date.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx",
+    "https://www.azgt.coop/our-services/generation/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402429",
+   "concern_type": "Backup Power",
+   "question": "Should Backup Power for GT3 stay 'no' when EIA calls it standby?",
+   "finding": "No document I found states Backup Power for GT3. The EIA table for October 2026 describes the unit as 'Standby/Backup: available for service but not normally used', which is the grid operator sense of standby and not a data center backup engine.",
+   "recommendation": "Leave Backup Power as no, and leave the Backup Power Data Source empty unless a reviewer wants the EIA table cited for it.",
+   "note": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, the row for this generator, column Status. No document says the unit is a backup engine for a site.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402430",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated record of when GT4 was mothballed?",
+   "finding": "I looked for a date when GT4 became mothballed and found none. The EIA monthly generator tables list GT4 as Standby/Backup in every file from December 2016 through October 2026, so the table gives no change date.",
+   "recommendation": "Leave the mothballed step undated unless the cooperative can give a date. I looked in the EIA monthly tables and the cooperative's generation page and found no mothball notice.",
+   "note": "Where I looked:\n\n- The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 160, shows GT4 with status 'Standby/Backup: available for service but not normally used'.\n- The EIA table for December 2016 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx, plant 160, shows the same status, so the unit was already on standby before GEM tracks mothballing, which starts in 2020.\n- The cooperative's generation page at https://www.azgt.coop/our-services/generation/ lists the legacy units but says nothing about a mothball date.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx",
+    "https://www.azgt.coop/our-services/generation/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402430",
+   "concern_type": "Backup Power",
+   "question": "Should Backup Power for GT4 stay 'no' when EIA calls it standby?",
+   "finding": "No document I found states Backup Power for GT4. The EIA table for October 2026 describes the unit as 'Standby/Backup: available for service but not normally used', which is the grid operator sense of standby and not a data center backup engine.",
+   "recommendation": "Leave Backup Power as no, and leave the Backup Power Data Source empty unless a reviewer wants the EIA table cited for it.",
+   "note": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, the row for this generator, column Status. No document says the unit is a backup engine for a site.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402431",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a dated record of when ST1 was mothballed?",
+   "finding": "I looked for a date when ST1 became mothballed and found none. The EIA monthly generator tables list ST1 as Standby/Backup in every file from December 2016 through October 2026, so the table gives no change date.",
+   "recommendation": "Leave the mothballed step undated unless the cooperative can give a date. I looked in the EIA monthly tables and the cooperative's generation page and found no mothball notice.",
+   "note": "Where I looked:\n\n- The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 160, shows ST1 with status 'Standby/Backup: available for service but not normally used'.\n- The EIA table for December 2016 at https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx, plant 160, shows the same status, so the unit was already on standby before GEM tracks mothballing, which starts in 2020.\n- The cooperative's generation page at https://www.azgt.coop/our-services/generation/ lists the legacy units but says nothing about a mothball date.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx",
+    "https://www.azgt.coop/our-services/generation/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402431",
+   "concern_type": "Backup Power",
+   "question": "Should Backup Power for ST1 stay 'no' when EIA calls it standby?",
+   "finding": "No document I found states Backup Power for ST1. The EIA table for October 2026 describes the unit as 'Standby/Backup: available for service but not normally used', which is the grid operator sense of standby and not a data center backup engine.",
+   "recommendation": "Leave Backup Power as no, and leave the Backup Power Data Source empty unless a reviewer wants the EIA table cited for it.",
+   "note": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, the row for this generator, column Status. No document says the unit is a backup engine for a site.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094252",
+   "concern_type": "Status",
+   "question": "Should GT7/8 be changed now that EIA lists GT7 and GT8 as canceled or postponed?",
+   "finding": "The EIA table for October 2026 puts Apache GT7 and GT8, 51.1 MW each, on its Canceled or Postponed sheet. The cooperative's generation page lists only the 2025 turbines and says nothing of a second pair.",
+   "recommendation": "Ask the cooperative or check the Arizona Corporation Commission and the air permit docket before changing the status. Leave it as pre-construction for now, since one source cannot move a status.",
+   "note": "Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet 'Canceled or Postponed', plant 160, generators GT7 and GT8. The sheet does not say which of cancelled or postponed applies. The cooperative page at https://www.azgt.coop/our-services/generation/ says 'In 2025, AEPCO commissioned two additional LM6000 natural gas turbines totaling 84 MW', which are GT5 and GT6 and not these. The USDA assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf still describes GT7 and GT8 as a proposal. I could not find a recent statement on their schedule.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.azgt.coop/our-services/generation/",
+    "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf"
+   ],
+   "proposed_value": {
+    "Status": "shelved"
+   }
+  },
+  {
+   "gem_unit_id": "G100001018028",
+   "concern_type": "Start year",
+   "question": "Is 2018 the right start year for Unit 2 timepoint 2 when EIA shows 1979?",
+   "finding": "The EIA table for October 2026 gives an operating date of January 1979 for generator ST2. That is the date the original coal unit started. The 2018 year in GEM would be the year the gas conversion finished, and no document I found gives that year.",
+   "recommendation": "Keep 2018 as the conversion year if a source for it can be found. Otherwise ask the cooperative when the unit began burning gas.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, generator ST2: operating month 1, operating year 1979. The cooperative page at https://www.azgt.coop/our-services/generation/ says only '195 MW Steam, Natural Gas (converted)' and gives no year. EIA keeps the unit's original date after a fuel conversion, so the two values do not conflict.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.azgt.coop/our-services/generation/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001048382",
+   "concern_type": "Status",
+   "question": "Is the Unit 3 gas conversion still planned for 2027?",
+   "finding": "In 2026 the Department of Energy gave $21 million to modernize the plant's remaining coal turbine, and a June 2026 news story says the cooperative did not answer whether this changes its plan to move to gas. The EIA table for October 2026 still lists generator ST3 as operating on coal.",
+   "recommendation": "Leave the unit as announced with start year 2027 and check again in the first quarter of 2027. Add a note that the coal modernization funding may delay the conversion.",
+   "note": "Sources:\n\n- A KOLD news story from October 2026 at https://www.kold.com/2026/10/06/department-energy-awards-21-million-southern-arizona-coal-plant/ says the Department of Energy 'awarded $21 million in funding to the Apache Generating Station to modernize the plant's remaining coal turbine'.\n- An Arizona Capitol Times story from June 2026 at https://azcapitoltimes.com/news/2026/06/12/arizonas-coal-future-winding-down-or-full-steam-ahead/ says the cooperative 'did not respond' about whether the funding changes its September 2024 commitment to move to natural gas.\n- The USDA assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf has a figure note that limits Apache unit 3 starting in 2028.\n- The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, plant 160, generator ST3, shows technology Conventional Steam Coal.",
+   "refs": [
+    "https://www.kold.com/2026/10/06/department-energy-awards-21-million-southern-arizona-coal-plant/",
+    "https://azcapitoltimes.com/news/2026/06/12/arizonas-coal-future-winding-down-or-full-steam-ahead/",
+    "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001048382",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does any document state whether Unit 3 timepoint 2 has carbon capture?",
+   "finding": "I looked for a document on carbon capture at the Apache unit 3 conversion and found none. The articles and the environmental assessment do not mention carbon capture.",
+   "recommendation": "Leave the carbon capture value as no. No document states it, so there is nothing to cite.",
+   "note": "Opened the azcentral article at https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/, the USDA assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf, and the cooperative page at https://www.azgt.coop/our-services/generation/. None mention carbon capture or CCS.",
+   "refs": [
+    "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/",
+    "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf",
+    "https://www.azgt.coop/our-services/generation/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001048382",
+   "concern_type": "Backup Power",
+   "question": "Is there any document that states Backup Power for Unit 3 timepoint 2?",
+   "finding": "I found no document that states Backup Power for this unit. It is a planned conversion of a baseload steam unit and not a backup engine.",
+   "recommendation": "Leave Backup Power as no with no source.",
+   "note": "I read the azcentral article at https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/ and the USDA assessment at https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf. Neither mentions backup use.",
+   "refs": [
+    "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/",
+    "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [
+  {
+   "unit_name": "GT5",
+   "refs": {
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Capacity Data Source": [
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Fuel Data Source": [
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Operating sheet, plant 160 Apache Station, Arizona Electric Pwr Coop Inc, generator GT5: 60.5 MW nameplate, Natural Gas Fired Combustion Turbine, (OP) Operating, operating month 6, year 2025."
+    },
+    {
+     "url": "https://www.azgt.coop/our-services/generation/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": 2025,
+     "period": "June",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "The EIA table for October 2026 gives operating month 6, year 2025."
+    }
+   ],
+   "fields": {
+    "Status": "operating",
+    "Capacity (MW)": "60.5",
+    "Fuel": "fossil gas: natural gas",
+    "Turbine/Engine Technology": "gas turbine",
+    "Equipment Manufacturer/Model": "GE Vernova: LM6000",
+    "Start year": "2025",
+    "Backup Power": "no"
+   },
+   "researcher_notes": "Apache GT5 and GT6 are missing from the tracker.\n\nCapacity and status:\n- Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, generator GT5: status Operating, nameplate 60.5 MW, natural gas combustion turbine, operating month 6, year 2025.\n- The cooperative page at https://www.azgt.coop/our-services/generation/ says 'In 2025, AEPCO commissioned two additional LM6000 natural gas turbines totaling 84 MW'. That is 42 MW each, the net figure, so I used the EIA nameplate.\n\nTechnology:\n- The saved copy of the federal environmental assessment at https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/ describes 'two refurbished aero-derivative General Electric (GE) ProEnergy Services LM6000 simple-cycle gas turbines'.\n\nNot found: a month for the start of commercial operation from the owner. Plant location and owner are the same as the other Apache units.\n\nGT1 and GT2 are at the plant as well, at 11.5 MW and 20.4 MW, both below the 50 MW bar, so I did not propose them.\n\nEIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 160 Apache Station, generator GT5: 60.5 MW nameplate, natural gas combustion turbine, operating, month 6 of 2025."
+  },
+  {
+   "unit_name": "GT6",
+   "refs": {
+    "Status Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Capacity Data Source": [
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Fuel Data Source": [
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Turbine/Engine Equipment Data Source": [
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ],
+    "Start Year Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.azgt.coop/our-services/generation/",
+     "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Operating sheet, plant 160 Apache Station, Arizona Electric Pwr Coop Inc, generator GT6: 60.5 MW nameplate, Natural Gas Fired Combustion Turbine, (OP) Operating, operating month 6, year 2025."
+    },
+    {
+     "url": "https://www.azgt.coop/our-services/generation/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": 2025,
+     "period": "June",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "note": "The EIA table for October 2026 gives operating month 6, year 2025."
+    }
+   ],
+   "fields": {
+    "Status": "operating",
+    "Capacity (MW)": "60.5",
+    "Fuel": "fossil gas: natural gas",
+    "Turbine/Engine Technology": "gas turbine",
+    "Equipment Manufacturer/Model": "GE Vernova: LM6000",
+    "Start year": "2025",
+    "Backup Power": "no"
+   },
+   "researcher_notes": "Apache GT5 and GT6 are missing from the tracker.\n\nCapacity and status:\n- Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, generator GT6: status Operating, nameplate 60.5 MW, natural gas combustion turbine, operating month 6, year 2025.\n- The cooperative page at https://www.azgt.coop/our-services/generation/ says 'In 2025, AEPCO commissioned two additional LM6000 natural gas turbines totaling 84 MW'. That is 42 MW each, the net figure, so I used the EIA nameplate.\n\nTechnology:\n- The saved copy of the federal environmental assessment at https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/ describes 'two refurbished aero-derivative General Electric (GE) ProEnergy Services LM6000 simple-cycle gas turbines'.\n\nNot found: a month for the start of commercial operation from the owner. Plant location and owner are the same as the other Apache units.\n\nGT1 and GT2 are at the plant as well, at 11.5 MW and 20.4 MW, both below the 50 MW bar, so I did not propose them.\n\nEIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 160 Apache Station, generator GT6: 60.5 MW nameplate, natural gas combustion turbine, operating, month 6 of 2025."
+  }
+ ],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2016.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M December 2016, standby status"
+  },
+  {
+   "url": "https://www.rd.usda.gov/media/file/download/usda-rd-ea-apache7-8-final.pdf",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "USDA assessment GT7/GT8"
+  },
+  {
+   "url": "https://www.rd.usda.gov/media/file/download/usda-rd-fonsi-aepco-gt7-gt8-apache-station-final.pdf",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "USDA finding of no significant impact"
+  },
+  {
+   "url": "https://www.azgt.coop/our-services/generation/",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "AEPCO generation page"
+  },
+  {
+   "url": "https://www.azcentral.com/story/news/local/arizona-environment/2024/09/18/coal-to-die-at-major-arizona-power-cooperative/75256154007/",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "azcentral Sept 2024"
+  },
+  {
+   "url": "https://www.kold.com/2026/10/06/department-energy-awards-21-million-southern-arizona-coal-plant/",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "KOLD Oct 2026"
+  },
+  {
+   "url": "https://azcapitoltimes.com/news/2026/06/12/arizonas-coal-future-winding-down-or-full-steam-ahead/",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Capitol Times June 2026"
+  },
+  {
+   "url": "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "saved copy of WAPA GT5/GT6 page; live page returns 404 to the verifier but loaded in fetch.py"
+  },
+  {
+   "url": "https://static.azdeq.gov/pn/aq_apachegs_dp.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Draft permit for revision 99677 covers GT5 and GT6 particulate testing; no GT7 or GT8 text found."
+  }
+ ]
+}

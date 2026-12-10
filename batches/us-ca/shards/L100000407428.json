@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "plant_id": "L100000407428",
+  "plant_name": "Los Angeles Refinery Wilmington power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409562",
+   "unit_name": "G2",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://abc7.com/post/phillips-66-shutter-la-refinery-facilities/15437918/",
+      "https://www.ttnews.com/articles/phillips-66-cut-300-jobs"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://abc7.com/post/phillips-66-shutter-la-refinery-facilities/15437918/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.ttnews.com/articles/phillips-66-cut-300-jobs",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2025,
+       "period": "Q4",
+       "sources": [
+        "https://abc7.com/post/phillips-66-shutter-la-refinery-facilities/15437918/",
+        "https://www.ttnews.com/articles/phillips-66-cut-300-jobs"
+       ],
+       "note": "The owner said the refinery host would cease operations in the fourth quarter of 2025; the power unit is shown out of service by EIA in 2026"
+      }
+     ],
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 54451, generator G2. It shows 58.5 MW, other gases, operating since May 1988, with status 'Out of service and NOT expected to return to service in next calendar year'.\n- The owner announced in October 2024 that the Los Angeles refinery, Wilmington and Carson sites, would stop operating in the fourth quarter of 2025 (ABC7 report at https://abc7.com/post/phillips-66-shutter-la-refinery-facilities/15437918/). A trade report at https://www.ttnews.com/articles/phillips-66-cut-300-jobs says the company refined its final barrel in late 2025 and is cutting jobs at Carson and Wilmington.\n- Neither news story names the power plant. They show the host refinery is closed, which fits the EIA out-of-service status.\n- GEM says operating. I propose mothballed, because the closure is permanent but no document states the unit is retired. The mothball date is the closure quarter, fourth quarter 2025."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 54451 generator G2 under sector Industrial CHP, meaning it served the refinery and exported heat or power. Nothing marks it as backup power, so Backup Power stays no."
+    }
+   },
+   "not_found": [
+    "Latest Activity: not filled because the status is mothballed.",
+    "Equipment Manufacturer/Model: not searched, not in this brief's tasks."
+   ],
+   "notes": "EIA shows out of service with no return expected; refinery closed in late 2025. Proposed status mothballed at medium confidence. No document names the power plant itself."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409562",
+   "concern_type": "Status",
+   "question": "Is the Wilmington cogeneration unit G2 mothballed or retired?",
+   "finding": "EIA lists it out of service with no return expected, and the host refinery closed in late 2025. No document names the power plant.",
+   "recommendation": "Stage mothballed for now. Ask the South Coast Air Quality Management District whether the permit was surrendered, then retire it if so.",
+   "note": "EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Status": "retired"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 54451 G2 status OS."
+  },
+  {
+   "url": "https://abc7.com/post/phillips-66-shutter-la-refinery-facilities/15437918/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Closure announcement."
+  },
+  {
+   "url": "https://www.ttnews.com/articles/phillips-66-cut-300-jobs",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Late 2025 final barrel and job cuts."
+  },
+  {
+   "url": "https://ogj.com/refining-processing/article/55236329/phillips-66-to-permanently-shutter-los-angeles-refinery",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Page loaded but expected phrase fourth quarter not found."
+  },
+  {
+   "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/phillips-66-schedules-california-refinery-closure--346744",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Wilmington not found in text."
+  }
+ ]
+}

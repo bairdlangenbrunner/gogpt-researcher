@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "plant_id": "L100000401607",
+  "plant_name": "McClellan (CA) power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:41:44-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402325",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Operating check.\n\nStatus:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit on the Operating sheet. Plant 535, generator 1, status OP, nameplate 77.0 MW, natural gas combustion turbine, operating year 1986, entity name Sacramento Municipal Util Dist.\n- No retirement, planned retirement, mothballing or owner change is shown for the unit. So the status stays operating."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power.\n\nBackup Power:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the unit on the Operating sheet as a grid-connected generator. Plant 535, generator 1, status OP, nameplate 77.0 MW, natural gas combustion turbine, operating year 1986, entity name Sacramento Municipal Util Dist.\n- The table has no backup power column. It implies the unit is not a backup unit but does not state it. I searched the web for a statement that this unit is or is not backup power and found none."
+    }
+   },
+   "not_found": [
+    "Backup Power document that states the value in words"
+   ],
+   "notes": "Checked against the EIA-860M table for October 2026. Still operating, nothing else researched."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402325",
+   "concern_type": "Owner(s)",
+   "question": "Should McClellan's owner be Sacramento Municipal Utility District instead?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists entity 16534, Sacramento Municipal Util Dist, for plant 535, generator 1. GEM shows Sacramento Power Authority at 100 percent. A web search found the California Energy Commission describing a transfer from Sacramento Power Authority to the Sacramento Municipal Utility District Financing Authority, but for the nearby Campbell plant, not McClellan.",
+   "recommendation": "Ask the project manager to confirm the owner against a California Energy Commission or utility document for McClellan before changing it. Leave as is until then.",
+   "note": "The utility name in an EIA table is not proof of ownership, so I did not stage a change. I found no document that names the owner of McClellan in words and did not open the Newark, Sacramento or state clearinghouse leads in the brief, because their titles are about other properties.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Sacramento Municipal Utility District [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 file read with pandas."
+  }
+ ]
+}

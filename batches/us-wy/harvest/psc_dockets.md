@@ -1,0 +1,2011 @@
+# Wyoming Public Service Commission generation dockets
+
+Source: the commission's Docket Management System (https://dms.wyo.gov, public users page; the search is a session, so a docket has no stable address: search by the record number there). Each entry gives the caption, the docket numbers and the facts read from the saved filings under scopes/us-wy/work/psc/.
+
+Dockets kept: 29. Harvested 2026-12-01 13:24 EST.
+
+- Record 18291, E-Electric, A-Authority, Open: RMP Application
+    - caption: IN THE MATTER OF THE APPLICATION OF ROCKY MOUNTAIN POWER FOR AUTHORITY TO IMPLEMENT AN INTEGRATED RESOURCE PLAN (IRP) FILING TIMELINE
+    - docket numbers: 20000-722-EA-26 (2026-11-23)
+    - filing (downloaded): 20000-___-EA-26 RMP Application IRP Filing Timeline 11-23-26.pdf (2026-11-23), scopes/us-wy/work/psc/18291/20000_EA_26_RMP_Application_IRP_Filing_Timeline_11_23_26_pdf_2026-11-23.pdf
+        - maker or model: 7. The IRP uses system modeling tools as part of its analytical framework to determine
+        - maker or model: for IRP and action plan review and regulatory process. The 10-to-six-month timeframes
+        - place: Chapter 7, Section 5(a).
+        - place: Yellowstone Highway, Casper, Wyoming 82609.
+        - place: Cheyenne, Wyoming 82001
+        - place: the discontinued administrative rule (Chapter 3, Section 33. Integrated Resource Plan) that stated,
+        - place: 17. Commission Rule, Chapter 7, Section 4(c) states that IRP applications are subject
+        - place: Chapter 7, Section 5(a)(ii).
+        - dates: 9. The most recent 2025 IRP and 2025 IRP Update were filed with the Commission
+        - dates: on March 31, 2025 and March 31, 2026 respectively, in Docket No. 20000-676-EA-24 and are
+        - dates: 10. In 2024, the state of Wyoming enacted a new statute providing for the review of
+        - dates: File 0024 (“SF0024”) created Wyo. Stat. § 37-2-135, which became effective on July 1, 2024. 3
+        - dates: 11. Beginning in August 2024, the Commission conducted a formal rulemaking
+        - dates: September 11, 2025.
+        - dates: based off the full IRP model every even-numbered year. 6 For example, the 2025 IRP was filed on
+        - dates: March 31, 2025 and the 2025 IRP Update was filed on March 31, 2026. A new, fully developed
+- Record 18184, E-Electric, A-Authority, Open: Major Event Application
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a BLACK HILLS ENERGY FOR AUTHORITY TO DESIGNATE AND EXCLUDE A MAJOR EVENT FROM ITS SAIDI, SAIFI AND MAIFI INDICES
+    - docket numbers: 20003-277-EA-26 (2026-07-09)
+    - order 31737 of 2026-07-17: Notice of Application
+    - filing (downloaded): Application to Designate and Exclude a Major Event from its SAIDI SAIFI and MAIFI Indices (2026-07-09), scopes/us-wy/work/psc/18184/Application_to_Designate_and_Exclude_a_Major_Event_from_its__2026-07-09.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER )
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: Cheyenne Light respectfully requests an order from the Commission authorizing Cheyenne Light
+        - place: In support of this Application, Cheyenne Light states as follows:
+        - place: 1. Applicant’s legal name is Cheyenne Light, Fuel and Power Company d/b/a Black
+        - place: Hills Energy with its principal place of business located at 1301 W. 24 th Street, Cheyenne,
+        - place: Wyoming, 82001. Cheyenne Light is a wholly owned subsidiary of Black Hills Corporation,
+        - place: 2. Cheyenne Light is a public utility as described in Wyo. Stat. § 37-1-101, and is
+        - dates: to designate the high wind event that occurred on March 12, 2026 as a Major Event, to exclude
+        - dates: On November 27, 2023, Cheyenne Light filed an application for approval of baseline
+        - dates: MAIFI (1.40 events) through 2029. At Open Meeting on November 19, 2024, the Commission
+        - dates: Between March 12, 2026 and March 17, 2026, Cheyenne Light experienced a major
+        - dates: electric service outage event driven by extremely high winds which occurred on March 12, 2026.
+        - dates: initial outages began on March 12, 2026, with restoration efforts continuing through March 17,
+        - dates: 2026. Extended high wind conditions caused additional outages and prolonged restoration. In
+        - dates: Event criteria. Service to the final customer was restored on March 17, 2026 at 5:00 pm. The
+    - filing (downloaded): Exhibit 1 - Windstorm Pole Replacements (2026-07-09), scopes/us-wy/work/psc/18184/Exhibit_1_Windstorm_Pole_Replacements_2026-07-09.pdf
+    - filing (downloaded): Staff Memo (2026-11-30), scopes/us-wy/work/psc/18184/Staff_Memo_2026-11-30.pdf
+        - place: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL
+        - place: On July 9, 2026, Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (Cheyenne
+        - place: Commission Rule Chapter 3, Section 3 provides, in relevant part:
+        - place: Commission Rule Chapter 3, Section 27 provides, in relevant part:
+        - place: Between March 12, 2026, and March 17, 2026, Cheyenne Light experienced a major electric
+        - place: During the event, weather impacts were observed across the City of Cheyenne. The initial outages
+        - place: Saturday (3/14): 6:30 am to 9:00 pm Contractors, Wright
+        - place: Cheyenne Light respectfully requests an order from the Commission authorizing Cheyenne Light
+        - dates: DATE: November 30, 2026
+        - dates: On July 9, 2026, Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (Cheyenne
+        - dates: event that occurred on March 12, 2026, as a Major Event and determine that the Major Event was
+        - dates: On July 17, 2026, the Commission issued a Notice of Application, setting an August 14, 2026,
+        - dates: Between March 12, 2026, and March 17, 2026, Cheyenne Light experienced a major electric
+        - dates: service outage event driven by extremely high winds, which occurred on March 12, 2026. The
+        - dates: began on March 12, 2026, with restoration efforts continuing through March 17, 2026. Extended
+        - dates: Major Event Start March 12, 2026 8:09 am
+- Record 18175, E-Electric, A-Authority, Open: Application for Acknowledgment of 2026 IRP
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a BLACK HILLS ENERGY FOR ACKNOWLEDGEMENT OF ITS 2026 INTEGRATED RESOURCE PLAN AND APPROVAL OF A THREE-YEAR FILING CADENCE FOR FUTURE IRP FILINGS
+    - docket numbers: 20003-275-EA-26 (2026-06-30)
+    - order 31977 of 2026-11-12: Letter Order
+    - order 31717 of 2026-07-10: Notice of Application
+    - filing (downloaded): Application (2026-06-30), scopes/us-wy/work/psc/18175/Application_2026-06-30.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER ) (Record No. ________)
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: a three-year filing cadence for future Cheyenne Light IRP filings.
+        - place: In support of this Application, Cheyenne Light states as follows:
+        - place: 1. Cheyenne Light’s legal name is Cheyenne Light, Fuel and Power Company, with
+        - place: a principal place of business located at 1301 W. 24 th Street, Cheyenne, Wyoming, 82001.
+        - place: Cheyenne Light is a wholly owned subsidiary of Black Hills Corporation, which operates as a
+        - place: holding company under the Public Utility Holding Company Act of 2005. Cheyenne Light
+        - dates: ACKNOWLEDGEMENT OF ITS 2026 )
+        - dates: requesting acknowledgement of its 2026 Integrated Resource Plan (“2026 IRP”) and approval of
+        - dates: 2. On March 20, 2024, Wyoming Governor Mark Gordon signed into law 2024
+        - dates: as Wyo. Stat. §§ 37-2-135 et seq. and became effective on July 1, 2024.
+        - dates: Commission implemented Chapter 7 Rules on September 11, 2025, setting forth the required IRP
+        - dates: 4. Cheyenne Light’s 2026 IRP is in compliance with the statutory requirements of
+        - dates: identifying each rule requirement and its location within the 2026 IRP is included as Attachment
+        - dates: 5. Cheyenne Light hereby submits its 2026 IRP for Commission acknowledgement,
+    - filing (downloaded): Exhibit 1 - Direct Testimony of Amanda M Thames (2026-06-30), scopes/us-wy/work/psc/18175/Exhibit_1_Direct_Testimony_of_Amanda_M_Thames_2026-06-30.pdf
+        - maker or model: 1 Figure 2: ICAP and PCAP-based Accounting Framework 9 I
+        - maker or model: 10 ICAP framework to a seasonal PCAP approach to better capture reliability uncertainty.
+        - size: 1 capacity shortfall for Cheyenne Light of 95 MW beginning in 2027 and selected the
+        - size: 3 nameplate capacity of 36 MW, plus 50 MW of energy storage to satisfy the Near-Term
+        - size: 12 capacity needs through the construction of 36 MW of RICE and 50 MW energy storage
+        - size: Carbon capture on existing 90 MW coal unit 56-60
+        - size: 1 to 50 MW of seasonal firm market purchases prior to selection of a new generation
+        - size: The 50 MW tranche is determined by Cheyenne Light’s experience with market availability.
+        - size: 14 portfolio, which identifies 36 MW of RICE units and 50 MW of battery energy storage as
+        - size: 36 MW RICE 36 MW RICE 649 MW CCCT
+        - size: 2029 200 MW BESS Storage
+        - size: 50 MW BESS Storage 50 MW BESS Storage 600 MW Wind
+        - size: 2030 71 MW RICE
+        - size: 2031 100 MW Wind
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company
+        - place: IV. CHEYENNE LIGHT’S 2026 IRP OVERVIEW........................................................9
+        - place: V. CHEYENNE LIGHT’S ACTION PLAN ...................................................................24
+        - place: VIII. THE COMMISSION SHOULD ACKNOWLEDGE CHEYENNE LIGHT’S
+        - place: Attachment AMT-1 Cheyenne Light 2026 Integrated Resource Plan
+        - place: Cheyenne Light Cheyenne Light, Fuel and Power Company d/b/a Black Hills
+        - place: 3 Cheyenne Light. In this role, I oversee production cost modeling for internal processes
+        - place: 10 A. The purpose of my testimony is to sponsor Cheyenne Light, Fuel and Power Company
+        - dates: d/b/a Black Hills Energy for Acknowledgment of its 2026 Integrated Resource Plan
+        - dates: June 30, 2026
+        - dates: IV. CHEYENNE LIGHT’S 2026 IRP OVERVIEW........................................................9
+        - dates: 2026 IRP ....................................................................................................................36
+        - dates: Attachment AMT-1 Cheyenne Light 2026 Integrated Resource Plan
+        - dates: 18 Resource Planning Manager since March 2021.
+        - dates: 8  Attachment AMT-1 Cheyenne Light 2026 Integrated Resource Plan
+        - dates: 15 20, 2024 and required the Commission to promulgate rules, providing a process for the
+    - filing (downloaded): Appendix E - Black Hills Reserve Margin and ELCC Study Report (2026-06-30), scopes/us-wy/work/psc/18175/Appendix_E_Black_Hills_Reserve_Margin_and_ELCC_Study_Report_2026-06-30.pdf
+        - units: approaches that unit’s expected EFOR. For this study, 10 unit outage draw iterations were generated and
+        - maker or model: 2.1 STUDY FRAMEWORK 2-14
+        - maker or model: 7.1 STUDY FRAMEWORK 7-46
+        - maker or model: Figure 2. SERVM Uncertainty Framework 2-15
+        - maker or model: Figure 25. SERVM Uncertainty Framework 7-47
+        - maker or model: 2.1 Study Framework
+        - maker or model: associated study framework. The SERVM framework combines an hourly (i.e., 8760-hour) production cost
+        - maker or model: within the study framework.
+        - maker or model: As shown in the ﬁgure below, the SERVM uncertainty framework used for this study required 2,250 hourly
+        - size: ELCC (%) at 0MW of Wind
+        - size: ELCC (%) at 100MW of Wind
+        - size: ELCC (%) at 200MW of Wind
+        - size: ELCC (%) at 500MW of Wind
+        - size:  Solar – 500 MW
+        - size:  4-hour Battery – 500 MW
+        - size:  Wind – 500 MW
+        - size: penetrations of 0 MW, 100 MW, 200 MW and 500 MW.
+        - size: single generator contingency, due to the storage being a single 200 MW unit, representing about 9% of the
+        - size: combination of solar, battery, and wind up to the maximum studied penetrations of 500 MW solar, 500 MW
+        - size: battery, and 500 MW wind. This is accomplished by ﬁnding the capacity value from the three-dimensional
+        - place: CLFP Cheyenne Light, Fuel and Power
+        - place: please see section 3.7 ‘Outage Modeling’). Using these techniques an outage schedule is generated for
+        - place: regions were Black Hills Power (BHP), Cheyenne Light, Fuel & Power (CLFP) and Black Hills Data Centers
+        - place: South Cheyenne Solar 150
+        - place: section 4.2. The PCAP PRM determined in this study is shown in the ﬁgure below.
+        - place: regions were Black Hills Power (BHP) and Cheyenne Light, Fuel & Power (CLFP). Being set up as a co-
+        - place: section 9.2. The PCAP PRM determined in this study is shown in the ﬁgure below.
+        - dates: Hills system was performed on the 2028 study year. The ﬁgure below shows the seasonal and annual
+        - dates: The study examined the reserve margin requirements for the 2028 study year.
+        - dates: simulated representing weather conditions for the years 1980-2024.
+        - dates: The ﬁgures below show the zonal peak demands modeled for 2028 for Black Hills.
+        - dates: study years 1980-2024 for the BHP and CLFP regions. These load shapes were developed based on trends
+        - dates: and relationships between load and weather for the ﬁve historical years 2020-2024.
+        - dates: For variables not supplied by Black Hills, such as start-up proﬁles, etc., generic assumptions were
+        - dates: and tracking solar plants. 2 Solar proﬁles for 1980 to 1997 and 2018 to 2022 were selected by using the daily
+    - filing (downloaded): Public Appendix I - 1898 IRP Modeling Report (2026-07-23), scopes/us-wy/work/psc/18175/Public_Appendix_I_1898_IRP_Modeling_Report_2026-07-23.pdf
+        - maker or model: Together, the capacity expansion and production cost applications provide an integrated framework to
+        - maker or model: framework with respect to market energy and capacity availability. This approach limits reliance on external
+        - maker or model: resources within a single optimization framework, enabling shared resource development and energy
+        - maker or model: Peak load and monthly energy were sampled with 100% correlation within the Monte Carlo framework. Upper
+        - size: 75 MW Industrial Transmission Service Forecast ........................................................ 8
+        - size: CLFP and LPCS Standalone and Joint Capacity Expansion 75 MW ITS Sensitivities ............30
+        - size: Figure 6: Monthly CLFP 75 MW ITS Peak Load Forecast ...................................... 8
+        - size: Figure 7: Monthly CLFP 75 MW ITS Energy Forecast .......................................... 8
+        - size: Table 23: Project Selection for 75 MW ITS .................................................... 30
+        - size: Table 24: 75 MW ITS CLFP and LPCS Joint Optimization .................................... 31
+        - size: • Three 75 MW Industrial Transmission Service (ITS) sensitivities, in which the three configurations
+        - size: incremental 25 MW ITS load addition (to the original 50 MW of ITS load in CLFP) to compare system
+        - place: Figure 1: Annual CLFP Gillette Coal Fuel Price Forecast .................................... 5
+        - place: Table 26: Annual CLFP Coal Gillette Fuel Price Forecast ($/MMBtu) ..................... 38
+        - place: CLFP Cheyenne Light Fuel & Power
+        - place: support for Cheyenne Light Fuel & Power (CLFP)’s 2026 Integrated Resource Plan (IRP). The effort
+        - place: Cheyenne Light Fuel & Power (CLFP) customers over the planning horizon while accounting for uncertainty in
+        - place: (including five data center customers), primarily in the City of Cheyenne and rural Laramie County and
+        - place: Cheyenne Prairie single-cycle combustion turbine, Cheyenne Prairie combined-cycle, and the Corriedale
+        - place: BHE provided their internally developed delivered price forecast for Gillette coal. The forecast includes the
+        - dates: Figure 21: 1x0 RICE Capital Cost Monte Carlo Draws ($2025) .............................. 35
+        - dates: Table 33: Mid-C/AZ-PV On-Peak Price Forecast ($2025) .................................... 45
+        - dates: Table 34: Mid-C/AZ-PV Off-Peak Price Forecast ($2025) ................................... 46
+        - dates: Table 35: AZ-PV SFMP RTC Price Forecast ($2025) .......................................... 47
+        - dates: COD Commercial Operation Date
+        - dates: support for Cheyenne Light Fuel & Power (CLFP)’s 2026 Integrated Resource Plan (IRP). The effort
+        - dates: 5/27/2026 | Confidential Information Study Objective
+        - dates: perform integrated resource planning analysis for CLFP's 2026 IRP. EnCompass is a chronological unit
+    - filing (downloaded): Appendix A - Acronyms (2026-06-30), scopes/us-wy/work/psc/18175/Appendix_A_Acronyms_2026-06-30.pdf
+        - place: CLFP Cheyenne Light, Fuel, and Power
+        - place: CPGS Cheyenne Prairie Generating Station
+        - dates: IRA Inflation Reduction Act of 2022
+        - dates: OB3 One Big Beautiful Bill of 2025
+- Record 18149, E-Electric, A-Authority, Open: Customer Allocation Agreement
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a BLACK HILLS ENERGY FOR APPROVAL OF ITS CUSTOMER ALLOCATION AGREEMENT WITH HIGH WEST ENERGY
+    - docket numbers: 10015-104-CA-26 (2026-06-10), 20003-272-EA-26 (2026-06-10)
+    - filing (downloaded): Application (2026-06-10), scopes/us-wy/work/psc/18149/Application_2026-06-10.pdf
+        - place: OF CHEYENNE LIGHT, FUEL AND ) Docket No. 20003-___-EA-26
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: a Wyoming corporation, pursuant to Chapter 3, Section 8 of the Wyoming Public Service
+        - place: “Parties”), whereby Cheyenne Light consents to allow High West Energy to provide electric
+        - place: service to the Customer’s facilities, which are located within Cheyenne Light’s certificated
+        - place: In support of this application Cheyenne Light states as follows:
+        - place: 1. Applicant’s legal name is Cheyenne Light, Fuel and Power Company d/b/a Black
+        - place: Hills Energy with its principal place of business located at 1301 W. 24 th Street, Cheyenne,
+        - dates: Dated this 9th day of June 2026.
+        - dates: Dated this _3_ day of June, 2026.
+        - dates: Subscribed and sworn before me this _j__ day of June, 2026.
+    - filing (downloaded): Exhibit 1 - Customer Allocation Agreement (2026-06-10), scopes/us-wy/work/psc/18149/Exhibit_1_Customer_Allocation_Agreement_2026-06-10.pdf
+        - place: and between Cheyenne Light Fuel and Power Company ("CLF&P“), whose address is
+        - place: 1301 West 24th Street, Cheyenne, Wyoming; High West Energy Cooperative (“High West
+        - place: (“Customer”) whose address is Cheyenne WY, 82007 (collectively
+        - place: Wyoming. CLF&P’s retail certificated service territory encompasses a majority of Laramie
+        - place: West Energy retail certificated service territory encompasses portions of Laramie County,
+        - place: including areas within the Cheyenne City Limits (“High West Energy Service Territory”).
+        - place: , Cheyenne WY, 82007 (“Subject Property”). The Subject Property is located within CLF&P
+        - place: Territory Cheyenne, Wyoming, subject to the other terms and conditions of this Agreement.
+        - dates: This Customer Allocation Agreement (“Agreement”) is entered into this 29th day of May, 2026 by
+        - dates: 3.1 The Parties agree that High West Energy may begin service to the Subject
+        - dates: Dated this l st day of June, 2026
+        - dates: Dated this 1st day of June, 2026
+    - filing (downloaded): HWE Response.pdf (2026-06-16), scopes/us-wy/work/psc/18149/HWE_Response_pdf_2026-06-16.pdf
+        - place: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND
+        - place: HWE EXISTING POLE Cheyenne Light Fuel and Power
+        - dates: Issued June 12, 2026.
+        - dates: Responses are due on or before June 17, 2026.
+        - dates: JUNE 15, 2026
+    - filing (downloaded): Redacted Staff Memo (2026-06-18), scopes/us-wy/work/psc/18149/Redacted_Staff_Memo_2026-06-18.pdf
+        - place: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL
+        - place: On June 10, 2026, Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (CLFP)
+        - place: Property), which is located in CLFP’s Laramie County service territory.1 Cheyenne Light filed a
+        - place: Commission Rule Chapter 3, Section 8 states:
+        - place: from CLFP pursuant to Commission Rule Chapter 3, Section 8(a) and instead take service from
+        - dates: Date: June 18, 2026
+        - dates: On June 10, 2026, Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (CLFP)
+    - filing (downloaded): Open Meeting Minutes 6-25-2026 (2026-09-30), scopes/us-wy/work/psc/18149/Open_Meeting_Minutes_6_25_2026_2026-09-30.pdf
+        - place: storage system (BESS), and solar generation system in Crook County, Wyoming.
+        - place: 4. Docket No. 20003-270- EA-26 (Record No. 18123). Application of Cheyenne Light,
+        - place: of Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy for approval
+        - dates: Thursday, June 25, 2026
+        - dates: May 28, 2026, as prepared by Elexess Overbey.
+        - dates: Tuesday, June 23, 2026
+        - dates: The Commission unanimously accepted the minutes of May 28, 2026, as prepared.
+        - dates: Kurt Simmons, CS, prepared a technical Memo dated June 4, 2026. Garret Frescoln
+        - dates: Amended Application, by Notice and Order, effective for service on and after July 1, 2026.
+        - dates: Kurt Simmons and Luy Luong, CS, prepared a technical Memo dated June 17, 2026. Cheryl
+        - dates: June 19, 2026. Joe Roth presented the Application. The Commission unanimously
+- Record 18123, E-Electric, A-Authority, Open: Pass on a Blockchain Adjustment
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a BLACK HILLS ENERGY FOR AUTHORITY TO PASS ON A BLOCKCHAIN INTERRUPTIBLE SERVICE CUSTOMER CREDIT ADJUSTMENT PER KILOWATT HOUR RATE OF ($0.00075) FOR RESIDENTIAL SERVICE, ($0.00053) FOR COMMERCIAL SERVICE, ($0.00055) FOR SECONDARY GENERAL SERVICE, $0.00000 FOR PRIMARY GENERAL SERVICE ($0.00023) FOR INDUSTRIAL CONTRACT SERVICE, ($0.00017) FOR INDUSTRIAL TRANSMISSION SERVICE, AND ($0.00236) FOR LIGHTING SERVICE (SHEET NO
+    - docket numbers: 20003-270-EA-26 (2026-04-27)
+    - order 32001 of 2026-11-30: Suspension Order
+    - order 31619 of 2026-05-11: Notice of Application
+    - order 31618 of 2026-05-11: Suspension Order
+    - filing (downloaded): Application (2026-04-27), scopes/us-wy/work/psc/18123/Application_2026-04-27.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER )
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: Public Service Commission of the State of Wyoming (“Commission”) authorizing Cheyenne
+        - place: BCCA rates reflected in Exhibit 3 (“2026 BCCA Rates”) will be published in Cheyenne Light’s
+        - place: Interruptible Service (“BCIS”) customers. 1 Cheyenne Light requests authority to implement the
+        - place: In support of this Application, Cheyenne Light states as follows:
+        - place: 1. Applicant’s legal name is Cheyenne Light, Fuel and Power Company d/b/a Black
+        - place: Hills Energy with its principal place of business located at 1301 W. 24 th Street, Cheyenne,
+        - dates: BCCA rates reflected in Exhibit 3 (“2026 BCCA Rates”) will be published in Cheyenne Light’s
+        - dates: Wyo. P.S.C. Tariff No. 14. The requested 2026 BCCA Rates are calculated in Confidential
+        - dates: proposed 2026 BCCA Rates by customer class are as follows:
+        - dates: Customer Class Proposed 2026 BCCA Rates
+        - dates: proposed BCCA Rates for usage on and after July 1, 2026.
+        - dates: Cheyenne Light’s 2022 General Rate Docket, with the elimination of the Corporate Overhead
+        - dates: filing no later than May 1. The purpose of this filing is to establish the 2026 BCCA Rates,
+        - dates: effective for usage on and after July 1, 2026.
+    - filing (downloaded): Exhibit 1 - BCCA Rate Calculation (2026-04-27), scopes/us-wy/work/psc/18123/Exhibit_1_BCCA_Rate_Calculation_2026-04-27.pdf
+    - filing (downloaded): Exhibit 2 - Substation Reservation 2026 (2026-04-27), scopes/us-wy/work/psc/18123/Exhibit_2_Substation_Reservation_2026_2026-04-27.pdf
+        - size: East Business Park 100 MW 75 MW 12 MW 7 MW 6 MW
+        - size: Corlett 50 MW 41 MW 0 MW 9 MW 0 MW
+        - size: (Previously Crow 100 MW 42 MW 20 MW 20 MW 18 MW
+        - size: Happy Jack 25 MW 11 MW 1 MW 0 MW 13 MW
+        - size: 100 MW 54 MW 20 MW 26 MW 0 MW
+        - size: North Range 100 MW 86 MW 14 MW 0 MW 0 MW
+        - size: Logistics N/A All 0 MW Paid for and fully utilized by Microsoft
+        - size: King Ranch N/A All 0 MW Paid for and fully utilized by Microsoft
+        - size: Campstool N/A All 0 MW Paid for and fully utilized by Microsoft
+        - size: Bison N/A All 0 MW Paid for and fully utilized by Microsoft
+        - size: Skyline 100 MW 48 MW 8 MW 44 MW 0 MW
+        - size: (3) BCIS customers are required to take a minimum of 10MW, which can be served by two feeders with an available capacity of 5MW or greater.
+        - place: Cheyenne Light Substation Reservation
+    - filing (downloaded): Exhibit 3 - Clean Tariff Sheets (2026-04-27), scopes/us-wy/work/psc/18123/Exhibit_3_Clean_Tariff_Sheets_2026-04-27.pdf
+        - place: Cheyenne Light, Fuel and Power Company Wyo. P.S.C. Tariff No. 14
+        - dates: Date Issued: April 30, 2026 Effective Date: July 1, 2026
+    - filing (downloaded): Exhibit 4 - Legislative Tariff Sheets (2026-04-27), scopes/us-wy/work/psc/18123/Exhibit_4_Legislative_Tariff_Sheets_2026-04-27.pdf
+        - place: Cheyenne Light, Fuel and Power Company Wyo. P.S.C. Tariff No. 14
+        - dates: Date Issued: April 130, 2026 Effective Date: June July 1, 2026
+        - dates: Date Issued: January 20, 2026April 30, Effective Date: January July 1, 2026
+        - dates: Date Issued: January 20April 30, 2026 Effective Date: January July 1, 2026
+        - dates: Date Issued: October 31, 2025April 30, Effective Date: January July 1, 2026
+        - dates: 2026 Title: Director – Regulatory
+- Record 18101, E-Electric, A-Authority, Open: Application for Approval of Annual Update
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a BLACK HILLS ENERGY FOR THE APPROVAL OF THE ANNUAL UPDATE TO ITS RELIABLE AND DISPATCHABLE LOW-CARBON ENERGY PORTFOLIO STANDARDS AND REQUIREMENTS
+    - docket numbers: 20003-268-EA-26 (2026-03-31)
+    - order 31560 of 2026-04-08: Notice of Application
+    - filing (downloaded): Application (2026-03-31), scopes/us-wy/work/psc/18101/Application_2026-03-31.pdf
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company d/b/a Black Hills
+        - place: A. Chapter 3, Section 38 (b)(i) ..........................................................................5
+        - place: B. Chapter 3, Section 38(b)(ii) ............................................................................6
+        - place: C. Chapter 3, Section 38(b)(iii) ..........................................................................6
+        - place: D. Chapter 3, Section 38(b)(iv) ..........................................................................6
+        - place: CHEYENNE LIGHT, FUEL AND POWER COMPANY ) Docket No. 20003-___-EA-26
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: Chapter 3, Section 38 of the Rules of the Public Service Commission of Wyoming (the
+        - dates: March 31, 2026
+        - dates: On March 31, 2025, Cheyenne Light filed an Application 1 to establish its final low-
+        - dates: On April 28, 2025, Cheyenne Light filed an application 2 requesting approval to increase
+        - dates: usage on and after January 1, 2026, pending acceptance of the Wyoming Energy Authority’s
+        - dates: approved this request at Open Meeting on October 9, 2025, and required Cheyenne Light to file a
+        - dates: Grant Application Status report before the proposed January 1, 2026, effective date of the CCC
+        - dates: surcharge. This report was filed December 1, 2025, and stated that the next round of funding by
+        - dates: the WEA would take place in Q1, 2026.
+    - filing (downloaded): Staff Memo (2026-05-29), scopes/us-wy/work/psc/18101/Staff_Memo_2026-05-29.pdf
+        - place: IN THE MATTER OF APPLICATION OF CHEYENNE LIGHT, FUEL AND
+        - place: On March 31, 2026, Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy
+        - place: (Cheyenne Light, BHE or the Company) filed an Application for approval of the annual update to
+        - place: Wyoming Statute § 37-18-102 and Commission Rule, Chapter 3, Section 38. In this update the
+        - place:  Compliance with Commission Rule Chapter 3, Section 38(b).
+        - place: Commission Rule, Chapter 3, Section 38 was established pursuant to Wyoming Statute § 37-18-
+        - place: Commission Rule, Chapter 3, Section 38(b) sets forth the Company’s annual filing requirements.
+        - place: Compliance with Commission Rule Chapter 3, Section 38(b)
+        - dates: Date: May 29, 2026
+        - dates: On March 31, 2026, Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy
+        - dates: Notice of Application on April 8, 2026, setting an intervention deadline of May 6, 2026. The protest
+        - dates: Wyoming Energy Authority (WEA) on February 18, 2026, for purposes of completing the pilot
+        - dates: by Q4 of 2027 and will provide the results in future annual updates.
+    - filing (downloaded): Open Meeting Minutes 6-11-2026 (2026-09-30), scopes/us-wy/work/psc/18101/Open_Meeting_Minutes_6_11_2026_2026-09-30.pdf
+        - place: Tatyana Bannan, Corporate Counsel, Cheyenne Light, Fuel and Power
+        - place: 4. Docket No. 20003-266-EN-26 (Record No. 18087). Application of Cheyenne Light,
+        - place: and related facilities associated with a Microsoft Data Center Campus in Laramie
+        - place: 5. Docket No. 20003-268-EA-26 (Record No. 18101). Application of Cheyenne Light,
+        - place: of Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy and Black
+        - dates: Thursday, June 11, 2026
+        - dates: December 23, 2025, and March 12 and 24, 2026, as prepared by Jozy Kline and
+        - dates: 1. Docket No. 90010-3-XO-26 (Record No. 18126). Filing of the WEXPRO 2025 - 2026
+        - dates: Nicholes Siler and Luy Luong, CS, prepared a technical Memo dated June 3, 2026. Paul
+        - dates: of return calculation for the period August 1, 2025, through July 31, 2026, by Order only,
+        - dates: assessment factor for the July 2026 to June 2027 fiscal year of the Wyoming Universal
+        - dates: prepared a technical Memo dated May 13, 2026. Andy Hewitt presented its Application.
+        - dates: Memo dated June 5, 2026. Jerrad Hammer presented the Application. The Commission
+- Record 18095, C-Co-Op & REA Electric, A-Authority, Open: Application for Approval of Tri-State Generation's
+    - caption: IN THE MATTER OF THE APPLICATION OF TRI-STATE GENERATION AND TRANSMISSION ASSOCIATION, INC. FOR APPROVAL OF ITS WILDFIRE MITIGATION PLAN PURSUANT TO WYOMING STATUTE §§ 37-3-401 ET SEQ
+    - docket numbers: 14003-10-CA-26 (2026-03-30)
+    - order 31968 of 2026-11-06: Order Confirming Continuance
+    - order 31551 of 2026-04-01: Notice of Application
+    - filing (downloaded): Tri-Sate's Application for Approval of its WMP (2026-03-30), scopes/us-wy/work/psc/18095/Tri_Sate_s_Application_for_Approval_of_its_WMP_2026-03-30.pdf
+        - place: Cheyenne, WY 82003-0394
+        - place: Cheyenne, WY 82002
+        - dates: 5. On February 2, 2026, Tri-State previewed this WMP to both Commission Staff and
+        - dates: Dated: 30 March 2026.
+        - dates: on the 30th day of March 2026, and those copies were served as follows:
+    - filing (downloaded): Proposed Notice of Application (2026-03-30), scopes/us-wy/work/psc/18095/Proposed_Notice_of_Application_2026-03-30.pdf
+        - place: 2515 Warren Avenue, Suite 300, Cheyenne, WY 82002 to make necessary arrangements.
+        - place: MADE AND ENTERED at Cheyenne, Wyoming on _____________ _____, 2026.
+        - place: Cheyenne, Wyoming 82002
+        - place: Cheyenne, WY 82003-0394
+        - dates: 2. On March 30, 2026, Tri-State filed its Application pursuant to Wyoming Statutes
+        - dates: public hearing in this matter must do so, in writing, on or before April 20, 2026. Petitions shall set
+        - dates: Dated ________________ _____, 2026.
+        - dates: MADE AND ENTERED at Cheyenne, Wyoming on _____________ _____, 2026.
+        - dates: I hereby certify that on the ____ day of _________________, 2026, a copy of the
+    - filing (downloaded): Exhibit 2 - Letters (2026-03-30), scopes/us-wy/work/psc/18095/Exhibit_2_Letters_2026-03-30.pdf
+        - place: Niobrara County Fire Warden
+        - place: Park County Fire Warden
+        - place: Platte County Fire Warden
+        - place: Uinta County Fire Warden
+        - place: Laramie County Fire Warden
+        - place: [email removed]
+        - place: Lincoln County Fire Warden
+        - place: Natrona County Fire Warden
+        - dates: March 2, 2026
+        - dates: Please respond in writing by March 20, 2026 (1) verifying you have reviewed Tri-State’s
+    - filing (downloaded): Exhibit 3 Resp to WMP Part 2 (2026-08-21), scopes/us-wy/work/psc/18095/Exhibit_3_Resp_to_WMP_Part_2_2026-08-21.pdf
+        - maker or model: 2.4.1 Prioritization Model Framework and Inputs ................................................................ 2-24
+        - maker or model: Association's (TSGT’s) wildfire risk management framework, operational procedures, mitigation
+        - maker or model: Emergency response framework and operational readiness (xi) Chapter 4
+        - maker or model: framework including outreach and community education
+        - maker or model: • New Mexico’s regulatory framework for wildfire mitigation is transitioning in response to increased
+        - maker or model: Mexico’s emergency management and wildfire response frameworks, including:
+        - maker or model: • Colorado’s regulatory framework for wildfire mitigation is transitioning in response to increased
+        - maker or model: In 2025, Wyoming established one of the most explicit wildfire mitigation frameworks in the nation for
+        - place: I have also copied the Washakie County Emergency Manager as she has also been reviewing this document.
+        - place: Washakie County Fire Warden
+        - place: has been added to section 2.1.5.4, per a request from the WY PSC.
+        - place: I have also copied the Washakie County Emergency Manager as she has also been reviewing this
+        - place: See Figures 6.1–6.4 for specific member system territories in each state and Section 6.3 for details regarding communication
+        - place: requirements of agency-specific ROW authorizations and land management plans. Section 512 of the
+        - place: in Section 2.1 with critical components for identifying and assessing wildfire risk: hazardous fire areas
+        - place: (HFAs) described in Section 2.3, a wildfire risk model in Section 2.4. TSGT has led the process of
+        - dates: Sent: Thursday, March 5, 2026 12:18 PM
+        - dates: Sent: Wednesday, March 4, 2026 3:11 PM
+        - dates: Sent: Monday, March 02, 2026 2:50 PM
+        - dates: Date: Tuesday, March 17, 2026 10:11:05 AM
+        - dates: As of 2024, approximately 36% of TSGT’s generation systems are renewable energy sources, including
+        - dates: administered by the Bureau of Indian Affairs (Bureau of Indian Affairs 2025).
+        - dates: • Nebraska does not require electric utilities to prepare WMPs as of 2025.
+        - dates: • New Mexico does not have a permanent, statewide requirement mandating WMPs as of 2025.
+    - filing (downloaded): Exhibit 3 - Responses to WMP (2026-08-24), scopes/us-wy/work/psc/18095/Exhibit_3_Responses_to_WMP_2026-08-24.pdf
+        - place: Carbon County
+        - place: Carbon County Fire Protection District
+        - place: Thank you for your service to Carbon County FPD.
+        - place: FREMONT COUNTY
+        - place: I'm writing on behalf of Fremont County Fire Protection District. We appreciate the
+        - place: Fremont County fire Protection District
+        - place: DION ROBBINS, HOT SPRINGS COUNTY FIRE
+        - place: From: Matthew Butler <[email removed]>
+        - dates: Sent: Tuesday, March 17, 2026 10:37 AM
+        - dates: Sent: Tuesday, March 17, 2026 10:32 AM
+        - dates: Sent: Tuesday, March 17, 2026 10:16 AM
+        - dates: sent to you via email on 3/3/2026. The date for comment closes at 5pm MTN 03/20/26.
+        - dates: Sent: Wednesday, March 4, 2026 11:57 AM
+        - dates: Sent: Wednesday, March 4, 2026 10:20 AM
+        - dates: mitigation in 2021 significantly prior to the Wyoming statute requirements. I was not aware there was
+        - dates: Sent: Monday, March 2, 2026 2:32 PM
+- Record 18087, E-Electric, N-Certificate of Public Convenience & Necessity, Open: Application for CPCN
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a BLACK HILLS ENERGY FOR A CERTIFICATE OF PUBLIC CONVENIENCE AND NECESSITY TO CONSTRUCT AND OPERATE THE 115 KV (BRONCO) SUBSTATION AND RELATED FACILITIES ASSOCIATED WITH A MICROSOFT DATA CENTER CAMPUS IN LARAMIE COUNTY, WYOMING
+    - docket numbers: 20003-266-EN-26 (2026-03-13)
+    - order 31541 of 2026-03-23: Notice of Application
+    - filing (downloaded): Application (2026-03-13), scopes/us-wy/work/psc/18087/Application_2026-03-13.pdf
+        - maker or model: Nebraska and Wyoming, relying on native violets for caterpillars and prairie flowers for nectar.
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company
+        - place: in Laramie County, Wyoming
+        - place: Chapter 3, Section 21(c)(i)
+        - place: G. Financial Condition of Cheyenne Light ................................................................ 7
+        - place: Chapter 3, Section 21 (c)(ii)
+        - place: Chapter 3, Section 21(d) – Authority to Serve .................................................................... 14
+        - place: Exhibit 4 Cheyenne Light 2024 Annual Report
+        - place: OF CHEYENNE LIGHT, FUEL AND )
+        - dates: March 13, 2026
+        - dates: Exhibit 4 Cheyenne Light 2024 Annual Report
+        - dates: Facility Expansion Agreement. Once the Bronco Substation is placed in-service Microsoft will
+        - dates: Commission which indicates financial soundness. See Cheyenne Light’s 2024 Annual Report,
+        - dates: Cheyenne Light plans to have the Bronco Substation in-service in the second quarter of
+        - dates: 2027. In order to ensure project completion by the planned in-service date, Cheyenne Light is
+        - dates: requesting consideration of this Application on or before June 16, 2026. The following are
+        - dates: Start of Construction Q2 2026
+    - filing (downloaded): Exhibit 1 - Direct Testimony of Ron Wilgers (2026-03-13), scopes/us-wy/work/psc/18087/Exhibit_1_Direct_Testimony_of_Ron_Wilgers_2026-03-13.pdf
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company
+        - place: in Laramie County, Wyoming
+        - place: 22 Cheyenne Light:
+        - place: 19 Cheyenne Light system.
+        - place: 21 A. Cheyenne Light has been working with the Microsoft Corporation (“Microsoft”), who is
+        - place: 22 seeking to expand its data center operations in the Cheyenne, Wyoming area. Cheyenne
+        - place: 1 expanded data center operations in east Cheyenne. Microsoft will be responsible for the
+        - place: 8 electric utility subsidiaries, including Cheyenne Light, within the Electric Strategy,
+        - dates: March 13, 2026
+        - dates: My commission expires June 22, 2029
+    - filing (downloaded): Exhibit 4 - Cheyenne Light 2024 Annual Report (2026-03-13), scopes/us-wy/work/psc/18087/Exhibit_4_Cheyenne_Light_2024_Annual_Report_2026-03-13.pdf
+        - maker or model: 40 Portland General Electric 435,000
+        - size: Historicals include MS, forecasted values only include first 35MW MS
+        - size: Year KW kWh Wind generation is a joint ownership with affiliate Black Hills Power (BHP). Cheyenne Light, Fuel and Power owns 20MW (38%) and BHP owns the other 32.5MW.
+        - place: Required Pursuant to WPSC Rule Chapter 3, Section 32
+        - place: Cheyenne, WY 82002
+        - place: Exact legal name of reporting company: Cheyenne Light, Fuel and Power Company
+        - place: City, state and ZIP code: Cheyenne, WY 82001
+        - place: Section 30, Confidentiality of Information. All confidential information must be clearly labeled as such and
+        - place: Cheyenne Light, Fuel and Power Company
+        - place: Laramie County: Cheyenne
+        - place: City, State, ZIP Code: Cheyenne, WY 82001
+        - dates: Report for the calendar year ended December 31, 2024
+        - dates: Original Filing 4/30/2025
+        - dates: Reporting Year: 2024 4/30/2025
+        - dates: Total number of Wyoming customers as of December 31, 2024: 45,692
+        - dates: Total number of active Wyoming meters as of December 31, 2024: 45,103
+        - dates: Kimberly F. Nooney 2023 - present, PO Box 1400, Rapid City, SD 57709-1400
+        - dates: Plant In Service
+        - dates: 2024 Allocation Factor Wyoming
+    - filing (downloaded): Exhibit 5 - Bronco Substation Layout (2026-03-13), scopes/us-wy/work/psc/18087/Exhibit_5_Bronco_Substation_Layout_2026-03-13.pdf
+    - filing (downloaded): Exhibit 6 - Transmission Line Layout (2026-03-13), scopes/us-wy/work/psc/18087/Exhibit_6_Transmission_Line_Layout_2026-03-13.pdf
+        - dates: BACKGROUND IMAGERY CAPTURED FROM GOOGLE EARTH [DEC 2025]
+        - dates: A 2025-12-29 DRAWING CREATED BLY BLY SMF [2025-12-29]
+- Record 18053, C-Co-Op & REA Electric, A-Authority, Open: Bridger Valley Electric Association WFMP
+    - caption: IN THE MATTER OF THE APPLICATION OF BRIDGER VALLEY ELECTRIC ASSOCIATION, INC. FOR APPROVAL OF ITS WILDFIRE MITIGATION PLAN PURSUANT TO W.S. §§ 37-3-401 ET SEQ
+    - docket numbers: 10013-65-CA-26 (2026-01-26)
+    - order 31449 of 2026-01-29: Notice of Application
+    - filing (downloaded): Application Wildfire Mitigation Plan (2026-01-26), scopes/us-wy/work/psc/18053/Application_Wildfire_Mitigation_Plan_2026-01-26.pdf
+    - filing (downloaded): 2025 Wildfire Mitigation Plan (2026-01-26), scopes/us-wy/work/psc/18053/2025_Wildfire_Mitigation_Plan_2026-01-26.pdf
+        - maker or model: processes and procedures detailed in the National Response Framework (NRF), National Disaster
+        - maker or model: Recovery Framework, as well as serving as a guide for all municipal Emergency Operations
+        - maker or model: The EOP provides the framework for interaction with other county and municipal governments,
+        - maker or model: notified within 30 days of maintenance completion (BLM 2020). Federal agencies routinely
+        - maker or model: Management component of the National Response Framework. A representative from
+        - maker or model: framework of the National Interagency Fire Center (NIFC). They manage resources,
+        - maker or model: BLM 2005, Utah Land Use Plan Amendment for Fire and Fuels Management
+        - maker or model: BLM 2018, Green River District Fire Management Plan. On file at BLM office.
+        - place: 2.2 Uinta County .................................................................................................................7
+        - place: 2.3 Lincoln County...............................................................................................................8
+        - place: 2.4 Sweetwater County .......................................................................................................8
+        - place: Section 1: Introduction
+        - place: Section 2: Existing Wildfire Planning
+        - place: Section 3: Coordination with Outside Entities
+        - place: Section 4: Wildfire Risk Analysis
+        - place: Section 5: Wildfire Prevention Strategies and Protocols
+        - dates: DATE: July, 2025
+        - dates: 2025 Wyoming Wildfire Mitigation Plan
+        - dates: July, 2025 V1 Solutions Original document adopted and submitted in 2025
+        - dates: 2025, the Governor signed House Bill 0192 Public Utilities-Wildfire Mitigation and Liability Limits,
+        - dates: Plan and the BVEA Board of Directors duly adopted the Plan on 07/08/2025. All sections of the
+        - dates: https://www.wyoleg.gov/Legislation/2025/HB0192
+        - dates: As of 2024, Uinta County is home to approximately 20,700 people (United States Census Bureau
+        - dates: 2020). It occupies approximately 2,088 square miles (1,336,320 acres) of land in the
+    - filing (downloaded): Revised_BVEA 2026 WWMP (2026-03-26), scopes/us-wy/work/psc/18053/Revised_BVEA_2026_WWMP_2026-03-26.pdf
+        - maker or model: processes and procedures detailed in the National Response Framework (NRF), National Disaster
+        - maker or model: Recovery Framework, as well as serving as a guide for all municipal Emergency Operations
+        - maker or model: The EOP provides the framework for interaction with other county and municipal governments,
+        - maker or model: notification within 30 days of maintenance completion (BLM 2020). Federal agencies
+        - maker or model: Management component of the National Response Framework. A representative from
+        - maker or model: framework of the National Interagency Fire Center (NIFC). They manage resources,
+        - maker or model: V e g e ta ti on M an a ge m e n t : A broad term that includes tree pruning; brush removal through
+        - maker or model: BLM 2005, Utah Land Use Plan Amendment for Fire and Fuels Management
+        - place: 2.2 Uinta County..........................................................................................................7
+        - place: 2.3 Lincoln County .......................................................................................................8
+        - place: 2.4 Sweetwater County ................................................................................................8
+        - place: Section 1: Introduction
+        - place: Section 2: Existing Wildfire Planning
+        - place: Section 3: Coordination with Outside Entities
+        - place: Section 4: Wildfire Risk Analysis
+        - place: Section 5: Wildfire Prevention Strategies and Protocols
+        - dates: 2025 Wyoming Wildfire Mitigation Plan
+        - dates: July, 2025 V1 Solutions Original document adopted and submitted in 2025
+        - dates: Plan and the BVEA Board of Directors duly adopted the Plan on 07/08/2025. All sections of the
+        - dates: As of 2024, Uinta County has about 20,700 residents (United States Census Bureau 2020). It
+        - dates: In 2022, Uinta County adopted the Wyoming Region 4 Hazard Mitigation Plan (WR4HMP) to
+        - dates: As of 2023, Sweetwater County has approximately 41,000 residents. While the county does not
+        - dates: currently have a CWPP, it has a County Emergency Operations Plan 2024 (EOP). The EOP
+        - dates: concerning activities within the utility rights-of-way (ROWs) (USFS 2020).
+    - filing (downloaded): Revised_BVEA 2026 WWMP.pdf (2026-03-31), scopes/us-wy/work/psc/18053/Revised_BVEA_2026_WWMP_pdf_2026-03-31.pdf
+        - maker or model: processes and procedures detailed in the National Response Framework (NRF), National Disaster
+        - maker or model: Recovery Framework, as well as serving as a guide for all municipal Emergency Operations
+        - maker or model: The EOP provides the framework for interaction with other county and municipal governments,
+        - maker or model: notification within 30 days of maintenance completion (BLM 2020). Federal agencies
+        - maker or model: Management component of the National Response Framework. A representative from
+        - maker or model: framework of the National Interagency Fire Center (NIFC). They manage resources,
+        - maker or model: BLM 2005, Utah Land Use Plan Amendment for Fire and Fuels Management
+        - maker or model: BLM 2018, Green River District Fire Management Plan. On file at BLM office.
+        - place: 2.2 Uinta County.......................................................................................................... 7
+        - place: 2.3 Lincoln County ....................................................................................................... 8
+        - place: 2.4 Sweetwater County ................................................................................................ 8
+        - place: Section 1: Introduction
+        - place: Section 2: Existing Wildfire Planning
+        - place: Section 3: Coordination with Outside Entities
+        - place: Section 4: Wildfire Risk Analysis
+        - place: Section 5: Wildfire Prevention Strategies and Protocols
+        - dates: 2025 Wyoming Wildfire Mitigation Plan
+        - dates: July, 2025 V1 Solutions Original document adopted and submitted in 2025
+        - dates: Plan and the BVEA Board of Directors duly adopted the Plan on 07/08/2025. All sections of the
+        - dates: As of 2024, Uinta County has about 20,700 residents (United States Census Bureau 2020). It
+        - dates: In 2022, Uinta County adopted the Wyoming Region 4 Hazard Mitigation Plan (WR4HMP) to
+        - dates: As of 2023, Sweetwater County has approximately 41,000 residents. While the county does not
+        - dates: currently have a CWPP, it has a County Emergency Operations Plan 2024 (EOP). The EOP
+        - dates: concerning activities within the utility rights-of-way (ROWs) (USFS 2020).
+    - filing (downloaded): Revised_BVEA_2026WWMP (2026-05-11), scopes/us-wy/work/psc/18053/Revised_BVEA_2026WWMP_2026-05-11.pdf
+        - maker or model: processes and procedures detailed in the National Response Framework (NRF), National Disaster
+        - maker or model: Recovery Framework, as well as serving as a guide for all municipal Emergency Operations
+        - maker or model: The EOP provides the framework for interaction with other county and municipal governments,
+        - maker or model: notification within 30 days of maintenance completion (BLM 2020). Federal agencies
+        - maker or model: Management component of the National Response Framework. A representative from
+        - maker or model: framework of the National Interagency Fire Center (NIFC). They manage resources,
+        - maker or model: BLM 2005, Utah Land Use Plan Amendment for Fire and Fuels Management
+        - maker or model: BLM 2018, Green River District Fire Management Plan. On file at BLM office.
+        - place: 2.2 Uinta County.......................................................................................................... 7
+        - place: 2.3 Lincoln County ....................................................................................................... 8
+        - place: 2.4 Sweetwater County ................................................................................................ 8
+        - place: of Daggett County and Summit County in Utah, and Sweetwater, Uinta, and Lincoln Counties in
+        - place: Wyoming in Lincoln County for the USFS.
+        - place: 2.2 Uinta County
+        - place: As of 2024, Uinta County has about 20,700 residents (United States Census Bureau 2020). It
+        - place: borders Utah. The county is named after the high Uinta Mountains in nearby Utah.
+        - dates: 2026 Wyoming Wildfire Mitigation Plan
+        - dates: July, 2025 V1 Solutions Original document adopted and submitted in 2025
+        - dates: reviewed the final Plan and BVEA’s Board of Directors duly adopted the Plan on 07/08/2025. All
+        - dates: As of 2024, Uinta County has about 20,700 residents (United States Census Bureau 2020). It
+        - dates: In 2022, Uinta County adopted the Wyoming Region 4 Hazard Mitigation Plan (WR4HMP) to
+        - dates: As of 2023, Sweetwater County has approximately 41,000 residents. While the county does not
+        - dates: currently have a CWPP, it has a County Emergency Operations Plan 2024 (EOP). The EOP
+        - dates: activities within the utility rights-of-way (ROWs) (USFS 2020).
+- Record 18019, E-Electric, A-Authority, Open: Application of Rocky Mountain Power
+    - caption: IN THE MATTER OF THE APPLICATION OF ROCKY MOUNTAIN POWER FOR APPROVAL TO SELL THE SANTA CLARA HYDROELECTRIC GENERATION FACILITIES
+    - docket numbers: 20000-697-EA-25 (2025-12-12)
+    - order 31400 of 2025-12-18: Notice of Application
+    - filing (downloaded): 20000-___-EA-25 RMP Santa Clara Hydro Application 12-12-25.pdf (2025-12-12), scopes/us-wy/work/psc/18019/20000_EA_25_RMP_Santa_Clara_Hydro_Application_12_12_25_pdf_2025-12-12.pdf
+        - size: 5. The Santa Clara Hydroelectric Project consists of the Veyo (0.5 megawatt, “MW”),
+        - size: Sand Cove (0.8 MW), and Gunlock (0.75 MW) generating plants located on the Santa Clara River
+        - size: capacity of 0.5 MW and generated 221 megawatt-hours (“MWh”) in 2024, the Sand Cove plant
+        - size: built in 1926 with a generation capacity of 0.8 MW generated 1,192 MWh in 2024, and the
+        - size: Gunlock plant built in 1917 with a generation capacity of 0.75 MW generated 777 MWh in 2024.9
+        - size: years or more. This overall 2.05 MW of generation capacity represents a de minimis amount of
+        - size: PacifiCorp’s overall portfolio, which consists of 11,700 MW of Company-owned hydroelectric,
+        - place: real property to the Washington County Water Conservancy District (“District”), under
+        - place: Commission Rule Chapter 3, Section 21(f).
+        - place: business in Wyoming is 2840 East Yellowstone Highway, Casper, Wyoming 82602.
+        - place: Cheyenne, Wyoming 82001
+        - place: Washington County, Utah’s water needs. The district manages reservoirs, pipelines, wells, water
+        - place: 12. The total amount to be collected from Washington County Water Conservancy
+        - place: Order (Sept. 4, 2013); Wyoming Public Service Commission Rules Chapter 3, Section 21.
+        - place: 23. The Santa Clara Project is located in Washington County, Utah. Accordingly, there
+        - dates: 13. As of September 30, 2025, the Santa Clara Project assets had a total-Company net
+        - dates: capacity of 0.5 MW and generated 221 megawatt-hours (“MWh”) in 2024, the Sand Cove plant
+        - dates: built in 1926 with a generation capacity of 0.8 MW generated 1,192 MWh in 2024, and the
+        - dates: Gunlock plant built in 1917 with a generation capacity of 0.75 MW generated 777 MWh in 2024.9
+        - dates: wind, natural gas, coal, solar, and geothermal resources. In calendar year 2024, the total Company-
+        - dates: PacifiCorp 2024 FERC Form 1.
+        - dates: million in operations and maintenance expense for the Santa Clara Project from 2020 through
+        - dates: Respectfully submitted this 12th day of December, 2025.
+    - filing (downloaded): Staff Memo (2026-03-26), scopes/us-wy/work/psc/18019/Staff_Memo_2026-03-26.pdf
+        - size: The Santa Clara Project consists of the Veyo (0.5 MW), Sand Cove (0.8 MW), and Gunlock (0.75
+        - size: The sale will result in an estimated reduction of generation capacity of 2.05 MW based on 2024
+        - size: (b) 500 kW Veyo generating unit; (c) existing 30-inch-diameter, 13,250-foot-long penstock; (d)
+        - size: from 22 inches to 30 inches; and (f) the 750 kW Gunlock generating unit.
+        - size: generation capacity of 0.5 MW and generated 221 MWh in 2024, the Sand Cove plant built
+        - size: in 1926 with a generation capacity of 0.8 MW generated 1,192 MWh in 2024, and the
+        - size: Gunlock plant built in 1917 with a generation capacity of 0.75 MW generated 777 MWh
+        - size: almost 100 years or more. The Company states the overall 2.05 MW of generation capacity
+        - place: Section 21(f) of the Commission’s Rules. PacifiCorp requests a Commission order approving the
+        - place: • Compliance with Commission Rule Chapter 3, Section 21(f); and
+        - place: Commission Rule Chapter 1, Section 3(xli)(A) provides:
+        - place: Commission Rule Chapter 3, Section 21(f) provides:
+        - place: Compliance with Commission Rule Chapter 3, Section 21(f)
+        - place: The Santa Clara Project is in Washington County, Utah. Accordingly, the Company states
+        - dates: Date: March 26, 2026
+        - dates: On December 12, 2025, Rocky Mountain Power (RMP or the Company) submitted an application
+        - dates: The Commission issued its Notice of Application on December 18, 2025, setting a January 16,
+        - dates: 2026, deadline for public comments, statements, protests, intervention petitions, or requests for a
+        - dates: The sale will result in an estimated reduction of generation capacity of 2.05 MW based on 2024
+        - dates: data and has averaged 2,353 MWh of annual generation from 2020 through 2024. The plants have
+        - dates: credit of $150,000 thereby bringing the net sale price to $320,000. As of September 30, 2025, the
+        - dates: generation capacity of 0.5 MW and generated 221 MWh in 2024, the Sand Cove plant built
+    - filing (downloaded): Open Meeting Minutes 04-02-26 (2026-09-22), scopes/us-wy/work/psc/18019/Open_Meeting_Minutes_04_02_26_2026-09-22.pdf
+        - dates: Thursday, April 2, 2026
+        - dates: September 4, 2025, and September 23, 2025, as prepared by Jozy Kline.
+        - dates: Company’s April 18, 2025, Compliance Filing and the Company’s responses thereto.
+        - dates: 2026. Stacy Splittstoesser presented the Compliance Filing and responses to CS concerns.
+        - dates: Nicholes Siler and Nathan Brennan, CS, prepared a technical Memo dated March 26, 2026.
+        - dates: its April 23, 2026, Open Meeting. At that time, the Commission plans to receive public
+        - dates: The Commission rescheduled deliberations for this matter to April 7, 2026.
+        - dates: Next Regular Open Meeting: April 7, 2026.
+- Record 18007, E-Electric, A-Authority, Open: Joint Application for Wildfire Mitigation
+    - caption: IN THE MATTER OF THE JOINT APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY DBA BLACK HILLS ENERGY AND BLACK HILLS POWER, INC DBA BLACK HILLS ENERGY FOR APPROVAL OF ITS WILDFIRE MITIGATION PLAN PURSUANT TO WYOMING STATUTE §§ 37-3-401 ET SEQ
+    - docket numbers: 20002-146-EA-25 (2025-11-07), 20003-262-EA-25 (2025-11-07)
+    - order 31759 of 2026-08-04: Order Granting Motion for Admission Pro Hac Vice
+    - order 31689 of 2026-06-24: Order Confirming Continuance
+    - order 31688 of 2026-06-24: Order Confirming Continuance
+    - order 31687 of 2026-06-24: Order Confirming Continuance
+    - order 31594 of 2026-04-29: Letter Order
+    - order 31593 of 2026-04-29: Letter Order
+    - filing (downloaded): Application (2025-11-07), scopes/us-wy/work/psc/18007/Application_2025-11-07.pdf
+        - place: OF CHEYENNE LIGHT, FUEL AND POWER ) Docket No. 20003-___-EA-25 and
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: 1. Cheyenne Light’s legal name is Cheyenne Light, Fuel and Power Company, with
+        - place: a principal place of business located at 1301 W. 24 th Street, Cheyenne, Wyoming, 82001.
+        - place: Cheyenne Light is a wholly owned subsidiary of Black Hills Corporation, which operates as a
+        - place: holding company under the Public Utility Holding Company Act of 2005. Cheyenne Light
+        - place: conducts business within its service area, in and around the city of Cheyenne, under the trade
+        - place: name of Black Hills Energy. Cheyenne Light is a public utility as described in Wyo. Stat. § 37-
+        - dates: 3. On March 6, 2025, Wyoming Governor Mark Gardon signed into law 2025 House
+        - dates: Wyo. Stat. §§ 37-3-401 et seq. and became effective on July 1, 2025.
+        - dates: March 9, 2026.
+        - dates: Dated this 7th day of November, 2025.
+        - dates: Dated this _ r aay of November 2025.
+        - dates: Subscribed and sworn to before me thi;}~ day ofNovember 2025.
+        - dates: My commission explrea June 22. 2028
+    - filing (downloaded): Exhibit 1 - Direct Testimony of Steven C. Dunn (2025-11-07), scopes/us-wy/work/psc/18007/Exhibit_1_Direct_Testimony_of_Steven_C_Dunn_2025-11-07.pdf
+        - maker or model: 21 can impact the ability to perform work within a given time frame. Those factors can
+        - maker or model: 10 framework and related terminology in the WMP are generally consistent with plans and
+        - maker or model: 21 guarantee exact communication timeframes due to the fluid and rapidly changing nature
+        - maker or model: 16 critical infrastructure sector framework. This framework includes (but is not limited to)
+        - maker or model: CISA critical infrastructure sector framework and fall into categories such as: Emergency Services (fire, law
+        - place: In the Matter of the Joint Application of Cheyenne Light, Fuel and Power Company d/b/a Black
+        - place: Attachment SCD-4 Stakeholder Direct Notice of Filing - Cheyenne Light
+        - place: Attachment SCD-6 Map of PSPS Affected Areas – Cheyenne Light
+        - place: Black Hills Cheyenne Light and Black Hills Power
+        - place: Cheyenne Light Cheyenne Light, Fuel and Power Company
+        - place: 9 Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”)
+        - place: 24 for both Black Hills Power and Cheyenne Light. I begin by providing background on
+        - place: 19  Attachment SCD-4 Stakeholder Direct Notice of Filing - Cheyenne Light
+        - dates: November 7, 2025
+        - dates: 6 In October of 2024, I was promoted to my current role as Vice President of
+        - dates: 15  Attachment SCD-1 2025 Wildfire Mitigation Plan
+        - dates: 12 A. In 2025, the Wyoming legislature passed HB0192, which requires public utilities to
+        - dates: See Wyo. Stat. §§ 37-3-403(a) and 37-3-404(a) (2025).
+        - dates: 15 A. Yes. Black Hills’ WMP was first published in June of 2024. However, Black Hills
+        - dates: 19 WAS FIRST PUBLISHED IN 2024?
+        - dates: 20 A. Yes. After extensive planning and preparation throughout 2024 and the first half of 2025,
+    - filing (downloaded): Attachment SCD-1 - Wyoming Wildfire Mitigation Plan (2025-11-07), scopes/us-wy/work/psc/18007/Attachment_SCD_1_Wyoming_Wildfire_Mitigation_Plan_2025-11-07.pdf
+        - maker or model: 765 800 11.6ft 11.7ft 11.9ft 12.1ft 12.2ft 12.4ft 12.6ft 12.8ft 13.0ft 13.1ft 13.3ft 13.5ft 13.7ft 13.9ft 14.1ft 14.3ft
+        - maker or model: 345 362 19 4.3ft 4.3ft 4.4ft 4.5ft 4.6ft 4.7ft 4.8ft 4.9ft 5.0ft 5.1ft 5.2ft 5.3ft 5.4ft 5.5ft 5.6ft 5.7ft
+        - maker or model: 287 302 5.2ft 5.3ft 5.4ft 5.5ft 5.6ft 5.7ft 5.8ft 5.9ft 6.1ft 6.2ft 6.3ft 6.4ft 6.5ft 6.6ft 6.8ft 6.9ft
+        - maker or model: 230 242 4.0ft 4.1ft 4.2ft 4.3ft 4.3ft 4.4ft 4.5ft 4.6ft 4.7ft 4.8ft 4.9ft 5.0ft 5.1ft 5.2ft 5.3ft 5.4ft
+        - maker or model: 161* 169 2.7ft 2.7ft 2.8ft 2.9ft 2.9ft 3.0ft 3.0ft 3.1ft 3.2ft 3.3ft 3.3ft 3.4ft 3.5ft 3.6ft 3.7ft 3.8ft
+        - maker or model: 138* 145 2.3ft 2.3ft 2.4ft 2.4ft 2.5ft 2.5ft 2.6ft 2.7ft 2.7ft 2.8ft 2.8ft 2.9ft 3.0ft 3.0ft 3.1ft 3.2ft
+        - maker or model: 115* 121 1.9ft 1.9ft 1.9ft 2.0ft 2.0ft 2.1ft 2.1ft 2.2ft 2.2ft 2.3ft 2.3ft 2.4ft 2.5ft 2.5ft 2.6ft 2.7ft
+        - maker or model: 88* 100 1.5ft 1.5ft 1.6ft 1.6ft 1.7ft 1.7ft 1.8ft 1.8ft 1.8ft 1.9ft 1.9ft 2.0ft 2.0ft 2.1ft 2.2ft 2.2ft
+        - place: W i l d f i r e M i t i g a Cheyenne
+        - place: Electric) and Cheyenne Light, Fuel and Power Company
+        - place: (Cheyenne Light or Wyoming Electric).
+        - place: Black Hills Power Cheyenne Light BHCOE
+        - place: • Rapid City • Cheyenne • Pueblo
+        - place: the risk of higher physical damage and financial approach are described in Section 2.
+        - place: High” as described in Section 2.1.1.
+        - place: assessments (Section 2), that are incorporated into our
+        - dates: Updated November 2025
+        - dates: reduce the potential for utility equipment-caused 2024, Black Hills Energy had approximately
+        - dates: Figure 3: Increased size of wildfires and total acres burned, 1983-2024��������������������������������������������������������������������������������8
+        - dates: Figure 6: Colorado Electric HFA assessment map (2021)������������������������������������������������������������������������������������������������������16
+        - dates: Figure 7: Wyoming Electric HFA assessment map (2021)�����������������������������������������������������������������������������������������������������16
+        - dates: Figure 8: South Dakota Electric HFA assessment map (2021)����������������������������������������������������������������������������������������������16
+        - dates: Table 9: Pole risk assessment within HFAs for distribution poles with primary wire attachments (October, 2022)����������17
+        - dates: wildfire risk considerations. increased over the period between 1983 to 2024
+    - filing (downloaded): Attachment SCD-2 - Wildfire Mitigation Plan Compliance Matrix (2025-11-07), scopes/us-wy/work/psc/18007/Attachment_SCD_2_Wildfire_Mitigation_Plan_Compliance_Matrix_2025-11-07.pdf
+        - place: 37-3-403(a)(i) Service Territory A description of the electric utility's service territory and the areas within the service territory or Section 2.2 - Service Territory, Figures
+        - place: 37-3-403(a)(ii) Inspect and Operate A description of the procedures, standards and schedules that the electric utility will use to inspect and Section 3.2 – Line Patrol
+        - place: operate its transmission and distribution infrastructure, if any Section 3.3 – Pole Inspections
+        - place: Section 5.3 – Equipment Operations
+        - place: 37-3-403(a)(iii) Vegetation Management A description of the procedures and standards that the electric utility will use to perform vegetation Section 3.1 – Vegetation Management
+        - place: 37-3-403(a)(iv) Integrity Programs A description of proposed modifications, replacements and upgrades to facilities and preventative Section 4.0 – Integrity Programs
+        - place: 37-3-403(a)(vi) Shared facilities A description of how the electric utility will coordinate with other electric utilities regarding any Section 5.6.3 – Communication and
+        - place: 37-3-403(a)(viii) System Restoration A description of the procedures the electric utility intends to use to restore its electrical system in the Section 5.9 Recovery, restoration and
+    - filing (downloaded): Attachment SCD-3 - Stakeholder Input Meetings (2025-11-07), scopes/us-wy/work/psc/18007/Attachment_SCD_3_Stakeholder_Input_Meetings_2025-11-07.pdf
+        - place: March 26, 2025 Mayor of Cheyenne Inform, seek feedback for Presentation
+        - place: March 28, 2025 Laramie County Commissioners Inform, seek feedback for Phone call
+        - place: April 2, 2025 Laramie County Emergency Management Discuss PSPS plan 1:1 conversation
+        - place: April 17, 2025 Laramie County Emergency Management Follow-up meeting to discuss In-person meeting
+        - place: Cheyenne Board of Public Utilities planning for Emergency
+        - place: Cheyenne Fire and Rescue (city) preparedness
+        - place: Cheyenne Police Dept.
+        - place: Cheyenne Regional Medical Center
+        - dates: March 26, 2025 Mayor of Cheyenne Inform, seek feedback for Presentation
+        - dates: March 28, 2025 Laramie County Commissioners Inform, seek feedback for Phone call
+        - dates: April 2, 2025 Laramie County Emergency Management Discuss PSPS plan 1:1 conversation
+        - dates: April 17, 2025 Laramie County Emergency Management Follow-up meeting to discuss In-person meeting
+        - dates: May 14, 2025 American Red Cross Wildfire Mitigation Plan Black Hills Wildfire Safety
+        - dates: June 17, 2025 Laramie County Commissioners Follow-up meeting to discuss In-person workshop
+        - dates: June 28, 2025 Community members and rural fire Engage community, neighbors Community picnic, public
+        - dates: July 10, 2025 911 Dispatch Discuss Emergency PSPS plan Meeting with Weston County
+- Record 17991, E-Electric, A-Authority, Open: 20000-___-EA-25
+    - caption: IN THE MATTER OF THE APPLICATION OF ROCKY MOUNTAIN POWER FOR A WAIVER OF THE SOLICITATION REQUIREMENTS FOR A SIGNIFICANT ENERGY RESOURCE AND ACKNOWLEDGEMENT OF THE POWER PURCHASE AGREEMENT
+    - docket numbers: 20000-696-EA-25 (2025-10-22), 45000-167-IA-25 (2025-12-09), 45001-76-IA-25 (2025-12-05)
+    - order 31822 of 2026-09-15: Order
+    - order 31585 of 2026-04-27: Order Granting Petition for Confidential Treatment and Protective Order
+    - order 31425 of 2026-01-05: Special Order Authorizing One Commissioner and/or Presiding Officer to Conduct Public Hearing
+    - order 31424 of 2026-01-05: Order Authorizing Intervention - WIEC
+    - order 31337 of 2025-11-12: Notice of Application
+    - filing (downloaded): Exhibit 1_0 Application.pdf (2025-10-22), scopes/us-wy/work/psc/17991/Exhibit_1_0_Application_pdf_2025-10-22.pdf
+        - size: MW, the integrated energy storage system enables flexible operation from 100 to 500 MW for up
+        - size: more than 100 MW. The Company is seeking a waiver of the required solicitation process because
+        - place: (“Commission”) administrative rules, Chapter 3, Section 31, the Company doing business as
+        - place: Cheyenne, Wyoming 82001
+        - place: elsewhere. Furthermore, according to US SFR’s October 2024 Wyoming Section 109 Permit
+        - place: See Kemmerer Unit 1 Section 109 Permit Application available at: https://deq.wyoming.gov/industrial-siting-
+        - place: project under administrative rule Chapter 3, Section 21(f).
+        - dates: 6. On June 2, 2021, the Company, TerraPower, and Wyoming Governor Mark Gordon
+        - dates: (“ARDP”). The commercial operation date is currently scheduled for the fall of 2031, with
+        - dates: TerraPower’s construction of the energy island anticipated to begin in late 2025.
+        - dates: 10. Additionally, in 2024, the state of Wyoming enacted a new statute (Wyo. Stat. § 37-
+        - dates: 2-136) that went into effect on July 1, 2024, requiring public utilities to comply with requirements
+        - dates: cost component of revenue requirement starting in fall 2031 when the KU1 project reaches
+        - dates: commercial operation.
+        - dates: be in place. TerraPower needs a path to commercial operation that avoids limiting potential output,
+    - filing (downloaded): Erratum Link Direct Testimony REDACTED CLEAN.pdf (2026-02-19), scopes/us-wy/work/psc/17991/Erratum_Link_Direct_Testimony_REDACTED_CLEAN_pdf_2026-02-19.pdf
+        - units: 21 units beyond the KU1 project’s expected commercial operation date. Should there be
+        - size: 17 megawatt (“MW”) sodium fast reactor coupled with a molten salt integrated energy
+        - size: 19 of 345 MW, the integrated energy storage system enables flexible operation from 100
+        - size: 20 to 500 MW for up to 5.5 hours.
+        - size: 12 molten salt energy storage that enables flexible 100 to 500 MW operation based on
+        - size: 9 500 MW) can shift the marginal resource to a lower cost generator,
+        - size: 5 project is a large facility with output up to 500 MW, this
+        - dates: February 2026
+        - dates: 8 position in May 2024. I have held several analytical and leadership positions
+        - dates: 22 preferred portfolio in the Company’s 2025 IRP.
+        - dates: 14 A. On June 2, 2021, the Company, TerraPower, and Wyoming Governor Mark Gordon
+        - dates: Wyoming.” June 2, 2021. https://www.pacificorp.com/about/newsroom/news-releases/pc-tp-announce-
+        - dates: advanced-nuclear-technology-wyoming.html (accessed 9/2/2025).
+        - dates: 3 successful, TerraPower needs a path to reach commercial operation without limiting its
+        - dates: 22 for completion until 2031?
+    - filing (downloaded): Erratum Link Direct Testimony REDACTED REDLINE.pdf (2026-02-19), scopes/us-wy/work/psc/17991/Erratum_Link_Direct_Testimony_REDACTED_REDLINE_pdf_2026-02-19.pdf
+        - units: 21 units beyond the KU1 project’s expected commercial operation date. Should there be
+        - size: 17 megawatt (“MW”) sodium fast reactor coupled with a molten salt integrated energy
+        - size: 19 of 345 MW, the integrated energy storage system enables flexible operation from 100
+        - size: 20 to 500 MW for up to 5.5 hours.
+        - size: 12 molten salt energy storage that enables flexible 100 to 500 MW operation based on
+        - size: 10 500 MW) can shift the marginal resource to a lower cost generator,
+        - dates: February 2026
+        - dates: 8 position in May 2024. I have held several analytical and leadership positions
+        - dates: 22 preferred portfolio in the Company’s 2025 IRP.
+        - dates: 14 A. On June 2, 2021, the Company, TerraPower, and Wyoming Governor Mark Gordon
+        - dates: Wyoming.” June 2, 2021. https://www.pacificorp.com/about/newsroom/news-releases/pc-tp-announce-
+        - dates: advanced-nuclear-technology-wyoming.html (accessed 9/2/2025).
+        - dates: 3 successful, TerraPower needs a path to reach commercial operation without limiting its
+        - dates: 22 for completion until 2031?
+    - filing (downloaded): Exhibit 2_1 REDACTED.pdf (2025-10-22), scopes/us-wy/work/psc/17991/Exhibit_2_1_REDACTED_pdf_2025-10-22.pdf
+    - filing (downloaded): Exhibit 2_2 REDACTED.pdf (2025-10-22), scopes/us-wy/work/psc/17991/Exhibit_2_2_REDACTED_pdf_2025-10-22.pdf
+- Record 17935, E-Electric, N-Certificate of Public Convenience & Necessity, Open: CPCN Application
+    - caption: IN THE MATTER OF THE APPLICATION OF ROCKY MOUNTAIN POWER FOR A NON-SITUS CERTIFICATE OF PUBLIC CONVENIENCE AND NECESSITY (CPCN) FOR THE SPANISH FORK-TO-MERCER TRANSMISSION PROJECT LOCATED IN UTAH
+    - docket numbers: 20000-689-EN-25 (2025-08-01), 45000-164-IN-25 (2025-08-13), 45001-75-IN-25 (2025-09-04)
+    - order 31982 of 2026-11-17: Memorandum Opinion, Findings, and Order
+    - order 31609 of 2026-05-05: Notice of Public Deliberation
+    - order 31525 of 2026-03-13: Notice and Order Setting Public Hearing
+    - order 31338 of 2025-11-13: Scheduling Order
+    - order 31295 of 2025-10-20: Order Granting Motion for Admission Pro Hac Vice (Prioleau)
+    - order 31294 of 2025-10-20: Order Authorizing Intervention (WIEC)
+    - filing (downloaded): CPCN Application (2025-08-01), scopes/us-wy/work/psc/17935/CPCN_Application_2025-08-01.pdf
+        - maker or model: aluminum-conductor steel-reinforced cable (“ACSR”) Bittern Conductor framed out to 345-
+        - size: transmission lines and achieve Wasatch Front South flows of 5,562 MW.
+        - size: kV line. The Lakeside II remedial action scheme (“RAS”) is to drop 629 MW
+        - size: of generation for this outage. Once the northbound flows exceed 5,562 MW
+        - place: 3, Section 21(a). Rocky Mountain Power requests an order approving a non-situs certificate
+        - place: Casper, Wyoming 82602.
+        - place: Cheyenne, Wyoming 82001
+        - place: Commission Rule Chapter 3, Section 21(c)(i) to demonstrate compliance with the
+        - place: 16. Pursuant to Commission Rules Chapter 3, Section 21(c)(i) governing
+        - place: Name and Address of the Applicant (Section 21(c)(i)(A)).
+        - place: When They Become Available. ((Section 21(c)(i)(C)).
+        - place: of the Proposed Construction or Acquisition (Section 21(c)(i)(D)).
+        - dates: The Company requests issuance of a final non-situs CPCN by June 1, 2026, to allow
+        - dates: the Company to commence construction in the third quarter of 2026.
+        - dates: The Company’s most recent Commission-approved general rate case occurred in 2024 (Docket No. 20000-671-
+        - dates: Line, Docket No. 20000-631-EN-23 (Record No. 17236), Order Approving Stipulation issued Aug. 15, 2023, ¶
+        - dates: However, the estimated rate impact demonstrates that when the Project enters service in 2028,
+        - dates: 26. Construction is expected to begin in the third quarter of 2026 with the Project
+        - dates: having a target in-service date in the first quarter of 2028.
+        - dates: submitted in this Application by June 1, 2026.
+    - filing (downloaded): RMP Exh 1_0 Erratum Application Clean (2026-01-21), scopes/us-wy/work/psc/17935/RMP_Exh_1_0_Erratum_Application_Clean_2026-01-21.pdf
+        - maker or model: aluminum-conductor steel-reinforced cable (“ACSR”) Bittern Conductor framed out to 345-
+        - size: transmission lines and achieve Wasatch Front South flows of 5,562 MW.
+        - size: kV line. The Lakeside II remedial action scheme (“RAS”) is to drop 629 MW
+        - size: of generation for this outage. Once the northbound flows exceed 5,562 MW
+        - place: 3, Section 21(a). Rocky Mountain Power requests an order approving a non-situs certificate
+        - place: Casper, Wyoming 82602.
+        - place: Cheyenne, Wyoming 82001
+        - place: Commission Rule Chapter 3, Section 21(c)(i) to demonstrate compliance with the
+        - place: 16. Pursuant to Commission Rules Chapter 3, Section 21(c)(i) governing
+        - place: Name and Address of the Applicant (Section 21(c)(i)(A)).
+        - place: When They Become Available. ((Section 21(c)(i)(C)).
+        - place: of the Proposed Construction or Acquisition (Section 21(c)(i)(D)).
+        - dates: The Company requests issuance of a final non-situs CPCN by June 1, 2026, to allow
+        - dates: the Company to commence construction in the third quarter of 2026.
+        - dates: The Company’s most recent Commission-approved general rate case occurred in 2024 (Docket No. 20000-671-
+        - dates: Line, Docket No. 20000-631-EN-23 (Record No. 17236), Order Approving Stipulation issued Aug. 15, 2023, ¶
+        - dates: However, the estimated rate impact demonstrates that when the Project enters service in 2028,
+        - dates: 26. Construction is expected to begin in the third quarter of 2026 with the Project
+        - dates: having a target in-service date in the first quarter of 2028.
+        - dates: submitted in this Application by June 1, 2026.
+    - filing (downloaded): RMP Exh 1_0 Erratum Application Redline (2026-01-21), scopes/us-wy/work/psc/17935/RMP_Exh_1_0_Erratum_Application_Redline_2026-01-21.pdf
+        - maker or model: aluminum-conductor steel-reinforced cable (“ACSR”) Bittern Conductor framed out to 345-
+        - size: transmission lines and achieve Wasatch Front South flows of 5,562 MW.
+        - size: kV line. The Lakeside II remedial action scheme (“RAS”) is to drop 629 MW
+        - size: of generation for this outage. Once the northbound flows exceed 5,562 MW
+        - place: 3, Section 21(a). Rocky Mountain Power requests an order approving a non-situs certificate
+        - place: Casper, Wyoming 82602.
+        - place: Cheyenne, Wyoming 82001
+        - place: Commission Rule Chapter 3, Section 21(c)(i) to demonstrate compliance with the
+        - place: 16. Pursuant to Commission Rules Chapter 3, Section 21(c)(i) governing
+        - place: Name and Address of the Applicant (Section 21(c)(i)(A)).
+        - place: When They Become Available. ((Section 21(c)(i)(C)).
+        - place: of the Proposed Construction or Acquisition (Section 21(c)(i)(D)).
+        - dates: The Company requests issuance of a final non-situs CPCN by June 1, 2026, to allow
+        - dates: the Company to commence construction in the third quarter of 2026.
+        - dates: The Company’s most recent Commission-approved general rate case occurred in 2024 (Docket No. 20000-671-
+        - dates: Line, Docket No. 20000-631-EN-23 (Record No. 17236), Order Approving Stipulation issued Aug. 15, 2023, ¶
+        - dates: However, the estimated rate impact demonstrates that when the Project enters service in 2028,
+        - dates: 26. Construction is expected to begin in the third quarter of 2026 with the Project
+        - dates: having a target in-service date in the first quarter of 2028.
+        - dates: submitted in this Application by June 1, 2026.
+    - filing (downloaded): 20000-689-EN-25 RMP COS Direct Testimony 10-15-25.pdf (2025-10-15), scopes/us-wy/work/psc/17935/20000_689_EN_25_RMP_COS_Direct_Testimony_10_15_25_pdf_2025-10-15.pdf
+        - place: Cheyenne, WY 82002
+        - place: Cheyenne, WY 82001 1407 West North Temple, Suite 320
+        - dates: This is to certify that on October 15, 2025, a true and exact copy of Rocky Mountain
+    - filing (downloaded): RMP Exhibit 2_0 Direct Testimony Shah.pdf (2025-10-15), scopes/us-wy/work/psc/17935/RMP_Exhibit_2_0_Direct_Testimony_Shah_pdf_2025-10-15.pdf
+        - size: 4 overall system on July 10, 2024 at 13,724 MW.
+        - size: 8 designate network resources totaling approximately 1,141 MW to serve network loads
+        - size: 9 and two requests are to designate large network loads totaling approximately 384 MW
+        - size: 3 and the Camp Williams – Steel Mill 345-kV line. In absence of this Project, 1,141 MW
+        - place: 2 substations located in Utah county. The Project consists of the construction of
+        - place: 1 (“Commission”) Rules Chapter 3, Section 21(c)(i) and Wyo. Stat. § 37-2-205.1, related
+        - place: 15 in Utah County to the Mercer 345-kV substation on the west side of I-15 in Utah County
+        - place: 18 Mercer substation both located in Utah County, Utah.
+        - dates: 14 Engineer from 2013 to 2015 and as Principal Engineer from 2015 to 2022 for the
+        - dates: 15 Transmission Planning group before becoming the Director of the same group in 2022.
+        - dates: 8 Company’s long-term transmission planning, its construction by 2028 is both necessary
+        - dates: 4 overall system on July 10, 2024 at 13,724 MW.
+        - dates: 15 A. The Company expects construction to be completed by the first quarter of 2028.
+        - dates: 6 A. Yes, the Company has identified this Project in its 2025 IRP. 3 To continue to provide
+        - dates: PacifiCorp, 2025 IRP, Volume 1 at 84 (Mar. 31, 2025) (available at
+        - dates: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-
+- Record 17891, E-Electric, G-General File, Closed: 2025 Low-Carbon Electricity Report
+    - caption: IN THE MATTER OF THE FILING OF CHEYENNE LIGHT, FUEL AND POWER COMPANY OF ITS 2025 RELIABLE AND DISPATCHABLE LOW-CARBON ELECTRICITY REPORT
+    - docket numbers: 20003-260-EG-25 (2025-07-01)
+    - order 31104 of 2025-08-21: Letter Order
+    - filing (downloaded): 2025 Dispatchable and Reliable Low-Carbon Electricity Report (2025-07-09), scopes/us-wy/work/psc/17891/2025_Dispatchable_and_Reliable_Low_Carbon_Electricity_Report_2025-07-09.pdf
+        - place: Cheyenne, Wyoming 82002
+        - place: Cheyenne Light, Fuel and Power Company (“Cheyenne Light”) provides this 2025 Annual
+        - place: Cheyenne Light has been approached by Carbon GeoCapture
+        - place: Cheyenne Light is partnering with CGC to pursue a demonstration
+        - place: in Cheyenne Light’s request to establish a final Low-Carbon
+        - place: A Division of Cheyenne Light, Fuel & Power
+        - dates: Re: Wyoming Statute § 37-18-102(a)(iv) – 2025 Annual Report
+        - dates: Cheyenne Light, Fuel and Power Company (“Cheyenne Light”) provides this 2025 Annual
+    - filing (downloaded): Open Meeting Minutes 07-24-25 (2025-11-06), scopes/us-wy/work/psc/17891/Open_Meeting_Minutes_07_24_25_2025-11-06.pdf
+        - place: 2. Docket No. 20003-260-EG-25 (Record No. 17891). Filing of Cheyenne Light, Fuel and
+        - place: Wheatland Rural Electric Association and the Town of Chugwater. Commission to
+        - place: 6. Docket No. 20003-254-EK-25 (Record No. 17802). Cheyenne Light, Fuel and Power
+        - place: 7. Docket No. 20003-255-EK-25 (Record No. 17806). Cheyenne Light, Fuel and Power
+        - place: 8. Docket No. 20003-256-EK-25 (Record No. 17807). Cheyenne Light, Fuel and Power
+        - dates: Thursday, July 24, 2025
+        - dates: April 29, 2025, as prepared by Elexess Overbey. (See attached Minutes).
+        - dates: Power Company of its 2025 Reliable and Dispatchable Low-Carbon Electricity
+        - dates: Thursday, July 24, 2025 Page 1
+        - dates: Michelle Bohanan and Kurt Simmons prepared a technical Memo dated July 18, 2025. Josh
+        - dates: of four years. Since its last draw in April of 2022, the Cooperative reduced its debt by $12.2
+        - dates: Luy Luong and Kurt Simmons prepared a technical Memo dated July 16, 2025. Jon
+        - dates: Thursday, July 24, 2025 Page 2
+    - filing (downloaded): Closed Docket Checklist (2026-01-09), scopes/us-wy/work/psc/17891/Closed_Docket_Checklist_2026-01-09.pdf
+- Record 17884, E-Electric, A-Authority, Open: Application Demand Side Management Program Plan
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY DBA BLACK HILLS ENERGY FOR APPROVAL OF THE 2026-2028 DEMAND SIDE MANAGEMENT PROGRAM PLAN
+    - docket numbers: 20003-259-EA-25 (2025-07-01), 45009-33-IA-25 (2025-07-22)
+    - order 31460 of 2026-02-05: Order Dismissing Application and Vacating Procedural Schedule
+    - order 31394 of 2025-12-16: Second Amended Scheduling Order
+    - order 31378 of 2025-12-11: Order Granting Petition for Protective Order
+    - order 31371 of 2025-12-04: Amended Scheduling Order
+    - order 31208 of 2025-09-24: Scheduling Order
+    - order 31093 of 2025-08-14: Special Order Authorizing One Commissioner and/or Presiding Officer to Conduct Public Hearing
+    - filing (downloaded): Application (2025-07-01), scopes/us-wy/work/psc/17884/Application_2025-07-01.pdf
+        - size: DSM Plan is $2,761,654 with an anticipated energy savings of 6,053,530 kilowatt hours.
+        - place: CHEYENNE LIGHT, FUEL AND POWER ) Docket No. 20003-_____-EA-25
+        - place: Cheyenne Light, Fuel and Power Company (“Cheyenne Light” or “Company”) submits
+        - place: Plan (“2026-2028 DSM Plan”). Cheyenne Light respectfully requests approval of this plan by
+        - place: December 1, 2025, for implementation on January 1, 2026. Cheyenne Light provides the
+        - place: 1. Applicant’s legal name is Cheyenne Light, Fuel and Power Company, d/b/a Black
+        - place: Hills Energy with its principal place of business located at 1301 West 24 th Street, Cheyenne,
+        - place: 2. Cheyenne Light is a public utility as described in Wyo. Stat. § 37-1-101
+        - place: pursuant to Wyo. Stat. § 37-2-112. Cheyenne Light provides electric service to the City of
+        - dates: FOR APPROVAL OF THE 2026-2028 DEMAND )
+        - dates: this Application for approval of a three-year 2026-2028 Demand Side Management (“DSM”)
+        - dates: Plan (“2026-2028 DSM Plan”). Cheyenne Light respectfully requests approval of this plan by
+        - dates: December 1, 2025, for implementation on January 1, 2026. Cheyenne Light provides the
+        - dates: 3. The purpose of this filing is to seek Commission approval for the 2026-2028
+        - dates: DSM Plan. Cheyenne Light submits its proposed 2026-2028 DSM Plan as Exhibit 1 to this
+        - dates: 4. On October 2, 2024, Cheyenne Light filed an application requesting Commission
+        - dates: approval of its 2025-2027 Demand Side Management Program Plan (“2025 DSM Plan”). 1 At
+    - filing (downloaded): Exhibit 2 - Direct Testimony of Kaeci S Daniels (2025-07-01), scopes/us-wy/work/psc/17884/Exhibit_2_Direct_Testimony_of_Kaeci_S_Daniels_2025-07-01.pdf
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company, d/b/a Black Hills
+        - place: 4 Cheyenne, Wyoming.
+        - place: 7 providing support for Wyoming utilities, including Cheyenne Light, Fuel and Power
+        - place: 8 (“Cheyenne Light”).
+        - place: 22 for Black Hills Wyoming Gas, LLC and Cheyenne Light.
+        - place: 4 Cheyenne Light to comply with Commission directives in Docket No. 20003-245-EA-24
+        - place: 9 PROGRAMS FOR CHEYENNE LIGHT.
+        - place: 10 A. Cheyenne Light has offered a Demand Side Management program to its customers since
+        - dates: Energy for Approval of the 2026-2028 Demand Side Management Program Plan
+        - dates: V. PROPOSED CHANGES TO THE 2026-2028 DSM PLAN .....................................5
+        - dates: 17 energy education, and studies on various energy resources. In September of 2022, I
+        - dates: 5 (Record No. 17695) and to explain the estimated customer impacts of the proposed 2026-
+        - dates: 6 2028 Demand Side Management Program Plan (“2026-2028 DSM Plan”).
+        - dates: 11 2011. On October 2, 2024, Cheyenne Light submitted an application requesting
+        - dates: 12 Commission approval of its 2025-2027 Demand Side Management Program Plan (“2025
+        - dates: 13 DSM Plan”). The 2025 DSM Plan expanded budget cost categories to include Program
+    - filing (downloaded): Exhibit 3 - Direct Testimony of Jessica J Oliveto (2025-07-01), scopes/us-wy/work/psc/17884/Exhibit_3_Direct_Testimony_of_Jessica_J_Oliveto_2025-07-01.pdf
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company, d/b/a Black Hills
+        - place: Cheyenne Light Cheyenne Light, Fuel and Power
+        - place: Company Cheyenne Light, Fuel and Power
+        - place: 11 A. The Plan was designed by Cheyenne Light in collaboration with The Cadmus Group, an
+        - place: 17 began by identifying the potential of savings opportunities by Cheyenne Light customers
+        - place: 14 A. Cheyenne Light reviewed current measure offerings, updated new and existing measures
+        - place: 17 footprint, Cheyenne Light will continue to offer a suite of programs to its more than
+        - place: 18 45,000 customers in the Cheyenne community. These programs help Cheyenne residents
+        - dates: Energy For Approval of the 2026-2028 Demand Side Management Program Plan
+        - dates: IV. DEVELOPMENT OF THE 2026-2028 DSM PROGRAM PLAN ..............................5
+        - dates: V. 2026-2028 PLAN OVERVIEW ................................................................................... 8
+        - dates: 2022-2024 DSM Plan 2022-2024 Demand Side Management Program Plan
+        - dates: 2025 DSM Plan 2025 Demand Side Management Program Plan
+        - dates: 2026-2028 DSM Plan Proposed 2026-2028 Demand Side Management Program Plan
+        - dates: Plan Cycle 2026 - 2028 Plan Cycle
+        - dates: The Plan Proposed 2026-2028 Demand Side Management Program Plan
+    - filing (downloaded): Exhibit 4 - Direct Testimony of Aquila K Velonis (2025-07-01), scopes/us-wy/work/psc/17884/Exhibit_4_Direct_Testimony_of_Aquila_K_Velonis_2025-07-01.pdf
+        - place: In the Matter of the Application of Black Hills Cheyenne Light, Fuel & Power d/b/a Black Hills
+        - place: 6 (“DR”) savings potential for the service territories of Cheyenne Light, Fuel & Power
+        - place: 7 (“Cheyenne Light”) and Black Hills Wyoming Gas LLC (“BH Wyoming Gas”) in
+        - place: 10 separate program portfolios, one for Cheyenne Light and a separate portfolio for BH
+        - place: 17 A. To develop the Cheyenne Light 2026-2028 DSM Plan, Cadmus reviewed and refined the
+        - place: 19 the potential study results, reviewing Cheyenne Light’s most recent 2022-2024 Plan,
+        - place: 21 Cheyenne Light budget data; conducting an analysis of avoided costs, reviewing current
+        - place: 20 Cheyenne Light programs, evaluation materials, including net-to-gross (“NTG”) values,
+        - dates: Energy for Approval of the 2026-2028 Energy Efficiency Program Plan
+        - dates: IV. 2026-2028 DSM PLAN DEVELOPMENT…………………………………………..5
+        - dates: 1 development of the 2024 Wyoming potential studies and supported the development of
+        - dates: 2 the electric and gas 2026-2028 Energy Efficiency Plans.
+        - dates: 8 A. In my testimony, I will discuss the role Cadmus had in the development of the 2026-2028
+        - dates: 9 Demand Side Management Program Plan (“2026-2028 DSM Plan”) including what
+        - dates: 21 A. I am sponsoring the supporting calculations contained in the 2026-2028 Energy
+        - dates: 1 IV. 2026-2028 DSM PLAN DEVELOPMENT
+    - filing (downloaded): Exhibit 200 Testimony of Greg Wright for CRDC (2025-12-11), scopes/us-wy/work/psc/17884/Exhibit_200_Testimony_of_Greg_Wright_for_CRDC_2025-12-11.pdf
+        - size: 20 5 MW. 1 The Commission inquired of Cheyenne Light regarding the purpose of the 5 MW
+        - size: 21 or above exemption. Cheyenne Light responded by explaining that a 5 MW or above
+        - size: 6 working with PG or TG customers who have over 5 MW of demand. Morris
+        - size: 8 system, and there are 8 to 10 customers who have between 4-5 MW of
+        - size: 9 demand. The two customers who exceed 5 MW of demand have in-house
+        - size: 11 Cheyenne Light set the 5 MW threshold. 2
+        - size: 2 Light removed the 5 MW exemption clause for the PG Class during the rate case in 2022
+        - size: 8 A. No. HFS, as a whole, has a number of premises that do not, and did not, meet the 5 MW
+        - size: 23 since CRDC was supposed to be exempt in 2021 prior to the discontinuance of the 5 MW
+        - size: 7 accumulating to a total load of 6,059 kW. But the loadfactor of this total load is only 37%.
+        - size: 8 From this chart you can see that only customers 2, 3, and 7 exceed 5 MW in total. However,
+        - size: 3 1. Customer must average 5 MW peak load over the 12 months previous to three year
+        - place: CHEYENNE LIGHT, FUEL AND POWER )
+        - place: Cheyenne Renewable Diesel Company LLC
+        - place: Direct Testimony of Greg Wright
+        - place: 2 A. My name is Greg Wright. My principal business address is 12512 Augusta Dr., Kansas
+        - place: 8 HollyFrontier Cheyenne Refining LLC (“HollyFrontier”), now known as Cheyenne
+        - place: 10 Q. ARE YOU A CONSULTANT ONLY FOR THE CHEYENNE FACILITIES?
+        - place: 19 operates a renewable diesel facility or “Unit” located in Cheyenne, Wyoming. As a large
+        - place: 20 industrial customer, CRDC purchases electricity and energy services from Cheyenne Light,
+        - dates: FOR APPROVAL OF THE 2026-2028 ) (Record No. 17884)
+        - dates: December 11, 2025
+        - dates: 24 time CRDC moved to the ICS tariff and remained on that tariff up through August 2020.
+        - dates: 25 Beginning with the September 2020 invoice, Cheyenne Light moved CRDC back to the
+        - dates: 17 A. No. Prior to September 2020, the DSM charge was never applicable to CRDC at this
+        - dates: 20 Q. WHAT CHANGED IN SEPTEMBER 2020 THAT CAUSED THE DSM RIDER TO
+        - dates: 16 A. Yes it is. Through 2012 we were on the same PG rate that we went back to in 2020.
+        - dates: 2 Light removed the 5 MW exemption clause for the PG Class during the rate case in 2022
+- Record 17823, C-Co-Op & REA Electric, A-Authority, Open: Municipal Energy Agency of Nebraska 2022 Integrate
+    - caption: IN THE MATTER OF THE FILING OF CITY OF TORRINGTON'S 2022 INTEGRATED RESOURCE PLAN
+    - docket numbers: 12000-34-CA-25 (2025-05-02)
+    - order 31286 of 2025-10-10: Letter Order Nunc Pro Tunc
+    - order 31091 of 2025-08-14: Letter Order
+    - filing (downloaded): MEAN 2022 Integrated Resource Plan (2025-05-02), scopes/us-wy/work/psc/17823/MEAN_2022_Integrated_Resource_Plan_2025-05-02.pdf
+        - units: technology for all three units at Laramie River Station. The Wyoming Department of
+        - units: selective noncatalytic reduction controls were installed on two units and SCR control on
+        - units: one unit to meet these compliance standards.
+        - units: that consists of three units
+        - units: in common. The three units of the Laramie River Station began commercial operation in 1980 and
+        - units: will now receive a combined 15 MW of capacity and energy from the two units until May 31, 2023.
+        - maker or model: addition to new resources in the short-term time frame. Concurrently, MEAN will solicit
+        - maker or model: 54,912 fixtures were approved to be retrofitted during this time frame. The average
+        - size: Total Requirements Committed Facilities 124.2 MW Oil/Gas MISO (69.5 MW), 18.9% Life of the Power Supply
+        - size: (Participant Owned Generation) SPP (48.3 MW), Agreement for Participant.
+        - size: WEST (6.4 MW)
+        - size: WAPA (2) 124.7 MW Hydroelectric MISO (7.5 MW), 19.0% 9/30/2054
+        - size: SPP (29.1 MW), Tribes agreements terminate
+        - size: WEST (88.1 MW) on one-year notice.
+        - size: Whelan Energy Center Unit 2 80 MW Coal SPP 12.2% Later of life of the Project
+        - size: WAPA Displacement Agreement (3) 61.9 MW Hydroelectric WECC 9.4% 5/31/2029
+        - size: Walter Scott Energy Center Unit 4 56.0 MW Coal MISO 8.5% Life of Unit
+        - size: Walter Scott Energy Center Unit 4 3.2 MW Coal MISO 0.49% Termination of Waverly’s SSM.
+        - size: Cooper Nuclear Station 26 MW Nuclear SPP 4.0%
+        - size: Gerald Gentleman Station 24 MW Coal SPP 3.7%
+        - place:  Resource choice selection (EPAct 1992 section 114)
+        - place: Laramie River Station Unit 1 9.9 MW Coal SPP 1.5% Life of Project
+        - place: Laramie River Station Unit 2 & Unit 3 18.6 MW Coal WECC 2.8% Life of Project
+        - place: any further action to develop and submit plans under Clean Air Act section 111(d) with
+        - place: On August 3, 2015, EPA released its final Clean Power Plan under Section 111(d) of the
+        - place: plant to comply with MATS. Laramie River Station completed installation of equipment in
+        - place: Laramie River Station that required installation of selective catalytic reduction (“SCR”)
+        - place: technology for all three units at Laramie River Station. The Wyoming Department of
+        - dates: 2022 Integrated Resource Plan
+        - dates: 2022 INTEGRATED RESOURCE PLAN TOC-1
+        - dates: 2022 INTEGRATED RESOURCE PLAN TOC-2
+        - dates: 2022 INTEGRATED RESOURCE PLAN TOC-3
+        - dates: B. January 2020 Board and Committee Meetings
+        - dates: C. August 2020 Board and Committee Meetings
+        - dates: D. November 2020 Board and Committee Meetings
+        - dates: E. January 2021 Board and Committee Meetings
+    - filing (downloaded): Appendix A Public Participation Materials (2025-05-02), scopes/us-wy/work/psc/17823/Appendix_A_Public_Participation_Materials_2025-05-02.pdf
+        - units: Results. Cerveny reported as of September 30, 2020, seventeen communities tested (61 units) with a
+        - units: Sidney, Nebraska is pursuing the installation of three units and is seeking a commitment from MEAN for
+        - maker or model: • New technology was rolled out and staff training was conducted in a short time frame
+        - maker or model: that the IRP plan’s timeframe to divest of coal is too slow and of its projection that MEAN’s fossil fuel
+        - maker or model: MEAN will need and in the time frame that it is needed. It would be a fully accredited renewable
+        - size: of the MEAN Board of Directors) or (ii) the energy generated by 100 kW (“Cap”).
+        - size: (as low as 10 MW)
+        - size:  Carbon free resource, 62 MW Capacity Subscription =
+        - size: offered to use 25 kW AC capacity as the limit for inverter-based generators as well as AC machines.
+        - size:  Total Capacity 63.5 MW
+        - size:  Gage County Wind - 125 MW  61.9 MW of Capacity and Energy
+        - size: (as low as 10 MW Offtake) (~44% Capacity Factor)
+        - size:  50 MW Stove Creek, 100 MW Brock –  If Terminated, Future Need in West
+        - size: from 1.5 to 2 MW to offset reductions at other contracted facilities.
+        - size: BATTERY STORAGE (50 MW)
+        - size: BATTERY STORAGE (4 MW) 33.3%
+        - size: Battery Storage (4 MW) 4.00 0.41 0.60 0.34 0.34 0.61 0.51 0.63 0.56
+        - place: A. Nebraska Open Meetings Act – Section 84-1412(8)
+        - place: Section 84-1412(8) of the Nebraska Open Meetings Act, a current copy of the Open Meetings Act
+        - place: windfarm. The windfarm is located in Jerauld County, South Dakota.
+        - place: Pursuant to Section 84-1412(8) of the Nebraska Open Meetings Act, a current copy of the Open
+        - place: Directors that pursuant to Section 3.02 of the PPGA Bylaws, the Executive Director of said Member is
+        - place: of Section 3.02 of the PPGA Bylaws (“Authorized Individual”).
+        - place: Oak Creek is located in Routt County, Colorado.
+        - place: Article II, Section 2.03 of the ERPA states, in part:
+        - dates: B. January 2020 Board and Committee Meetings
+        - dates: C. August 2020 Board and Committee Meetings
+        - dates: D. November 2020 Board and Committee Meetings
+        - dates: E. January 2021 Board and Committee Meetings
+        - dates: F. May 2021 Board and Committee Meetings
+        - dates: G. August 2021 Board and Committee Meetings
+        - dates: H. November 2021 Board and Committee Meetings
+        - dates: I. January 2022 Board and Committee Meetings
+    - filing (downloaded): Appendix B Phase I Supply Side Option Data (2025-05-02), scopes/us-wy/work/psc/17823/Appendix_B_Phase_I_Supply_Side_Option_Data_2025-05-02.pdf
+        - dates: 2022 INTEGRATED RESOURCE PLAN B-1
+        - dates: 2022 INTEGRATED RESOURCE PLAN B-2
+        - dates: 2022 INTEGRATED RESOURCE PLAN B-3
+        - dates: 2022 INTEGRATED RESOURCE PLAN B-4
+        - dates: 2022 INTEGRATED RESOURCE PLAN B-5
+        - dates: 2022 INTEGRATED RESOURCE PLAN B-6
+        - dates: 2022 INTEGRATED RESOURCE PLAN B-7
+        - dates: 2022 INTEGRATED RESOURCE PLAN B-8
+    - filing (downloaded): Appendix C Demand Side Management Data (2025-05-02), scopes/us-wy/work/psc/17823/Appendix_C_Demand_Side_Management_Data_2025-05-02.pdf
+        - units: Purchase Price for 1 unit(s) $2,100 $1,800 -$300
+        - units: With 1 unit 15.9 4.6 1.3 3.3 4.1 2.9 1.2
+        - units: With 2 units 9.6 3.8 0.9 2.9 2.1 1.6 0.5
+        - units: Purchase price for 1 unit(s) $389 $338 -$51
+        - units: Purchase price for 1 unit(s) $5,256 $4,400 -$856
+        - dates: 2022 INTEGRATED RESOURCE PLAN C-1
+        - dates: 2022 INTEGRATED RESOURCE PLAN C-2
+        - dates: 2022 INTEGRATED RESOURCE PLAN C-3
+        - dates: 2022 INTEGRATED RESOURCE PLAN C-4
+        - dates: 2022 INTEGRATED RESOURCE PLAN C-5
+        - dates: 2022 INTEGRATED RESOURCE PLAN C-6
+        - dates: 2022 INTEGRATED RESOURCE PLAN C-7
+        - dates: 2022 INTEGRATED RESOURCE PLAN C-8
+    - filing (downloaded): Appendix D Public Comment (2025-05-02), scopes/us-wy/work/psc/17823/Appendix_D_Public_Comment_2025-05-02.pdf
+        - maker or model: 3. Concerns that IRP plan’s timeframe to divest of coal is too slow; encourage development of an
+        - maker or model: Summary of Comments: Commenters expressed concern that the IRP plan’s timeframe to divest
+        - maker or model: of portfolio performance in terms of carbon intensity over the 15‐year time frame and
+        - maker or model: measurement of the carbon intensity of each portfolio over the 15‐year time frame of the analysis
+        - dates: 2022 INTEGRATED RESOURCE PLAN D-1
+        - dates: 86 public comments timely received on or before the deadline (May 14, 2022 at 5:00 pm CT), from the
+        - dates: 2022 INTEGRATED RESOURCE PLAN D-2
+        - dates: letter to be circulated to each MEAN director prior to the April 21, 2022 public workshop. Overall,
+        - dates: 2022 INTEGRATED RESOURCE PLAN D-3
+        - dates: April 18, 2022 with an explanation of the 2‐year public process and a link to the MEAN public
+        - dates: 2022 for the IRP approval is centrally located for MEAN's diverse footprint which spans Iowa,
+        - dates: commenter’s letter to each MEAN director prior to the April 21, 2022 public workshop. At the
+- Record 17811, E-Electric, A-Authority, Open: Application to Pass on a Blockchain Interruptible
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY D/B/A BLACK HILLS ENERGY FOR AUTHORITY TO PASS ON A BLOCKCHAIN INTERRUPTIBLE SERVICE CUSTOMER CREDIT ADJUSTMENT PER KILOWATT HOUR RATE OF $0.00020 FOR RESIDENTIAL SERVICE, $0.00016 FOR COMMERCIAL SERVICE, $0.00012 FOR SECONDARY GENERAL SERVICE, $0.00007 FOR PRIMARY GENERAL SERVICE, $0.00006 FOR INDUSTRIAL SERVICE, $0.00004 FOR INDUSTRIAL TRANSMISSION SERVICE, AND $0.00056 FOR LIGHTING SERVICE
+    - docket numbers: 20003-257-EA-25 (2025-04-29)
+    - order 31203 of 2025-09-17: Order
+    - order 30913 of 2025-05-08: Notice of Application
+    - order 30912 of 2025-05-08: Suspension Order
+    - filing (downloaded): Application (2025-04-29), scopes/us-wy/work/psc/17811/Application_2025-04-29.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER )
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: Public Service Commission of the State of Wyoming (“Commission”) authorizing Cheyenne
+        - place: BCCA rates reflected in Exhibit 3 (“2025 BCCA Rates”) will be published in Cheyenne Light’s
+        - place: Interruptible Service (“BCIS”) customers. 1 Cheyenne Light requests authority to implement the
+        - place: In support of this Application, Cheyenne Light states as follows:
+        - place: 1. Applicant’s legal name is Cheyenne Light, Fuel and Power Company d/b/a Black
+        - place: Hills Energy with its principal place of business located at 1301 W. 24 th Street, Cheyenne,
+        - dates: BCCA rates reflected in Exhibit 3 (“2025 BCCA Rates”) will be published in Cheyenne Light’s
+        - dates: Wyo. P.S.C. Tariff No. 14. The requested 2025 BCCA Rates are calculated in Confidential
+        - dates: proposed 2025 BCCA Rates by customer class are as follows:
+        - dates: Customer Class Proposed 2025 BCCA Rates
+        - dates: proposed BCCA Rates for usage on and after July 1, 2025.
+        - dates: Cheyenne Light’s 2022 General Rate Docket, with the elimination of the Corporate Overhead
+        - dates: filing no later than May 1. The purpose of this filing is to establish the 2025 BCCA Rates,
+        - dates: effective for usage on and after July 1, 2025.
+    - filing (downloaded): Exhibit 2 - Substation Reservation (2025-04-29), scopes/us-wy/work/psc/17811/Exhibit_2_Substation_Reservation_2025-04-29.pdf
+        - size: 100 MW 75 MW 12 MW 0 MW 13 MW
+        - size: Corlett 50 MW 50 MW 0 MW 0 MW 0 MW
+        - size: Crow Creek 100 MW 40 MW 60 MW 0 MW 0 MW
+        - size: Happy Jack 25 MW 11 MW 1 MW 0 MW 13 MW
+        - size: Hilltop 100 MW 53 MW 47 MW 0 MW 0 MW
+        - size: North Range 100 MW 78 MW 5 MW 0 MW 17 MW
+        - size: Logistics N/A All 0 MW
+        - size: King Ranch N/A All 0 MW
+        - size: Campstool N/A All 0 MW
+        - size: Bison N/A All 0 MW
+        - size: Skyline 100 MW 50 MW 8 MW 28 MW 14 MW
+        - size: (3) BCIS customers are required to take a minimum of 10MW, which can be served by two feeders with an available capacity of
+        - place: Cheyenne Light Substation Reservation
+    - filing (downloaded): Exhibit 3 - Clean Tariff Sheets (2025-04-29), scopes/us-wy/work/psc/17811/Exhibit_3_Clean_Tariff_Sheets_2025-04-29.pdf
+        - place: Cheyenne Light, Fuel and Power Company Wyo. P.S.C. Tariff No. 14
+        - dates: Note (6) Effective January 1, 2021, the TCJA EDFIT credit does not apply to Rate ID WY621. All TCJA EDFIT
+        - dates: Rates contained in this tariff will be set to zero for usage on and after January 1, 2026.
+        - dates: Date Issued: April 30, 2025 Effective Date: July 1, 2025
+        - dates: kWh $0.03043 $0.00000 ($0.00004) $0.02029 $0.05068
+        - dates: kWh $0.02376 $0.00000 ($0.00004) $0.02029 $0.04401
+    - filing (downloaded): Exhibit 4 - Legislative Tariff Sheets (2025-04-29), scopes/us-wy/work/psc/17811/Exhibit_4_Legislative_Tariff_Sheets_2025-04-29.pdf
+        - place: - - Cheyenne Light, Fuel and Power Company Wyo. P.S.C. Tariff No. 14
+        - dates: Note (6) Effective January 1, 2021, the TCJA EDFIT credit does not apply to Rate ID WY621. All TCJA EDFIT
+        - dates: Rates contained in this tariff will be set to zero for usage on and after January 1, 2026.
+        - dates: Date Issued: March 31April 30, 2025 Effective Date: June July 1, 2025
+        - dates: Date Issued: March 31April 30, 2025 Effective Date: May July 1, 2025
+        - dates: kWh $0.03043 $0.00000 ($0.00006 $0.02029 $0.0506605068
+        - dates: kWh $0.02376 $0.00000 ($0.00006 $0.02029 $0.0439904401
+        - dates: Date Issued: January 7,April 30, 2025 Effective Date: January July 1, 2025
+    - filing (downloaded): Exhibit 5 - Report of Tariff Change (2025-04-29), scopes/us-wy/work/psc/17811/Exhibit_5_Report_of_Tariff_Change_2025-04-29.pdf
+        - place: NAME OF UTILITY: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy
+        - place: ADDRESS OF MAIN OFFICE: 1301 W. 24th Street, Cheyenne, Wyoming 8200 l
+        - place: CHEYENNE LIGHT, FUEL AND POWER
+        - dates: Proposed for usage on and after July 1. 2025
+        - dates: * Customers as of February, 2025
+- Record 17783, E-Electric, A-Authority, Open: Establish Final Low-Carbon Energy Portfolio
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a BLACK HILLS ENERGY TO ESTABLISH FINAL LOW-CARBON PORTFOLIO STANDARDS AND REQUIREMENTS
+    - docket numbers: 20003-251-EA-25 (2025-03-31), 45003-31-IA-25 (2025-06-05), 45009-32-IA-25 (2025-06-05)
+    - order 31121 of 2025-08-29: Letter Order
+    - order 31120 of 2025-08-29: Special Order Authorizing One Commissioner and/or Presiding Officer to Conduct Public Hearing
+    - order 31119 of 2025-08-29: Order Authorizing Intervention (Dyno and CRDC)
+    - order 30895 of 2025-05-06: Notice of Application
+    - filing (downloaded): Application (2025-03-31), scopes/us-wy/work/psc/17783/Application_2025-03-31.pdf
+        - maker or model: framework. With the tax credits available for 12 years and a recapture risk of three years, there
+        - maker or model: is risk of recapture of tax credits over a 15-year timeframe.
+        - maker or model: line that fuels the two LM6000 40 MW combustion turbines located at site, or potential offsite
+        - size: With CCUS technology installed, the Wygen II unit is estimated to generate 32.1. MW of
+        - size: low-carbon capacity with an amine technology and 56.3 MW of low-carbon capacity at full load
+        - size: With CGC technology installed, the Wygen II unit is estimated to generate 91 MW of
+        - size: on the facility’s heat rate. The CGC technology will utilize a maximum of 36.6 MW (+50/-30%)
+        - size: of auxiliary power, potentially reducing the total facility output to 54.4 MW (+50/-30%); all of
+        - size: efficiency of the units. Wygen II is estimated to have a reduction of approximately 36 MW of
+        - size: load requirement of approximately 36.6 MW to run the various CCUS facilities.
+        - size: line that fuels the two LM6000 40 MW combustion turbines located at site, or potential offsite
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company d/b/a Black Hills
+        - place: Chapter 3, Section 38 (a)(i)
+        - place: Chapter 3, Section 38(a)(ii) – Description of Proposals ....................................................12
+        - place: Chapter 3, Section 38(a)(iii) – Offsets or Revenue Streams
+        - place: Chapter 3, Section 38(a)(iv) – Cost Projection ..................................................................17
+        - place: Chapter 3, Section 38(a)(v) – Rate Recovery
+        - place: Chapter 3, Section 38(a)(vi) – Technical Analysis Plan
+        - place: CHEYENNE LIGHT, FUEL AND POWER COMPANY ) Docket No. 20003-___-EA-25
+        - dates: March 31, 2025
+        - dates: On March 31, 2022, Cheyenne Light filed a joint Application 1 with Black Hills Power
+        - dates: hearing on October 3, 2022 and for deliberations on November 29, 2022. During deliberations,
+        - dates: or before February 1, 2023.2
+        - dates: The February 1, 2023 Interim Report3 on the Request for Proposal results from 2022
+        - dates: On March 31, 2023, Cheyenne Light filed the Application 4 for its second interim report.
+        - dates: to gain more detail about this technology solution. The Commission approved the 2023
+        - dates: Application at Open Meeting on August 22, 2024 and set an intermediate Low-Carbon Energy
+    - filing (downloaded): Exhibit 3 - Direct Testimony of Derek M Silbaugh (2025-03-31), scopes/us-wy/work/psc/17783/Exhibit_3_Direct_Testimony_of_Derek_M_Silbaugh_2025-03-31.pdf
+        - size: 20 portfolio standards and discussed in the Application. Wygen II is a 90 MW coal-fired
+        - size: 13 parasitic load of 34.7 MW with a backpressure combustion turbine, and a parasitic load
+        - size: 14 of 58.9 MW without a backpressure combustion turbine. Amine-based technology also
+        - size: 15 restricts the dispatchability of Wygen II from a 40 MW ramping ability to virtually no
+        - size: 17 The B&V report had an indicative load requirement of ~ 36.6 MW for the CGC
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company
+        - place: 10 by BHC subsidiaries, including Cheyenne Light, Fuel and Power Company d/b/a Black
+        - place: 11 Hills Energy (“Cheyenne Light”) and Black Hills Power, Inc. d/b/a Black Hills Energy
+        - place: 5 A. The purpose of my direct testimony is to support the application of Cheyenne Light to
+        - place: 7 37-18-102 and Chapter 3, Section 38 of the Rules of the Wyoming Public Service
+        - place: 16 Section 38 requiring all public utilities to file an application with intermediate standards
+        - place: 17 and requirements by March 31, 2022. Cheyenne Light and Black Hills Power submitted
+        - place: 1 Cheyenne Light on March 31, 2023.2 The conclusion of those reports and next steps
+        - dates: March 31, 2025
+        - dates: 18 of Generation Engineering and as of November 2023 added Director of Environmental to
+        - dates: 13 A. In 2020, the state of Wyoming enacted statutes requiring the Commission to establish
+        - dates: 17 and requirements by March 31, 2022. Cheyenne Light and Black Hills Power submitted
+        - dates: 18 a joint application to the Commission on March 31, 2022, for two utility owned coal fired
+        - dates: 22 standard report one year to March 31, 2024. Black Hills filed a joint RFP report as
+        - dates: 23 ordered on February 1, 20231 and interim reports for both Black Hills Power and
+        - dates: 1 Cheyenne Light on March 31, 2023.2 The conclusion of those reports and next steps
+    - filing (downloaded): CRDC and Dyno Joint Petition to Intervene (2025-06-05), scopes/us-wy/work/psc/17783/CRDC_and_Dyno_Joint_Petition_to_Intervene_2025-06-05.pdf
+        - place: Cheyenne, WY 82003
+        - place: Attorneys for Cheyenne Renewable Diesel Company LLC
+        - place: CHEYENNE LIGHT, FUEL AND POWER )
+        - place: DYNO NOBEL, INC.’S AND CHEYENNE RENEWABLE DIESEL
+        - place: LLP, and Cheyenne Renewable Diesel Company LLC, f/k/a HollyFrontier Cheyenne Refining,
+        - place: application (the “Application”) filed by Cheyenne Light, Fuel and Power Company d/b/a Black
+        - place: Hills Energy (“Cheyenne Light”) to Establish Final Low-Carbon Energy Portfolio Standards and
+        - place: 1. On March 31, 2025, Cheyenne Light filed its Application to Establish Final Low-
+        - dates: 1. On March 31, 2025, Cheyenne Light filed its Application to Establish Final Low-
+        - dates: DATED this 5th day of June, 2025.
+        - dates: Public Service Commission via electronic mail on June 5, 2025 to the following:
+    - filing (downloaded): Open Meeting Minutes 06-17-25 (2025-10-30), scopes/us-wy/work/psc/17783/Open_Meeting_Minutes_06_17_25_2025-10-30.pdf
+        - maker or model: term” provision noting the inconsistent timeframes between subsections (h) and (b). She
+        - maker or model: Wyoming. carbon capture language He also suggest a timeframe for Commission
+        - place: Kaeci Daniels, Manager-Regulatory, Cheyenne Light, Fuel and Power (CLFP)
+        - place: 5. Docket No. 20003-251-EA-25 (Record No. 17783). Application of Cheyenne Light,
+        - place: b. Dyno Nobel, Inc.’s and Cheyenne Renewable Diesel Company LLC’s Joint
+        - place: Stacy Splittstoesser commented on behalf of RMP. She stated the subsection 3(d) reference
+        - place: case definition is inconsistent with subsection 6 and suggested a definition which reflects
+        - place: expressed concern regarding the “contesting IRPs” provision of Section 4(c). She requested
+        - place: Austin Jensen commented on behalf of WIEC. Mr. Jensen stated Section 6(b) includes a
+        - dates: Tuesday, June 17, 2025
+        - dates: Company Inc. d/b/a Silver Star Communications for confidential treatment of its 2024
+        - dates: Communications, LLC for confidential treatment of its 2024 annual report.
+        - dates: LLC d/b/a Silver Star Long Distance for confidential treatment of its 2024 annual
+        - dates: Tuesday, June 17, 2025 Page 1
+        - dates: Communications CLEC for confidential treatment of its 2024 annual report.
+        - dates: Charge. Commission to deliberate on public hearing held May 1, 2025, and act as the
+        - dates: of the requested rate, effective for service on and after January 1, 2025. The Commission
+    - filing (downloaded): Staff Memo (2026-01-21), scopes/us-wy/work/psc/17783/Staff_Memo_2026-01-21.pdf
+        - place: IN THE MATTER OF CHEYENNE LIGHT, FUEL AND POWER COMPANY
+        - place: On March 31, 2025, Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy
+        - place: (Cheyenne Light, BHE or the Company) filed an Application to establish final low-carbon
+        - place: Rule, Chapter 3, Section 38. The Company is requesting a final low-carbon portfolio standard of
+        - place: On June 5, 2025, Dyno Nobel, Inc. (Dyno) and Cheyenne Renewable Diesel Company f/k/a Holly
+        - place:  Compliance with Commission Rule Chapter 3, Section 38(b);
+        - place: Commission Rule, Chapter 3, Section 38 was established pursuant to Wyoming Statute § 37-18-
+        - place: Commission Rule, Chapter 3, Section 38(b) sets forth the Company’s annual filing requirements.
+        - dates: Date: January 21, 2026
+        - dates: On March 31, 2025, Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy
+        - dates: and 2. The Notice Period expired on June 5, 2025, with intervenors.
+        - dates: On June 5, 2025, Dyno Nobel, Inc. (Dyno) and Cheyenne Renewable Diesel Company f/k/a Holly
+        - dates: Frontier Corporation (CRDC) filed a Joint Petition to Intervene. On June 17, 2025, the
+        - dates: the Company to file a final plan no later than March 31, 2025.
+        - dates: 2024 filing1 and repeated the results in the instant docket. The study estimated that
+        - dates: (c) No later than March 31, 2023, the utility shall submit for Commission approval a final
+- Record 17781, E-Electric, N-Certificate of Public Convenience & Necessity, Closed: Non-Situs Certificate of Public Convenience and Necessity
+    - caption: IN THE MATTER OF THE APPLICATION OF BLACK HILLS POWER, INC. d/b/a BLACK HILLS ENERGY FOR A NON-SITUS CERTIFICATE OF PUBLIC CONVENIENCE AND NECESSITY TO CONSTRUCT AND OPERATE SIX NEW DUAL-FUEL RECIPROCATING INTERNAL COMBUSTION ENGINE GENERATING UNITS AND RELATED FACILITIES IN PENNINGTON COUNTY, SOUTH DAKOTA
+    - docket numbers: 20002-143-EN-25 (2025-03-28), 45000-156-IN-25 (2025-04-08)
+    - order 31113 of 2025-08-25: Order Granting Non-Situs Certificate of Public Convenience and Necessity
+    - order 31022 of 2025-06-19: Order On Office of Consumer Advocate's Notice of Withdrawal
+    - order 30965 of 2025-05-30: Special Order Authorizing One Commissioner and/or Presiding Officer to Conduct Public Hearing
+    - order 30964 of 2025-05-30: Letter Order
+    - order 30825 of 2025-04-01: Notice of Application
+    - filing (downloaded): Application (2025-03-28), scopes/us-wy/work/psc/17781/Application_2025-03-28.pdf
+        - maker or model:  Six 16.6 MW Wartsila dual-fuel (natural gas and diesel) RICE with
+        - size: The Lange II Project is a 97.4 MW net capacity and 99.6 MW nameplate capacity
+        - size: generating facility that will consist of six 16.6 MW dual-fuel (natural gas and diesel)
+        - size: MW total), operating since the late 70s, and five diesel units (10 MW total), operating since the mid-60s.
+        - size: The Lange II Project includes the construction of a 97.4 MW net capacity and 99.6 MW
+        - size: six 16.6 MW dual-fuel (natural gas and diesel) RICE generating units.
+        - size:  Six 16.6 MW Wartsila dual-fuel (natural gas and diesel) RICE with
+        - size: MW total), operating since the late 70’s, and five diesel units (10 MW total), operating since the mid-60’s.
+        - size: The Lange II Project will have a 97.4 MW net and 99.6 MW nameplate generating
+        - place: Combustion Engine Generating Units and Related Facilities in Pennington County, South Dakota
+        - place: Chapter 3, Section 21(c)(i)
+        - place: Chapter 3, Section 21 (c)(ii)
+        - place: Chapter 3, Section 21(d) – Authority to Serve .................................................................... 16
+        - place: FACILITIES IN PENNINGTON COUNTY, SOUTH )
+        - place: pursuant to Wyo. Stat. § 37-2-205 and Chapter 3, Section 21 of the Rules of the Public Service
+        - place: city of Rapid City, Pennington County, South Dakota on land owned by Black Hills Power and
+        - place: Pursuant to Wyo. Stat. § 37-2-205 and Chapter 3, Section 21(c)(i) of the Commission
+        - dates: March 28, 2025
+        - dates: Exhibit 10 Black Hills Power 2023 Annual Report
+        - dates: Project in the third quarter of 2025 with an in-service date of September 2026. Service to
+        - dates: Commission which indicates financial soundness. See Black Hills Power 2023 Annual Report,
+        - dates: 2026 2027 2028 2029 2030
+        - dates: Note: BHP Wyoming Revenue Requirement is based upon the DPROD (Demand Production) Allocator for 2023.
+        - dates: Black Hills Power’s 2024 Annual Report will be filed in May 2025.
+        - dates: Black Hills Power plans to have the Lange II Project in-service in September of 2026.
+    - filing (downloaded): Exhibit 3 - Direct Testimony of Mark L Lux (2025-03-28), scopes/us-wy/work/psc/17781/Exhibit_3_Direct_Testimony_of_Mark_L_Lux_2025-03-28.pdf
+        - units: 20 combustion turbine.
+        - units: 12 unit is the first unit to start following a black out event. Once the black start unit is
+        - maker or model: 1 financial, commercial and technical capability. From the evaluation, Wartsila engines
+        - maker or model: The existing Lange combustion turbine (“CT”) is a 40 MW GE LM6000 simple-cycle gas-fired CT
+        - maker or model: 6 of technical support from Wartsila.
+        - size: 19 A. The Lange II Project is a generating plant that will produce a total of 97.4 MW net
+        - size: 20 capacity (99.6 MW of name-plate capacity) to serve Black Hills Power customers in
+        - size: 5 comprised of six 16.6 MW dual-fuel (natural gas and diesel) reciprocating internal
+        - size: 7 chemical composition of the natural gas, the RICE unit name plate of 16.6 MW per
+        - size: The existing Lange combustion turbine (“CT”) is a 40 MW GE LM6000 simple-cycle gas-fired CT
+        - size: 14 time employees permanently assigned to the two Lange units (the existing Lange 40 MW
+        - size: 15 gas fired turbine and Lange II 97.4 MW net capacity (99.6 MW name-plate capacity)
+        - size: 7 25 MW each and five diesel generating units with name plate ratings of 2 MW each.
+        - place: Combustion Engine Generating Units and Related Facilities in Pennington County, South Dakota
+        - dates: March 28, 2025
+        - dates: 6 the construction schedule, and the operation of the facility when in-service.
+        - dates: Environmental Permits Q3 2025
+        - dates: Construction Commencement September 1, 2025
+        - dates: In-Service Date September 1, 2026
+        - dates: 5 A. The Ben French generating units are planned to be retired in 2027. The Ben French units
+        - dates: 8 These units have been in service for 50 to 60 years and are the oldest units in the Black
+        - dates: 10 as the designated “black start” units. Black start units are expected to start up when the
+    - filing (downloaded): Exhibit 2 - Direct Testimony of Eric M Egge (2025-03-28), scopes/us-wy/work/psc/17781/Exhibit_2_Direct_Testimony_of_Eric_M_Egge_2025-03-28.pdf
+        - units: 15 reciprocating internal combustion engine (“RICE”) generating units, and related
+        - units: 19 combustion turbine. Natural gas will be supplied to the Lange II Project through the
+        - units: 2 UNITS IMPACT THE PRM.
+        - units: 19 units. Renewable facilities utilized a capacity factor based on historical data and Black
+        - size: 13 A. The Lange II Project is a 97.4 MW net capacity and 99.6 MW nameplate capacity
+        - size: 14 generating facility that will consist of six 16.6 MW dual-fuel (natural gas and diesel)
+        - size: 17 Rapid City, South Dakota that are at retirement age. This includes five 2 MW diesel units
+        - size: 18 (Ben French Diesels 1 – 5) commissioned in 1965, and four 25 MW nameplate rated
+        - size: CTs (100 MW total), operating since the late 70’s, and five diesel units (10 MW total), operating since the
+        - size: 1 82 MW summer capacity reduction of the Black Hills Power generation fleet and results
+        - size: 16 its generation capacity, the RICE units can reduce to approximately 6 MW. In the
+        - place: Combustion Engine Generating Units and Related Facilities in Pennington County, South Dakota
+        - place: 17 constructed within the city of Rapid City, Pennington County, South Dakota on land
+        - place: 3 and Cheyenne Light resource mix and combined load characteristics. The results of that
+        - place: 7 POWER AND CHEYENNE LIGHT SYSTEMS?
+        - place: 8 A. Black Hills Power and Cheyenne Light have the ability to procure planning reserves from
+        - place: 11 be calculated for a combined Black Hills Power and Cheyenne Light system, which
+        - place: 14 Hills Power as a standalone system was 33% and the Cheyenne Light standalone system
+        - place: See Confidential Attachment EME-1 - Section 2.
+        - dates: March 28, 2025
+        - dates: 14 from July 2021 to August 2022, the position of Director of Transmission & Engineering
+        - dates: 15 Services from March 2020 to July 2021, and previously serving as Director of Generation
+        - dates: 4 A. The Ben French Turbines are nearing end of life and are planned to be retired in 2027.
+        - dates: 2026/20278 16 36
+        - dates: bod_mc minutes 2022 07 26.pdf
+        - dates: 2022 Western Assessment of Resource Adequacy Report 11
+        - dates: Region 2023 2032 2023
+    - filing (downloaded): Exhibit 3 - Direct Testimony of Jerrad S Hammer (2025-03-28), scopes/us-wy/work/psc/17781/Exhibit_3_Direct_Testimony_of_Jerrad_S_Hammer_2025-03-28.pdf
+        - size: 2 undertaken by Black Hills Power, it was identified that 83 MW of reciprocating internal
+        - size: 3 combustion engines (“RICE”) were needed in 2026 and 16.6 MW of RICE units were
+        - size: 7 A. Black Hills Power’s analysis identified six 16.6 MW RICE units as the least cost resource
+        - size: 12 Q. IS 97.4 MW NET GENERATION CAPACITY (99.6 MW NAME-PLATE)
+        - size: 14 A. Yes. Black Hills Power’s load and resource balance analysis concluded that 83 MW of
+        - size: 15 RICE units are needed in 2026 a 16.6 MW of RICE unit is needed in 2027.
+        - place: Combustion Engine Generating Units and Related Facilities in Pennington County, South Dakota
+        - place: Neil Simpson SCCT Natural Gas Gillette, WY 40 100% 2000
+        - place: Neil Simpson II Coal/Natural Gas Gillette, WY 90 100% 1995
+        - place: Cheyenne Prairie
+        - place: Natural Gas Cheyenne, WY 58 58% 2014
+        - place: Corriedale Wind Cheyenne, WY 32.5 62% 2020
+        - place: Wygen III Coal Gillette, WY 60.3 52% 2010
+        - place: Wyodak Coal Gillette, WY 80.5 20% 1978
+        - dates: March 28, 2025
+        - dates: 5 Regulatory and Finance for Wyoming and South Dakota. In 2021, I took a role as
+        - dates: 6 Director of Corporate Development. In November of 2023, I returned to my role as
+        - dates: 10 approximately 1.87 million MWhs to its customers in 2024. Black Hills Power has
+        - dates: Nameplate In Service
+        - dates: Corriedale Wind Cheyenne, WY 32.5 62% 2020
+        - dates: Fall River Solar 80 PPA 2022
+        - dates: 3 combustion engines (“RICE”) were needed in 2026 and 16.6 MW of RICE units were
+    - filing (downloaded): Exhibit 4 - General Arrangement Drawing (2025-03-28), scopes/us-wy/work/psc/17781/Exhibit_4_General_Arrangement_Drawing_2025-03-28.pdf
+        - units: 1 RECIPROCATING ENGINE
+        - size: 100 MW RICE EXPANSION AREA
+        - dates: C 09/20/24 ISSUED FOR BID- SITE PREP ENG ,w, PWB JTL m �EATCH �1:"��:"""'""''"' LANGE PB2 6XO 420332-2GAU-G1001 E
+- Record 17769, E-Electric, A-Authority, Closed: Application to Decrease VRER Rate
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY D/B/A BLACK HILLS ENERGY FOR AUTHORITY TO DECREASE ITS ELECTRIC VOLUNTARY RENEWABLE ENERGY RIDER RATE TO $0.00 PER MONTH PER 100-KWH BLOCK AND TO END THE PROGRAM
+    - docket numbers: 20003-250-EA-25 (2025-02-28)
+    - order 31129 of 2025-09-08: Notice and Order
+    - order 30800 of 2025-03-14: Suspension Order
+    - filing (downloaded): Application (2025-02-28), scopes/us-wy/work/psc/17769/Application_2025-02-28.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER )
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: a Wyoming corporation, submits this Application pursuant to Chapter 3, Section 21(k) of the
+        - place: Wyoming Public Service Commission’s (“Commission”) Rules. Cheyenne Light respectfully
+        - place: requests an Order from the Commission permitting Cheyenne Light to decrease its Voluntary
+        - place: Cheyenne Light will publish the VRER rate and associated tariff changes reflected in Exhibit 1
+        - place: in Cheyenne Light’s Tariff P.S.C. Wyo. No. 14, Third Revised Sheet No. 41. Cheyenne Light
+        - place: Cheyenne Light provides the following in support of this Application:
+        - dates: April 1, 2025, and to terminate the VRER Program effective April 1, 2026. If approved,
+        - dates: requests a rate effective date of April 1, 2025.
+        - dates: block, effective April 1, 2025; to close the VRER Program to new participants as of April 1,
+        - dates: 2025; and to terminate the VRER Program effective April 1, 2026.
+        - dates: As of December 31, 2024, twenty-four Cheyenne Light customers participated in the VRER
+        - dates: $252 as of March 31, 2025. The over-collection is attributed to reduced REC costs compared to
+        - dates: 9. Cheyenne Light forecasts sales of 2,088 blocks between April 2025 and March
+        - dates: 2026, which is equal to 208.8 RECs. Cheyenne Light expects to meet this demand with 197.6
+    - filing (downloaded): Exhibit 1 - Tariff Sheet Clean (2025-02-28), scopes/us-wy/work/psc/17769/Exhibit_1_Tariff_Sheet_Clean_2025-02-28.pdf
+        - place: Cheyenne Light, Fuel and Power Company Wyo. P.S.C. Tariff No. 14
+        - dates: This Program is closed to new participants as of April 1, 2025. Customers participating in the program prior
+        - dates: to April 1, 2025, will receive elected VRER blocks through March 31, 2026. The Program will be terminated
+        - dates: on April 1, 2026, unless otherwise authorized by the Commission.
+        - dates: Date Issued: February 28, 2025 Effective Date: April 1, 2025
+    - filing (downloaded): Exhibit 2 - Tariff Sheet Legislative (2025-02-28), scopes/us-wy/work/psc/17769/Exhibit_2_Tariff_Sheet_Legislative_2025-02-28.pdf
+        - place: Cheyenne Light, Fuel and Power Company Wyo. P.S.C. Tariff No. 14
+        - dates: This Program is closed to new participants as of April 1, 2025. Customers participating in the program prior
+        - dates: to April 1, 2025, will receive elected VRER blocks through March 31, 2026. The Program will be terminated
+        - dates: on April 1, 2026, unless otherwise authorized by the Commission. effective until terminated by the
+        - dates: Date Issued: February 23, 202428, 2025 Effective Date: April 1, 20242025
+    - filing (downloaded): Exhibits 3 and 4 - VRER Model (2025-02-28), scopes/us-wy/work/psc/17769/Exhibits_3_and_4_VRER_Model_2025-02-28.pdf
+    - filing (downloaded): Exhibit 5 - Report of Tariff Change (2025-02-28), scopes/us-wy/work/psc/17769/Exhibit_5_Report_of_Tariff_Change_2025-02-28.pdf
+        - place: NAME OF UTILITY: Cheyenne Light, Fuel and Power Company
+        - place: ADDRESS OF MAIN OFFICE: 1301 West 24th Street, Cheyenne, Wyoming 82001
+        - place: CHEYENNE LIGHT, FUEL AND POWER COMPANY
+        - dates: CHANGE: Decrease the Voluntary Renewable Energy Rider effective April 1, 2025.
+        - dates: * Customers as of: December 2024
+- Record 17755, E-Electric, A-Authority, Open: RMP Application
+    - caption: IN THE MATTER OF THE APPLICATION OF ROCKY MOUNTAIN POWER FOR AUTHORITY TO DECOMMISSION AND SELL THE PARIS HYDROELECTRIC PROJECT GENERATING FACILITIES
+    - docket numbers: 20000-678-EA-25 (2025-02-06)
+    - order 31918 of 2026-10-12: Order
+    - order 30796 of 2025-03-13: Notice of Application
+    - filing (downloaded): Application (2025-02-06), scopes/us-wy/work/psc/17755/Application_2025-02-06.pdf
+        - size: capacity of 33 MW, and the Oneida Hydroelectric Development with a capacity of 30 MW.
+        - size: Paris Creek. The Paris Project’s 0.715 MW of generation capacity is a small part of PacifiCorp’s
+        - size: overall portfolio that consists of over 10,000 MW of Company-owned generation capacity
+        - place: Section 21, with this Application to the Commission. Rocky Mountain Power respectfully requests
+        - place: 2840 East Yellowstone Highway, Casper, Wyoming 82602.
+        - place: Cheyenne, Wyoming 82001
+        - place: Canyon within Bear Lake County, Idaho, which began service in 1910 being operated by the Bear
+        - place: 14. Chapter 3, Section 21(f) of the Commission’s Rules requires the Company to file
+        - place: long section of discharge pipe located under the county road that connects to
+        - place: 28. Chapter 3, Section 21(f) of the Commission’s Rules requires the Company to file
+        - place: Public Service Commission Rules Chapter 3, Section 21.
+        - dates: instream flow released at the Grace Development in an Order issued on August 27, 2024.
+        - dates: costs. The extra water will be available at the Grace Development through 2034.
+        - dates: permit with the USFS that is not assignable or transferable and expired December 31, 2022
+        - dates: Bear River Hydroelectric Project’s operating license (2033). This flow reduction would increase
+        - dates: Respectfully submitted this 6th day of February, 2025.
+    - filing (downloaded): Staff Memo (2025-05-22), scopes/us-wy/work/psc/17755/Staff_Memo_2025-05-22.pdf
+        - size: This will result in an estimated reduction of 2,278 megawatt-hours (“MWh”) to annual generation
+        - size: MWh with its generation capacity of 715-kW. The 0.715 MW of generation capacity is a
+        - size: small (less than .01%) part of PacifiCorp’s portfolio of over 10,000 MW of Company-
+        - size: capacity of 0.715 MW is a small (less than .01%) of PacifiCorp’s over 10,000 MW portfolio, the
+        - place: Project generating facilities (Paris Project) because it falls under Chapter 3, Section 21(f) of the
+        - place: Commission Rule Chapter 3, Section 21(f) provides:
+        - place: Chapter 3, Section 21(f)(i) the application shall include:
+        - place: Chapter 3, Section 21(f)(ii) In addition to the items in § 21(f)(i), if the utility is retiring a major
+        - place: discharge pipe located under the county road that connects to the powerhouse and
+        - place: Chapter 3, Section 21(f)(iii) If a utility is retiring an electric generation facility, as defined in Wyo.
+        - dates: Date: May 22, 2025
+        - dates: On February 6, 2025, Rocky Mountain Power (“RMP or the Company”) submitted an Application
+        - dates: generation at the Grace Development through 2034. Present value revenue requirement (“PVRR”)
+        - dates: period (2020 through 2050).2 This reduction is coupled with a projected short-term average annual
+        - dates: Application. The Commission issued its Notice of Application on March 13, 2025, setting an April
+        - dates: 10, 2025, deadline for: public comments, statements, protests, intervention petitions, or requests
+        - dates: believe it has to do with the additional MWh only lasting until 2034 and the Company scenario
+        - dates: The extra water will be available at the Grace Development through 2034.
+    - filing (downloaded): Open Meeting Minutes 5-29-2025 (2025-10-30), scopes/us-wy/work/psc/17755/Open_Meeting_Minutes_5_29_2025_2025-10-30.pdf
+        - place: Dale Cottam, Bailey Stock Harmon Cottam Lopez LLP, Counsel, Cheyenne
+        - place: Greg Wright, Priority Power Management, LLC, Consultant, CRDC (remote)
+        - place: 3. Docket No. 20003-258-EM-25 (Record No. 17820). Application of Cheyenne Light,
+        - place: Dyno Nobel, Inc’s and Cheyenne Renewable Diesel Company LLC’s Joint Petition to
+        - place: combustion engine generating units and related facilities in Pennington County,
+        - place: 3. Docket No. 20003-252-ET-25 (Record No. 17785). Application of Cheyenne Light Fuel
+        - place: Wright and Mr. Daniels responded to CS questions regarding invoices and invoice
+        - place: factors results in an overall decrease in the surcharge rate. Mr. Wright and Mr. Daniels
+        - dates: Thursday, May 29, 2025
+        - dates: February 27, 2025, March 18, 2025, and April 10 and 15, 2025, as prepared by Elexess
+        - dates: Thursday, May 29, 2025 Page 1
+        - dates: Power's Integrated Resource Plan (IRP) for 2025. Commission to consider and act
+        - dates: Drake Richards, CS, prepared a technical Memo dated May 22, 2025. Ms. Peltier presented
+        - dates: program related costs during the 2024 program year. In response to a CS concern the rate
+        - dates: Thursday, May 29, 2025 Page 2
+        - dates: Memo, dated May 22, 2025. Mr. Daniels presented the quarterly GCA Application which
+- Record 17741, E-Electric, A-Authority, Open: 2025 INTEGRATED RESOURCE PLAN (IRP)
+    - caption: IN THE MATTER OF THE FILING OF ROCKY MOUNTAIN POWER'S INTEGRATED RESOURCE PLAN (IRP) FOR 2025
+    - docket numbers: 20000-676-EA-24 (2024-12-31), 45000-158-IA- (), 45001-71-IA- (), 45019-8-IA- (), 45020-6-IA- ()
+    - order 31942 of 2026-10-20: Notice of Public Deliberation
+    - order 31753 of 2026-07-27: Notice and Order Setting Public Hearing
+    - order 31665 of 2026-06-10: Order Granting Motion to Withdraw Intervention and Request for Hearing
+    - order 31327 of 2025-11-12: Scheduling Order
+    - order 31020 of 2025-06-18: Order Granting Petition for Confidential Treatment and Protective Order
+    - order 31018 of 2025-06-17: Special Order Authorizing One Commissioner and/or Presiding Officer to Conduct Public Hearing
+    - filing (downloaded): Sierra Club Testimony of Emma Jones (2026-05-22), scopes/us-wy/work/psc/17741/Sierra_Club_Testimony_of_Emma_Jones_2026-05-22.pdf
+        - units: 11 Units 1 and 2 converted to gas in 2024, PacifiCorp now relies solely on the Bridger Coal
+        - units: delayed retirement. In Utah, there are 5 units retired early in the 2023 IRP preferred portfolio,
+        - maker or model: credits, just as Portland General Electric plans to do.1
+        - maker or model: assumptions made by PacifiCorp for this IRP, so the problem is with the entire IRP framework.
+        - maker or model: the operating timeframe and is thus quantified through ST runs (as compared for example to the
+        - maker or model: other near-term resource additions during the 2027-2030 timeframe. PacifiCorp’s assumed
+        - maker or model: impacts of the transition to the WRAP framework.
+        - maker or model: significantly affected by the Company’s planned participation in the WRAP framework. Thus,
+        - maker or model: the transition towards the WRAP framework represents one of the most substantial changes in
+        - maker or model: timeframe and is thus quantified through ST runs (as compared for example to the planning
+        - size: 15 25 MW [megawatt] increments in every year of the study horizon from 2030 onward. Up to 500
+        - size: 16 MW per year are available in both Mid-C and Wyoming East.”5 In other words, block products
+        - size: 14 in 2033; increased renewable elections by 2007 MW; increased 100-hour storage by 562 MW;
+        - size: 15 reduced 4-hour storage by 757 MW; and added an addition 208 MW of demand side
+        - size: 19 replacement by 2030. Under Hunter Retire, Hunter would be replaced with over 1,100 MW of
+        - size: 20 wind and solar and 866 MW of storage by 2030. Through the planning horizon, 99 MW of new
+        - size: 1 gas; 355 MW of energy efficiency and demand response; and over 1,400 MW of new renewables
+        - size: 5 Hunter’s capacity with 623 MW of battery storage in 2030 and then almost exclusively with gas
+        - size: 2 assumptions, still selects over 3,000 MW of solar as well as meaningful quantities of wind and
+        - size: 3 Under the High Private Generation sensitivity, there would be an additional 269 MW of
+        - size: 4 demand side management resources while reducing renewable resources by 4,078 MW and
+        - size: 5 storage resources by 135 MW over the 21-year planning horizon.47 There would be significantly
+        - place: 4 Chapter. My business address is 710 E Garfield St, Laramie, WY 82070.
+        - place: 20 Section 45Q of the Internal Revenue Service Code; and newly emerging state
+        - place: 6 medium natural gas/federal CO2 regulations under Section 111 of the Clean Air Act; (2) HH:
+        - place: 12 across the state, including Laramie, Casper, Lander, and Rock Springs.
+        - place: 6 communities that are not earning revenue from mineral resources. In Laramie and across the
+        - place: 8 more fairly compensate customers, and there was strong support for the City of Laramie’s
+        - place: 22 29, 2025 in Laramie, where we shared information on the IRP and Rocky Mountain Power both
+        - place: 1 conducted a series of listening sessions throughout Wyoming in 2022, including in Laramie,
+        - dates: II. OVERVIEW OF PACIFICORP’S 2025 IRP AND 2025 IRP UPDATE .............................. 6
+        - dates: V. ASSESSMENT OF THE 2025 IRP AND 2025 IRP UPDATE ........................................... 40
+        - dates: Table 1: New Resource Projections for UIWC in the 2025 IRP .................................................... 9
+        - dates: Table 2: Thermal Resource Projections for UIWC in the 2025 IRP ............................................ 10
+        - dates: Table 3: Thermal Resource Projects for UIWC in the 2025 IRP Update ..................................... 13
+        - dates: Table 4: Rankings of Integrated Base MN, MR, HH, SC Portfolios in the 2025 IRP.................. 22
+        - dates: Exhibit 302: Sierra Club comments on PacifiCorp’s 2025 IRP, filed in Oregon Public Utility
+        - dates: Exhibit 303: Sierra Club comments on PacifiCorp’s 2025 IRP, filed in Utah Public Service
+    - filing (downloaded): WIEC Exhibit 200 Mallory Direct Testimony (2026-05-22), scopes/us-wy/work/psc/17741/WIEC_Exhibit_200_Mallory_Direct_Testimony_2026-05-22.pdf
+        - units: 3 units, there could be value in providing capacity and reduced needs for new proxy resource
+        - size: 5 expected 640 megawatt (“MW”) of new committed large loads and up to 4,734
+        - size: 6 MW of suggested resources to serve the amount of new large load. Also, the
+        - size: 2025 IRP Update Figure 1.6 at p. 8 shows system summer coincident peak increases of 695 MW or 5.7% in 2032
+        - size: and 1,605 MW or 10.15% in 2045 when compared to the original IRP as per Company supplied workpaper “(P)_Fig
+        - size: 1 • The Company forced the 500 MW KU1 demonstration unit into the IRP portfolio,
+        - size: 3 an incremental need of 310 MW of new gas fired resources.13
+        - size: 14 annual block capacity purchases of up to 500 MW at Mid-C and Wyoming East
+        - size: Forecasted Wyoming peak load growth of 55 MW (1,262 MW in 2044 less 1,207 MW in 2026) divided by total
+        - size: system peak load growth of 5,055 MW (16,389 MW in 2044 less 11,334 MW in 2026) equals 1%, from 2025 IRP
+        - size: 12 added.29 In performing this calculation, I find new large loads contribute 640 MW or
+        - size: 16 7.2, which range from 775 MW in 2028 up to a total of 4,734 MW by 2045. I recommend
+        - size: 17,029.24 MW (2044 Summer Coincident Peak, Figure 1.6 Company worksheet) less 16,389 MW (2044
+        - place: 18 large loads it has committed to serve or, conversely, correct this apparent overstatement of
+        - place: St. Charles County No�i
+        - dates: III. WIEC’S CONCERNS WITH THE COMPANY’S 2023 IRP AND IRP UPDATE ...........6
+        - dates: IV. 2025 IRP UPDATE CHANGES RESOLVING PRIOR CONCERNS ...............................7
+        - dates: V. OTHER 2025 IRP UPDATE CHANGES ...........................................................................9
+        - dates: VI. CONCERNS AND RECOMMENDATIONS REGARDING THE 2025 IRP UPDATE 10
+        - dates: 4 A. Yes. I have reviewed the Company’s 2025 Integrated Resource Plan (“IRP”) Update and
+        - dates: 8 A. The purpose of my testimony is to provide a review of the Company’s 2025 IRP Update
+        - dates: 10 acknowledging the 2025 IRP Update and (2) potential requirements for the Company’s
+        - dates: 15 A. Based on my review of the Company’s 2025 IRP Update, I recommend the Commission
+    - filing (downloaded): RMP Response Testimony - MacNeil.pdf (2026-06-24), scopes/us-wy/work/psc/17741/RMP_Response_Testimony_MacNeil_pdf_2026-06-24.pdf
+        - units: 19 unit provide expected benefits within its first years of operation.” 6
+        - maker or model: 20 timeframe, and PacifiCorp used the actual thermal outage events from the same
+        - maker or model: on a slightly longer time frame, we would ask for a waiver. But we don't let, you know, the requirements of the
+        - size: 0 MW Selected
+        - size: 11 MW of interconnection capacity that would not be reliant upon Naughton’s
+        - size: 22 load in the 2025 IRP Update as approximately 640 MW and correctly identifies the
+        - size: 1 volume of resources assigned to new large loads as 4,734 MW. 8 The large volume of
+        - size: 16 kilowatt-hour in summer on-peak hours to 1.2 cents per kilowatt-hour in winter off-
+        - place: 10 committed to serve or, conversely, correct this apparent overstatement of expected
+        - place: 3 A. PacifiCorp uses econometric regression models, developed using county-level
+        - dates: 10 Q. Can PacifiCorp’s 2025 IRP preferred portfolio be presented in a relatively concise
+        - dates: 12 A. Yes. Figure 9.2 from the 2025 IRP, reproduced here as Figure 1, presents the total
+        - dates: PacifiCorp’s 2025 IRP. Volume I. Chapter 9 (Modeling and Portfolio Selection Results). March 31, 2026. p.
+        - dates: resource-plan/2025-irp/2025_IRP_Vol_1.pdf
+        - dates: Figure 1 – 2025 IRP Preferred Portfolio (All Resources)
+        - dates: 6 system from across the western interconnect. In the same way, PacifiCorp’s 2025 IRP
+        - dates: 1 Q. Did PacifiCorp’s 2025 IRP evaluate the reliability and cost of operation under a
+        - dates: 3 A. Yes. For the 2025 IRP, PacifiCorp revised its modeling inputs to better capture the
+    - filing (downloaded): RMP Response Testimony - Ghosh.pdf (2026-06-24), scopes/us-wy/work/psc/17741/RMP_Response_Testimony_Ghosh_pdf_2026-06-24.pdf
+        - units: 8 units 3 and 4, natural gas conversion of Dave Johnston units 1 and 2, and continued
+        - maker or model: 14 February 2025 timeframe, PacifiCorp filed the 2025 IRP on March 31, 2025. Table 1
+        - maker or model: 18 a Washington affiliate of Portland General Electric Company (“PGE”). 5
+        - maker or model: 19 Locking the IRP into a rigid framework would be inconsistent with prudent utility
+        - maker or model: 3 framework. The IRP model was free to select the mix of proxy resources that best
+        - size: 8 preferred portfolio also included 3,782 megawatts (“MW”) of new wind and 5,912 MW
+        - size: 10 requirements. The preferred portfolio also included 7,524 MW of new energy storage
+        - size: 12 2025 IRP Update. In the 2025 IRP Update, the preferred portfolio includes 6,549 MW
+        - size: 13 of renewables (roughly the same amount of new wind and about 2,000 MW less of new
+        - size: 14 solar, relative to the 2025 IRP) and 4,677 MW of battery storage (roughly 3,000 MW
+        - size: 20 Update included 2,223 MW of new gas resources by the end of 2045, including 1,370
+        - size: 1 MW of combined cycle combustion turbines (“CCCT”) and 853 MW of new gas
+        - size: 20 Washington: the 477 MW Chehalis combined cycle gas turbine power plant, the 94
+        - size: 21 MW Goodnoe Hills Wind Farm, and the 234 MW Marengo I and II Wind Farms. It also
+        - size: 14 Further, the generation assets comprise 805 MW of PacifiCorp’s approximately 15,452
+        - size: 15 MW of owned and contracted generation capacity. As demonstrated in PacifiCorp’s
+        - size: 3 For example, when proxy-based modeling selects 500 MW of wind in a
+        - place: 21 Conversely, by judging an IRP based on the information available when
+        - place: Chapter 7, Section 5(a).
+        - dates: 13 demand. I joined PacifiCorp in February 2021 and have since held several positions
+        - dates: 16 (“IRPs”) since 2021; developing analysis and cost-allocation proposals as part of the
+        - dates: 2 A. First, I briefly describe the 2025 IRP and 2025 IRP Update. Then, I respond to
+        - dates: 5 2025 IRP and 2025 IRP Update. I conclude with a recommendation that the Wyoming
+        - dates: 6 Public Service Commission (“Commission”) accept PacifiCorp’s 2025 IRP and 2025
+        - dates: 17 2025 IRP was filed by PacifiCorp in fulfillment of all states’ requirements on March
+        - dates: 18 31, 2025. The 2025 IRP Update was published and filed on March 31, 2026.
+        - dates: Public Service Commission’s Chapter 7 Integrated Resource Plans in September 2025. Chapter 7 defines and
+    - filing (downloaded): RMP Summary of Witness Testimony (2026-08-04), scopes/us-wy/work/psc/17741/RMP_Summary_of_Witness_Testimony_2026-08-04.pdf
+        - dates: 2025 ) (Record No. 17741)
+        - dates: November 12, 2025.
+        - dates: a. A recommendation the Commission accept PacifiCorp’s 2025 Integrated
+        - dates: Resource Plan (“IRP”) and 2025 IRP Update as they comply with the applicable
+        - dates: i. The 2025 IRP action plan includes: completing the natural gas
+        - dates: conversion for Dave Johnston units 1 and 2; issuance of a 2025 all-
+        - dates: a. The 2025 IRP and 2025 IRP Update preferred portfolios are the least-cost/least-
+        - dates: across weather years 2006-2023 with 2.4 hours of loss-of-load per year with
+- Record 17721, E-Electric, A-Authority, Closed: Application to Establish a Deferred Accounting Ord
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a BLACK HILLS ENERGY FOR A DEFERRED ACCOUNTING ORDER RELATED TO INCREASED INSURANCE COSTS
+    - docket numbers: 20003-249-EA-24 (2024-11-08), 45000-149-IA-24 (2024-11-13)
+    - order 31128 of 2025-09-08: Order Authorizing Deferred Accounting Treatment
+    - order 30946 of 2025-05-22: Order Vacating Procedural Schedule and Public Hearing
+    - order 30718 of 2025-02-05: Letter Order
+    - order 30643 of 2024-12-31: Scheduling Order
+    - order 30623 of 2024-12-12: Letter Order
+    - order 30622 of 2024-12-12: Special Order Authorizing One Commissioner and/or Presiding Officer to Conduct Public Hearing
+    - filing (downloaded): Application (2024-11-08), scopes/us-wy/work/psc/17721/Application_2024-11-08.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER )
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”),
+        - place: (“Commission”) authorizing Cheyenne Light to establish a regulatory asset to record and
+        - place: In support of this Application, Cheyenne Light states as follows:
+        - place: 1. Cheyenne Light’s legal name is Cheyenne Light, Fuel and Power Company, with
+        - place: a principal place of business located at 1301 W. 24 th Street, Cheyenne, Wyoming, 82001.
+        - place: Cheyenne Light is a wholly owned subsidiary of Black Hills Corporation, which operates as a
+        - place: holding company under the Public Utility Holding Company Act of 2005. Cheyenne Light
+        - dates: DECEMBER, EFFECTIVE JANUARY 1, 2025 )
+        - dates: preserve costs related to increased insurance premiums, effective January 1, 2025.
+        - dates: with an unprecedented excess liability coverage premium increase from 2023 to 2024.
+        - dates: premiums, effective January 1, 2025
+        - dates: Dated this 8th day of November, 2024.
+        - dates: Dated this $ _ day of November 2024.
+        - dates: My commission expires June 22, 2029
+    - filing (downloaded): Public Exhibit 1 - Direct Testimony of Amy K Koenig (2024-11-08), scopes/us-wy/work/psc/17721/Public_Exhibit_1_Direct_Testimony_of_Amy_K_Koenig_2024-11-08.pdf
+        - place: In the Matter of the Application of Cheyenne Light, Fuel and Power Company d/b/a Black Hills
+        - place: 8 Black Hills Corporation and its subsidiaries, including Cheyenne Light, Fuel and Power
+        - place: 9 Company (“Cheyenne Light”).
+        - place: 10 Q. IS CHEYENNE LIGHT COVERED BY A COMMERCIAL INSURANCE
+        - place: 13 coverage for both BHC and its subsidiaries. Cheyenne Light is afforded coverage under
+        - place: 6 Q. WHAT IS THE FINANCIAL IMPACT TO CHEYENNE LIGHT?
+        - place: 8 are allocated to BHC’s subsidiaries, including Cheyenne Light, using corporate cost
+        - place: 9 allocation methodologies and principles. Under these methodologies, Cheyenne Light
+        - dates: Effective January 1, 2025
+        - dates: November 8, 2024
+        - dates: 5 subsidiaries experienced in 2024.
+        - dates: 2 used to make the selections. In 2024, om renewal strntegy resulted in maTketing om
+        - dates: 12 A. Yes, in comparison to the premium paid in 2023, BHC experienced an unprecedented
+        - dates: 13 increase in premium for its excess liability coverage that renewed on July 1, 2024.
+        - dates: 16 driver of the significant total insurance p01tfolio increase in 2024 is related to excess
+        - dates: 1 Q. DO YOU BELIEVE THE INSURANCE MARKET WILL RETURN TO PRE-2024
+    - filing (downloaded): Exhibit 2 - Direct Testimony of Jerrad S Hammer (2024-11-08), scopes/us-wy/work/psc/17721/Exhibit_2_Direct_Testimony_of_Jerrad_S_Hammer_2024-11-08.pdf
+        - place: Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy to Establish a Deferred
+        - place: 7 A. The purpose of my direct testimony is to support Cheyenne Light, Fuel and Power
+        - place: 8 Company's (“Cheyenne Light”) Application to establish a deferred accounting order to
+        - place: 19 Cheyenne Light’s 2022 rate review. In that rate review, Cheyenne Light included
+        - place: 3 Q. PLEASE EXPLAIN WHY CHEYENNE LIGHT IS SEEKING A DEFERRED
+        - place: 7 liability insurance, that was not foreseeable when rates were last set for Cheyenne Light.
+        - place: 8 Cheyenne Light does not have current plans for a rate review soon, however, as discussed
+        - place: 11 both to Cheyenne Light and its customers for continued safe and reliable service. The
+        - dates: Accounting Order Related to Increased Insurance Costs, Effective January 1, 2025
+        - dates: November 8, 2024
+        - dates: 23 Regulatory and Finance for Wyoming and South Dakota. In 2021, I took a role as
+        - dates: 1 Director of Corporate Development. In November of 2023, I returned to my role as
+        - dates: 19 Cheyenne Light’s 2022 rate review. In that rate review, Cheyenne Light included
+        - dates: 21 2021), with a pro forma adjustment in the revenue requirement calculation.1 The pro
+        - dates: 1 premiums that occurred in 2022. The base rates approved in that rate review included the
+        - dates: 2020 $622,307
+    - filing (downloaded): Exhibit 1 - Deferred Insurance Balance (2026-03-16), scopes/us-wy/work/psc/17721/Exhibit_1_Deferred_Insurance_Balance_2026-03-16.pdf
+    - filing (downloaded): Request and Confirmation of Court Reporter (2024-12-31), scopes/us-wy/work/psc/17721/Request_and_Confirmation_of_Court_Reporter_2024-12-31.pdf
+        - place: April 24, 2025, in the Commission’s hearing room located at 2515 Warren Ave, Suite 300, Cheyenne,
+        - place: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY d/b/a
+        - dates: Elexess Overbey <[email removed]> Tue, Dec 31, 2024 at 10:30 AM
+        - dates: Re: Request for Court Reporter for hearing commencing on April 24, 2025.
+        - dates: April 24, 2025, in the Commission’s hearing room located at 2515 Warren Ave, Suite 300, Cheyenne,
+        - dates: 2025, beginning at 8:30 a.m. with an Exhibit Conference followed by the public hearing commencing at
+        - dates: Margie Dauster <[email removed]> Tue, Dec 31, 2024 at 10:38 AM
+        - dates: Elexess Overbey <[email removed]> Tue, Dec 31, 2024 at 10:43 AM
+- Record 17717, E-Electric, N-Certificate of Public Convenience & Necessity, Open: Convert Primary Fuel Source
+    - caption: IN THE MATTER OF THE APPLICATION OF ROCKY MOUNTAIN POWER FOR AUTHORITY TO CONVERT THE PRIMARY FUEL SOURCE FOR NAUGHTON POWER PLANT UNITS 1 AND 2 FROM COAL TO NATURAL GAS
+    - docket numbers: 20000-673-EN-24 (2024-11-06)
+    - order 30599 of 2024-11-20: Notice of Application
+    - filing (downloaded): Notice and Application (2024-11-06), scopes/us-wy/work/psc/17717/Notice_and_Application_2024-11-06.pdf
+        - units: plant was modified to use natural gas as a start-up fuel in all three units rather than diesel fuel that
+        - maker or model: 16. The IRP uses system modeling tools as part of its analytical framework to determine
+        - size: 1 and 2 have had the capability to generate up to 25 MW (for each unit) on natural gas only before
+        - size: to 25 MW (for each unit) on natural gas before having to introduce coal into the burners to reach
+        - place: East Yellowstone Highway, Casper, Wyoming 82602.
+        - place: Cheyenne, Wyoming 82001
+        - place: 3. Commission Rule Chapter 3, Section 21(b)(i) requires utilities to notify and provide
+        - place: 4. The Naughton plant is located in southwestern Wyoming in Lincoln County about
+        - place: requiring an application process are found in Chapter 3, Section 21(f) and went into effect on
+        - place: 13. Chapter 3, Section 21(f) outlines the three requirements for an application to
+        - place: 28. The Commission Rule Chapter 3, Section 21(a) states that a utility cannot
+        - place: Commission Rules, Chapter 3, Section 21(a) issued Nov. 27, 2019.
+        - dates: plant was modified to use natural gas as a start-up fuel in all three units rather than diesel fuel that
+        - dates: had been used since the plant’s inception. Since natural gas has been used as a start-up fuel, Units
+        - dates: 10. The fuel conversion process is expected to begin in June 2025 with construction of
+        - dates: 2025, and both are expected to return to service on natural gas by May 1, 2026.
+        - dates: September 15, 2022.
+        - dates: coal to natural gas in the 2023 IRP and the 2023 IRP Update. Each IRP reviews prospective use
+        - dates: the units and complete closure of the active south coal combustion residual pond by October 2028
+        - dates: Closure: Part A rule (“Part A rule”) in September 2020. A provision in Part A allowed applications
+    - filing (downloaded): 2025 October Construction Report (2025-10-06), scopes/us-wy/work/psc/17717/2025_October_Construction_Report_2025-10-06.pdf
+        - place: Cheyenne, WY 82001
+        - place: Cheyenne, Wyoming 82002
+        - place: Section 22(b) of the administrative rules, PacifiCorp, d/b/a Rocky Mountain Power (the
+        - dates: October 6, 2025
+        - dates: October with reclamation activities completed by the end of October 2025.
+    - filing (downloaded): 2025 November Construction Report (2025-11-04), scopes/us-wy/work/psc/17717/2025_November_Construction_Report_2025-11-04.pdf
+        - place: Cheyenne, WY 82001
+        - place: Cheyenne, Wyoming 82002
+        - place: Section 22(b) of the administrative rules, PacifiCorp, d/b/a Rocky Mountain Power (the
+        - dates: November 4, 2025
+    - filing (downloaded): 2025 December Construction Report (2025-12-08), scopes/us-wy/work/psc/17717/2025_December_Construction_Report_2025-12-08.pdf
+        - place: Cheyenne, WY 82001
+        - place: Cheyenne, Wyoming 82002
+        - place: Section 22(b) of the administrative rules, PacifiCorp, d/b/a Rocky Mountain Power (the
+        - dates: December 8, 2025
+        - dates: 6. Pipeline Reclamation: Complete, will assess additional needs in spring 2026
+        - dates: Phase 2 Project Construction Milestones (Boiler Gas Conversion): Begins January 5, 2026
+        - dates: 3. Coal Pipe Demolition: begins January 5, 2026
+        - dates: 5. Pneumatic Pressure Test: targeting completion April 1, 2026
+        - dates: 9. First Fire: Targeting April 15, 2026
+        - dates: 10. Online and Dispatchable: Targeting May 1, 2026
+    - filing (downloaded): 2026 January Construction Report (2026-01-06), scopes/us-wy/work/psc/17717/2026_January_Construction_Report_2026-01-06.pdf
+        - place: Cheyenne, WY 82001
+        - place: Cheyenne, Wyoming 82002
+        - place: Section 22(b) of the administrative rules, PacifiCorp, d/b/a Rocky Mountain Power (the
+        - dates: January 6, 2026
+        - dates: remaining. These punch list items will be completed in the spring of 2026. Phase 2 Gas Conversion
+        - dates: has begun with the units ceasing firing on coal at the end of 2025. Construction crews are
+        - dates: On December 23, 2025, the Wyoming Department of Environmental Quality – Air Quality
+        - dates: 6. Pipeline Reclamation: Complete, will assess additional needs in spring 2026
+        - dates: Phase 2 Project Construction Milestones (Boiler Gas Conversion): Begins January 5, 2026
+        - dates: 5. Pneumatic Pressure Test: targeting completion April 1, 2026
+        - dates: 6. Electrical Construction: Contact awarded. Mobilization begins January 12, 2026
+- Record 17710, G-Gas, R-General Rate, Closed: Natural Gas Rate Case
+    - caption: IN THE MATTER OF THE APPLICATION OF MONTANA-DAKOTA UTILITIES CO. FOR APPROVAL OF A GENERAL RATE INCREASE IN ITS RETAIL NATURAL GAS SERVICE UTILITY RATES OF 14.29 PERCENT
+    - docket numbers: 30013-415-GR-24 (2024-10-31), 45000-151-IR-24 (2024-12-02)
+    - order 31122 of 2025-08-29: Memorandum Opinion, Findings and Order
+    - order 30963 of 2025-05-30: Suspension Order
+    - order 30954 of 2025-05-27: Notice and Order Setting Public Hearing
+    - order 30879 of 2025-04-23: Letter Order
+    - order 30817 of 2025-03-21: Order Granting Petition for Protective Order
+    - order 30721 of 2025-02-06: Scheduling Order
+    - filing (downloaded): Vol I Application.pdf (2024-10-31), scopes/us-wy/work/psc/17710/Vol_I_Application_pdf_2024-10-31.pdf
+        - dates: WYOMING NATURAL GAS 2024 - CURRENT TARIFFS
+        - dates: WYOMING NATURAL GAS 2024 - PROPOSED TARIFFS
+        - dates: amount of $2,587,652 based a test year for the twelve months ended December 31, 2023,
+        - dates: adjustment for known and measurable changes through year end 2024, for natural gas
+        - dates: Respectfully submitted this 31st day of October 2024.
+    - filing (downloaded): Vol I Kivisto Direct Testimony.pdf (2024-10-31), scopes/us-wy/work/psc/17710/Vol_I_Kivisto_Direct_Testimony_pdf_2024-10-31.pdf
+        - dates: 6 Dakota in 1995 and have been in my current capacity since January 2024.
+        - dates: 9 2015 until also assuming my present position in January 2024.
+        - dates: 10 commercial and industrial. As of December 31, 2023, the Company had
+        - dates: 20 December 31, 2023, the Company’s Rate of Return was 2.668 percent.
+        - dates: 9 increase based on a 2023 test year adjusted for known and measurable
+        - dates: 10 changes through 2024. This increase represents an average yearly
+        - dates: 8 December 2024 have increased approximately 30 percent since the 2019
+        - dates: 2 On March 18, 2024, Montana-Dakota finalized its labor contract
+    - filing (downloaded): Vol I Nygard Direct Testimony.pdf (2024-10-31), scopes/us-wy/work/psc/17710/Vol_I_Nygard_Direct_Testimony_pdf_2024-10-31.pdf
+        - dates: 17 for the twelve months ended December 31, 2023, and the pro forma
+        - dates: 18 capital structure for 2024. Statement E includes the associated costs of
+        - dates: 1 The components of the 2024 pro forma annual rate of return, which
+        - dates: 7 of debt on December 31, 2023 and for pro forma 2024. The Company did
+        - dates: 8 not issue any new long-term debt in 2023. In July 2024, the Company had
+        - dates: 12 31, 2023. Page 3 shows the pro forma cost and the debt balance by issue
+        - dates: 13 on December 31, 2024, including the additional $125 million of long-term
+        - dates: 17 balance for 2023 and pro forma 2024 as well as the average cost of short-
+    - filing (downloaded): Vol I Bulkley Direct Testimony.pdf (2024-10-31), scopes/us-wy/work/psc/17710/Vol_I_Bulkley_Direct_Testimony_pdf_2024-10-31.pdf
+        - maker or model: 1 Q17. Are the regulatory framework, the authorized ROE, and equity ratio important to
+        - maker or model: 3 A17. Yes. The regulatory framework is one of the most important factors in investors’
+        - maker or model: 16 A83. Yes. Both S&P and Moody’s consider the overall regulatory framework in establishing
+        - maker or model: 18 framework; (2) the ability to recover costs and earn returns; (3) diversification; and (4)
+        - maker or model: 20 framework and the ability to recover costs and earn returns are each given a broad rating
+        - maker or model: 3 S&P also identifies the regulatory framework as an important factor in credit ratings for
+        - maker or model: 5 regulatory framework and regime is of critical importance. It defines the environment in
+        - maker or model: 17 competitive or free-market process; thus, the regulatory framework is a key determinant of
+        - dates: 23 ROE of 9.35 percent in the Company’s last rate proceeding in 2020. For example, long-
+        - dates: 2 declined from its peak in 2022, it remains above the level at the time of the last rate
+        - dates: Decision - Docket No. 30013-351-GR-19 2020-03-17 0.25% 1.76% 2.10% 9.35%
+        - dates: Current 2024-09-30 4.83% 4.07% 3.26%
+        - dates: 8 A21. As shown in Figure 3, core inflation increased steadily beginning in early 2021, rising from
+        - dates: 9 1.40 percent in January 2021 to a high of 6.64 percent in September 2022, which was the
+        - dates: 14 0.9 in August 2024 (the most recent data available at the time of writing) and has been
+        - dates: 15 consistently below 1.0 since April 2021, despite the Federal Reserve’s accelerated policy
+    - filing (downloaded): Vol I Nieuwsma Direct Testimony.pdf (2024-10-31), scopes/us-wy/work/psc/17710/Vol_I_Nieuwsma_Direct_Testimony_pdf_2024-10-31.pdf
+        - dates: Capacity adjusted from volume to energy using applicable BTU of delivered natural gas. Effective June 1, 2024.
+        - dates: Customer Class November 2017 July 2024 Growth
+- Record 17706, E-Electric, A-Authority, Open: Application for Approval to Join the Western Energ
+    - caption: IN THE MATTER OF THE JOINT APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY D/B/A BLACK HILLS ENERGY AND BLACK HILLS POWER, INC. D/B/A BLACK HILLS ENERGY FOR APPROVAL TO JOIN THE WESTERN ENERGY IMBALANCE MARKET
+    - docket numbers: 20002-141-EA-24 (2024-10-25), 20003-246-EA-24 (2024-10-25), 45000-150-IA-24 (2024-11-29)
+    - order 31115 of 2025-08-25: Memorandum Opinion, Findings and Order
+    - order 30770 of 2025-02-26: Letter Order
+    - order 30692 of 2025-01-30: Notice and Order Setting Public Hearing
+    - order 30648 of 2025-01-03: Scheduling Order
+    - order 30641 of 2024-12-30: Letter Order
+    - order 30640 of 2024-12-30: Special Order Authorizing One Commissioner and/or Presiding Officer to Conduct Public Hearing
+    - filing (downloaded): Joint Application for Approval to Join the Western Energy Imbalance Market (2024-10-25), scopes/us-wy/work/psc/17706/Joint_Application_for_Approval_to_Join_the_Western_Energy_Im_2024-10-25.pdf
+        - place: Cheyenne Light, Fuel and Power Company and Black Hills Power, Inc. d/b/a Black Hills Energy
+        - place: CHEYENNE LIGHT, FUEL AND POWER ) Docket No. 20003-___-EA-24
+        - place: Cheyenne Light, Fuel and Power Company (“Cheyenne Light”) and Black Hills Power,
+        - place: this Application pursuant to Chapter 3, Section 21(f) of the Public Service Commission of
+        - place: Power and Cheyenne Light to join the Western Energy Imbalance Market (“WEIM”), effective
+        - place: 1. Cheyenne Light’s legal name is Cheyenne Light, Fuel and Power Company, with
+        - place: a principal place of business located at 1301 W. 24 th Street, Cheyenne, Wyoming, 82001.
+        - place: Cheyenne Light is a wholly owned subsidiary of Black Hills Corporation, which operates as a
+        - dates: October 25, 2024
+        - dates: EFFECTIVE DECEMBER 1, 2024 )
+        - dates: December 1, 2024. In support of this Application, Black Hills states as follows:
+        - dates: BA services from the Western Area Power Administration (“WAPA”). In April 2023, Cheyenne
+        - dates: (“WEIS”). In fall of 2023, WAPA made the decision to pursue membership in the Southwest
+        - dates: agreement. Upon WAPA’s integration into the SPP RTO in the spring of 2026, balancing
+        - dates: the Commission’s July 11, 2024 Open Meeting and again by a filed report on September 3, 2024
+        - dates: BA into the WEIM by May 6, 2026.
+    - filing (downloaded): Request and Confirmation for Court Reporter (2025-01-30), scopes/us-wy/work/psc/17706/Request_and_Confirmation_for_Court_Reporter_2025-01-30.pdf
+    - filing (downloaded): OCA Notice of Intervention (2024-11-29), scopes/us-wy/work/psc/17706/OCA_Notice_of_Intervention_2024-11-29.pdf
+        - place: OF CHEYENNE LIGHT, FUEL AND POWER ) Docket No.:
+        - place: Cheyenne, WY 82002
+        - place: Cheyenne Light, Fuel and Power
+        - dates: Filed: November 29, 2024
+        - dates: Respectfully submitted this 29th day of November, 2024.
+        - dates: I hereby certify that on November 29, 2024, I served the foregoing Office of Consumer
+    - filing (downloaded): OCA Entry of Appearance SH (2025-01-09), scopes/us-wy/work/psc/17706/OCA_Entry_of_Appearance_SH_2025-01-09.pdf
+        - place: OF CHEYENNE LIGHT, FUEL AND POWER ) Docket No.:
+        - place: Cheyenne, WY 82002
+        - place: Cheyenne Light, Fuel and Power
+        - dates: Filed: January 9, 2025
+        - dates: Respectfully submitted this 9th day of January, 2025.
+        - dates: I hereby certify that on January 9, 2025, I served the foregoing Office of Consumer
+    - filing (downloaded): Open Meeting Minutes 12-17-24 (2025-01-16), scopes/us-wy/work/psc/17706/Open_Meeting_Minutes_12_17_24_2025-01-16.pdf
+        - place: Application of Cheyenne Light, Fuel and Power Company d/b/a Black Hills Energy
+        - dates: Tuesday, December 17, 2024
+        - dates: 2024, as prepared by Jozy Kline and Elexess Overbey. (See attached Minutes.)
+        - dates: Tuesday, December 17, 2024 Page 1
+        - dates: Kelli Kolkman and Kurt Simmons prepared a technical Memo, dated December 11, 2024.
+        - dates: approve the Application by Order only, effective January 1, 2025. Deputy Chairman Petrie
+        - dates: Taylor DuPont and Nathan Brennan prepared a technical Memo dated December 11, 2024.
+        - dates: Tuesday, December 17, 2024 Page 2
+        - dates: 1, 2025. Wesley Neuman, Commission Counsel, recommended the Commission approve
+- Record 17695, E-Electric, A-Authority, Closed: Application Demand Side Management Plan
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY DBA BLACK HILLS ENERGY FOR APPROVAL OF THE 2025-2027 DEMAND SIDE MANAGEMENT PROGRAM PLAN
+    - docket numbers: 20003-245-EA-24 (2024-10-02), 45000-148-IA-24 (2024-11-06), 45009-28-IA-24 (2024-10-28)
+    - order 30892 of 2025-05-02: Order
+    - order 30886 of 2025-04-30: Suspension Order
+    - order 30603 of 2024-11-26: Order Authorizing Intervention (CRDC)
+    - order 30527 of 2024-10-14: Notice of Application
+    - order 30526 of 2024-10-14: Suspension Order
+    - filing (downloaded): Application (2024-10-02), scopes/us-wy/work/psc/17695/Application_2024-10-02.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER ) Docket No. 20003-_____-EA-24
+        - place: Cheyenne Light, Fuel and Power Company (“Cheyenne Light” or “Company”) submits
+        - place: Plan. Cheyenne Light respectfully requests approval of this plan by November 1, 2024 for
+        - place: implementation on January 1, 2025. Cheyenne Light provides the following in support of this
+        - place: 1. Applicant’s legal name is Cheyenne Light, Fuel and Power Company, d/b/a Black
+        - place: Hills Energy with its principal place of business located at 1301 West 24 th Street, Cheyenne,
+        - place: 2. Cheyenne Light is a public utility as described in Wyo. Stat. § 37-1-101
+        - place: pursuant to Wyo. Stat. § 37-2-112. Cheyenne Light provides electric service to the City of
+        - dates: FOR APPROVAL OF THE 2025-2027 DEMAND )
+        - dates: this Application for approval of a three-year (2025-2027) Demand Side Management (“DSM”)
+        - dates: Plan. Cheyenne Light respectfully requests approval of this plan by November 1, 2024 for
+        - dates: implementation on January 1, 2025. Cheyenne Light provides the following in support of this
+        - dates: 3. The purpose of this filing is to propose the implementation of the 2025-2027
+        - dates: DSM Plan effective upon Commission approval. Cheyenne Light submits its proposed 2025-
+        - dates: 2027 DSM Plan attached hereto as Exhibit 1 to this Application.
+        - dates: 4. Cheyenne Light’s proposed 2025-2027 DSM Plan contains comprehensive
+    - filing (downloaded): Exhibit 1 - CLFP Demand Side Management Plan 2025-2027 Part 1 (2024-10-02), scopes/us-wy/work/psc/17695/Exhibit_1_CLFP_Demand_Side_Management_Plan_2025_2027_Part_1_2024-10-02.pdf
+        - units: Single family residences, and multifamily premises with one to four units and
+        - size: 508.6 kW to 541.2 kW annually.
+        - size: 27-year cumulative achievable potential, which can produce 12,000 kW of coincident
+        - place: Cheyenne Light, Fuel and Power Company
+        - place: Cheyenne Light, Fuel and Power Company d/b/a
+        - place: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand-Side Management (DSM) Plan ES-ii
+        - place: Table ES-4. Cheyenne Light, Fuel and Power Energy Efficiency Savings Goals
+        - place: Table ES-5. Cheyenne Light, Fuel and Power Program Budget Summaries .......... 6
+        - place: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand-Side Management (DSM) Plan ES-iii
+        - place: Table ES-6. Cheyenne Light, Fuel and Power Summary Budget by Program and
+        - place: Table ES-7. Cheyenne Light, Fuel and Power Program Total Resource Cost Test
+        - dates: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand-Side Management (DSM) Plan ES-ii
+        - dates: Table ES-1. 2025–2027 Energy Efficiency Portfolio Summary .................................... 2
+        - dates: Table ES-2. 2025–2027 Energy Efficiency Portfolio Summary by Program .......... 2
+        - dates: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand-Side Management (DSM) Plan ES-iii
+        - dates: Table 8: Consumer Products Installation Goals, 2025–2027 ..................................... 12
+        - dates: Figure ES-1: 2025–2027 Portfolio Overview by Category .............................................. 2
+        - dates: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand-Side Management (DSM) Plan ES-iv
+        - dates: planned for 2025 through 2027 pursuant to requirements set forth by the Wyoming
+    - filing (downloaded): Exhibit 1 - CLFP Demand Side Management Plan 2025-2027 Part 2 (2024-10-02), scopes/us-wy/work/psc/17695/Exhibit_1_CLFP_Demand_Side_Management_Plan_2025_2027_Part_2_2024-10-02.pdf
+        - units: Multifamily premises with one to four units and manufactured homes are eligible.
+        - size: This component offering provides projected deemed savings of 338,326 kWh and 42kW
+        - size: to 45 kW annually for Cheyenne Light over the three-year Plan. Savings shown under a
+        - size: 11.5 kW to 12.6 kW annually for Cheyenne Light over the three-year Plan. Savings
+        - size: 169 kW to 184 kW annually over the three-year Plan. Savings shown under a specific
+        - size: 131 kW to 144 kW annually over the three-year Plan. Savings shown under a specific
+        - size: 137.3 kW annually over the three-year Plan. Savings shown under a specific year
+        - size: This program provides projected deemed savings of 74,841 kWh and 1 kW annually
+        - size: This program provides projected deemed savings of 51,440 kWh and 17 kW annually
+        - place: Table 9 outlines the Consumer Products component budget for Cheyenne Light. Budget
+        - place: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand Side Management (DSM) Plan 12
+        - place: to 45 kW annually for Cheyenne Light over the three-year Plan. Savings shown under a
+        - place: Through the Evaluation component of the Residential Solutions program, Cheyenne
+        - place: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand Side Management (DSM) Plan 13
+        - place: Table 12 outlines the Residential Evaluation component budget for Cheyenne Light.
+        - place: 11.5 kW to 12.6 kW annually for Cheyenne Light over the three-year Plan. Savings
+        - place: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand Side Management (DSM) Plan 14
+        - dates: Table 8: Consumer Products Installation Goals, 2025–2027
+        - dates: 2025 2026 2027
+        - dates: Dishwasher-2027a per dishwasher 0.0 0.0 31.5
+        - dates: Room Air Purifier-2026 per air purifier 0.0 2.6 2.8
+        - dates: Room Air Conditioner-2026 per RAC 0.0 0.8 1.5
+        - dates: New standards for dishwashers will become effective starting 2027.
+        - dates: Category 2025 2026 2027 Total
+        - dates: Cheyenne Light, Fuel and Power 2025–2027 Energy Efficiency/Demand Side Management (DSM) Plan 12
+    - filing (downloaded): Cheyenne Renewable Diesel Company, LLC's Petition to Intervene (2024-10-28), scopes/us-wy/work/psc/17695/Cheyenne_Renewable_Diesel_Company_LLC_s_Petition_to_Interven_2024-10-28.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER )
+        - place: CHEYENNE RENEWABLE DIESEL COMPANY LLC’S
+        - place: COMES NOW Cheyenne Renewable Diesel Company LLC (“CRDC”), by and through its
+        - place: in the above-captioned proceeding regarding the application (the “Application”) filed by Cheyenne
+        - place: Light, Fuel and Power Company d/b/a Black Hills Energy (“Cheyenne Light”) for approval of the
+        - place: 1. On October 2, 2024, Cheyenne Light filed its DSM Application.
+        - place: 3. CRDC owns and operates a renewable diesel facility located in Cheyenne,
+        - place: Wyoming and purchases substantial amounts of electricity from Cheyenne Light for its renewable
+        - dates: FOR APPROVAL OF THE 2025-2027 )
+        - dates: PLAN BY NOVEMBER 1, 2024 FOR )
+        - dates: IMPLEMENTATION ON JANUARY 1, 2025 )
+        - dates: its Demand Side Management Program Plan by November 1, 2024 for Implementation on January
+        - dates: 1, 2025 (“DSM Application”).
+        - dates: 1. On October 2, 2024, Cheyenne Light filed its DSM Application.
+        - dates: DATED this 28th day of October, 2024.
+        - dates: Public Service Commission via electronic mail on October 28, 2024 to the following:
+    - filing (downloaded): OCA Notice of Intervention (2024-11-06), scopes/us-wy/work/psc/17695/OCA_Notice_of_Intervention_2024-11-06.pdf
+        - place: CHEYENNE LIGHT, FUEL AND POWER ) Docket No.:
+        - place: Cheyenne, WY 82002
+        - place: Cheyenne Light
+        - place: Cheyenne, WY 82001 Rapid City, SD 57709
+        - place: Cheyenne Renewable Diesel Company, LLC
+        - place: [email removed] Greg Wright
+        - place: Bailey |Stock |Harmon |Cottam |Lopez LLP [email removed]
+        - place: Cheyenne, WY 82009
+        - dates: APPROVAL OF THE 2025-2027 DEMAND SIDE ) (Record No. 17695)
+        - dates: Filed: November 6, 2024
+        - dates: Respectfully submitted this 6th day of November, 2024.
+        - dates: I hereby certify that on November 6, 2024, I served the foregoing Office of Consumer
+- Record 17689, E-Electric, A-Authority, Closed: Relief for filing 2024 IRP
+    - caption: IN THE MATTER OF THE APPLICATION OF BLACK HILLS POWER, INC. DBA BLACK HILLS ENERGY FOR RELIEF FROM FILING A 2024 INTEGRATED RESOURCE PLAN (IRP)
+    - docket numbers: 20002-139-EA-24 (2024-09-23)
+    - filing (downloaded): Application (2024-09-23), scopes/us-wy/work/psc/17689/Application_2024-09-23.pdf
+        - size: In August of 2019, in anticipation of the expiration of the 60 MW Wygen I PPA with affiliate
+        - place: Cheyenne, Wyoming 82002
+        - place: Re: Cheyenne Light, Fuel and Power Company and Black Hills Power, Inc. d/b/a
+        - place: Hills Power, Inc. (“Black Hills Power”) and Cheyenne Light, Fuel and Power Company
+        - place: (“Cheyenne Light”) (collectively “Black Hills”). Good cause exists for this requested extension
+        - place: [Black Hills Power and Cheyenne Light] are hereby directed to
+        - place: Black Hills Wyoming, LLC (“BHW”), Cheyenne Light and BHW requested authority from the
+        - place: Dyno Nobel, Inc. (“Dyno”), Cheyenne Renewable Diesel Company (“CRDC”) 3 and the
+        - place: Cheyenne Light will file an Integrated Resource Plan (“IRP”) with
+        - dates: September 23, 2024
+        - dates: Black Hills Energy 2024 Integrated Resource Plan Filings
+        - dates: Commission no later than July 1, 2021, and to include analysis,
+        - dates: 2023 (“2023 Wygen I PPA”).
+        - dates: Wyoming Office of Consumer Advocate (“OCA”) intervened in the 2023 Wygen I PPA FERC
+        - dates: On June 29, 2021, Cheyenne Light and Black Hills Power filed an IRP with individual as well as
+        - dates: a joint analysis.6 The Commission accepted the IRP filing on September 13, 2022. With the
+        - dates: three-year cadence agreement, Black Hills is due to file an IRP in 2024 for each of the respective
+- Record 17688, E-Electric, A-Authority, Closed: Relief for filing 2024 IRP
+    - caption: IN THE MATTER OF THE APPLICATION OF CHEYENNE LIGHT, FUEL AND POWER COMPANY FOR RELIEF FROM FILING A 2024 INTEGRATED RESOURCE PLAN (IRP)
+    - docket numbers: 20003-244-EA-24 (2024-09-23)
+    - filing (downloaded): Application (2024-09-23), scopes/us-wy/work/psc/17688/Application_2024-09-23.pdf
+        - size: In August of 2019, in anticipation of the expiration of the 60 MW Wygen I PPA with affiliate
+        - place: Cheyenne, Wyoming 82002
+        - place: Re: Cheyenne Light, Fuel and Power Company and Black Hills Power, Inc. d/b/a
+        - place: Hills Power, Inc. (“Black Hills Power”) and Cheyenne Light, Fuel and Power Company
+        - place: (“Cheyenne Light”) (collectively “Black Hills”). Good cause exists for this requested extension
+        - place: [Black Hills Power and Cheyenne Light] are hereby directed to
+        - place: Black Hills Wyoming, LLC (“BHW”), Cheyenne Light and BHW requested authority from the
+        - place: Dyno Nobel, Inc. (“Dyno”), Cheyenne Renewable Diesel Company (“CRDC”) 3 and the
+        - place: Cheyenne Light will file an Integrated Resource Plan (“IRP”) with
+        - dates: September 23, 2024
+        - dates: Black Hills Energy 2024 Integrated Resource Plan Filings
+        - dates: Commission no later than July 1, 2021, and to include analysis,
+        - dates: 2023 (“2023 Wygen I PPA”).
+        - dates: Wyoming Office of Consumer Advocate (“OCA”) intervened in the 2023 Wygen I PPA FERC
+        - dates: On June 29, 2021, Cheyenne Light and Black Hills Power filed an IRP with individual as well as
+        - dates: a joint analysis.6 The Commission accepted the IRP filing on September 13, 2022. With the
+        - dates: three-year cadence agreement, Black Hills is due to file an IRP in 2024 for each of the respective
+
+Calls that failed after three tries (retry before concluding anything):
+
+- Attachment SCD-1 - Wyoming Wildfire Mitigation Plan: [SYS] unknown error (_ssl.c:2580)

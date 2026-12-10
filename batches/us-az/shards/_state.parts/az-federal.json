@@ -1,0 +1,1824 @@
+{
+ "meta": {
+  "task": "az-federal",
+  "model": "opus",
+  "generated": "2026-12-01",
+  "done": true,
+  "urls_attempted": 86,
+  "urls_verified": 86,
+  "searched": [
+   "Berkeley Lab queue file 2025 edition, every Arizona row for APS, SRP, TEP and WAPA",
+   "interconnection.fyi project pages for each of the 78 requests",
+   "OATI OASIS queue pages for APS, SRP and TEP",
+   "EIA-860M October 2026 Operating and Planned sheets for plants 6088 and 69595",
+   "TEP 2026 resource plan, Appendix H",
+   "web search: Arizona natural gas power plant 2025 2026 announced",
+   "web search: Arizona data center natural gas generation 2026",
+   "web search: Copia Power Belmont Energy Center gas Tonopah",
+   "web search: Saddleback Generation Station Copia",
+   "web search: Invenergy Arizona gas plants Tallgrass",
+   "web search: APS Cholla conversion natural gas",
+   "web search: Steele Energy Center Arizona; Sunridge Power Arizona; Buckeye gas plant",
+   "web search: Casa Grande data center natural gas",
+   "EPA Clean Air Markets 2026 facility file, every Arizona unit",
+   "EPA Clean Air Markets facilities API (rate limited with the demo key)",
+   "EPA RBLC: old cfpub.epa.gov address, the new cdxoarapps.epa.gov app and its script bundle"
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "North Loop power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "record_id": "us-az:new:north-loop-power-station",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Pima County",
+    "City": "",
+    "Latitude": 32.401,
+    "Longitude": -111.1262,
+    "Location accuracy": "approximate",
+    "Owner(s)": "Tucson Electric Power [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.google.com/maps?q=32.401,-111.1262"
+    ],
+    "Owners Data Source": [
+     "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "values": [
+      "North Loop",
+      "Tucson Electric Power",
+      "26.8"
+     ],
+     "ok": true,
+     "note": "Operating sheet, rows for plant 6088."
+    },
+    {
+     "url": "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+     "values": [
+      "North Loop Unit 1",
+      "North Loop Unit 4"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.google.com/maps?q=32.401,-111.1262",
+     "values": [
+      "32.401,-111.1262"
+     ],
+     "ok": true,
+     "note": "The pin is at 32.401, -111.1262, the point EIA gives for the plant."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [],
+   "not_found": [
+    "City: EIA gives no city and TEP names none. The point sits north of Tucson near Marana in Pima County.",
+    "Exact point: no satellite comparison was made for the EIA point."
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in the full export is named North Loop or carries EIA plant ID 6088. The nearest Tucson Electric Power gas plants in GEM are H. Wilson Sundt and Irvington, both in Tucson and more than 25 kilometers away."
+   },
+   "researcher_notes": "North Loop is an operating Tucson Electric Power gas turbine plant that GEM does not have. The EIA-860M file for October 2026 lists it on the Operating sheet as plant 6088, rows 6022 to 6025. Generators 1, 2 and 3 are 27 MW each and started in December 1972. Generator 4 is 26.8 MW and started in July 2001. All four are natural gas combustion turbines in Pima County, at latitude 32.401 and longitude -111.1262. TEP's 2026 resource plan lists North Loop Units 1 to 4 in Appendix H, Table 12, on pages 164 and 165, and says the combustion turbines are 100 percent owned by TEP. The plant total is 107.8 MW. Each unit is under 50 MW, but the plant total is over the bar, so it is added.",
+   "action": "Add North Loop power station as a new plant with four gas turbine units owned by Tucson Electric Power.",
+   "units": [
+    {
+     "unit_name": "Unit 1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": 27,
+      "Start year": 1972
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "North Loop"
+       ],
+       "ok": true,
+       "note": "Operating sheet, plant 6088, generator 1."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1972,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Operating sheet for October 2026, plant 6088 generator 1, gives 27 MW, Natural Gas Fired Combustion Turbine, prime mover GT, operating since December 1972. TEP's 2026 resource plan lists North Loop Unit 1 in Appendix H, Table 12."
+    },
+    {
+     "unit_name": "Unit 2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": 27,
+      "Start year": 1972
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "North Loop"
+       ],
+       "ok": true,
+       "note": "Operating sheet, plant 6088, generator 2."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1972,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Operating sheet for October 2026, plant 6088 generator 2, gives 27 MW, Natural Gas Fired Combustion Turbine, prime mover GT, operating since December 1972. TEP's 2026 resource plan lists North Loop Unit 2 in Appendix H, Table 12."
+    },
+    {
+     "unit_name": "Unit 3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": 27,
+      "Start year": 1972
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "North Loop"
+       ],
+       "ok": true,
+       "note": "Operating sheet, plant 6088, generator 3."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1972,
+       "period": "December",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Operating sheet for October 2026, plant 6088 generator 3, gives 27 MW, Natural Gas Fired Combustion Turbine, prime mover GT, operating since December 1972. TEP's 2026 resource plan lists North Loop Unit 3 in Appendix H, Table 12."
+    },
+    {
+     "unit_name": "Unit 4",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": 26.8,
+      "Start year": 2001
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "North Loop",
+        "26.8"
+       ],
+       "ok": true,
+       "note": "Operating sheet, plant 6088, generator 4."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2001,
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Operating sheet for October 2026, plant 6088 generator 4, gives 26.8 MW, Natural Gas Fired Combustion Turbine, prime mover GT, operating since July 2001. TEP's 2026 resource plan lists North Loop Unit 4 in Appendix H, Table 12."
+    }
+   ]
+  },
+  {
+   "plant_name": "Saddleback Generation Station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "record_id": "us-az:new:saddleback-generation-station",
+   "fields": {
+    "State/Province": "Arizona",
+    "Local area (taluk, county)": "Maricopa County",
+    "City": "Tonopah",
+    "Latitude": 33.410034,
+    "Longitude": -113.1694,
+    "Location accuracy": "approximate",
+    "Owner(s)": "Copia Power Devco [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.google.com/maps?q=33.410034,-113.1694"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.abc15.com/news/business/copia-power-seeks-rezoning-for-3-100-acre-solar-and-data-center-project-near-phoenix"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "values": [
+      "Saddleback Generation Station",
+      "Copia Power"
+     ],
+     "ok": true,
+     "note": "Planned sheet, plant 69595."
+    },
+    {
+     "url": "https://www.google.com/maps?q=33.410034,-113.1694",
+     "values": [
+      "33.410034,-113.1694"
+     ],
+     "ok": true,
+     "note": "The pin is at 33.410034, -113.1694, the point EIA gives for the plant."
+    },
+    {
+     "url": "https://www.abc15.com/news/business/copia-power-seeks-rezoning-for-3-100-acre-solar-and-data-center-project-near-phoenix",
+     "values": [
+      "gas generation facility",
+      "Tonopah",
+      "Copia"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.connectcre.com/stories/w-valley-data-center-developer-building-massive-energy-system/",
+     "values": [
+      "gas generation facility",
+      "Copia"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.energy-storage.news/nextera-brightnight-and-cordelio-seek-gen-tie-permits-for-550mw-of-arizona-solar-plus-bess/",
+     "values": [
+      "Delaney substation",
+      "Belmont"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+     "values": [
+      "Delaney 500kV"
+     ],
+     "ok": true,
+     "note": ""
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": 2026,
+     "period": "",
+     "period_note": "Only the year is known.",
+     "sources": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ]
+    }
+   ],
+   "not_found": [
+    "Exact point: EIA gives one point and no site plan was found. No satellite comparison was made for the point.",
+    "Air permit: no Maricopa County or ADEQ permit for Saddleback was found in these searches."
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant is named Saddleback or carries EIA plant ID 69595. Desert Sun power station in GEM has the same point, but APS's own Title V permit application of 2026-05-14 puts Desert Sun near Painted Rock Road and West Powerline Road in Gila Bend, a different site with a different owner; a question on Desert Sun asks for its point to be moved. Harquahala generating project is about 9 kilometers away and is an operating plant. Griffin Energy Project, another Copia gas project in GEM, has no point and is 500 MW, so it does not match."
+   },
+   "researcher_notes": "Saddleback Generation Station is a planned Copia Power combined cycle gas plant near Tonopah in Maricopa County. The EIA-860M file for October 2026 lists it on the Planned sheet as plant 69595, rows 2128 to 2131: two gas turbines of 375 MW and two steam turbines of 250 MW, 1250 MW in all, planned for December 2030, at latitude 33.410034 and longitude -113.1694. EIA names the operator as Copia Power; the GEM entity is Copia Power Devco. ABC15 and ConnectCRE reported in 2026 that Copia's Belmont Energy Center campus near Tonopah includes a gas generation facility, and Energy-Storage.news says the Belmont project connects at the Delaney substation. The APS queue requests Q474 and Q567 at Delaney 500kV include gas. Saddleback may be the gas part of the Belmont campus, but no source ties the two names together.",
+   "action": "Add Saddleback Generation Station as a new plant with two combined cycle blocks of 625 MW owned by Copia Power Devco.",
+   "units": [
+    {
+     "unit_name": "CC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": 625,
+      "Start year": 2030
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "Saddleback Generation Station",
+        "GTGN2",
+        "STGN2",
+        "Natural Gas Fired Combined Cycle"
+       ],
+       "ok": true,
+       "note": "Planned sheet, plant 69595."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "",
+       "period_note": "Only the year is known. The plant first appears in the 2026 EIA-860M Planned sheet.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Planned sheet for October 2026, plant 69595, lists gas turbine GTGEN at 375 MW and steam turbine STGEN at 250 MW, Natural Gas Fired Combined Cycle, planned for December 2030, status planned with regulatory approvals not started. One gas turbine and its steam turbine make one combined cycle block of 625 MW."
+    },
+    {
+     "unit_name": "CC2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": 625,
+      "Start year": 2030
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "values": [
+        "Saddleback Generation Station",
+        "GTGN2",
+        "STGN2",
+        "Natural Gas Fired Combined Cycle"
+       ],
+       "ok": true,
+       "note": "Planned sheet, plant 69595."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "",
+       "period_note": "Only the year is known. The plant first appears in the 2026 EIA-860M Planned sheet.",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ]
+      }
+     ],
+     "researcher_notes": "The EIA-860M Planned sheet for October 2026, plant 69595, lists gas turbine GTGN2 at 375 MW and steam turbine STGN2 at 250 MW, Natural Gas Fired Combined Cycle, planned for December 2030, status planned with regulatory approvals not started. One gas turbine and its steam turbine make one combined cycle block of 625 MW."
+    }
+   ]
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000103788",
+   "plant_name": "Cholla Generating Station",
+   "unit_name": "G1",
+   "record_id": "us-az:newunit:cholla-g1",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Turbine/Engine Technology": "steam turbine",
+    "Capacity (MW)": "",
+    "Start year": 2029
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion"
+    ],
+    "Status Data Source": [
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion"
+    ],
+    "Start Year Data Source": [
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "values": [
+      "380",
+      "Cholla",
+      "2029",
+      "boiler"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/",
+     "values": [
+      "380 MW",
+      "Cholla",
+      "2029"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://api.epa.gov/easey/bulk-files/facility/facility-2026.csv",
+     "values": [
+      "Cholla"
+     ],
+     "ok": true,
+     "note": "EPA Clean Air Markets facility file for 2026 still lists Cholla units 1 and 3."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": 2026,
+     "period": "July 2026",
+     "sources": [
+      "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+     ]
+    }
+   ],
+   "not_found": [
+    "Capacity per unit: APS and Utility Dive give about 380 MW for the converted plant, not per unit.",
+    "Which coal units convert: neither source names them. EPA Clean Air Markets still lists units 1 and 3, which retired from coal in 2025, so the conversion is likely on those two."
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "Cholla Generating Station in GEM holds only its four coal units. No gas unit exists there."
+   },
+   "researcher_notes": "APS plans to convert Cholla from coal to gas. The APS Cholla Conversion page says the converted plant gives about 380 MW, runs its existing boilers on gas and is due in 2029. Utility Dive reported the plan in July 2026 under the headline that APS will convert coal units adding 380 MW of gas. Neither names the units or the split, so capacity is left blank for each unit and the total of about 380 MW is given here. The APS 2026 resource plan also lists the Cholla conversion, so a matching record from the resource plan check should be folded into this one."
+  },
+  {
+   "gem_plant_id": "L100000103788",
+   "plant_name": "Cholla Generating Station",
+   "unit_name": "G2",
+   "record_id": "us-az:newunit:cholla-g2",
+   "fields": {
+    "Fuel": "fossil gas: natural gas",
+    "Status": "announced",
+    "Turbine/Engine Technology": "steam turbine",
+    "Capacity (MW)": "",
+    "Start year": 2029
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion"
+    ],
+    "Status Data Source": [
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion"
+    ],
+    "Start Year Data Source": [
+     "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+     "values": [
+      "380",
+      "Cholla",
+      "2029",
+      "boiler"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/",
+     "values": [
+      "380 MW",
+      "Cholla",
+      "2029"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://api.epa.gov/easey/bulk-files/facility/facility-2026.csv",
+     "values": [
+      "Cholla"
+     ],
+     "ok": true,
+     "note": "EPA Clean Air Markets facility file for 2026 still lists Cholla units 1 and 3."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "announced",
+     "year": 2026,
+     "period": "July 2026",
+     "sources": [
+      "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+     ]
+    }
+   ],
+   "not_found": [
+    "Capacity per unit: APS and Utility Dive give about 380 MW for the converted plant, not per unit.",
+    "Which coal units convert: neither source names them. EPA Clean Air Markets still lists units 1 and 3, which retired from coal in 2025, so the conversion is likely on those two."
+   ],
+   "dedup": {
+    "decision": "not_a_duplicate",
+    "evidence": "Cholla Generating Station in GEM holds only its four coal units. No gas unit exists there."
+   },
+   "researcher_notes": "APS plans to convert Cholla from coal to gas. The APS Cholla Conversion page says the converted plant gives about 380 MW, runs its existing boilers on gas and is due in 2029. Utility Dive reported the plan in July 2026 under the headline that APS will convert coal units adding 380 MW of gas. Neither names the units or the split, so capacity is left blank for each unit and the total of about 380 MW is given here. The APS 2026 resource plan also lists the Cholla conversion, so a matching record from the resource plan check should be folded into this one."
+  }
+ ],
+ "monitor": [
+  {
+   "plant_name": "Invenergy Arizona gas plants",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Invenergy",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/",
+     "values": [
+      "Invenergy",
+      "three"
+     ],
+     "ok": true,
+     "note": ""
+    }
+   ],
+   "researcher_notes": "POWER magazine reported that Invenergy signed a supply deal for three new gas plants in Arizona, with gas from Tallgrass, in Maricopa and Yuma counties. The article names no plant, site, unit or capacity. Check again for an air permit, a siting application or a queue entry. The Maricopa County Board of Supervisors and Planning and Zoning Commission agendas and packets (121 files listed by the county AgendaCenter, 133 text copies read December 1, 2026) name no Invenergy gas plant, rezoning or use permit. Yuma County posts its board agendas as loose uploaded files with no dated index; they were not read and are listed for a person in the drafts file."
+  },
+  {
+   "plant_name": "Casa Grande Grande Valley data center power station",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "LKY Development",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.kjzz.org/business/2026-10-02/as-casa-grande-commission-approves-massive-data-center-residents-ask-why-are-we-here"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.kjzz.org/business/2026-10-02/as-casa-grande-commission-approves-massive-data-center-residents-ask-why-are-we-here",
+     "values": [
+      "natural gas",
+      "Casa Grande"
+     ],
+     "ok": true,
+     "note": ""
+    }
+   ],
+   "researcher_notes": "KJZZ reported on 2026-10-02 that the Casa Grande planning commission approved a 954 acre data center campus by LKY Development with natural gas power on site. The article gives no generator type, count or capacity, and it may be fuel cells, which GEM does not track. Check the city council record and Pinal County air permits for a generator fleet."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "L100001064399",
+   "plant_name": "Desert Sun power station",
+   "concern_type": "location",
+   "question": "Is the point for Desert Sun power station the Saddleback Generation Station point rather than the Desert Sun site in Gila Bend?",
+   "finding": "GEM gives Desert Sun the point 33.410034, -113.1694, which is the exact point EIA gives for Copia Power's Saddleback Generation Station near Tonopah. APS's own Title V permit application for Desert Sun, signed 2026-05-14, places the plant near Painted Rock Road and West Powerline Road in Gila Bend.",
+   "recommendation": "Move the Desert Sun point to the Gila Bend site named in the APS permit application and set accuracy to approximate until the site is seen in satellite images.",
+   "researcher_notes": "The APS permit application is on the APS Desert Sun page; the site description names Painted Rock Road and the Desert Sun name. Saddleback is added as its own plant because it has a different owner and site.",
+   "refs": [
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en",
+     "values": [
+      "Painted Rock Road",
+      "Desert Sun"
+     ],
+     "ok": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "values": [
+      "Saddleback Generation Station"
+     ],
+     "ok": true,
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "queues-lbnl": {
+    "status": "searched",
+    "how": "Read batches/us-az/harvest/queues.json from pull_queues.py --state AZ and the Berkeley Lab file itself, tab 03. Complete Queue Data.",
+    "found": "78 requests needed an answer. 8 are gas at plants GEM already has, 2 are the Saddleback add, 6 are withdrawn and 62 are solar, wind or battery requests with no gas.",
+    "read": [
+     "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+    ],
+    "date": "2026-12-01"
+   },
+   "queues-oati": {
+    "status": "searched",
+    "how": "The OATI OASIS pages for APS, SRP and TEP failed: one gave error 411, others sent the browser to a sign-in page, and the old oatioasis.com host failed its security certificate. The interconnection.fyi page for each request was read instead, which covered every APS and TEP request. SRP and WAPA requests have no such page and were answered from the Berkeley Lab file as market SRP and market WAPA.",
+    "found": "No gas request beyond the Berkeley Lab list. The answers are under queues.",
+    "read": [
+     "https://www.oatioasis.com/AZPS/index.html",
+     "https://www.interconnection.fyi/project/arizona-public-service-q474"
+    ],
+    "date": "2026-12-01",
+    "access": "OASIS needs a signed-in session; a person can sign in to read the APS, SRP and TEP queue pages directly."
+   }
+  },
+  "queues": {
+   "APS Q474": {
+    "decision": "add",
+    "record_id": "us-az:new:saddleback-generation-station",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q474 as Solar+Gas+Battery, 1000 MW, connecting at Delaney 500kV in Maricopa County, queued 2022-03-31. The interconnection.fyi page at https://www.interconnection.fyi/project/arizona-public-service-q474 gives Battery, Gas, Solar, 1000 MW at Delaney 500kV. Copia Power is building the Belmont Energy Center near Tonopah with a gas generation facility in 2026 articles from ABC15 and ConnectCRE, and the Belmont project connects at the Delaney substation according to Energy-Storage.news. EIA lists Copia's gas plant there as Saddleback Generation Station, about 15 kilometers from the Delaney substation, so this request is answered with the Saddleback add. The gas share of the 1000 MW is not stated anywhere."
+   },
+   "APS Q519": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000401711",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q519 as Gas, 350 MW, connecting at Redhawk 500 kV Switchyard in Maricopa County, queued 2023-03-31. The interconnection.fyi page at https://www.interconnection.fyi/project/arizona-public-service-q519 gives gas, 350 MW at the Redhawk 500 kV switchyard. That is the Red Hawk power station site. No document says whether it is an uprate or a new unit. The plant brief carries it, so the plant agent answers it there."
+   },
+   "APS Q548": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q548 as Other, 145 MW, connecting at San Manuel 115kV in Pinal County, queued 2024-04-08. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q548, gives the generation type as Battery, Solar, 145 MW. No gas unit is part of it."
+   },
+   "APS Q553": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q553 as Other, 340 MW, connecting at Sitgreaves substation in Navajo County, queued 2024-05-02. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q553, gives the generation type as Wind, 340 MW. No gas unit is part of it."
+   },
+   "APS Q554": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q554 as Other, 200 MW, connecting at Bianco 230 kV Substation East of Bianco Road, between Clayton Road and SR84 in Casa Grande in Pinal County, queued 2024-05-02. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q554, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+   },
+   "APS Q557": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q557 as Other, 75 MW, connecting at Zeniff 69kV in Navajo County, queued 2024-05-06. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q557, gives the generation type as Battery, Solar, 72 MW. No gas unit is part of it."
+   },
+   "APS Q558": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q558 as Other, 250 MW, connecting at 230KV PANDA SUBSTATION ( 32.973169¬∞ , - 112.690040¬∞) in Maricopa County, queued 2024-05-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q558, gives the generation type as Solar, 250 MW. No gas unit is part of it."
+   },
+   "APS Q559": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q559 as Other, 80 MW, connecting at 230KV PANDA SUBSTATION ( 32.973169¬∞ , - 112.690040¬∞) in Maricopa County, queued 2024-05-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q559, gives the generation type as Solar, 80 MW. No gas unit is part of it."
+   },
+   "APS Q560": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q560 as Other, 425 MW, connecting at Stratus 230kV Substation in Maricopa County, queued 2024-05-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q560, gives the generation type as Battery, 425 MW. No gas unit is part of it."
+   },
+   "APS Q561": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q561 as Other, 600 MW, connecting at Panda 230kV Substation in Maricopa County, queued 2024-05-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q561, gives the generation type as Battery, Solar, 600 MW. No gas unit is part of it."
+   },
+   "APS Q564": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q564 as Other, 500 MW, connecting at Hassayampa- North Gila 500kV in Maricopa County, queued 2024-05-10. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q564, gives the generation type as Battery, Solar, 500 MW. No gas unit is part of it."
+   },
+   "APS Q565": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q565 as Other, 161 MW, connecting at Lat 35.373941, Long - 111.515288 in Coconino County, queued 2024-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q565, gives the generation type as Wind, 161 MW. No gas unit is part of it."
+   },
+   "APS Q567": {
+    "decision": "add",
+    "record_id": "us-az:new:saddleback-generation-station",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q567 as Other, 450 MW, connecting at Delaney 500 kV Substation via Q360 Gen-Tie in Maricopa County, queued 2024-05-14. The interconnection.fyi page at https://www.interconnection.fyi/project/arizona-public-service-q567 gives Battery, Gas, Solar, 450 MW at the Delaney 500 kV substation through the Q360 line. It is the same Copia campus near Tonopah, answered with the Saddleback Generation Station add. The gas share is not stated."
+   },
+   "APS Q568": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q568 as Other, 200 MW, connecting at North Gila 230kV (32.745232, - 114.491760) in Yuma County, queued 2024-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q568, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+   },
+   "APS Q570": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q570 as Other, 300 MW, connecting at 500kV Hoodoo Wash Substation in Yuma County, queued 2024-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q570, gives the generation type as Battery, Solar, 300 MW. No gas unit is part of it."
+   },
+   "APS Q573": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q573 as Other, 200 MW, connecting at tap on Milligan to Casa Grande 230 kV line in Pinal County, queued 2024-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q573, gives the generation type as Battery, Solar, 200 MW. No gas unit is part of it."
+   },
+   "APS Q574": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q574 as Other, 220 MW, connecting at Lat: 33.4367050882, Long: - 112.592569119 (Buckeye 230KV Substation) in Maricopa County, queued 2024-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q574, gives the generation type as Battery, 220 MW. No gas unit is part of it."
+   },
+   "APS Q578": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q578 as Other, 300 MW, connecting at Santa Rosa 230kV in Pinal County, queued 2025-04-25. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q578, gives the generation type as Battery, 300 MW. No gas unit is part of it."
+   },
+   "APS Q580": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q580 as Other, 500 MW, connecting at Delaney 500kV Substation in Maricopa County, queued 2025-05-05. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q580, gives the generation type as Battery, Solar, 500 MW. No gas unit is part of it."
+   },
+   "APS Q581": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q581 as Other, 400 MW, connecting at Hazen 230kV Substation (33.357342, - 112.601517) in Maricopa County, queued 2025-05-06. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q581, gives the generation type as Battery, 400 MW. No gas unit is part of it."
+   },
+   "APS Q582": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q582 as Other, 275 MW, connecting at New Switchyard on the Palo Verde - Delaney 500 kV Line in Maricopa County, queued 2025-05-07. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q582, shows it as Withdrawn, a battery, solar request of 275 MW. No gas is named."
+   },
+   "APS Q585": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q585 as Other, 200 MW, connecting at Freedom Valley 230kV Substation (33.417858, - 112.499852) in Maricopa County, queued 2025-05-07. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q585, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+   },
+   "APS Q586": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q586 as Other, 300 MW, connecting at Westwing 230kV Substation (33.706442, - 112.318347) in Maricopa County, queued 2025-05-07. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q586, gives the generation type as Battery, 300 MW. No gas unit is part of it."
+   },
+   "APS Q587": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q587 as Other, 150 MW, connecting at Milligan Substation in Pinal County, queued 2025-05-07. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q587, gives the generation type as Battery, Solar, 150 MW. No gas unit is part of it."
+   },
+   "APS Q588": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q588 as Other, 130 MW, connecting at Proposed project substation for Rylee BESS Q554 in Pinal County, queued 2025-05-07. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q588, gives the generation type as Battery, 130 MW. No gas unit is part of it."
+   },
+   "APS Q589": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q589 as Other, 400 MW, connecting at Biaco 230kV in Pinal County, queued 2025-05-08. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q589, gives the generation type as Battery, 400 MW. No gas unit is part of it."
+   },
+   "APS Q590": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q590 as Other, 180 MW, connecting at Honeywell 69kV in Maricopa County, queued 2025-05-12. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q590, gives the generation type as Battery, 180 MW. No gas unit is part of it."
+   },
+   "APS Q591": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001064458",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q591 as Other, 535.05 MW, connecting at New on site Sub in Maricopa County, queued 2025-05-12. The interconnection.fyi page at https://www.interconnection.fyi/project/arizona-public-service-q591 names the connection Baccara 230kV Yard, gas, 535.05 MW. That is Project Baccara power station, already in GEM."
+   },
+   "APS Q592": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q592 as Other, 50 MW, connecting at Paloma 69kV in Maricopa County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q592, gives the generation type as Battery, Solar, 50 MW. No gas unit is part of it."
+   },
+   "APS Q593": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q593 as Other, 250 MW, connecting at Parkway 230kV in Maricopa County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q593, gives the generation type as Battery, 250 MW. No gas unit is part of it."
+   },
+   "APS Q594": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q594 as Other, 250 MW, connecting at Santa Rosa 230kV in Pinal County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q594, gives the generation type as Battery, 250 MW. No gas unit is part of it."
+   },
+   "APS Q595": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q595 as Other, 250 MW, connecting at 29110 Sun Valley Pkwy Buckeye, AZ 85396 in Maricopa County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q595, gives the generation type as Battery, 250 MW. No gas unit is part of it."
+   },
+   "APS Q596": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q596 as Other, 330 MW, connecting at North Gila - Hassayampa 500kV TL (32.831681¬∞, - 113.787946¬∞) in Yuma County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q596, gives the generation type as Battery, Solar, 330 MW. No gas unit is part of it."
+   },
+   "APS Q597": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q597 as Other, 300 MW, connecting at North Gila 500kV in Yuma County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q597, gives the generation type as Battery, 300 MW. No gas unit is part of it."
+   },
+   "APS Q598": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q598 as Other, 250 MW, connecting at Approximate Coordinates: 33.567, -112.42 in Maricopa County, queued 2025-05-13. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q598, gives the generation type as Battery, 250 MW. No gas unit is part of it."
+   },
+   "APS Q599": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q599 as Other, 500 MW, connecting at HASS N Gila 500kV line in Yuma County, queued 2025-05-14. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q599, shows it as Withdrawn, a battery, solar request of 500 MW. No gas is named."
+   },
+   "APS Q603": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q603 as Other, 500 MW, connecting at HANG 1 500kV line in Yuma County, queued 2025-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q603, gives the generation type as Battery, Solar, 500 MW. No gas unit is part of it."
+   },
+   "APS Q604": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q604 as Other, 200 MW, connecting at Santa Rosa Tot Momoli 230kV line in Pinal County, queued 2025-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q604, gives the generation type as Battery, Solar, 200 MW. No gas unit is part of it."
+   },
+   "APS Q605": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q605 as Other, 200 MW, connecting at Redhawk in Maricopa County, queued 2025-05-15. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q605, shows it as Withdrawn, a battery request of 200 MW. No gas is named."
+   },
+   "APS Q606": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q606 as Other, 350 MW, connecting at NW Corner of the Intersection of W Broadway and S Tuthil Rd in Maricopa County, AZ. Lat: 33.408564, Long: - 112.498040 in Maricopa County, queued 2025-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q606, gives the generation type as Battery, 350 MW. No gas unit is part of it."
+   },
+   "APS Q607": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q607 as Other, 300 MW, connecting at W Deer Valley Rd and Landfill in Maricopa County, queued 2025-05-15. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q607, gives the generation type as Battery, 300 MW. No gas unit is part of it."
+   },
+   "APS Q608": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q608 as Other, 55 MW, connecting at 8.6 miles from Milligan along the future Milligan - Sundance 230kV APS transmission line in Pinal County, queued 2025-05-16. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q608, shows it as Withdrawn, a battery, solar request of 55 MW. No gas is named."
+   },
+   "APS Q609": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q609 as Other, 500 MW, connecting at 8.6 miles North East of North Porter Road, Joseph City, AZ 86032 and 9.0 miles North of 2000 Davis Road, Holbrook, AZ 86025 in Navajo County, queued 2025-05-16. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q609, gives the generation type as Battery, Solar, 500 MW. No gas unit is part of it."
+   },
+   "APS Q612": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q612 as Other, 161 MW, connecting at Q195 POI in Coconino County, queued 2025-05-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q612, gives the generation type as Battery, 161 MW. No gas unit is part of it."
+   },
+   "APS Q614": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q614 as Other, 125 MW, connecting at Three Rivers 230kV in Maricopa County, queued 2025-05-21. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q614, shows it as Withdrawn, a battery request of 125 MW. No gas is named."
+   },
+   "APS Q615": {
+    "decision": "withdrawn",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q615 as Other, 330 MW, connecting at Dromedary 230kV in Maricopa County, queued 2025-05-21. The interconnection.fyi page for this request at https://www.interconnection.fyi/project/arizona-public-service-q615, shows it as Withdrawn, a battery request of 330 MW. No gas is named."
+   },
+   "APS Q616": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q616 as Other, 500 MW, connecting at Komatke Road & Phoenix Bypass Route 85 in Maricopa County, queued 2025-05-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q616, gives the generation type as Battery, 500 MW. No gas unit is part of it."
+   },
+   "APS Q617": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q617 as Other, 1000 MW, connecting at Approximate coordinates 33.541418, - 113.045095 in Mohave County, queued 2025-05-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q617, gives the generation type as Battery, Solar, 1000 MW. No gas unit is part of it."
+   },
+   "APS Q618": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists APS Q618 as Other, 250 MW, connecting at Tat Momoli - Saguaro 230 kV in Pima County, queued 2025-05-30. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/arizona-public-service-q618, gives the generation type as Battery, Solar, 250 MW. No gas unit is part of it."
+   },
+   "TEP 100": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 100 as Other, 250 MW, connecting at North Loop 138kV Substation in Pima County, queued 2021-10-30. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-100, gives the generation type as Battery, 250 MW. No gas unit is part of it. The page shows the request as Suspended."
+   },
+   "TEP 103": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 103 as Other, 768 MW, connecting at Springerville 345kV Substation in Apache County, queued 2021-11-09. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-103, gives the generation type as Wind, 768 MW. No gas unit is part of it."
+   },
+   "TEP 106": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 106 as Other, 320 MW, connecting at North Loop 138kV Substation in Pima County, queued 2021-12-08. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-106, gives the generation type as Battery, 320 MW. No gas unit is part of it. The page shows the request as Suspended."
+   },
+   "TEP 107": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 107 as Other, 400 MW, connecting at Tortolita 138kV in Pima County, queued 2021-12-08. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-107, gives the generation type as Battery, 400 MW. No gas unit is part of it. The page shows the request as Suspended."
+   },
+   "TEP 108": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 108 as Other, 200 MW, connecting at North Loop 138kV Substation in Pima County, queued 2021-12-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-108, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+   },
+   "TEP 109": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 109 as Other, 200 MW, connecting at Vail 138kV Substation in Pima County, queued 2021-12-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-109, gives the generation type as Battery, 200 MW. No gas unit is part of it. The page shows the request as Unknown."
+   },
+   "TEP 110": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 110 as Other, 200 MW, connecting at Vail 138kV Substation in Pima County, queued 2021-12-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-110, gives the generation type as Battery, 200 MW. No gas unit is part of it."
+   },
+   "TEP 112": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 112 as Other, 250 MW, connecting at Springerville 345kV Substation in Apache County, queued 2022-01-21. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-112, gives the generation type as Solar, Battery, 250 MW. No gas unit is part of it."
+   },
+   "TEP 115": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 115 as Other, 100 MW, connecting at DMP 138kV in Pima County, queued 2022-03-28. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-115, gives the generation type as Battery, 100 MW. No gas unit is part of it."
+   },
+   "TEP 116": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 116 as Other, 100 MW, connecting at Cisne 138kV in Pima County, queued 2022-03-29. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-116, gives the generation type as Battery, Solar, 100 MW. No gas unit is part of it. The page shows the request as Unknown."
+   },
+   "TEP 174": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000103790",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 174 as Gas, 800 MW, connecting at Irvington 138kV Substation in Pima County, queued 2024-06-14. The interconnection.fyi page at https://www.interconnection.fyi/project/tucson-electric-power-174 gives gas, 800 MW at the Irvington 138kV substation, which is the H. Wilson Sundt Generating Station site. EPA Clean Air Markets still lists Sundt as Irvington Generating Station. The TEP 2026 resource plan names no new gas at Sundt. The plant brief carries it, so the plant agent answers it there."
+   },
+   "TEP 62": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 62 as Other, 300 MW, connecting at Pinal West 345 kV in Pima County, queued 2018-09-27. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-62, gives the generation type as Solar, Battery, 300 MW. No gas unit is part of it."
+   },
+   "TEP 72": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 72 as Other, 80 MW, connecting at Tortolita 138kV in Pima County, queued 2020-01-24. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-72, gives the generation type as Solar, 80 MW. No gas unit is part of it. The page shows the request as Suspended."
+   },
+   "TEP 77": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 77 as Other, 200 MW, connecting at Springerville 345kV Substation in Apache County, queued 2020-02-27. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-77, gives the generation type as Solar, Battery, 200 MW. No gas unit is part of it."
+   },
+   "TEP 78": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 78 as Other, 300 MW, connecting at Springerville 345kV Substation in Apache County, queued 2020-02-27. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-78, gives the generation type as Wind, Solar, 300 MW. No gas unit is part of it."
+   },
+   "TEP 86": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 86 as Other, 250 MW, connecting at Springerville 345kV Substation in Apache County, queued 2020-12-16. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-86, gives the generation type as Solar, Battery, 250 MW. No gas unit is part of it."
+   },
+   "TEP 87": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 87 as Other, 250 MW, connecting at Springerville 345kV Substation in Apache County, queued 2020-12-16. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-87, gives the generation type as Solar, Battery, 250 MW. No gas unit is part of it. The page shows the request as Suspended."
+   },
+   "TEP 95": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 95 as Other, 250 MW, connecting at Coronado 345kV Substation in Apache County, queued 2021-06-17. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-95, gives the generation type as Solar, Battery, 250 MW. No gas unit is part of it."
+   },
+   "TEP 98": {
+    "decision": "not_gas_or_oil",
+    "record_id": "",
+    "plant_id": "",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists TEP 98 as Other, 241 MW, connecting at Pinal West - West Wing 345kV in Pinal County, queued 2021-09-28. The fuel column says Other, not gas. The interconnection.fyi page for the same request at https://www.interconnection.fyi/project/tucson-electric-power-98, gives the generation type as Solar, Battery, 241 MW. No gas unit is part of it."
+   },
+   "SRP_PV-PC Q32": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083391",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP_PV-PC Q32 as Gas+Battery, 488 MW, connecting at Pinal Central-Duke 500 kV Line in Pinal County, queued 2023-08-17. Marigold Energy Center is SRP's gas and storage plant near Stanfield in Pinal County, with a new 230 and 500 kilovolt substation according to a 2026 Arizona Technology Council article. It is the likely match. No source names the queue number. The plant brief carries it, so the plant agent answers it there."
+   },
+   "SRP Q76": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401832",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP Q76 as Gas, 332 MW, connecting at Pinal Central-Browning 500 kV Line in Pinal County, queued 2021-05-06. The in-service date in the file is 2026-06-01. This is the Coolidge expansion, already in GEM as Coolidge generation station. The plant brief carries it, so the plant agent answers it there."
+   },
+   "WAPA 2023-G2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000401713",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists WAPA 2023-G2 as Gas, 90 MW, connecting at Coolidge ‚Äì Sundance 230kV in Pinal County, queued 2023-01-12. The in-service date in the file is 2024-05-01. The likely match is the Sundance power station expansion on the same line. The other plant on that line is Copper Crossing, two 49.9 MW units that EPA Clean Air Markets lists from May 2024. The interconnection.fyi page for 2023-G2 is a California project, so it was not used. The plant brief carries it, so the plant agent answers it there."
+   },
+   "WAPA 2024-G2": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100000402344",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists WAPA 2024-G2 as Gas, 200 MW, connecting at Griffith Switchyard 230kV in Mohave County, queued 2024-02-07. UniSource Energy Services says Black Mountain has four 50 MW turbines tied at the Griffith Substation, 200 MW in all at https://www.uesaz.com/black-mountain/. The interconnection.fyi page for 2024-G2 is a California project, so it was not used."
+   },
+   "WAPA 2024-G6": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402304",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists WAPA 2024-G6 as Gas, 50 MW, connecting at Griffith Switchyard 230kV in Mohave County, queued 2024-08-23. The Griffith switchyard is the Griffith Energy power station site. No document says whether it is an uprate or a new unit. The plant brief carries it, so the plant agent answers it there."
+   },
+   "WAPA 2023-G13": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402277",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists WAPA 2023-G13 as Gas, 452.86 MW, connecting at Southpoint Switchyard 230kV in La Paz County, queued 2023-10-25. The Southpoint switchyard is the South Point energy center site near Mohave Valley; the file gives the county as La Paz, which looks like an error. No document says whether it is an uprate or a new unit. No plant brief lists this request, so the reviewer should send it to the South Point plant check."
+   },
+   "SRP_ANPP Q31": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000401721",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP_ANPP Q31 as Gas, 77 MW, connecting at Hassayampa 500 kV in Maricopa County, queued 2022-09-02. Hassayampa is the switchyard for Arlington Valley. Capital Power says the Arlington Valley uprate brings the plant up to 625 MW by the end of 2027 at https://www.capitalpower.com/operations/arlington-valley/. The plant brief carries it, so the plant agent answers it there."
+   },
+   "SRP_ANPP Q37": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000401721",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP_ANPP Q37 as Gas, 130 MW, connecting at Hassayampa 500 kV in Maricopa County, queued 2023-02-03. Hassayampa is the switchyard for Arlington Valley. Capital Power says the Arlington Valley uprate brings the plant up to 625 MW by the end of 2027 at https://www.capitalpower.com/operations/arlington-valley/. The plant brief carries it, so the plant agent answers it there."
+   },
+   "SRP_ANPP Q40": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402124",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP_ANPP Q40 as Gas, 425 MW, connecting at Hassayampa 500 kV in Maricopa County, queued 2023-08-18. Hassayampa is also the switchyard for Harquahala. Capital Power gives Harquahala as 975 MW with a peaker expansion planned at https://www.capitalpower.com/operations/harquahala/. The plant brief carries it, so the plant agent answers it there."
+   },
+   "SRP Q2403": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100000402124",
+    "evidence": "The Berkeley Lab queue file, tab 03. Complete Queue Data, lists SRP Q2403 as Gas, 398.14 MW, connecting at Hassayampa 500 kV in Maricopa County, queued 2024-02-05. Hassayampa is also the switchyard for Harquahala. Capital Power gives Harquahala as 975 MW with a peaker expansion planned at https://www.capitalpower.com/operations/harquahala/. The plant brief carries it, so the plant agent answers it there."
+   }
+  },
+  "ids_followup": {
+   "6088": {
+    "decision": "add",
+    "evidence": "Added as North Loop power station: four gas turbines, 107.8 MW, owned by Tucson Electric Power. The EIA-860M October 2026 Operating sheet lists them in rows 6022 to 6025, and the TEP 2026 resource plan lists them in Appendix H, Table 12.",
+    "gem_plant_id": ""
+   },
+   "69595": {
+    "decision": "add",
+    "evidence": "Added as Saddleback Generation Station: two combined cycle blocks, 1250 MW, Copia Power, planned for December 2030. The EIA-860M October 2026 Planned sheet lists it in rows 2128 to 2131. It is not Desert Sun, which APS places in Gila Bend.",
+    "gem_plant_id": ""
+   }
+  },
+  "dedup": {
+   "us-az:new:north-loop-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in the full export is named North Loop or carries EIA plant ID 6088. The nearest Tucson Electric Power gas plants in GEM are H. Wilson Sundt and Irvington, both in Tucson and more than 25 kilometers away."
+   },
+   "us-az:new:saddleback-generation-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant is named Saddleback or carries EIA plant ID 69595. Desert Sun power station in GEM has the same point, but APS's own Title V permit application of 2026-05-14 puts Desert Sun near Painted Rock Road and West Powerline Road in Gila Bend, a different site with a different owner; a question on Desert Sun asks for its point to be moved. Harquahala generating project is about 9 kilometers away and is an operating plant. Griffin Energy Project, another Copia gas project in GEM, has no point and is 500 MW, so it does not match."
+   },
+   "us-az:newunit:cholla-g1": {
+    "decision": "not_a_duplicate",
+    "evidence": "Cholla Generating Station in GEM holds only its four coal units. No gas unit exists there."
+   },
+   "us-az:newunit:cholla-g2": {
+    "decision": "not_a_duplicate",
+    "evidence": "Cholla Generating Station in GEM holds only its four coal units. No gas unit exists there."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": "Saddleback Generation Station, Copia Power",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": "North Loop, Tucson Electric Power",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+   "used_for": "North Loop Unit 4, North Loop Unit 1, seven combustion turbine units",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.uesaz.com/black-mountain/",
+   "used_for": "Griffith Substation, 200",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.capitalpower.com/operations/arlington-valley/",
+   "used_for": "625",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.capitalpower.com/operations/harquahala/",
+   "used_for": "975",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.abc15.com/news/business/copia-power-seeks-rezoning-for-3-100-acre-solar-and-data-center-project-near-phoenix",
+   "used_for": "gas generation facility, Tonopah, Copia",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.energy-storage.news/nextera-brightnight-and-cordelio-seek-gen-tie-permits-for-550mw-of-arizona-solar-plus-bess/",
+   "used_for": "Delaney substation, Belmont",
+   "outcome": "verified",
+   "note": "OK (via cf_impersonate)"
+  },
+  {
+   "url": "https://www.aztechcouncil.org/salt-river-project-greenlights-massive-pinal-county-energy-center-with-solar-gas-and-storage/",
+   "used_for": "Marigold, 675 megawatts",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q474",
+   "used_for": "Delaney, Gas",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q567",
+   "used_for": "Delaney, Gas",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q591",
+   "used_for": "Baccara",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.google.com/maps?q=32.401,-111.1262",
+   "used_for": "32.401",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.google.com/maps?q=33.410034,-113.1694",
+   "used_for": "33.410034",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Construction-Services/Reliability-Upgrade/Desert_Sun/2026-05-14-APS-Desert-Sun-Power-Plant-Title-V-Permit-Application-FINAL-Signed.pdf?hash=13750E96904B051052B67BFF5260BD98&sc_lang=en",
+   "used_for": "Painted Rock Road, Desert Sun",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-174",
+   "used_for": "Irvington, 800",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx",
+   "used_for": "Irvington 138kV Substation, Southpoint Switchyard 230kV, Pinal Central-Duke 500 kV Line, Delaney 500kV",
+   "outcome": "verified",
+   "note": "OK (via cf_impersonate)"
+  },
+  {
+   "url": "https://www.powermag.com/invenergy-inks-supply-deal-for-three-new-natural-gas-fired-power-plants-in-arizona/",
+   "used_for": "Invenergy, three",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.kjzz.org/business/2026-10-02/as-casa-grande-commission-approves-massive-data-center-residents-ask-why-are-we-here",
+   "used_for": "natural gas, Casa Grande",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/",
+   "used_for": "380 MW, Cholla, 2029",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+   "used_for": "380, Cholla, 2029, boiler",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.connectcre.com/stories/w-valley-data-center-developer-building-massive-energy-system/",
+   "used_for": "gas generation facility, Copia",
+   "outcome": "verified",
+   "note": "OK (via cf_impersonate)"
+  },
+  {
+   "url": "https://api.epa.gov/easey/bulk-files/facility/facility-2026.csv",
+   "used_for": "Irvington Generating Station, Cholla",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": "Saddleback Generation Station, GTGN2, STGN2, Natural Gas Fired Combined Cycle, 26.8, North Loop",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q519",
+   "used_for": "(Q519), Gas",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q548",
+   "used_for": "(Q548), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q553",
+   "used_for": "(Q553), Wind",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q554",
+   "used_for": "(Q554), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q557",
+   "used_for": "(Q557), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q558",
+   "used_for": "(Q558), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q559",
+   "used_for": "(Q559), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q560",
+   "used_for": "(Q560), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q561",
+   "used_for": "(Q561), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q564",
+   "used_for": "(Q564), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q565",
+   "used_for": "(Q565), Wind",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q568",
+   "used_for": "(Q568), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q570",
+   "used_for": "(Q570), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q573",
+   "used_for": "(Q573), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q574",
+   "used_for": "(Q574), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q578",
+   "used_for": "(Q578), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q580",
+   "used_for": "(Q580), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q581",
+   "used_for": "(Q581), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q582",
+   "used_for": "(Q582), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q585",
+   "used_for": "(Q585), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q586",
+   "used_for": "(Q586), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q587",
+   "used_for": "(Q587), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q588",
+   "used_for": "(Q588), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q589",
+   "used_for": "(Q589), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q590",
+   "used_for": "(Q590), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q592",
+   "used_for": "(Q592), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q593",
+   "used_for": "(Q593), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q594",
+   "used_for": "(Q594), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q595",
+   "used_for": "(Q595), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q596",
+   "used_for": "(Q596), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q597",
+   "used_for": "(Q597), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q598",
+   "used_for": "(Q598), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q599",
+   "used_for": "(Q599), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q603",
+   "used_for": "(Q603), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q604",
+   "used_for": "(Q604), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q605",
+   "used_for": "(Q605), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q606",
+   "used_for": "(Q606), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q607",
+   "used_for": "(Q607), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q608",
+   "used_for": "(Q608), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q609",
+   "used_for": "(Q609), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q612",
+   "used_for": "(Q612), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q614",
+   "used_for": "(Q614), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q615",
+   "used_for": "(Q615), Withdrawn",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q616",
+   "used_for": "(Q616), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q617",
+   "used_for": "(Q617), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/arizona-public-service-q618",
+   "used_for": "(Q618), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-100",
+   "used_for": "(100), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-103",
+   "used_for": "(103), Wind",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-106",
+   "used_for": "(106), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-107",
+   "used_for": "(107), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-108",
+   "used_for": "(108), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-109",
+   "used_for": "(109), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-110",
+   "used_for": "(110), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-112",
+   "used_for": "(112), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-115",
+   "used_for": "(115), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-116",
+   "used_for": "(116), Battery",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-62",
+   "used_for": "(62), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-72",
+   "used_for": "(72), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-77",
+   "used_for": "(77), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-78",
+   "used_for": "(78), Wind",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-86",
+   "used_for": "(86), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-87",
+   "used_for": "(87), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-95",
+   "used_for": "(95), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://www.interconnection.fyi/project/tucson-electric-power-98",
+   "used_for": "(98), Solar",
+   "outcome": "verified",
+   "note": "OK"
+  },
+  {
+   "url": "https://cfpub.epa.gov/rblc/",
+   "used_for": "EPA RBLC search",
+   "outcome": "blocked",
+   "note": "Attempt 1: the old address returns 404."
+  },
+  {
+   "url": "https://cdxoarapps.epa.gov/oar-rblc/?tabIndex=0",
+   "used_for": "EPA RBLC search",
+   "outcome": "not relevant",
+   "note": "The dashboard loads now through fetch.py's real-Chrome route but holds no Arizona records in its readable text. The Arizona air permits it summarizes were read directly from the state and county permit record systems for this batch."
+  },
+  {
+   "url": "https://api.epa.gov/easey/facilities-mgmt/facilities?stateCode=AZ",
+   "used_for": "EPA Clean Air Markets facility list",
+   "outcome": "failed",
+   "note": "The demo key hit its rate limit (429). The bulk facility file was read instead."
+  }
+ ]
+}

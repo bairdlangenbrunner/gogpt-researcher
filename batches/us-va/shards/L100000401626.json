@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "plant_id": "L100000401626",
+  "plant_name": "Tenaska Virginia generating station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:36:48-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401922",
+   "unit_name": "STG1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, sheet Operating, lists plant 55439 (Tenaska Virginia Generating Station), generators CTG1, CTG2, CTG3 and STG1, all status OP, operating April 2004, with no planned retirement. I found no retirement or mothballing notice."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/5915/638067939533330000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5915/638067939533330000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the DEQ Title V permit 40995-19 at https://www.deq.virginia.gov/home/showpublisheddocument/5915/638067939533330000. The equipment list names only an 'Emergency Fire Water' pump burning distillate fuel oil. It lists no emergency or black start generator. So no backup power engine is permitted at the plant. The permit does not use the words backup power."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating per EIA-860M October 2026. The owner is unchanged, see the notes below."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Tenaska Virginia Partners LP [100%]",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/5915/638067939533330000",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5915/638067939533330000",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Draft reply for the Assigned Comments thread: The immediate owner is Tenaska Virginia Partners, L.P. The DEQ Title V permit 40995-19 (https://www.deq.virginia.gov/home/showpublisheddocument/5915/638067939533330000) names it as permittee on page 1. The EIA-860M table for October 2026 lists it as the entity for plant 55439. The Tenaska news release of September 19, 2025 (https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/) says JERA Americas' equity interests in three plants, including Tenaska Virginia Generating Station, moved to Tenaska and Tyr Energy and closed September 15, 2025. That changes the parents. It does not change the plant's own owner entity, so Owner stays 100 percent Tenaska Virginia Partners LP. I did not find a Federal Energy Regulatory Commission filing in the time available."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Tenaska Virginia Partners LP",
+   "role": "owner",
+   "lookup_result": "Already the GEM owner value; no new entity named, lookup not needed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55439 rows."
+  },
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/5915/638067939533330000",
+   "used_for": [
+    "Backup Power",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Title V permit 40995-19."
+  },
+  {
+   "url": "https://www.tenaska.com/jera-americas-tenaska-and-tyr-jointly-announce-share-transfer-in-u-s-power-generation-projects/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Share transfer news release."
+  }
+ ]
+}

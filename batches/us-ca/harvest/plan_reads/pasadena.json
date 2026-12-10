@@ -1,0 +1,111 @@
+{
+ "done": true,
+ "key": "plan Pasadena Water and Power",
+ "evidence": "The 2023 Power Integrated Resource Plan of Pasadena Water and Power, filed with the Energy Commission as document 253767-1, is 259 PDF pages. The Energy Commission docket 18-IRP-01 shows no newer plan from the utility. The Commission's staff review of this plan is dated September 8, 2025. The plan models five scenarios. Scenarios 1, 2 and 3 reach 100 percent carbon-free supply by the end of 2030 and assume the Glenarm gas plant and the Magnolia contract are retired on December 31, 2029. Scenarios 4 and 5 keep Glenarm. The utility adopted a 2028 Waypoint that follows Scenario 2 and asks for a further study of Glenarm's future, so no retirement date for Glenarm is committed. No scenario builds a new gas plant. New resources in every portfolio are wind, solar, batteries, geothermal and hydrogen fuel cells. Gas resources are the owned Glenarm plant at 197 MW, a 14 MW share of the Magnolia plant in Burbank, and a 54 MW share of a gas plant at the Intermountain site in Utah that runs only from July 2025 to June 2027.",
+ "pages": {
+  "2023 Power IRP, PDF pages": "read by hand: 20 to 22 (executive summary), 56 to 66 (cap and trade, resource adequacy, Glenarm role), 71 to 82 (existing and new resource lists), 130 to 136 (carbon-free modeling assumptions and existing fleet table), 143 to 147 (Scenario 1), 150 to 156 (Scenarios 2 and 3), 207 to 215 (conclusions and Section 21 action steps), 248 to 251 (addendum). Read the prose and skipped the chart-only lines: 158 to 171 (Scenarios 3, 4 and 5 text and capacity tables), 179 to 184 (sensitivities), 252 to 259. Searched for Glenarm, gas, combined cycle, IPP, Magnolia, retire and repower: all remaining pages, including the load forecast, financial, rate, emissions and cost appendices."
+ },
+ "read_by_hand": "Read from the extracted text on 2026-12-08. The chapters on existing resources, new resource options, scenario definitions, every scenario's installed capacity tables, the Glenarm sections and the implementation plan were read. Pages with only charts and cost tables were searched, not read.",
+ "newer_checked": "The Energy Commission docket log for 18-IRP-01 at https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=18-IRP-01 lists this 2023 plan as the newest Pasadena plan. It also lists a completeness letter of August 28, 2024 and the Commission staff review of September 8, 2025 at https://efiling.energy.ca.gov/GetDocument.aspx?tn=265916. That review repeats the 197 MW Glenarm figure and says the 25 MW Glenarm battery got a state grant on May 8, 2025. Nothing newer was found.",
+ "names_checked": [
+  "Glenarm power station, Pasadena, 197 MW owned: already in GEM as three units totaling 209 MW. The plan lists five units and different sizes, so a question was raised.",
+  "Glenarm gas units 1 and 2, 22 MW each, in the plan but not in GEM: raised in the same question.",
+  "Magnolia, 14 MW contracted share of the Burbank plant: GEM has the whole Magnolia power project at 388 MW owned by the Southern California Public Power Authority, so no change.",
+  "Intermountain gas combined cycle, 54 MW share to June 2027: the plant is in Utah, so out of scope for California.",
+  "Glenarm battery, 25 MW for four hours: a battery, not gas, not added here.",
+  "New Biogas Conversion for Glenarm: modeled as an option, selected at 0 MW in every scenario and year, so there is no conversion project.",
+  "Hydrogen fuel cells, 35 to 110 MW in 2030 in Scenarios 1 and 2: renewable hydrogen fuel cells, not gas, and no site named."
+ ],
+ "gas_resources": [
+  {
+   "name": "Glenarm power plant, Pasadena, owned: four combustion turbines and one combined cycle unit",
+   "mw": 197,
+   "year": "existing; no retirement committed",
+   "portfolios": "existing fleet in all scenarios; assumed retired December 31, 2029 in Scenarios 1, 2 and 3; kept in Scenarios 4 and 5",
+   "page": "PDF pages 71, 74, 132, 213",
+   "table": "Figure 38; section 10.1.2.1; section 14.9; section 21.5.3",
+   "quote": "PWP owns 197 MW of natural gas capacity from the Glenarm in Pasadena, which is comprised of four combustion turbines and one combined-cycle unit.",
+   "gem_match": "Glenarm power station L100000401801, three units, 209 MW in GEM"
+  },
+  {
+   "name": "Glenarm units GT-1 22 MW, GT-2 22 MW, GT-3 45 MW, GT-4 42 MW (combustion turbines, 132 MW in total) and GT-5 66 MW (combined cycle)",
+   "mw": "22, 22, 45, 42 and 66",
+   "year": "existing 2023 through 2031 in the starting fleet table",
+   "portfolios": "existing fleet table used by all scenarios",
+   "page": "PDF page 133",
+   "table": "Figure 94 PWP's Existing Cumulative Installed Capacity",
+   "quote": "Existing Natural Gas Combustion Turbine 132 ... GT - 1 22 ... GT - 2 22 ... GT - 3 45 ... GT - 4 42; GT - 5 66",
+   "gem_match": "GEM has unit 1 at 87 MW combined cycle, GT3 at 61 MW and GT4 at 61 MW; GT1 and GT2 are absent"
+  },
+  {
+   "name": "Glenarm retirement assumption",
+   "mw": 197,
+   "year": "December 31, 2029",
+   "portfolios": "Scenarios 1, 2 and 3 only, as a modeling assumption",
+   "page": "PDF page 132",
+   "table": "section 14.9 bullet list",
+   "quote": "Glenarm and Magnolia are retired December 31, 2029",
+   "gem_match": "Glenarm power station; GEM has no planned retirement year and the plan does not commit to one"
+  },
+  {
+   "name": "Glenarm replacement, conversion or adaptation to carbon capture, green hydrogen or biofuel",
+   "mw": 197,
+   "year": "before 2030 in the carbon-free scenarios, not scheduled",
+   "portfolios": "Scenarios 1, 2 and 3 text; New Biogas Conversion for Glenarm row is 0 in every year",
+   "page": "PDF pages 132, 145, 150, 154, 213, 214",
+   "table": "section 21.5.3 and the installed capacity tables",
+   "quote": "At 197 MW, Glenarm plays a crucial role in PWP's current resource portfolio.",
+   "gem_match": "Glenarm power station; no project to add"
+  },
+  {
+   "name": "Magnolia power project, Burbank, 14 MW contracted share",
+   "mw": 14,
+   "year": "contract to July 1, 2036",
+   "portfolios": "existing; assumed retired December 31, 2029 in Scenarios 1, 2 and 3",
+   "page": "PDF pages 72 and 74",
+   "table": "Figure 38; section 10.1.2.2",
+   "quote": "PWP has also contracted for up to 14 MW of energy and capacity from the Magnolia in Burbank, California, of which 6 MW is modeled as must-take energy.",
+   "gem_match": "Magnolia power project L100000401540, 388 MW whole plant, no conflict"
+  },
+  {
+   "name": "Intermountain Power Project natural gas combined cycle, Utah, contracted share",
+   "mw": 54,
+   "year": "July 2025 to June 30, 2027",
+   "portfolios": "existing contract; modeled as 50 MW in the scenarios",
+   "page": "PDF pages 71, 73, 74, 135",
+   "table": "Figure 38; section 10.1.1",
+   "quote": "PWP has contracted for 54 MW of the combined cycle output through the end of June 2027.",
+   "gem_match": "Utah, outside California scope"
+  },
+  {
+   "name": "New gas resources",
+   "mw": 0,
+   "year": "none",
+   "portfolios": "none of the five scenarios or four sensitivities",
+   "page": "PDF pages 75 and 76",
+   "table": "section 10.2.1 list of resource options and Figure 40",
+   "quote": "Utility-scale fuel cells using renewably derived hydrogen",
+   "gem_match": "no new gas resource is offered to the model, so nothing to add"
+  }
+ ],
+ "irp_summary": "Pasadena Water and Power's 2023 plan keeps its 197 MW Glenarm gas plant in all scenarios, assumes its retirement at the end of 2029 only in the three carbon-free scenarios, and builds no new gas.",
+ "source_log": [
+  {
+   "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=253767-1",
+   "used_for": [
+    "plan"
+   ],
+   "outcome": "verified",
+   "note": "Page 133 Figure 94 lists Glenarm units GT-1 to GT-5; page 71 Figure 38 lists Glenarm at 197 MW; page 132 states the December 31, 2029 retirement assumption in Scenarios 1 to 3; page 213 section 21.5.3 asks for a Glenarm study."
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=265916",
+   "used_for": [
+    "newer check",
+    "cross-check"
+   ],
+   "outcome": "verified",
+   "note": "Energy Commission staff review of September 2025 repeats Glenarm at 197 MW and lists Glenarm units 1 to 5."
+  }
+ ]
+}

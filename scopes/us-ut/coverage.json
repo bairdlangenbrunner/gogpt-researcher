@@ -1,0 +1,263 @@
+[
+ {
+  "id": "daq-register",
+  "role": "permit_record",
+  "name": "Utah DAQ permitting register (every approval order, notice of intent and source record, with permit PDFs)",
+  "url": "https://daqpermitting.utah.gov/",
+  "what": "Use scopes/us-ut/work/permits/ from scopes/us-ut/harvest_permits.py. It reads the register's report tabs (approval orders, notices of intent from 2020-01-01) with the page's own csrf token and the ajax_report_data POST, keeps every power-like site (turbines, engines, generators, data centers) and downloads the permit PDFs through DocViewer for engine counts, kW ratings, make, model and fuel. Searched by name for every GEM plant and lead, including West Valley, Millcreek, Intermountain, Veyo and Eagle Mountain.",
+  "proof": {
+   "kind": "html",
+   "expect": "Utah"
+  }
+ },
+ {
+  "id": "daq-public-notices",
+  "role": "permit_notices",
+  "name": "Utah DAQ public comment notices",
+  "url": "https://deq.utah.gov/general/public-notices",
+  "what": "harvest_permits.py keeps every notice for a power plant, an engine fleet or a data center. A notice lists only permits that went to public comment, so the register above is the complete record. The DEQ notice pages return 403 to plain reads; use fetch.py. The Utah Public Notice Website (utah-pmn) also carries every DAQ comment notice.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notices"
+  }
+ },
+ {
+  "id": "daq-permit-pdf",
+  "name": "DAQ permit and approval order PDFs (DocViewer)",
+  "url": "https://daqpermitting.utah.gov/",
+  "what": "Each register row links a DocViewer address that returns the order PDF. Read the engine and turbine tables, the emission limits and the fuel. The Intermountain order of 2025-10-03 and the Veyo waste heat order of 2026-10-22 are the first two.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "psc-dockets",
+  "name": "Utah Public Service Commission electric dockets (docket list and filings)",
+  "url": "https://psc.utah.gov/",
+  "what": "Use batches/us-ut/harvest/psc_dockets.md from scopes/us-ut/harvest_psc.py, which reads the docket list through the site's WordPress JSON (40 a page, since 2023), reads each docket's caption and filing table, downloads the generation filings from pscdocs.utah.gov and searches them for every GEM plant, lead and utility. Docket 26-035-50 is always read.",
+  "proof": {
+   "sample": "https://psc.utah.gov/wp-json/wp/v2/posts?per_page=5&_fields=id,slug,link",
+   "kind": "json",
+   "expect": "slug"
+  }
+ },
+ {
+  "id": "pscdocs-filings",
+  "name": "Utah PSC filing PDFs (pscdocs.utah.gov)",
+  "url": "https://pscdocs.utah.gov/electric/",
+  "what": "Filing PDFs download with a plain GET; the root is a stub, so use the links from a docket's filing table.",
+  "proof": {
+   "sample": "https://pscdocs.utah.gov/electric/26docs/2603549/3479442603549and2603550soanovh11-12-2026.pdf",
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "utah-pmn",
+  "role": "local_records",
+  "name": "Utah Public Notice Website, statewide notices and agendas for every public body",
+  "url": "https://www.utah.gov/pmn/search.html",
+  "what": "Use batches/us-ut/harvest/local_records.md from scopes/us-ut/harvest_local.py, which posts the site's search form with the page's csrf token (agenda keyword search, 25 rows a page) for each plant and lead name and the power and data center terms since 2025-01-01, then reads every notice page and attached agenda or packet. It covers cities, counties and special districts that have no site of their own (Millard, Juab, Iron, Tooele, Salt Lake and Utah counties). Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "Notice"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "City and county agendas and minutes on CivicPlus AgendaCenter (Cedar City, Saratoga Springs, Box Elder County, Nephi, Grand County, Eagle Mountain)",
+  "url": "https://www.cedarcityut.gov/AgendaCenter",
+  "what": "Read by harvest_local.py through the AgendaCenter search address, since 2025-01-01, for every plant and lead name and the power and data center terms. Opened for every lead and every in-development plant. Bodies with no online posting are listed under not_posted in local_records.json.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda"
+  },
+  "human_wall": "Fillmore City (HTTP 521 on every route), Tooele County (no host answers), Delta, Juab, Iron and West Jordan post no agenda archive; the Salt Lake County and Utah County portals are script viewers covered only through the statewide notice site. Baird or the reviewer emails each clerk for records that name a plant, from the list in local_records.json not_posted. No script signs in."
+ },
+ {
+  "id": "utah-legals",
+  "name": "Utah Legals public notices (utahlegals.com)",
+  "url": "https://www.utahlegals.com/",
+  "what": "Search hearing, rezoning and permit notices for each lead and plant name and the words generating station, turbine and data center. Leads only.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO facility search and detailed facility reports, Utah",
+  "url": "https://echo.epa.gov/facilities/facility-search",
+  "what": "harvest_permits.py reads the facility list for Utah (get_facilities with p_st=UT, filtered locally to SIC 4911, 4931 and 7374) and the detailed facility report for each GEM plant and lead. Cite the report address.",
+  "proof": {
+   "sample": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=110000378733",
+   "kind": "json",
+   "expect": "Success"
+  }
+ },
+ {
+  "id": "epa-rblc",
+  "name": "EPA RACT/BACT/LAER Clearinghouse (RBLC), Utah determinations",
+  "url": "https://cdxoarapps.epa.gov/oar-rblc/",
+  "what": "Search the RBLC for Utah permits for turbines, engines and boilers (Intermountain, Lakeside, Currant Creek, Millard); they give unit models and ratings. Hand-read from the site's search page.",
+  "proof": {
+   "kind": "html",
+   "expect": "RBLC"
+  }
+ },
+ {
+  "id": "epa-campd",
+  "name": "EPA Clean Air Markets Program Data (CAMPD) unit-level emissions and operating data",
+  "url": "https://campd.epa.gov/",
+  "what": "Read apportioned annual emissions for Utah for every unit at every GEM plant: operating hours show whether a mothballed unit ran (Intermountain coal units, Carbon, Gadsby). A unit with no operation for two years is raised as a question, never staged from this alone.",
+  "proof": {
+   "sample": "https://api.epa.gov/easey/streaming-services/emissions/apportioned/annual?api_key=DEMO_KEY&year=2024&stateCode=UT",
+   "kind": "json",
+   "expect": "stateCode"
+  },
+  "human_wall": "The DEMO_KEY route is rate limited; a full pull needs a free API key from https://www.epa.gov/power-sector/cam-api-portal, which Baird registers by hand and stores outside the repo. No script registers or signs in for him."
+ },
+ {
+  "id": "pacificorp-oasis",
+  "name": "PacifiCorp OASIS generator interconnection queue (live posting)",
+  "url": "https://www.oasis.oati.com/ppw/index.html",
+  "what": "The live PacifiCorp East queue is the source for every PACE row. Use pull_queues.py for the Berkeley Lab Queued Up copy and answer each remaining gas, oil or fuel-blank request under queues as market PacifiCorp.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The OATI OASIS page is a script shell that needs a browser and an insecure-certificate route; Baird opens it by hand in Chrome and pastes the active gas rows, or the batch answers from the Queued Up copy and says so. No script signs in."
+ },
+ {
+  "id": "pacificorp-irp",
+  "name": "PacifiCorp integrated resource plans (2025 plan and update) and Utah resource filings",
+  "url": "https://www.pacificorp.com/energy/integrated-resource-plan.html",
+  "what": "Use scopes/us-ut/irp_plans.json and irp_plans.py. Read the plan in full, every portfolio, the all-source request for proposals and the Utah gas units by year and MW. The Wyoming agent reads the same plan; share the notes.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "ipa-ipp",
+  "name": "Intermountain Power Agency, Intermountain Power Project renewal (units 3 and 4, coal units)",
+  "url": "https://www.ipautah.com/ipp-renewed/",
+  "what": "Read the renewal page and its documents for the gas units 3 and 4 (start date, capacity, status) and the coal units' mothball or retirement date. Stage the answer the documents give.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "uamps",
+  "name": "Utah Associated Municipal Power Systems (UAMPS) projects and resource plan",
+  "url": "https://www.uamps.com/",
+  "what": "Read the resource plan and the Millard County Peaking Plant pages for status, the 2029 date and the Veyo waste heat order; read the member list for municipal plants.",
+  "proof": {
+   "kind": "html",
+   "expect": "UAMPS"
+  }
+ },
+ {
+  "id": "ladwp-deseret",
+  "name": "LADWP and Deseret Power resource plans touching Utah",
+  "url": "https://www.ladwp.com/",
+  "what": "Read LADWP's integrated resource plan for Intermountain Power Project output and Deseret Power's plan for Bonanza and its gas units. Both are listed in irp_plans.json.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "cooperatives-municipals",
+  "name": "Utah cooperatives and municipal electric systems",
+  "url": "https://www.umpa.energy/",
+  "what": "Use scopes/us-ut/irp_plans.json: Utah Municipal Power Agency, Provo, St. George, Murray, Logan, Heber Light and Power, Hurricane and the other municipal systems and Deseret Power, each answered with its plan or what was searched.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "ferc-elibrary",
+  "name": "FERC eLibrary (ownership filings, section 203 applications, market-based rate notices)",
+  "url": "https://elibrary.ferc.gov/eLibrary/search",
+  "what": "Search for the owners of Utah plants and projects (Intermountain, Lake Side, Currant Creek, Millard) for section 203 and market-based rate filings that name the immediate owner.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "sec-edgar",
+  "name": "SEC EDGAR full-text search (Berkshire Hathaway Energy, Chevron, Calpine, NRG and data center developers)",
+  "url": "https://efts.sec.gov/LATEST/search-index?q=%22Intermountain%20Power%22&forms=10-K,10-Q,8-K",
+  "what": "Search filings through fetch.py or url_verifier.py for Intermountain Power, Lake Side, Currant Creek, Millard County Peaking Plant and each data center developer for capacity, cost and in-service year.",
+  "proof": {
+   "kind": "json"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for Utah in the newest file and account for every gas or oil plant GEM lacks, every planned unit and every retirement since 2020. Intermountain 3 and 4 show 546.6 MW against GEM's 420.",
+  "proof": {
+   "kind": "html",
+   "expect": "860M"
+  }
+ },
+ {
+  "id": "eia-860",
+  "name": "EIA-860 annual survey, ownership and plant tables",
+  "url": "https://www.eia.gov/electricity/data/eia860/",
+  "what": "Read the newest annual Ownership, Plant and Generator tables for Utah to confirm owners, shares and nameplates and the Proposed Generator table.",
+  "proof": {
+   "kind": "html",
+   "expect": "860"
+  }
+ },
+ {
+  "id": "eip-oil-gas-watch",
+  "name": "Environmental Integrity Project Oil and Gas Watch, Utah power plant projects",
+  "url": "https://oilandgaswatch.org/",
+  "what": "Use work/ids_us-utah.md from match_ids.py and the public facility pages for every Utah power project EIP lists, chased to the permit each cites.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "utah-energy-office",
+  "name": "Utah Office of Energy Development and Operation Gigawatt",
+  "url": "https://energy.utah.gov/",
+  "what": "Press releases about large behind-the-meter and data center projects are leads, never the citation; chase each to the permit or filing.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "possible-updates-sheet",
+  "name": "Possible updates sheet, Utah rows",
+  "url": "https://docs.google.com/spreadsheets/d/1GAXwGdI0UFeW9mFSxJhhR6MRBW7VDtlWBqsooVZyUzs",
+  "what": "Read the gas and oil plants tab through the work profile for every Utah row and answer each in a record or a coverage note."
+ },
+ {
+  "id": "captive-lng-sheet",
+  "name": "Captive LNG sheet, Utah rows",
+  "url": "https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3",
+  "what": "Use work/captive_us-utah.json from captive_lng.py and answer every matched Utah row."
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center gas generation in Utah",
+  "url": "https://www.datacenterdynamics.com/en/search/?q=Utah%20gas%20turbines",
+  "what": "Use scopes/us-ut/work/permits/_data_centers.md from data_center_fleets.py --state Utah, then search trade press, the DAQ register and county records for on-site gas generation and backup fleets (Eagle Mountain, Saratoga Springs, West Jordan, Millard, Box Elder, Millcreek, West Valley). A gas-fired data center plant at 50 MW is an add, and a backup fleet at 50 MW summed nameplate is an add with Backup Power yes; capacity unknown means add with capacity blank. Every site at or above the threshold is answered under data_centers.",
+  "proof": {
+   "kind": "html",
+   "expect": "Utah"
+  }
+ },
+ {
+  "id": "state-news",
+  "name": "Utah news for power plant announcements (Salt Lake Tribune, Deseret News, KSL, Utah News Dispatch, Standard-Examiner, Daily Herald, Utility Dive, RTO Insider, Data Center Dynamics)",
+  "url": "https://www.sltrib.com/search/?q=gas+plant",
+  "what": "Search each outlet for gas plant, power plant, turbines, generators, data center and each utility and developer name since 2024-01-01, and chase every story to the primary document. A story is a second publisher on a status change, never the only source for a capacity.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

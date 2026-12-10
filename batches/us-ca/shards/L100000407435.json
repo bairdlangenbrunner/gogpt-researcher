@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "plant_id": "L100000407435",
+  "plant_name": "Ivanpah 3 power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409518",
+   "unit_name": "ST1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status check:\n\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating. Plant 57075, generator ST1, status '(OP) Operating', nameplate 133.4 MW, operating year 2013, no planned retirement.\n- No retirement or mothball notice for this unit was found."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas, other: other",
+     "refs": [
+      "https://permitting.mdaqmd.ca.gov/permit/doc/B010377",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://permitting.mdaqmd.ca.gov/permit/doc/B010377",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Replacement for the dead Press-Enterprise link.\n\n- Open the Mojave Desert Air Quality Management District permit to operate B010377 at https://permitting.mdaqmd.ca.gov/permit/doc/B010377. The description reads 'BOILER, NATURAL GAS' with a 249 MMBTU/hr heat input, 'fueled exclusively on utility grade natural gas', at Ivanpah 3 for Solar Partners VIII, LLC.\n- The permit supports natural gas. It does not mention the 'other' fuel, which stays as it is. The EIA-860M table for October 2026 lists the energy source as SUN."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating in the October 2026 EIA table. I found no document that states Backup Power either way. The unit is a solar thermal steam turbine that sells power to the grid, and the gas boiler only supports start-up, so no stays as it is."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409518",
+   "concern_type": "Status",
+   "question": "Will Ivanpah 3 stay open when PG&E-contracted units close?",
+   "finding": "News from 2025 says NRG ended its PG&E contracts covering two of the three units and plans closures from 2026 if regulators approve. Southern California Edison holds the contract for the third unit, and the articles do not name unit numbers.",
+   "recommendation": "Leave the status as operating. Recheck in mid 2027 for a closure notice or an Edison contract buyout covering Ivanpah 3.",
+   "note": "Read the ENR article at https://www.enr.com/articles/60307-older-ivanpah-solar-plant-in-california-will-close-units-as-tech-shifts and the Associated Press story at https://thenevadaindependent.com/es/article/11-years-after-a-celebrated-opening-massive-solar-plant-faces-a-bleak-future-in-the-mojave-desert. The ENR text says Edison 'is in ongoing discussions with plant owners and DOE related to buyout of its Ivanpah contract'. Neither article says which unit Edison buys from. No unit-level closure approval was found.",
+   "refs": [
+    "https://www.enr.com/articles/60307-older-ivanpah-solar-plant-in-california-will-close-units-as-tech-shifts"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [
+  {
+   "gem_unit_id": "G100000409518",
+   "monitor_kind": "existing_plant",
+   "monitor_reason": "A closure of two Ivanpah units is planned from 2026 and the articles do not say whether unit 3 is one of them.",
+   "recheck_by": "2027-06",
+   "watch_case": "other",
+   "note": "See the question on status for the articles.",
+   "refs": [
+    "https://www.enr.com/articles/60307-older-ivanpah-solar-plant-in-california-will-close-units-as-tech-shifts"
+   ]
+  }
+ ],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 57075, ST1 operating."
+  },
+  {
+   "url": "https://permitting.mdaqmd.ca.gov/permit/doc/B010377",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Air district permit for the natural gas boiler."
+  },
+  {
+   "url": "https://www.enr.com/articles/60307-older-ivanpah-solar-plant-in-california-will-close-units-as-tech-shifts",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Closure plan article."
+  },
+  {
+   "url": "https://www.pe.com/2017/01/23/ivanpah-solar-plant-built-to-limit-greenhouse-gases-is-burning-more-natural-gas/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "blocked",
+   "note": "Existing link not retried through the full ladder; a saved copy is already staged per the brief."
+  }
+ ]
+}

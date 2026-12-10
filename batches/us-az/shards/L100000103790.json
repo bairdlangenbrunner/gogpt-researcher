@@ -1,0 +1,412 @@
+{
+ "meta": {
+  "plant_id": "L100000103790",
+  "plant_name": "H. Wilson Sundt Generating Station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:38:04-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414262",
+   "unit_name": "IC",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet. Plant 126, generators RIC1 to RIC10 each read status '(OP) Operating', nameplate 18.8 MW, operating year 2019 or 2020. There is no planned retirement year and no ownership change shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The ten engines are still listed as operating with no retirement planned. Backup Power has no stated source; see the question."
+  },
+  {
+   "gem_unit_id": "G100000403662",
+   "unit_name": "ST3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Operating sheet. Plant 126, generator ST3, status '(OP) Operating', nameplate 113.6 MW, operating year 1962, no planned retirement year."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "ST3 is still listed as operating with no retirement planned."
+  },
+  {
+   "gem_unit_id": "G100001017944",
+   "unit_name": "Unit 4, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Unit 4 is still operating, and this gives a live replacement for the dead TEP news link.\n\nStatus:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 126, generator 4: status '(OP) Operating', 173.3 MW, no planned retirement.\n- Open https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/. An August 13, 2015 Power Engineering article says Tucson Electric Power will stop burning coal at Sundt, and 'Unit 4, a multi-fuel unit that now will rely primarily on natural gas, supplemented by renewable landfill gas'.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2015,
+       "period": "August",
+       "sources": [
+        "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/"
+       ],
+       "note": "Power Engineering, August 13, 2015, says the last coal would be burned that day and Unit 4 would then rely primarily on natural gas."
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2015",
+     "refs": [
+      "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The start year of 2015 for the converted unit looks right, and this is a live replacement for the dead TEP news link.\n\nStart year:\n- Open https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/. The article dated August 13, 2015 says the coal inventory at Sundt 'is expected to be depleted today' and Unit 4 now 'will rely primarily on natural gas'. So the unit began running on gas in August 2015.\n- The EIA-860M year of 1967 is the year the original coal-era boiler unit started. GEM holds the converted unit as a separate row called timepoint 2, so 2015 is the right year for this row."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a conversion from coal to natural gas.\n\nConversion:\n- Open https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/. It says the coal supply at Sundt ends and Unit 4 now relies primarily on natural gas with landfill gas, and that Unit 4 had been converted to coal in the 1980s."
+    },
+    "Fuel": {
+     "value": "fossil gas: natural gas, bioenergy: refuse (landfill gas)",
+     "refs": [
+      "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The fuel matches.\n\nFuel:\n- Open https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/. The article says Unit 4 relies 'primarily on natural gas, supplemented by renewable landfill gas'."
+    },
+    "Owner(s)": {
+     "value": "Tucson Electric Power Co [100%]",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA table lists Tucson Electric Power Co as the entity for this unit.\n\nOwner:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 126, generator 4: Entity Name 'Tucson Electric Power Co'. The table names one entity and gives no shares, so 100 percent is the single-owner reading."
+    }
+   },
+   "not_found": [
+    "CCS attachment?",
+    "Backup Power"
+   ],
+   "notes": "Unit 4 is operating on gas and landfill gas. The start year stays 2015."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "32.1597610",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "EIA publishes the plant location.\n\nLocation:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 126: Latitude 32.16 and Longitude -110.9047 on every generator row. These round to GEM's point to within about 40 meters. A government dataset's coordinates count as an exact source. I did not look at imagery."
+  },
+  "Longitude": {
+   "value": "-110.9051250",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "EIA publishes the plant location.\n\nLocation:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 126: Latitude 32.16 and Longitude -110.9047 on every generator row. These round to GEM's point to within about 40 meters. A government dataset's coordinates count as an exact source. I did not look at imagery."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "EIA publishes the plant location.\n\nLocation:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 126: Latitude 32.16 and Longitude -110.9047 on every generator row. These round to GEM's point to within about 40 meters. A government dataset's coordinates count as an exact source. I did not look at imagery."
+  }
+ },
+ "location": {
+  "method": "published",
+  "location_route": "The EIA-860M table publishes the plant coordinates, a government dataset.",
+  "moved_m": 0,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000414262",
+   "concern_type": "validation",
+   "question": "Is there a document stating Backup Power for Sundt IC?",
+   "finding": "I looked at the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. It lists the unit as an electric utility generator and has no backup power column. I found no other document that states it, and no source describes the unit as a backup fleet.",
+   "recommendation": "Leave Backup Power as no. Nothing found makes it yes, and no document states the value either way.",
+   "note": "Searched: the EIA-860M Operating sheet for plant 126, and a web search for the plant and Tucson Electric Power. The plant serves the grid and is not at a data center.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000414262",
+   "concern_type": "location",
+   "question": "Is there a document stating the Location source for Sundt IC?",
+   "finding": "The EIA-860M table gives the plant point as 32.16, -110.9047, which matches GEM's point.",
+   "recommendation": "Add the EIA-860M table for October 2026 as the Location Data Source. The Location findings cover this.",
+   "note": "See the plant-level location finding.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403662",
+   "concern_type": "validation",
+   "question": "Is there a document stating Backup Power for Sundt ST3?",
+   "finding": "I looked at the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. It lists the unit as an electric utility generator and has no backup power column. I found no other document that states it, and no source describes the unit as a backup fleet.",
+   "recommendation": "Leave Backup Power as no. Nothing found makes it yes, and no document states the value either way.",
+   "note": "Searched: the EIA-860M Operating sheet for plant 126, and a web search for the plant and Tucson Electric Power. The plant serves the grid and is not at a data center.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000403662",
+   "concern_type": "location",
+   "question": "Is there a document stating the Location source for Sundt ST3?",
+   "finding": "The EIA-860M table gives the plant point as 32.16, -110.9047, which matches GEM's point.",
+   "recommendation": "Add the EIA-860M table for October 2026 as the Location Data Source. The Location findings cover this.",
+   "note": "See the plant-level location finding.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001017944",
+   "concern_type": "validation",
+   "question": "Is there a document stating Backup Power for Sundt Unit 4?",
+   "finding": "I looked at the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx. It lists the unit as an electric utility generator and has no backup power column. I found no other document that states it, and no source describes the unit as a backup fleet.",
+   "recommendation": "Leave Backup Power as no. Nothing found makes it yes, and no document states the value either way.",
+   "note": "Searched: the EIA-860M Operating sheet for plant 126, and a web search for the plant and Tucson Electric Power. The plant serves the grid and is not at a data center.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001017944",
+   "concern_type": "location",
+   "question": "Is there a document stating the Location source for Sundt Unit 4?",
+   "finding": "The EIA-860M table gives the plant point as 32.16, -110.9047, which matches GEM's point.",
+   "recommendation": "Add the EIA-860M table for October 2026 as the Location Data Source. The Location findings cover this.",
+   "note": "See the plant-level location finding.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001017944",
+   "concern_type": "validation",
+   "question": "Is there a document stating CCS for Sundt Unit 4?",
+   "finding": "I opened the 2015 Power Engineering article at https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/ and the EIA-860M table. Neither mentions carbon capture. No source says the unit has it.",
+   "recommendation": "Leave CCS attachment as no. No document found states it.",
+   "note": "Searched the EIA table, the 2015 article and a general web search. Nothing found.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001017944",
+   "concern_type": "Start year",
+   "question": "Should timepoint 2 keep start year 2015 against EIA's 1967?",
+   "finding": "EIA lists generator 4 with operating year 1967, the original unit. The Power Engineering article at https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/ shows the conversion to gas in August 2015.",
+   "recommendation": "Keep 2015 for the timepoint 2 row. Leave 1967 on the earlier unit row for the original coal boiler.",
+   "note": "The EIA table does not track the conversion, so it keeps the original year.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Start year": "2015"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Owner(s)",
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read by python."
+  },
+  {
+   "url": "https://www.power-eng.com/environmental-emissions/tucson-power-plant-to-stop-using-coal-switch-to-natural-gas/",
+   "used_for": [
+    "Status",
+    "Start year",
+    "Conversion/replacement?",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Replaces the dead TEP news link."
+  },
+  {
+   "url": "https://www.tep.com/news/tep-to-end-use-of-coal-switch-primarily-to-natural-gas-at-tucson-power-plant/",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "dead",
+   "note": "The live address is gone. fetch.py and the Wayback lookup on December 1, 2026 found 21 saved copies; the copy of November 7, 2024 loads and is cited in its place."
+  },
+  {
+   "url": "https://www.tep.com/plant-conversion/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "not relevant",
+   "note": "This is the Springerville conversion page."
+  },
+  {
+   "url": "https://web.archive.org/web/20241107133459/https://www.tep.com/news/tep-to-end-use-of-coal-switch-primarily-to-natural-gas-at-tucson-power-plant/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the TEP press release of August 13, 2015, read December 1, 2026. It says TEP will stop burning coal at the Sundt plant and switch primarily to natural gas. url_verifier passed on 'Sundt' and 'natural gas'."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "plant_id": "L100000401845",
+  "plant_name": "Delta energy center",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:38:20-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401886",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55333 lists CTG1 at 212.0 MW, CTG2 at 212.0 MW, CTG3 at 213.5 MW and STG1 at 306.0 MW, all Operating since May 2002. They sum to 943.5 MW, which matches GEM's 944.0 MW for the combined cycle block."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://web.archive.org/web/20240913081353/https://www.calpine.com/operations/power-operations/plant-locations/california/delta-energy-center"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20240913081353/https://www.calpine.com/operations/power-operations/plant-locations/california/delta-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power: open the saved Calpine page at https://web.archive.org/web/20240913081353/https://www.calpine.com/operations/power-operations/plant-locations/california/delta-energy-center. It says the plant sells electricity into the California power market as a combined cycle plant. That is routine grid power, not backup, so no is right. The page does not use the words backup power, so this is implied."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating. No retirement, planned retirement, mothballing or owner change was found in the EIA-860M table for October 2026 or in the other documents opened."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Calpine Corp [100%]",
+   "refs": [
+    "https://web.archive.org/web/20240913081353/https://www.calpine.com/operations/power-operations/plant-locations/california/delta-energy-center",
+    "https://web.archive.org/web/20260415042352/https://www.cchealth.org/health-and-safety-information/hazmat-programs/refinery-and-industry-safety-reports/rmp-calpine-delta-energy-center-dec"
+   ],
+   "verifications": [
+    {
+     "url": "https://web.archive.org/web/20240913081353/https://www.calpine.com/operations/power-operations/plant-locations/california/delta-energy-center",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://web.archive.org/web/20260415042352/https://www.cchealth.org/health-and-safety-information/hazmat-programs/refinery-and-industry-safety-reports/rmp-calpine-delta-energy-center-dec",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "Owner: the saved Calpine page for Delta Energy Center at https://web.archive.org/web/20240913081353/https://www.calpine.com/operations/power-operations/plant-locations/california/delta-energy-center has a table row 'Ownership:' with the value 'Calpine 100%'. A saved Contra Costa Health page at https://web.archive.org/web/20260415042352/https://www.cchealth.org/health-and-safety-information/hazmat-programs/refinery-and-industry-safety-reports/rmp-calpine-delta-energy-center-dec says 'Calpine Corporation operates the Delta Energy Center (DEC), a nominal 880-megawatt power plant located in Pittsburg, CA'. The live Calpine page now returns an error, so the saved copy is the citation. The EIA table names Delta Energy Center LLC as the entity, which is the Calpine project company, so the name in GEM is kept."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 55333 operating."
+  },
+  {
+   "url": "https://www.calpine.com/operations/power-operations/plant-locations/california/delta-energy-center",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "dead",
+   "note": "Live page 404."
+  },
+  {
+   "url": "https://web.archive.org/web/20240913081353/https://www.calpine.com/operations/power-operations/plant-locations/california/delta-energy-center",
+   "used_for": [
+    "Owner(s)",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy shows Calpine 100%."
+  },
+  {
+   "url": "https://web.archive.org/web/20260415042352/https://www.cchealth.org/health-and-safety-information/hazmat-programs/refinery-and-industry-safety-reports/rmp-calpine-delta-energy-center-dec",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy says Calpine operates."
+  }
+ ]
+}

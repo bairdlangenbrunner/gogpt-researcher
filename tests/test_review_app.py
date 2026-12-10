@@ -252,6 +252,10 @@ def test_severity_minor_for_status_detail_and_ref_only_edits():
     assert sev("change", False, "Capacity (MW)", {"Capacity (MW)": "1,300"}, {"Capacity (MW)": "1300"}, []) == "major"
     assert sev("change", False, "Capacity (MW)", {"Capacity (MW)": "1300"}, {"Capacity (MW)": "1300 "}, ["https://a"]) == "minor"
     assert sev("fill", False, "Start year", {"Start year": "1996"}, {"Start year": ""}, []) == "major"
+    # only a hidden character differs (a non-breaking hyphen in the cell): the same text, so minor
+    eq = "Equipment Manufacturer/Model"
+    assert sev("change", False, eq, {eq: "Siemens Energy: SGT6-9000HL"}, {eq: "Siemens Energy: SGT6\u20119000HL"}, ["https://a"]) == "minor"
+    assert sev("change", False, eq, {eq: "Siemens Energy: SGT6-8000H"}, {eq: "Siemens Energy: SGT6\u20119000HL"}, ["https://a"]) == "major"
     assert sev("delete", False, "Start year", {"Start year": ""}, {"Start year": "1996"}, ["https://a"]) == "major"
 
 
@@ -302,6 +306,28 @@ def test_every_plant_in_scope_gets_a_card(staging, tmp_path):
     order = [p["pid"] for p in data["plants"] if p["card_kind"] == "plant"]
     assert order == ["L1", "L6", "L8", "L9"]
 
+
+
+def test_stale_plant_in_development_with_suggestions_goes_to_check(staging, tmp_path):
+    """A plant with suggestions whose unit in development was not updated this cycle is
+    flagged to_check and gets a major "checked" line beside its suggestions (Baird 2026-12-08);
+    the same plant with that unit updated this cycle, or with no unit in development, is left as
+    it was, and an old date on an operating unit never puts it there (Baird 2026-12-09)."""
+    head = ("GEM unit ID,GEM location ID,Plant name,Unit name,Country/Area,State/Province,Status,Capacity (MW),"
+            "Last Updated,Researcher,Research status,Wiki URL\n")
+    def build(g2_status, g2_date, g1_date="2026-10-01"):
+        csv = tmp_path / f"export_{g2_status}_{g2_date}_{g1_date}.csv"
+        csv.write_text(head + f"G1,L1,Brandywine power facility,F701,United States,Maryland,operating,400,{g1_date},BL,updated,\n"
+                       f"G2,L1,Brandywine power facility,F702,United States,Maryland,{g2_status},100,{g2_date},,,\n")
+        return {p["pid"]: p for p in review_data.build([staging], export_csv=csv)["plants"]}["L1"]
+    p = build("construction", "2025-01-01")
+    assert p["to_check"] is True and not p.get("no_changes")
+    chk = [l for l in p["lines"] if l["kind"] == "checked"]
+    assert len(chk) == 1 and chk[0]["severity"] == "major" and chk[0]["record_id"] == "checked:L1" and chk[0]["checks"] == [10, 53]
+    assert len(p["lines"]) > 1                                   # the suggestions stay on the card
+    for args in (("construction", "2026-10-02"), ("retired", "2025-01-01"), ("construction", "2026-10-02", "2025-11-26")):
+        q = build(*args)
+        assert not q.get("to_check") and not any(l["kind"] == "checked" for l in q["lines"])
 
 # ---- store -----------------------------------------------------------------------------
 
@@ -740,7 +766,7 @@ def test_build_all_check_reports_unmarked_and_exits_1(capsys, monkeypatch, tmp_p
         build_all.main(["--check"])
     assert e.value.code == 1
     out = capsys.readouterr().out
-    assert "unmarked" in out and "germany" in out
+    assert "unmarked" in out and "dan" in out
 
 
 def test_build_all_adapter_resolves_explicit_dirs():
@@ -855,16 +881,24 @@ def test_validation_errors_follow_the_answer_topic():
     assert vr.errors_for(status, [], tasks) == ['The unit\'s status history has a "mothballed" step with no date. (No longer on the current validation report.)']
 
 
-def test_chrome_rules_match_the_sop():
-    """The copy-for-Chrome message carries the rules of the browser-edits SOP §8 word for word (the
-    page's copy lives in the shared app, so a change to either is made in both)."""
+def test_chrome_message_points_at_the_public_instructions():
+    """The copy-for-Chrome message carries only the plant's specifics and points at the public
+    instructions page, docs/chrome_apply_instructions.md, for how to fill in the form. The message
+    names that page's sections by number, so those sections must exist under those numbers, and the
+    page is the one copy of the how-to: the shared app holds no rules of its own."""
     import re
     from review_app import GEM_REVIEW_APP
-    sop = (ROOT / "docs" / "sops" / "database-browser-edits.md").read_text(encoding="utf-8")
-    block = re.search(r"## §8.*?```\n(.*?)```", sop, re.S).group(1)
-    rules = [re.sub(r"^\d+\. ", "", ln) for ln in block.strip().splitlines()]
-    assert len(rules) == 7
+    doc = ROOT / "docs" / "chrome_apply_instructions.md"
+    text = doc.read_text(encoding="utf-8")
     ext = (GEM_REVIEW_APP / "trackers" / "gogpt" / "web" / "ext.js").read_text(encoding="utf-8")
-    js_rules = re.search(r"var CHROME_RULES = \[(.*?)\n    \];", ext, re.S).group(1)
-    js_rules = [m for m in re.findall(r'^\s*"(.*)",?$', js_rules, re.M)]
-    assert js_rules == rules
+    url = re.search(r'var INSTRUCTIONS_URL = "([^"]+)"', ext).group(1)
+    assert url == "https://raw.githubusercontent.com/bairdlangenbrunner/gogpt-researcher/main/docs/chrome_apply_instructions.md"
+    heads = dict(re.findall(r"^## (\d+)\. (.+)$", text, re.M))
+    assert heads["9"].startswith("New units and Research status")
+    assert heads["11"].startswith("When done")
+    for label in ("APPLIER", "DATE", "COUNTRY", "PLANT", "EDITS", "NEW UNITS", "NEW PLANT", "RESEARCH STATUS", "NOT INCLUDED", "ENTITIES"):
+        assert label in ext and label in text, label
+    for gone in ("CHROME_RULES", "UNIT_NAMES", "var FORM ", "FORM_DS"):
+        assert gone not in ext, gone
+    sop = (ROOT / "docs" / "sops" / "database-browser-edits.md").read_text(encoding="utf-8")
+    assert "chrome_apply_instructions.md" in sop and "raw.githubusercontent.com" in sop

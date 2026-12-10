@@ -1,0 +1,329 @@
+{
+ "meta": {
+  "plant_id": "L100000401832",
+  "plant_name": "Coolidge generation station",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:34:48-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402646",
+   "unit_name": "1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "726.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity and engines:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 56948.\n- Generators 1 to 12 each read 'Nameplate Capacity (MW)' 60.5, 'Natural Gas Fired Combustion Turbine', status '(OP) Operating', operating May 2011.\n- Twelve turbines at 60.5 MW is 726 MW. GEM shows 576 MW, which is 12 at 48 MW. The EIA figure is the nameplate, so 726 MW is recorded."
+    },
+    "Capacity Per Engine": {
+     "value": "60.5",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity and engines:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 56948.\n- Generators 1 to 12 each read 'Nameplate Capacity (MW)' 60.5, 'Natural Gas Fired Combustion Turbine', status '(OP) Operating', operating May 2011.\n- Twelve turbines at 60.5 MW is 726 MW. GEM shows 576 MW, which is 12 at 48 MW. The EIA figure is the nameplate, so 726 MW is recorded."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, plant 56948, generators 1 to 12, shows status '(OP) Operating' since May 2011. The EIP Oil and Gas Watch page for the plant lists it as under construction, but that page is drawn by scripts and could not be read. The under construction listing most likely refers to the 12 new turbines being built next to the old ones.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2011,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA operating month 5, year 2011"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Backup Power (searched EIA-860M, the SRP project page and the 2025 SRP progress report; none states a backup power value)"
+   ],
+   "notes": "Still operating. No retirement, mothballing or ownership change found in the EIA table or the SRP report."
+  },
+  {
+   "gem_unit_id": "G100000410570",
+   "unit_name": "2-13",
+   "findings": {},
+   "not_found": [
+    "Backup Power (no document found that states it)"
+   ],
+   "notes": "Cancellation could not be tied to an EIA generator. See the question on unit 2-13."
+  },
+  {
+   "gem_unit_id": "G100000410569",
+   "unit_name": "2-14",
+   "findings": {},
+   "not_found": [
+    "Backup Power (no document found that states it)"
+   ],
+   "notes": "Cancellation could not be tied to an EIA generator. See the question on unit 2-13."
+  },
+  {
+   "gem_unit_id": "G100000410568",
+   "unit_name": "2-15",
+   "findings": {},
+   "not_found": [
+    "Backup Power (no document found that states it)"
+   ],
+   "notes": "Cancellation could not be tied to an EIA generator. See the question on unit 2-13."
+  },
+  {
+   "gem_unit_id": "G100000410567",
+   "unit_name": "2-16",
+   "findings": {},
+   "not_found": [
+    "Backup Power (no document found that states it)"
+   ],
+   "notes": "Cancellation could not be tied to an EIA generator. See the question on unit 2-13."
+  },
+  {
+   "gem_unit_id": "G100001096298",
+   "unit_name": "COE13-18",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Operating sheet, plant 56948, generators COE13 to COE18 each read 49.5 MW, '(OP) Operating', operating June 2026. Six at 49.5 MW is 297 MW, which matches GEM.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2026,
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA operating month 6, year 2026"
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2026",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same EIA rows give operating year 2026."
+    }
+   },
+   "not_found": [
+    "Backup Power (no document found that states it)"
+   ],
+   "notes": "Operating since June 2026 per EIA. No retirement or owner change found."
+  },
+  {
+   "gem_unit_id": "G100000410582",
+   "unit_name": "COE19-24",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.srpnet.com/assets/srpnet/pdf/grid-water-management/grid-management/isp/SRP-2025-ISP-Actions-Progress-Report.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.srpnet.com/assets/srpnet/pdf/grid-water-management/grid-management/isp/SRP-2025-ISP-Actions-Progress-Report.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, Planned sheet, plant 56948, generators COE19 to COE24 read 49.5 MW each, status '(U) Under construction, less than or equal to 50 percent complete', planned operation July 2027. The 2025 SRP progress report at https://www.srpnet.com/assets/srpnet/pdf/grid-water-management/grid-management/isp/SRP-2025-ISP-Actions-Progress-Report.pdf, page 7, says 'Construction is underway for 575 MW of new flexible natural gas resources at the Coolidge Generating Station'.",
+     "irp": true
+    },
+    "Start year": {
+     "value": "2027",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "EIA lists planned operation July 2027 for COE19 to COE24, in the October 2026 table, Planned sheet. The human adds a new scheduled event with Event Year 2027 and Source Year 2026."
+    }
+   },
+   "not_found": [
+    "Backup Power (no document found)",
+    "Latest Activity (project is moving; not filled)",
+    "construction start date (searched EIA, SRP project page, SRP report, Utility Dive; none gives a month or year work began)"
+   ],
+   "notes": "Under construction, planned for July 2027. Turbine model already recorded as GE Vernova LM6000."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000410570",
+   "concern_type": "identity",
+   "question": "Which EIA generators belong to cancelled units 2-13 to 2-16?",
+   "finding": "EIA lists COE13 to COE24 as twelve real 49.5 MW units, six operating and six under construction (October 2026 EIA-860M, plant 56948). That matches the approved 12-unit project, so none of the EIA generators look like the four cancelled 51 MW units.",
+   "recommendation": "Leave units 2-13 to 2-16 cancelled and give them no EIA generator id.",
+   "note": "The 2022 Arizona Corporation Commission denial and the 2023 approval that cut the project from 16 to 12 turbines are described at https://www.utilitydive.com/news/arizona-regulators-acc-approve-575-mw-salt-river-gas-expansion/653617/. The cancelled four are the turbines dropped from 16. The brief's suggestion that COE13 to COE16 are the cancelled units is not supported, because those four are operating.",
+   "refs": [
+    "https://www.utilitydive.com/news/arizona-regulators-acc-approve-575-mw-salt-river-gas-expansion/653617/",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402646",
+   "concern_type": "Status",
+   "question": "Is the EIP listing of Coolidge as under construction about the new units only?",
+   "finding": "EIA shows the 12 old turbines operating since 2011 and the new ones partly operating. The EIP page could not be read because it is built by scripts.",
+   "recommendation": "Leave unit 1 as operating. No change to the status.",
+   "note": "EIP page tried: https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1eng. It loaded as an empty shell.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000410582",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did construction start on units COE19 to COE24?",
+   "finding": "I searched the EIA table, the SRP project page https://srpnet.com/electric/transmission/projects/Coolidge/default.aspx, the 2025 SRP progress report and a Utility Dive article and found no start of work date.",
+   "recommendation": "No date found, so the Status Detail line stays undated. Check SRP news releases or a Pinal County building permit for the date.",
+   "note": "Searched: SRP project page, SRP 2025 progress report, EIA-860M, Utility Dive. The report says only that construction is underway.",
+   "refs": [
+    "https://www.srpnet.com/assets/srpnet/pdf/grid-water-management/grid-management/isp/SRP-2025-ISP-Actions-Progress-Report.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402646",
+   "concern_type": "Capacity (MW)",
+   "question": "Should the plant record show 12 old turbines at 726 MW?",
+   "finding": "EIA shows 12 turbines at 60.5 MW, so 726 MW. GEM shows 576 MW.",
+   "recommendation": "Change capacity to 726 MW and capacity per engine to 60.5. Confirm with SRP if possible, as the LM6000 nameplate is often near 48 MW.",
+   "note": "See the capacity finding on unit 1.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly, plant 56948."
+  },
+  {
+   "url": "https://www.srpnet.com/assets/srpnet/pdf/grid-water-management/grid-management/isp/SRP-2025-ISP-Actions-Progress-Report.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page 7 mentions 575 MW at Coolidge; no plan table changes GEM values."
+  },
+  {
+   "url": "https://www.utilitydive.com/news/arizona-regulators-acc-approve-575-mw-salt-river-gas-expansion/653617/",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://srpnet.com/electric/transmission/projects/Coolidge/default.aspx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u58q7easr8ra1eng",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Script-drawn page; fetch.py returned an empty shell and the verifier did not find the name."
+  }
+ ]
+}

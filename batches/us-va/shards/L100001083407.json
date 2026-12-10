@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "plant_id": "L100001083407",
+  "plant_name": "Wise Innovation Hub power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:31:10-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094281",
+   "unit_name": "Phase 1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/"
+     ],
+     "verifications": [
+      {
+       "url": "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The plan is gas power that serves the data center directly, not a backup fleet.\n\nWhere to find it:\n- Open the Cardinal News article of February 25, 2026 at https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/. It says the 'first 100 megawatts or so of gas generation' would come online in about three years and scale up to 500 or 600 megawatts.\n- It also says each of the nine buildings needs about 50 megawatts, 'and the electricity generation would scale up along with the buildout'. That describes routine power. The article does not use the words backup power, so the match is by meaning."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Latest Activity"
+   ],
+   "notes": "The status stays announced. I searched for a turbine type, maker or model in the Cardinal News article, the Virginia Business article of April 30, 2026, the Red Post Energy press release and general web results. None names one, and I found no DEQ air permit application for this project. So technology stays unknown and the model stays not found. The start year of 2029 already in GEM fits the 'about three years' in the February 2026 article. Latest Activity is left alone because there were reports in February and April 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094281",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Wise Innovation Hub show 600 MW across phases instead of 100 MW?",
+   "finding": "Sources agree the first phase is about 100 MW and the full plan is 500 to 600 MW. Only the 100 MW first phase has a unit-level description, and later phases have no unit sizes.",
+   "recommendation": "Leave Phase 1 at 100 MW. Add later phases as new units once a source gives a unit size or timing.",
+   "note": "Where to find it:\n- The Cardinal News article at https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/ says 'first 100 megawatts or so of gas generation' and 'eventually scale up to 500 or 600 megawatts'. It also says nine buildings of about 50 megawatts each.\n- The Red Post Energy press release at https://www.prnewswire.com/news-releases/red-post-energy-and-wise-innovation-hub-venture-oasis-execute-letter-of-intent-to-advance-power-infrastructure-for-major-data-center-development-in-southwest-virginia-302645511.html calls the Maverick Project 'a planned 600-megawatt' gas facility.\n- The Virginia Business article of April 30, 2026 at https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/ says 'The goal is to generate about 600 megawatts'. It also says Red Post is studying hydrogen, with natural gas as Plan B, so the fuel is not settled.",
+   "refs": [
+    "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+    "https://www.prnewswire.com/news-releases/red-post-energy-and-wise-innovation-hub-venture-oasis-execute-letter-of-intent-to-advance-power-infrastructure-for-major-data-center-development-in-southwest-virginia-302645511.html",
+    "https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "100"
+   }
+  },
+  {
+   "gem_unit_id": "G100001094281",
+   "concern_type": "location",
+   "question": "Is GEM's point for the Wise site close enough to the real site?",
+   "finding": "GEM's point at 36.98570, -82.52642 is about 0.2 km from Lonesome Pine Airport. The Virginia Business article says the campus sits 'adjacent to the Lonesome Pine Airport' in the Lonesome Pine Regional Business and Technology Park.",
+   "recommendation": "Leave the point and keep it approximate. No parcel address or published coordinates exist yet.",
+   "note": "I geocoded the airport at 36.98791, -82.52632 with Nominatim. I did not run a satellite look, and no document gives a parcel or address for the power plant, so the point cannot be made exact. The article is at https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/.",
+   "refs": [
+    "https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/",
+    "https://www.google.com/maps/search/?api=1&query=36.98791,-82.52632"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+   "used_for": [
+    "Backup Power",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Cardinal News, February 25, 2026."
+  },
+  {
+   "url": "https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/",
+   "used_for": [
+    "Capacity (MW)",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Virginia Business, April 30, 2026."
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/red-post-energy-and-wise-innovation-hub-venture-oasis-execute-letter-of-intent-to-advance-power-infrastructure-for-major-data-center-development-in-southwest-virginia-302645511.html",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Red Post Energy press release, December 2025."
+  }
+ ]
+}

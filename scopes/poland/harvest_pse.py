@@ -36,7 +36,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-from harvest_lib import CSV, REPO  # noqa: E402
+from harvest_lib import CSV, REPO, log_download  # noqa: E402
 from paths import scope_work  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
@@ -322,7 +322,9 @@ def main():
         s.headers["User-Agent"] = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
         r = s.get(CONN_URL, timeout=120)
         r.raise_for_status()
-        (work / f"connection_list_{today.replace('-', '')}.xlsx").write_bytes(r.content)
+        conn_file = work / f"connection_list_{today.replace('-', '')}.xlsx"
+        conn_file.write_bytes(r.content)
+        log_download(conn_file, CONN_URL, "harvest_pse: plain request")
         for year in YEARS:
             page = AUCTION_PAGE.format(year=year)
             h = s.get(page, timeout=60)
@@ -333,6 +335,7 @@ def main():
                 f = work / "auctions" / f"{year}_{k}.pdf"
                 if not f.exists():
                     f.write_bytes(s.get(link, timeout=120).content)
+                    log_download(f, link, "harvest_pse: plain request")
                 (work / "auctions" / f"{year}_{k}.url").write_text(link)
 
     conn = sorted(work.glob("connection_list_*.xlsx"))

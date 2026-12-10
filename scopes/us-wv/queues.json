@@ -1,0 +1,24 @@
+{
+  "_about": "Queue settings for pull_queues.py --state WV. name is the State/Province value in the GEM export; markets are the queues read. All of West Virginia is in PJM except a small part of the Northern Panhandle and some co-op load that PJM still lists under the same State values, so PJM is the only market. The transmission zones are AEP and Appalachian Power (south and west), FirstEnergy Mon Power and Potomac Edison (north and east, Allegheny Power zone), Dominion at Mount Storm (Grant County) and a few co-ops and cities on those zones. owner and shared_owner are only used for MISO, which does not reach West Virginia, so both are empty. pjm_states is the PJM State values kept. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check. The patterns were set 2026-12-08 from news and DEP permit records before the first run, so correct them from the first run's points of interconnection.",
+  "state": "WV",
+  "name": "West Virginia",
+  "markets": ["PJM"],
+  "owner": "",
+  "shared_owner": "",
+  "pjm_states": ["WV"],
+  "known": {
+    "L100000104250": ["fort martin", "ft\\.? martin"],
+    "L100000104252": ["harrison"],
+    "L100000104255": ["longview"],
+    "L100000402402": ["wolf summit"],
+    "L100000408875": ["shay", "cpv"],
+    "L100000401706": ["ceredo"],
+    "L100000401600": ["pleasants"],
+    "L100001080757": ["point pleasant", "monarch", "mason"],
+    "L100001080768": ["moundsville", "kammer", "calpine"],
+    "L100001046933": ["ridgeline", "fundamental", "thomas", "davis"],
+    "L100001080767": ["adams fork", "wharncliffe", "transgas"],
+    "L100001080765": ["adams fork", "harless", "transgas"],
+    "L100000402446": ["natrium", "axiall"]
+  }
+}

@@ -66,7 +66,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA, download, fetch_page  # noqa: E402
-from harvest_lib import DOCKET_MAKER as MAKER, DOCKET_SIZE as SIZE, YEAR, merge_facts, sentences  # noqa: E402
+from harvest_lib import DOCKET_MAKER as MAKER, DOCKET_SIZE as SIZE, YEAR, log_download, merge_facts, sentences  # noqa: E402
 from ms_match import OUT, REPO, KNOWN, clean_ws, load_plants, norm_county  # noqa: E402
 from paths import scope_dir  # noqa: E402
 
@@ -247,7 +247,10 @@ class Portal:
                         "Cookie: " + self.session["cookie"], "-H", f"Referer: {SEARCH_PAGE}", url, "-o", str(path)],
                        capture_output=True)
         p = Path(path)
-        return p.exists() and p.read_bytes()[:5] == b"%PDF-"
+        ok = p.exists() and p.read_bytes()[:5] == b"%PDF-"
+        if ok:
+            log_download(p, url, "harvest_psc: plain request with portal session (curl)")
+        return ok
 
 
 # ------------------------------------------------------------ the dockets ---
@@ -369,6 +372,7 @@ def read_agendas(from_year):
         try:
             if not path.exists():
                 download(u, path, timeout=90)
+                log_download(path, u, "harvest_psc: curl download through fetch.py")
             text = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True).stdout
         except Exception as e:  # noqa: BLE001
             log(f"agenda {u}: {e}")
@@ -486,6 +490,9 @@ def read_docket(portal, d, cap):
             else:
                 plain, layout = pdf_texts(path)
                 txt.write_text(layout)
+                if fr.get("Id_encrypted"):
+                    log_download(txt, f"{PORTAL}/portal/Workflow/Run?workflowId={WORKFLOW}&ewd={fr['Id_encrypted']}",
+                                 "harvest_psc: text taken from the saved PDF")
             rec["saved"] = str(path.relative_to(REPO))
             rec["read"] = len(real_text(plain)) >= 300
             if rec["read"]:

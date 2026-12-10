@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "plant_id": "L100001048041",
+  "plant_name": "Chalk Cliff Limited power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:36:48-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054955",
+   "unit_name": "GEN1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The San Joaquin Valley Air Pollution Control District notice packet from September 2020 (https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf) treats the plant as a cogeneration facility that sells power. It does not describe it as an emergency or standby plant, so Backup Power stays no. The document does not state the words backup power, so this is an inference."
+    }
+   },
+   "not_found": [
+    "Major area (prefecture, district)"
+   ],
+   "notes": "This unit is listed as operating in the October 2026 EIA monthly generator file, with no retirement, mothballing or planned retirement date shown. I found no news of a retirement or owner change in a web search. "
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Maricopa",
+   "refs": [
+    "https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf"
+   ],
+   "verifications": [
+    {
+     "url": "https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The San Joaquin Valley Air Pollution Control District public notice packet from September 2020 (https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf) is the Title V permit renewal for this cogeneration facility, facility S-723, and places it in Maricopa in Kern County."
+  }
+ },
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "The October 2026 EIA monthly generator file lists every generator at this plant as operating."
+  },
+  {
+   "url": "https://archive.valleyair.org/notices/Docs/2020/09-16-20_(S-1183838)/Packet.pdf",
+   "used_for": [
+    "Backup Power",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Page loads and names the plant."
+  }
+ ]
+}

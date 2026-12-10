@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "plant_id": "L100000401776",
+  "plant_name": "CES Placerita power plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:36:36-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401600",
+   "unit_name": "CESP",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows status OS for both generators. Plant 10677, generators UNT2 (60.0 MW) and UNT3 (30.0 MW), Operating sheet, status OS, meaning out of service and not expected to return to service in the next calendar year. Generator UNT1 (60.0 MW) is on the Retired sheet with retirement year 2008.\n- That agrees with mothballed. I found no report of a restart or retirement. The status is unchanged."
+    },
+    "Status Detail": {
+     "value": "The Energy Commission page for the AES Placerita cogeneration project says Clean Energy Systems acquired the facility in early 2011 after it had been idle since 2008. This is a saved copy at https://web.archive.org/web/20261011080555/https://www.energy.ca.gov/powerplant/cogeneration/aes-placerita in the paragraph under 'Clean Energy Systems (CES) acquired'.",
+     "refs": [
+      "https://web.archive.org/web/20261011080555/https://www.energy.ca.gov/powerplant/cogeneration/aes-placerita"
+     ],
+     "verifications": [
+      {
+       "url": "https://web.archive.org/web/20261011080555/https://www.energy.ca.gov/powerplant/cogeneration/aes-placerita",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status Detail:\n- The Energy Commission page is no longer live. The saved copy at https://web.archive.org/web/20261011080555/https://www.energy.ca.gov/powerplant/cogeneration/aes-placerita shows the sentence 'Clean Energy Systems (CES) acquired the facility in early 2011 after it had been idle since 2008.'\n- The page gives the year 2008 only. I put 2008 in the mothballed step. It covers the whole plant, and the retired first generator in EIA also has a 2008 retirement.",
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2008,
+       "period": "",
+       "period_note": "The page says the plant was idle since 2008 and gives no month.",
+       "sources": [
+        "https://web.archive.org/web/20261011080555/https://www.energy.ca.gov/powerplant/cogeneration/aes-placerita"
+       ],
+       "note": "Energy Commission page for the AES Placerita cogeneration project, saved copy"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- The brief shows Backup Power as no with no source.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit in its Operating sheet under a grid balancing authority. The row reads: Plant 10677, generators UNT2 (60.0 MW) and UNT3 (30.0 MW), Operating sheet, status OS, meaning out of service and not expected to return to service in the next calendar year. Generator UNT1 (60.0 MW) is on the Retired sheet with retirement year 2008.\n- No document says in words that the unit is not a backup unit. The value is implied by its grid service, so I rate it medium."
+    }
+   },
+   "not_found": [],
+   "notes": "Still mothballed. The date of the mothballed step is 2008 with no month. No month was found on the Energy Commission page or in EIA. The CalGEM and EIA files give no restart."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read with python."
+  },
+  {
+   "url": "https://web.archive.org/web/20261011080555/https://www.energy.ca.gov/powerplant/cogeneration/aes-placerita",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "The live page returned 404. The saved copy passes."
+  }
+ ]
+}

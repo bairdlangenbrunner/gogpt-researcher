@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "plant_id": "L100000401533",
+  "plant_name": "CalPeak Power Panoche Peaker Plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:35:04-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402220",
+   "unit_name": "CPP2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, lists plant 55508, generator CPP2, as operating with nameplate 60.5 MW. The Planned, Retired and Canceled or Postponed sheets hold no CalPeak rows. So the unit is still operating and no retirement or sale is shown. The status is unchanged."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Operating status confirmed. Statewide leads in the plan do not concern this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402220",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states whether this peaker is backup power?",
+   "finding": "I searched the California Energy Commission siting pages, the EIA-860M table and plant data sites. None states a backup power value for this plant. All describe it as a grid peaker.",
+   "recommendation": "Leave Backup Power as no. If a source is wanted, use the Energy Commission peaker project page once it is found.",
+   "note": "Searched the Energy Commission site for a CalPeak Peaker project page and found none; the page for the Enterprise plant exists at https://www.energy.ca.gov/powerplant/simple-cycle/enterprise-emergency-peaker-project but the matching page for this plant returned not found.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026, plant 55508, generator CPP2, operating, nameplate 60.5 MW. No planned or retired row for CalPeak."
+  }
+ ]
+}

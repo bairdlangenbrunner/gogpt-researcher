@@ -1,0 +1,222 @@
+{
+ "meta": {
+  "plant_id": "L100000104234",
+  "plant_name": "Clinch River Plant",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:33:08-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017938",
+   "unit_name": "Unit 1, timepoint 2",
+   "findings": {
+    "Planned retire": {
+     "value": "2030",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retirement date.\n\nPlanned retire:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 3775, generator 1. The row shows status Operating, nameplate 237.5 MW, planned retirement month 5 and planned retirement year 2030.\n- I found no newer Appalachian Power statement. The company's 2022 resource plan put the retirement of the gas units in 2026 and also studied a case that keeps the plant running, so 2030 is the latest dated figure. The human adds a new scheduled retirement event only if the date is not already on the timeline."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The unit was converted from coal to natural gas.\n\nConversion:\n- Open the Virginia Department of Environmental Quality Title V permit for Clinch River at https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000, page 4 and 5, Facility Description. The paragraph that starts 'In 2015, Unit 3 was permanently shut down' says 'Units 1 (Emission Unit ID: CR1) and 2 (Emission Unit ID: CR2) were converted from coal to natural gas combustion.'\n- The permit dates the conversion to 2015. GEM's start year is 2016. See the question about the start year."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The permit describes a plant that sells power, not a backup plant.\n\nBackup Power:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000, Facility Description. It says the two boilers 'produce high pressure, high temperature steam that is used to turn turbines coupled to electric generators' with about 242 net MW each. It does not use the words backup power.\n- The only emergency equipment it names is two 150 horsepower fire pump engines. So the unit is not a backup unit. I rate this medium because the permit implies the value without stating it."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3775, generator 1, status Operating, nameplate 237.5 MW.\n- The Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000 was amended on August 4, 2026 and still lists both boilers as natural gas units. I found no retirement notice or owner change."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating check done. Backup Power rated medium. Start year 2016 against the 2015 conversion in the permit is raised as a question."
+  },
+  {
+   "gem_unit_id": "G100001017987",
+   "unit_name": "Unit 2, timepoint 2",
+   "findings": {
+    "Planned retire": {
+     "value": "2030",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Planned retirement date.\n\nPlanned retire:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, plant 3775, generator 2. The row shows status Operating, nameplate 237.5 MW, planned retirement month 5 and planned retirement year 2030.\n- I found no newer Appalachian Power statement. The company's 2022 resource plan put the retirement of the gas units in 2026 and also studied a case that keeps the plant running, so 2030 is the latest dated figure. The human adds a new scheduled retirement event only if the date is not already on the timeline."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The unit was converted from coal to natural gas.\n\nConversion:\n- Open the Virginia Department of Environmental Quality Title V permit for Clinch River at https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000, page 4 and 5, Facility Description. The paragraph that starts 'In 2015, Unit 3 was permanently shut down' says 'Units 1 (Emission Unit ID: CR1) and 2 (Emission Unit ID: CR2) were converted from coal to natural gas combustion.'\n- The permit dates the conversion to 2015. GEM's start year is 2016. See the question about the start year."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The permit describes a plant that sells power, not a backup plant.\n\nBackup Power:\n- Open the Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000, Facility Description. It says the two boilers 'produce high pressure, high temperature steam that is used to turn turbines coupled to electric generators' with about 242 net MW each. It does not use the words backup power.\n- The only emergency equipment it names is two 150 horsepower fire pump engines. So the unit is not a backup unit. I rate this medium because the permit implies the value without stating it."
+    },
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Still operating.\n\nStatus:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3775, generator 2, status Operating, nameplate 237.5 MW.\n- The Title V permit at https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000 was amended on August 4, 2026 and still lists both boilers as natural gas units. I found no retirement notice or owner change."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating check done. Backup Power rated medium. Start year 2016 against the 2015 conversion in the permit is raised as a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001017938",
+   "concern_type": "Start year",
+   "question": "Should the Clinch River start year stay 2016 or move to 2015?",
+   "finding": "The Title V permit says units 1 and 2 were converted from coal to natural gas in 2015. The EIA table gives 1958 as the original operating year. GEM's start year of 2016 may reflect the first full gas year or an earlier plan date of January and June 2016.",
+   "recommendation": "Leave 2016 as it is unless a document gives the first gas generation date. Ask the project manager whether the conversion year should be the 2015 date in the permit.",
+   "note": "Open the permit at https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000, Facility Description, first sentence of the second paragraph 'In 2015, Unit 3 was permanently shut down and Units 1 ... and 2 ... were converted from coal to natural gas combustion.' The page for the AEP retirees article cited on the units now redirects to a sign-in page, so I could not read it. I could not find a document that gives the first gas generation date. The EIA operating year of 1958 is the original coal start and is not the conversion year. The 2016 queue entries Y3-039 and Y3-040 in PJM are 20 MW additions at Clinch River and are not the conversion.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000"
+   ],
+   "proposed_value": {
+    "Start year": "2015"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/36802/639245610502700000",
+   "used_for": [
+    "Conversion/replacement?",
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "DEQ Title V permit amended August 4, 2026."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Planned retire",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 3775 rows read from the downloaded file."
+  },
+  {
+   "url": "https://aepretirees.com/2015/06/18/clinch-river-plant-receives-new-life-as-a-natural-gas-plant/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "not relevant",
+   "note": "The address now redirects to a page about retiree dental coverage. The 2015 article is not on it. The start of gas firing is dated by the DEQ permit instead, so this page is not cited."
+  },
+  {
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The queue rows are 20 MW additions and 2 MW rows, not the conversion."
+  }
+ ]
+}

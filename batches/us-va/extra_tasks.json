@@ -1,0 +1,140 @@
+{
+  "*": [
+    {
+      "text": "Virginia context: all of Virginia is in PJM. Dominion Energy Virginia serves most of the state, Appalachian Power (an AEP company) serves the southwest, and Old Dominion Electric Cooperative (ODEC) is the wholesale supplier for the member cooperatives. The State Corporation Commission (SCC) hears certificates of public convenience and necessity and resource plans; its cases are numbered PUR-<year>-<n> and the case index is batches/us-va/harvest/psc_dockets.md, with documents under scopes/us-va/work/psc/<case>/. The Department of Environmental Quality (DEQ) issues every air permit through seven regional offices; the permit harvest is scopes/us-va/work/permits/<plant_id>.md, and data center engine permits sit in DEQ's data center permit table. County and town records are in batches/us-va/harvest/local_records.md. This batch goes on Amalia Llano's review page. Amalia has already edited 18 Virginia rows this cycle: treat her values as the baseline, and do not reopen a value she set unless a document says otherwise."
+    },
+    {
+      "text": "Resource plans: Dominion Energy Virginia's 2026 update (SCC case PUR-2026-00163, filed 2026-10-15) is the newest plan; read it in full, including every alternative portfolio and the request for proposals section, and list every gas resource it names by year and MW. Match each one to a GEM plant, a lead below or a placeholder. Also read the 2025 update (PUR-2025-00184), the 2024 plan (PUR-2024-00184), the Q3 2026 earnings slides, Appalachian Power's newest plan and ODEC's plan. Every plan in scopes/us-va/irp_plans.json is answered in coverage.json under irp_plans. The plan serves North Carolina too: stage only Virginia plants here."
+    },
+    {
+      "text": "Dominion placeholders: GEM has 'Dominion Energy VA and NC 2025 IRP power station 1', '5' and '7' in Virginia. For each, find whether a filing ties it to a named project (Chesterfield Energy Reliability Center, Cumberland Energy Center, the Possum Point 6 uprate or another site). If one does, stage the edit that turns the placeholder into that project, with a question card that says so and names the filing and page. If no filing does, keep the placeholder, update its status and years from the 2026 update, and say what was searched."
+    },
+    {
+      "text": "Possible new plants from EIA, to settle as adds if in scope and live: Low Moor (EIA 3799, Alleghany County, Dominion, four 20.7 MW oil combustion turbines from 1971), Northern Neck (EIA 3800, Richmond County, Dominion, four 20.7 MW oil turbines from 1971) and Buchanan Generation (EIA 55738, Buchanan County, two 44 MW gas turbines from 2002). Each needs one document besides EIA, for example Dominion's plan, an SCC filing or a DEQ Title V permit. Each is answered in coverage.json under ids_followup. A Sierra Club list row 'Surry County, Virginia Electric and Power Company, 438 MW, planned' has no GEM match: search for a Dominion gas project in Surry County in the 2026 update and the SCC cases. The Sierra Club list itself is never cited."
+    },
+    {
+      "text": "New queue projects GEM lacks (the add threshold is one verified source; a live PJM queue row is enough to add at announced): Excursion Generating I and II (PJM C01-2124 and C01-2125, 780 MW each, Bremo 230 kV, Fluvanna County): find the developer, any SCC case, DEQ application and Fluvanna County record. Tallmadge Power (SCC certificate case PUR-2026-00151, Shenandoah County, PJM C01-1401 at 376.6 MW, Strasburg to Buffalo Marsh 138 kV; DEQ's weekly list has 'Takanock Tallmadge', a data center with power generation, at Strasburg): read the application for units, technology and owner. Stack Danville Gen Power 4 (PJM C01-1931, 520 MW, Axton 765 kV, Henry County): find the developer and county records. Doswell expansion (PJM C01-1760, 449.6 MW, Four Rivers 230 kV, Hanover County): match to Doswell and stage a new unit if a document gives the technology. Rappahannock Electric Cooperative and Hyperscale Generation Services (PUR-2026-00091): read what is generated, where and by whom. Small PJM rows at existing plants (AH1-677 67 MW at Greensville, AH1-687 51 MW at Bear Garden, AH1-678 34 MW at Brunswick, and the 5 to 27 MW rows at Ladysmith, Remington, Doswell, Spruance, Chesterfield, Clinch River and Warren) are likely uprates: answer each in coverage.json under queues, and stage a capacity change only where a document gives the new nameplate."
+    },
+    {
+      "text": "Data centers with on-site prime or bridge power: Digital Dulles in Loudoun County (23 gas turbines proposed), the Charles City County data center's pending turbine application, Goochland's VALCO2 (conditional use case CU-2026-00014), the Loudoun Energy Center peaker site plan STPL-2001-0064 (check whether it was built and whether GEM has it under another name), and Tallmadge. Gas fuel cells are out of scope because the gas is not burned (FuelCell Energy's 360 MW at Virginia data centers, Remington's 488 fuel cells), unless the same site also burns gas or diesel. Every site data_center_fleets.py lists at 50 MW summed nameplate or with unknown capacity is answered in coverage.json under data_centers; the full backup-only census is the later us-va-dc batch."
+    },
+    {
+      "text": "Out of scope: Dominion's 2.6 GW of gas in Grant County, West Virginia belongs to a West Virginia batch. Say so in the scope-wide notes and stage nothing for it."
+    }
+  ],
+  "L100000401626": [
+    {
+      "text": "Open Assigned Comments thread (owner box, Natalia Fretz, 2026-05-29): JERA Americas transferred its equity in three gas plants to Tenaska and Tyr Energy (PR Newswire release, 2026). Natalia says the plant is owned 100 percent by Tenaska Virginia Partners LP, so only the parent companies changed. Find a primary document that names the immediate owner (a FERC filing such as the section 203 application or the change-in-status notice, or a Tenaska release) and settle the owner box. Write the reply text for the thread in researcher_notes."
+    }
+  ],
+  "L100000104234": [
+    {
+      "text": "ID check, expected false alarm: EIA gives operating year 1958 for units 1 and 2, but GEM's start year 2016 belongs to the gas conversion timepoint (timepoint 2). Keep 2016 if a document dates the conversion to 2016, and say so. Also check Appalachian Power's 2030 retirement date and any later statement about it."
+    }
+  ],
+  "L100000104236": [
+    {
+      "text": "ID check, expected false alarm: EIA gives operating year 1992 for units 3 and 4, but GEM's start year 2019 belongs to the gas conversion timepoint (timepoint 2). Keep 2019 if a document dates the conversion, and say so."
+    }
+  ],
+  "L100001089783": [
+    {
+      "text": "ID check: EIA plant 7797 'Dominion/Lo Mar' in Prince William County (small oil units from 1997) sits 1.8 km from GEM's point but is not this data center campus. Record that it is not a match. Then reconcile GEM's two fleets (120 MW and 495 MW) with the DEQ permits and the Cloud HQ application 74107-7 on DEQ's weekly list."
+    }
+  ],
+  "L100000409245": [
+    {
+      "text": "Status: GEM says mothballed, while EIA's October 2026 file shows all seven oil units operating. Stage the status the documents support (EIA, PJM, DEQ's Title V permit, the owner). A status change is green only with two independent publishers."
+    }
+  ],
+  "L100001026043": [
+    {
+      "text": "Chesterfield Energy Reliability Center: Rider CERC (PUR-2026-00022), the certificate order (PUR-2025-00037), the air permit appeal, construction status after the 2026-11-19 open house, and the 2029 start. The news gives 944 MW, GEM has 4 x 250 MW, and PJM has two 569 MW rows (AF1-128 units 1 and 2, AF1-129 units 3 and 4). Settle nameplate from the certificate order and the air permit, and explain the queue figure. Answer Amalia's note with a document."
+    }
+  ],
+  "L100001080156": [
+    {
+      "text": "Cumberland Energy Center: Dominion announced it in May 2026 and Cumberland County approved conditional use permit CUP 26-03 in October 2026. PJM C01-1111 and C01-1112 (Cunningham to Elmont 500 kV, 1,619 MW each) are the likely match for GEM's 1,466 MW units. Find the SCC certificate case or the Dominion release, the turbine model and the unit years, and say whether placeholders 1 and 2 are the same project."
+    }
+  ],
+  "L100001064676": [
+    {
+      "text": "Expedition Generating Station: SCC PUR-2026-00102, the affiliate case PUR-2026-00121, DEQ application 81947-1 (PSD) and DEQ's Expedition project page. PJM rows AH1-712 (611 MW), AH1-723 (712 MW), C01-2122 (108 MW) and C01-2123 (209 MW). Get the turbine model, the unit MW, the owner companies and the in-service year, and say whether the C01 rows are uprates or new units. The project companies are Tenaska affiliates: keep the named companies at 100 percent."
+    }
+  ],
+  "L100000402359": [
+    {
+      "text": "Possum Point: the 2026 update names a unit 6 combined cycle uprate in 2030, and PJM AH1-696 (Possum Point Unit 6, 94 MW) is in engineering and procurement. Stage the uprate as the documents support. Also check whether units 3 and 4 burned gas from 2020 on (mothballed, retired and cancelled statuses are tracked from 2020 only)."
+    }
+  ],
+  "L100000402168": [
+    {
+      "text": "Louisa (ODEC): EIA gives unit 5 at 198.9 MW against GEM's 171 MW; settle nameplate with a source. PJM C01-1167 (65.8 MW at Louisa CT 230 kV) is a likely uprate: answer it."
+    }
+  ],
+  "L100000402169": [
+    {
+      "text": "Marsh Run (ODEC): PJM C01-1238 (59.3 MW at Marsh Run 230 kV) is a likely uprate or new unit: answer it. Check the cancelled unit 4 against ODEC's plan."
+    }
+  ],
+  "L100000402350": [
+    {
+      "text": "Bear Garden: EIA gives 559 MW nameplate for the combined cycle against GEM's 642.8 MW. Settle the nameplate with a source and explain the difference (EIA nameplate against a summer or uprated figure). PJM AH1-687 (51 MW) is a likely uprate."
+    }
+  ],
+  "L100000402360": [
+    {
+      "text": "Remington unit 2: EIA gives 170 MW against GEM's 190 MW. Settle the nameplate with a source."
+    }
+  ],
+  "L100000402355": [
+    {
+      "text": "Gordonsville: shelved in GEM; EIP lists it as proposed and the Sierra Club list as planned (never cited). PJM AH1-676 is withdrawn. Check the SCC, PJM and Dominion's plan for a revival, and stage the status the documents support."
+    }
+  ],
+  "L100001042994": [
+    {
+      "text": "Pittsylvania: one unit cancelled and one shelved. Check PJM, SCC and Pittsylvania County records for a revival."
+    }
+  ],
+  "L100001080258": [
+    {
+      "text": "Remington Data Center and Remington Technology Park: DEQ permit 74172-3 lists 24 Caterpillar G3520H engines at 2,485 ekW each (about 59.6 MW); application 74172-5 was received 2026-07-24. EIP lists it as proposed while GEM says construction. The 488 fuel cells are out of scope. Settle what still burns gas or diesel at 50 MW or more, the status, and the units. A 2025-12-19 comment says the developer was resubmitting a scaled-down application (Fauquier Now): check Fauquier County records."
+    }
+  ],
+  "L100001080252": [
+    {
+      "text": "NRG Data Center power station 4: find the site, the gas supply and a document for the 2032 year."
+    }
+  ],
+  "L100001080255": [
+    {
+      "text": "NRG Data Center power station 3: find the site, the gas supply and a document for the 2030 year."
+    }
+  ],
+  "L100001083407": [
+    {
+      "text": "Wise Innovation Hub: a February 2026 report says 600 MW in phases, against GEM's 100 MW first phase. Find the primary source and settle the phases and capacity."
+    }
+  ],
+  "L100001083422": [
+    {
+      "text": "Vantage Ashburn II: DEQ permitted eight Solar SMT-130 turbines (about 132 MW) for Vantage VA2 in 2023. Match that permit to this plant or to another Vantage campus."
+    }
+  ],
+  "L100001083423": [
+    {
+      "text": "Vantage Ashburn III: DEQ application 74284-3 (Vantage VA3) is on the weekly list. Read it for the units and capacity of the pre-construction unit."
+    }
+  ],
+  "L100000402086": [
+    {
+      "text": "Wolf Hills: AEP Generation Resources bought 100 percent in August 2026, and the rows still say Last Updated 2021. Settle the owner with a primary document and update the notes, additively."
+    }
+  ],
+  "L100000401853": [
+    {
+      "text": "Doswell: the Sierra Club list flags an owner change on GEN8 and GEN9 (never cited). The completed threads say Lightning Power (2024), then NRG (LS Power sale, 2026). Confirm the immediate owner with a FERC or company document. PJM C01-1760 (449.6 MW) and the 8 to 20 MW rows at Four Rivers 230 kV are possible expansions."
+    }
+  ]
+}

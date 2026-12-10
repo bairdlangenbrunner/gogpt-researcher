@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "plant_id": "L100001083337",
+  "plant_name": "Fairfield power station",
+  "state": "Utah",
+  "mode": "update",
+  "model": "opus",
+  "generated": "2026-12-01T12:50:08-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094123",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [],
+   "notes": "This location review covered the plant's location only. No unit fields were researched."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "40.26024",
+   "refs": [
+    "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf",
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+    "https://www.google.com/maps/search/?api=1&query=40.26024,-112.02989"
+   ],
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=40.26024,-112.02989",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "This is a location review at the plant's location. The air permit file gives a published coordinate, and the satellite picture agrees with it.\n\nWhere the coordinate comes from:\n- The Utah Division of Air Quality engineer review for project N162540001, RTE 73 Energy, LLC, dated March 10, 2026, is at https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf\n- On page 2 of that file, the source table reads \"Source Location SW of Intersection E 1000 N and Magnolia Road\" and \"UTM Projection 412,423 m Easting, 4,457,150 m Northing\".\n- The approval order DAQE-AN162540001-26 at https://daqpermitting.utah.gov/DocViewer?IntDocID=164446&contentType=application/pdf repeats the same numbers on page 4, under \"UTM Coordinates\", with \"Datum NAD83\" and \"UTM Zone 12\". That file's text cannot be read by machine, so I read it from a scanned image of the page.\n- Converted from Universal Transverse Mercator zone 12, North American Datum 1983, the point is 40.26024, -112.02989.\n\nIs this the same plant as GEM's Fairfield power station:\n- GEM's own existing source is the Division of Air Quality public notice DAQE-NN162540001-26 from March 24, 2026, at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da\n- That notice has the same project number, N162540001. It names \"RTE 73 Energy, LLC - RTE 73 Power Plant\" at \"SW of Intersection E 1000 N and Magnolia Road, Eagle Mountain, UT\" with twelve 47,000 kW gas turbines. That matches GEM's 12 engines of 47 MW.\n- So the permit point belongs to this plant. The name Fairfield seems to come only from the file name of the notice.\n\nWhat the satellite picture shows:\n- The picture at the permit point shows bare desert scrub. No plant is built yet, which fits a unit that is still announced.\n- About 150 m north of the point runs a paved east to west road. OpenStreetMap names it East 1000 North Street in Eagle Mountain.\n- About 430 m east runs a north to south road. OpenStreetMap names it North 1000 East Street. I could not find a road called Magnolia Road in OpenStreetMap, so I could not confirm that road by name.\n- The point sits southwest of where those two roads meet, as the permit says. North of 1000 North is a large built campus with paved lots and big flat-roofed buildings.\n- The imagery date is unknown.\n\nWhy it moves:\n- GEM's point, 40.25600, -112.08100, falls in the town of Fairfield. The permit point is about 4.4 km east of it, inside Eagle Mountain city.\n- Pin for the new point: https://www.google.com/maps/search/?api=1&query=40.26024,-112.02989"
+  },
+  "Longitude": {
+   "value": "-112.02989",
+   "refs": [
+    "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf",
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+    "https://www.google.com/maps/search/?api=1&query=40.26024,-112.02989"
+   ],
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=40.26024,-112.02989",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The longitude comes from the same permit coordinate as the latitude. See the latitude note for the document, the page and the conversion."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf",
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+    "https://www.google.com/maps/search/?api=1&query=40.26024,-112.02989"
+   ],
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=40.26024,-112.02989",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The plant is exact because the coordinate is published in a government permit. That is route b of the GEM manual, coordinates in a permit application or a similar document. The engineer review at https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf gives the coordinate on page 2. The satellite picture also places the point on open ground southwest of East 1000 North, as the permit describes."
+  }
+ },
+ "location": {
+  "method": "published",
+  "location_route": "The Division of Air Quality engineer review and approval order give the plant's coordinate in Universal Transverse Mercator zone 12, which is a coordinate in a permit document, and the satellite picture agrees.",
+  "moved_m": 4363,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_UT/maps/L100001083337_1.png",
+  "needs_review": false,
+  "review_note": "This was the location review the first agent asked for. The permit coordinate, the permit's road description and the satellite picture agree, so no further look is needed even though the move is about 4.4 km."
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001094123",
+   "concern_type": "location",
+   "question": "Should the City box change from Fairfield to Eagle Mountain for this plant?",
+   "finding": "The Division of Air Quality notice at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da places the plant at 'SW of Intersection E 1000 N and Magnolia Road, Eagle Mountain, UT'. The permit coordinate falls inside Eagle Mountain city, about 4.4 km east of the town of Fairfield.",
+   "recommendation": "Change City from Fairfield to Eagle Mountain when the new coordinates are entered.",
+   "note": "The permit documents call the project the RTE 73 Power Plant and the New Eagle Mountain Power Plant. The word Fairfield appears only in the file name of the public notice. The engineer review at https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf gives the same address on page 2. Plant name changes were outside this location check.",
+   "refs": [
+    "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+    "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf"
+   ],
+   "proposed_value": {
+    "City": "Eagle Mountain"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=161921&contentType=application/pdf",
+   "used_for": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "The engineer review for project N162540001. Page 2 gives the source location and the coordinate 412,423 m Easting, 4,457,150 m Northing. The check passed on 'RTE 73', '412,423' and 'Magnolia'."
+  },
+  {
+   "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.03.24_Fairfield_Power_Plant_DAQE-NN162540001-26_Public_Notice_625337da",
+   "used_for": [
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "GEM's existing public notice for the same project number. It gives the road intersection in Eagle Mountain. The check passed on 'Magnolia Road'."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=164446&contentType=application/pdf",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "failed",
+   "note": "The approval order loads as a 12 page PDF, but its text uses a font that cannot be read by machine, so the automatic check could not find the coordinate. I turned the pages into images and read them. Page 4 shows the same coordinate and address. It is not cited for that reason; the engineer review carries the same numbers."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=40.26024,-112.02989",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Google Maps pin for the new point."
+  }
+ ]
+}

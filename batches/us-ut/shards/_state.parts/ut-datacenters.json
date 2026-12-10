@@ -1,0 +1,2391 @@
+{
+ "meta": {
+  "task": "ut-datacenters",
+  "model": "claude-opus-5-5",
+  "generated": "2026-12-01T13:48:07-05:00",
+  "done": true,
+  "urls_attempted": 40,
+  "urls_verified": 39,
+  "searched": [
+   "Read every site in the data center list built from the Division of Air Quality permit harvest.",
+   "Opened the approval order and, where needed, the project file and inspection report for each site above 50 MW.",
+   "Read the Division of Air Quality permit register rows for QLEVR, Volition, Stadion, eBay and QTS North Virtual Drive.",
+   "Checked the Joule, Novva, Will-Power, Creekstone, Stratos and Red Butte plant research to avoid adding units twice.",
+   "Searched news and county notices for Altigen's Jurassic Spark plant and for the Stadion newspaper notice of October 31, 2026.",
+   "Read Eagle Mountain council and planning records for Stadion, QTS and Corrigan Farms.",
+   "Ran the entity lookup for every owner.",
+   "Read the local records harvest list and searched the downloaded county and city notices for every site name, which found the Valar Atomics permit and the Stadion hearing notice."
+  ]
+ },
+ "newplants": [
+  {
+   "plant_name": "Aligned WJU West Jordan Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Salt Lake County",
+    "City": "West Jordan",
+    "Latitude": "40.57002",
+    "Longitude": "-112.05492",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Aligned Data Centers [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+    ],
+    "Owners Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order DAQE-AN162210002-25 of December 18, 2025 for Aligned Data Centers WJU PropCo, LLC at 6800 West 9800 South, West Jordan. Section II.A.5 lists twelve Solar Titan 130 simple cycle turbines, each with 'Rated Output: 16.53 MW @ ISO'. Sections II.A.2 and II.A.3 list 112 diesel emergency generators rated 3,100 kW and seven rated 1,000 kW. Verifier passed on the company name, 16.53 MW, 3,100 kW and the street address."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2024",
+     "period": "November",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the approval order, its project file and news; none gives a start year."
+   },
+   "researcher_notes": "A Division of Air Quality approval order of December 18, 2025, https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf, permits a data center at 6800 West 9800 South in West Jordan for Aligned Data Centers WJU PropCo, LLC. It modifies the first order for the site, DAQE-AN162210001-24 of November 19, 2024. The order lists two groups of combustion equipment. Unit 1 is twelve Solar Titan 130 natural gas simple cycle turbines in section II.A.5, each rated 16.53 megawatts at standard conditions, 198.4 megawatts in all. Nothing in the order calls the turbines emergency units, so Backup Power is no. Unit 2 is the diesel emergency fleet in sections II.A.2 and II.A.3: 112 generators at 3,100 kilowatts and seven at 1,000 kilowatts, 354.2 megawatts in all. The order pairs each kilowatt figure with horsepower, so it may be the engine rating rather than the generator output. The point is the order's Universal Transverse Mercator coordinates converted to latitude and longitude: https://www.google.com/maps/search/?api=1&query=40.57002,-112.05492. The owner is the GEM entity Aligned Data Centers, E100002029095; the permit holder is its project company. No source gives a start year. Local records: West Jordan posts no agenda center, and the statewide public notice website listed nothing on this site since November 1, 2026.",
+   "action": "Add a new plant with two units: twelve gas turbines and a diesel backup fleet.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "gas turbine",
+      "Number Of Engines": "12",
+      "Capacity Per Engine": "16.53",
+      "Capacity (MW)": "198.4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Equipment Manufacturer/Model": "Solar Turbines: Titan 130"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order DAQE-AN162210002-25 of December 18, 2025 for Aligned Data Centers WJU PropCo, LLC at 6800 West 9800 South, West Jordan. Section II.A.5 lists twelve Solar Titan 130 simple cycle turbines, each with 'Rated Output: 16.53 MW @ ISO'. Sections II.A.2 and II.A.3 list 112 diesel emergency generators rated 3,100 kW and seven rated 1,000 kW. Verifier passed on the company name, 16.53 MW, 3,100 kW and the street address."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "November",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Twelve Solar Titan 130 simple cycle turbines, section II.A.5 of the order, 16.53 megawatts each."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "119",
+      "Capacity (MW)": "354.2",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order DAQE-AN162210002-25 of December 18, 2025 for Aligned Data Centers WJU PropCo, LLC at 6800 West 9800 South, West Jordan. Section II.A.5 lists twelve Solar Titan 130 simple cycle turbines, each with 'Rated Output: 16.53 MW @ ISO'. Sections II.A.2 and II.A.3 list 112 diesel emergency generators rated 3,100 kW and seven rated 1,000 kW. Verifier passed on the company name, 16.53 MW, 3,100 kW and the street address."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2024",
+       "period": "November",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Sections II.A.2 and II.A.3 of the order: 112 diesel emergency generators at 3,100 kilowatts and seven at 1,000 kilowatts."
+    }
+   ],
+   "record_id": "us-ut:new:aligned-wju-west-jordan-data-center-power-station"
+  },
+  {
+   "plant_name": "Aligned SLC West Jordan Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Salt Lake County",
+    "City": "West Jordan",
+    "Latitude": "40.58605",
+    "Longitude": "-111.96992",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Aligned Data Centers [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf"
+    ],
+    "Owners Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order DAQE-AN159390004-22 of September 9, 2022 for Aligned Energy Data Centers SLC, LLC at 3333 West 9000 South, West Jordan. The equipment list for Buildings A, B and C gives 48 generators at 699 kW, 23 at 2,500 kW, 19 at 3,000 kW and 42 at 3,100 kW, all diesel emergency engines. Verifier passed on the company name, 3,100 kW and the street address."
+    },
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality compliance evaluation of an inspection on January 9, 2024 at Aligned Energy Data Centers. Page 1: 'OPERATING STATUS: Operating.' Verifier passed on Aligned Energy and Operating."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2024",
+     "period": "January",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the approval orders and the 2024 inspection report; neither gives the year the first generators ran."
+   },
+   "researcher_notes": "A Division of Air Quality approval order of September 9, 2022, https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf, covers the Aligned Energy Data Centers SLC data center at 3333 West 9000 South in West Jordan. The equipment list for Buildings A, B and C names 132 diesel emergency generators: 48 at 699 kilowatts, 12 and 11 at 2,500, 13 and 6 at 3,000, and 42 at 3,100. They sum to 278.3 megawatts. A compliance evaluation of an inspection on January 9, 2024, https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf, says on page 1 'OPERATING STATUS: Operating.' and that the generators were installed and operating. Point from the order's coordinates: https://www.google.com/maps/search/?api=1&query=40.58605,-111.96992. The owner is the GEM entity Aligned Data Centers. No start year was found in the order or the inspection report.",
+   "action": "Add a new plant with one diesel backup unit.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "132",
+      "Capacity (MW)": "278.3",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order DAQE-AN159390004-22 of September 9, 2022 for Aligned Energy Data Centers SLC, LLC at 3333 West 9000 South, West Jordan. The equipment list for Buildings A, B and C gives 48 generators at 699 kW, 23 at 2,500 kW, 19 at 3,000 kW and 42 at 3,100 kW, all diesel emergency engines. Verifier passed on the company name, 3,100 kW and the street address."
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality compliance evaluation of an inspection on January 9, 2024 at Aligned Energy Data Centers. Page 1: 'OPERATING STATUS: Operating.' Verifier passed on Aligned Energy and Operating."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2024",
+       "period": "January",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The 132 diesel emergency generators in the 2022 order's equipment list, 278.3 megawatts summed."
+    }
+   ],
+   "record_id": "us-ut:new:aligned-slc-west-jordan-data-center-power-station"
+  },
+  {
+   "plant_name": "QTS Eagle Mountain Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Utah County",
+    "City": "Eagle Mountain",
+    "Latitude": "40.26526",
+    "Longitude": "-112.02982",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Quality Technology Services [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf"
+    ],
+    "Owners Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order of June 17, 2025 for QTS Eagle Mountain I, LLC, Eagle Mountain Data Center Campus. The PDF has no text layer; the verifier read it by optical character recognition and found 'QTS Eagle Mountain', 310 and 2,738."
+    },
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Project file for the same order. The equipment list gives 62 Caterpillar 3516E engines at 3,276 kW, 4,393 hp, and 248 MTU 20V4000G64S engines at 2,738 kW, 3,672 hp. The site is given as 3 Miles South of Eagle Mountain with Universal Transverse Mercator coordinates 412,435 east and 4,457,708 north. Verifier passed on QTS, 3,276 kW and 2,738 kW."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2025",
+     "period": "June",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the approval order, its project file and the city rezone notice; none gives a start year."
+   },
+   "researcher_notes": "A Division of Air Quality approval order of June 17, 2025, https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf, and its project file, https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf, permit the QTS Eagle Mountain I data center campus three miles south of Eagle Mountain. The fleet is 310 diesel emergency generators: 62 Caterpillar 3516E engines at 3,276 kilowatts and 248 MTU 20V4000G64S engines at 2,738 kilowatts. These figures sum to 882.1 megawatts. The kilowatt figures match the engines' horsepower, 4,393 and 3,672, so they are engine ratings. The generator outputs are a little lower. Typical ratings for these engine models are about 3,000 and 2,500 kilowatts electric, about 806 megawatts in all, but no document found states the electric rating. Point from the project file's coordinates: https://www.google.com/maps/search/?api=1&query=40.26526,-112.02982. The owner is the GEM entity Quality Technology Services. The order is the permit, so the status is pre-construction from June 2025. No source read confirms construction or a start year. Local records opened: an Eagle Mountain council notice for the March 3, 2026 hearing on the QTS-SLC 2 rezone, saved at https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf. It concerns the second QTS site and names no generators.",
+   "action": "Add a new plant with one diesel backup unit.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "310",
+      "Capacity (MW)": "882.1",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order of June 17, 2025 for QTS Eagle Mountain I, LLC, Eagle Mountain Data Center Campus. The PDF has no text layer; the verifier read it by optical character recognition and found 'QTS Eagle Mountain', 310 and 2,738."
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Project file for the same order. The equipment list gives 62 Caterpillar 3516E engines at 3,276 kW, 4,393 hp, and 248 MTU 20V4000G64S engines at 2,738 kW, 3,672 hp. The site is given as 3 Miles South of Eagle Mountain with Universal Transverse Mercator coordinates 412,435 east and 4,457,708 north. Verifier passed on QTS, 3,276 kW and 2,738 kW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2025",
+       "period": "June",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "62 Caterpillar 3516E engines at 3,276 kilowatts and 248 MTU 20V4000G64S engines at 2,738 kilowatts, from the project file's equipment list. The total is the engine rating; the electric output is a little lower."
+    }
+   ],
+   "record_id": "us-ut:new:qts-eagle-mountain-data-center-power-station"
+  },
+  {
+   "plant_name": "QTS North Virtual Drive Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Utah County",
+    "City": "Eagle Mountain",
+    "Latitude": "40.28364",
+    "Longitude": "-112.02473",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Quality Technology Services [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629",
+     "https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf"
+    ],
+    "Owners Data Source": [
+     "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Aterio project page 'Eagle Mountain Data Center Campus BTM', meaning behind the meter. It names QTS Data Centers as developer, Eagle Mountain, Utah, energy source natural gas, plant type 'Natural Gas Simple Cycle', Solar Turbines as equipment provider, phase 1 site preparation and a construction start near August 7, 2026. A first verifier run on 'Natural Gas Simple Cycle' failed on spacing; a second run on QTS, Eagle Mountain and Simple Cycle passed. Aterio is a lead site."
+    },
+    {
+     "url": "https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Wayback copy of the Eagle Mountain City Council notice for a public hearing on March 3, 2026 on the QTS-SLC 2 rezone of parcels including 59:055:0002 to the Regional Technology and Industry overlay. Verifier passed on QTS. It does not mention a power plant."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "March",
+     "sources": [
+      "https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Only the Division of Air Quality register entry gives fifteen Titan 350 turbines; it cannot be opened by link, so capacity is left blank.",
+    "Start year": "Searched Aterio, the city notice and the register entry; none gives a start year."
+   },
+   "researcher_notes": "QTS plans a natural gas plant to power a second data center campus on North Virtual Drive in Eagle Mountain. An Aterio project page, https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629, names QTS as developer of a natural gas simple cycle plant at Eagle Mountain with Solar Turbines as equipment provider and site preparation under way since about August 2026. The Division of Air Quality permit register lists a notice of intent, completed April 22, 2026, for site 16342, Quality Technology Services North Virtual Drive Data Center. Its summary reads: '15 Solar Titan 350 natural gas-fired simple cycle turbines, each with a maximum heat input rate of approximately 340 MMBtu/hr.' The register is a search page whose entries the verifier cannot open, so it is not cited. Solar Turbines lists the Titan 350 at 38,000 kilowatts electric on https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html; a smaller version is rated about 34 megawatts. Fifteen units would be 510 to 570 megawatts. Capacity is left blank until a person confirms the count from the register. The city held a hearing on March 3, 2026 on the QTS-SLC 2 rezone, https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf, which is the planning document behind the announced status. The point is North Virtual Drive from a geocoder, approximate: https://www.google.com/maps/search/?api=1&query=40.28364,-112.02473. Owner is the GEM entity Quality Technology Services.",
+   "action": "Add a new plant with one gas turbine unit, capacity blank; see the question on the turbine count.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "announced",
+      "Turbine/Engine Technology": "gas turbine",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629"
+      ],
+      "Status Data Source": [
+       "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629"
+      ],
+      "Captive Data Source": [
+       "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Aterio project page 'Eagle Mountain Data Center Campus BTM', meaning behind the meter. It names QTS Data Centers as developer, Eagle Mountain, Utah, energy source natural gas, plant type 'Natural Gas Simple Cycle', Solar Turbines as equipment provider, phase 1 site preparation and a construction start near August 7, 2026. A first verifier run on 'Natural Gas Simple Cycle' failed on spacing; a second run on QTS, Eagle Mountain and Simple Cycle passed. Aterio is a lead site."
+      },
+      {
+       "url": "https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Wayback copy of the Eagle Mountain City Council notice for a public hearing on March 3, 2026 on the QTS-SLC 2 rezone of parcels including 59:055:0002 to the Regional Technology and Industry overlay. Verifier passed on QTS. It does not mention a power plant."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "March",
+       "sources": [
+        "https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Simple cycle gas turbines from Solar Turbines. The register entry names fifteen Titan 350 units; the count and total are left for a person to confirm.",
+     "not_found": {
+      "Capacity (MW)": "Searched the approval order list, the permit register, Aterio and city records. Only the register entry, which cannot be cited, gives a count: fifteen Solar Titan 350 turbines, about 570 megawatts."
+     }
+    }
+   ],
+   "record_id": "us-ut:new:qts-north-virtual-drive-data-center-power-station"
+  },
+  {
+   "plant_name": "Stadion Eagle Mountain Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Utah County",
+    "City": "Eagle Mountain",
+    "Latitude": "40.26911",
+    "Longitude": "-112.01847",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Stadion LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf"
+    ],
+    "Owners Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order DAQE-AN159410008-23 of November 16, 2023 for Stadion, LLC, Eagle Mountain Data Center, 1499 North Pony Express Parkway. The equipment list gives 34 diesel emergency generators at 3,212 kW in Groups 1A, 1B and 1C, three at 1,105 kW, and a 90 kW fire pump engine. The mailing address is 1 Hacker Way, Menlo Park. Verifier passed on Stadion, 3,212 kW and the street address."
+    },
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality compliance evaluation of an inspection on January 25, 2024 at Stadion, LLC. Page 1: 'OPERATING STATUS: Operating normally.' Twenty-six generator engines were installed at the time. Verifier passed on Stadion and Operating normally."
+    },
+    {
+     "url": "https://www.utah.gov/pmn/files/1343057.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Eagle Mountain Planning Commission minutes of October 14, 2025, item 7.E, Development Agreement Stadion LLC. The applicant says Meta cannot get the power it needs from Rocky Mountain Power and on-site generation will be needed to expand south of the existing data center. Verifier passed on Stadion."
+    },
+    {
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126411.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Eagle Mountain Planning Commission public hearing notice for December 8, 2026. Item: Stadion Master Development Agreement Amendment, the second amendment, adding adjacent land and taking it out of the ENYO development agreement. Verifier passed on Stadion and ENYO development agreement."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2024",
+     "period": "January",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched both approval orders and the inspection report; none gives the first year of operation.",
+    "Capacity of the three new generators": "The register entry of April 10, 2026 gives no sizes, and the October 31, 2026 newspaper notice was not found at a citable address."
+   },
+   "researcher_notes": "Stadion, LLC runs Meta's Eagle Mountain data center at 1499 North Pony Express Parkway. The Division of Air Quality approval order of November 16, 2023, https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf, lists 34 diesel emergency generators at 3,212 kilowatts and three at 1,105 kilowatts. That is 112.5 megawatts. The 90 kilowatt fire pump engine is left out. The order's mailing address is 1 Hacker Way, Menlo Park, Meta's headquarters, so the parent is Meta Platforms, GEM entity E100002024156. No GEM entity named Stadion was found, so a new entity is needed. A compliance evaluation of January 25, 2024, https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf, says the site was operating normally with 26 engines installed. The permit register lists a notice of intent completed April 10, 2026 for 'Addition of 3 new emergency generators'; its sizes are not given there and the register cannot be cited. The county records agent found a Utah Legals newspaper notice of October 31, 2026 for this site; it most likely is the public comment notice for those three generators. Searched the Utah public notice website, the Division of Air Quality document list and the web for that notice and did not find a copy that opens by link. Local records opened: the Eagle Mountain Planning Commission minutes of October 14, 2025, https://www.utah.gov/pmn/files/1343057.pdf, item 7.E, where Stadion says on-site generation will be needed to expand. That generation is the Will-Power gas plant GEM already has as Eagle Mountain power station. Also opened: an Eagle Mountain Planning Commission notice for a December 8, 2026 hearing, https://www.utah.gov/pmn/sitemap/notice/1126411.html, on a second amendment to the Stadion development agreement. It adds land now in the Enyo development agreement to Stadion. It names no generators. Point from the order's coordinates: https://www.google.com/maps/search/?api=1&query=40.26911,-112.01847.",
+   "action": "Add a new plant with one diesel backup unit; add the three new generators when their order is issued.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "37",
+      "Capacity (MW)": "112.5",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order DAQE-AN159410008-23 of November 16, 2023 for Stadion, LLC, Eagle Mountain Data Center, 1499 North Pony Express Parkway. The equipment list gives 34 diesel emergency generators at 3,212 kW in Groups 1A, 1B and 1C, three at 1,105 kW, and a 90 kW fire pump engine. The mailing address is 1 Hacker Way, Menlo Park. Verifier passed on Stadion, 3,212 kW and the street address."
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality compliance evaluation of an inspection on January 25, 2024 at Stadion, LLC. Page 1: 'OPERATING STATUS: Operating normally.' Twenty-six generator engines were installed at the time. Verifier passed on Stadion and Operating normally."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2024",
+       "period": "January",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "34 generators at 3,212 kilowatts and three at 1,105 kilowatts from the 2023 order's equipment list. The fire pump engine is left out."
+    }
+   ],
+   "record_id": "us-ut:new:stadion-eagle-mountain-data-center-power-station"
+  },
+  {
+   "plant_name": "DataBank Bluffdale Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Salt Lake County",
+    "City": "Bluffdale",
+    "Latitude": "40.47930",
+    "Longitude": "-111.90467",
+    "Location accuracy": "approximate",
+    "Owner(s)": "DataBank [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf"
+    ],
+    "Owners Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order DAQE-AN162090002-25 of May 13, 2025 for DataBank Holdings, Bluffdale Data Center at 14850 South Pony Express Road. The equipment list gives 60 diesel emergency generators from 546 to 3,372 kW, each paired with horsepower. Verifier passed on DataBank, 2,715 kW and the street address."
+    },
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=154096&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Project file for that order. A Cummins DQKAN data sheet on PDF page 66 of 103 shows a standby rating of 2500 kW for the new 2,715 kW engine. Verifier passed on DataBank and 2500."
+    },
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality compliance evaluation of an inspection on June 18, 2025. Page 1: 'OPERATING STATUS: Operating Normally'. Verifier passed on DataBank and Operating Normally."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2025",
+     "period": "June",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the order, project file and inspection report; none gives a first year of operation."
+   },
+   "researcher_notes": "DataBank runs a data center at 14850 South Pony Express Road in Bluffdale. The Division of Air Quality approval order of May 13, 2025, https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf, lists 60 diesel emergency generators. The listed kilowatt figures sum to 109.8 megawatts: two at 2,715, one at 2,710, 28 at 565, two at 2,180, six at 3,145, one each at 625, 3,263 and 546, two at 3,372 and sixteen at 3,213. Each is paired with horsepower, so these are engine ratings. A Cummins data sheet in the project file, https://daqpermitting.utah.gov/DocViewer?IntDocID=154096&contentType=application/pdf, page 66 of 103, shows 2,500 kilowatts electric for the 2,715 kilowatt engine, so electric output is about 8 percent lower. Even so the fleet stays above 50 megawatts. A compliance evaluation of June 18, 2025, https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf, says the site was operating normally. No GEM entity named DataBank was found; a new entity is needed. Point from the order's coordinates: https://www.google.com/maps/search/?api=1&query=40.47930,-111.90467.",
+   "action": "Add a new plant with one diesel backup unit.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "60",
+      "Capacity (MW)": "109.8",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order DAQE-AN162090002-25 of May 13, 2025 for DataBank Holdings, Bluffdale Data Center at 14850 South Pony Express Road. The equipment list gives 60 diesel emergency generators from 546 to 3,372 kW, each paired with horsepower. Verifier passed on DataBank, 2,715 kW and the street address."
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality compliance evaluation of an inspection on June 18, 2025. Page 1: 'OPERATING STATUS: Operating Normally'. Verifier passed on DataBank and Operating Normally."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "June",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The 60 diesel emergency generators in the 2025 order, summed at the order's kilowatt figures."
+    }
+   ],
+   "record_id": "us-ut:new:databank-bluffdale-data-center-power-station"
+  },
+  {
+   "plant_name": "Granite Fortress Mona Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Juab County",
+    "City": "Mona",
+    "Latitude": "39.89826",
+    "Longitude": "-111.84859",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Design & Construction Performance Collaboration, LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf"
+    ],
+    "Owners Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order DAQE-AN163110001-26 of August 31, 2026 for Design & Construction Performance Collaboration, LLC, Granite Fortress Data Center at 639 East 5000 North, Mona. The equipment list gives 108 Caterpillar G3520K natural gas engines at 3341 hp, 100 running and 8 redundant. Verifier passed on Granite Fortress, 3341 hp and the street address."
+    },
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Project file for that order. A Caterpillar G3520K data sheet on PDF page 2558 reads 'GENSET POWER ... ekW 2502' at the maximum rating. Verifier passed on Granite Fortress and 2502."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "August",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the order and the project file; neither gives a start year."
+   },
+   "researcher_notes": "The Division of Air Quality approval order of August 31, 2026, https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf, permits the Granite Fortress Data Center at 639 East 5000 North in Mona for Design & Construction Performance Collaboration, LLC. It lists 108 Caterpillar G3520K natural gas engines, 100 running and 8 held in reserve. These engines are the site's main power, not emergency units, so Backup Power is no. The Caterpillar data sheet in the project file, https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf, PDF page 2558, gives 2,502 kilowatts electric per generator set. 108 sets at 2.502 megawatts is 270.2 megawatts. No GEM entity matches the company; a new entity is needed. Point from the order's coordinates: https://www.google.com/maps/search/?api=1&query=39.89826,-111.84859. Local records: Juab County posts no agenda center, and the statewide public notice website listed nothing for this site since November 1, 2026.",
+   "action": "Add a new plant with one gas engine unit.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "108",
+      "Capacity Per Engine": "2.502",
+      "Capacity (MW)": "270.2",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no",
+      "Equipment Manufacturer/Model": "Caterpillar: G3520K"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order DAQE-AN163110001-26 of August 31, 2026 for Design & Construction Performance Collaboration, LLC, Granite Fortress Data Center at 639 East 5000 North, Mona. The equipment list gives 108 Caterpillar G3520K natural gas engines at 3341 hp, 100 running and 8 redundant. Verifier passed on Granite Fortress, 3341 hp and the street address."
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Project file for that order. A Caterpillar G3520K data sheet on PDF page 2558 reads 'GENSET POWER ... ekW 2502' at the maximum rating. Verifier passed on Granite Fortress and 2502."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "August",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "108 Caterpillar G3520K gas engines from the order, rated 2,502 kilowatts electric each on the project file data sheet."
+    }
+   ],
+   "record_id": "us-ut:new:granite-fortress-mona-data-center-power-station"
+  },
+  {
+   "plant_name": "National Security Agency Utah Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Utah County",
+    "City": "Saratoga Springs",
+    "Latitude": "40.42547",
+    "Longitude": "-111.93400",
+    "Location accuracy": "approximate",
+    "Owner(s)": "National Security Agency [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf"
+    ],
+    "Owners Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order DAQE-AN143540003-24 of July 17, 2024 for the National Security Agency, Utah Data Center. The equipment list gives 60 Caterpillar C175-16 diesel emergency generators at 3,000 kW, derated to 2,500 kW, plus one at 200 kW and one at 100 kW. Verifier passed on Utah Data Center, 3,000 kW and C175-16."
+    },
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality compliance evaluation of an inspection on August 14, 2024. Page 1: 'OPERATING STATUS: Operating normally at the time of inspection.' Verifier passed on Operating normally and 2500kW."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2024",
+     "period": "August",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the order and inspection report; neither gives the first year of operation."
+   },
+   "researcher_notes": "The National Security Agency's Utah Data Center has 62 diesel emergency generators under a Division of Air Quality approval order of July 17, 2024, https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf. Sixty are Caterpillar C175-16 sets rated 3,000 kilowatts each and run at 2,500 kilowatts; the others are 200 and 100 kilowatts. Nameplate total is 180.3 megawatts. A compliance evaluation of August 14, 2024, https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf, says the site was operating normally. No GEM entity matches; a new entity is needed. Point from the order's coordinates: https://www.google.com/maps/search/?api=1&query=40.42547,-111.93400.",
+   "action": "Add a new plant with one diesel backup unit.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "62",
+      "Capacity (MW)": "180.3",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order DAQE-AN143540003-24 of July 17, 2024 for the National Security Agency, Utah Data Center. The equipment list gives 60 Caterpillar C175-16 diesel emergency generators at 3,000 kW, derated to 2,500 kW, plus one at 200 kW and one at 100 kW. Verifier passed on Utah Data Center, 3,000 kW and C175-16."
+      },
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality compliance evaluation of an inspection on August 14, 2024. Page 1: 'OPERATING STATUS: Operating normally at the time of inspection.' Verifier passed on Operating normally and 2500kW."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2024",
+       "period": "August",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Sixty Caterpillar C175-16 generators at 3,000 kilowatts plus one at 200 and one at 100."
+    }
+   ],
+   "record_id": "us-ut:new:national-security-agency-utah-data-center-power-station"
+  },
+  {
+   "plant_name": "eBay South Jordan Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Salt Lake County",
+    "City": "South Jordan",
+    "Latitude": "40.56375",
+    "Longitude": "-112.04780",
+    "Location accuracy": "approximate",
+    "Owner(s)": "eBay Inc. [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+    ],
+    "Owners Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order DAQE-AN141800013-25 of March 11, 2025 for eBay Inc., SLC Data Center at 6614 West Crimson View Drive, South Jordan. The equipment list covers three buildings: SLC01 seven generators at 3.25 MW; SLC02 one at 3.1 MW, six at 3.0 MW and two at 2.5 MW; SLC03 ten at 2.0 MW, two at 1.5 MW, one at 1.0 MW and two at 0.75 MW, plus fire pump engines. Verifier passed on eBay, 3.25 MW and the street address."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2025",
+     "period": "March",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the order; it does not give the year the first building opened."
+   },
+   "researcher_notes": "eBay's data center at 6614 West Crimson View Drive in South Jordan has 31 diesel emergency generators under a Division of Air Quality approval order of March 11, 2025, https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf. Building SLC01 has 22.75 megawatts, SLC02 26.1 and SLC03 25.5, 74.35 megawatts in all. Fire pump engines are left out. The order modifies an existing permit for a running data center, so the status is operating. The permit register lists a notice of intent completed August 31, 2026 to add four more generators; their sizes are not given. No GEM entity matches eBay; a new entity is needed. Point from the order's coordinates: https://www.google.com/maps/search/?api=1&query=40.56375,-112.04780.",
+   "action": "Add a new plant with one diesel backup unit.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "31",
+      "Capacity (MW)": "74.4",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+      ],
+      "Status Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+      ],
+      "Captive Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+      ],
+      "Capacity Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Division of Air Quality approval order DAQE-AN141800013-25 of March 11, 2025 for eBay Inc., SLC Data Center at 6614 West Crimson View Drive, South Jordan. The equipment list covers three buildings: SLC01 seven generators at 3.25 MW; SLC02 one at 3.1 MW, six at 3.0 MW and two at 2.5 MW; SLC03 ten at 2.0 MW, two at 1.5 MW, one at 1.0 MW and two at 0.75 MW, plus fire pump engines. Verifier passed on eBay, 3.25 MW and the street address."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "March",
+       "sources": [
+        "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The 31 diesel emergency generators in the 2025 order across buildings SLC01, SLC02 and SLC03."
+    }
+   ],
+   "record_id": "us-ut:new:ebay-south-jordan-data-center-power-station"
+  },
+  {
+   "plant_name": "QLEVR Salt Lake City Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Salt Lake County",
+    "City": "Salt Lake City",
+    "Latitude": "40.82200",
+    "Longitude": "-111.94500",
+    "Location accuracy": "approximate",
+    "Owner(s)": "QLEVR, LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+    ],
+    "Owners Data Source": [
+     "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Salt Lake Tribune article of November 11, 2026 on QLEVR's data center plan at 2258 West 2950 North in Salt Lake City's Northwest Quadrant. It says the site would draw grid power and keep diesel generators for emergencies. Verifier passed on Qlevr, generators and 2950 North."
+    }
+   ],
+   "tier": "low",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "announced",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Capacity (MW)": "Searched the Tribune article, the permit register and the Division of Air Quality document list; no generator count or size is given.",
+    "Start year": "Searched the Tribune article; it gives no start year."
+   },
+   "researcher_notes": "QLEVR, LLC plans a data center at 2258 West 2950 North in Salt Lake City. A Salt Lake Tribune article of November 11, 2026, https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/, says it would run on grid power with diesel emergency generators. The Division of Air Quality permit register lists a notice of intent for site 16372, QLEVR, LLC, completed September 30, 2026. The register cannot be opened by link and gives no generator count, so it is not cited and capacity is left blank. No approval order was found in the Division of Air Quality document list. The status is announced from the news article; the notice of intent would make it pre-construction once a person confirms it. The geocoder found no match for the address; the point is estimated from the Salt Lake City street grid, approximate: https://www.google.com/maps/search/?api=1&query=40.82200,-111.94500. No GEM entity matches QLEVR; a new entity is needed. Local records: Salt Lake City planning records sit behind a script portal the local records harvester was still reading; the statewide public notice website listed nothing for this address.",
+   "action": "Add a new plant with one diesel backup unit, capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Status": "announced",
+      "Turbine/Engine Technology": "internal combustion",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "yes"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+      ],
+      "Status Data Source": [
+       "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+      ],
+      "Captive Data Source": [
+       "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+      ],
+      "Backup Power Data Source": [
+       "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Salt Lake Tribune article of November 11, 2026 on QLEVR's data center plan at 2258 West 2950 North in Salt Lake City's Northwest Quadrant. It says the site would draw grid power and keep diesel generators for emergencies. Verifier passed on Qlevr, generators and 2950 North."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/"
+       ]
+      }
+     ],
+     "researcher_notes": "Diesel emergency generators named in the Tribune article. No count or size was found.",
+     "not_found": {
+      "Capacity (MW)": "Searched the Tribune article, the permit register and the Division of Air Quality document list; no generator count or size is given."
+     }
+    }
+   ],
+   "record_id": "us-ut:new:qlevr-salt-lake-city-data-center-power-station"
+  },
+  {
+   "plant_name": "Altigen Jurassic Spark Wellington Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Carbon County",
+    "City": "Wellington",
+    "Latitude": "39.54247",
+    "Longitude": "-110.73543",
+    "Location accuracy": "approximate",
+    "Other Name(s)": "Jurassic Spark",
+    "Owner(s)": "Altigen JS, LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+     "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+    ],
+    "Owners Data Source": [
+     "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Salt Lake Tribune article of September 24, 2026. It says Altigen selected an area east of Wellington for its 1,200 acre Jurassic Spark project, with a 250 megawatt gas plant at first that could grow to 3 gigawatts, quoting Commissioner Larry Jensen. Verifier passed on Jurassic Spark, Altigen, east of Wellington and 250-megawatt."
+    },
+    {
+     "url": "https://grist.org/accountability/data-centers-utah-smr-gas-beehive-jurassic-spark/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Grist article of October 7, 2026 on Utah data center power. It names Altigen's Jurassic Spark project east of Wellington with a 250 megawatt gas plant to start. Verifier passed on Jurassic Spark, Altigen, east of Wellington and 250-megawatt."
+    },
+    {
+     "url": "https://www.abc4.com/news/central-utah/carbon-county-technology-park/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "ABC4 article of October 8, 2026. It says Altigen JS, LLC and Duct Tape, LLC applied to Carbon County for a conditional use permit for a phased technology park east of Wellington, starting with a 250 megawatt natural gas power plant, and that the planning commission tabled the request to November 10. Verifier passed on Altigen JS, east of Wellington and 250-megawatt."
+    },
+    {
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1081575.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Carbon County Commission meeting notice of May 20, 2026 on the Utah public notice website. An agenda item concerns a pipeline right of way across Bureau of Land Management land for Altigen's Jurassic Spark project. Verifier passed on ALTIGEN and Jurassic Spark."
+    },
+    {
+     "url": "https://www.hcn.org/articles/utahs-coal-country-pushes-back-against-data-centers/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "High Country News republication of the Grist article, October 13, 2026. Same text; one source with Grist, not independent. Verifier passed on Jurassic Spark, Altigen, Wellington and 250."
+    },
+    {
+     "url": "https://www.yahoo.com/news/us/articles/powering-data-centers-nuclear-tough-084500770.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Yahoo News republication of the Grist article, which says it was first published by Grist on October 7, 2026. One source with Grist. Verifier passed on Jurassic Spark, Altigen, Wellington and 250."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "October",
+     "sources": [
+      "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the Tribune, Grist, ABC4 and county notices; none says whether the plant uses turbines or engines.",
+    "Start year": "Searched the same sources; none gives a start year."
+   },
+   "researcher_notes": "Altigen plans a gas plant to power a data center campus it calls Jurassic Spark, on about 1,200 acres east of Wellington in Carbon County. A Salt Lake Tribune article of September 24, 2026, https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/, quotes Commissioner Larry Jensen: plans call for a 250 megawatt gas plant at first that could grow to 3 gigawatts. A Grist article of October 7, 2026, https://grist.org/accountability/data-centers-utah-smr-gas-beehive-jurassic-spark/, says the same; High Country News, https://www.hcn.org/articles/utahs-coal-country-pushes-back-against-data-centers/, and Yahoo News, https://www.yahoo.com/news/us/articles/powering-data-centers-nuclear-tough-084500770.html, republished the Grist text and count as one source with it. An ABC4 article of October 8, 2026, https://www.abc4.com/news/central-utah/carbon-county-technology-park/, says Altigen JS, LLC and Duct Tape, LLC have applied to the county for a conditional use permit for a phased technology park and plan a 250 megawatt natural gas plant first. The permit application makes the status pre-construction from October 2026. The planning commission tabled the request to November 10, 2026. No later decision was found. Capacity is the 250 megawatt first add. The 3 gigawatt figure is a possible later build-out, not yet a plan. Local records opened: a Carbon County Commission notice of May 20, 2026, https://www.utah.gov/pmn/sitemap/notice/1081575.html, about a pipeline right of way across federal land for Jurassic Spark. A Citizen Portal summary of the October 6 meeting and a Compute Atlas page also describe the project; they were read as leads only. No GEM entity matches Altigen or Altigen JS; a new entity is needed. The point is placed east of Wellington, approximate, since no parcel was found: https://www.google.com/maps/search/?api=1&query=39.54247,-110.73543. Valar Atomics plans a separate campus north of Wellington with its own gas generation; it is a separate add.",
+   "action": "Add a new plant with one gas unit of 250 megawatts.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Capacity (MW)": "250.0",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+       "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+      ],
+      "Status Data Source": [
+       "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+       "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+       "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+      ],
+      "Captive Data Source": [
+       "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+       "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+      ],
+      "Capacity Data Source": [
+       "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+       "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Salt Lake Tribune article of September 24, 2026. It says Altigen selected an area east of Wellington for its 1,200 acre Jurassic Spark project, with a 250 megawatt gas plant at first that could grow to 3 gigawatts, quoting Commissioner Larry Jensen. Verifier passed on Jurassic Spark, Altigen, east of Wellington and 250-megawatt."
+      },
+      {
+       "url": "https://www.abc4.com/news/central-utah/carbon-county-technology-park/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "ABC4 article of October 8, 2026. It says Altigen JS, LLC and Duct Tape, LLC applied to Carbon County for a conditional use permit for a phased technology park east of Wellington, starting with a 250 megawatt natural gas power plant, and that the planning commission tabled the request to November 10. Verifier passed on Altigen JS, east of Wellington and 250-megawatt."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "October",
+       "sources": [
+        "https://www.abc4.com/news/central-utah/carbon-county-technology-park/"
+       ]
+      }
+     ],
+     "researcher_notes": "The first add, a 250 megawatt natural gas plant, from the Tribune article and the ABC4 article. Turbine or engine type is not given.",
+     "not_found": {
+      "Turbine/Engine Technology": "Searched the Tribune, Grist, ABC4 and county notices; none says whether the plant uses turbines or engines."
+     }
+    }
+   ],
+   "record_id": "us-ut:new:altigen-jurassic-spark-wellington-data-center-power-station"
+  },
+  {
+   "plant_name": "Valar Atomics Raceway Energy Campus power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "Utah",
+    "Local area (taluk, county)": "Carbon County",
+    "City": "Wellington",
+    "Latitude": "39.61500",
+    "Longitude": "-110.73500",
+    "Location accuracy": "approximate",
+    "Other Name(s)": "Project Beehive",
+    "Owner(s)": "Valar Atomics, Inc. [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+     "https://www.utah.gov/pmn/files/1524215.pdf"
+    ],
+    "Owners Data Source": [
+     "https://www.utah.gov/pmn/files/1524215.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.utah.gov/pmn/files/1524215.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Carbon County conditional use permit of November 12, 2026 to Valar Atomics, Inc., page 1 of 12: a technology park encompassing natural gas generation and data centers, with eventual nuclear generation, up to 3 gigawatts electric, on parcel 2A-1292-016S, about 640 acres. Page 2 gives the purpose as a phased technology park with dedicated behind the meter natural gas power generation. Page 3 conditions f and g require a Williams Pipeline gas supply agreement and a state air quality permit before the gas plants run. The PDF is a scan; the verifier read it by optical character recognition and passed on VALAR ATOMICS, natural gas power generation and 2A-1292-016S."
+    },
+    {
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1121867.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Carbon County Planning and Zoning Commission meeting notice. An item considers a conditional use permit for the Raceway Energy Campus, a large industrial project of nuclear energy, nuclear fuel, manufacturing and data center facilities on parcel 2A-1292-016S for the state trust lands office and Valar Atomics Inc. Verifier passed on Raceway Energy Campus and 2A-1292-016S."
+    },
+    {
+     "url": "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Salt Lake Tribune article of September 24, 2026. It says the state trust lands office agreed to lease a square mile of state land to Valar Atomics, and the site sits about five miles north of Wellington. Verifier passed on Valar Atomics and five miles north of Wellington."
+    }
+   ],
+   "tier": "medium",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": "2026",
+     "period": "November",
+     "sources": [
+      "https://www.utah.gov/pmn/files/1524215.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Turbine/Engine Technology": "Searched the county permit, the commission notice, news and the air permit harvest; none names turbines or engines.",
+    "Capacity (MW)": "The county permit gives 3 gigawatts for nuclear and gas together and no gas figure; no air permit was found.",
+    "Start year": "Searched the permit and news; none gives a start year."
+   },
+   "researcher_notes": "Carbon County granted Valar Atomics, Inc. a conditional use permit on November 12, 2026, https://www.utah.gov/pmn/files/1524215.pdf, for the Raceway Energy Campus on parcel 2A-1292-016S, about 640 acres. Page 1 says the park encompasses natural gas generation and data centers, with nuclear generation later, up to 3 gigawatts electric in all. Page 2 says the park has dedicated behind the meter natural gas power generation. Page 3 requires a Williams Pipeline gas agreement and a state air quality permit before the gas plants run. The permit gives no size for the gas plant alone, so capacity is left blank. The granted permit makes the status pre-construction from November 2026. The planning commission notice, https://www.utah.gov/pmn/sitemap/notice/1121867.html, names the project. A Salt Lake Tribune article of September 24, 2026, https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/, places the state land lease about five miles north of Wellington. The point is placed there, approximate: https://www.google.com/maps/search/?api=1&query=39.61500,-110.73500. News coverage calls Valar's plan Project Beehive and describes small nuclear reactors; the nuclear part is outside this tracker. No GEM entity matches Valar Atomics; a new entity is needed. No Division of Air Quality notice of intent for this site was found in the permit harvest.",
+   "action": "Add a new plant with one gas unit, capacity blank.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "pre-construction",
+      "Turbine/Engine Technology": "unknown",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.utah.gov/pmn/files/1524215.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.utah.gov/pmn/files/1524215.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.utah.gov/pmn/files/1524215.pdf"
+      ],
+      "Captive Data Source": [
+       "https://www.utah.gov/pmn/files/1524215.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.utah.gov/pmn/files/1524215.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Carbon County conditional use permit of November 12, 2026 to Valar Atomics, Inc., page 1 of 12: a technology park encompassing natural gas generation and data centers, with eventual nuclear generation, up to 3 gigawatts electric, on parcel 2A-1292-016S, about 640 acres. Page 2 gives the purpose as a phased technology park with dedicated behind the meter natural gas power generation. Page 3 conditions f and g require a Williams Pipeline gas supply agreement and a state air quality permit before the gas plants run. The PDF is a scan; the verifier read it by optical character recognition and passed on VALAR ATOMICS, natural gas power generation and 2A-1292-016S."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": "2026",
+       "period": "November",
+       "sources": [
+        "https://www.utah.gov/pmn/files/1524215.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "The behind the meter natural gas generation named on pages 1 and 2 of the county permit. No size or equipment is given.",
+     "not_found": {
+      "Turbine/Engine Technology": "Searched the county permit, the commission notice, news and the air permit harvest; none names turbines or engines.",
+      "Capacity (MW)": "The county permit gives 3 gigawatts for nuclear and gas together and no gas figure; no air permit was found."
+     }
+    }
+   ],
+   "record_id": "us-ut:new:valar-atomics-raceway-energy-campus-power-station"
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100001082659",
+   "plant_name": "Novva Utah Data Center power station",
+   "unit_name": "2",
+   "fields": {
+    "Fuel": "fossil liquids: diesel",
+    "Status": "operating",
+    "Turbine/Engine Technology": "internal combustion",
+    "Number Of Engines": "37",
+    "Capacity (MW)": "76.9",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none",
+    "Backup Power": "yes",
+    "Unit name": "2"
+   },
+   "refs": {
+    "Fuel Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+    ],
+    "Status Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=157795&contentType=application/pdf"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+    ],
+    "Capacity Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+    ],
+    "Captive Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+    ],
+    "Backup Power Data Source": [
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality approval order of December 19, 2024 for Novva Data Centers at 6524 West Old Bingham Highway, West Jordan. The equipment list gives 37 diesel emergency generators: 17 at 1,736 kW, one at 568 kW, 11 at 2,700 kW, four at 2,179 kW, two at 1,910 kW and two at 2,279 kW. Verifier passed on Novva, 1,736 kW and 2,700 kW."
+    },
+    {
+     "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=157795&contentType=application/pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Division of Air Quality compliance evaluation of an inspection on July 1, 2024 at Novva. Page 1 gives the operating status as in operation, with four 2,922 horsepower engines seen. Verifier passed on NOVVA and In operation."
+    }
+   ],
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2024",
+     "period": "July",
+     "sources": [
+      "https://daqpermitting.utah.gov/DocViewer?IntDocID=157795&contentType=application/pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Start year": "Searched the approval order and the inspection report; neither gives the year the first generator ran."
+   },
+   "researcher_notes": "GEM has Novva's 200 megawatt gas unit but not its diesel backup fleet. The Novva research asked whether to add it; this answers yes. A Division of Air Quality approval order of December 19, 2024, https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf, lists 37 diesel emergency generators. The kilowatt figures in the equipment list sum to 76.9 megawatts: 17 at 1,736, one at 568, 11 at 2,700, four at 2,179, two at 1,910 and two at 2,279. A compliance evaluation of July 1, 2024, https://daqpermitting.utah.gov/DocViewer?IntDocID=157795&contentType=application/pdf, says the site was in operation.",
+   "record_id": "us-ut:newunit:L100001082659:backup"
+  }
+ ],
+ "monitor": [
+  {
+   "plant_name": "Corrigan Farms Eagle Mountain Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "duplicate_check",
+   "recheck_by": "2027-03",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "Corrigan Farms LLC",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.utah.gov/pmn/files/1502029.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.utah.gov/pmn/files/1502029.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Eagle Mountain City Council agenda packet for October 20, 2026. The staff report on rezoning the 41 acre parcel 59:068:0006 to the Regional Technology and Industry overlay says it would let the owner potentially develop a data center project with a natural gas power plant, anticipates two data centers with an on site natural gas power plant, and says the parcel abuts other data center properties and ENYO Energy properties. Verifier passed on Corrigan Farms, natural gas power plant and 59:068:0006."
+    }
+   ],
+   "researcher_notes": "An Eagle Mountain City Council agenda packet for October 20, 2026, https://www.utah.gov/pmn/files/1502029.pdf, covers a rezone of the 41 acre parcel 59:068:0006 owned by Corrigan Farms. The staff report says it would allow two data centers with an on site natural gas power plant. It gives no capacity or developer. The parcel abuts Enyo Energy land. GEM already has two Enyo gas plants nearby, Mosida Energy power station and Fairfield power station, so this may be one of them rather than a new plant. Recheck once a developer or air permit is named. No GEM entity matches Corrigan Farms."
+  }
+ ],
+ "qa": [
+  {
+   "gem_plant_id": "",
+   "plant_name": "QTS North Virtual Drive Data Center power station",
+   "concern_type": "capacity",
+   "question": "Should the QTS North Virtual Drive gas plant carry fifteen Solar Titan 350 turbines, about 570 megawatts?",
+   "finding": "The Division of Air Quality permit register lists a notice of intent completed April 22, 2026 for site 16342 with fifteen Solar Titan 350 simple cycle turbines. Solar Turbines rates the Titan 350 at 38 megawatts.",
+   "recommendation": "Open the register at https://daqpermitting.utah.gov, search the notices of intent for site 16342, and if it still reads fifteen Titan 350 turbines enter 15 engines at 38 megawatts, 570 megawatts, with the Solar Turbines page as a second source.",
+   "researcher_notes": "The register search page is not a citable address. Solar Turbines page: https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html. The record was added with capacity blank.",
+   "refs": [
+    "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+    "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": false,
+     "note": "Solar Turbines product page for the Titan 350 package. Verifier passed on 38,000, the kilowatt rating."
+    },
+    {
+     "url": "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Aterio project page 'Eagle Mountain Data Center Campus BTM', meaning behind the meter. It names QTS Data Centers as developer, Eagle Mountain, Utah, energy source natural gas, plant type 'Natural Gas Simple Cycle', Solar Turbines as equipment provider, phase 1 site preparation and a construction start near August 7, 2026. A first verifier run on 'Natural Gas Simple Cycle' failed on spacing; a second run on QTS, Eagle Mountain and Simple Cycle passed. Aterio is a lead site."
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {
+   "data-centers": {
+    "status": "searched",
+    "how": "Read each data center site from the permit harvest, opened its approval order, project file and inspection report, and summed generator kilowatts with fire pumps left out.",
+    "found": "12 new plants, 1 new unit, 1 watch item, and answers for all 33 sites.",
+    "read": [
+     "scopes/us-ut/work/permits/_data_centers.json",
+     "batches/us-ut/harvest/local_records.md",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=126828&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=147594&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=148254&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=149577&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=154096&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=157795&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=158225&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=160550&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=164894&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+     "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf",
+     "https://grist.org/accountability/data-centers-utah-smr-gas-beehive-jurassic-spark/",
+     "https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf",
+     "https://www.abc4.com/news/central-utah/carbon-county-technology-park/",
+     "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629",
+     "https://www.hcn.org/articles/utahs-coal-country-pushes-back-against-data-centers/",
+     "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/",
+     "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+     "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+     "https://www.utah.gov/pmn/files/1343057.pdf",
+     "https://www.utah.gov/pmn/files/1502029.pdf",
+     "https://www.utah.gov/pmn/files/1524215.pdf",
+     "https://www.utah.gov/pmn/sitemap/notice/1081575.html",
+     "https://www.utah.gov/pmn/sitemap/notice/1121867.html",
+     "https://www.utah.gov/pmn/sitemap/notice/1126411.html",
+     "https://www.yahoo.com/news/us/articles/powering-data-centers-nuclear-tough-084500770.html"
+    ],
+    "date": "2026-12-01"
+   }
+  },
+  "data_centers": {
+   "aligned-west-jordan": {
+    "decision": "add",
+    "record_id": "us-ut:new:aligned-wju-west-jordan-data-center-power-station",
+    "plant_id": "",
+    "note": "Approval order of December 18, 2025: twelve Solar Titan 130 turbines at 16.53 MW, 198.4 MW, plus 119 diesel emergency generators, 354.2 MW.",
+    "checked": "2026-12-01"
+   },
+   "aligned-west-jordan-2": {
+    "decision": "add",
+    "record_id": "us-ut:new:aligned-slc-west-jordan-data-center-power-station",
+    "plant_id": "",
+    "note": "Approval order of September 9, 2022: 132 diesel emergency generators, 278.3 MW. Operating per the January 2024 inspection.",
+    "checked": "2026-12-01"
+   },
+   "qts-eagle-mountain": {
+    "decision": "add",
+    "record_id": "us-ut:new:qts-eagle-mountain-data-center-power-station",
+    "plant_id": "",
+    "note": "Approval order of June 17, 2025: 310 diesel emergency generators, 882.1 MW by engine rating, about 806 MW electric.",
+    "checked": "2026-12-01"
+   },
+   "qts-eagle-mountain-2": {
+    "decision": "add",
+    "record_id": "us-ut:new:qts-north-virtual-drive-data-center-power-station",
+    "plant_id": "",
+    "note": "Notice of intent April 22, 2026: fifteen Solar Titan 350 gas turbines, about 570 MW. Added with capacity blank and a question.",
+    "checked": "2026-12-01"
+   },
+   "stadion-llc-eagle-mounta-eagle-mountain": {
+    "decision": "add",
+    "record_id": "us-ut:new:stadion-eagle-mountain-data-center-power-station",
+    "plant_id": "",
+    "note": "Approval order of November 16, 2023: 37 diesel emergency generators, 112.5 MW. Three more requested April 10, 2026, legal notice October 31, 2026, sizes not found.",
+    "checked": "2026-12-01"
+   },
+   "databank-holdings-ltd-bl-bluffdale": {
+    "decision": "add",
+    "record_id": "us-ut:new:databank-bluffdale-data-center-power-station",
+    "plant_id": "",
+    "note": "Approval order of May 13, 2025: 60 diesel emergency generators, 109.8 MW by engine rating.",
+    "checked": "2026-12-01"
+   },
+   "design-construction-perf-mona": {
+    "decision": "add",
+    "record_id": "us-ut:new:granite-fortress-mona-data-center-power-station",
+    "plant_id": "",
+    "note": "Approval order of August 31, 2026: 108 Caterpillar G3520K gas engines at 2,502 ekW, 270.2 MW, primary power.",
+    "checked": "2026-12-01"
+   },
+   "national-security-agency-saratoga-springs": {
+    "decision": "add",
+    "record_id": "us-ut:new:national-security-agency-utah-data-center-power-station",
+    "plant_id": "",
+    "note": "Approval order of July 17, 2024: 62 diesel emergency generators, 180.3 MW nameplate.",
+    "checked": "2026-12-01"
+   },
+   "ebay-inc-slc-data-center-south-jordan": {
+    "decision": "add",
+    "record_id": "us-ut:new:ebay-south-jordan-data-center-power-station",
+    "plant_id": "",
+    "note": "Approval order of March 11, 2025: 31 diesel emergency generators, 74.35 MW. Four more requested August 31, 2026.",
+    "checked": "2026-12-01"
+   },
+   "qlevr-16372": {
+    "decision": "add",
+    "record_id": "us-ut:new:qlevr-salt-lake-city-data-center-power-station",
+    "plant_id": "",
+    "note": "Site 16372 from the permit register, notice of intent September 30, 2026. Diesel emergency generators, size unknown, added with capacity blank.",
+    "checked": "2026-12-01"
+   },
+   "altigen-jurassic-spark": {
+    "decision": "add",
+    "record_id": "us-ut:new:altigen-jurassic-spark-wellington-data-center-power-station",
+    "plant_id": "",
+    "note": "Lead from the coordinator. 250 MW gas plant first add, up to 3 GW later, conditional use permit applied for October 2026.",
+    "checked": "2026-12-01"
+   },
+   "valar-raceway-energy-campus": {
+    "decision": "add",
+    "record_id": "us-ut:new:valar-atomics-raceway-energy-campus-power-station",
+    "plant_id": "",
+    "note": "Found in the local records harvest: Carbon County conditional use permit of November 12, 2026 for behind the meter gas generation and data centers, up to 3 GW with nuclear. Gas capacity not given, added blank.",
+    "checked": "2026-12-01"
+   },
+   "novva-16066": {
+    "decision": "update",
+    "record_id": "us-ut:newunit:L100001082659:backup",
+    "plant_id": "L100001082659",
+    "note": "Site 16066. GEM has the 200 MW gas unit; the 37 diesel emergency generators, 76.9 MW, are added as unit Backup.",
+    "checked": "2026-12-01"
+   },
+   "corrigan-farms-eagle-mountain": {
+    "decision": "nothing_found",
+    "watch_name": "Corrigan Farms Eagle Mountain Data Center power station",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Rezone for two data centers with an on site gas plant; may be an Enyo plant GEM has. Watch item, duplicate check.",
+    "checked": "2026-12-01"
+   },
+   "aligned-west-valley-city": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Approval order DAQE-AN160640001-21, https://daqpermitting.utah.gov/DocViewer?IntDocID=126828&contentType=application/pdf, section II.A, permits eight 3,000 kW diesel emergency generators, 24.0 MW summed. The 51-generator table the harvester summed is in the project file of the 2021 application, not in the order that was issued. Under 50 MW.",
+    "checked": "2026-12-01",
+    "summed_nameplate_mw": 24.0,
+    "source": "https://daqpermitting.utah.gov/DocViewer?IntDocID=126828&contentType=application/pdf",
+    "fleet": [
+     {
+      "count": 8,
+      "mw_each": 3.0
+     }
+    ]
+   },
+   "oracle-america-west-jordan": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Approval order https://daqpermitting.utah.gov/DocViewer?IntDocID=158225&contentType=application/pdf: diesel emergency engines totaling 51,587 hp, the largest at 3,353 kW; summed electric about 38.5 MW, under 50 MW.",
+    "checked": "2026-12-01",
+    "summed_nameplate_mw": 38.5
+   },
+   "bluehost-holdings-data-c-provo": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Approval order https://daqpermitting.utah.gov/DocViewer?IntDocID=149577&contentType=application/pdf: three diesel emergency generators at 2000 kW, 6.0 MW summed.",
+    "checked": "2026-12-01"
+   },
+   "regence-blue-cross-blue-cottonwood-heights": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Approval order https://daqpermitting.utah.gov/DocViewer?IntDocID=148254&contentType=application/pdf: two diesel emergency generators at 1,500 kW, 3.0 MW summed.",
+    "checked": "2026-12-01"
+   },
+   "running-foxes-petroleum-grand-county": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Approval order https://daqpermitting.utah.gov/DocViewer?IntDocID=147594&contentType=application/pdf: eleven natural gas engines at 295 hp, 220 kW each, 2.42 MW summed, running on field gas for computing.",
+    "checked": "2026-12-01",
+    "summed_nameplate_mw": 2.42
+   },
+   "nydig-dfm-llc-duchesne-d-duchesne-county": {
+    "decision": "below_threshold",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Approval order https://daqpermitting.utah.gov/DocViewer?IntDocID=160550&contentType=application/pdf: gas engines totaling about 28.3 MW for a crypto mining site, under 50 MW.",
+    "checked": "2026-12-01",
+    "summed_nameplate_mw": 28.3
+   },
+   "nydig-dfm-llc-duchesne-d-uintah-county": {
+    "decision": "not_data_center",
+    "record_id": "",
+    "plant_id": "",
+    "note": "The document filed under this name, https://daqpermitting.utah.gov/DocViewer?IntDocID=164894&contentType=application/pdf, is the Randlett compressor station order; no data center generators at this site. The local records harvest read the Utah Public Notice Website for Uintah County bodies since November 1, 2026 and found no county planning or commission record of a data center here.",
+    "checked": "2026-12-01"
+   },
+   "brightnight-power-market-cedar-city": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001084833",
+    "note": "Red Butte Energy Centre is GEM plant L100001084833; its own research covers it.",
+    "checked": "2026-12-01"
+   },
+   "will-power-oh-cedar-valley": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083286",
+    "note": "Will-Power's plant is GEM's Eagle Mountain power station L100001083286; its own research stages the Titan 250 unit.",
+    "checked": "2026-12-01"
+   },
+   "creekstone-energy-llc-10-delta": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001081008",
+    "note": "Creekstone Gigasite is GEM plant L100001081008.",
+    "checked": "2026-12-01"
+   },
+   "westgen-pty-ltd-100-hansel-valley": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001083336",
+    "note": "Stratos Project power station is GEM plant L100001083336.",
+    "checked": "2026-12-01"
+   },
+   "joule-capital-partners-delta": {
+    "decision": "already_in_gem",
+    "record_id": "",
+    "plant_id": "L100001063347",
+    "note": "Joule Capital power station is GEM plant L100001063347.",
+    "checked": "2026-12-01"
+   },
+   "joule-capital-partners-fillmore": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001063347",
+    "note": "Joule Site 1 diesel emergency generators. Checked the Joule plant research for L100001063347: it adds six backup units, Site 1 to Site 6, at 187.1 MW each, so they are not added again here.",
+    "checked": "2026-12-01"
+   },
+   "joule-capital-partners-fillmore-2": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001063347",
+    "note": "Joule Site 2 diesel emergency generators. Checked the Joule plant research for L100001063347: it adds six backup units, Site 1 to Site 6, at 187.1 MW each, so they are not added again here.",
+    "checked": "2026-12-01"
+   },
+   "joule-capital-partners-fillmore-3": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001063347",
+    "note": "Joule Site 3 diesel emergency generators. Checked the Joule plant research for L100001063347: it adds six backup units, Site 1 to Site 6, at 187.1 MW each, so they are not added again here.",
+    "checked": "2026-12-01"
+   },
+   "joule-capital-partners-fillmore-4": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001063347",
+    "note": "Joule Site 4 diesel emergency generators. Checked the Joule plant research for L100001063347: it adds six backup units, Site 1 to Site 6, at 187.1 MW each, so they are not added again here.",
+    "checked": "2026-12-01"
+   },
+   "joule-capital-partners-fillmore-5": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001063347",
+    "note": "Joule Site 5 diesel emergency generators. Checked the Joule plant research for L100001063347: it adds six backup units, Site 1 to Site 6, at 187.1 MW each, so they are not added again here.",
+    "checked": "2026-12-01"
+   },
+   "joule-capital-partners-fillmore-6": {
+    "decision": "update",
+    "record_id": "",
+    "plant_id": "L100001063347",
+    "note": "Joule Site 6 diesel emergency generators. Checked the Joule plant research for L100001063347: it adds six backup units, Site 1 to Site 6, at 187.1 MW each, so they are not added again here.",
+    "checked": "2026-12-01"
+   },
+   "volition-16399": {
+    "decision": "no_generators",
+    "record_id": "",
+    "plant_id": "",
+    "note": "Site 16399, Volition Industries in Spanish Fork, notice of intent November 9, 2026: molten carbonate fuel cells, about 450 MW, used instead of combustion. Fuel cells are not combustion units. The local records harvest read the Utah Public Notice Website for Spanish Fork city and Utah County planning and council notices since November 1, 2026; none named a generator fleet at this site.",
+    "checked": "2026-12-01"
+   }
+  },
+  "dedup": {
+   "us-ut:new:aligned-wju-west-jordan-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Nearest GEM plant is Novva Utah Data Center power station, about 880 meters away at 6524 West Old Bingham Highway, a different owner and address. Nearby adds checked: Aligned SLC West Jordan at 3333 West 9000 South, eBay South Jordan. Gadsby is the only other GEM plant in Salt Lake County."
+   },
+   "us-ut:new:aligned-slc-west-jordan-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "About 7 kilometers east of Novva and Aligned WJU. No GEM plant at 3333 West 9000 South. Gadsby is the only other GEM plant in Salt Lake County."
+   },
+   "us-ut:new:qts-eagle-mountain-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "About 1 kilometer from the Stadion Meta data center and its separate diesel fleet, a different owner. GEM's Eagle Mountain power station L100001083286 is the Will-Power gas turbine plant for Meta, not QTS. Mosida Energy power station is about 11 kilometers south. Same-county adds checked: Stadion, QTS North Virtual Drive."
+   },
+   "us-ut:new:qts-north-virtual-drive-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's Eagle Mountain power station L100001083286 is Will-Power, the Williams plant for Meta with GE TM2500 and Titan 250 turbines, not QTS. Mosida Energy power station L100001046336 is Enyo's twelve LM6000 plant about 13 kilometers south. Fairfield power station L100001083337 is Enyo's twelve-turbine plant at Fairfield. QTS Eagle Mountain diesel fleet is a separate add on another site."
+   },
+   "us-ut:new:stadion-eagle-mountain-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "GEM's Eagle Mountain power station L100001083286 is the Will-Power gas plant on Stadion property for Meta, a different owner and fuel; this record is only the diesel backup fleet. QTS Eagle Mountain is about 1 kilometer away, a different owner."
+   },
+   "us-ut:new:databank-bluffdale-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Bluffdale. The NSA Utah Data Center add is about 6 kilometers southwest in Saratoga Springs, a different owner."
+   },
+   "us-ut:new:granite-fortress-mona-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "The only GEM gas plant in Juab County is Currant Creek power station near Mona, PacifiCorp's combined cycle plant, a different owner and site. No other add in Juab County."
+   },
+   "us-ut:new:national-security-agency-utah-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant within 10 kilometers. DataBank Bluffdale add is about 6 kilometers northeast, a different owner."
+   },
+   "us-ut:new:ebay-south-jordan-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "About 1.3 kilometers from Novva and Aligned WJU, different owners and addresses."
+   },
+   "us-ut:new:qlevr-salt-lake-city-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM plant in Salt Lake City's Northwest Quadrant. Gadsby power station is about 8 kilometers southeast, a utility plant. No other add in Salt Lake City."
+   },
+   "us-ut:new:altigen-jurassic-spark-wellington-data-center-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "No GEM gas or oil plant in Carbon County near Wellington. The coal plants Carbon and the Sunnyside cogeneration plant are separate sites and owners. The Valar Atomics Raceway Energy Campus add is on a different parcel about five miles north of Wellington, a different applicant."
+   },
+   "us-ut:new:valar-atomics-raceway-energy-campus-power-station": {
+    "decision": "not_a_duplicate",
+    "evidence": "Different applicant and parcel from the Altigen Jurassic Spark add east of Wellington: Valar is on state trust land about five miles north of Wellington, parcel 2A-1292-016S. No GEM gas plant in Carbon County."
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=126828&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=133004&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=141143&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=144232&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=144287&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=146702&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=147594&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=148254&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=149577&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=150863&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151396&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=153660&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=154096&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=154950&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=155071&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=157795&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=158225&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=160066&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=160550&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=164583&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=164894&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=165987&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=166285&contentType=application/pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://daqpermitting.utah.gov/NOI_Pub_H",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "failed",
+   "note": "Register search page; the verifier cannot open entries, so it is not cited."
+  },
+  {
+   "url": "https://grist.org/accountability/data-centers-utah-smr-gas-beehive-jurassic-spark/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://web.archive.org/web/20260314061735/https://eaglemountain.gov/wp-content/uploads/2026/02/CCPH-03.03.2026-CFS-QTS-Rezone-EMMC-17.60-17.10.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.abc4.com/news/central-utah/carbon-county-technology-park/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.aterio.io/insights/us-power-generation/ep/eagle-mountain-data-center-campus-btm--43629",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.hcn.org/articles/utahs-coal-country-pushes-back-against-data-centers/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.sltrib.com/news/2026/11/11/slc-data-center-plans-qlevr/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.sltrib.com/news/environment/2026/09/24/residents-up-arms-over-carbon/",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.solarturbines.com/en_US/products/power-generation-packages/titan-350-38mw.html",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.utah.gov/pmn/files/1343057.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.utah.gov/pmn/files/1502029.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.utah.gov/pmn/files/1524215.pdf",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1081575.html",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1121867.html",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1126411.html",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  },
+  {
+   "url": "https://www.yahoo.com/news/us/articles/powering-data-centers-nuclear-tough-084500770.html",
+   "used_for": [
+    "data centers"
+   ],
+   "outcome": "verified",
+   "note": "Passed the verifier."
+  }
+ ]
+}

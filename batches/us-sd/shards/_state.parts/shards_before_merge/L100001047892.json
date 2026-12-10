@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "plant_id": "L100001047892",
+  "plant_name": "Lange Generating Station",
+  "state": "South Dakota",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T21:46:18-05:00",
+  "done": true,
+  "urls_attempted": 10,
+  "urls_verified": 10
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001054709",
+   "unit_name": "GT",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection"
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no. The unit is a grid peaking plant, not a backup source for one customer.\n\nWhere to find it:\n- Open the DANR air permit inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection. The first paragraph says 'Black Hills Corporation's Lange facility is a natural gas-fired peaking plant capable of producing 40 megawatts of electricity'.\n- The report implies the value but does not say backup power.",
+     "verifications": [
+      {
+       "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    }
+   },
+   "not_found": [],
+   "notes": "Is it still operating? Yes. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55478, generator 0001, shows Operating, 40.0 MW, natural gas fired combustion turbine, operating year 2002, with no planned retirement. The inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection says unit 1 burned 1,439.30 million cubic feet of natural gas in 2025. The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf calls it the Lange LM6000 combustion turbine. I found no retirement, no mothballing and no owner change."
+  },
+  {
+   "gem_unit_id": "G100001054699",
+   "unit_name": "IC-Lange Generating 2",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "99.6",
+     "refs": [
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The capacity should be 99.6 MW, not 100.8 MW. Six engines of 16.6 MW each make 99.6 MW.\n\nWhere to find it:\n- Open the testimony of Mark Lux at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf. It says 'The Lange II Project is a generating plant that will produce a total of 97.4 MW net capacity (99.6 MW of nameplate capacity)'. Another passage says six 16.6 MW dual-fuel engines.\n- The overview exhibit at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf says 'a 99.6 megawatt (MW) dual fuel power facility' with six 16.6 MW engines.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 55478, generators IC01 to IC06: 16.6 MW each.\n\nWhy GEM differs:\n- GEM has 100.8 MW, which is 6 times 16.8. The company filings and EIA both use 16.6.",
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Capacity Per Engine": {
+     "value": "16.6",
+     "refs": [
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The size of each engine is 16.6 MW, not 16.8 MW. The testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf says 'six, 16.6 MW dual-fuel (natural gas and diesel) reciprocating internal' combustion engines. The overview at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf and the EIA-860M table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx agree.",
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Third quarter 2025: Black Hills Energy began construction of the Lange II Generating Station in Rapid City, six Wartsila 50DF dual fuel engines of 99.6 MW. A company update says all six engines have arrived and the plant is about half built. Commercial operation is expected in the fourth quarter of 2026.",
+     "refs": [
+      "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+      "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/",
+      "https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station"
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "This is the new Status Detail line. It also answers the validation report item that the construction step has no date.\n\nWhere to find it:\n- The company project page at https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city has a milestones table. It lists 'Construction start' as Q3 2025, 'Major equipment delivery' as Q4 2025 to Q1 2026, 'Commissioning' as Q3 to Q4 2026 and 'Commercial operation' as Q4 2026.\n- A KOTA TV story of June 14, 2025 at https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/ is titled 'Black Hills Energy to begin estimated $280 million Lang II Project next month'. So work was due to start in July 2025.\n- A company article at https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station says the plant is 'about at the halfway point', that all six engines have arrived from Finland and that it will be in service by the end of the year.\n\nCaveat:\n- The company article says construction began 'earlier this year' and has no date I could read. The milestones table and the news story point to the third quarter of 2025. The table is a schedule, so I could not find a report that gives the actual first day of work.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2025,
+       "period": "Q3",
+       "sources": [
+        "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+        "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/"
+       ],
+       "note": "The company milestones table gives Construction start as Q3 2025 and the June 2025 news story says work would begin the next month.",
+       "period_note": "Quarter taken from the company schedule and a news story. No report gives the exact day."
+      }
+     ],
+     "verifications": [
+      {
+       "url": "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Start year": {
+     "value": "2026",
+     "refs": [
+      "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf"
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The start year of 2026 is confirmed. This is a projected date, so the human adds a new scheduled event with Event Year 2026 and Source Year 2026 and does not change an existing event.\n\nWhere to find it:\n- The company project page at https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city says 'Commercial operation' Q4 2026.\n- The testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf says 'Following construction completion in 2026, customers will begin to' receive service.",
+     "verifications": [
+      {
+       "url": "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf"
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no. Lange II is a utility power plant that serves Black Hills Power customers.\n\nWhere to find it:\n- The testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf describes Lange II as 'a generating plant that will produce a total of 97.4 MW net capacity ... to serve Black Hills Power customers'.\n- It says Lange II replaces the aging Ben French units, which are the current black start units. That is a grid service, not backup power for one customer. The testimony implies the value.",
+     "verifications": [
+      {
+       "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "CHP",
+    "Operator(s)"
+   ],
+   "notes": "The status stays construction. Latest Activity is left alone because the project is moving. The company says the plant is about half built and due in service by the end of 2026. The brief shows Wartsila 50DF engines, and the Wartsila release of August 21, 2025 at https://www.wartsila.com/media/news/21-08-2025-wartsila-s-flexible-engine-technology-to-power-up-rapid-city-s-grid-3710189 confirms the model. The owner stays Black Hills Power Inc. The December rule does not apply because the plant is still due in 2026. CHP was not found in any dataset."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Rapid City",
+   "refs": [
+    "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+    "https://www.google.com/maps/search/?api=1&query=44.12180,-103.26410"
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "The nearest city is Rapid City. GEM's City box is blank. The point is already marked exact, so the coordinates are left alone.\n\nWhere to find it:\n- The company project page at https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city says Lange II is 'in Rapid City, South Dakota'.\n- The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf gives the Lange unit's address as '3650 Deadwood Avenue, Rapid City, SD 57702'.\n- Pin: https://www.google.com/maps/search/?api=1&query=44.12180,-103.26410.\n\nMajor area:\n- No district name applies, and the field cannot hold the county, so I left it blank.",
+   "verifications": [
+    {
+     "url": "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=44.12180,-103.26410",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ]
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001054709",
+   "concern_type": "existence",
+   "question": "Should the Ben French power station be added to the tracker?",
+   "finding": "The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf says Ben French has four natural gas and diesel combustion turbines of 25 MW each and five internal combustion diesels, all to retire in 2027. EIA lists the four turbines as GT1 to GT4, operating, planned retirement 2027, plus five 2 MW diesel engines. GEM has no Ben French plant.",
+   "recommendation": "Add Ben French as a new plant with four gas turbine units of 25 MW, status operating, planned retirement 2027, owner Black Hills Power Inc. The five 2 MW diesels are under the threshold on their own and can be added as one engine unit or left out.",
+   "note": "EIA-860M, October 2026, Operating sheet, plant Ben French, generators GT1 to GT4: 25.0 MW each, natural gas fired combustion turbine, operating years 1977 to 1979, planned retirement 2027. The company testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf says Lange II replaces these units. The replacement link to GEM's Lange II unit should be set when the plant is added. The air facility for Ben French is SD0000004610300001 in the state registry.",
+   "refs": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+    "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001054699",
+   "concern_type": "conversion-link",
+   "question": "Should Lange II be marked as replacing the Ben French units?",
+   "finding": "The company testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf says Lange II 'will replace' the Ben French units that reach end of life in 2027.",
+   "recommendation": "Once Ben French is added, set Conversion/replacement to replacement on Lange II and give the Ben French unit IDs. Leave it blank until then.",
+   "note": "Lange II is 99.6 MW and Ben French is about 100 MW of turbines, so the sizes line up. The company article at https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station also says Lange II will replace the units.",
+   "refs": [
+    "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+    "https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Black Hills Power Inc",
+   "role": "owner",
+   "lookup_result": "Entity 'Black Hills Power Inc' appears on 12 units in the United States. Reuse the existing entity."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Capacity (MW)",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read plant 55478 and Ben French."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+   "used_for": [
+    "Capacity (MW)",
+    "Start year",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Testimony in docket EL26-024."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/ExhMLL-1.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Overview exhibit."
+  },
+  {
+   "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+   "used_for": [
+    "City",
+    "Ben French"
+   ],
+   "outcome": "verified",
+   "note": "2026 ten-year plan."
+  },
+  {
+   "url": "https://www.blackhillsenergy.com/our-company/delivering-energy/lange-ii-generating-station-rapid-city",
+   "used_for": [
+    "Status Detail",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Project page."
+  },
+  {
+   "url": "https://www.kotatv.com/2025/06/14/black-hills-energy-begin-estimated-280-million-lang-ii-project-next-month/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "News story."
+  },
+  {
+   "url": "https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Company article."
+  },
+  {
+   "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004610300034&Document=Inspection",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Air permit inspection report. The Lange permit and statement of basis are listed but not served online."
+  },
+  {
+   "url": "https://www.wartsila.com/media/news/21-08-2025-wartsila-s-flexible-engine-technology-to-power-up-rapid-city-s-grid-3710189",
+   "used_for": [
+    "Equipment Manufacturer/Model"
+   ],
+   "outcome": "verified",
+   "note": "Wartsila release."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=44.12180,-103.26410",
+   "used_for": [
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "Pin link."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/lange-generating-station/55478",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing lead source kept as is."
+  }
+ ]
+}

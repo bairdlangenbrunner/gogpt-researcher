@@ -114,7 +114,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from fetch import CHROME_UA  # noqa: E402
-from harvest_lib import DOCKET_MAKER as MAKER, DOCKET_SIZE as SIZE, REPO, YEAR, clean_ws, merge_facts, sentences  # noqa: E402
+from harvest_lib import DOCKET_MAKER as MAKER, DOCKET_SIZE as SIZE, REPO, YEAR, clean_ws, log_download, merge_facts, sentences  # noqa: E402
 from paths import scope_dir  # noqa: E402
 from pull_queues import load_plants as load_state_plants  # noqa: E402
 
@@ -431,6 +431,7 @@ def download(url, path):
     subprocess.run(["curl", "-sL", "--max-time", "600", "-A", CHROME_UA, "-o", str(tmp), url], capture_output=True)
     if tmp.exists() and tmp.read_bytes()[:5] == b"%PDF-":
         tmp.rename(path)
+        log_download(path, url, "harvest_psc: plain request (curl)")
         return True
     tmp.unlink(missing_ok=True)
     return False
@@ -585,6 +586,7 @@ def read_case(d, filings, cap, drop_mb, wanted=()):
                 continue
             plain, layout = pdf_texts(pdf)
             txt.write_text(layout)
+            log_download(txt, f["url"], "harvest_psc: text taken from the saved PDF")
             if drop_mb and pdf.stat().st_size > drop_mb * 1e6:
                 pdf.unlink()
         rec["saved"] = str((pdf if pdf.exists() else txt).relative_to(REPO))

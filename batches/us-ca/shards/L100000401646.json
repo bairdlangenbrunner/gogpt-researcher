@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "plant_id": "L100000401646",
+  "plant_name": "SCA cogeneration 2 power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:45:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402160",
+   "unit_name": "CCC1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists plant 7551 generators as '(OP) Operating', not standby, so Backup Power stays no. This is an Excel file read directly."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating. EIA lists CCST, CT1A and CT1B at 49.8 MW each, 149.4 MW in total, operating since 1997. No retirement found."
+  },
+  {
+   "gem_unit_id": "G100001054928",
+   "unit_name": "CT1C",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 lists plant 7551 generators as '(OP) Operating', not standby, so Backup Power stays no. This is an Excel file read directly."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating. EIA lists CT1C at 44.0 MW, operating since April 2001."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "Sacramento Municipal Utility District [100%]",
+   "refs": [
+    "https://www.energy.ca.gov/powerplant/combined-cycle/procter-and-gamble-power-plant",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.energy.ca.gov/powerplant/combined-cycle/procter-and-gamble-power-plant",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "note": "Open the Energy Commission page at https://www.energy.ca.gov/powerplant/combined-cycle/procter-and-gamble-power-plant. The field 'Project Owner' reads 'Sacramento Municipal Utility District (SMUD)'. The list of amendments says 'Change in Ownership and Operational Control to Sacramento Municipal Utility District (SMUD)', filed 1/12/26, and an earlier entry from 09/14/2021 transfers ownership to the SMUD Financing Authority and renames the plant the Procter and Gamble Power Plant.\n\nThe EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 7551, 'Procter & Gamble Power Plant', with entity 'Sacramento Municipal Util Dist'. GEM shows Sacramento Cogeneration Authority. The entity already exists in the GEM entity system."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000402160",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner of SCA cogeneration 2 now SMUD rather than Sacramento Cogeneration Authority?",
+   "finding": "The Energy Commission page at https://www.energy.ca.gov/powerplant/combined-cycle/procter-and-gamble-power-plant names SMUD as project owner after a January 2026 filing and a 2021 transfer to the SMUD Financing Authority. EIA also shows SMUD.",
+   "recommendation": "Change the owner to Sacramento Municipal Utility District [100%] and add the plant name Procter and Gamble Power Plant to Other Name(s). Check the filing number 268229 in the Energy Commission docket if more proof is wanted.",
+   "note": "I could not open the filing itself. The Energy Commission project page lists it by number only. EIA also names the plant Procter & Gamble Power Plant, and capacity there is 149.4 MW plus 44 MW, while the Energy Commission page says 171 MW.",
+   "refs": [
+    "https://www.energy.ca.gov/powerplant/combined-cycle/procter-and-gamble-power-plant"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Sacramento Municipal Utility District [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Sacramento Municipal Utility District",
+   "role": "owner",
+   "lookup_result": "Bare local lookup found nothing; the --pg lookup says the entity EXISTS in the entity system (3 matches). Reuse it."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Backup Power",
+    "Status",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Plant 7551 rows read."
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/combined-cycle/procter-and-gamble-power-plant",
+   "used_for": [
+    "Owner(s)",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Project page read with fetch.py."
+  },
+  {
+   "url": "https://efiling.energy.ca.gov/getdocument.aspx?tn=43618",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Verifier did not find the text; not cited."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/sca-cogen-2/7551",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Lead site, not opened."
+  }
+ ]
+}

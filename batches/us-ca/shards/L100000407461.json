@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "plant_id": "L100000407461",
+  "plant_name": "El Cajon energy center",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409529",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 57001, generator GEN1, status '(OP) Operating', operating year 2010. No planned retirement is listed. A web search found no report of a retirement or change of owner."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Major area"
+   ],
+   "notes": "Backup Power: I found no document that states this value. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The plant is a grid-connected power plant, not a data center, but no source says so in words, so the value is left unchanged."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409529",
+   "concern_type": "Capacity (MW)",
+   "question": "Should El Cajon unit GEN1 capacity change from 61.0 MW to 60.5 MW?",
+   "finding": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 57001, generator GEN1, nameplate 60.5 MW. The tracker shows 61.0 MW, which was set by a researcher on 2026-12-07.",
+   "recommendation": "Check where the 61.0 MW figure came from. If it came from a permit or owner document, keep it. If not, change it to 60.5 MW.",
+   "note": "The tracker value is recent, so I did not change it. The plant is owned by Wellhead Services Inc in the tracker. The EIA workbook shows Wellhead Services, Inc as the entity name too. I did not search the San Diego air district permit.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "60.5"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating, Planned and Retired sheets with python and filtered on the plant code."
+  }
+ ]
+}

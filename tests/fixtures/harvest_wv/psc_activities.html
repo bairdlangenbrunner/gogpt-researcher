@@ -1,0 +1,841 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Activity search results - Web Docket</title>
+    <meta name="robots" content="noindex">
+	<meta http-equiv="X-UA-Compatible" content="IE=11">
+
+	
+	<link rel="stylesheet" href="images/Blue_WinNS.css">
+	<link rel="stylesheet" href="Images/activityList.css?v-0.2">
+	
+
+	<style>
+		h2, .sub-text {text-align: center;}
+		/* Each activity is three rows: pad every cell sideways, the first row on top and the last row underneath. */
+		tr.OddRow td, tr.EvenRow td, th.ListSubHeadRow {padding-left: 0.75em; padding-right: 0.75em;}
+		.record-first td {padding-top: 0.6em;}
+		.record-last td {padding-bottom: 0.6em;}
+		tr td.activity-summary, th.summary-indent {padding-left: 1.75em; padding-right: 1.5em;}
+		/* Title bar: same side padding as the rows, and no form margin pushing the column headings down. */
+		td.ListHeadRow {padding: 0.5em 0.75em;}
+		td.ListHeadRow form {margin: 0;}
+		th.head-last {padding-bottom: 0.5em;}
+		.case-name {font-weight: 600;}
+		.activity-summary {color: #555;}
+		.error {color: #c00000;}
+		.info {color: #2f6f73;}
+		.error-list {max-width: 40rem; margin: 0 auto;}
+		.notification {padding: 0.5rem 0.875rem; background-color: #b1deee; font-size: 1rem; border-bottom: 2px solid #2584a7;}
+	</style>
+</head>
+<body class="legacy-tables">
+	
+
+		<table width="100%" border="0" cellpadding="0" cellspacing="0">
+			<tr>
+				<td colspan="5" class="ListHeadRow">
+					<form name="SortForm" action="tblCaseActivitiesList.cfm" method="GET">
+						<input type="hidden" name="memActivitySummaryOperator" value="">
+<input type="hidden" name="dteActivityCriteria" value="">
+<input type="hidden" name="CaseID" value="85785">
+<input type="hidden" name="dteActivityEndCriteria" value="">
+<input type="hidden" name="SubTypeID" value="">
+<input type="hidden" name="dteActivityOperator" value="">
+<input type="hidden" name="ReportAction" value="">
+<input type="hidden" name="memActivitySummaryCriteria" value="">
+<input type="hidden" name="txtCaseNumberCriteria" value="">
+<input type="hidden" name="CaseActivityID" value="">
+<input type="hidden" name="txtCaseNumberOperator" value="">
+<input type="hidden" name="txtActivityTypeCriteria" value="">
+<input type="hidden" name="MaxRecs" value="25">
+<input type="hidden" name="txtActivityTypeOperator" value="">
+
+						Activity List&nbsp;&nbsp;&nbsp;(259 records)
+						&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label for="SortOrderSelect">Sort By</label> &nbsp;
+						<select name="SortOrder" id="SortOrderSelect" size="1">
+							<option value="1" selected>Activity Date</option>
+							<option value="2">Case Number</option>
+						</select>
+						<button type="submit">Sort</button>
+					</form>
+				</td>
+			</tr>
+			<tr>
+				<th valign="top" class="ListSubHeadRow" colspan="2">Case Number</th>
+				<th valign="top" class="ListSubHeadRow">Activity Date</th>
+				<th valign="top" class="ListSubHeadRow">Activity Type</th>
+				<th valign="top" class="ListSubHeadRow">&nbsp;</th>
+			</tr>
+			<tr>
+				<th valign="top" class="ListSubHeadRow" colspan="4">Case Name</th>
+				<th valign="top" class="ListSubHeadRow">&nbsp;</th>
+			</tr>
+			<tr>
+				<th valign="top" class="ListSubHeadRow summary-indent head-last" colspan="4">Summary</th>
+				<th valign="top" class="ListSubHeadRow head-last">&nbsp;</th>
+			</tr>
+
+			
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">12/07/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=675653&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=675653&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=675653&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Letter of protest filed by a member of the public.</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">12/01/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=675359&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=675359&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Letter of Protest filed by a member of the public.</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">11/30/2026&nbsp;</td>
+				<td valign="bottom" height="25">Process&nbsp;</td>
+				<td valign="bottom" height="25">
+					 
+						&nbsp;
+					  
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">File to Commission</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">11/30/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=675235&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=675235&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=675235&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Petition for Reconsideration of 11&#x2f;17&#x2f;26 Commission Final Order, filed by Counsel for WVEUG</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">11/30/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=675225&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=675225&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=675225&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Petition for Reconsideration of 11&#x2f;17&#x2f;26 Commission Final Order, filed by Counsel for WV Coal Association, Inc.&#x3b; Case remains closed pending further Commission order.</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">11/17/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=674333&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=674333&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=674333&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Copy of press release, filed by Commission</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">11/17/2026&nbsp;</td>
+				<td valign="bottom" height="25">Order&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=674307&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=674307&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=674307&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Commission Final Order that Monongahela Power Company and The Potomac Edison Company are granted a certificate of public convenience and necessity pursuant to W. Va. Code &sect; 24-2-11 to construct a 1,200 MW Combined Cycle Gas Turbine plant and 70 MW of solar capacity&#x3b; that the Commission will authorize a GP Surcharge as described within this Order&#x3b; that to assure a complete filing and notice, the Companies shall publish notice of the filing ordered in the previous ordering paragraph as close to the filing at the Commission as possible given newspaper schedules, but no later than seven days after the filing&#x3b; etc. Case Final.  Removing from open docket.</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">11/10/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=673992&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=673992&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=673992&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Letter of Protest filed by a member of the public.</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">11/06/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=673730&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=673730&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=673730&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Two letters of Protest.</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">09/21/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=670849&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=670849&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=670849&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Letter of Support filed by a member of the public.</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">09/14/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=670462&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=670462&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=670462&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Reply Brief, filed by Counsel for WV Coal Association, Inc.</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">09/14/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=670461&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=670461&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=670461&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Reply Brief, filed by Counsel for WVEUG</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">09/14/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=670453&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=670453&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=670453&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Reply Brief, filed by Counsel for CAD</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">09/14/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=670445&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=670445&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Reply Brief, filed by Counsel for CAG&#x2f;SUN&#x2f;EEWV</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">09/14/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=670444&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=670444&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Reply Brief, filed by Counsel for Mon Power and PE</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">09/03/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=669898&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=669898&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669898&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Letter of protest filed by a member of the public.</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/31/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=669622&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=669622&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669622&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Three letters of protest</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/28/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=669564&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=669564&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669564&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Initial Brief, filed by Staff</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/28/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=669561&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669561&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Initial Brief, filed by Counsel for The Sierra Club</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/28/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<a href="ViewDocument.cfm?CaseActivityID=669559&NotType=WebDocket" title="View PDF Version" target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=669559&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669559&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Two letters of Protest.</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/28/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=669557&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=669557&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669557&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Initial Brief, filed by Counsel for CAD</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/28/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=669553&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669553&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Initial Brief, filed by Counsel for CAG&#x2f;SUN&#x2f;EEWV</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/28/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=669552&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=669552&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669552&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Initial Brief, filed by Counsel for Mon Power and PE</td>
+			</tr>
+			
+			<tr class="EvenRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/28/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=669550&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=669550&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669550&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="EvenRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="EvenRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Initial Brief, filed by Counsel for WVEUG</td>
+			</tr>
+			
+			<tr class="OddRow record-first">
+				<td valign="bottom" height="25" colspan="2"><a href="viewCaseForWebViewForm.cfm?CaseID=85785">26-0108-E-CN</a></td>
+				<td valign="bottom" height="25">08/28/2026&nbsp;</td>
+				<td valign="bottom" height="25">Incoming Document&nbsp;</td>
+				<td valign="bottom" height="25">
+					  
+			
+						<div class="flex items-center gap-2">
+							
+									<i class="fa i-mdi-folder-information fc-red" aria-hidden="true" title='This is a large filing. Consider using the "download" option.'></i>
+									<span class="sr-only">This is a large filing. Consider using the "download" option.</span>
+									
+									<a href="ViewDocument.cfm?CaseActivityID=669544&NotType=WebDocket" title="View PDF Version. *This is a large filing, consider using the Download option instead." target="OrderWindow">View PDF</a>
+									
+									 / <a href="ViewText.cfm?CaseActivityID=669544&NotType=WebDocket" title="View Text Version" target="OrderWindow">Text</a>
+									
+									 / <a href="ViewDownload.cfm?CaseActivityID=669544&NotType=WebDocket" title="Download PDF Version">Download</a>
+							
+						</div>
+
+						
+		
+				</td>
+			</tr>
+			<tr class="OddRow">
+				<td colspan="5" align="left" valign="top" class="case-name">Monongahela Power Company and The Potomac Edison Company&nbsp;</td>
+			</tr>
+			<tr class="OddRow record-last">
+				<td colspan="5" align="left" valign="top" class="activity-summary">Initial Brief, filed by Counsel for WV Coal Association, Inc.</td>
+			</tr>
+			
+				<tr>
+					<td colspan="5" align="center" class="pager">
+						<form name="PageForm" action="tblCaseActivitiesList.cfm" method="GET">
+							
+							<input type="hidden" name="SortOrder" value="1">
+<input type="hidden" name="memActivitySummaryOperator" value="">
+<input type="hidden" name="dteActivityCriteria" value="">
+<input type="hidden" name="CaseID" value="85785">
+<input type="hidden" name="dteActivityEndCriteria" value="">
+<input type="hidden" name="SubTypeID" value="">
+<input type="hidden" name="dteActivityOperator" value="">
+<input type="hidden" name="ReportAction" value="">
+<input type="hidden" name="memActivitySummaryCriteria" value="">
+<input type="hidden" name="txtCaseNumberCriteria" value="">
+<input type="hidden" name="CaseActivityID" value="">
+<input type="hidden" name="txtCaseNumberOperator" value="">
+<input type="hidden" name="txtActivityTypeCriteria" value="">
+<input type="hidden" name="MaxRecs" value="25">
+<input type="hidden" name="txtActivityTypeOperator" value="">
+
+									First Prev
+								
+								
+								<label for="PageNumber" class="visually-hidden">Page number</label>
+								<input type="text" name="Page" id="PageNumber" value="1" size="3"> of 11 <button type="submit">Go</button>
+								
+								
+								
+									<a href="tblCaseActivitiesList.cfm?SortOrder=1&memActivitySummaryOperator=&dteActivityCriteria=&CaseID=85785&dteActivityEndCriteria=&SubTypeID=&dteActivityOperator=&ReportAction=&memActivitySummaryCriteria=&txtCaseNumberCriteria=&CaseActivityID=&txtCaseNumberOperator=&txtActivityTypeCriteria=&MaxRecs=25&txtActivityTypeOperator=&Page=2">Next</a>
+									<a href="tblCaseActivitiesList.cfm?SortOrder=1&memActivitySummaryOperator=&dteActivityCriteria=&CaseID=85785&dteActivityEndCriteria=&SubTypeID=&dteActivityOperator=&ReportAction=&memActivitySummaryCriteria=&txtCaseNumberCriteria=&CaseActivityID=&txtCaseNumberOperator=&txtActivityTypeCriteria=&MaxRecs=25&txtActivityTypeOperator=&Page=11">Last</a>
+								
+						</form>
+					</td>
+				</tr>
+			
+		</table>
+	
+	<script>
+		function openWindow(url, w, h) {
+			popup = window.open(url, '', 'width=' + w + ',height=' + h + ',top=20,left=20,alwaysRaised=yes,toolbar=0,directories=0,menubar=1,status=1,resizable=yes,location=0,scrollbars=1,copyhistory=0');
+			popup.focus();
+		}
+	</script>
+</body>
+</html>

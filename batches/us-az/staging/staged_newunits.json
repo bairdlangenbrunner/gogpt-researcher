@@ -1,0 +1,495 @@
+{
+  "meta": {
+    "lane": "newunits",
+    "scope": {
+      "country": "United States",
+      "state": "Arizona",
+      "postal": "az",
+      "kind": "state",
+      "slug": "arizona",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-01T15:13:56-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 6
+    }
+  },
+  "records": [
+    {
+      "unit_name": "GT5",
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Capacity Data Source": [
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Fuel Data Source": [
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Turbine/Engine Equipment Data Source": [
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Operating sheet, plant 160 Apache Station, Arizona Electric Pwr Coop Inc, generator GT5: 60.5 MW nameplate, Natural Gas Fired Combustion Turbine, (OP) Operating, operating month 6, year 2025."
+        },
+        {
+          "url": "https://www.azgt.coop/our-services/generation/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": true,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": 2025,
+          "period": "June",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ],
+          "note": "The EIA table for October 2026 gives operating month 6, year 2025."
+        }
+      ],
+      "fields": {
+        "Status": "operating",
+        "Capacity (MW)": "60.5",
+        "Fuel": "fossil gas: natural gas",
+        "Turbine/Engine Technology": "gas turbine",
+        "Equipment Manufacturer/Model": "GE Vernova: LM6000",
+        "Start year": "2025",
+        "Backup Power": "no"
+      },
+      "researcher_notes": "Apache GT5 and GT6 are missing from the tracker.\n\nCapacity and status:\n- Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, generator GT5: status Operating, nameplate 60.5 MW, natural gas combustion turbine, operating month 6, year 2025.\n- The cooperative page at https://www.azgt.coop/our-services/generation/ says 'In 2025, AEPCO commissioned two additional LM6000 natural gas turbines totaling 84 MW'. That is 42 MW each, the net figure, so I used the EIA nameplate.\n\nTechnology:\n- The saved copy of the federal environmental assessment at https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/ describes 'two refurbished aero-derivative General Electric (GE) ProEnergy Services LM6000 simple-cycle gas turbines'.\n\nNot found: a month for the start of commercial operation from the owner. Plant location and owner are the same as the other Apache units.\n\nGT1 and GT2 are at the plant as well, at 11.5 MW and 20.4 MW, both below the 50 MW bar, so I did not propose them.\n\nEIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 160 Apache Station, generator GT5: 60.5 MW nameplate, natural gas combustion turbine, operating, month 6 of 2025.",
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "record_id": "L100000103787:new:gt5"
+    },
+    {
+      "unit_name": "GT6",
+      "refs": {
+        "Status Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Capacity Data Source": [
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Fuel Data Source": [
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Turbine/Engine Equipment Data Source": [
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ],
+        "Start Year Data Source": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.azgt.coop/our-services/generation/",
+          "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Operating sheet, plant 160 Apache Station, Arizona Electric Pwr Coop Inc, generator GT6: 60.5 MW nameplate, Natural Gas Fired Combustion Turbine, (OP) Operating, operating month 6, year 2025."
+        },
+        {
+          "url": "https://www.azgt.coop/our-services/generation/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        },
+        {
+          "url": "https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true
+        }
+      ],
+      "tier": "high",
+      "independent": true,
+      "milestones": [
+        {
+          "status": "operating",
+          "year": 2025,
+          "period": "June",
+          "sources": [
+            "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+          ],
+          "note": "The EIA table for October 2026 gives operating month 6, year 2025."
+        }
+      ],
+      "fields": {
+        "Status": "operating",
+        "Capacity (MW)": "60.5",
+        "Fuel": "fossil gas: natural gas",
+        "Turbine/Engine Technology": "gas turbine",
+        "Equipment Manufacturer/Model": "GE Vernova: LM6000",
+        "Start year": "2025",
+        "Backup Power": "no"
+      },
+      "researcher_notes": "Apache GT5 and GT6 are missing from the tracker.\n\nCapacity and status:\n- Open the EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 160, generator GT6: status Operating, nameplate 60.5 MW, natural gas combustion turbine, operating month 6, year 2025.\n- The cooperative page at https://www.azgt.coop/our-services/generation/ says 'In 2025, AEPCO commissioned two additional LM6000 natural gas turbines totaling 84 MW'. That is 42 MW each, the net figure, so I used the EIA nameplate.\n\nTechnology:\n- The saved copy of the federal environmental assessment at https://web.archive.org/web/20241115023126/https://www.wapa.gov/apache-gt5-gt6-generation-project-doe-ea-2238/ describes 'two refurbished aero-derivative General Electric (GE) ProEnergy Services LM6000 simple-cycle gas turbines'.\n\nNot found: a month for the start of commercial operation from the owner. Plant location and owner are the same as the other Apache units.\n\nGT1 and GT2 are at the plant as well, at 11.5 MW and 20.4 MW, both below the 50 MW bar, so I did not propose them.\n\nEIA-860M file for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 160 Apache Station, generator GT6: 60.5 MW nameplate, natural gas combustion turbine, operating, month 6 of 2025.",
+      "gem_plant_id": "L100000103787",
+      "plant_name": "Apache Generating Station",
+      "country": "United States",
+      "record_id": "L100000103787:new:gt6"
+    },
+    {
+      "gem_plant_id": "L100000401712",
+      "plant_name": "Saguaro (AZ) power station",
+      "unit_name": "GT3",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "pre-construction",
+        "Turbine/Engine Technology": "gas turbine",
+        "Capacity (MW)": "360.0",
+        "Equipment Manufacturer/Model": "GE Vernova 7HA.02"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://docket.images.azcc.gov/E000055416.pdf"
+        ],
+        "Status Data Source": [
+          "https://docket.images.azcc.gov/E000055416.pdf"
+        ],
+        "Capacity Data Source": [
+          "https://docket.images.azcc.gov/E000055942.pdf"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://docket.images.azcc.gov/E000055942.pdf"
+        ],
+        "Turbine/Engine Equipment Data Source": [
+          "https://docket.images.azcc.gov/E000055942.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://docket.images.azcc.gov/E000055416.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Notice of hearing for the Arizona Public Service application to expand the Saguaro plant. It describes about 720 MW of new gas turbines at Saguaro. The verifier passed on 720, Saguaro and Arizona Public Service."
+        },
+        {
+          "url": "https://docket.images.azcc.gov/E000055942.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Proposed Certificate of Environmental Compatibility for the Saguaro expansion. It reads two simple cycle GE Vernova Model 7HA.02 gas turbines units capable of producing 360 megawatts (MW) each. The verifier passed on 360 megawatts, 7HA.02 and Saguaro."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://docket.images.azcc.gov/E000055416.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the notice of hearing, the proposed certificate and the scanned application; only the scanned application, on pages 9 and 15, gives operation in the fourth quarter of 2030 with construction starting in 2028, and the checker cannot read that scan."
+      },
+      "researcher_notes": "GT3 is one of two simple cycle GE Vernova Model 7HA.02 gas turbines capable of producing 360 megawatts each, from the proposed certificate at https://docket.images.azcc.gov/E000055942.pdf. The notice of hearing at https://docket.images.azcc.gov/E000055416.pdf gives about 720 MW in total and names Arizona Public Service. Arizona Public Service filed the application on October 27, 2026, at https://docket.images.azcc.gov/E000055265.pdf. Arizona Public Service has not named the new units, so GT3 and GT4 follow on from the existing GT1 and GT2. The units go on about 210 acres in the northwest part of the site, Sections 14 and 15, Township 10 South, Range 10 East, at 25044 East Camino Adelante Road. Gas comes from a new lateral off the Transwestern pipeline. The hearing was set for December 7 to 11, 2026. These units may overlap one of the seven placeholder stations from the Arizona Public Service 2023 resource plan already in GEM, though none of those is at Saguaro. The resource plan review should settle that.",
+      "source_task": "az-dockets",
+      "country": "United States",
+      "record_id": "L100000401712:new:gt3"
+    },
+    {
+      "gem_plant_id": "L100000401712",
+      "plant_name": "Saguaro (AZ) power station",
+      "unit_name": "GT4",
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Status": "pre-construction",
+        "Turbine/Engine Technology": "gas turbine",
+        "Capacity (MW)": "360.0",
+        "Equipment Manufacturer/Model": "GE Vernova 7HA.02"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://docket.images.azcc.gov/E000055416.pdf"
+        ],
+        "Status Data Source": [
+          "https://docket.images.azcc.gov/E000055416.pdf"
+        ],
+        "Capacity Data Source": [
+          "https://docket.images.azcc.gov/E000055942.pdf"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://docket.images.azcc.gov/E000055942.pdf"
+        ],
+        "Turbine/Engine Equipment Data Source": [
+          "https://docket.images.azcc.gov/E000055942.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://docket.images.azcc.gov/E000055416.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Notice of hearing for the Arizona Public Service application to expand the Saguaro plant. It describes about 720 MW of new gas turbines at Saguaro. The verifier passed on 720, Saguaro and Arizona Public Service."
+        },
+        {
+          "url": "https://docket.images.azcc.gov/E000055942.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Proposed Certificate of Environmental Compatibility for the Saguaro expansion. It reads two simple cycle GE Vernova Model 7HA.02 gas turbines units capable of producing 360 megawatts (MW) each. The verifier passed on 360 megawatts, 7HA.02 and Saguaro."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "pre-construction",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://docket.images.azcc.gov/E000055416.pdf"
+          ]
+        }
+      ],
+      "not_found": {
+        "Start year": "Searched the notice of hearing, the proposed certificate and the scanned application; only the scanned application, on pages 9 and 15, gives operation in the fourth quarter of 2030 with construction starting in 2028, and the checker cannot read that scan."
+      },
+      "researcher_notes": "GT4 is one of two simple cycle GE Vernova Model 7HA.02 gas turbines capable of producing 360 megawatts each, from the proposed certificate at https://docket.images.azcc.gov/E000055942.pdf. The notice of hearing at https://docket.images.azcc.gov/E000055416.pdf gives about 720 MW in total and names Arizona Public Service. Arizona Public Service filed the application on October 27, 2026, at https://docket.images.azcc.gov/E000055265.pdf. Arizona Public Service has not named the new units, so GT3 and GT4 follow on from the existing GT1 and GT2. The units go on about 210 acres in the northwest part of the site, Sections 14 and 15, Township 10 South, Range 10 East, at 25044 East Camino Adelante Road. Gas comes from a new lateral off the Transwestern pipeline. The hearing was set for December 7 to 11, 2026. These units may overlap one of the seven placeholder stations from the Arizona Public Service 2023 resource plan already in GEM, though none of those is at Saguaro. The resource plan review should settle that.",
+      "source_task": "az-dockets",
+      "country": "United States",
+      "record_id": "L100000401712:new:gt4"
+    },
+    {
+      "gem_plant_id": "L100000103788",
+      "plant_name": "Cholla Generating Station",
+      "unit_name": "Unit 1 timepoint 2",
+      "record_id": "L100000103788:new:unit-1-timepoint-2",
+      "irp": true,
+      "checks": [
+        34
+      ],
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Capacity (MW)": "116",
+        "Status": "announced",
+        "Turbine/Engine Technology": "steam turbine",
+        "Start year": "2029",
+        "Owner(s)": "Arizona Public Service Co [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion"
+        ],
+        "Capacity Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ],
+        "Status Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+          "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ],
+        "Start Year Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+          "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+        ],
+        "Owners Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Arizona Public Service 2026 Integrated Resource Plan, filed October 30, 2026. Table 7-1 on PDF page 130 lists Cholla Re-Power Unit 1 at 116 MW for 2029 and Unit 3 at 271 MW for 2030, both marked announced. Attachment D.1(A)(1) on PDF pages 237 to 240 lists Cholla Gas Repower Unit 1 at 116 MW in 2029 and Unit 3 at 271 MW in 2030 as steam units. Page 51 says construction starts in 2028. The verifier found Cholla Gas Repower, 116 and 271 in the document."
+        },
+        {
+          "url": "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+          "values": [
+            "380",
+            "Cholla",
+            "2029",
+            "boiler"
+          ],
+          "ok": true,
+          "note": ""
+        },
+        {
+          "url": "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/",
+          "values": [
+            "380 MW",
+            "Cholla",
+            "2029"
+          ],
+          "ok": true,
+          "note": ""
+        },
+        {
+          "url": "https://api.epa.gov/easey/bulk-files/facility/facility-2026.csv",
+          "values": [
+            "Cholla"
+          ],
+          "ok": true,
+          "note": "EPA Clean Air Markets facility file for 2026 still lists Cholla units 1 and 3."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+          ]
+        }
+      ],
+      "not_found": {},
+      "researcher_notes": "Arizona Public Service plans to convert coal Unit 1 at Cholla to burn natural gas. Its 2026 resource plan, filed October 30, 2026, lists the gas unit at 116 MW starting in 2029. Table 7-1 on PDF page 130 gives the size, the year and the status announced. Attachment D.1(A)(1) on PDF pages 237 to 240 lists it as Cholla Gas Repower Unit 1, a steam unit, 116 MW, 2029. Page 51 says the work on Units 1 and 3 begins in 2028. Page 11 counts the Cholla repower, 387 MW in total, in the plan's new gas. GEM has coal Unit 1 at 113.6 MW, retired in 2025. This is a coal to gas conversion. In the web form, rename the coal unit to Unit 1, timepoint 1, clone it, name the clone Unit 1, timepoint 2, and pick the coal unit in the converted from box. The name here has no comma only because the staging check does not allow one. The milestone is the plan filing in October 2026. Arizona Public Service is entity 100000002459 in the entity system, the owner already on the coal units. The plan gives no turbine maker for the converted boilers. Unit 2 and Unit 4 are not converted in the plan.",
+      "action": "Add the gas unit Unit 1, timepoint 2 to Cholla Generating Station as a conversion of coal Unit 1, then tick the IRP box.",
+      "source_task": "az-plans",
+      "country": "United States"
+    },
+    {
+      "gem_plant_id": "L100000103788",
+      "plant_name": "Cholla Generating Station",
+      "unit_name": "Unit 3 timepoint 2",
+      "record_id": "L100000103788:new:unit-3-timepoint-2",
+      "irp": true,
+      "checks": [
+        34
+      ],
+      "fields": {
+        "Fuel": "fossil gas: natural gas",
+        "Capacity (MW)": "271",
+        "Status": "announced",
+        "Turbine/Engine Technology": "steam turbine",
+        "Start year": "2030",
+        "Owner(s)": "Arizona Public Service Co [100%]"
+      },
+      "refs": {
+        "Fuel Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion"
+        ],
+        "Capacity Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ],
+        "Status Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+          "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+        ],
+        "Turbine/Engine Technology Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ],
+        "Start Year Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+          "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+          "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/"
+        ],
+        "Owners Data Source": [
+          "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Arizona Public Service 2026 Integrated Resource Plan, filed October 30, 2026. Table 7-1 on PDF page 130 lists Cholla Re-Power Unit 1 at 116 MW for 2029 and Unit 3 at 271 MW for 2030, both marked announced. Attachment D.1(A)(1) on PDF pages 237 to 240 lists Cholla Gas Repower Unit 1 at 116 MW in 2029 and Unit 3 at 271 MW in 2030 as steam units. Page 51 says construction starts in 2028. The verifier found Cholla Gas Repower, 116 and 271 in the document."
+        },
+        {
+          "url": "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Cholla-Conversion",
+          "values": [
+            "380",
+            "Cholla",
+            "2029",
+            "boiler"
+          ],
+          "ok": true,
+          "note": ""
+        },
+        {
+          "url": "https://www.utilitydive.com/news/aps-convert-coal-units-adding-380-mw-natural-gas/824471/",
+          "values": [
+            "380 MW",
+            "Cholla",
+            "2029"
+          ],
+          "ok": true,
+          "note": ""
+        },
+        {
+          "url": "https://api.epa.gov/easey/bulk-files/facility/facility-2026.csv",
+          "values": [
+            "Cholla"
+          ],
+          "ok": true,
+          "note": "EPA Clean Air Markets facility file for 2026 still lists Cholla units 1 and 3."
+        }
+      ],
+      "milestones": [
+        {
+          "status": "announced",
+          "year": "2026",
+          "period": "October",
+          "sources": [
+            "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf?sc_lang=en&hash=60C079A70C9F1D958F6DDD6BDBD41DC0"
+          ]
+        }
+      ],
+      "not_found": {},
+      "researcher_notes": "Arizona Public Service plans to convert coal Unit 3 at Cholla to burn natural gas. Its 2026 resource plan, filed October 30, 2026, lists the gas unit at 271 MW starting in 2030. Table 7-1 on PDF page 130 gives the size, the year and the status announced. Attachment D.1(A)(1) on PDF pages 237 to 240 lists it as Cholla Gas Repower Unit 3, a steam unit, 271 MW, 2030. Page 51 says the work on Units 1 and 3 begins in 2028. Page 11 counts the Cholla repower, 387 MW in total, in the plan's new gas. GEM has coal Unit 3 at 312.3 MW, retired in 2025. This is a coal to gas conversion. In the web form, rename the coal unit to Unit 3, timepoint 1, clone it, name the clone Unit 3, timepoint 2, and pick the coal unit in the converted from box. The name here has no comma only because the staging check does not allow one. The milestone is the plan filing in October 2026. Arizona Public Service is entity 100000002459 in the entity system, the owner already on the coal units. The plan gives no turbine maker for the converted boilers. Unit 2 and Unit 4 are not converted in the plan.",
+      "action": "Add the gas unit Unit 3, timepoint 2 to Cholla Generating Station as a conversion of coal Unit 3, then tick the IRP box.",
+      "source_task": "az-plans",
+      "country": "United States"
+    }
+  ]
+}

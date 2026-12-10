@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "plant_id": "L100000407436",
+  "plant_name": "Ivanpah 2 power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:38:50-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409520",
+   "unit_name": "ST1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status and operation:\n- The EIA-860M table for October 2026, at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 57073 Ivanpah 2, generator ST1, status OP Operating, nameplate 133.4 MW, operating year 2013.\n- No planned retirement is listed.\n- The EIA table shows 133.4 MW against GEM's current capacity; check the brief value."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.pge.com/en/newsroom/currents/energy-savings/pg-e-agrees-to-end-power-purchases-from-ivanpah-solar-project.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pge.com/en/newsroom/currents/energy-savings/pg-e-agrees-to-end-power-purchases-from-ivanpah-solar-project.html",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup power:\n- Open the PG&E news release at https://www.pge.com/en/newsroom/currents/energy-savings/pg-e-agrees-to-end-power-purchases-from-ivanpah-solar-project.html. It says PG&E 'contracted in 2009 for output from units 1 and 3' and that the plant 'began generating electricity in 2014'. So the plant sells power to the grid.\n- The page does not use the words backup power. The unit is a utility-scale solar thermal steam turbine with gas boosting, not a data center backup unit, so the value no stands."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The unit is still operating. A utility termination of its power contract was rejected by regulators in December 2025, so no closure is confirmed. The old Press-Enterprise link for the fuel value is gone and no live replacement that states natural gas use was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409520",
+   "concern_type": "Status",
+   "question": "Will Ivanpah close, so that the status should change?",
+   "finding": "A California Public Utilities Commission draft resolution E-5429, described at https://www.calregulatory.com/ivanpah-officially-in-regulatory-limbo/, rejected without prejudice PG&E's request to end its contracts with Solar Partners II and VIII, the Ivanpah owners. The PG&E release at https://www.pge.com/en/newsroom/currents/energy-savings/pg-e-agrees-to-end-power-purchases-from-ivanpah-solar-project.html said the 2025 plan would close units contracted by PG&E, units 1 and 3. No later filing or closure was found.",
+   "recommendation": "Leave the status as operating. Recheck in mid 2027 for a revised termination filing or a closure notice.",
+   "note": "Where to look:\n- Open https://www.calregulatory.com/ivanpah-officially-in-regulatory-limbo/ and read the first paragraph, which starts 'The CPUC issued Draft Resolution E-5429'.\n- I only saw the draft resolution described by that site, and I found no 2026 news of a final vote.\n- The Energy Information Administration table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still shows the unit operating with no planned retirement.",
+   "refs": [
+    "https://www.calregulatory.com/ivanpah-officially-in-regulatory-limbo/",
+    "https://www.pge.com/en/newsroom/currents/energy-savings/pg-e-agrees-to-end-power-purchases-from-ivanpah-solar-project.html"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 57073 ST1 OP."
+  },
+  {
+   "url": "https://www.pge.com/en/newsroom/currents/energy-savings/pg-e-agrees-to-end-power-purchases-from-ivanpah-solar-project.html",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "PG&E release January 2025."
+  },
+  {
+   "url": "https://www.calregulatory.com/ivanpah-officially-in-regulatory-limbo/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Regulatory news site on the CPUC draft resolution."
+  },
+  {
+   "url": "https://www.pe.com/2017/01/23/ivanpah-solar-plant-built-to-limit-greenhouse-gases-is-burning-more-natural-gas/",
+   "used_for": [
+    "Fuel"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing database link that no longer opens. Only a web search was tried for a replacement, none found; the brief says a saved copy is already staged."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "plant_id": "L100000104286",
+  "plant_name": "Neil Simpson Power Plants",
+  "state": "Wyoming",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T15:22:28-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017896",
+   "unit_name": "Plant II, timepoint 2",
+   "findings": {},
+   "not_found": [
+    "Cancellation year",
+    "Backup Power",
+    "Conversion/replacement?",
+    "Latest Activity"
+   ],
+   "notes": "I found no Black Hills document that dates a cancellation or states backup power. A January 2026 filing says a dual fuel burner modification was placed in service after 2025, which conflicts with the cancelled status."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001017896",
+   "concern_type": "Status",
+   "question": "Is the full gas conversion of Neil Simpson II really cancelled, given the dual fuel project?",
+   "finding": "A January 2026 Black Hills filing says 12 dual fuel burners were installed on the 90 MW coal unit and placed in service after 2025. EIA still lists the unit as coal only.",
+   "recommendation": "Keep the status for now and ask the project manager whether this unit should be a coal unit with gas co-firing instead of a cancelled gas conversion. Look for a Black Hills Power commission filing that dates the in-service month.",
+   "note": "The cancelled status on this unit may be wrong.\n\nWhat the sources show:\n- A Black Hills Power exhibit filed with the South Dakota Public Utilities Commission in January 2026 is at https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/Vol2Section6/Exh1MLux.pdf. Page 2 says the Neil Simpson Unit II dual fuel project 'is a modification to the existing 90-megawatt coal-fired Neil Simpson Unit II' and installed 12 new dual fuel burners and new gas piping. Page 3 says 'Post 2025, when the dual fuel conversion was placed in service'.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists generator 2 at plant 7504 as operating with energy source SUB (subbituminous coal), 90.0 MW, steam turbine, operating since September 1995. It does not show gas.\n\nWhat I could not find: a Black Hills document that says the planned full gas conversion was cancelled, or a date for it. The Wyoming Public Service Commission document system was not reachable.",
+   "refs": [
+    "https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/Vol2Section6/Exh1MLux.pdf",
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001017896",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a source that dates the cancellation of the Neil Simpson II gas conversion?",
+   "finding": "The validation report says the cancelled step on this unit has no date. No source found for this batch gives a date for a cancellation.",
+   "recommendation": "Leave the cancellation year blank. The status itself is asked in the separate status question on this unit.",
+   "note": "Places searched, all on December 1, 2026:\n- The Black Hills Power exhibit filed with the South Dakota Public Utilities Commission in January 2026, https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/Vol2Section6/Exh1MLux.pdf. Page 3 says the dual fuel burners were placed in service after 2025. It does not mention a cancelled conversion.\n- The EIA-860M October 2026 generator file, sheet Operating, plant 7504 generator 2, which lists the unit as coal and operating.\n- The Black Hills ten-year plans filed with the South Dakota commission in 2024 and 2026.\n- The Wyoming Public Service Commission docket list read for this batch, which names Neil Simpson II Coal/Natural Gas but no cancellation.\nNone gives a date for a cancelled conversion."
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/Vol2Section6/Exh1MLux.pdf",
+   "used_for": [
+    "Status",
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Dual fuel burner modification placed in service after 2025."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Fuel"
+   ],
+   "outcome": "verified",
+   "note": "Plant 7504 generator 2 operating, SUB."
+  },
+  {
+   "url": "https://www.latimes.com/environment/newsletter/2024-04-25/column-here-are-the-32-coal-plants-still-powering-the-american-west-boiling-point",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads and names Neil Simpson."
+  }
+ ]
+}

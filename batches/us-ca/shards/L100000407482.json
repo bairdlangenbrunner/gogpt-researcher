@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "plant_id": "L100000407482",
+  "plant_name": "CE&P Imperial Valley 1 power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:34:59-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409495",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "2029",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year is a projected year.\n\nWhere to find it:\n- https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx the EIA-860M table for October 2026, Planned sheet. Plant 60670, generator 1, status '(T) Regulatory approvals received. Not under construction', nameplate 50.0 MW, planned operation June 2029, sector Industrial CHP, prime mover CC. I read the row in the Planned sheet of the file and saw the plant name 'CE&P Imperial Valley 1'.\n\nThe human adds a new scheduled event with Event Year 2029 and Source Year 2026. Existing events stay as they are."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the unit in the Planned sheet with sector 'Industrial CHP', a combined heat and power plant that supplies routine power. No document calls it a backup unit. This is the best document found, and it implies the value rather than stating it."
+    },
+    "Status": {
+     "value": "pre-construction",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2012,
+       "period": "October",
+       "sources": [
+        "https://ceqanet.lci.ca.gov/2012101036"
+       ],
+       "note": "The State Clearinghouse lists a Notice of Preparation of a Draft Environmental Impact Report, received October 10, 2012."
+      }
+     ],
+     "note": "Status stays pre-construction. Plant 60670, generator 1, status '(T) Regulatory approvals received. Not under construction', nameplate 50.0 MW, planned operation June 2029, sector Industrial CHP, prime mover CC. I read the row in the Planned sheet of the file and saw the plant name 'CE&P Imperial Valley 1'.\n\nThe 2025 financing filing at https://www.treasurer.ca.gov/caeatfa/meeting/2025/0617/4b1.pdf shows the owner, now called Sugar Valley Energy, still seeking time to finalize financing."
+    },
+    "Status Detail": {
+     "value": "June 2025: the owner, now named Sugar Valley Energy LLC, asked the California Alternative Energy and Advanced Transportation Financing Authority to extend its financing deadlines to December 21, 2026 because it needs more time to finalize project financing.\n\nhttps://www.treasurer.ca.gov/caeatfa/meeting/2025/0617/4b1.pdf",
+     "refs": [
+      "https://www.treasurer.ca.gov/caeatfa/meeting/2025/0617/4b1.pdf",
+      "https://ceqanet.lci.ca.gov/2012101036"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.treasurer.ca.gov/caeatfa/meeting/2025/0617/4b1.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://ceqanet.lci.ca.gov/2012101036",
+       "ok": true,
+       "contains_value": false,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2012,
+       "period": "October",
+       "sources": [
+        "https://ceqanet.lci.ca.gov/2012101036"
+       ],
+       "note": "The Notice of Preparation of a Draft EIR was received by the State Clearinghouse on October 10, 2012. This is the earliest official record found. The date a permit application was filed was not found."
+      }
+     ],
+     "note": "New entry above the existing text 'no news'. The undated pre-construction step is dated October 2012 from the State Clearinghouse page at https://ceqanet.lci.ca.gov/2012101036 (Notice of Preparation, 2012-10-10). The verifier did not find the name on that page because the page names the earlier 'California Ethanol & Power' project title, which I read myself."
+    }
+   },
+   "not_found": [
+    "Latest Activity left alone: newest report is June 2025, under a year old",
+    "Equipment Manufacturer/Model",
+    "Operator(s)"
+   ],
+   "notes": "The project is still alive. The June 2025 financing filing and the EIA table for October 2026 both show it. EIA now lists planned operation June 2029."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000409495",
+   "concern_type": "source",
+   "question": "Should a new link replace the 2023 EIA file in the data sources?",
+   "finding": "The existing links point to older EIA-860M files from 2021 and 2023. The October 2026 file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists this unit.",
+   "recommendation": "Keep the old links and add the October 2026 EIA file as a new source.",
+   "note": "The three queue entries in the brief are for 600 MW and 344 MW withdrawn at Imperial Valley substation and a 34.8 MW active Imperial Irrigation District request. None of them names this plant, so I did not link them to it.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Start year",
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly"
+  },
+  {
+   "url": "https://www.treasurer.ca.gov/caeatfa/meeting/2025/0617/4b1.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://ceqanet.lci.ca.gov/2012101036",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "loads; name not in page text"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "plant_id": "L100000409273",
+  "plant_name": "Dynegy Oakland Power Plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000414096",
+   "unit_name": "GEN1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 6211, generator GEN1, status '(OP) Operating', nameplate 74.5 MW, operating year 1978. No planned retirement is listed. The status is unchanged."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Major area"
+   ],
+   "notes": "Backup Power: I found no document that states this value. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The plant is a grid-connected power plant, not a data center, but no source says so in words, so the value is left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000414097",
+   "unit_name": "GEN2",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Retired sheet. Plant 6211, generator GEN2, nameplate 74.5 MW, retirement January 2021. This confirms the retired status already in the tracker."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Major area"
+   ],
+   "notes": "Backup Power: I found no document that states this value. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The plant is a grid-connected power plant, not a data center, but no source says so in words, so the value is left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000414095",
+   "unit_name": "GEN3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open the EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 6211, generator GEN3, status '(OP) Operating', nameplate 74.5 MW, operating year 1978. No planned retirement is listed. The status is unchanged."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Major area"
+   ],
+   "notes": "Backup Power: I found no document that states this value. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup power column. The plant is a grid-connected power plant, not a data center, but no source says so in words, so the value is left unchanged."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000414096",
+   "concern_type": "existence",
+   "question": "Should the planned 43.3 MW battery at Oakland be tracked or ignored?",
+   "finding": "The EIA-860M workbook for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator GEN4 on the Planned sheet at plant 6211 as a battery of 43.3 MW, planned for May 2028, with regulatory approvals not initiated. It is a battery, not a gas or oil unit.",
+   "recommendation": "Leave it out of this tracker because it is storage. The retirement of GEN1 and GEN3 is not dated in any source I found.",
+   "note": "I searched the web for a 2026 retirement date for the Oakland units and found only 2019 to 2021 reports that the battery contract with East Bay Community Energy fell through. No source gives a current retirement date. I did not search the California Independent System Operator reliability must-run documents or the local air district.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating, Planned and Retired sheets with python and filtered on the plant code."
+  },
+  {
+   "url": "https://avaenergy.org/news/announcement-oakland-battery-storage-project-contract-terminated/",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Search result only, not opened or cited."
+  }
+ ]
+}

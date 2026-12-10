@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "plant_id": "L100000402292",
+  "plant_name": "Harry D Mattison power station",
+  "state": "Arkansas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T18:14:58-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403541",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists plant 56328, generator 1, status Standby/Backup, 86.5 MW, operating year 2007, month December. EIA does not state a mothball date or a backup power value, so neither was found."
+  },
+  {
+   "gem_unit_id": "G100000403542",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists plant 56328, generator 2, status Standby/Backup, 86.5 MW, December 2007. EIA does not state a mothball date or a backup power value, so neither was found."
+  },
+  {
+   "gem_unit_id": "G100000403543",
+   "unit_name": "3",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists plant 56328, generator 3, status Standby/Backup, 88.0 MW, July 2007. EIA does not state a mothball date or a backup power value, so neither was found."
+  },
+  {
+   "gem_unit_id": "G100000403544",
+   "unit_name": "4",
+   "findings": {},
+   "not_found": [
+    "Backup Power",
+    "Status Detail",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "The EIA-860M table for October 2026 lists plant 56328, generator 4, status Standby/Backup, 88.0 MW, July 2007. EIA does not state a mothball date or a backup power value, so neither was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403541",
+   "sibling_unit_ids": [
+    "G100000403542",
+    "G100000403543",
+    "G100000403544"
+   ],
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Are Mattison units 1 to 4 mothballed, as GEM says, or operating on standby?",
+   "finding": "The federal monthly generator list for October 2026 shows all four units as standby, available but not normally used, and every monthly file opened from December 2018 on shows the same, so no mothball date was found. Southwestern Electric Power Company's 2024 Arkansas plan lists the four as operating gas turbines of 70, 71, 71 and 71 MW to 2053. No company notice of mothballing was found.",
+   "recommendation": "Change units 1 to 4 to operating, with the plan and the federal list as Status Data Source, and add no mothball date.",
+   "note": "Federal list: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 56328, generators 1 to 4, status Standby/Backup. Files opened: the monthly files for December 2018, June 2019, November 2019, December 2019, March 2020, June 2020, December 2020, March 2021, May 2021, June 2021, July 2021 and October 2026, all showing standby. Plan: https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_75_2.pdf, page 37, Table 2, rows 'Harry D. Mattison 1 Gas (CT) 2007 70 AR 1/1/2053' through unit 4. A plant data site reports 43.8 GWh generated from September to December 2025. Searched SWEPCO and AEP news for a mothball notice and found none. Backup Power was searched too, and no document states it.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://apps.apsc.arkansas.gov/olsv2/viewdoc/pdfview.asp?document=07-011-U_75_2.pdf"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet for plant 56328. All four units Standby/Backup."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/june_generator2019.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Standby/Backup already in June 2019."
+  },
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2018.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Standby/Backup already in December 2018."
+  },
+  {
+   "url": "https://www.swepco.com/community/projects/arkansasirp/",
+   "used_for": [
+    "resource plan"
+   ],
+   "outcome": "not relevant",
+   "note": "Not opened. Plant-wide resource plan reading was not completed within this run's budget."
+  }
+ ]
+}

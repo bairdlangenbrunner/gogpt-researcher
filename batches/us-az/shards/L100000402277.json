@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "plant_id": "L100000402277",
+  "plant_name": "South Point energy center",
+  "state": "Arizona",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T13:39:36-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401828",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Status:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55177, generators A, B and ST1 (unit code CC1), status OP, nameplate 236.0 MW each, sector IPP Non-CHP, operating year 2001, owner South Point Energy Center LLC. The unit is still listed as operating, with no planned retirement year and no change of owner. So the status stays operating.\n\nWhat was not found:\n- I searched the web for a 2026 retirement, mothballing or sale and found none."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet. Plant 55177, generators A, B and ST1 are listed as operating (OP), not standby, in the sector IPP Non-CHP. That means an independent power producer selling to the grid. The file does not use the words backup power, so this only implies the value no.\n\nWhat was not found:\n- I found no document that describes the plant as backup or standby power, and nothing tied it to a data center."
+    }
+   },
+   "not_found": [],
+   "notes": "Still operating in the October 2026 EIA table. Backup Power stays no."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly. Plant 55177, generators A, B and ST1 (unit code CC1), status OP, nameplate 236.0 MW each, sector IPP Non-CHP, operating year 2001, owner South Point Energy Center LLC."
+  },
+  {
+   "url": "https://echo.epa.gov/detailed-facility-report?fid=110033008876",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The page did not show the plant name as text, so it was not cited."
+  },
+  {
+   "url": "https://law.justia.com/cases/arizona/supreme-court/2022/cv-21-0130-pr.html",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "A 2022 property tax ruling. It does not state 708 MW."
+  },
+  {
+   "url": "https://www.gridinfo.com/plant/south-point-energy-center/55177",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "A lead site, loaded but not cited."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+# Pre-sweep harvest: items that match no GEM plant
+
+These are leads for new plants, uprates or retirements. A queue entry or a docket title is not proof. Read the source, then stage a new plant, a monitor item or nothing, and say which.
+
+## Public Service Commission dockets
+
+- Docket 01-AFC-05C, applicant not shown, filed 2002-11-22: Valero Cogeneration Project (Application for Certification; Operational (Natural Gas-Fired); 51 MW; Solano County)
+- Docket 01-EP-08C, Gilroy Energy Center, LLC, filed 2001-09-13: Gilroy Energy Center (Emergency Peaker; Operational (Natural Gas-Fired); 135 MW; Santa Clara County)
+- Docket 01-EP-14C, CalPeak Power, LLC, filed 2001-09-25: Border Project (Emergency Peaker; Operational (Natural Gas-Fired); 49.5 MW; San Diego County)
+- Docket 06-AFC-10C, applicant not shown, filed 2008-01-23: Midway Peaking Project (Application for Certification; Operational (Natural Gas-Fired); 120 MW; Fresno County)
+- Docket 07-AFC-05C, Solar Partners Brightsource, filed 2010-10-08: Ivanpah Solar Electric Generating System (Application for Certification; Operational (Solar Thermal); 386 MW; San Bernardino County)
+- Docket 09-AFC-05C, Mojave Solar, LLC - Atlantica Sustainable Infrastructure, filed 2010-04-16: Mojave Solar Project (Application for Certification; Operational (Solar Thermal); 250 MW; San Bernardino County)
+- Docket 20-SPPE-02, applicant not shown, filed 2020-05-19: Lafayette Backup Generating Facility (Small Power Plant Exemption; Exempted; 99.8 MW; place not shown)
+- Docket 21-AFC-02C, Hydrostor, filed 2025-12-17: Willow Rock Energy Storage Center (Application for Certification; Compliance - Pre-Construction; 500 MW net; North of Dawn Road between SR 14 and Sierra Highway, unincorporated Kern County, California)
+- Docket 21-BSS-01, Diamond Generating Corporation, filed 2021-12-06: Nightshade Battery Storage System (Battery Storage System; Denied; 50 MW; 4887 Bruns Road; Byron, CA 94514; Alameda County)
+- Docket 22-SPPE-01, GI Partners, filed 2022-08-19: Bowers Backup Generating Facility (Small Power Plant Exemption; Exempted; capacity not shown; place not shown)
+- Docket 22-SPPE-02, Microsoft Corporation, filed 2022-09-01: San José Data Center 04 (Small Power Plant Exemption; Under Review; 97.8 MW; San José, California)
+- Docket 22-SPPE-03, Martin Avenue Properties, LLC, filed 2022-10-26: Martin Backup Generating Facility (MBGF) (Small Power Plant Exemption; Exempted; 96 MW; Santa Clara, California)
+- Docket 23-AFC-01, Morton Bay Geothermal, LLC, a subsidiary of BHE Renewables, LLC (BHER), filed 2023-04-18: Morton Bay Geothermal Project (MBGP) (Application for Certification; Under Review; 140 MW (Net); Imperial County)
+- Docket 23-AFC-02, Elmore North Geothermal, LLC, a subsidiary of BHE Renewables, LLC (BHER), filed 2023-04-18: Elmore North Geothermal Project (ENGP) (Application for Certification; Under Review; 140 MW (Net); Imperial County)
+- Docket 23-AFC-03, Black Rock Geothermal, LLC, a subsidiary of BHE Renewables, LLC (BHER), filed 2023-04-18: Black Rock Geothermal Project (BRGP) (Application for Certification; Under Review; 77 MW (Net); Imperial County)
+- Docket 23-OPT-02C, IP Darden I, LLC, filed 2025-07-31: Darden Clean Energy Project (Opt-In; Compliance - Construction; 1,150 megawatts (MW) PV / 4,600 MW-hours storage; Fresno County)
+- Docket 23-SPPE-01, STACK Infrastructure, filed 2023-09-12: STACK SVY03A Data Center Campus (Small Power Plant Exemption; Exempted; Up to 76.6 megawatts; Hayward)
+- Docket 24-OPT-02, Compass Energy Storage LLC, filed 2024-03-29: Compass Energy Storage Project (Opt-In; Withdrawn; 250 megawatts, 1,000 megawatt-hours; San Juan Capistrano)
+- Docket 24-OPT-03C, Soda Mountain Solar, LLC, filed 2026-04-29: Soda Mountain Solar Project (Opt-In; Compliance - Pre-Construction; 300 megawatts (MW) PV / 300 MW, 1,200 MW-hours storage; San Bernardino County)
+- Docket 24-OPT-04C, Levy Alameda, LLC, filed 2026-06-11: Potentia-Viridi Battery Energy Storage System (Opt-In; Compliance - Pre-Construction; 400 megawatts, 3,200 megawatt-hours; Alameda County)
+- Docket 24-OPT-05, North Bay Interconnect, LLC and Corby Energy Storage, LLC, filed 2024-11-01: Corby Battery Energy Storage System Project (Opt-In; Under Review; 300 megawatts, 1,200 megawatt-hours; Solano County, California)
+- Docket 24-SPPE-01, AVAIO Digital Partners I, LLC (AVAIO), filed 2024-02-12: AVAIO Pittsburg Backup Generating Facility (PBGF) (Small Power Plant Exemption; Exempted; 92 MW; Pittsburg, California)
+- Docket 25-OPT-01, Reclaimed Wind, LLC, filed 2025-02-14: Viracocha-Hill Battery Energy Storage System Project (Opt-In; Under Review; 90.7-megawatts, 362.8 megawatt-hours; Alameda County, California)
+- Docket 25-OPT-02, Prairie Song Reliability Project, LLC., filed 2025-06-19: Prairie Song Reliability Project (Opt-In; Under Review; 1,150 MW (9,200 MWh); Los Angeles County)
+- Docket 25-SPPE-01, GIC Vernon LLC, filed 2025-02-21: Vernon Backup Generating Facility (VBGF) (Small Power Plant Exemption; Under Review; 99 MW; Vernon, California)
+- Docket 25-SPPE-02, GIC San Jose, LLC, filed 2025-06-27: NorthTown Backup Generating Facility (Small Power Plant Exemption; Under Review; 97.3 MW; San José, California)
+- Docket 26-OPT-02, Sequoia Energy Storage 1, LLC, a subsidiary of Invenergy Storage, LLC, filed 2026-05-14: Seahawk Battery Energy Storage System (BESS) (Opt-In; Under Review; 200 megawatts, 800 megawatt-hours; Santa Cruz County)
+- Docket 26-SPPE-01, R&L Capital, Inc., filed 2026-04-20: RB Inyokern Data Center (Small Power Plant Exemption; Under Review; 99 MW; Inyokern, Kern County, California)
+- Docket 26-SPPE-02, Prologis, L.P., filed 2026-09-17: Silver Creek Backup Generating Facility (SCBGF) (Small Power Plant Exemption; Under Review; capacity not shown; San Jose, California)
+- Docket 26-SPPE-03, Prologis, L.P., filed 2026-10-15: Charcot Avenue Backup Generating Facility (Small Power Plant Exemption; Under Review; 99 MW; San Jose, California)
+- Docket 79-AFC-01C, Calpine Geysers Power Company, LLC, filed 1994-09-22: Lake View Geothermal Project - Unit 17 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County)
+- Docket 79-AFC-02C, applicant not shown, filed 2008-08-28: NCPA Geothermal Plant No. 1 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County)
+- Docket 79-AFC-03C, Calpine Geysers Power Company, LLC, filed 1994-09-22: Socrates Geothermal Project - Unit 18 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County)
+- Docket 79-AFC-04C, Bottle Rock L.L.C., filed 1997-10-08: Bottle Rock Geothermal Power Plant (Application for Certification; Non-Operational; 55 MW; Lake Co.)
+- Docket 79-AFC-05C, Calpine Geysers Power Company, LLC, filed 1994-09-22: Quicksilver Geothermal Project - Unit 16 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County)
+- Docket 80-AFC-01C, Calpine Geysers Power Company, LLC, filed 1998-06-12: Sonoma Geothermal Project - Unit 3 (Application for Certification; Operational (Geothermal); 72 MW; Sonoma County)
+- Docket 81-AFC-01C, Calpine Geysers Power Company, LLC, filed 1996-09-19: Calistoga Geothermal Project - Unit 19 (Application for Certification; Operational (Geothermal); 97 MW; Lake County)
+- Docket 81-AFC-03C, applicant not shown, filed 2008-08-28: NCPA Geothermal Plant No. 2 (Application for Certification; Operational (Geothermal); 110 MW; Sonoma County)
+- Docket 82-AFC-01C, Calpine Geysers Power Company, LLC, filed 1994-09-22: Grant Geothermal Project - Unit 20 (Application for Certification; Operational (Geothermal); 41 MW; Sonoma County)
+- Docket 84-AFC-04C, Calpine Gilroy Cogen, L.P., filed 1996-03-13: Gilroy Cogeneration Project (Application for Certification; Operational (Natural Gas-Fired); 115 MW; Santa Clara County)
+- Docket 92-AFC-02PC, Sacramento Municipal Utility District (SMUD), filed 2007-08-22: SMUD Cogeneration Gas Pipeline Project (Application for Certification; Pipeline; 64 MW; Sacramento County)
+- Docket 93-AFC-02C, Sacramento Municipal Utility District (SMUD), filed 1994-12-05: Procter and Gamble Power Plant (Application for Certification; Operational (Natural Gas-Fired); 171 MW; Sacramento County)
+- Docket 93-AFC-03C, Sacramento Municipal Utility District (SMUD), filed 1995-01-10: Campbell Power Plant (Application for Certification; Operational (Natural Gas-Fired); 158 MW; Sacramento County)
+- Docket 99-AFC-05C, applicant not shown, filed 2001-05-14: Otay Mesa Energy Center (Application for Certification; Operational (Natural Gas-Fired); 510 MW; San Diego County)
+- Docket 22-OPT-01, applicant not shown, filed date not shown: Fountain Wind Project (found by the docket number scan; the Power Plant Listing does not carry it)
+- Docket 23-OPT-02, applicant not shown, filed date not shown: Darden Clean Energy Project (found by the docket number scan; the Power Plant Listing does not carry it)
+- Docket 24-OPT-03, applicant not shown, filed date not shown: Soda Mountain Solar (found by the docket number scan; the Power Plant Listing does not carry it)
+- Docket 24-OPT-04, applicant not shown, filed date not shown: Potentia-Viridi Battery Energy Storage System (found by the docket number scan; the Power Plant Listing does not carry it)
+
+## Interconnection queue entries, gas and oil
+
+- SMUD 28: no project name; Battery; 250.0 MW; withdrawn; Sacramento; point of interconnection New switching station near Hedge 230 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 284: UKIAH ENERGY CENTER; Gas; 115.0 MW; withdrawn; Mendocino; point of interconnection Ukiah Substation 115kV bus; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- SMUD 30: no project name; Solar+Battery; 156.0 MW; active; Sacramento; point of interconnection Proposed Country Acres 230 kV (Q8); . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 339: SANGEN; Gas; 50.0 MW; withdrawn; San Francisco; point of interconnection Mission Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 341: APG WILSON STATION; Gas; 525.0 MW; withdrawn; Merced; point of interconnection Wilson Substation 230kV Bus; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 351: WELLHEAD POWER WINTERS; Gas; 49.0 MW; withdrawn; Yolo; point of interconnection Tap Vaca-Rio Oso 115 kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 374: WELLHEAD POWER LOGAN CREEK; Gas; 49.0 MW; withdrawn; Glenn; point of interconnection Tap Cottonwood-Logan Creek-Vaca Dixon 230kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 469: RENEGY IONE; Gas; 16.3 MW; withdrawn; Amador; point of interconnection Valley Springs Martel #2 60kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 70: OX MOUNTAIN LANDFILL GAS GENERATION; Gas; 12.6000003814697 MW; operational; San Mateo; point of interconnection Hillsdale Junction-Half Moon Bay 60 kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 894: PROSPECT ENERGY CENTER; Gas; 310.0 MW; withdrawn; Yuba; point of interconnection Table Mountain-Rio Oso 230kV circuit; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- SMUD 9: no project name; Solar+Battery; 360.0 MW; withdrawn; Sacramento; point of interconnection New substation near Elverta 230kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 934: WELLHEAD POWER NELLA CHP; Gas; 49.0 MW; withdrawn; Merced; point of interconnection Santa Nella-Canal 70kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 99: DIABLO CANYON P.P. UNIT 2; Gas; 45.0 MW; operational; San Luis Obispo; point of interconnection Diablo Canyon Substation Circuit Breakers 542 and 642; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 54512: Alembic; Gas+Battery; 152.0 MW; withdrawn; county not shown; point of interconnection LOS BANOS 230 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 54553: Ramos; Gas+Battery; 130.0 MW; withdrawn; county not shown; point of interconnection LOS BANOS 230 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 54783: Township Power Bank Expansion; Gas+Battery; 11.3 MW; withdrawn; county not shown; point of interconnection GREENLEAF #1 TAP; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO caiso_c15_53: Van Kleef; Gas+Battery; 90.0 MW; withdrawn; county not shown; point of interconnection Pease 115kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO caiso_c15_7: Black Horse; Gas+Battery; 156.0 MW; withdrawn; county not shown; point of interconnection Mendota 115kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO caiso_c15_58: Elbow; Gas+Battery; 224.0 MW; withdrawn; county not shown; point of interconnection Eight Mile 230kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO caiso_c15_57: Madrone; Gas+Battery; 198.0 MW; withdrawn; county not shown; point of interconnection Bellota 115kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO caiso_c15_55: Elixir; Gas+Battery; 1100.0 MW; withdrawn; county not shown; point of interconnection Gates 500kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO caiso_c15_56: Hideout; Gas+Battery; 1100.0 MW; withdrawn; county not shown; point of interconnection Lugo 500kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 54788: Bryon Highway Power Bank; Gas+Battery; 662.27 MW; withdrawn; county not shown; point of interconnection TESLA 230 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PacifiCorp 288: no project name; Gas; 0.075 MW; withdrawn; Siskiyou; point of interconnection 12.0 kV Yuba Feeder circuit; Growpro, Incorporated. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 1000: HECA SCS; Other; 300.0 MW; withdrawn; Kern; point of interconnection Midway-Wheeler Ridge 230 kV Line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 1005: MERCED POWER; Other; 0.5 MW; operational; Merced; point of interconnection Merced #1 70kV Line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 1021: STOCKTON BIOMASS; Other; 5.0 MW; withdrawn; San Joaquin; point of interconnection Stockton A #1 line 60 kV, Cogeneration National 60 kV tap; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 103: BME OTAY MESA BIOMASS FACILITY; Other; 27.0 MW; withdrawn; San Diego; point of interconnection Border Substation 69 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 111: LIBERTY V LOST HILLS; Other; 16.0 MW; withdrawn; Kern; point of interconnection Tap of Chevron 70kv tran line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 1153: MORRO BAY WAVE ENERGY PROJECT; Other; 650.0 MW; withdrawn; San Luis Obispo; point of interconnection Morro Bay PP 230 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 127: CONTRA COSTA CARBON PLANT RECONNECT (CCCPR); Other; 27.2 MW; withdrawn; Contra Costa; point of interconnection 115kV Oleum Switchyard; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 1282: SPI QUINCY; Other; 35.27 MW; withdrawn; Plumas; point of interconnection SPI 60 kV Tap of PG&E's Caribou Plumas Jct. 60 kV line near Pole 17/12; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 1283: SPI SONORA; Other; 10.9 MW; operational; Tuolumne; point of interconnection Donnels-Curtis at PG&E switch 183 115vK; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 1536: CAMPTONVILLE BIOPOWER; Other; 3.371 MW; withdrawn; Yuba; point of interconnection COLGATE-CHALLENGE; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 1537: CAMPTONVILLE BIOPOWER1; Other; 5.5 MW; withdrawn; Yuba; point of interconnection COLGATE-CHALLENGE 60kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- SMUD 20: no project name; Solar+Battery; 550.0 MW; active; Sacramento; point of interconnection New switching station near Rancho Seco 230 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 282: MADERA POWER; Other; 29.0 MW; withdrawn; Madera; point of interconnection Dairyland-Mendota 115 kV line tap; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 283: BETHEL 7 & 8 SOLAR THERMAL HYBRID PROJECT; Other; 106.8 MW; withdrawn; Fresno; point of interconnection Gates Substation 230kV bus; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 293: WELLHEAD POWER PROJECT 5; Other; 5.2 MW; withdrawn; Fresno; point of interconnection Helm-Kerman 70kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 2295: Mount Lassen Power Plant; Other; 11.4 MW; withdrawn; Lassen; point of interconnection Caribou - Westwood; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 476: REDWOOD LANDFILL; Other; 9.9 MW; withdrawn; Marin; point of interconnection Lakeville #2 60 kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 477: AMERESCO BUTTE COUNTY LANDFILL; Other; 4.0 MW; operational; Butte; point of interconnection Centerville-Table Mountain 60kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 481: BVBP REPOWERING PROJECT; Other; 18.4 MW; operational; Amador; point of interconnection Valley Springs-Martel #2 60kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 575: POTRERO HILLS ENERGY; Other; 9.6 MW; withdrawn; Solano; point of interconnection Brighton-Davis 115 kV Line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 643G: SPI ANDERSON 2; Other; 27.15 MW; operational; county not shown; point of interconnection Cascade-Cottonwood 115 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 75: CHOWCHILLA BIOMASS; Other; 10.5 MW; operational; Madera; point of interconnection Le Grand-Chowcilla 115 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 76: EL NIDO; Other; 10.5 MW; operational; Merced; point of interconnection Merced #1 70 kV circuit; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 82: PALCO; Other; 6.8 MW; withdrawn; Humboldt; point of interconnection Rio Dell Substation 60kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 870: HYDROGEN ENERGY CALIFORNIA ( HECA ) PROJECT; Other; 340.0 MW; withdrawn; Kern; point of interconnection Midway-Wheeler Ridge 230 kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 886: TRACY DESALINATION AND GREEN ENERGY PROJECT; Other; 15.0 MW; withdrawn; San Joaquin; point of interconnection Tracy-Tesla 115kV line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO caiso_c15_63: Southern Sierra PSP; Other; 1392.0 MW; withdrawn; county not shown; point of interconnection Gregg Substation 230kV; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- CAISO 472: BLUE LAKE POWER; Other; 11.0 MW; operational; county not shown; point of interconnection Blue Lake Power Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IID GI-2020-139: no project name; Other; 80.0 MW; active; Riverside; point of interconnection 92kV Coachella Valley Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- IID GI-2021-144: no project name; Other; 28.0 MW; active; Imperial; point of interconnection 92kV J line; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- SMUD SC1Q31: no project name; Other; 400.0 MW; active; Sacramento; point of interconnection Rancho 230 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- SMUD SC1Q33: no project name; Other; 250.0 MW; active; Sacramento; point of interconnection New switching station near Rancho Seco 230 kV Substation; . Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PacifiCorp 328: no project name; Other; 10.0 MW; withdrawn; Siskiyou; point of interconnection Circuit, 5G149 out of Yreka substation; N/A. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- PacifiCorp 54: no project name; Other; 10.0 MW; operational; Siskiyou; point of interconnection Line in Weed, CA; Roseburg Forest Products Inc.. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+- BPA G71: AES Pacific Inc; Other; 300.0 MW; withdrawn; Modoc; point of interconnection BPA's Canby 230 kV Substation in Modoc County, CA.; AES Pacific Inc. Citation page: https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx
+
+## Local planning and fiscal court records
+
+Read local_records.md in the harvest folder in full. Each lead it names, and each power or data center project it mentions with no GEM plant, is answered: a new plant, a monitor item or nothing, with the reason. Bodies with no posted minutes are listed there too; say what a person must do to read them.
+- 2026-08-06, sanjose: leads great-oaks. https://sanjose.legistar.com/LegislationDetail.aspx?ID=16158&GUID=EAD4125E-1FA0-404E-9EF4-6EFEAA49AF57
+- 2025-05-29, sanjose: leads stack-trade-zone. https://sanjose.legistar.com/LegislationDetail.aspx?ID=14723&GUID=C6D5153D-33CB-44EA-ADEB-3E08F5EEFF7C
+- 2024-06-05, sanjose: leads stack-trade-zone. https://sanjose.legistar.com/LegislationDetail.aspx?ID=13649&GUID=D7EF5679-5C32-4E04-B80A-6F374942AF3F
+- 2026-09-22, santaclara: leads bowers. https://santaclara.legistar.com/LegislationDetail.aspx?ID=26904&GUID=00091789-34A7-4A75-8D97-2EC0CA9B1A9C
+- 2026-07-08, santaclara: leads bowers. https://santaclara.legistar.com/LegislationDetail.aspx?ID=26641&GUID=6AC3D358-AB0B-437F-A9E8-B1934291C8F1
+- 2024-10-18, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=24304&GUID=AC0B1826-3BFB-4696-A743-A3BA7BA13C83
+- 2024-05-22, santaclara: leads mclaren. https://santaclara.legistar.com/LegislationDetail.aspx?ID=23818&GUID=22868922-7FFA-4515-8C8E-49355ED6493C
+- 2026-01-07, santaclara: leads laurelwood. https://santaclara.legistar.com/LegislationDetail.aspx?ID=25907&GUID=45312CBB-34FD-4D63-B7E2-D0A06594C14D
+- 2024-12-20, santaclara: leads laurelwood. https://santaclara.legistar.com/LegislationDetail.aspx?ID=24505&GUID=B044F36A-B0A2-43AC-83FE-E9406C5E95F9
+- 2026-03-17, santaclara: leads laurelwood. https://santaclara.legistar.com/LegislationDetail.aspx?ID=26184&GUID=D16561E5-81BE-41FE-9E87-E6D67D534B91
+- 2025-04-24, santaclara: leads laurelwood. https://santaclara.legistar.com/LegislationDetail.aspx?ID=25001&GUID=CCDFF8E7-8D4E-4BAD-BCBD-EB45775CF0B9
+- 2025-03-20, santaclara: leads laurelwood. https://santaclara.legistar.com/LegislationDetail.aspx?ID=24864&GUID=A1D24444-5DA1-46F7-9349-69CD42F112B2
+- 2024-08-26, santaclara: leads laurelwood. https://santaclara.legistar.com/LegislationDetail.aspx?ID=24089&GUID=55D8C9D6-D6E7-4EAC-84F8-464416144877
+- 2024-03-12, santaclara: leads laurelwood. https://santaclara.legistar.com/LegislationDetail.aspx?ID=23538&GUID=5B6CFF0C-60AC-480B-84FD-6E959DF9DA01
+- 2026-09-28, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=26924&GUID=DD119A05-7976-49D1-91D3-B0FC24C6302B
+- 2026-09-11, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=26853&GUID=766C2672-2E85-4ECF-81DC-F10F91105900
+- 2026-08-17, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=26772&GUID=B0B218F8-A072-4563-8099-535677E9A333
+- 2026-05-11, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=26436&GUID=B21E824B-1A14-4A69-B425-B4F2B0FCE8C2
+- 2025-02-11, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=24697&GUID=E4229499-36F0-4DAC-BCE4-1B88D16049ED
+- 2025-01-31, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=24659&GUID=9B1D0CD6-B899-48C6-8F0C-F175DC5396E9
+- 2024-03-19, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=23564&GUID=D9B6E928-3443-4416-87F5-1B605F1CA6C0
+- 2024-02-02, santaclara: leads vantage-santa-clara. https://santaclara.legistar.com/LegislationDetail.aspx?ID=23379&GUID=839DBEF5-C9A7-479C-BC5D-03B640681C2A
+- 2026-09-17, newark: leads great-oaks. https://newark.legistar.com/LegislationDetail.aspx?ID=1612323&GUID=28FA36D9-20F4-4A91-99ED-BCEC7E0DE0EE
+- 2026-02-09, newark: leads great-oaks. https://newark.legistar.com/LegislationDetail.aspx?ID=1611198&GUID=32D0CB4E-B891-429C-A83D-F347B06B2D5E
+- 2025-10-14, ceqanet: leads avaio-pittsburg. https://ceqanet.lci.ca.gov/2025100607
+- 2026-07-21, ceqanet: leads northtown. https://ceqanet.lci.ca.gov/2026070839
+- 2026-08-05, ceqanet: leads vernon-backup. https://ceqanet.lci.ca.gov/2026080118
+- 2026-11-19, ceqanet: leads inyokern. https://ceqanet.lci.ca.gov/2026110610

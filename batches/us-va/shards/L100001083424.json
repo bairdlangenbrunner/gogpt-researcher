@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100001083424",
+  "plant_name": "Vantage Sterling Data Center VA16 power station",
+  "state": "Virginia",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-01T10:35:28-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094307",
+   "unit_name": "EG01-22 (backup)",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "60.5",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the Virginia Department of Environmental Quality air permit 74287-1 for Vantage Data Centers VA16, LLC at 22321 Pacific Blvd, Sterling, approved October 15, 2024.\n\nEngines and size:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000 and find the Equipment List near the start of the permit. The row reads 'Twenty- two (22)' Caterpillar Model 3516E diesel-fired emergency engine generator sets, EG-01 through EG-22.\n- The same row gives '2,750 ekW / 4,043 bhp (each)'.\n- 22 engines at 2.75 MW each make 60.5 MW. GEM shows 2.8 MW each and 61.6 MW, which is the per-engine figure rounded up and then multiplied.\n\nWhat matched:\n- Engine count 22, Caterpillar 3516E and diesel fuel all match GEM."
+    },
+    "Capacity Per Engine": {
+     "value": "2.75",
+     "refs": [
+      "https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is the Virginia Department of Environmental Quality air permit 74287-1 for Vantage Data Centers VA16, LLC at 22321 Pacific Blvd, Sterling, approved October 15, 2024.\n\nEngines and size:\n- Open https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000 and find the Equipment List near the start of the permit. The row reads 'Twenty- two (22)' Caterpillar Model 3516E diesel-fired emergency engine generator sets, EG-01 through EG-22.\n- The same row gives '2,750 ekW / 4,043 bhp (each)'.\n- 22 engines at 2.75 MW each make 60.5 MW. GEM shows 2.8 MW each and 61.6 MW, which is the per-engine figure rounded up and then multiplied.\n\nWhat matched:\n- Engine count 22, Caterpillar 3516E and diesel fuel all match GEM."
+    }
+   },
+   "not_found": [
+    "Retired year",
+    "Planned retire",
+    "Latest Activity"
+   ],
+   "notes": "The 2024 air permit confirms 22 Caterpillar 3516E diesel engines. I found no retirement, mothballing or owner change. The only status doubt is whether the engines have been built yet, raised as a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094307",
+   "concern_type": "Status",
+   "question": "Are the VA16 backup engines actually operating, as GEM's Status shows?",
+   "finding": "The only document found is the October 15, 2024 air permit to construct and operate. A data center listing from Baxtel says the VA16 building is planned with a 2027 target.",
+   "recommendation": "Keep the status as operating only if a source shows the engines were installed. Otherwise ask the project manager whether the status should be construction or pre-construction with a start year of 2027.",
+   "note": "Permit: https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000 (approved October 15, 2024, permit 74287-1).\nBaxtel page https://baxtel.com/data-center/vantage-va16 : the field 'Year Planned' reads 2027, and the page text says 'VA16 is the sixth and final planned building'. The Baxtel page is a lead, not proof.\nI did not find an annual emissions report or county occupancy record showing the engines running. Amalia Llano's earlier edit set the status, so I did not change it.",
+   "refs": [
+    "https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000",
+    "https://baxtel.com/data-center/vantage-va16"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.deq.virginia.gov/home/showpublisheddocument/26261/638651998243870000",
+   "used_for": [
+    "Capacity (MW)",
+    "Capacity Per Engine"
+   ],
+   "outcome": "verified",
+   "note": "Air permit 74287-1."
+  },
+  {
+   "url": "https://baxtel.com/data-center/vantage-va16",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Lead only, says planned 2027."
+  },
+  {
+   "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The queue entries listed in the brief are for other sites. Not opened, since the task here was only the permit check."
+  }
+ ]
+}

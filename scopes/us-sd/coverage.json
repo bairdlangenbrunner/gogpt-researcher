@@ -1,0 +1,171 @@
+[
+ {
+  "id": "danr-registry",
+  "role": "permit_record",
+  "name": "DANR air quality facility registry (ArcGIS map service layer Facilities_NR34, behind the Regulated Facilities app apps.sd.gov/NR34AirQuality of every facility with an air permit or registration)",
+  "url": "https://sdgis.sd.gov/host/rest/services/Facilities_NR34/MapServer/0/query?where=1%3D1&outFields=*&f=json&resultRecordCount=1",
+  "what": "Use scopes/us-sd/work/permits/<plant_id>.md and _unmatched.md from scopes/us-sd/harvest_permits.py. It reads all 2,277 registry rows (facility id, name, city, county, permit types, NAICS), matches each GEM plant by its hand-checked air facility id (SD0000004601302060 Aberdeen and so on), lists every power-like or data center facility that matches no GEM plant, and opens each matched plant's permits, statement of basis and last inspection through ExportPDFs.ashx. Read 2026-12-08 with no login; the service is at sdgis.sd.gov (Facilities_NR34 layer 0, 2,000 rows a page).",
+  "proof": {
+   "kind": "json",
+   "expect": "features"
+  }
+ },
+ {
+  "id": "danr-documents",
+  "role": "permit_record",
+  "name": "DANR permit and inspection documents (ExportPDFs.ashx)",
+  "url": "https://apps.sd.gov/NR34AirQuality/public.aspx",
+  "what": "The PDFs behind each registry row: construction and operating permits, statements of basis, inspection reports. harvest_permits.py downloads them for matched plants and, with --unmatched-docs, for the power-like facilities that match no plant. Some documents are not online (the Lange facility lists permit numbers with no file); for those the DANR air quality program has to be asked.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person asks the DANR Air Quality Program (605-773-3151) for any permit or statement of basis the registry lists but ExportPDFs.ashx does not serve, such as the Lange Generating Station permits, then saves the PDF. No script signs in with anyone's account."
+ },
+ {
+  "id": "danr-notices",
+  "role": "permit_notices",
+  "name": "DANR air quality public notices (Caspio embed of draft permits open for comment)",
+  "url": "https://danr.sd.gov/public/default.aspx",
+  "what": "harvest_permits.py reads the Caspio data page behind the notice list (a script reply holding an escaped HTML table), keeps every notice for a power plant, engine fleet or data center and writes batches/us-sd/harvest/facilities.json notices and _notices.md. Only permits that go to public notice appear, so the registry above covers the rest.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "puc-dockets",
+  "name": "South Dakota Public Utilities Commission electric dockets (energy conversion facility permits, notices of intent, certificates, large load service, tariffs)",
+  "url": "https://puc.sd.gov/Dockets/Electric/2026/default.aspx",
+  "what": "Use batches/us-sd/harvest/psc_dockets.json and .md from scopes/us-sd/harvest_psc.py. It reads the 2024, 2025 and 2026 electric year pages, the docket page of every docket that is about generation, a plant, a large load or a data center, the filed PDFs of the first few documents of each, and the seed dockets EL26-031 (Hub City Energy Park, filed 2026-10-02), EL25-028 and EL24-021 (the Toronto plant), EL25-022 and EL25-032 (Leola data center), EL26-024, EL26-021, EL26-008, EL25-015, EL25-030. The pages are static and open without a login.",
+  "proof": {
+   "kind": "html",
+   "expect": "EL26-031"
+  }
+ },
+ {
+  "id": "puc-ten-year-plans",
+  "name": "PUC ten-year plans of the electric utilities (biennial energy facility plans)",
+  "url": "https://puc.sd.gov/10utilityyearplan/default.aspx",
+  "what": "harvest_psc.py adds each utility's newest ten-year plan to psc_dockets.json as a docket named TEN-YEAR-PLAN-<utility>-<year> and reads the plan for planned plants and retirements. Black Hills, Montana-Dakota, NorthWestern, Otter Tail and Xcel 2026, Basin Electric 2024.",
+  "proof": {
+   "kind": "html",
+   "expect": "Plan"
+  }
+ },
+ {
+  "id": "puc-siting",
+  "name": "PUC energy conversion facility siting permits (100 MW and larger) and the Local Review Committee notices",
+  "url": "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx",
+  "what": "A plant of 100 MW or more needs a PUC permit under SDCL 49-41B; below that threshold only the air permit and local approvals exist. Read the docket page and every filing of each such docket. Hub City Energy Park (EL26-031) names three turbines and 131 MW, with the intervention deadline of 2026-12-01.",
+  "proof": {
+   "kind": "html",
+   "expect": "Hub City"
+  }
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list for South Dakota electric power facilities",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=SD&p_sic=4911&p_act=Y",
+  "what": "A cross-check of the permit lists, never a citation for a plant value. get_facilities answers with Message Working, which is normal; get_qid pages through the rows. harvest_permits.py reads 22 active SIC 4911 facilities and lists any the registry lacks (Deer Creek is ECHO only).",
+  "proof": {
+   "kind": "json",
+   "expect": "Results"
+  }
+ },
+ {
+  "id": "queues-miso",
+  "name": "MISO generator interconnection queue (Otter Tail Power, Xcel, MRES and Great River Energy territory)",
+  "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+  "what": "Use batches/us-sd/harvest/queues.json from pull_queues.py --state SD (68 rows for South Dakota, 3 gas or oil and 18 with the fuel hidden on 2026-12-08). Answer every live request under queues. J3941 (1,144 MW gas, Deuel County, Astoria 345 kV) is not Astoria's existing plant.",
+  "proof": {
+   "kind": "json",
+   "expect": "projectNumber",
+   "sample": "https://www.misoenergy.org/api/giqueue/getprojects"
+  }
+ },
+ {
+  "id": "queues-spp",
+  "name": "SPP generator interconnection active queue (Basin Electric, NorthWestern and Western Area territory)",
+  "url": "https://opsportal.spp.org/Studies/GIActive",
+  "what": "pull_queues.py reads the open CSV https://opsportal.spp.org/Studies/GenerateActiveCSV (13 South Dakota rows, 1 gas on 2026-12-08: ERAS-2025-035, the 127.7 MW Aberdeen combustion turbine).",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "queues-wapa-ugp",
+  "name": "Western Area Power Administration Upper Great Plains generator interconnection queue",
+  "url": "https://www.wapa.gov/transmission/interconnection/interconnection-projects/",
+  "what": "Western posts interconnection project pages for its regions and runs its own queue on OASIS. No script reads it. Open the Interconnection Projects page and the Upper Great Plains OASIS pages by hand and answer it under queues as market WAPA UGP.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person opens the Western Area Power Administration Interconnection Projects page and its OASIS page for the Upper Great Plains region and lists every gas or oil request in South Dakota, or writes that none is posted. The OASIS site asks for a registered user for the queue file; no script signs in."
+ },
+ {
+  "id": "irp-plans",
+  "name": "South Dakota utility, cooperative and agency resource plans",
+  "url": "https://puc.sd.gov/10utilityyearplan/default.aspx",
+  "what": "Use scopes/us-sd/irp_plans.json: the PUC ten-year plans of Black Hills, Xcel, NorthWestern, Otter Tail, Montana-Dakota and Basin, with the Minnesota resource plan landing pages for Otter Tail, Xcel and MRES, and none found for East River, Heartland and Western. Read in full by irp_plans.py.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+  }
+ },
+ {
+  "id": "local-records",
+  "role": "local_records",
+  "name": "City and county meeting records (agendas, packets, minutes, rezonings, conditional use permits, data center ordinances)",
+  "url": "https://www.aberdeen.sd.us/AgendaCenter",
+  "what": "Use batches/us-sd/harvest/local_records.md from scopes/us-sd/harvest_local.py: the Aberdeen Agenda Center (council, planning commission, zoning), Brookings County Agenda Center, Watertown CivicWeb, Pennington County CivicWeb (Word agendas), the Brookings Legistar calendar, Minnehaha County commission, Rapid City council and planning, and Brown County planning and zoning, every file since 2024-01-01 searched for each GEM plant, lead and power or data center term. Opened for every lead and every in-development plant. Aberdeen is considering an ordinance that bans data centers.",
+  "proof": {
+   "kind": "html",
+   "expect": "Agenda Center"
+  },
+  "human_wall": "Sioux Falls (city council and planning commission), the Brown County commission, Deuel County, Beadle County and Huron, Codington County, Clay County and Vermillion, and the small counties near Leola have no archive a script reaches (siouxfalls.gov loads only in a browser, deuelcounty.org and beadlesd.com refuse connections, Legistar answers 403). A person (or the sweep, by hand, for the leads in that county only) opens each body's meeting page and searches for the plant or lead name."
+ },
+ {
+  "id": "sd-large-load-law",
+  "name": "South Dakota large load law and rules (SDCL 49-34A-56, 2026 SB 135, PUC large load page)",
+  "url": "https://puc.sd.gov/pucevents/LargeLoad.aspx",
+  "what": "Read the large load statute, the 2026 act that makes utilities keep separate service terms for a data center of 10 MW or more, and the commission's large load page. The commission says it does not site data centers and only permits a data center's own generation or transmission, so on-site generation shows in the air permit and local records, not the commission.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M newest monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Read the Operating, Planned, Retired and Canceled or Postponed sheets for South Dakota in the newest file (work/eia/) and account for every gas or oil plant of 50 MW or more that GEM does not list.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "South Dakota data center gas generation and backup fleets",
+  "url": "https://www.cleanview.co/data-centers/south-dakota",
+  "what": "Use work/permits/_data_centers.md from data_center_fleets.py --state 'South Dakota', then the news and filings for the Leola Data Center (Montana-Dakota), the Sioux Falls and Aberdeen proposals and the Deuel County plant for the Toronto campus. Cleanview is a lead site and never the only support for a value.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "industrial-cogeneration",
+  "name": "Industrial cogeneration and captive plants in South Dakota (ethanol, meat packing, cement, Black Hills mills)",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "From the EIA-860M operating sheet and the DANR registry by NAICS, list every industrial site with gas or oil generators at 50 MW summed nameplate and settle each as an add, in GEM, or under threshold.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "state-news",
+  "name": "South Dakota news for power plant and data center announcements (South Dakota Searchlight, Argus Leader, Rapid City Journal, Aberdeen News, Watertown Public Opinion, Dakota News Now)",
+  "url": "https://southdakotasearchlight.com/?s=natural+gas",
+  "what": "Search each for gas plant, power plant, data center and generator since 2024-01-01 and chase every story to the primary document.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

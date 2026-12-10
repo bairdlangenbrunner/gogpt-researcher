@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "plant_id": "L100000401715",
+  "plant_name": "Carl Bailey power station",
+  "state": "Arkansas",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T18:15:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402461",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "retired",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "retired",
+       "year": 2024,
+       "period": "October",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M lists retirement month 10, year 2024."
+      }
+     ],
+     "note": "Status stays retired.\n\nStatus:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, Plant ID 202, Carl Bailey, generator 1. It shows a nameplate of 120.0 MW, operating year 1966, retirement month 10 and retirement year 2024."
+    },
+    "Retired year": {
+     "value": "2024",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Retired year 2024.\n\nWhere to find it:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, Plant ID 202, generator 1. Retirement Year reads 2024 and Retirement Month reads 10, which is October."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/0154-AOP-R7.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/0154-AOP-R7.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nWhere to find it:\n- Open the Title V air permit 0154-AOP-R7 at https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/0154-AOP-R7.pdf. The introduction says a modification approved on 5 February 2018 allowed a new Stand-by Diesel generator engine, rated 752 bhp and 500 kW, as plant backup.\n- That small engine is a separate source. The 120 MW steam unit supplies the grid, so no is correct for it. The permit is old and the unit is retired, so this only shows the design, not current use."
+    }
+   },
+   "not_found": [],
+   "notes": "Retired October 2024 per EIA. Backup Power no from the air permit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402461",
+   "concern_type": "Retired year",
+   "question": "Should Carl Bailey unit 1 get retired year 2024 and a dated retirement step?",
+   "finding": "GEM shows the unit as retired with no retired year. The EIA-860M table for October 2026 lists it as retired in October 2024.",
+   "recommendation": "Add retired year 2024 with a retirement milestone for October 2024, using the EIA table as the source.",
+   "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Retired, Plant ID 202, Carl Bailey, generator 1. Retirement Month 10, Retirement Year 2024, nameplate 120.0 MW, operating year 1966. Brief value for retired year is blank, so this is an addition. A web search found one article that calls the plant shut down in 2020 and another that calls it decommissioned, so the two dates conflict. The EIA table is the only dated source I could open.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Retired year": "2024"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Retired year"
+   ],
+   "outcome": "verified",
+   "note": "Retired sheet row read."
+  },
+  {
+   "url": "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/Air/0154-AOP-R7.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Permit text, stand-by diesel engine."
+  },
+  {
+   "url": "https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/",
+   "used_for": [
+    "MISO R1016 lead"
+   ],
+   "outcome": "not relevant",
+   "note": "For this row the MISO queue data service at https://www.misoenergy.org/api/giqueue/getprojects was read. The R1016 entry is a 122 MW request with fuel not shown at the Bailey 161 kV substation, queued 2022 and in service 2023. A USDA environmental assessment for the Bailey solar facility near Augusta suggests it is the Woodruff County solar project, not a gas unit."
+  }
+ ]
+}

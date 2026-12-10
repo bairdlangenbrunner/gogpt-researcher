@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "plant_id": "L100000402456",
+  "plant_name": "Valero Refinery cogeneration Unit 1 power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:50:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403899",
+   "unit_name": "GT 1",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130",
+      "https://www.valero.com/node/149"
+     ],
+     "verifications": [
+      {
+       "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Energy Commission docket 01-AFC-05C, filing 268938 of March 4, 2026: Notice of Cold Layup Plan Submittal for the Valero Benicia Cogeneration Unit."
+      },
+      {
+       "url": "https://www.valero.com/node/149",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Valero Benicia refinery page: processing units idled in phases from the first quarter of 2026, full idling completed in April 2026; lists a 50 MW cogeneration system."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the Energy Commission filing of March 4, 2026 at https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130. It is a one page letter from Valero Benicia titled Notice of Cold Layup Plan Submittal for the Valero Benicia Cogeneration Unit, docket 01-AFC-05C. Valero's refinery page at https://www.valero.com/node/149 says the refinery units were idled in phases with full idling in April 2026. Cold layup is a shutdown that keeps the unit for a possible restart, which is mothballed in the tracker. The two documents come from the same owner, so this status change rests on one publisher and is yellow. The federal generator file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists GT 1 as operating; it lags owner filings.",
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2026,
+       "period": "March",
+       "sources": [
+        "https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130"
+       ],
+       "note": "Valero Benicia filed a Notice of Cold Layup Plan for the cogeneration unit with the Energy Commission on March 4, 2026"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "March 4, 2026: Valero Benicia filed a Notice of Cold Layup Plan for the cogeneration unit with the California Energy Commission, docket 01-AFC-05C. The refinery was fully idled in April 2026.\n\nhttps://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130\nhttps://www.valero.com/node/149",
+     "refs": [
+      "https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130",
+      "https://www.valero.com/node/149"
+     ],
+     "verifications": [
+      {
+       "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Energy Commission docket 01-AFC-05C, filing 268938 of March 4, 2026: Notice of Cold Layup Plan Submittal for the Valero Benicia Cogeneration Unit."
+      },
+      {
+       "url": "https://www.valero.com/node/149",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Valero Benicia refinery page: processing units idled in phases from the first quarter of 2026, full idling completed in April 2026; lists a 50 MW cogeneration system."
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Status Detail is new text for the top of the box. The box is empty in the export.",
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2026,
+       "period": "March",
+       "sources": [
+        "https://efiling.energy.ca.gov/GetDocument.aspx?tn=268938&DocumentContentId=106130"
+       ],
+       "note": "Valero Benicia filed a Notice of Cold Layup Plan for the cogeneration unit with the Energy Commission on March 4, 2026"
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Planned retire",
+    "Retired year"
+   ],
+   "notes": "EIA still lists the unit as operating. Valero's own page says all refinery processing units were idled by April 2026 and that the 50 MW cogeneration system exists. I found no document that says whether the cogeneration unit still runs. I did not find a document that states whether this unit is a backup power unit. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no backup column. The unit is a grid-connected generator, so the value no looks right, but no document says so."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Operating row for GT 1 quoted."
+  },
+  {
+   "url": "https://www.valero.com/node/149",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page mentions the cogeneration system and idling."
+  },
+  {
+   "url": "https://www.eenews.net/articles/valero-to-begin-idling-bay-area-refinery-in-february/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page loads and names Benicia."
+  }
+ ]
+}

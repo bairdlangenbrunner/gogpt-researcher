@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "lane": "monitor",
+    "scope": {
+      "country": "United States",
+      "state": "Wyoming",
+      "postal": "wy",
+      "kind": "state",
+      "slug": "wyoming",
+      "quarter": "q4-2026",
+      "csv": "scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-02T10:42:47-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 9
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001028285",
+      "monitor_kind": "existing_plant",
+      "monitor_reason": "Two 48 MW PacifiCorp gas queue rows at the Naughton substation are each under the 50 MW add threshold, so they are watched and not added.",
+      "recheck_by": "2027-01",
+      "watch_case": "under_threshold",
+      "capacity_mw": 48,
+      "refs": {
+        "links": [
+          "https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000104285",
+      "plant_name": "Naughton Power Plant",
+      "country": "United States",
+      "unit_name": "Unit 1, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The Berkeley Lab queue file, sheet '03. Complete Queue Data', lists C2-48 as PacifiCorp gas, 48 MW, active, in Lincoln County, queued May 3, 2022, in service date April 16, 2031, point of interconnection 'Naughton substation', 'LGIA executed 9/25/2025'. It lists PIS005 as PacifiCorp gas, 48 MW, operational, queued May 12, 2022, in service date July 3, 2023, same substation, 'PLGIA signed 5/3/2023'. Neither row names a plant or technology. The 48 MW size is less than half of one of the converted units, so they are not the coal to gas conversion. Recheck for a source that names the unit and its size.",
+      "record_id": "L100000104285:G100001028285:monitor-1"
+    },
+    {
+      "plant_name": "Jupiter Star Data Center power station",
+      "gem_plant_id": "",
+      "watch_case": "no_generation",
+      "recheck_by": "2027-03",
+      "monitor_kind": "new_to_tracker",
+      "irp": false,
+      "owner": "Jupiter Star Holding, LLC",
+      "capacity_mw": "",
+      "refs": {
+        "links": [
+          "https://webapi.legistar.com/v1/laramiecounty/Matters/19025/Attachments/18395/File",
+          "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://webapi.legistar.com/v1/laramiecounty/Matters/19025/Attachments/18395/File",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Laramie County Planning Commission staff report for September 10, 2026 on the Project Tembo HUB-1 office. The applicant is Jupiter Star Holding, LLC. Verifier passed on Jupiter Star and Tembo."
+        },
+        {
+          "url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Cowboy State Daily article of July 8, 2026 reporting that Google is the owner behind the Jupiter Star data center project south of Cheyenne, renamed Project Tembo. Verifier passed on Jupiter Star and Google."
+        }
+      ],
+      "researcher_notes": "Jupiter Star Holding, a Google company, is building the Project Tembo data center south of Cheyenne, once called Project Jade. A Laramie County staff report for September 10, 2026, https://webapi.legistar.com/v1/laramiecounty/Matters/19025/Attachments/18395/File, covers its first office building. A Cowboy State Daily article of July 8, 2026 names Google as the owner. The state air permit system has a facility for Jupiter Star Data Center with two applications, A0020371 and A0020495, for permit P0041642, but no documents are posted yet, so no generator count or size is known. Its main power is the BFC Power and Cheyenne Power Hub plant already in GEM. Recheck when the permit documents appear.",
+      "source_task": "wy-datacenters",
+      "record_id": "us-wy:plant:monitor-1",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "Jupiter Star Holding, a Google company, is building the Project Tembo data center south of Cheyenne, once called Project Jade."
+    },
+    {
+      "plant_name": "City of Gillette CT2 combustion turbine",
+      "gem_plant_id": "",
+      "watch_case": "under_threshold",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "City of Gillette",
+      "capacity_mw": "40",
+      "refs": {
+        "links": [
+          "https://www.gillettewy.gov/files/assets/public/v/1/utilities/electrical-services/documents/2025-integrated-resource-plan-irp-draft.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.gillettewy.gov/files/assets/public/v/1/utilities/electrical-services/documents/2025-integrated-resource-plan-irp-draft.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "City of Gillette 2025 integrated resource plan draft for the Western Area Power Administration, 25 PDF pages. The verifier found CT2 and Wyodak. Page 9 says the city bought the 40 MW simple cycle gas turbine CT2 in 2014 and that it sits at the Wyodak Energy Complex."
+        }
+      ],
+      "researcher_notes": "The City of Gillette 2025 plan draft says on page 9 that the city bought a 40 MW simple cycle gas turbine called CT2 in 2014. It says CT2 began operating in 2009 and sits at the Wyodak Energy Complex near Gillette. Page 11 lists it as Combustion Turbine 2, 40 MW, natural gas. GEM has no unit with this name. At 40 MW it is under the 50 MW threshold on its own. Black Hills Power is said to own a similar 40 MW turbine at the same complex, but no plan read here names it. If the two are treated as one site they would pass 50 MW. That is a call for the reviewer of the Neil Simpson and Wyodak plants. The Campbell County Board of Commissioners agendas and packets (43 files, read December 1, 2026) name no Wyodak turbine and no new gas unit.",
+      "source_task": "wy-plans",
+      "record_id": "us-wy:plant:monitor-2",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The City of Gillette 2025 plan draft says on page 9 that the city bought a 40 MW simple cycle gas turbine called CT2 in 2014."
+    },
+    {
+      "plant_name": "PacifiCorp 2025 IRP Update proxy gas turbines",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-04",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "PacifiCorp",
+      "capacity_mw": "2223",
+      "refs": {
+        "links": [
+          "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PacifiCorp final 2025 plan update of March 31, 2026, 273 PDF pages. The verifier found the phrases ceased coal operations and proxy combined cycle. Action plan item 1c on PDF page 167 says Naughton Units 1 and 2 ceased coal operations on December 31, 2025. Page 16 gives 1,370 MW of proxy combined cycle and 853 MW of proxy frame gas turbines."
+        }
+      ],
+      "researcher_notes": "The PacifiCorp final 2025 plan update of March 31, 2026 adds proxy gas from 2035. Table 7.3 on PDF page 99 lists 1,370 MW of combined cycle and 853 MW of peaking gas for Utah, Idaho, Wyoming and California together. Page 16 calls them proxy combined cycle and proxy frame gas turbines. Table 5.1 on PDF page 66 lists Wyoming East as one possible location among others, and no gas at Goshen. No table names a site. Recheck when the 2027 plan is filed.",
+      "source_task": "wy-plans",
+      "record_id": "us-wy:plant:monitor-3",
+      "country": "United States",
+      "fields": {},
+      "monitor_reason": "The PacifiCorp final 2025 plan update of March 31, 2026 adds proxy gas from 2035."
+    },
+    {
+      "plant_name": "Cheyenne Light Cheyenne reciprocating engines, 2029",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Cheyenne Light Fuel & Power",
+      "capacity_mw": "36",
+      "refs": {
+        "links": [
+          "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf",
+          "https://dms.wyo.gov/OpenAttachment.aspx?file=PuringtonE_29241_063020260249.26PM_3-Exhibit%201%20-%20Direct%20Testimony%20of%20Amanda%20M%20Thames.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The 2026 Cheyenne Light resource plan filed with the Wyoming Public Service Commission on June 30, 2026 in docket 20003-275-EA-26. PDF page 137, printed page 137,, section 8.7, says the preferred plan adds 122 MW: 36 MW of reciprocating engines and 50 MW of energy storage in 2029 and 36 MW of reciprocating engines in 2033. PDF page 140 says the 36 MW of engines and the 50 MW of storage will likely be located in Cheyenne and are targeted for service in 2029. The verifier passed on the engine sentence and on the Cheyenne sentence."
+        },
+        {
+          "url": "https://dms.wyo.gov/OpenAttachment.aspx?file=PuringtonE_29241_063020260249.26PM_3-Exhibit%201%20-%20Direct%20Testimony%20of%20Amanda%20M%20Thames.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Direct testimony of Amanda Thames, Exhibit 1 in the same docket. PDF page 26, lines 19 to 21, says the preferred portfolio is 36 MW of RICE generation and 50 MW of battery storage installed in 2029. The verifier passed."
+        }
+      ],
+      "researcher_notes": "The 2026 Cheyenne Light resource plan picks 36 MW of natural gas reciprocating engines for 2029 in its preferred plan. Section 8.7 on PDF page 137 says the plan calls for 36 MW of engines and 50 MW of energy storage in 2029. Page 140 says the units will likely be located in Cheyenne and that the company expects to file for commission approval to build in the second half of 2026 or the first half of 2027. No site, vendor, engine model or owner other than the utility is named anywhere in the plan, the testimony or the busbar cost study. The engines are 36 MW alone, under the 50 MW add threshold, and the company has not asked the commission for approval yet. The 2029 and 2033 engine tranches are separate years and are not one project. Recheck when the construction approval filing appears. If it names a site or a total of 50 MW or more at one site, add it then.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:monitor-4",
+      "monitor_reason": "The 2026 Cheyenne Light resource plan picks 36 MW of natural gas reciprocating engines for 2029 in its preferred plan."
+    },
+    {
+      "plant_name": "Cheyenne Light Cheyenne reciprocating engines, 2033",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Cheyenne Light Fuel & Power",
+      "capacity_mw": "36",
+      "refs": {
+        "links": [
+          "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The 2026 Cheyenne Light resource plan filed with the Wyoming Public Service Commission on June 30, 2026 in docket 20003-275-EA-26. PDF page 137, printed page 137,, section 8.7, says the preferred plan adds 122 MW: 36 MW of reciprocating engines and 50 MW of energy storage in 2029 and 36 MW of reciprocating engines in 2033. PDF page 140 says the 36 MW of engines and the 50 MW of storage will likely be located in Cheyenne and are targeted for service in 2029. The verifier passed on the engine sentence and on the Cheyenne sentence."
+        }
+      ],
+      "researcher_notes": "The 2026 Cheyenne Light resource plan picks a second 36 MW of natural gas reciprocating engines for 2033 in its preferred plan. Section 8.7 on PDF page 137 says the preferred plan includes 36 MW of engines in 2033. The action plan on PDF pages 137 and 138 says the company will pursue only the 2029 resources now and keep evaluating the rest of the need in 2033 and 2034. No site is named. The tranche is under the 50 MW add threshold and is not committed. Recheck when the next resource plan or a construction approval filing names it.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:monitor-5",
+      "monitor_reason": "The 2026 Cheyenne Light resource plan picks a second 36 MW of natural gas reciprocating engines for 2033 in its preferred plan."
+    },
+    {
+      "plant_name": "Cheyenne Light Wygen II coal to gas conversion",
+      "gem_plant_id": "L100000104290",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Cheyenne Light Fuel & Power",
+      "capacity_mw": "90",
+      "refs": {
+        "links": [
+          "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "The 2026 Cheyenne Light resource plan filed with the Wyoming Public Service Commission on June 30, 2026 in docket 20003-275-EA-26. PDF page 137, printed page 137,, section 8.7, says the preferred plan adds 122 MW: 36 MW of reciprocating engines and 50 MW of energy storage in 2029 and 36 MW of reciprocating engines in 2033. PDF page 140 says the 36 MW of engines and the 50 MW of storage will likely be located in Cheyenne and are targeted for service in 2029. The verifier passed on the engine sentence and on the Cheyenne sentence."
+        },
+        {
+          "url": "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Table 08-7 on PDF page 121 of the same plan lists 90 MW Wygen II NG in 2040 for the base plan and every other standard scenario. PDF page 84, Table 05-13, gives the conversion assumptions: earliest feasible installation 2030, 86 MW net summer and winter. The verifier passed on the text Wygen II NG."
+        }
+      ],
+      "researcher_notes": "The 2026 Cheyenne Light resource plan lists a 90 MW natural gas conversion of the Wygen II coal unit in 2040 in the capacity expansion results of its base plan and of every standard and joint scenario. Table 08-7 on PDF page 121 shows minus 90 MW Wygen II and 90 MW Wygen II NG in 2040 for all five standard scenarios. Table 08-16 on PDF page 134 shows it again. The preferred plan in section 8.7 on PDF page 137 covers only the near term need period through 2033 and lists only engines and storage, so the conversion is a long range model result and not a chosen project. The model picked conversion over adding carbon capture, but the earliest feasible date the plan gives is 2030 on PDF page 84, Table 05-13, with 86 MW net. GEM has Wygen II as a single coal unit of 95 MW operating. The reviewer may stage a Wygen II timepoint 2 gas unit with status announced and year 2040 if the base plan counts as an announcement. The call here is that nothing is committed.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:monitor-6",
+      "monitor_reason": "The 2026 Cheyenne Light resource plan lists a 90 MW natural gas conversion of the Wygen II coal unit in 2040 in the capacity expansion results of its base plan and of every standard and joint scenario"
+    },
+    {
+      "plant_name": "Cheyenne Light alternative portfolio engines, 2034 and later",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Cheyenne Light Fuel & Power",
+      "capacity_mw": "71",
+      "refs": {
+        "links": [
+          "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Table 08-7 on PDF page 121 shows 71 MW RICE in 2034 for the base plan and 107 MW RICE in 2029 for the high load portfolio. Table 08-9 on PDF page 123 and Table 08-14 on PDF page 128 show the other engine builds. The verifier passed on 71 MW RICE."
+        }
+      ],
+      "researcher_notes": "The base plan on PDF page 121, Table 08-7, adds 71 MW of reciprocating engines in 2034. Other portfolios in Tables 08-7, 08-9 and 08-14 add engines as follows. The high gas portfolio adds 36 MW in 2034. The low load portfolio adds 36 MW in 2034. The high load portfolio adds 107 MW in 2029, 71 MW in 2033, 36 MW in 2034 and 36 MW in 2036. The three carbon capture portfolios on PDF page 123 add 71 MW in 2032 and 36 MW in 2034 and 2036. The alternative standalone portfolio on PDF page 128 adds 71 MW in 2029, 36 MW in 2033 and 71 MW in 2034. None names a site or a developer and none is in the preferred plan, which defers the 2033 and 2034 need to later plans, PDF page 138,. Recheck with the next plan.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:monitor-7",
+      "monitor_reason": "The base plan on PDF page 121, Table 08-7, adds 71 MW of reciprocating engines in 2034."
+    },
+    {
+      "plant_name": "Cheyenne Light large power customer combined cycle, 2029",
+      "gem_plant_id": "",
+      "watch_case": "not_committed",
+      "recheck_by": "2027-06",
+      "monitor_kind": "new_to_tracker",
+      "irp": true,
+      "owner": "Cheyenne Light Fuel & Power",
+      "capacity_mw": "649",
+      "refs": {
+        "links": [
+          "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://dms.wyo.gov/OpenAttachment.aspx?file=rphett_18175_070120261152.32AM_Attachment%20AMT-1%20-%202026%20Cheyenne%20Light%20Integrated%20Resource%20Plan.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Table 08-11 on PDF page 125 lists 649 MW CCCT and 600 MW Wind in 2029 for the large power side of the joint portfolio. PDF page 60 says the preferred portfolio does not provide capacity resources for use by large power customers. The verifier passed on both strings."
+        }
+      ],
+      "researcher_notes": "In the joint Cheyenne Light and large power customer portfolio, the large power side selects a 649 MW combined cycle turbine and 600 MW of wind in 2029, Table 08-11 on PDF page 125 and Table 08-16 on PDF page 134,. The standalone large power portfolio selects 214 MW of engines, 200 MW of batteries and 600 MW of wind in 2029. These are model runs for data center customers. PDF page 60 says the preferred portfolio does not provide capacity resources for use by large power customers, who must manage and pay for their own capacity. PDF page 124 says specific resources will keep being evaluated with those customers. The plan names no site. The 649 MW size matches the 649 MW, 6,300 Btu per kWh nominal net combined cycle in the busbar study but no project is named. GEM already has the Cheyenne Prairie expansion at 552 MW, announced, which may be the same load. Recheck with the next plan and the Cheyenne Prairie batch.",
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-wy:plant:monitor-8",
+      "monitor_reason": "In the joint Cheyenne Light and large power customer portfolio, the large power side selects a 649 MW combined cycle turbine and 600 MW of wind in 2029, Table 08-11 on PDF page 125 and Table 08-16 on "
+    }
+  ]
+}

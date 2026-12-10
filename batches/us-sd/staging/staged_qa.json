@@ -1,0 +1,547 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "South Dakota",
+      "postal": "sd",
+      "kind": "state",
+      "slug": "south-dakota",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-08T22:00:43-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 19
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001093568",
+      "concern_type": "Owner(s)",
+      "question": "Is NorthWestern Energy Group Inc the right owner of Aberdeen?",
+      "finding": "The commission application at https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf, executive summary says the plant will be owned and operated by NorthWestern Energy Public Service Corporation doing business as NorthWestern Energy. GEM shows NorthWestern Energy Group Inc.",
+      "recommendation": "Ask the project manager whether the holding company or the utility should be the owner. Leave the value as it is until then.",
+      "refs": {
+        "links": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-031/Application.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "NorthWestern Energy Public Service Corporation [100%]"
+      },
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "GEM's owner came from an EIA table in 2018. The EIA table for October 2026 names the entity NorthWestern Energy - (SD). A search of the entity list found no entity named NorthWestern Energy Public Service Corporation, and I did not search the full entity system.",
+      "record_id": "L100000402140:G100001093568:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "concern_type": "identity",
+      "question": "Should GEM's unit 3 keep its name when the federal table calls the two new turbines 3 and 4?",
+      "finding": "EIA lists generators 3 and 4 at Aberdeen as the two new 16 MW turbines due in December 2026. GEM's unit 3 is the Hub City Energy Park of 131.1 MW due in 2030.",
+      "recommendation": "Keep unit 3 for the Hub City Energy Park and add the two new turbines as units 5A and 5B, the names in the air permit.",
+      "refs": {},
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "The Hub City Energy Park is the Southwest Power Pool request ERAS-2025-035 and docket EL26-031. It does not match EIA generators 3 and 4, which belong to the replacement of unit 1.",
+      "record_id": "L100000402140:G100001093568:qa-identity-2"
+    },
+    {
+      "gem_unit_id": "G100001093568",
+      "concern_type": "Status",
+      "question": "Should the pre-construction date use the October 2025 notice of intent instead?",
+      "finding": "The notice of intent was filed on October 31, 2025 in docket EL25-038 and the application on October 2, 2026 in docket EL26-031.",
+      "recommendation": "Use October 2026 as proposed, because the manual dates pre-construction by the permit application.",
+      "refs": {
+        "links": [
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf",
+          "https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx"
+        ]
+      },
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "country": "United States",
+      "unit_name": "3",
+      "fields": {},
+      "researcher_notes": "The two dockets are at https://puc.sd.gov/commission/dockets/electric/2025/EL25-038/NoticeofIntent.pdf and https://puc.sd.gov/Dockets/Electric/2026/EL26-031.aspx.",
+      "record_id": "L100000402140:G100001093568:qa-status-3",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403256",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Aberdeen unit 2 be 60 MW instead of 82.0 MW?",
+      "finding": "NorthWestern's 2024 South Dakota resource plan lists Aberdeen 2 at 60 MW, and the state air permit's statement of basis rates each of its two turbines at 30 megawatts of electricity. The federal monthly table for October 2026 gives 82.2 MW, which is close to GEM's 82.0 MW.",
+      "recommendation": "Change the capacity of unit 2 to 60 MW and add the resource plan and the statement of basis to the capacity sources, because two documents from the owner and the state agree.",
+      "refs": {
+        "links": [
+          "https://northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "NorthWestern Energy's South Dakota 2024 integrated resource plan, 72 pages. Table 5 on page 20 lists Aberdeen 2 at 60 MW and Bob Glanzer at 58 MW. Page 25 says the 58.2-MW Bob Glanzer station has six 9.7-MW engines and that Aberdeen 2 is a Mitsubishi Power Aero FT8-3 turbine pair with a capacity of 60 MW. Page 50 holds the base case with a 55-MW CT Frame unit in 2034 and a 150-MW CCCT unit at the end of 2035."
+        },
+        {
+          "url": "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Statement of basis, Table 1-1, units 2A and 2B, FT8-3 turbines, each rated at 30 MWe."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "October 2026 table, Operating sheet, plant 3338, generator 2, 82.2 MW."
+        }
+      ],
+      "gem_plant_id": "L100000402140",
+      "plant_name": "Aberdeen power station",
+      "country": "United States",
+      "unit_name": "2",
+      "fields": {},
+      "researcher_notes": "Three documents give two figures for unit 2.\n\nOwner's plan\n- The 2024 resource plan at https://northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf, Table 5 on page 20, lists Aberdeen 2 at 60 MW, in service 2013. Page 25 calls it a Mitsubishi Power Aero FT8-3 Twin-Pac with a capacity of 60 MW and 56.4 MW accredited.\n\nState air permit\n- The statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004601302060&Document=Statement_of_Basis, Table 1-1, lists units 2A and 2B as the two FT8-3 turbines and says each is rated at 30 MWe.\n\nFederal table\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 3338 Aberdeen CT, generator 2, reads 82.2 MW.\n\nWhy I suggest 60 MW\n- The FT8-3 Twin-Pac is two gas turbines driving one generator, and both the owner and the permit put each turbine at 30 MW. No document explains the federal 82.2 MW.",
+      "record_id": "L100000402140:G100000403256:qa-capacity-4",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_unit_id": "G100001054699",
+      "concern_type": "conversion-link",
+      "question": "Should Lange II be marked as replacing the Ben French units?",
+      "finding": "The company testimony at https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf says Lange II 'will replace' the Ben French units that reach end of life in 2027.",
+      "recommendation": "Once Ben French power station, proposed as a new plant in this batch, is typed in, set Conversion/replacement on Lange II to replacement and give the Ben French turbine unit IDs.",
+      "refs": {
+        "links": [
+          "https://puc.sd.gov/commission/dockets/electric/2026/EL26-024/Exh5.pdf",
+          "https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station"
+        ]
+      },
+      "gem_plant_id": "L100001047892",
+      "plant_name": "Lange Generating Station",
+      "country": "United States",
+      "unit_name": "IC-Lange Generating 2",
+      "fields": {},
+      "researcher_notes": "Lange II is 99.6 MW and Ben French is about 100 MW of turbines, so the sizes line up. The company article at https://blackhillsenergy.com/positive-energy/Building-reliability-future-Lange-II-Generating-Station also says Lange II will replace the units.",
+      "record_id": "L100001047892:G100001054699:qa-conversion-link-1"
+    },
+    {
+      "gem_unit_id": "G100001030666",
+      "concern_type": "Status",
+      "question": "Should Toronto stay pre-construction after its Deuel County permit application was withdrawn?",
+      "finding": "The South Dakota Public Utilities Commission's order of November 9, 2026, voted on November 4, lets the owners withdraw their permit application without prejudice. In their motion of October 26, 2026 the owners say they have found a new site in a different county, will file a new application and will keep their place in the grid operator's queue.",
+      "recommendation": "Keep the status pre-construction and add the Status Detail line proposed for this unit. Move the point and the county once the new application names the site, and set the status to cancelled if no new application is filed by the next update.",
+      "refs": {
+        "links": [
+          "https://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx",
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf",
+          "https://puc.sd.gov/minutes/2026/1104.aspx",
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf",
+          "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Withdraw102626.pdf",
+          "https://www.misoenergy.org/api/giqueue/getprojects"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/minutes/2026/1104.aspx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Commission minutes of November 4, 2026. Electric item 4 for EL25-028 records the granted motion to withdraw the application."
+        },
+        {
+          "url": "https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Motion to extend the decision deadline in EL25-028. Paragraph 9 says the applicants are considering other sites."
+        }
+      ],
+      "gem_plant_id": "L100001025778",
+      "plant_name": "MRES Toronto Power Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Toronto lost its site but the owners say the project goes on.\n\nThe withdrawal\n- The docket page at https://puc.sd.gov/Dockets/Electric/2025/EL25-028.aspx lists '11/09/26 - Order Granting Withdrawal of Application Without Prejudice' and 'Docket Closed: 11/09/26'. The order is at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/EL25-028Withdraw.pdf.\n- The commission minutes for November 4, 2026 at https://puc.sd.gov/minutes/2026/1104.aspx, Electric item 4, record the vote to grant the motion, 3 to 0. So the vote was November 4 and the order November 9. The Status Detail line uses the order date that the docket shows.\n\nWhy the site changed\n- The June 30, 2026 motion at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Motion063026.pdf says, in paragraph 5, that Deuel County voters defeated the rezoning on June 2, 2026, and in paragraph 9 that the owners were considering other sites, including outside Deuel County. Paragraph 6 says Deuel County passed a one year moratorium on power plants from March 23, 2026.\n- The October 26, 2026 motion at https://puc.sd.gov/commission/dockets/electric/2025/EL25-028/Withdraw102626.pdf goes further. It says the owners 'have found a new site in a different county', that the site lets them 'continue their current position' in the grid operator's queue, and that they 'will file a new application'.\n\nPlace in the queue\n- The grid operator's queue file at https://www.misoenergy.org/api/giqueue/getprojects has request J3400: Deuel County, Astoria 345kV substation, 142.2 MW, simple cycle combustion turbine, fuel shown as Hybrid, queued March 20, 2024. The resource plan of Missouri River Energy Services, filed in Minnesota on July 1, 2026 at https://efiling.web.commerce.state.mn.us/documents/%7BA0671E9F-0000-C915-93D0-CA077F4E0A3B%7D/download?contentSequence=0&rowIndex=35&r=2, describes Toronto as a 142 MW natural gas turbine on pages 18 and 33. The size, the place and the owners' words about keeping their queue position make J3400 this plant's request. The queue row does not name the owner.\n\nOther facts\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Planned sheet, plant 69102 Toronto Power Plant, lists four 36.3 MW turbines, 145.2 MW, planned for December 2029. The plant and generator codes go in Other IDs by hand.\n- No new county, site or application had been published by December 8, 2026. I searched the commission's 2026 docket list, the owners' project page and news.",
+      "record_id": "L100001025778:G100001030666:qa-status-1",
+      "concern_type_raw": "status",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001054723",
+      "concern_type": "location",
+      "question": "Can the point for this modeled NorthWestern gas unit stay approximate?",
+      "finding": "The 2024 NorthWestern resource plan names no site for the 55 MW unit. I found no address, parcel or permit for it, so the point could not be improved.",
+      "recommendation": "Leave the point as it is and keep the accuracy approximate. Check again if NorthWestern names a site.",
+      "refs": {
+        "links": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047907",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The resource plan at https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf, the whole Section 8 and Section 9, which name no site.\n- The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, page 3, which names only the Aberdeen 3 site.\n- The state air permit registry export for South Dakota, which has no permit for this unit.\n- I did not run a satellite look because there is no named place to look at.\n\nCity:\n- No document places the unit, so City stays blank.",
+      "record_id": "L100001047907:G100001054723:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001054723",
+      "concern_type": "existence",
+      "question": "Is this 55 MW plan placeholder still a real project?",
+      "finding": "The 2024 resource plan only models a 55 MW frame turbine in 2034. The 2026 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf lists no such unit and lists the Aberdeen 3 project instead.",
+      "recommendation": "Leave the placeholder as announced and check it again when NorthWestern files its next South Dakota resource plan.",
+      "refs": {
+        "links": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001047907",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 1",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf, page 50, Section 8.1 for the 55-MW CT Frame in 2034, and page 66, Section 9.3, which says NorthWestern may fill any shortfall through a request for proposals, a purchase contract or an opportunity resource, so nothing is committed.\n- https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, page 3, the Aberdeen 3 paragraph.\n\nFederal table\n- The EIA-860M table for October 2026, Canceled or Postponed sheet, lists NorthWestern plant 7956 'Future CT' with two 28 MW gas generators, 56 MW, with no site or year. It may be an earlier form of this modeled unit. No document ties the two.",
+      "record_id": "L100001047907:G100001054723:qa-existence-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092805",
+      "concern_type": "location",
+      "question": "Can the point for this modeled NorthWestern gas unit stay approximate?",
+      "finding": "The 2024 NorthWestern resource plan names no site for the 150 MW unit. I found no address, parcel or permit for it.",
+      "recommendation": "Leave the point as it is and keep the accuracy approximate. Check again if NorthWestern names a site.",
+      "refs": {
+        "links": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001082471",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf, Sections 8 and 9, which name no site.\n- https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, which names only the Aberdeen 3 site.\n- The state air permit registry, which has no permit for it.\n- No satellite look was done because no place is named.\n\nCity:\n- No document places the unit, so City stays blank.",
+      "record_id": "L100001082471:G100001092805:qa-location-1",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100001092805",
+      "concern_type": "existence",
+      "question": "Is this 150 MW plan placeholder still a real project?",
+      "finding": "The 2024 resource plan only models a 150 MW combined cycle unit at the end of 2035, and says the capacity is not needed until the early 2040s. The 2026 ten-year plan lists no such unit.",
+      "recommendation": "Leave the placeholder as announced and check it again when NorthWestern files its next South Dakota resource plan.",
+      "refs": {
+        "links": [
+          "https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf"
+        ]
+      },
+      "gem_plant_id": "L100001082471",
+      "plant_name": "NorthWestern Energy 2024 IRP power station 2",
+      "country": "United States",
+      "unit_name": "1 IRP",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- https://www.northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf, page 50, Section 8.1, and page 66, Section 9.3, which says any shortfall may be filled by a request for proposals, a purchase contract or an opportunity resource.\n- https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf, page 3.",
+      "record_id": "L100001082471:G100001092805:qa-existence-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403252",
+      "concern_type": "Planned retire",
+      "question": "Should unit 4 planned retirement be 2045 or the EIA year 2029?",
+      "finding": "Xcel's 2026 South Dakota ten-year plan gives 2045 for unit 4 and 2041 for the two older units. The EIA October 2026 file gives 2029 for unit 4 and 2040 for the older units.",
+      "recommendation": "Use the Xcel years 2041 and 2045 because they come from the owner's own filing. Ask the project manager to confirm.",
+      "proposed_value": {
+        "Planned retire": "2045"
+      },
+      "refs": {
+        "links": [
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Where to find it:\n- https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf page 6, Table 1, Projected Retirement Date row.\n- https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, Planned Retirement Year column.\n- Xcel calls the units 2, 3 and 4 while the export calls them 1, 2 and 4, so the match of units is implied.",
+      "record_id": "L100000402135:G100000403252:qa-planned-retire-1",
+      "checks": [
+        38,
+        43,
+        50
+      ],
+      "irp": true
+    },
+    {
+      "gem_unit_id": "",
+      "concern_type": "identity",
+      "question": "Should the Angus Anson units 1, 2 and 4 be renamed and resized to Xcel's units 2, 3 and 4?",
+      "finding": "Xcel Energy's 2026 South Dakota ten-year plan names the three turbines units 2, 3 and 4 at 109, 109 and 168 MW. GEM names them 1, 2 and 4 at 120, 120 and 166 MW. The federal monthly table for October 2026 numbers them 1, 2 and 4 at 119.7, 119.7 and 166.3 MW.",
+      "recommendation": "Leave the unit names and capacities as they are, since they follow the federal table's nameplates. Use the plan's numbering only to match the retirement years proposed for these units.",
+      "refs": {
+        "links": [
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+          "ok": true,
+          "contains_value": false,
+          "name_found": true,
+          "note": "Xcel Energy's 2026 South Dakota ten-year plan. Page 5 (a table saved as a picture, read by eye) lists the Angus Anson plant with simple cycle units 2 and 3 at 109 MW each and unit 4 at 168 MW. Page 6 gives retirement dates of 2041 for units 2 and 3 and 2045 for unit 4. Page 7 lists the Lyon County combustion turbine, 420 MW, in Minnesota. The checker could not read the picture tables, so it passes only the names."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "October 2026 table, Operating sheet, plant 7237, generators 1, 2 and 4."
+        }
+      ],
+      "gem_plant_id": "L100000402135",
+      "plant_name": "Angus Anson power station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Where the figures sit\n- Xcel's ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf, page 5, Table 1, a table saved as a picture and read by eye, lists units 2 and 3 at 109 MW and unit 4 at 168 MW. Page 6 gives retirement years of 2041 for units 2 and 3 and 2045 for unit 4.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7237, lists generators 1 and 2 at 119.7 MW from 1994 and generator 4 at 166.3 MW from 2005.\n\nWhy I suggest no change\n- The plan's figures read as net ratings, and the federal table gives the generator nameplate, which GEM records. The two older units in the plan match GEM units 1 and 2 by age, so the retirement year of 2041 goes on those.",
+      "record_id": "L100000402135:plant:qa-identity-2",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000403789",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Astoria stay at 349.0 MW when Otter Tail's plans give 245 to 286 MW?",
+      "finding": "The federal monthly generator table for October 2026 gives a nameplate of 349.0 MW for Astoria Station. Otter Tail's 2027 to 2041 resource plan gives a summer rating of 245 MW and a 286 MW limit at the grid connection in cold weather, and its 2026 South Dakota ten-year plan lists 248 MW.",
+      "recommendation": "Leave the capacity at 349.0 MW, the generator nameplate. The Otter Tail figures are seasonal ratings and a grid limit, not the nameplate.",
+      "refs": {
+        "links": [
+          "https://efiling.web.commerce.state.mn.us/documents/%7B30DA2C9E-0000-CE96-B999-B1EEFB1BB29D%7D/download?contentSequence=0&rowIndex=8&r=5",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://efiling.web.commerce.state.mn.us/documents/%7B30DA2C9E-0000-CE96-B999-B1EEFB1BB29D%7D/download?contentSequence=0&rowIndex=8&r=5",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Appendix C, existing resources, of the same Otter Tail Power filing. Page 5 says Astoria Station, a Mitsubishi 501GAC combustion turbine near Astoria, South Dakota placed in service in 2021, has a summer rating of 245 MW and can reach its 286 MW interconnection limit in cold weather. The verifier loaded the saved copy of this address."
+        },
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Otter Tail Power's 2026 South Dakota ten-year plan. Table 3 on page 6 lists Astoria Station at 248 MW of natural gas and Lake Preston at 20.4 MW of fuel oil."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "October 2026 table, Operating sheet, plant 61144, generator 1, nameplate 349.0 MW."
+        }
+      ],
+      "gem_plant_id": "L100000402392",
+      "plant_name": "Astoria (Otter Tail) power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The federal table and the owner's plans give different kinds of numbers for the same turbine.\n\nFederal nameplate\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 61144 Astoria Station, generator 1, reads nameplate 349.0 MW, natural gas combustion turbine, operating April 2021.\n\nOwner's figures\n- Appendix C of Otter Tail's resource plan filed in Minnesota on May 15, 2026, at https://efiling.web.commerce.state.mn.us/documents/%7B30DA2C9E-0000-CE96-B999-B1EEFB1BB29D%7D/download?contentSequence=0&rowIndex=8&r=5, page 5, says Astoria Station is a Mitsubishi 501GAC combustion turbine with a summer rating of 245 MW that can reach its 286 MW interconnection limit in cold weather.\n- Otter Tail's 2026 South Dakota ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf, Table 3 on page 6, lists Astoria Station at 248 MW of natural gas.\n\nWhy I suggest no change\n- GEM records nameplate capacity. Neither Otter Tail document calls its figure a nameplate, and no document gives a nameplate other than 349 MW.",
+      "record_id": "L100000402392:G100000403789:qa-capacity-1",
+      "concern_type_raw": "capacity",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000414300",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Bob Glanzer stay at 69.0 MW when NorthWestern's plan gives six 9.7 MW engines for 58.2 MW?",
+      "finding": "The federal monthly generator table for October 2026 lists six engines of 11.5 MW, 69.0 MW, which is what GEM has. NorthWestern's 2024 South Dakota resource plan says the station has six 9.7 MW engines for 58.2 MW.",
+      "recommendation": "Leave the capacity at 69.0 MW, six engines of 11.5 MW, the generator nameplate in the federal table. Change it only if the air permit gives 9.7 MW as the generator nameplate.",
+      "refs": {
+        "links": [
+          "https://northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "NorthWestern Energy's South Dakota 2024 integrated resource plan, 72 pages. Table 5 on page 20 lists Aberdeen 2 at 60 MW and Bob Glanzer at 58 MW. Page 25 says the 58.2-MW Bob Glanzer station has six 9.7-MW engines and that Aberdeen 2 is a Mitsubishi Power Aero FT8-3 turbine pair with a capacity of 60 MW. Page 50 holds the base case with a 55-MW CT Frame unit in 2034 and a 150-MW CCCT unit at the end of 2035."
+        },
+        {
+          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "October 2026 table, Operating sheet, plant 65295, six generators of 11.5 MW."
+        }
+      ],
+      "gem_plant_id": "L100000409280",
+      "plant_name": "Bob Glanzer Generating Station",
+      "country": "United States",
+      "unit_name": "IC",
+      "fields": {},
+      "researcher_notes": "Two documents give different engine sizes.\n\nFederal table\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 65295, generators HG1 to HG6, each 11.5 MW, natural gas internal combustion engines, operating April 2022.\n\nOwner's plan\n- The 2024 South Dakota resource plan at https://northwesternenergy.com/docs/default-source/default-document-library/about-us/regulatory/south-dakota-irp-2024--12-03-24.pdf, page 25, says 'The 58.2-MW Bob Glanzer Generating Station' consists of six 9.7 MW engines. Table 5 on page 20 lists 58 MW with 56.9 MW accredited.\n\nWhy I suggest no change\n- The plan's 9.7 MW reads as the engine output used for planning. The federal table reports the generator nameplate, which is what GEM records. I found no permit page that states either figure as the nameplate.",
+      "record_id": "L100000409280:G100000414300:qa-capacity-1",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_unit_id": "G100000402029",
+      "concern_type": "location",
+      "question": "Is the Deer Creek point about 11 km from EIA's point?",
+      "finding": "GEM places the plant at 44.29083, -96.52667 and marks it exact. The EIA October 2026 table gives 44.39624, -96.53332 for the same plant code 56610. The air facility listing in EPA ECHO gives the address 20615 484th Ave, Elkton.",
+      "recommendation": "Check the point in satellite view and keep GEM's point if the plant is visible there.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401738",
+      "plant_name": "Deer Creek station",
+      "country": "United States",
+      "unit_name": "CCU1",
+      "fields": {},
+      "researcher_notes": "I did not run the location steps because the plant is marked exact. EIA file: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 56610.",
+      "record_id": "L100000401738:G100000402029:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100000413045",
+      "concern_type": "Fuel",
+      "question": "Should the fuel for Spirit Mound units 1 and 2 say distillate oil instead of heavy fuel oil?",
+      "finding": "GEM lists heavy fuel oil. The EIA table for October 2026 gives energy source DFO, which is distillate fuel oil. The air permit inspection report refers to '#2 fuel oil' in its fuel tanks.",
+      "recommendation": "Change the fuel on both units to 'fossil liquids: fuel oil' unless a Basin Electric document says residual oil is burned.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil liquids: fuel oil"
+      },
+      "gem_plant_id": "L100000408874",
+      "plant_name": "Spirit Mound Station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 6092, generators 1 and 2, column Energy Source Code, which reads DFO. Open the inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602700001&Document=Inspection. The description says 'Four on-site fuel tanks with a total capacity of about eight million gallons store #2 fuel oil.' I did not change the value because the brief limits this check to status and Backup Power.",
+      "record_id": "L100000408874:G100000413045:qa-fuel-1"
+    },
+    {
+      "gem_unit_id": "",
+      "concern_type": "Planned retire",
+      "question": "Should Spirit Mound get a planned retirement year when Basin Electric's 2026 plan stops counting it after 2035?",
+      "finding": "Basin Electric's 2026 optional resource plan counts Spirit Mound at 85 MW through summer 2035 and at zero from 2036, but says it plans on depreciable life and has made no retirement decision. Basin's 2024 South Dakota ten-year plan says no retirement is planned within ten years.",
+      "recommendation": "Leave the planned retirement blank. Check again when Basin Electric files its next full resource plan in Minnesota in October 2027.",
+      "refs": {
+        "links": [
+          "https://efiling.web.commerce.state.mn.us/documents/%7BD04A009F-0000-C415-B1B5-74B2533C247F%7D/download?contentSequence=0&rowIndex=1&r=4",
+          "https://puc.sd.gov/commission/commissionaction/10yearplan/BasinElectric2024.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://efiling.web.commerce.state.mn.us/documents/%7BD04A009F-0000-C415-B1B5-74B2533C247F%7D/download?contentSequence=0&rowIndex=1&r=4",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Basin Electric's optional integrated resource plan filed June 25, 2026 in Minnesota docket 25-266, public version. Page 8 and page 19 say Basin Electric submitted a 250MW interconnection request for a simple cycle natural gas project located in Brookings County, South Dakota, and expected a commitment decision in July 2026. The same sentences are in the South Dakota ten-year plan filing on page 105. The verifier loaded the saved copy of this address."
+        },
+        {
+          "url": "https://puc.sd.gov/commission/commissionaction/10yearplan/BasinElectric2024.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Basin Electric's 2024 South Dakota ten-year plan. Page 6 describes Spirit Mound (two fuel oil turbines of 67.5 MW each), Groton (two gas turbines, 188 MW winter) and says no retirement is planned within ten years."
+        }
+      ],
+      "gem_plant_id": "L100000408874",
+      "plant_name": "Spirit Mound Station",
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Where to find it\n- Basin Electric's optional resource plan filed June 25, 2026 in Minnesota docket 25-266, at https://efiling.web.commerce.state.mn.us/documents/%7BD04A009F-0000-C415-B1B5-74B2533C247F%7D/download?contentSequence=0&rowIndex=1&r=4, Exhibit A1 on page 10 and Exhibit A2 on page 11, carry the Spirit Mound figures. The footnote on page 30 says no formal retirement decision was made.\n- The 2024 ten-year plan at https://puc.sd.gov/commission/commissionaction/10yearplan/BasinElectric2024.pdf, page 6, says there are no retirement plans in the next ten years.\n\nWhy no year\n- A capacity table that stops counting a plant is a planning assumption, not a retirement date. The owner says in the same plan that it has not decided.",
+      "record_id": "L100000408874:plant:qa-planned-retire-2",
+      "concern_type_raw": "planned_retire",
+      "irp": true
+    },
+    {
+      "gem_unit_id": "G100000414072",
+      "concern_type": "Fuel",
+      "question": "Should Watertown unit 1 list natural gas as well as fuel oil?",
+      "finding": "GEM lists fuel oil only. The state permit documents say the turbine is fired with natural gas and distillate oil.",
+      "recommendation": "Change the fuel to 'fossil gas: natural gas, fossil liquids: fuel oil'. EIA lists only DFO, so keep fuel oil in the value.",
+      "refs": {
+        "links": [
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Statement_of_Basis",
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection"
+        ]
+      },
+      "proposed_value": {
+        "Fuel": "fossil gas: natural gas, fossil liquids: fuel oil"
+      },
+      "gem_plant_id": "L100000409228",
+      "plant_name": "Watertown Power Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the statement of basis at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Statement_of_Basis. It says the 770 million Btu per hour distillate rating and the 809 million Btu per hour 'when fired with natural gas'. The inspection report at https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Inspection says the turbine 'is fired with natural gas and distillate oil'. EIA-860M for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), plant 7247, generator 1, lists energy source DFO only. I did not change the value because the brief limits this check to status and Backup Power.",
+      "record_id": "L100000409228:G100000414072:qa-fuel-1"
+    },
+    {
+      "gem_unit_id": "G100000414072",
+      "concern_type": "attribution",
+      "question": "Who owns Watertown Power Plant: MRES, Western Minnesota Municipal Power Agency or Missouri Basin?",
+      "finding": "GEM names Missouri River Energy Services. The state air permit names Western Minnesota Municipal Power Agency as the operator and facility name. EIA lists the entity as Missouri Basin Muni Power Agny.",
+      "recommendation": "Leave the owner as Missouri River Energy Services, the working name of the Missouri Basin Municipal Power Agency that the federal table names. Change it only if an annual report or deed names Western Minnesota Municipal Power Agency as the title holder.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://apps.sd.gov/NR34AirQuality/ExportPDFs.ashx?AirFacilityID=SD0000004602900008&Document=Statement_of_Basis"
+        ]
+      },
+      "gem_plant_id": "L100000409228",
+      "plant_name": "Watertown Power Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the registry listing in scopes/us-sd/work/permits/L100000409228.md, which gives the facility as 'Western Minnesota Municipal Power Agency - Watertown'. The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), Operating sheet, plant 7247, entity name 'Missouri Basin Muni Power Agny'. No sale was found. I did not search ownership further.",
+      "record_id": "L100000409228:G100000414072:qa-attribution-2"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "plant_id": "L100000407493",
+  "plant_name": "Barre Peaker power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:35:22-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409531",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "Status check:\n\nThe EIA-860M table for October 2026, released November 24, 2026, still lists this unit as operating. Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n\n- Row found: Plant 56474, generator 1, status OP, nameplate 49.8 MW, operating year 2007, technology Natural Gas Fired Combustion Turbine, sector Electric Utility, entity Southern California Edison Co.\n- No planned retirement year, no retirement and no mothballing appear for this plant in the Planned, Retired or Canceled or Postponed sheets.\n- I did not search for a change of owner beyond this table."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://ceqanet.lci.ca.gov/2006121114"
+     ],
+     "verifications": [
+      {
+       "url": "https://ceqanet.lci.ca.gov/2006121114",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [],
+     "note": "Backup Power:\n\n- Open https://ceqanet.lci.ca.gov/2006121114.\n- The California environmental review page for Southern California Edison's Barre Peaker Project in Stanton describes a peaking power plant that sells to the grid, not an emergency or backup supply for a single customer.\n- The page does not use the words backup power. It implies the value no because it describes a plant that sells to the grid. So the confidence is medium."
+    }
+   },
+   "not_found": [],
+   "notes": "The unit is still operating in the October 2026 EIA table. No retirement or owner change was found. Backup Power is no, supported by a document that describes a grid plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet by plant code; no rows in the other sheets."
+  },
+  {
+   "url": "https://ceqanet.lci.ca.gov/2006121114",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Page loaded and names the plant."
+  }
+ ]
+}

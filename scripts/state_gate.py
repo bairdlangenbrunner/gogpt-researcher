@@ -85,12 +85,13 @@ Hard gates (any failure exits 1)
               brief task carrying check 7, and each fix or person item in the
               current work/validation_<tag>.json, needs a record in any lane
               for that unit (or a sibling) carrying check 7, or for a
-              whole-plant item a record on that plant. A finding that nothing
-              was found is a qa record with concern_type validation. An item
-              is optional under the manual (M198, M220) when the plant also
-              has coal units in the unfiltered export, or the unit is a coal
-              conversion; a record on that plant or unit whose text says
-              "optional under the manual" answers it. The
+              whole-plant item a record on that plant. There is no optional
+              exemption (Baird 2026-11-06): coal-only units are never in the
+              report's fix list, but every gas or oil unit's item, at a coal
+              plant or a coal conversion too, is cleared by an EDIT (an
+              updates, newunits or newplants record, or one already applied)
+              carrying check 7. A qa record alone answers it only when its
+              text says what was searched and not found. The
               validation file must exist and be under a day old (rerun
               validation_report.py; --allow-stale-validation downgrades the age
               check), so an item that appeared after the briefs were built is
@@ -113,7 +114,24 @@ Hard gates (any failure exits 1)
               entry, a missing id, or a form, script or paging given as the
               reason all fail. (Named statewide-coverage because the first
               gate above already uses the name coverage.) Runs for a US
-              state and for a country alike (Baird 2026-10-30).
+              state and for a country alike (Baird 2026-10-30). A searched
+              entry also carries proof of the reading: `read`, a list of the
+              addresses or harvest files actually opened, and `date`
+              (YYYY-MM-DD). Hard for batches assembled from 2026-11-04 on
+              (--strict-proof for older ones).
+  access-proof
+              before the sweep, access_check.py --scope <tag> opened every
+              source in scopes/<tag>/coverage.json through fetch.py's whole
+              ladder, read one real document from each when the list names
+              one, checked the body is the promised kind (PDF bytes, a CSV
+              header, table rows, JSON, a phrase on the page) and wrote
+              <batch>/access_proof.json. The gate fails when the file is
+              missing or older than seven days, a listed id has no record,
+              or a record is not ok and the list has no `human_wall`
+              sentence saying what a person must do to open it (a sign-in,
+              a records request). Human walls are listed as info. Baird
+              2026-11-03: "I want to be ASSURED that you're able to access
+              any documents and websites that are helpful or relevant."
   permit-system
               scopes/<tag>/coverage.json names the scope's complete permit
               record system: an entry with `role` "permit_record" whose
@@ -125,7 +143,20 @@ Hard gates (any failure exits 1)
               batches on the notice feed alone and the CyrusOne Bilter Road
               permit was missed (Baird 2026-10-30). A `gap` sentence records
               what the system does not expose online and what covers it.
+              The list also names the city and county planning and zoning
+              records (`role` "local_records"), opened for every lead and
+              every in-development plant (Baird 2026-11-03).
               Checked on every batch of the scope, narrow ones included.
+  local-records
+              a watch item for a project GEM lacks, held as no_generation,
+              unverified or under_threshold, names the city
+              or county planning, zoning or council record that was read,
+              and so does a data center closed no_generators, nothing_found
+              or not_data_center. Project Fighting Pike in Williston was
+              watched as "no generation named" while the city staff report
+              listed 25 diesel backup generators per building. Hard for
+              batches assembled from 2026-11-04 on (--strict-local-records
+              for older ones).
   data-centers
               every site in scopes/<tag>/work/permits/_data_centers.json (written by
               data_center_fleets.py) with verdict at_threshold,
@@ -200,6 +231,14 @@ Hard gates (any failure exits 1)
   qc_checks   qc_checks.py --staged on each lane file present must exit 0
               (skipped with --no-qc)
 
+  add-basics  every new unit (a newplants unit or a newunits record) stages
+              Turbine/Engine Technology from the web form's dropdown (combined
+              cycle, gas turbine, steam turbine, ICCC, ISCC, AFC, internal
+              combustion, unknown) and a milestone entry for its status with a
+              year, a month, quarter or half, and a source that loaded (Baird
+              2026-11-07, after Paducah American Energy Hub went in with
+              neither)
+
 Advisory gates (reported, never fail the run)
   milestones    every staged Status carries a milestone entry for that status:
                 a four-digit year, a month, quarter or half (blank only with a
@@ -235,6 +274,13 @@ Advisory gates (reported, never fail the run)
                 (a staged column name or one of review_app/checklist.py
                 CONCERN_KINDS); assemble_state.py maps shard text onto it, so
                 an offender here is text the mapping did not recognize
+  batteries     a record about a battery or other storage (Baird 2026-12-09): a
+                qa record whose question names one, a new plant or unit
+                whose name, fuel or technology is one, or a watch item
+                whose name or reason is about one and names no turbine,
+                engine or other combustion generator. GOGPT does not track
+                storage, so none of these is staged, not even a question
+                that recommends leaving the battery out
   monitor-fields
                 a monitor record with no monitor_reason, no recheck_by, a
                 recheck_by not of the form YYYY-MM, or a monitor_kind outside
@@ -282,7 +328,8 @@ from build_review_package import (  # noqa: E402
     URL_RE, additive_errors, capacity_pointer_text, is_lead_only, load_lanes, ref_col_for, validate)
 from schema_constants import (  # noqa: E402
     ADDITIVE_TEXT_COLUMNS, CAPACITY_THRESHOLD_EU_UK_MW, CAPACITY_THRESHOLD_MW,
-    EU_UK_COUNTRIES, READ_ONLY_COLUMNS, WATCH_CASES)
+    EU_UK_COUNTRIES, EVIDENCE_KEY, IDENTITY_COLUMNS, INLINE_SOURCE_COLUMNS,
+    READ_ONLY_COLUMNS, WATCH_CASES, is_data_source_column)
 from paths import EXPORT_MAX_AGE_HOURS, gem_export_csv, scope_coverage, scope_permits, work_dir  # noqa: E402
 from geo import decimals, in_state_box, valid_point  # noqa: E402
 from dedup_check import DEDUP_FILE, fingerprint  # noqa: E402
@@ -393,6 +440,7 @@ def gate_coverage(batch, index):
 def saved_copy_cited(shard, url):
     """True when the shard cites a Wayback snapshot of this address as verified."""
     path = url.split("://", 1)[-1]
+    path = path[4:] if path.startswith("www.") else path   # Wayback may hold the bare host
     return any(isinstance(x, dict) and x.get("outcome") == "verified"
                and "web.archive.org/web/" in (x.get("url") or "") and path in x["url"]
                for x in shard.get("source_log") or [])
@@ -495,6 +543,7 @@ def gate_orphans(lanes):
         if isinstance(refs, list):
             out.append((rid, "refs is a list, not keyed by Data Source column"))
             continue
+        any_links = any(ws(u) for us in refs.values() for u in (us or []))
         for col, val in fields.items():
             # an inferred status is a milestone entry like any value: it needs the
             # Latest Activity source in Status Data Source (Baird 2026-10-27).
@@ -503,7 +552,18 @@ def gate_orphans(lanes):
             # record has no field for that year yet, so only the source is required.
             if rec.get("delete"):
                 continue
+            # a blank value, or a value the web form accepts without a source
+            # (Technology "unknown", CHP "not found"; ADD_PAIRED), is no orphan
+            if not ws(val) or ws(val).lower() in ADD_PAIRED.get(col, ("", ()))[1]:
+                continue
             rc = ref_col_for(col)
+            if col in IDENTITY_COLUMNS:
+                # a name has no Data Source column; the record's other links
+                # (or its "links" evidence) carry it. Only a record with no
+                # link at all is an unsupported name.
+                if not any_links:
+                    out.append((rid, f"{col} has a value but the record has no link"))
+                continue
             if not [u for u in refs.get(rc) or [] if ws(u)]:
                 out.append((rid, f"{col} has a value but no link under {rc}"))
             elif rc == col:
@@ -540,13 +600,31 @@ def gate_fresh(lanes, export):
 
 
 def gate_headers(lanes, header):
+    """Every `fields` key is a value column of the export, never a Data Source
+    column; every `refs` key is a Data Source column of the export, "Status
+    Detail" (its link lives in its text) or "links" (evidence for a name
+    change). Before 2026-11-03 only the fields keys were checked, so the
+    North Dakota batch staged "Fuel Data Source" as a value with its link
+    under "Fuel Data Source Data Source", and every new-unit record keyed a
+    link under "Unit name Data Source", a column that does not exist."""
     out, hset = [], set(header)
     for lane, rid, rec in iter_records(lanes, VALUE_LANES):
-        for col in rec.get("fields") or {}:
-            if col not in hset:
-                out.append((rid, f"{col!r} is not an export header"))
-            elif col in READ_ONLY_COLUMNS:
-                out.append((rid, f"{col!r} is a read-only column"))
+        for r in [rec] + list(rec.get("units") or []):
+            for col in r.get("fields") or {}:
+                if col not in hset:
+                    out.append((rid, f"{col!r} is not an export header"))
+                elif col in READ_ONLY_COLUMNS:
+                    out.append((rid, f"{col!r} is a read-only column"))
+                elif is_data_source_column(col):
+                    out.append((rid, f"{col!r} is a Data Source column, not a value; "
+                                     "key the finding on the value it backs"))
+            refs = r.get("refs") or {}
+            for key in (refs if isinstance(refs, dict) else {}):
+                if key in INLINE_SOURCE_COLUMNS or key == EVIDENCE_KEY:
+                    continue
+                if key not in hset or not is_data_source_column(key):
+                    out.append((rid, f"refs key {key!r} is not a Data Source column of "
+                                     f"the export (use {EVIDENCE_KEY!r} for a name change)"))
     return out
 
 
@@ -594,6 +672,26 @@ def gate_dates(lanes):
     return out
 
 
+UNIT_LABEL_RE = re.compile(r",|\b(generators?|engines?|turbines?|units|buildings?|backup|installed|permitted|expansion|mw|kwe?|to|and)\b", re.I)
+
+
+def gate_unit_names(lanes):
+    """A new unit's name is a plain number (1, 2, 3), or the owner's own unit
+    number, a block (1-1), a phase (Phase 1), an IRP or R suffix, or GT1/CC1
+    (September 2026 Editing Manual, Unit Naming Guidelines). A description of
+    the fleet ("49 generators, 3,000 kW", "CH5 generators", "Units 1 to 66")
+    is not a unit name: the counts belong in Number Of Engines and Capacity
+    Per Engine, and building names in Other Name(s) or Project Links."""
+    out = []
+    for lane, rid, rec in iter_records(lanes, ("newplants", "newunits")):
+        if lane == "newplants" and "/unit[" not in rid:
+            continue
+        name = ws(rec.get("unit_name") or (rec.get("fields") or {}).get("Unit name"))
+        if name and UNIT_LABEL_RE.search(name):
+            out.append((rid, f"unit name {name!r} describes the units; name them 1, 2, 3 as the manual does"))
+    return out
+
+
 def gate_milestones(lanes):
     """Every staged Status comes with a dated milestone timeline entry for that status
     (Baird 2026-11-02): status, a four-digit year, the month, quarter or half
@@ -626,6 +724,240 @@ def gate_milestones(lanes):
                 out.append((rid, f"the {st} milestone has no source"))
             elif ok and not any(u in ok for u in srcs):
                 out.append((rid, f"no source of the {st} milestone has a verification that loaded"))
+    return out
+
+
+TECHNOLOGY_DROPDOWN = {"combined cycle", "gas turbine", "steam turbine", "ICCC", "ISCC",
+                       "AFC", "internal combustion", "unknown"}
+
+
+def adds_not_yet_typed(lanes, applied_ids=(), names=None):
+    """The newplants and newunits records still waiting to be typed into the web form.
+    A record in applied_in_db.json is dropped. So is a new plant whose name a plant in
+    the database already carries: either it was typed in and not yet recorded, or it is
+    a duplicate, and the one line returned for it says so instead of a list of checks
+    on values that now live in the database."""
+    if names is None:
+        names = export_plant_names()
+    applied_ids = set(applied_ids or ())
+    kept, notes = {}, []
+    for lane in ("newplants", "newunits"):
+        keep = []
+        for i, rec in enumerate(lanes.get(lane) or []):
+            rid = rid_of(rec, lane, i)
+            if rid in applied_ids or rec.get("record_id") in applied_ids:
+                continue
+            pname = ws(rec.get("plant_name")).lower()
+            if lane == "newplants" and names and pname in names:
+                notes.append((rid, f"plant name {rec.get('plant_name')!r} is already in the database. "
+                                   "If this add was typed in, record it with browser_apply.py record or "
+                                   "move it to applied_in_db.json and stage any fix as an update; if not, "
+                                   "it is a duplicate and the web form will not save it"))
+                continue
+            keep.append(rec)
+        kept[lane] = keep
+    return kept, notes
+
+
+def gate_add_basics(lanes, applied_ids=(), names=None):
+    """Every new unit stages its Technology (the web form's dropdown, not a turbine
+    model) and a dated milestone for its status (Baird 2026-11-07), and passes the
+    web form's validation (gate_add_web_validation). The milestone rules are
+    gate_milestones' rules, hard for adds. Adds already typed into the database are
+    skipped (adds_not_yet_typed)."""
+    if names is None:
+        names = export_plant_names()
+    adds, out = adds_not_yet_typed(lanes, applied_ids, names)
+    lanes = adds
+    for lane, rid, rec in iter_records(lanes, ("newplants", "newunits")):
+        if rec.get("delete") or (lane == "newplants" and "/unit[" not in rid):
+            continue
+        tech = ws((rec.get("fields") or {}).get("Turbine/Engine Technology"))
+        if not tech:
+            out.append((rid, "new unit has no Turbine/Engine Technology; pick combined cycle, gas "
+                             "turbine, steam turbine, ICCC, ISCC, AFC, internal combustion or "
+                             "unknown, with its source"))
+        elif tech not in TECHNOLOGY_DROPDOWN:
+            out.append((rid, f"Technology {tech!r} is not a value in the web form's dropdown"))
+        if not ws((rec.get("fields") or {}).get("Status")):
+            out.append((rid, "new unit has no Status, so it has no milestone either"))
+    out += gate_milestones(adds)
+    out += gate_add_web_validation(adds, names=set())
+    return out
+
+
+# The web form's own save-time validation for a combustion project
+# (GEM-project-db projects/powerplant_views.py validate(), read 2026-11-07 at
+# origin/main a26b658: validate_required, validate_fuels, validate_datasources,
+# validate_locations, validate_name, validate_unit_name). Every add is checked
+# against it so a plant typed in from a batch opens with an empty Validation
+# Report (Baird 2026-11-07). docs/reference/web_form_validation.md lists each rule.
+ADD_REQUIRED_PLANT = ("Latitude", "Longitude", "Location accuracy")
+ADD_REQUIRED_UNIT = ("Capacity (MW)", "Fuel")
+# value column -> its Data Source column, for the pairs the web form checks; a
+# value in the skip set ("unknown", "not found") needs no source there
+ADD_PAIRED = {
+    "Owner(s)": ("Owners Data Source", ()),
+    "Operator(s)": ("Operators Data Source", ()),
+    "Fuel": ("Fuel Data Source", ()),
+    "Capacity (MW)": ("Capacity Data Source", ()),
+    "Number Of Engines": ("Capacity Data Source", ()),
+    "Capacity Per Engine": ("Capacity Data Source", ()),
+    "Turbine/Engine Technology": ("Turbine/Engine Technology Data Source", ("unknown",)),
+    "Equipment Manufacturer/Model": ("Turbine/Engine Equipment Data Source", ()),
+    "CHP": ("CHP Data Source", ("not found",)),
+    "CCS attachment?": ("CCS Data Source", ("not found",)),
+    "Backup Power": ("Backup Power Data Source", ("no",)),
+    "Captive industry use": ("Captive Data Source", ()),
+    "Captive industry type": ("Captive Data Source", ()),
+    "Captive non-industry use": ("Captive Data Source", ()),
+    "Latest Activity": ("Latest Activity Data Source", ()),
+    "Disrupted by conflict": ("Disrupted by conflict Data Source", ("no",)),
+    "Employment Notes": ("Employment Notes Data Source", ()),
+    "Latitude": ("Location Data Source", ()),
+    "Longitude": ("Location Data Source", ()),
+    "Location accuracy": ("Location Data Source", ()),
+    "City": ("Location Data Source", ()),
+    "State/Province": ("Location Data Source", ()),
+    "Local area (taluk, county)": ("Location Data Source", ()),
+    "Major area (prefecture, district)": ("Location Data Source", ()),
+}
+BLANK_ALIASES = {"Latitude": ("coordinate", "latitude", "point", "site"),
+                 "Longitude": ("coordinate", "longitude", "point", "site"),
+                 "Location accuracy": ("coordinate", "point", "site", "location"),
+                 "Capacity (MW)": ("capacity", "size", "megawatt"),
+                 "Fuel": ("fuel",)}
+NAME_BAD_CHARS = "#<>[]{}%+?|"
+TECH_WORDS_RE = re.compile(r"\b(technolog|turbine|engine|design|combined.cycle|simple.cycle|reciprocating)", re.I)
+NOT_FOUND_MIN = 40
+
+
+def not_found_reason(*recs):
+    """{field: what was searched} from the records' `not_found`. A dict entry
+    is the sentence; a bare list entry has no sentence and so explains nothing."""
+    out = {}
+    for r in recs:
+        nf = r.get("not_found") if r else None
+        if isinstance(nf, dict):
+            out.update({k: ws(v) for k, v in nf.items()})
+        elif isinstance(nf, list):
+            out.update({ws(k): out.get(ws(k), "") for k in nf})
+    return out
+
+
+def refs_of(*recs):
+    out = {}
+    for r in recs:
+        refs = (r or {}).get("refs") or {}
+        if isinstance(refs, dict):
+            for k, v in refs.items():
+                out.setdefault(k, []).extend(u for u in (v or []) if ws(u))
+    return out
+
+
+def export_plant_names(csv_path=None):
+    p = Path(csv_path) if csv_path else gem_export_csv()
+    if not p.exists():
+        return None
+    with open(p, encoding="utf-8-sig", newline="") as f:
+        return {ws(r.get("Plant name")).lower() for r in csv.DictReader(f)}
+
+
+def gate_add_web_validation(lanes, names=None):
+    """Each add against the web form's validation (Baird 2026-11-07). A required
+    value left blank passes only when `not_found` on the unit or the plant names
+    the field with a sentence of at least 40 characters saying what was searched;
+    the manual allows a blank capacity or an approximate point, the form still
+    reports it, and the reviewer needs to see the search."""
+    out = []
+    if names is None:
+        names = export_plant_names()
+
+    def blank_ok(rid, field, nf, what, notes=""):
+        reason = nf.get(field)
+        if reason == "" and notes:
+            # a shard's plain not_found list: the notes must say what was searched for it
+            words = BLANK_ALIASES.get(field, (field.lower(),))
+            if NOT_FOUND_RE.search(notes) and any(w in notes.lower() for w in words):
+                return
+        if reason is None:
+            out.append((rid, f"{what} is blank; the web form reports it as Required. Find it, or "
+                             f"put \"{field}\" in not_found with what was searched"))
+        elif len(reason) < NOT_FOUND_MIN:
+            out.append((rid, f"not_found for {field} needs a sentence saying where you looked"))
+
+    def pairs(rid, fields, refs):
+        for col, val in fields.items():
+            v = ws(val)
+            if col not in ADD_PAIRED or not v:
+                continue
+            ds, skip = ADD_PAIRED[col]
+            if v.lower() in skip:
+                continue
+            if not refs.get(ds) and not refs.get(col):
+                out.append((rid, f"{col} is filled but {ds} has no link; the web form asks for one"))
+
+    def name_checks(rid, name, what):
+        if "  " in name:
+            out.append((rid, f"{what} {name!r} has a double space"))
+        bad = [c for c in NAME_BAD_CHARS if c in name]
+        if bad:
+            out.append((rid, f"{what} {name!r} contains {''.join(bad)!r}, which the web form flags"))
+
+    for lane in ("newplants", "newunits"):
+        for i, rec in enumerate(lanes.get(lane) or []):
+            if rec.get("delete"):
+                continue
+            rid = rid_of(rec, lane, i)
+            pf = rec.get("fields") or {}
+            if lane == "newplants":
+                pname = ws(rec.get("plant_name"))
+                name_checks(rid, str(rec.get("plant_name") or "").strip(), "plant name")
+                for term in ("phase", "extension"):
+                    if term in re.sub(r"\W+", " ", pname.lower()).split():
+                        out.append((rid, f"plant name {pname!r} contains {term!r}; the web form flags it. "
+                                         "Put the phase in the unit name"))
+                if names is not None and pname.lower() in names:
+                    out.append((rid, f"plant name {pname!r} is already used by a plant in the database; "
+                                     "the web form will not save a second one"))
+                if not ws(rec.get("country")) and not ws(pf.get("Country/Area")):
+                    out.append((rid, "new plant has no country"))
+                nf = not_found_reason(rec)
+                for f in ADD_REQUIRED_PLANT:
+                    if not ws(pf.get(f)):
+                        blank_ok(rid, f, nf, f, ws(rec.get("researcher_notes")))
+                prefs = refs_of(rec)
+                if not prefs.get("Location Data Source"):
+                    out.append((rid, "new plant has no Location Data Source; the web form asks for one "
+                                     "on every plant (the country alone triggers it)"))
+                pairs(rid, pf, prefs)
+                units = rec.get("units") or []
+                unames = [ws(u.get("unit_name") or (u.get("fields") or {}).get("Unit name")) for u in units]
+                for n in {n for n in unames if n and unames.count(n) > 1}:
+                    out.append((rid, f"unit name {n!r} is used twice; the web form will not save it"))
+                if len([n for n in unames if n]) > 1 and any("--" in n for n in unames):
+                    out.append((rid, "a unit is named '--' but the plant has more than one unit"))
+                subs = [(f"{rid}/unit[{j}]", u, rec) for j, u in enumerate(units)]
+            else:
+                subs = [(rid, rec, None)]
+            for urid, u, parent in subs:
+                uf = u.get("fields") or {}
+                name_checks(urid, str(u.get("unit_name") or uf.get("Unit name") or "").strip(), "unit name")
+                nf = not_found_reason(parent, u)
+                for f in ADD_REQUIRED_UNIT:
+                    if not ws(uf.get(f)) and not (parent and ws(pf.get(f))):
+                        blank_ok(urid, f, nf, f, " ".join(ws((r or {}).get("researcher_notes"))
+                                                          for r in (parent, u)))
+                pairs(urid, uf, refs_of(parent, u))
+                # Technology "unknown" only after a comprehensive search finds no source naming
+                # the design, every place searched in the note (Baird 2026-11-07, controlled_vocab.md)
+                if ws(uf.get("Turbine/Engine Technology")).lower() == "unknown":
+                    tnotes = " ".join([ws((r or {}).get("researcher_notes")) for r in (parent, u)]
+                                      + [ws(v) for k, v in nf.items() if "techn" in k.lower()])
+                    if not (NOT_FOUND_RE.search(tnotes) and TECH_WORDS_RE.search(tnotes)):
+                        out.append((urid, 'Technology is "unknown" but no note says where the design was '
+                                          "searched for; search the permit, the queue entry, the developer, "
+                                          "the turbine maker and the news, and name each place in the note"))
     return out
 
 
@@ -704,7 +1036,8 @@ def gate_location(lanes, index, batch):
     for lane, rid, rec in iter_records(lanes, ("updates",)):
         fields = rec.get("fields") or {}
         have = [f for f in LOCATION_FIELDS if f in fields]
-        if not have or rec.get("verdict") == "match" or rec.get("reverified"):
+        if not have or rec.get("verdict") == "match" or rec.get("reverified") \
+                or rec.get("location_point_kept"):
             continue
         pid = rec.get("gem_plant_id")
         if len(have) < 3 and not rec.get("location_method"):
@@ -1052,6 +1385,35 @@ def gate_concern_types(lanes):
     return out
 
 
+BATTERY_RE = re.compile(r"\bbatter(?:y|ies)\b|\bBESS\b|\benergy storage\b|\bstorage (?:project|facility|system|unit)s?\b", re.I)
+COMBUSTION_RE = re.compile(r"\bturbines?\b|\bengines?\b|\bcombined[- ]cycle\b|\bgas\b|\bthermal\b|\bdiesel\b|\boil\b|\bgenerators?\b", re.I)
+_NOT_BATTERY_RE = re.compile(r"\b(?:gas|carbon|fuel|oil|data|water|ash|coal) storage\b", re.I)
+
+
+def _battery(text):
+    return bool(BATTERY_RE.search(_NOT_BATTERY_RE.sub(" ", str(text or ""))))
+
+
+def gate_batteries(lanes):
+    """Batteries and other storage are out of scope and never raised (Baird 2026-12-09)."""
+    out = []
+    for lane, rid, rec in iter_records(lanes, ("qa", "monitor", "newplants", "newunits")):
+        if lane == "qa":
+            if _battery(rec.get("question")):
+                out.append((rid, "the question is about a battery; GOGPT does not track storage, so remove the record"))
+        elif lane == "monitor":
+            head = " ".join(str(rec.get(k) or "") for k in ("plant_name", "candidate_name", "monitor_reason"))
+            if _battery(head) and not COMBUSTION_RE.search(head):
+                out.append((rid, "the watch item is about a battery and names no combustion generator; remove it"))
+        else:
+            fields = rec.get("fields") or {}
+            head = " ".join(str(v or "") for v in (rec.get("plant_name"), rec.get("unit_name"), fields.get("Plant name"),
+                                                   fields.get("Unit name"), fields.get("Fuel"), fields.get("Technology")))
+            if _battery(head):
+                out.append((rid, "the new plant or unit is a battery; GOGPT does not track storage, so remove it"))
+    return out
+
+
 def gate_monitor_fields(lanes):
     out = []
     for lane, rid, rec in iter_records(lanes, ("monitor",)):
@@ -1154,35 +1516,12 @@ def validation_file(index):
     return work_dir() / f"validation_{tag}.json"
 
 
-OPTIONAL_RE = re.compile(r"optional under the manual", re.I)
-
-
-def coal_plant_ids(csv_path=None):
-    """GEM location IDs of plants with at least one coal unit in the unfiltered
-    export (scripts/gem_export_gogpt.csv). Empty set when the file is missing."""
-    p = Path(csv_path) if csv_path else gem_export_csv()
-    if not p.exists():
-        return set()
-    out = set()
-    with open(p, encoding="utf-8-sig", newline="") as f:
-        reader = csv.reader(f)
-        header = next(reader, [])
-        try:
-            i_pid, i_fuel = header.index("GEM location ID"), header.index("Fuel")
-        except ValueError:
-            return set()
-        for row in reader:
-            if len(row) > max(i_pid, i_fuel) and "coal" in row[i_fuel].lower():
-                out.add(row[i_pid])
-    return out
-
-
-def is_coal_conversion(row):
-    """A unit whose Conversion/replacement? names a coal conversion: a conversion
-    from coal, or a value that says coal itself."""
-    conv = ws((row or {}).get("Conversion/replacement?")).lower()
-    frm = ws((row or {}).get("Conversion from/replacement of (fuel)")).lower()
-    return "coal" in conv or ("conversion" in conv and "coal" in frm)
+# A question answers a validation item only when it says the document was looked for and not
+# found (Baird 2026-11-06): the fix itself is an edit.
+NOT_FOUND_RE = re.compile(r"\b(?:not found|no (?:document|source|filing|record|page|link|permit|order|date)\b[^.]{0,80}"
+                          r"(?:found|states?|gives?|names?|shows?|says?)|could not (?:find|locate)|"
+                          r"found (?:nothing|no)|nothing (?:was )?found|searched|looked (?:in|at|for|through))", re.I)
+EDIT_LANES = ("updates", "newunits", "newplants", "applied", "entity")
 
 
 def narrow_focus(index):
@@ -1239,39 +1578,62 @@ def gate_validation(index, lanes, vpath=None, allow_stale=False, now=None, appli
                 info.append("warning: " + msg)
             else:
                 out.append((vpath.name, msg))
+        fresh = age is not None and age <= EXPORT_MAX_AGE_HOURS
+        live = {(e["plant_id"], e.get("unit_id")) for e in data.get("errors", [])}
+        live_plants = {pid for pid, _ in live}
+        if fresh:
+            # A brief task from an older report that today's report no longer lists, on a
+            # unit (or plant) with an edit already typed into the database, was cleared there.
+            typed_units = {r.get("gem_unit_id") for r in lanes.get("applied") or []}
+            typed_plants = {r.get("gem_plant_id") for r in lanes.get("applied") or []}
+            gone = [k for k in wanted
+                    if (k not in live if k[1] else k[0] not in live_plants)
+                    and (k[1] in typed_units if k[1] else k[0] in typed_plants)]
+            for k in gone:
+                del wanted[k]
+            if gone:
+                names = ", ".join(f"{p}:{u or 'plant'}" for p, u in gone)
+                info.append(f"{len(gone)} brief validation items no longer in today's report "
+                            f"(cleared in the database): {names}")
         for e in data.get("errors", []):
             if e.get("kind") in ("fix", "person"):
                 wanted.setdefault((e["plant_id"], e.get("unit_id")),
                                   f"{e.get('kind')}: {e.get('item', '')} {e.get('message', '')}"[:90])
-    answered_units, answered_plants = set(), set()
-    opt_units, opt_plants = set(), set()
-    for _, _, rec in iter_records(lanes):
-        text = " ".join(str(rec.get(k) or "") for k in PROSE_KEYS)
-        if OPTIONAL_RE.search(text):
-            opt_plants.add(rec.get("gem_plant_id"))
-            opt_units.add(rec.get("gem_unit_id"))
-            opt_units |= set(rec.get("sibling_unit_ids") or [])
+    edit_units, edit_plants = set(), set()        # cleared by an edit
+    nf_units, nf_plants = set(), set()            # a question that says nothing was found
+    seen_units, seen_plants = set(), set()        # any check 7 record
+    for lane, _, rec in iter_records(lanes):
         if 7 not in (rec.get("checks") or []):
             continue
-        answered_plants.add(rec.get("gem_plant_id"))
-        answered_units.add(rec.get("gem_unit_id"))
-        answered_units |= set(rec.get("sibling_unit_ids") or [])
-    coal = coal_plant_ids(unfiltered_csv) if wanted else set()
-    optional = 0
+        text = " ".join(str(rec.get(k) or "") for k in PROSE_KEYS)
+        units = {rec.get("gem_unit_id")} | set(rec.get("sibling_unit_ids") or [])
+        pid = rec.get("gem_plant_id")
+        seen_plants.add(pid)
+        seen_units |= units
+        if lane in EDIT_LANES and (rec.get("fields") or rec.get("proposed_value")
+                                   or rec.get("milestones") or lane == "applied"):
+            edit_plants.add(pid)
+            edit_units |= units
+        elif NOT_FOUND_RE.search(text):
+            nf_plants.add(pid)
+            nf_units |= units
     for (pid, uid), text in sorted(wanted.items(), key=lambda kv: (kv[0][0], kv[0][1] or "")):
-        if (uid and uid not in answered_units) or (not uid and pid not in answered_plants):
-            is_opt = pid in coal or (uid and is_coal_conversion((export or {}).get(uid)))
-            if is_opt:
-                optional += 1
-                if (uid and uid in opt_units) or pid in opt_plants:
-                    continue
-                out.append((f"{pid}:{uid or 'plant'}",
-                            f"optional under the manual (coal on the plant or a coal conversion), "
-                            f"but not answered: write a note saying \"optional under the manual\", "
-                            f"or fix it: {text}"))
-                continue
+        if uid:
+            ok = uid in edit_units or uid in nf_units
+            seen = uid in seen_units
+        else:
+            ok = pid in edit_plants or pid in nf_plants
+            seen = pid in seen_plants
+        if ok:
+            continue
+        if seen:
+            out.append((f"{pid}:{uid or 'plant'}",
+                        f"answered only by a question that does not say what was searched; stage the "
+                        f"fix as an edit with its source, or say where you looked and that it was not "
+                        f"found: {text}"))
+        else:
             out.append((f"{pid}:{uid or 'plant'}", f"no record with check 7 answers: {text}"))
-    info.append(f"validation items to answer: {len(wanted)} ({optional} unanswered but optional under the manual)")
+    info.append(f"validation items to answer: {len(wanted)}")
     return out, info
 
 
@@ -1407,10 +1769,25 @@ def coverage_list_path(batch, coverage_dir=None):
     return scope_coverage(Path(batch).name)
 
 
-def gate_source_coverage(batch, index, coverage_dir=None):
+PROOF_FROM = "2026-11-04"   # searched entries in batches assembled from this date on carry read and date
+DATE_RX = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def proof_strict(lanes_meta, flag=False):
+    """The read-proof part of statewide-coverage is hard for a batch assembled from
+    PROOF_FROM on (any lane's `generated`), or under --strict-proof."""
+    if flag:
+        return True
+    gen = max((str((m or {}).get("generated") or "")[:10] for m in (lanes_meta or {}).values()), default="")
+    return gen >= PROOF_FROM
+
+
+def gate_source_coverage(batch, index, coverage_dir=None, strict_proof=False):
     """Scope-wide sources that must be searched (scopes/<tag>/coverage.json) against
     what the scope-wide agent recorded in <batch>/coverage.json. A US state and a
-    country are held to the same list (Baird 2026-10-30). Returns (offenders, info)."""
+    country are held to the same list (Baird 2026-10-30). With strict_proof a
+    searched entry must also show what was read (`read`, a list) and when
+    (`date`). Returns (offenders, info)."""
     if narrow_focus(index):
         return [], [f"skipped: narrow batch ({narrow_focus(index)}); the statewide batch searches the source list"]
     lp = coverage_list_path(batch, coverage_dir)
@@ -1444,6 +1821,13 @@ def gate_source_coverage(batch, index, coverage_dir=None):
                 out.append((sid, "searched but `how` is empty: name the script or the pages read"))
             if not found:
                 out.append((sid, "searched but `found` is empty: say what turned up, or that nothing did"))
+            if strict_proof:
+                read = e.get("read")
+                if not (isinstance(read, list) and any(ws(r) for r in read)):
+                    out.append((sid, "searched without proof: `read` must list the addresses or harvest "
+                                     "files that were actually opened"))
+                if not DATE_RX.match(ws(e.get("date"))):
+                    out.append((sid, "searched without a `date` (YYYY-MM-DD) saying when it was read"))
         elif status == "blocked":
             if not (re.search(r"fetch\.py|access_audit", access, re.I)
                     and re.search(r"wayback|web\.archive|archive", access, re.I)):
@@ -1458,7 +1842,113 @@ def gate_source_coverage(batch, index, coverage_dir=None):
     listed = {w.get("id") for w in wanted}
     info = [f"sources to search: {len(wanted)}",
             f"extra ids in coverage.json: {sorted(set(entries) - listed) or 'none'}"]
+    if not strict_proof:
+        info.append("advisory: read and date not required (batch assembled before the proof rule; "
+                    "--strict-proof makes them hard)")
     return out, info
+
+
+def gate_access_proof(batch, index, coverage_dir=None, now=None):
+    """access_check.py proved every listed source before the sweep (see the module
+    docstring). Returns (offenders, info)."""
+    from access_check import MAX_AGE_DAYS, PROOF_FILE, age_days
+    if narrow_focus(index):
+        return [], [f"skipped: narrow batch ({narrow_focus(index)}); the statewide batch proves the source list"]
+    lp = coverage_list_path(batch, coverage_dir)
+    if not lp.exists():
+        return [], ["no scope source list; statewide-coverage reports it"]
+    try:
+        wanted = json.loads(lp.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return [], ["the source list does not parse; statewide-coverage reports it"]
+    pf = Path(batch) / PROOF_FILE
+    tag = Path(batch).name
+    if not pf.exists():
+        return [(PROOF_FILE, f"missing: run `python scripts/access_check.py --scope {tag}` before the sweep")], []
+    try:
+        proof = json.loads(pf.read_text(encoding="utf-8"))
+    except (ValueError, OSError) as e:
+        return [(PROOF_FILE, f"does not parse: {e}")], []
+    out, info = [], []
+    age = age_days(str(proof.get("checked") or ""), now)
+    if age is None:
+        out.append((PROOF_FILE, "has no `checked` time stamp"))
+    elif age > MAX_AGE_DAYS:
+        out.append((PROOF_FILE, f"is {age:.0f} days old (over {MAX_AGE_DAYS}): run access_check.py again"))
+    sources = proof.get("sources") or {}
+    walls = []
+    for w in wanted:
+        sid = w.get("id")
+        r = sources.get(sid)
+        if not isinstance(r, dict):
+            out.append((sid, f"not in {PROOF_FILE}: run `access_check.py --scope {tag} --only {sid}`"))
+            continue
+        if r.get("ok"):
+            continue
+        wall = ws(w.get("human_wall") or r.get("human_wall"))
+        if wall:
+            walls.append(f"{sid}: {wall}")
+            continue
+        out.append((sid, f"not proven ({r.get('reason') or 'no reason recorded'}; route {r.get('route') or '?'}): "
+                         "fix the route, name a real document as `proof.sample`, or say in `human_wall` "
+                         "what a person must do"))
+    info.append(f"proven: {sum(1 for r in sources.values() if isinstance(r, dict) and r.get('ok'))} of {len(wanted)}"
+                + (f", checked {str(proof.get('checked'))[:16]}" if proof.get("checked") else ""))
+    info += [f"person needed: {w}" for w in walls]
+    return out, info
+
+
+LOCAL_RECORDS_HOW =re.compile(r"every (?:lead|site|project|in-development)|each (?:lead|site|project)", re.I)
+LOCAL_RECORDS_FROM = "2026-11-04"   # watch items in batches assembled from this date on must show it
+# Words that show a city, county or township record was opened, not only state or news sources.
+LOCAL_RECORD_RE = re.compile(
+    r"\b(?:city|county|township|parish|village|borough|town|municipal)\b.{0,60}?"
+    r"\b(?:planning|zoning|council|commission(?:ers)?|board|supervisors|packet|agenda|minutes|"
+    r"staff report|permit|ordinance|records?)\b"
+    r"|\b(?:planning|zoning) (?:commission|board|department|office|staff|records?|file|case|hearing)\b"
+    r"|\brezon\w*|\bplat\b|\b(?:conditional|special) use\b|\bdevelopment agreement\b"
+    r"|\bsite plan\b|\bstaff report\b|\btax abatement\b|\bPILOT agreement\b", re.I)
+LOCAL_CASES = ("no_generation", "unverified", "under_threshold")   # a plan option has no site to look up
+
+
+def local_records_strict(lanes_meta, flag=False):
+    """The local-records gate is hard for a batch whose monitor lane was assembled from
+    LOCAL_RECORDS_FROM on, or under --strict-local-records."""
+    if flag:
+        return True
+    meta = (lanes_meta or {}).get("monitor") or {}
+    return str(meta.get("generated") or "")[:10] >= LOCAL_RECORDS_FROM
+
+
+def gate_local_records(lanes, batch):
+    """City and county records are always opened (Baird 2026-11-03, after Project Fighting
+    Pike in Williston sat on the North Dakota watch list as "no generation named" while the
+    city's own planning staff report named 25 diesel backup generators per building). A
+    watch item for a project GEM lacks, held for no generation named, nothing verified,
+    no commitment or under the threshold, says which city or county planning, zoning or
+    council record was read and what it showed. So does a data center answered
+    no_generators, nothing_found or not_data_center in coverage.json."""
+    out = []
+    for lane, rid, rec in iter_records(lanes, ("monitor",)):
+        if rec.get("monitor_kind") != "new_to_tracker" and not rec.get("lead_for"):
+            continue
+        if rec.get("watch_case") not in LOCAL_CASES:
+            continue
+        text = " ".join(str(rec.get(k) or "") for k in PROSE_KEYS + ("item",))
+        text += " " + " ".join(str(v.get("note") or "") + " " + str(v.get("url") or "")
+                               for v in rec.get("verifications") or [] if isinstance(v, dict))
+        if not LOCAL_RECORD_RE.search(text):
+            out.append((rid, f"watch_case {rec.get('watch_case')} with no city or county record "
+                             "named: open the planning, zoning and council records of the city "
+                             "and county where it sits (agendas, staff reports, packets, minutes, "
+                             "rezonings, plats, use permits) and say in the note what they showed"))
+    for sid, a in load_data_centers_coverage(batch).items():
+        if ws(a.get("decision")).lower() in DC_CLOSE_WITH_NOTE and not LOCAL_RECORD_RE.search(
+                ws(a.get("note")) + " " + ws(a.get("source"))):
+            out.append((f"data_centers:{sid}", f"{a.get('decision')} with no city or county "
+                                               "record named: say which planning, zoning or "
+                                               "council records were opened and what they showed"))
+    return out
 
 
 PERMIT_RECORD_HOW = re.compile(r"harvest_\w+\.py|by name|by facility name|every (gem )?plant|each (gem )?plant", re.I)
@@ -1492,6 +1982,17 @@ def gate_permit_system(batch, coverage_dir=None):
                         "in), with a `what` that names its harvester or says it is searched by "
                         "name for every GEM plant and every lead")], []
     out = []
+    local = [w for w in wanted if ws(w.get("role")).lower() == "local_records"]
+    if not local:
+        out.append((shown, "no entry with `role` \"local_records\": name the city and county "
+                           "planning and zoning records (agendas, staff reports, packets, minutes, "
+                           "rezonings, plats, conditional or special use permits, development "
+                           "agreements, tax abatements), with a `what` that says they are opened "
+                           "for every lead and every in-development plant (Baird 2026-11-03)"))
+    for w in local:
+        if not LOCAL_RECORDS_HOW.search(ws(w.get("what"))):
+            out.append((w.get("id") or shown, "`what` must say the local records are opened for "
+                                              "every lead and every in-development plant"))
     for w in records:
         sid = w.get("id") or shown
         if not ws(w.get("url")):
@@ -1504,7 +2005,8 @@ def gate_permit_system(batch, coverage_dir=None):
             out.append((sid, "`gap` must say in a sentence what the system does not expose "
                              "online and what covers it"))
     info = [f"permit record system: {', '.join(w.get('id') or '?' for w in records)}"
-            + (f"; notice feed: {', '.join(notices)}" if notices else "")]
+            + (f"; notice feed: {', '.join(notices)}" if notices else "")
+            + (f"; local records: {', '.join(w.get('id') or '?' for w in local)}" if local else "")]
     return out, info
 
 
@@ -1913,6 +2415,99 @@ def gate_queues(index, lanes, batch, applied=None, today=None, settings=None):
             f"requests needing an answer: {len(need)} of {len(data.get('entries') or [])} entries"]
     return out, info
 
+IRP_MAX_AGE_DAYS = 7
+IRP_MIN_EVIDENCE = 80
+
+
+def gate_irp_plans(index, lanes, batch, applied=None, today=None, settings=None):
+    """Every utility, agency and system planner that serves the scope has its newest
+    resource plan read in full (Baird 2026-11-06, after the Kentucky batch missed the
+    KYMEA and Henderson plan options). scopes/<tag>/irp_plans.json lists the plans
+    (regulator dockets, utility sites, municipal and agency plans off the docket, and
+    for a country the national and grid operator plans); irp_plans.py downloads every
+    volume and writes batches/<tag>/harvest/irp_plans.json; each plan is answered in
+    coverage.json under `irp_plans`, keyed "plan <utility>", with the pages read, every
+    gas or oil addition and option in the plan tied to a GEM plant or a batch record
+    (or a why_not), and evidence. Narrow batches skip it. Returns (offenders, info)."""
+    w = index.get("where") or {}
+    if narrow_focus(index):
+        return [], [f"skipped: narrow batch ({narrow_focus(index)})"]
+    tag = Path(batch).name
+    flag = (f"--state {(w.get('postal') or '').upper()}" if w.get("kind") == "state"
+            else f"--country \"{w.get('country') or tag}\"")
+    settings_path = Path(settings) if settings else scope_dir(tag) / "irp_plans.json"
+    if not settings_path.exists():
+        return [("irp-plans", f"no plan list for this scope: write scopes/{scope_base(tag)}/irp_plans.json "
+                              "naming every utility, agency and system planner and its newest plan "
+                              "(Update SOP §3, step 8), then run irp_plans.py " + flag)], []
+    hp = Path(batch) / "harvest" / "irp_plans.json"
+    if not hp.exists():
+        return [("irp-plans", f"harvest/irp_plans.json is missing: run irp_plans.py {flag}")], []
+    data = json.loads(hp.read_text(encoding="utf-8"))
+    out = []
+    today = today or datetime.date.today()
+    try:
+        age = (today - datetime.date.fromisoformat(str(data.get("generated"))[:10])).days
+    except ValueError:
+        age = None
+    if age is None or age > IRP_MAX_AGE_DAYS:
+        out.append(("irp-plans", f"harvest/irp_plans.json is from {data.get('generated')}, more than "
+                                 f"{IRP_MAX_AGE_DAYS} days old: rerun irp_plans.py {flag}"))
+    for c in data.get("unlisted_cases") or []:
+        out.append((f"case {c}", "a regulator case about a resource plan is not in "
+                    "irp_plans.json: add it to its utility (plan or other_cases) and rerun"))
+    for o in data.get("owners_unlisted") or []:
+        out.append((f"owner {o}", "a utility-like owner of a plant in the scope is in neither utilities "
+                    "nor not_planners in irp_plans.json: search for its plan and list it"))
+    for r in data.get("sheet_unlisted") or []:
+        out.append((f"sheet {r}", "a utility on the US IRPs tab for this state is not in irp_plans.json"))
+    try:
+        answers = json.loads((Path(batch) / "coverage.json").read_text(encoding="utf-8")).get("irp_plans") or {}
+    except (OSError, ValueError, AttributeError):
+        answers = {}
+    lanes = dict(lanes or {})
+    if applied:
+        lanes["applied"] = list(applied)
+    rids = {rec.get("record_id") for _, _, rec in iter_records(lanes) if rec.get("record_id")}
+    for u in data.get("utilities") or []:
+        key = u.get("key") or f"plan {u.get('utility')}"
+        a = answers.get(key)
+        if not isinstance(a, dict):
+            out.append((key, f"{u.get('plan')} has no answer under irp_plans in coverage.json: read the "
+                             "whole plan, preferred and alternative portfolios, and answer it"))
+            continue
+        if len(ws(a.get("evidence"))) < IRP_MIN_EVIDENCE:
+            out.append((key, "needs `evidence`: which plan was read, the tables or pages that list the "
+                             "gas and oil additions, and what they say"))
+        if not ws(a.get("pages")):
+            out.append((key, "needs `pages`: the pages read, and where the preferred and alternative plans are"))
+        unread = [d for d in u.get("documents") or [] if not d.get("reached")]
+        if unread and len(ws(a.get("read_by_hand"))) < 40:
+            out.append((key, f"{len(unread)} plan document(s) did not load: read them by hand and say "
+                             "so under `read_by_hand`, or fix the address"))
+        if (u.get("newer_hints") or u.get("overdue")) and len(ws(a.get("newer_checked"))) < 40:
+            out.append((key, "the landing page names a later year or the next plan is overdue: say under "
+                             "`newer_checked` where you looked for a newer plan and what you found"))
+        if u.get("unmatched_names") and len(ws(a.get("names_checked"))) < 40:
+            out.append((key, "the plan names sites that did not match a GEM plant ("
+                             + ", ".join(list(u["unmatched_names"])[:5]) + "): answer each under `names_checked`"))
+        for kind in ("additions", "options"):
+            items = a.get(kind)
+            if items is None:
+                out.append((key, f"needs `{kind}` (an empty list when the plan has none)"))
+                continue
+            for it in items:
+                what = ws(it.get("what")) or "(unnamed)"
+                rid, pid, why = ws(it.get("record_id")), ws(it.get("plant_id")), ws(it.get("why_not"))
+                if rid and rid not in rids:
+                    out.append((key, f"{what}: record_id {rid!r} is not in the batch"))
+                elif not (rid or pid or (kind == "options" and len(why) >= 30)):
+                    out.append((key, f"{what}: tie it to a plant_id or a batch record_id"
+                                     + (", or give a why_not" if kind == "options" else "")))
+    info = [f"plan file {data.get('generated')}; plans: {len(data.get('utilities') or [])}",
+            f"answered: {sum(1 for u in data.get('utilities') or [] if (u.get('key') or '') in answers)}"]
+    return out, info
+
 
 def gate_qc(staging):
     out, ran = [], []
@@ -1963,7 +2558,12 @@ def run(args):
     add("headers", True, gate_headers(lanes, header))
     add("cell-prose", True, gate_cell_prose(lanes))
     add("dates", True, gate_dates(lanes))
+    add("unit-names", True, gate_unit_names(lanes))
     add("latest-activity", True, gate_latest_activity(lanes, export))
+    applied_path = staging / "applied_in_db.json"
+    applied = (json.loads(applied_path.read_text(encoding="utf-8")).get("records") or []
+               if applied_path.exists() else [])
+    add("add-basics", True, gate_add_basics(lanes, {ws(r.get("record_id")) for r in applied}))
     add("milestones", False, gate_milestones(lanes))
     add("additive", True, gate_additive(lanes))
     add("location", True, gate_location(lanes, index, batch))
@@ -1984,14 +2584,18 @@ def run(args):
     add("lead-only", False, gate_lead_only(lanes))
     cov_entries, _, _ = load_coverage_file(batch)
     add("chase", True, gate_chase(lanes, cov_entries) + gate_chase_memos(batch))
-    sc, sc_info = gate_source_coverage(batch, index)
+    sc, sc_info = gate_source_coverage(batch, index, strict_proof=proof_strict(lanes_meta, args.strict_proof))
     add("statewide-coverage", True, sc, info=sc_info)
+    apf, apf_info = gate_access_proof(batch, index)
+    add("access-proof", True, apf, info=apf_info)
     ps, ps_info = gate_permit_system(batch)
     add("permit-system", True, ps, info=ps_info)
     dd, dd_info = gate_dedup(lanes, batch)
     add("dedup", True, dd, info=dd_info)
     qq, qq_info = gate_queues(index, lanes, batch, applied=applied)
     add("queues", True, qq, info=qq_info)
+    ip, ip_info = gate_irp_plans(index, lanes, batch, applied=applied)
+    add("irp-plans", True, ip, info=ip_info)
     add("build", True, gate_build(lanes))
     add("false-high", False, gate_false_high(lanes))
     add("independence", False, gate_independence(lanes))
@@ -2009,9 +2613,14 @@ def run(args):
     add("questions", strict_q, gate_questions(lanes, strict_q),
         info=[] if strict_q else ["advisory: a batch assembled before the question fields; --strict-questions makes it hard"])
     add("concern-types", False, gate_concern_types(lanes))
+    add("batteries", True, gate_batteries(lanes))
     add("monitor-fields", False, gate_monitor_fields(lanes))
     add("capacity-pointer", False, gate_capacity_pointer(lanes))
     add("watch-case", False, gate_watch_case(lanes, index))
+    strict_l = local_records_strict(lanes_meta, args.strict_local_records)
+    add("local-records", strict_l, gate_local_records(lanes, batch),
+        info=[] if strict_l else ["advisory: a batch assembled before the local records rule; "
+                                  "--strict-local-records makes it hard"])
     add("location-notes", False, gate_location_notes(lanes))
     add("note-drift", False, gate_note_drift(batch, index, export))
     qc_ran = []
@@ -2069,6 +2678,10 @@ def main():
                     help="warn instead of failing when the validation file is over a day old")
     ap.add_argument("--strict-questions", action="store_true",
                     help="fail on a qa record without question and finding, whatever the batch's date")
+    ap.add_argument("--strict-local-records", action="store_true",
+                    help="fail on a watch item with no city or county record named, whatever the batch's date")
+    ap.add_argument("--strict-proof", action="store_true",
+                    help="fail on a searched source with no `read` list or `date`, whatever the batch's date")
     ap.add_argument("--no-qc", action="store_true",
                     help="skip qc_checks.py --staged on the lane files")
     ap.add_argument("--json", action="store_true")

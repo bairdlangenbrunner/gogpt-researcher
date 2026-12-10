@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "plant_id": "L100000402531",
+  "plant_name": "Algonquin Power Sanger power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:35:03-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402046",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The unit is still operating.\n\nWhere to find it:\n- EIA-860M October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 57564, generators CTG 49.0 MW (operating 2007) and STG2 12.5 MW (operating May 2012), unit code CC1, status OP, entity name Clearlight Energy Sanger LLC. No planned retirement is listed."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": false,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power stays no.\n\nWhere to find it:\n- Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating.\n- Plant 57564, generators CTG 49.0 MW (operating 2007) and STG2 12.5 MW (operating May 2012), unit code CC1, status OP, entity name Clearlight Energy Sanger LLC.\n- The table lists the unit as a grid-connected generator that is operating, not a backup unit. It has no backup field, so this only implies the value."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating. The federal entity name has changed to Clearlight Energy Sanger LLC, raised as a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402046",
+   "concern_type": "Owner(s)",
+   "question": "Is Clearlight Energy Sanger LLC now the owner instead of Algonquin Power Sanger LLC?",
+   "finding": "The EIA-860M table for October 2026 lists the entity as Clearlight Energy Sanger LLC. LS Power bought Algonquin's renewable energy business and set up Clearlight Energy to manage it.",
+   "recommendation": "Leave the owner as is until a filing or press release names the Sanger plant in the sale. Then change it to the buying entity from two independent sources.",
+   "note": "Table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 57564, column Entity Name. Deal: https://www.lspower.com/news/ls-power-completes-acquisition-of-algonquin-power-utilities-corp-s-large-scale-renewable-energy-business/ . The LS Power release names Clearlight Energy but does not name the Sanger plant, so only the federal file links Sanger to Clearlight.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Clearlight Energy Sanger LLC [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Plant 57564 rows read."
+  },
+  {
+   "url": "https://www.lspower.com/news/ls-power-completes-acquisition-of-algonquin-power-utilities-corp-s-large-scale-renewable-energy-business/",
+   "used_for": [
+    "qa"
+   ],
+   "outcome": "not relevant",
+   "note": "Does not name Sanger as far as checked."
+  }
+ ]
+}

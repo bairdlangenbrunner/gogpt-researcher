@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "plant_id": "L100000407715",
+  "plant_name": "Hanford Energy Park Emergency Peaker Project",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:37:50-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410146",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [],
+     "note": "The EIA-860M generator table for October 2026 lists this unit as operating, with no planned retirement.\n\nStatus:\n- Open the Excel file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, header on row 3.\n- The matching rows read: Plant 55698, generators HEP1 and HEP2, both status OP, nameplate 46.1 MW each, Natural Gas Fired Combustion Turbine, operating year 2001, no planned retirement year.\n- I read this file myself. The page checker can only prove the file loads, so the value is read by hand.\n- I found no retirement, mothballing or owner change notice for this unit."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The unit is still listed as operating. I could not find a document that states whether the unit is backup power. The EIA table does not carry that field and no owner page or permit I opened says so."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000410146",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Hanford capacity be 92.2 MW instead of 97 MW?",
+   "finding": "The EIA table lists two turbines at 46.1 MW each, 92.2 MW in all. The Energy Commission page lists 95 MW. GEM shows 97 MW.",
+   "recommendation": "Ask the project manager which figure the manual's nameplate rule favors. If the turbine nameplate is the standard, change 97 to 92.2.",
+   "note": "Capacity:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55698, rows HEP1 and HEP2. Each reads 'Nameplate Capacity (MW)' 46.1.\n- Open https://www.energy.ca.gov/powerplant/simple-cycle/hanford-peaker-plant. The page gives 95 MW and 'Operational'.\n- I did not change the value because no source states 97 MW. The export shows no edit of this plant by Warda Ajaz on 2026-12-07.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://www.energy.ca.gov/powerplant/simple-cycle/hanford-peaker-plant"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "92.2"
+   }
+  },
+  {
+   "gem_unit_id": "G100000410146",
+   "concern_type": "Owner(s)",
+   "question": "Is AltaGas San Joaquin Energy still the Hanford owner?",
+   "finding": "The EIA table for October 2026 names MRP San Joaquin Energy LLC as the plant's entity. GEM shows AltaGas San Joaquin Energy Inc at 100 percent.",
+   "recommendation": "Search for a closed sale or a name change before changing the owner. Leave the owner as is until a dated transaction is found.",
+   "note": "Owner:\n- Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 55698. The column 'Entity Name' reads 'MRP San Joaquin Energy LLC.'.\n- The existing GEM source at https://middleriverpower.com/assets/hanford-hybrid-energy-center/ points to the same company family, so the name may be a later holding company. I did not find a closed transaction.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read by hand: Plant 55698, generators HEP1 and HEP2, both status OP, nameplate 46.1 MW each, Natural Gas Fired Combustion Turbine, operating year 2001, no planned retirement year"
+  },
+  {
+   "url": "https://www.energy.ca.gov/powerplant/simple-cycle/hanford-peaker-plant",
+   "used_for": [
+    "Capacity (MW)",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Energy Commission page loads and shows Operational; existing source carried forward."
+  }
+ ]
+}

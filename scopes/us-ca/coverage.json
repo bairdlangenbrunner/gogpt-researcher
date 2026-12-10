@@ -1,0 +1,403 @@
+[
+ {
+  "id": "cec-power-plant-listing",
+  "role": "permit_record",
+  "name": "California Energy Commission Power Plant Listing (siting cases, small power plant exemptions and backup generating systems)",
+  "url": "https://www.energy.ca.gov/proceedings/power-plant-listing",
+  "what": "Use batches/us-ca/harvest/cec.json and scopes/us-ca/work/cec/ from scopes/us-ca/harvest_cec.py, which reads the listing (110 cases on 2026-12-08), each case page (owner, docket, MW, status, description with engine counts) and each docket log, and reads the key filings in full. Data centers file small power plant exemptions for backup generator fleets of 50 to 99 MW, so every exemption case is a fleet lead. Open every case whose owner, site or description names a GEM plant, a lead, a data center or a gas or oil plant. The record is the CEC page address and the docket log address.",
+  "proof": {
+   "kind": "html",
+   "expect": "Power Plant Listing"
+  }
+ },
+ {
+  "id": "cec-docket-log",
+  "name": "California Energy Commission docket log (efiling.energy.ca.gov)",
+  "url": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=24-SPPE-01",
+  "what": "A plain GET returns every filing in a docket: TN number, date, title and a GetDocument link. A docket that does not exist answers \"No project selected\". harvest_cec.py --scan-dockets walks YY-SPPE-NN, YY-AFC-NN, YY-OPT-NN and YY-ESP-NN to find new applications before they reach the listing.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket Log"
+  }
+ },
+ {
+  "id": "cec-filed-document",
+  "name": "California Energy Commission filed documents (GetDocument)",
+  "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273220",
+  "what": "Filed applications, staff assessments, initial studies and orders as PDFs. harvest_cec.py reads the key ones with fetch.py (OCR for scans) and saves the text under scopes/us-ca/work/cec/docs/. Cite the GetDocument address.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273220"
+  }
+ },
+ {
+  "id": "cec-18-irp-01",
+  "name": "California Energy Commission docket 18-IRP-01 (publicly owned utility resource plans)",
+  "url": "https://efiling.energy.ca.gov/Lists/DocketLog.aspx?docketnumber=18-IRP-01",
+  "what": "Every publicly owned utility files its integrated resource plan here, with a Commission staff review. scopes/us-ca/irp_plans.json lists each plan and its document address from this log.",
+  "proof": {
+   "kind": "html",
+   "expect": "Docket Log"
+  }
+ },
+ {
+  "id": "bay-permit-applications",
+  "role": "permit_notices",
+  "name": "Bay Area Air District permit applications on public notice and recent permit applications",
+  "url": "https://www.baaqmd.gov/Permits/Public-Notices",
+  "what": "harvest_permits.py reads the page's own table data call (/en/api/admin/table/data/<page id>/<base64 table id>/<hash>) for the Public Notices tables (2019 to 2026) and the Recent Permit Applications table (about 1,800 rows), keeps every power, engine, fuel cell, data center or GEM plant row, opens each notice page and reads its engineering evaluation PDF (engine counts, horsepower, makers). Santa Clara, San Jose, Gilroy, Hayward and Milpitas data center fleets are here. Searched by facility name for every GEM plant and lead.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permit Applications"
+  }
+ },
+ {
+  "id": "bay-permit-record",
+  "role": "permit_record",
+  "name": "Bay Area Air District permit record (Title V permits, engineering evaluations, application lists)",
+  "url": "https://www.baaqmd.gov/Permits/Public-Notices/Permit-Applications-Received",
+  "what": "The Recent Permit Applications table lists every application with facility number, application name, status and address. The Title V Permits page (baaqmd.gov/permits/major-facility-review-title-v/title-v-permits) lists each Title V plant's permit by county. Every GEM plant in Contra Costa, Alameda, Santa Clara, San Mateo, Solano and Napa counties is searched by name in both.",
+  "proof": {
+   "kind": "html",
+   "expect": "Recent Permit Applications"
+  },
+  "human_wall": "The Bay Area district posts no facility search with a full engine list. A person asks the district for a facility's permit and source list through its public records request page (baaqmd.gov/Permits/Public-Notices/Request-Public-Records) for any plant the batch names."
+ },
+ {
+  "id": "bay-evaluation-pdf",
+  "name": "Bay Area Air District engineering evaluation PDFs",
+  "url": "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf",
+  "what": "The evaluation lists every engine of a permit application. Read in full; cite the PDF address.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2026/31312-and-707247/fid25045_nsr_31312_707247_eval_022026-pdf.pdf"
+  }
+ },
+ {
+  "id": "scaqmd-find",
+  "role": "permit_record",
+  "name": "South Coast AQMD FIND (Facility INformation Detail)",
+  "url": "https://xappprod.aqmd.gov/find/",
+  "what": "harvest_permits.py posts Facility/FacilitySearch by name (an OrderBy of name is required), reads Facility/FacilityDetail (address, SIC code) and pages Equipments/EquipmentList (every application and permit with status and dates) for every GEM plant in Los Angeles, Orange, Riverside and San Bernardino counties and for the data center operator names. Thirty-six GEM plants sit in this district.",
+  "proof": {
+   "kind": "html",
+   "expect": "FIND"
+  }
+ },
+ {
+  "id": "scaqmd-permit-notices",
+  "role": "permit_notices",
+  "name": "South Coast AQMD permitting public notices and Title V notices",
+  "url": "https://www.aqmd.gov/home/permits/permitting-public-notices",
+  "what": "Read by hand or with a light reader for every GEM plant and lead in the district: notices of proposed permits for sources near schools, Title V permits and data center engine fleets.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notices"
+  }
+ },
+ {
+  "id": "sjv-public-permits",
+  "role": "permit_record",
+  "name": "San Joaquin Valley APCD Public Permits Information Portal",
+  "url": "https://apps.valleyair.org/PublicPermits",
+  "what": "harvest_permits.py posts SearchByFacilityDataTable (a DataTables form; the Facility.SICCode, Facility.Keyword, Facility.City and Facility.County fields) for every electric service facility (SIC 4911) and every GEM plant name, and reads Facility/FacilityDocuments for the permit list with the equipment text. Twenty-eight GEM plants sit in this district (Kern, Fresno, Kings, Stanislaus, San Joaquin, Merced and Tulare counties).",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Permits"
+  }
+ },
+ {
+  "id": "sjv-notices",
+  "role": "permit_notices",
+  "name": "San Joaquin Valley APCD permit and credit notices",
+  "url": "https://ww2.valleyair.org/notices/",
+  "what": "The notices page lists each permit notice as a card with the facility number. harvest_permits.py keeps the power and engine notices.",
+  "proof": {
+   "kind": "html",
+   "expect": "Public Notices"
+  }
+ },
+ {
+  "id": "smaqmd-notices",
+  "role": "permit_notices",
+  "name": "Sacramento Metropolitan AQMD news and notices (permit applications category)",
+  "url": "https://www.airquality.org/about-us/news-notices",
+  "what": "A SharePoint page whose list the real browser builds. harvest_permits.py loads it with fetch.py --render and keeps the Permit Applications and Other notices. Each notice page names the application and source.",
+  "proof": {
+   "kind": "html",
+   "expect": "Notices"
+  }
+ },
+ {
+  "id": "smaqmd-permit-record",
+  "role": "permit_record",
+  "name": "Sacramento Metropolitan AQMD permit files",
+  "url": "https://www.airquality.org/Businesses/Permits-Registration-Programs",
+  "what": "The district has no public facility search. The five GEM plants in Sacramento County (Carson Ice-Gen, McClellan, SCA 2, SPA 3, Cosumnes) and the NTT Sacramento data center lead are searched in the notices and in the Title V page. Searched by name for every GEM plant and every lead in the district.",
+  "proof": {
+   "kind": "html",
+   "expect": "Permits"
+  },
+  "human_wall": "The district posts no facility permit search. A person emails the district for the permit and source list of a named facility (public records request page at airquality.org/Businesses/Public-Records-Requests)."
+ },
+ {
+  "id": "mojave-desert-air",
+  "role": "permit_record",
+  "name": "Mojave Desert AQMD permit records",
+  "url": "https://www.mdaqmd.ca.gov/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Victorville (High Desert), Hinkley (SEGS VIII and IX), Nipton (Ivanpah 1 to 3) and Blythe (Blythe Energy). The home page needs the browser fingerprint route.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "imperial-county-air",
+  "role": "permit_record",
+  "name": "Imperial County APCD permit records",
+  "url": "https://apcd.imperialcounty.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: El Centro, Niland and the CE&P Imperial Valley 1 plant at Brawley, and any data center lead in the county.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "san-diego-county-air",
+  "role": "permit_record",
+  "name": "San Diego County APCD permit records",
+  "url": "https://www.sdapcd.org/content/sdapcd/permits/public-notices.html",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Carlsbad, Escondido, El Cajon, Otay Mesa, Pio Pico, Larkspur, Border, Miramar, Palomar, Goal Line, Cuyamaca Peak and Orange Grove.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "ventura-county-air",
+  "role": "permit_record",
+  "name": "Ventura County APCD permit records",
+  "url": "https://www.vcapcd.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Ormond Beach, McGrath Peaker, E F Oxnard and the Procter and Gamble Oxnard plant.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "santa-barbara-county-air",
+  "role": "permit_record",
+  "name": "Santa Barbara County APCD permit records",
+  "url": "https://www.ourair.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Ellwood power station at Goleta.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "monterey-bay-air",
+  "role": "permit_record",
+  "name": "Monterey Bay Air Resources District permit records",
+  "url": "https://www.mbard.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Moss Landing, King City (two plants) and the 1977 Saturn Data Center project in Monterey County.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "feather-river-air",
+  "role": "permit_record",
+  "name": "Feather River AQMD permit records",
+  "url": "https://www.fraqmd.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Sutter, Feather River Energy Center, Yuba City Energy Center and Yuba City cogeneration.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "yolo-solano-air",
+  "role": "permit_record",
+  "name": "Yolo-Solano AQMD permit records",
+  "url": "https://www.ysaqmd.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: CalPeak Vaca Dixon, Creed Energy Center, Goose Haven and Lambie Energy Center in Solano County.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "eastern-kern-air",
+  "role": "permit_record",
+  "name": "Eastern Kern APCD permit records",
+  "url": "https://ww2.arb.ca.gov/eastern-kern-air-pollution-control-district",
+  "what": "Pastoria Energy Facility at Lebec. The district site (kernair.org and www.kernair.org) did not answer on 2026-12-08 on the plain, fingerprint and render routes. The Air Resources Board page above gives its office address and phone. Search the district site again in the sweep, and the Federal Register for permit actions. Searched by name for every GEM plant and every lead in the district.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person calls or emails the Eastern Kern district (2700 M Street, Suite 302, Bakersfield, phone 661-862-5250) and asks for the permit and engine list of Pastoria Energy Facility and any data center lead in the district."
+ },
+ {
+  "id": "antelope-valley-air",
+  "role": "permit_record",
+  "name": "Antelope Valley AQMD permit records",
+  "url": "https://avaqmd.ca.gov/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: No GEM plant found in the export, searched for data center and gas plant leads in the Antelope Valley.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "placer-county-air",
+  "role": "permit_record",
+  "name": "Placer County APCD permit records",
+  "url": "https://www.placerair.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Roseville Energy Park.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "shasta-county-air",
+  "role": "permit_record",
+  "name": "Shasta County AQMD permit records",
+  "url": "https://www.shastacounty.gov/air-quality",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Redding power station. The page loads through the browser fingerprint route.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "colusa-county-air",
+  "role": "permit_record",
+  "name": "Colusa County APCD permit records",
+  "url": "https://www.countyofcolusa.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Colusa generating station at Maxwell.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "north-coast-unified-air",
+  "role": "permit_record",
+  "name": "North Coast Unified AQMD permit records",
+  "url": "https://www.ncuaqmd.org/",
+  "what": "Read by hand for every GEM plant and lead in the district: search the district's permit list, public notices and Title V page by facility name and by address, and record what was opened. Plants: Humboldt Bay power station.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "tehama-county-air",
+  "role": "permit_record",
+  "name": "Tehama County APCD permit records",
+  "url": "https://www.epa.gov/caa-permitting/clean-air-act-permitting-california",
+  "what": "Red Bluff power station (California Power Holdings, 46 MW). The district's own site was not found on 2026-12-08 (tehamacountyapcd.org did not answer; searches gave only the Air Resources Board listing, PO Box 1169, Red Bluff, phone 530-527-3717). The EPA page above lists the permitting authority for each county. Searched by name for every GEM plant and every lead in the district.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person calls the Tehama County district (530-527-3717) and asks for the permit and engine list of the Red Bluff power station."
+ },
+ {
+  "id": "epa-echo",
+  "name": "EPA ECHO air facility list and detailed facility reports for California",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=CA&p_sic=4911&p_act=Y",
+  "what": "harvest_permits.py reads the California electric service (SIC 4911) and data processing (SIC 7374) facility lists and keeps each facility's source id, programs and coordinates (207 facilities on 2026-12-08). A cross-check on the district lists, never a citation for a plant value.",
+  "proof": {
+   "kind": "json",
+   "expect": "Success"
+  }
+ },
+ {
+  "id": "cpuc-irp",
+  "name": "California Public Utilities Commission integrated resource planning (R.25-06-019)",
+  "url": "https://www.cpuc.ca.gov/irp",
+  "what": "The rulemaking holds PG&E, SCE and SDG&E's 2026 individual plans, the Commission's procurement orders (D.26-02-057) and the Preferred System Plan. scopes/us-ca/irp_plans.json lists the plans and their addresses. Docket pages render by script (apps.cpuc.ca.gov); documents are plain PDFs at docs.cpuc.ca.gov.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource Plan"
+  }
+ },
+ {
+  "id": "cpuc-docs",
+  "name": "CPUC published documents (docs.cpuc.ca.gov)",
+  "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+  "what": "Orders and filed plans as PDFs; cite the address.",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+  }
+ },
+ {
+  "id": "queues-caiso",
+  "name": "California ISO public interconnection queue report",
+  "url": "https://www.caiso.com/library/public-queue-report",
+  "what": "No reader exists. The report is an Excel file at https://www.caiso.com/documents/publicqueuereport.xlsx (fetch.py returned the workbook on 2026-12-08, columns Project Name, Queue Position, Application Status, Fuel-1 to Fuel-3, MW-1 to MW-3, County, Utility, Interconnection Request Receive Date). Read by hand in the sweep and answered in coverage under queues as market CAISO: every gas, oil or fuel-not-shown request that is live, at 50 MW or of unknown size, and not already a GEM plant. Berkeley Lab covers CAISO through 2025 in pull_queues.py.",
+  "proof": {
+   "kind": "html",
+   "expect": "queue"
+  }
+ },
+ {
+  "id": "queues-lbnl",
+  "name": "LBNL Queued Up interconnection data for the California entities",
+  "url": "https://emp.lbl.gov/queues",
+  "what": "Use batches/us-ca/harvest/queues.json from pull_queues.py --state CA, which reads the Berkeley Lab file for CAISO, LADWP, IID, SMUD, PacifiCorp, WAPA-SN, NVE and BPA rows in California. The file runs about a year behind, so each utility's own posted queue is checked by hand for newer requests.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "queues-public-utilities",
+  "name": "Los Angeles Department of Water and Power, Sacramento Municipal Utility District and Imperial Irrigation District generator interconnection queues",
+  "url": "https://www.interconnection.fyi/eia/projects/developer/Imperial%20Irrigation%20District",
+  "what": "LADWP, SMUD and IID post no public queue list that a script can read (the OATI OASIS folder for IID answered with a certificate failure and no listing on 2026-12-08, and a search found no queue page for IID). Answered by hand in coverage under queues as market LADWP, market SMUD and market IID, from the Berkeley Lab list through 2025 and the lead site above (a start for a search, never a citation).",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "A person asks each utility's transmission planning group (IID, LADWP, SMUD) for its current large generator interconnection queue and compares it with the Berkeley Lab list."
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "City and county planning records and environmental review notices (Legistar, CEQAnet, city and county sites)",
+  "url": "https://ceqanet.lci.ca.gov/Search",
+  "what": "Use batches/us-ca/harvest/local_records.json and local_records.md from scopes/us-ca/harvest_local.py, which reads the Legistar web API for San Jose, Santa Clara, Hayward, Mountain View, Stockton, Newark, San Leandro, Oakland, Long Beach and San Francisco (matters since 2024-01-01 that name a power or data center term, a plant or a lead, with attachments read in full) and CEQAnet by month for the Power, Industrial, Commercial and Other development types (notices of preparation, draft reports, mitigated negative declarations, notices of determination). Open the city and county planning, zoning, council and board records for every lead and every in-development plant: agendas, staff reports, planning commission packets, minutes, rezonings, conditional or special use permits, development agreements, building permits and tax abatements, and the developer's posted permit application. Cities on other platforms are read by hand: Gilroy, Milpitas, Sunnyvale, Fremont, Vernon, Pittsburg, Antioch, Los Angeles, Imperial County, Kern County, Monterey County, Santa Clara County, Contra Costa County, Sacramento and Placer. Data center backup fleets show up here long before an air permit.",
+  "proof": {
+   "kind": "html",
+   "expect": "CEQA"
+  }
+ },
+ {
+  "id": "data-centers",
+  "name": "Data center backup generator fleets",
+  "url": "https://www.energy.ca.gov/programs-and-topics/topics/data-centers",
+  "what": "Use scopes/us-ca/work/permits/_data_centers.md and .json from data_center_fleets.py --state California. Sources: the Energy Commission small power plant exemption cases (docket YY-SPPE-NN), Bay Area and San Joaquin Valley permit notices, South Coast FIND by operator name, CEQAnet and city records. A fleet at 50 MW summed nameplate is an add.",
+  "proof": {
+   "kind": "html",
+   "expect": "Data Centers"
+  }
+ },
+ {
+  "id": "irp-plans",
+  "name": "California utility resource plans",
+  "url": "https://www.cpuc.ca.gov/irp",
+  "what": "Use scopes/us-ca/irp_plans.json: PG&E, SCE and SDG&E (CPUC), LADWP, SMUD, IID, Silicon Valley Power, Glendale, Burbank, Pasadena, Riverside, Anaheim, Turlock, Modesto, Roseville, Redding, Vernon, Colton and Palo Alto, read in full by irp_plans.py with every alternative portfolio. Gaps (NCPA, SCPPA, Alameda, Lodi, Central Valley Financing Authority) are listed in the file.",
+  "proof": {
+   "kind": "html",
+   "expect": "Integrated Resource"
+  }
+ },
+ {
+  "id": "sec-edgar",
+  "name": "SEC filings for owners of California plants (AES, Calpine, NRG, Clearway, Vistra, Constellation, Alpha Generation, Diamond Generating)",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
+  "what": "Fetched only through fetch.py, which sends the declared identity.",
+  "proof": {
+   "kind": "html"
+  }
+ },
+ {
+  "id": "eia-860m",
+  "name": "EIA-860M monthly generator file",
+  "url": "https://www.eia.gov/electricity/data/eia860m/",
+  "what": "Used by match_ids.py.",
+  "proof": {
+   "kind": "html"
+  }
+ }
+]

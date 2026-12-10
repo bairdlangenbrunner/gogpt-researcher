@@ -1,0 +1,394 @@
+{
+ "meta": {
+  "task": "ca-plans-fullread",
+  "model": "Sonnet 5.5 (with two Sonnet reading subagents)",
+  "generated": "2026-12-08T21:00:23-05:00",
+  "done": true,
+  "urls_attempted": 9,
+  "urls_verified": 9,
+  "searched": [
+   "Read every page of the Pacific Gas and Electric 2026 plan (186 pages) not read in the first pass: 127 pages by a Sonnet reading agent and checked by me against the page text and the two reliability charts on PDF page 93, with the image pages 4, 5, 93, 94 and 147 read from renders or character recognition.",
+   "Read every page of the Southern California Edison 2026 plan (198 PDF pages as downloaded, 199 as counted earlier) not read in the first pass: 70 pages, myself, all narrative on policy, modeling method, rates and programs; the 16 image pages were in the earlier pass.",
+   "Read every page of the San Diego Gas and Electric 2026 plan (112 pages) not read in the first pass: 49 pages, myself, 15 of them image pages read by character recognition. The two resource data template attachments are filed on disc and are not in the PDF.",
+   "Read every page of Decision 26-02-057 (152 pages) not read in the first pass: 99 pages by a Sonnet reading agent, plus my own read of PDF pages 14, 107 and 108.",
+   "Opened the Commission's workbook of gas units modeled as not retained (updated January 14, 2026) from the 2026-2027 transmission planning assumptions page: sheets Summary, Final Results - Base Case and Final Results - Sensitivity. It lists 19 units in the base case and 15 in the sensitivity.",
+   "The workbook units are modeling placeholders for 2031 and later. None is a retirement decision, and GEM shows all of them operating with no planned retirement. One question was written for each GEM plant. Wolfskill Energy Center (48.68 MW), Alameda GT unit 2 (25 MW) and Fresno Peaker (22.69 MW) are under 50 MW and are not in GEM.",
+   "No gas or oil plant that is new, extended or repowered was named in any newly read page of the four documents."
+  ]
+ },
+ "newplants": [],
+ "newunits": [],
+ "monitor": [],
+ "qa": [
+  {
+   "gem_plant_id": "L100000401841",
+   "plant_name": "La Paloma generating plant",
+   "concern_type": "retirement_date",
+   "question": "Should La Paloma generating plant get a planned retirement year because the Commission models units 1 and 2 (about 267 MW and 266 MW in the workbook) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks La Paloma Generating Plant Unit #1 (267 MW) and Unit #2 (266 MW), PG&E Sunset 230 kV bus, in both the base case and the sensitivity 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows four operating 289 MW units (GEN1 to GEN4) with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models units 1 and 2 (about 267 MW and 266 MW in the workbook) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for La Paloma Generating Plant Unit #1 (267 MW) and Unit #2 (266 MW), PG&E Sunset 230 kV bus, in both the base case and the sensitivity reads 'Do not retain'. The workbook sums La Paloma at 1,066 MW across four units and lists units 1 and 2 as 'Do not retain' in the base case, unit 1 only in the sensitivity. GEM lists four units of 289 MW. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000401525",
+   "plant_name": "Malburg power station",
+   "concern_type": "retirement_date",
+   "question": "Should Malburg power station get a planned retirement year because the Commission models the Malburg unit (139 MW) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks Malburg Generating Station (139 MW), SCE Laguna Bell 230 kV bus, in both cases 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows one operating unit of 130 MW with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models the Malburg unit (139 MW) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for Malburg Generating Station (139 MW), SCE Laguna Bell 230 kV bus, in both cases reads 'Do not retain'. The workbook gives 139 MW and GEM gives 130 MW. The difference is a model capacity figure and needs no edit. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000402077",
+   "plant_name": "Marsh Landing generating station",
+   "concern_type": "retirement_date",
+   "question": "Should Marsh Landing generating station get a planned retirement year because the Commission models unit 1 (204.2 MW in the workbook) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks Marsh Landing 1 (204.2 MW), PG&E Contra Costa 230 kV bus, in both cases 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows four operating 207 MW units with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models unit 1 (204.2 MW in the workbook) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for Marsh Landing 1 (204.2 MW), PG&E Contra Costa 230 kV bus, in both cases reads 'Do not retain'. The workbook lists only unit 1 as 'Do not retain'. GEM lists four units of 207 MW. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000401590",
+   "plant_name": "Long Beach Generation power station",
+   "concern_type": "retirement_date",
+   "question": "Should Long Beach Generation power station get a planned retirement year because the Commission models its four 63 MW units (three in the sensitivity) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks Long Beach Units 1 to 4 (63 MW each) in the base case and units 1 to 3 in the sensitivity 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows four operating 63 MW units (CT1 to CT4) with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models its four 63 MW units (three in the sensitivity) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for Long Beach Units 1 to 4 (63 MW each) in the base case and units 1 to 3 in the sensitivity reads 'Do not retain'. The workbook unit capacities match GEM's 63 MW. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000407715",
+   "plant_name": "Hanford Energy Park Emergency Peaker Project",
+   "concern_type": "retirement_date",
+   "question": "Should Hanford Energy Park Emergency Peaker Project get a planned retirement year because the Commission models the Hanford peaker (98.46 MW) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks Hanford Peaker Plant (98.46 MW), PG&E Fresno area, in both cases 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows one operating 97 MW unit with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models the Hanford peaker (98.46 MW) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for Hanford Peaker Plant (98.46 MW), PG&E Fresno area, in both cases reads 'Do not retain'. The workbook gives 98.46 MW and GEM gives 97 MW. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000401802",
+   "plant_name": "Riverside Energy Resource Center (CA)",
+   "concern_type": "retirement_date",
+   "question": "Should Riverside Energy Resource Center (CA) get a planned retirement year because the Commission models units 1 and 2 (48.35 MW and 48.5 MW) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks Riverside Energy Res. Ctr Unit 1 (48.35 MW) and Unit 2 (48.5 MW) in both cases 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows four operating units, two of 50 MW and two of 48 MW with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models units 1 and 2 (48.35 MW and 48.5 MW) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for Riverside Energy Res. Ctr Unit 1 (48.35 MW) and Unit 2 (48.5 MW) in both cases reads 'Do not retain'. The workbook lists only the first two units. GEM lists units 1 and 2 at 50 MW and units 3 and 4 at 48 MW. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000401801",
+   "plant_name": "Glenarm power station",
+   "concern_type": "retirement_date",
+   "question": "Should Glenarm power station get a planned retirement year because the Commission models units GT3 and GT4 (44.83 MW and 42.42 MW) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks Glen Arm Unit 3 (44.83 MW) and Unit 4 (42.42 MW) in both cases 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows unit 1 at 87 MW and units GT3 and GT4 at 61 MW each, all operating with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models units GT3 and GT4 (44.83 MW and 42.42 MW) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for Glen Arm Unit 3 (44.83 MW) and Unit 4 (42.42 MW) in both cases reads 'Do not retain'. The workbook capacities are lower than GEM's 61 MW for each of the two units. Unit 1 at 87 MW is not in the not-retained list. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100000407493",
+   "plant_name": "Barre Peaker power station",
+   "concern_type": "retirement_date",
+   "question": "Should Barre Peaker power station get a planned retirement year because the Commission models the Barre peaker (49 MW) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks Barre Peaker (49 MW), SCE Barre 66 kV bus, in the base case only 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows one operating 50 MW unit with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models the Barre peaker (49 MW) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for Barre Peaker (49 MW), SCE Barre 66 kV bus, in the base case only reads 'Do not retain'. The workbook lists it in the base case and not in the sensitivity. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001048041",
+   "plant_name": "Chalk Cliff Limited power station",
+   "concern_type": "retirement_date",
+   "question": "Should Chalk Cliff Limited power station get a planned retirement year because the Commission models the Chalk Cliff unit (48.67 MW) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks Chalk Cliff Limited (48.67 MW), PG&E Taft 115 kV bus, in both cases 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows one operating 46 MW unit with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models the Chalk Cliff unit (48.67 MW) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for Chalk Cliff Limited (48.67 MW), PG&E Taft 115 kV bus, in both cases reads 'Do not retain'. The workbook gives 48.67 MW and GEM gives 46 MW. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  },
+  {
+   "gem_plant_id": "L100001048066",
+   "plant_name": "McKittrick Limited power station",
+   "concern_type": "retirement_date",
+   "question": "Should McKittrick Limited power station get a planned retirement year because the Commission models the McKittrick unit (47.72 MW) as not retained in 2031?",
+   "finding": "The Commission's January 14, 2026 workbook marks McKittrick Limited (47.72 MW), PG&E Temblor 115 kV bus, in both cases 'Do not retain' in the 2026-2027 transmission planning study, which models the year 2031 and later. The decision says this is a modeling placeholder to find transmission needs and not a retirement choice, and that gas units were not assumed to retire on any timetable. GEM shows one operating 46 MW unit with no planned retirement, which matches every other document found.",
+   "recommendation": "Leave Planned retire blank and change no status. Add one line at the top of the plant's Notes saying the Commission's 2026-2027 transmission planning study models the McKittrick unit (47.72 MW) as not retained from 2031 as a placeholder, with the decision link.",
+   "researcher_notes": "In the workbook, sheet 'Final Results - Base Case', the row for McKittrick Limited (47.72 MW), PG&E Temblor 115 kV bus, in both cases reads 'Do not retain'. The workbook gives 47.72 MW and GEM gives 46 MW. The decision, PDF page 106, says the selection is a scoring of environmental, performance and local reliability factors and that no plant is chosen to retire. No owner announcement of a closure was found in the plans read for this task.",
+   "refs": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+    "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Commission's gas capacity not retained workbook dated January 14, 2026. The sheets 'Final Results - Base Case' and 'Final Results - Sensitivity' list each unit with the decision 'Do not retain'."
+    },
+    {
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Decision 26-02-057, PDF pages 107 and 108, section 3.6.6: the plants selected are 'intended to identify transmission needs and impacts, not select specific gas generators to retire, decisions over which the Commission does not have regulatory control.' PDF page 14: 'Natural gas units were not assumed to retire on any set timetable.'"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "sources": {},
+  "queues": {},
+  "ids_followup": {},
+  "data_centers": {},
+  "irp_plans": {
+   "plan Pacific Gas and Electric": {
+    "status": "read",
+    "documents": [
+     "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M614/K483/614483595.PDF"
+    ],
+    "pages": 186,
+    "gas_resources": "All 186 pages now read. No new gas in any portfolio and no gas plant named in the newly read pages. The slice-of-day charts on PDF page 93 show about 3,000 to 5,000 MW of natural gas in the reliability position through 2045 in Scenarios A and B, so existing gas is assumed to stay.",
+    "date": "2026-12-08"
+   },
+   "plan Southern California Edison": {
+    "status": "read",
+    "documents": [
+     "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M613/K859/613859311.PDF"
+    ],
+    "pages": 198,
+    "gas_resources": "All 198 pages of the downloaded file now read, no new gas and no gas plant named in the newly read pages. The first pass counted 199 pages.",
+    "date": "2026-12-08"
+   },
+   "plan San Diego Gas and Electric": {
+    "status": "read",
+    "documents": [
+     "https://www.sdge.com/sites/default/files/regulatory/PUBLICREDACTED_R2506019%20SDGE%202026%20Individual%20IRP%20Plan.pdf",
+     "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M613/K891/613891271.PDF"
+    ],
+    "pages": 112,
+    "gas_resources": "All 112 pages now read. No new gas and no gas plant named in the newly read pages. Attachments A to D (resource data templates and clean system power tools) are filed on disc and are not in the PDF.",
+    "date": "2026-12-08"
+   },
+   "plan California Public Utilities Commission": {
+    "status": "read",
+    "documents": [
+     "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+     "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx"
+    ],
+    "pages": 152,
+    "gas_resources": "All 152 pages of Decision 26-02-057 now read. The newly read pages name no gas plant. The Commission's workbook of gas units modeled as not retained was opened: 19 base case units and 15 sensitivity units across PG&E and SCE areas, none in SDG&E's area, all modeling placeholders for 2031 and later.",
+    "date": "2026-12-08"
+   }
+  }
+ },
+ "source_log": [
+  {
+   "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/integrated-resource-plan-and-long-term-procurement-plan/2024-2026-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp/updated_gas_capacity_nr_supplemental_workbook.xlsx",
+   "used_for": [
+    "gas units modeled as not retained"
+   ],
+   "outcome": "verified",
+   "note": "Downloaded; sheets Final Results - Base Case and Sensitivity read."
+  },
+  {
+   "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-power-procurement/long-term-procurement-planning/2024-27-irp-cycle-events-and-materials/assumptions-for-the-2026-2027-tpp",
+   "used_for": [
+    "link to the workbook"
+   ],
+   "outcome": "verified",
+   "note": "Page lists the Updated Gas Capacity Not Retained workbook of January 14, 2026 and the initial workbook of November 5, 2025."
+  },
+  {
+   "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M601/K777/601777006.PDF",
+   "used_for": [
+    "modeling placeholder wording"
+   ],
+   "outcome": "verified",
+   "note": "PDF pages 14, 106 to 108."
+  },
+  {
+   "url": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M614/K483/614483595.PDF",
+   "used_for": [
+    "reliability charts"
+   ],
+   "outcome": "verified",
+   "note": "PDF page 93 Figures 9 and 10."
+  }
+ ]
+}

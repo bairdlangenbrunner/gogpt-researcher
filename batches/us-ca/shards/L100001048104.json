@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100001048104",
+  "plant_name": "Clearwater Power Plant",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:36:48-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055062",
+   "unit_name": "CC1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "49.0",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Capacity:\n- Open the October 2026 EIA monthly generator file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and go to the Operating sheet, Plant ID 56356, Clearwater Power Plant.\n- Row for generator CT1 shows 41.0 MW and row for generator ST1 shows 8.0 MW. Both are operating with an operating date of March 2005.\n- The brief says the file gives 41 MW and GEM says 49 MW. The 41 MW is only the gas turbine. GEM records the whole combined cycle block as one unit, so the right figure is 41 plus 8, which is 49 MW. No change is needed."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "This unit is listed as operating in the October 2026 EIA monthly generator file, with no retirement, mothballing or planned retirement date shown. I found no news of a retirement or owner change in a web search. I found no document that states Backup Power for this unit, so the value stays blank of a source. Backup Power: a web search turned up only plant listing sites such as Cleanview, which do not state it, so no source was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055062",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for the Clearwater unit?",
+   "finding": "I searched the web, the EIA monthly file and plant listing sites. None of them states a Backup Power value for this plant.",
+   "recommendation": "Leave Backup Power as no. No source was found that states it.",
+   "note": "I looked at the October 2026 EIA monthly generator file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx and the Cleanview page at https://cleanview.co/power-projects/operating/natural-gas-power-plants/california/56356/clearwater-power-plant. The Energy Commission has no docket for this plant that I found.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "The October 2026 EIA monthly generator file lists every generator at this plant as operating."
+  },
+  {
+   "url": "https://cleanview.co/power-projects/operating/natural-gas-power-plants/california/56356/clearwater-power-plant",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Lists 41 MW and 8 MW generators; a listing site, used only as a lead."
+  }
+ ]
+}

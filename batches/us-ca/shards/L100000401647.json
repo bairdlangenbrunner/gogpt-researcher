@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "plant_id": "L100000401647",
+  "plant_name": "Fresno cogeneration Partners power station",
+  "state": "California",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-08T20:36:59-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401584",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Last check on an operating unit.\n\nStatus:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx shows the row below, and no planned retirement.\n- Row: Plant 10156, generator GEN4 (unit code CC1) 52.2 MW, status OP, operating year 2004, sector IPP CHP, no planned retirement. GEN3 18.6 MW (2001) and a 16 MW battery (2023) are also operating. GEN2 (10.0 MW, unit code CC1) is listed as retired in November 2021.\n- I found no retirement, mothballing or owner change notice in this table."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://ww2.valleyair.org/media/ivffj4oj/english-notice-c-1250116.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://ww2.valleyair.org/media/ivffj4oj/english-notice-c-1250116.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The brief asked for a document that states Backup Power.\n\nBackup Power:\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists this unit in the Operating sheet as a plant that sells power to the grid, not as an emergency backup unit.\n- Row: Plant 10156, generator GEN4 (unit code CC1) 52.2 MW, status OP, operating year 2004, sector IPP CHP, no planned retirement. GEN3 18.6 MW (2001) and a 16 MW battery (2023) are also operating. GEN2 (10.0 MW, unit code CC1) is listed as retired in November 2021.\n- The table has no Backup Power column, so this only implies the value no. I found no document that states it outright.\n\nOperating permit:\n- A San Joaquin Valley Air Pollution Control District notice at https://ww2.valleyair.org/media/ivffj4oj/english-notice-c-1250116.pdf says the district made its final decision to renew the federal operating permit for Fresno Cogeneration Partners at 8105 S Lassen Avenue, Facility ID C-14. It does not mention backup power."
+    }
+   },
+   "not_found": [
+    "Backup Power (no document states it outright)"
+   ],
+   "notes": "Still operating in the October 2026 EIA table with no retirement planned. No explicit backup power statement was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401584",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Fresno Cogeneration CC1 drop from 62 MW to 52.2 MW after generator GEN2 retired?",
+   "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx (sheet Retired, plant 10156) lists generator GEN2, 10.0 MW, unit code CC1, as retired in November 2021. Sheet Operating lists generator GEN4, 52.2 MW, unit code CC1, as operating. GEM shows 62.0 MW, which is GEN2 plus GEN4. The table also lists an operating generator GEN3 of 18.6 MW from 2001 that no GEM unit covers.",
+   "recommendation": "Check Warda Ajaz's 7 December 2026 edits on this plant first. If she did not already address it, change CC1 capacity to 52.2 MW and add a retirement note for GEN2, and ask whether GEN3 needs its own unit.",
+   "note": "Capacity and retired year are not changed in this batch because the brief only asked for a last check on operating status. The EIA table is the only source read.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "52.2"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EIA-860M October 2026 workbook read for plant 10156"
+  },
+  {
+   "url": "https://ww2.valleyair.org/media/ivffj4oj/english-notice-c-1250116.pdf",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Operating permit renewal notice"
+  }
+ ]
+}
