@@ -1,10 +1,10 @@
-# Kentucky interconnection queues, gas and oil (2026-11-24)
+# Kentucky interconnection queues, gas and oil (2026-12-10)
 
 A queue entry is a lead, not proof that a plant exists or will be built. The queue file or page below is the citation.
 
 ## Sources
 
-- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4104 projects, 63 in Kentucky, 1 state-hidden leads of the state's own owners, 0 ERAS rows, 177 state-hidden entries of owners shared with other states not kept, 67 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
+- MISO generator interconnection queue (includes ERAS rows): open JSON https://www.misoenergy.org/api/giqueue/getprojects, plain GET; 4124 projects, 60 in Kentucky, 3 state-hidden leads of the state's own owners, 0 ERAS rows, 245 state-hidden entries of owners shared with other states not kept, 68 entries with neither state nor owner shown (https://www.misoenergy.org/planning/resource-utilization/GI_Queue/gi-interactive-queue/)
 - PJM serial queue (A01 through AJ1): open XML https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml, plain GET; 13 Kentucky gas, oil or thermal-unknown entries (https://www.pjm.com/planning/service-requests/serial-service-request-status)
 - PJM cycle queue (Transition Cycle 1 and 2, Cycle 1): open XML posted to https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll with an empty grid filter; 6 Kentucky gas, oil or thermal-unknown entries (https://www.pjm.com/planning/m/cycle-service-request-status)
 - TVA queue, read from the Berkeley Lab Queued Up file: open workbook https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx, tab "03. Complete Queue Data", plain GET; 38201 requests in the file, 66 Kentucky requests in the TVA queue; newest queue date in the file 2025-12-24, so requests filed after that are missing (https://emp.lbl.gov/sites/default/files/2026-05/LBNL_Ix_Queue_Data_File_thru2025.xlsx)
@@ -12,7 +12,7 @@ A queue entry is a lead, not proof that a plant exists or will be built. The que
 
 ## Completeness
 
-- MISO generator interconnection queue (includes ERAS rows): 4104 rows read, 64 for the state, 1 gas or oil, 2 fuel not shown
+- MISO generator interconnection queue (includes ERAS rows): 4124 rows read, 63 for the state, 1 gas or oil, 2 fuel not shown
 - PJM serial queue (A01 through AJ1): 9263 rows read, 228 for the state, 13 gas or oil, 0 fuel not shown
 - PJM cycle queue (Transition Cycle 1 and 2, Cycle 1): 1792 rows read, 78 for the state, 6 gas or oil, 0 fuel not shown
 - TVA queue, read from the Berkeley Lab Queued Up file: 38201 rows read, 66 for the state, 7 gas or oil, 26 fuel not shown
@@ -91,10 +91,6 @@ No queue entry matched.
 ### East Bend Generating Station (L100000103938), Rabbit Hash, Boone County
 
 No queue entry matched.
-
-### East Kentucky Power Cooperative Mason County power station (L100001089535), , Mason County
-
-- PJM AB1-169; Natural Gas; 1100 MW; Mason County; Withdrawn; queued 2015-10-30; in service 2023-06-30; point of interconnection: Stuart 345kV; Dayton (same county, gas or oil, check it is this plant). Citation: https://www.pjm.com/planning/service-requests/serial-service-request-status
 
 ### Elmer Smith Station (L100000103939), Owensboro, Daviess County
 

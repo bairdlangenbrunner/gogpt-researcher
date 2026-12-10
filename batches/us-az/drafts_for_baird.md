@@ -49,3 +49,13 @@ The Maricopa County permit lists and notices, saved copies of old county permit 
 - Griffin Energy Project is a watch item as a possible duplicate of the Copia Power record GEM already has.
 - Five resource plan options (three from APS, one each from TEP and UNS Electric) are watch items because no site or developer is named.
 - Grande Valley in Casa Grande and LMK-PHX were answered as under the bar from their draft permit tables. Confirm the totals before accepting.
+
+## Gate check of 2026-12-10
+
+Packet `gogpt_batch_20261210_1226_ET_us-az_update`, rebuilt from the same staging with a fresh export, validation report, queue and plan files, and access proof. It passes every gate, including the new access record. Nothing in the staging changed, so no follow-on folder was needed. Three sources still could not be opened after every route:
+
+- The OATI queue pages for APS, TEP and SRP. The host has no address records from this machine. Open them in Chrome as above.
+- The Arizona Corporation Commission business search service, which answers 401. Search it by hand as above.
+- Tucson Electric Power's press release on ending coal at its Tucson plant, behind a Cloudflare check. The utility's infographic and a commission news item say the same thing and open.
+
+Two addresses moved: Arizona Electric Power Cooperative is at aepco.com (aepco.coop has no address records), and the Salt River Project annual report for fiscal 2026 opens at its new content address, listed in `scopes/us-az/access_ledger.md`.
