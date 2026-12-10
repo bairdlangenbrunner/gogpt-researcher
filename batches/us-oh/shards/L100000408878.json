@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "plant_id": "L100000408878",
+  "plant_name": "Trumbull Energy Center power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000413022",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "https://www.heraldstaronline.com/news/business/2026/06/project-partners-regional-leaders-celebrate-completion-of-trumbull-energy-center/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.heraldstaronline.com/news/business/2026/06/project-partners-regional-leaders-celebrate-completion-of-trumbull-energy-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 66918, generators GT11, GT12 and STG, status OP (Operating), operating month April, year 2026. A Herald-Star article at https://www.heraldstaronline.com/news/business/2026/06/project-partners-regional-leaders-celebrate-completion-of-trumbull-energy-center/ reports the completion of the plant was celebrated in June 2026. So the unit is still operating, with no retirement or mothballing noted.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2026,
+       "period": "April",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "The EIA table gives operating month April 2026 for all three generators."
+      }
+     ]
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "Still operating. EIA shows three generators at plant 66918 totaling 977.4 MW. No retirement, mothballing or sale found. The Sierra Club flag was not cited; the EIA table and the June 2026 completion article show the change is the move from construction to operating."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000413022",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for this plant?",
+   "finding": "The database shows Backup Power as no with no source. I searched for a document that states it and found none.",
+   "recommendation": "Leave Backup Power as no, because no document says anything about it. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the plant under the sector IPP Non-CHP, a grid-selling power producer.",
+   "note": "Looked in: the EIA monthly generator table for October 2026, and the Ohio EPA air permit index for this plant. No permit or page names the plant as backup power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000413022",
+   "concern_type": "Capacity (MW)",
+   "question": "Should capacity stay at 940 MW when EIA now shows 977.4 MW?",
+   "finding": "The Ohio EPA draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4289164 says 'Facility Description: 940 MW combined cycle gas turbine (CCGT) facility'. The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists GT11 at 308.7, GT12 at 308.7 and STG at 360.0 MW, which sums to 977.4 MW.",
+   "recommendation": "Leave 940 MW, which matches the permit. Ask the project manager whether the EIA nameplate figure should replace it.",
+   "note": "The existing Status Detail already records that EIA and the permit differ. Not changed.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4289164"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "977.4"
+   }
+  },
+  {
+   "gem_unit_id": "G100000413022",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner Clean Energy Future - Trumbull, LLC rather than the three listed companies?",
+   "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names the entity Clean Energy Future - Trumbull, LLC. GEM lists Siemens Energy, a Korea Overseas Infrastructure and Urban Development Corp and Korea Southern Power at 33 percent each.",
+   "recommendation": "Check the Letter of Notification at the Power Siting Board for the ownership of the project company, and name that company if it holds the plant.",
+   "note": "Not changed: no dated ownership document was found in this pass.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Rows read for plant 66918."
+  },
+  {
+   "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4289164",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Draft permit P0140836 names 940 MW."
+  },
+  {
+   "url": "https://www.heraldstaronline.com/news/business/2026/06/project-partners-regional-leaders-celebrate-completion-of-trumbull-energy-center/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Completion ceremony June 2026."
+  }
+ ]
+}

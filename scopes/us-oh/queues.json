@@ -1,0 +1,163 @@
+{
+ "_about": "Queue settings for pull_queues.py --state OH. name is the State/Province value in the GEM export; markets are the queues read. All of Ohio is in PJM: AEP Ohio (Ohio Power and AEP Ohio Transmission Company), AES Ohio (Dayton Power and Light), Duke Energy Ohio, and FirstEnergy's Ohio Edison, Toledo Edison and Cleveland Electric Illuminating, plus the municipal and cooperative systems on those zones. Behind-the-meter plants that serve a data center on the same site (the New Albany Meta, EdgeConneX and Socrates projects) are built to stay off the grid, so many never enter the PJM queue; they appear in the Power Siting Board docket and the Ohio EPA air permits instead. owner and shared_owner are only used for MISO, which does not reach Ohio, so both are empty. pjm_states is the PJM State values kept. known is hand-checked patterns, GEM plant id to regexes that name that plant in a point of interconnection, project name or developer; every match still says check, and a county-only match is never a known match. The patterns were set 2026-12-10 from the GEM plant names and the Power Siting Board case titles before the first run, so correct them from the first run's points of interconnection.",
+ "state": "OH",
+ "name": "Ohio",
+ "markets": [
+  "PJM"
+ ],
+ "owner": "",
+ "shared_owner": "",
+ "pjm_states": [
+  "OH"
+ ],
+ "known": {
+  "L100000104100": [
+   "bay ?shore"
+  ],
+  "L100000104108": [
+   "hamilton.{0,30}(municipal|electric)"
+  ],
+  "L100000104113": [
+   "miami fort"
+  ],
+  "L100000401548": [
+   "\\bdarby\\b"
+  ],
+  "L100000401630": [
+   "troy energy"
+  ],
+  "L100000401633": [
+   "waterford"
+  ],
+  "L100000401702": [
+   "fremont (energy|power)"
+  ],
+  "L100000401708": [
+   "dresden"
+  ],
+  "L100000401755": [
+   "greenville"
+  ],
+  "L100000401756": [
+   "\\bmone\\b"
+  ],
+  "L100000401773": [
+   "carroll county energy"
+  ],
+  "L100000401820": [
+   "lordstown|clean energy future"
+  ],
+  "L100000401877": [
+   "madison (generating|power|energy)"
+  ],
+  "L100000401880": [
+   "woodsdale"
+  ],
+  "L100000401889": [
+   "hanging rock"
+  ],
+  "L100000401891": [
+   "washington (power|energy)"
+  ],
+  "L100000402035": [
+   "\\btait\\b"
+  ],
+  "L100000402151": [
+   "middletown energy"
+  ],
+  "L100000402177": [
+   "oregon clean"
+  ],
+  "L100000402249": [
+   "richland (power|energy|stryker)"
+  ],
+  "L100000402255": [
+   "rolling hills"
+  ],
+  "L100000402305": [
+   "west lorain"
+  ],
+  "L100000402362": [
+   "dicks creek"
+  ],
+  "L100000402395": [
+   "cadiz"
+  ],
+  "L100000402406": [
+   "guernsey"
+  ],
+  "L100000402409": [
+   "long ridge"
+  ],
+  "L100000402431": [
+   "south field"
+  ],
+  "L100000407413": [
+   "middletown coke"
+  ],
+  "L100000408878": [
+   "trumbull energy"
+  ],
+  "L100000409217": [
+   "haverhill"
+  ],
+  "L100000409224": [
+   "arcelor"
+  ],
+  "L100001023662": [
+   "ohio state university.{0,20}(chp|cogen|energy)"
+  ],
+  "L100001046579": [
+   "powerconnex.{0,20}(new albany )?(i|1|ii|2)\\b"
+  ],
+  "L100001046650": [
+   "socrates north"
+  ],
+  "L100001046651": [
+   "socrates south"
+  ],
+  "L100001046658": [
+   "bluegrass"
+  ],
+  "L100001048117": [
+   "millersport"
+  ],
+  "L100001048132": [
+   "cpv oregon|oregon energy center"
+  ],
+  "L100001062752": [
+   "chestnut run"
+  ],
+  "L100001080986": [
+   "ashville"
+  ],
+  "L100001080987": [
+   "apollo"
+  ],
+  "L100001083721": [
+   "cpv walker|walker energy"
+  ],
+  "L100001083723": [
+   "oregon energy park"
+  ],
+  "L100001083725": [
+   "new albany 3|powerconnex.{0,20}3"
+  ],
+  "L100001083751": [
+   "edgeconnex.{0,30}new albany north|new albany north"
+  ],
+  "L100001083753": [
+   "\\bneo (power|generat|energy)",
+   "will-power"
+  ],
+  "L100001083782": [
+   "fairfield energy"
+  ],
+  "L100001083783": [
+   "portsmouth|powered land|piketon"
+  ],
+  "L100001083797": [
+   "amazon.{0,40}hilliard|hilliard.{0,40}amazon"
+  ]
+ }
+}

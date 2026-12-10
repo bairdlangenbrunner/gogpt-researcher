@@ -1,0 +1,677 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>
+	Ohio EPA's eDocument Search
+</title><meta name="keywords" /><meta name="description" /><link href="css/apptemp.css" rel="stylesheet" type="text/css" />
+	<script type="text/javascript">
+        function MergeDocuments(type) {
+            var docIDs = "";
+            for (var i = 0; i < document.forms.length; i++) {
+
+                var elements = document.forms[i].elements;
+                for (var j = 0; j < elements.length; j++) {
+                    var elem = elements[j];
+                    if (elem.type == 'checkbox') {
+                        if (elem.checked) {
+                            var nameParts = elem.name.split("_"); // Checkbox names end in "_DocID"
+                            var docID = nameParts[nameParts.length - 1];
+                            docIDs = docIDs + docID + "|";
+                        }
+                    }
+                }
+            }
+            if (docIDs.length > 0) {
+                var param = { 'docIDs': docIDs };
+                popup('MergeDocuments.aspx?docIDs=' + docIDs + '&type=' + type, 'merge', '200', '400');
+                //alert("**TO BE IMPLEMENTED** These documents will be zipped up: " + docIDs);
+            }
+            else {
+                alert('Please make sure to select at least one document.');
+            }
+        }
+
+        function ClearChecked() {
+
+            for (var i = 0; i < document.forms.length; i++) {
+
+                var elements = document.forms[i].elements;
+                for (var j = 0; j < elements.length; j++) {
+                    var elem = elements[j];
+                    if (elem.type == 'checkbox') {
+                        elem.checked = false;
+                    }
+                }
+            }
+        }
+    </script>
+<link href="App_Themes/OhioEPA/OhioEPA.css" type="text/css" rel="stylesheet" /><link href="/publicportal/WebResource.axd?d=PT4wOFTQPQ4RLEhTT7FqNfmU6NaSkS0WS30HqNuf4K6N5Z34ecuoQ794iee4LGKFnmxxw-5j3-DOvJgdWqV3Ew3-YE_nrquqjsMU6p9HPbfn2IGrQsnb9PsfvFAMqqx0kTRLYDHPGgTfEC6q0_rJNw2&amp;t=639208368800000000" type="text/css" rel="stylesheet" /></head>
+<body>
+    <form name="aspnetForm" method="post" action="./edochome.aspx" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'ctl00_search_btnSearch')" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="x" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/publicportal/WebResource.axd?d=LWdeSS_xWJgo1gGfUWotvelqfT1uI1VDY_pqsUaEqz56t2TITo4kwVX1xG2O2y9ykMsgNZ2-UgIpqoE2niEb3RZk6GfUovO4ldMYzdUBBzM1&amp;t=639190689332169432" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+var divParent;
+function OnBeginRequest(sender, args) {
+	var elementName = new String(args.get_postBackElement().id);
+	var splitName = elementName.split('_');
+	if (splitName.length > 2) {
+		divParent = splitName[0] + '_' + splitName[1] + '_' + splitName[2] + '_divParent';
+		if($get(divParent)) {
+			$get(divParent).className = 'disable';
+		}
+	}
+}
+function OnEndRequest(sender, args) {
+	if($get(divParent)) {
+		$get(divParent).className = '';
+	}
+}
+function popup(url, location, height, width) {
+	var dimensions;
+	if((height > 0) && (width > 0)) {
+		dimensions = ', height=' + height + ', width=' + width
+	}
+	window.open(url, location, 'status=no, toolbar=no, menubar=no, directories=no, scrollbars=yes, resizable=yes, alwaysRaised=yes, dependent=yes' + dimensions);
+}
+//]]>
+</script>
+
+<script src="/publicportal/ScriptResource.axd?d=07mSFYD6fYQTsw2ZMAPJO0p_0br_cgWsGzSjX5dR7N0g8I0rwXmXhnjtKDFvdDr8BiJukdHkoGXJL6gGUEUgIwxFuht7k9gx-9n0Ns1I9gaEh23-SCObVbDuDGhbUkYf0&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=wN1UISG5LPvNW7yQUawpjS1FulWPfpgBix7r4foi16xRF3xEUiken1Dk2oTo3bLlW5YpAPpAexia9BIPbMMd5Q4Gdnf_nn4qHHkQBje6qEi5M0g1n3eqKR_C4b3rsN9kl_dBQngI-RXASmxOMiyYvg2&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=iFKbY1ZbY8noo0TPd5I-rHVYAoiB8GiDeLJrf0vRiiDTb2Ye47Vy93LtZr5cELaksfIOUPY7LkIFBbdx4YK0QbNailHgpstU9eXU5wFedY7bt6GlYV1wN5zOwEsOtqw50&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=nfnnmxGzkUv7XH6mn4WOaEX1PK4MbQsghcE_r4tUbheZvMHpaAQvBx9N45_2R6koJopoSQQgTD5PaINgwSdzCgoTUYEgc1lPRo9RXqzXfNOMBE1iJHEn2yG06o8--th-0&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=CeETpvSH-5xCsWM7kjEwNZk-ebQyYlBt2iHfIX6pIhoSetiCbcpt0oGFXjKvFvLAYcv-EoxBzXctmuRUgx1WFpAjc4XkHwRnWknIbink8dfNVEICQ3hsTeGehFmoCgrk8wgRrJaAzgjVe_qb13WVjg2&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=L6FjCvxwv6-cdAWb7FXauvPeREOuco2_MhYPXOSt2dndxXDa1HdBNTcYt5LK4DdbxlU9bQrqi0B1beoIqDxCAvF8bq9dFubjC9HMZasSK3tExXI-wQjDeWCJY4DzPP3ho5QJBtQvjdsnliWWnvyBFA2&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=VAWP_Nc7DwTwfzkUXp4vGpbsfGRVYjf8jLZCBfuMes7vHOm09X3AW9L86jbjYh45cX5xDHlstO1u1bbU3383Y-zbHlaKtDrHQ36riO2nvM4Gbr2NCwe-zu21zSfZw2MHE4wJN509XXGopnJ0ZkSd7g2&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=WwDP-TqKyd-72kgnazdzj9efpHsZz3gDxDAMLy9WOfqBpGFJkckFbtfNp5tIEMsS-H0m5u3TwboKPD0bMDkuBQb5maobeXNkK5VHfmYP4e68n6veId6nMSVXNk6OP6pUcumDpvL8yd1rcja-yfYE7A2&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=K9hOjbx1jwEcRKs1CO-2PSpooMZ48B0j9sYM1rn-ZJW3rjjz91o7Kaa7TbwjIPiczhPop8wW2xZYJwNZHAvPwRbc449cXL-vaZ7NqTiiH0gvPEVn1hAcGIe0LrynvNW-5p_lXonOb0sIYofbdYKtlA2&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=q6958lzrsCm2mA9CYyg30V2rANwQysuPFDXWzuafZSz1VDtAgRZdrFR_w7XlY91FegeKODEHKjw6dmS1l8QdBqc43wFi_qOHwjg0uNSTuRr95s6UbeIKfS3tVD3rKZwHQL196yZsQj3sU5pdzdl9Ww2&amp;t=3a1336b1" type="text/javascript"></script>
+<script src="/publicportal/ScriptResource.axd?d=N-NOCFm8Ej71JbbgjmXX_2lwUKnSWFm32DXHocO93jBsJN4k9X7Xxq-4cY-HtLUn-nS2RoR9W3C_LkIFjtTJZEp3PRuxCep8g-_0Am1WAbLtRxJW_yY4VCMH_jSngOCyOnxoNp8kL1OzKKLFjgH7JA2&amp;t=3a1336b1" type="text/javascript"></script>
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="3A3311C6" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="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" />
+</div>
+        <div id="EPAappContainer">
+            <!-- main menu -->
+            <div id="EPAappoHeader">
+                <div id="OhioEPALogo">
+                    <img src="Images/epaheader_apps.png" alt="" width="956" height="108" border="0" usemap="#Map" />
+                    <map name="Map" id="Map">
+                        <area shape="rect" coords="5,10,396,99" href="http://www.epa.ohio.gov/" alt="Ohio EPA " />
+                        <area shape="rect" coords="645,5,742,30" href="http://www.ohio.gov/" alt="Ohio.gov" />
+                        <area shape="rect" coords="855,11,950,27" href="http://www.ohio.gov/services/" alt="Ohio Online Government Services" />
+                        <area shape="rect" coords="749,11,838,27" href="http://www.ohio.gov/agencies/" alt="Ohio State Agencies" />
+                        <area shape="rect" coords="912,75,935,97" href="http://www.youtube.com/user/PIC1049" alt="Ohio EPA YouTube" />
+                        <area shape="rect" coords="873,76,897,96" href="https://twitter.com/OhioEPA" alt="Ohio EPA @OhioEPA" />
+                    </map>
+                </div>
+                <img src="Images/5pxlogotan.png" width="960" height="3px" />
+            </div>
+            <!-- main menu -->
+            <div id="EPAappContent" style="border: 0px solid #002144; width: 960px; margin-left: 0;">
+                <table style="width: 100%;">
+                    <tr>
+                        <td style="width: 70%; height: 40px">
+                            <h1>eDocument Search</h1>
+                            <!--<p>
+				                Need Help? View our <a href="http://epa.ohio.gov/Portals/33/documents/eDocument Basic user search tips.pdf">search tips</a>,
+				                <a href="http://epa.ohio.gov/dir/publicrecords.aspx#LiveTabsContent112013">frequently asked questions</a> or <a href="http://youtu.be/nTEUdcOYlNQ">
+					                watch our quick start video</a>. If you can't find what you're looking for, please <a href="mailto:richard.bouder@epa.ohio.gov">
+						                contact Ohio EPA's public records manager</a>.
+			                </p>-->
+                        </td>
+                        <td rowspan="2" style="width: 30%; text-align: left; vertical-align: top;">
+							<div style="text-align:center">
+								<img src="Images/eDoc.jpg" id="ctl00_Img2" height="73" />
+							</div>
+                            <div class="sidebar">
+                                <h4>QUICK LINKS</h4>
+                                <ul>
+				    <li><a href="https://epa.ohio.gov/help-center/edocument-search">Learn to do a Successful Search</a></li>
+                                    <li><a href="https://epa.ohio.gov/wps/portal/gov/epa/help-center/edocument-search">Review Frequently Asked Questions</a></li>
+                                    <li><a href="http://codes.ohio.gov/orc/149.43">Learn About Ohio's Public Records Law</a></li>
+                                    <li><a href="https://epa.ohio.gov/wps/portal/gov/epa/about/media-center/access-public-records">Submit a Public Records Request or Request a File Review</a></li>
+                                    <li><a href="mailto:edoc.support@epa.ohio.gov">Report Technical Difficulties or Suggest Improvements</a></li>
+                                    <li><a href="mailto:richard.bouder@epa.ohio.gov">Contact Ohio EPA's Public Records Manager</a></li>
+                                </ul>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="vertical-align: top; height: 300px;">
+                            <!--Start of Hyland code for edoc search-->
+                            
+	<script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$search$ScriptManager1', 'aspnetForm', ['tctl00$search$UpdatePanel1','','tctl00$results$DocHitList$updatePnl',''], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+    <div id="ctl00_search_divKeywordPanel">
+        Document Type: 
+		<select name="ctl00$search$ddlDocType" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$search$ddlDocType\&#39;,\&#39;\&#39;)&#39;, 0)" id="ctl00_search_ddlDocType">
+	<option value="-1">-- Search All Document Types --</option>
+	<option value="118">Adjudication</option>
+	<option value="117">Appeal</option>
+	<option value="119">Assessment</option>
+	<option value="101">Bilateral Compliance Agreement (BCA)</option>
+	<option value="122">Compliance Notification</option>
+	<option value="160">Cost Recovery</option>
+	<option value="124">Covenant</option>
+	<option value="102">Director&#39;s Final Findings and Orders (DFFO)</option>
+	<option value="125">Director&#39;s Authorization</option>
+	<option value="131">General Correspondence</option>
+	<option value="132">Incident Report</option>
+	<option value="109">Inspection or Compliance Review</option>
+	<option value="134">Investigation Report</option>
+	<option value="103">Judicial Order</option>
+	<option value="137">Lab Certification</option>
+	<option value="138">Loans</option>
+	<option value="140">Monitoring or Sampling</option>
+	<option value="141">Non-permit Related Exemptions</option>
+	<option value="142">Non-permit Related Variance</option>
+	<option value="104">Notice of Violation (NOV)</option>
+	<option value="143">Ohio EPA Monitoring</option>
+	<option selected="selected" value="111,144,145">Permit</option>
+	<option value="146,139">Plan</option>
+	<option value="147">Professional Certification</option>
+	<option value="148">Referral</option>
+	<option value="181,182">Registration</option>
+	<option value="150">Remediation Reports</option>
+	<option value="151">Remediation Response</option>
+	<option value="152">Report</option>
+	<option value="105">Rescission</option>
+	<option value="107">Resolution of Violation (ROV) or Return to Compliance (RTC)</option>
+	<option value="154">Settlement Cost Recovery</option>
+	<option value="155">Technical Assistance</option>
+	<option value="157">Trade Secret Correspondence</option>
+	<option value="158">UIC Monitoring Reports</option>
+	<option value="159">Verified Complaint</option>
+	<option value="108">Warning Letter</option>
+
+</select>
+        <br />
+        <br />
+        <div id="ctl00_search_UpdatePanel1">
+	
+                <table id="ctl00_search_KeywordPanel1_tblKeywords" cellspacing="0" cellpadding="0" border="0" style="width:95%;border-collapse:collapse;">
+		<tr id="ctl00_search_KeywordPanel1_rowDates" class="row">
+			<td id="ctl00_search_KeywordPanel1_cellFrom" align="right" style="white-space:nowrap;"><span id="ctl00_search_KeywordPanel1_lblFrom">From Date:</span><input name="ctl00$search$KeywordPanel1$txtFrom" type="text" value="01/01/2024" id="ctl00_search_KeywordPanel1_txtFrom" style="width:200px;" />
+            <br />
+            <br />
+            <br />
+		</td><td id="ctl00_search_KeywordPanel1_cellTo" align="right" style="white-space:nowrap;"><span id="ctl00_search_KeywordPanel1_lblTo">To Date:</span><input name="ctl00$search$KeywordPanel1$txtTo" type="text" id="ctl00_search_KeywordPanel1_txtTo" style="width:200px;" />
+            <br />
+            <br />
+            <br />
+		</td><td style="width:76px;">&nbsp;</td>
+		</tr><tr id="ctl00_search_KeywordPanel1_rowKeywords">
+			<td id="ctl00_search_KeywordPanel1_cellKeywords" colspan="3"><table id="ctl00_search_KeywordPanel1_tbl_0_1" class="keyPanel" border="0" style="width:100%;">
+				<tr id="ctl00_search_KeywordPanel1_row_0_1_111_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_111_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_111_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_111_1&#39;,&#39;&#39;)">Secondary ID</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_111_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_111_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_111_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_111_1" style="width:200px;"><input name="ctl00$search$KeywordPanel1$txtValue_0_1_111_1" type="text" maxlength="25" id="ctl00_search_KeywordPanel1_txtValue_0_1_111_1" style="width:98%;" /></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_111_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_111_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_111_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_111_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_111_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_111_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_111_1" style="width:16px;"><img title="Type in the secondary ID. Use the plus sign to search for documents using more than one secondary ID." src="Images/HelpSmall.png" style="border-width:0px;" /></td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_106_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_106_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_106_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_106_1&#39;,&#39;&#39;)">Entity Name</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_106_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_106_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_106_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_106_1" style="width:200px;"><input name="ctl00$search$KeywordPanel1$txtValue_0_1_106_1" type="text" maxlength="200" id="ctl00_search_KeywordPanel1_txtValue_0_1_106_1" style="width:98%;" /></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_106_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_106_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_106_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_106_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_106_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_106_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_106_1" style="width:16px;"><img title="Type in the entity name. Use the plus sign to look for documents for more than one entity name." src="Images/HelpSmall.png" style="border-width:0px;" /></td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_104_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_104_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_104_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_104_1&#39;,&#39;&#39;)">County</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_104_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_104_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_104_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_104_1" style="width:200px;"><select name="ctl00$search$KeywordPanel1$ddlValue_0_1_104_1" id="ctl00_search_KeywordPanel1_ddlValue_0_1_104_1" style="width:98%;">
+						<option value=""></option>
+						<option value="ADAMS">ADAMS</option>
+						<option value="ALLEN">ALLEN</option>
+						<option value="ASHLAND">ASHLAND</option>
+						<option value="ASHTABULA">ASHTABULA</option>
+						<option value="ATHENS">ATHENS</option>
+						<option value="AUGLAIZE">AUGLAIZE</option>
+						<option value="BELMONT">BELMONT</option>
+						<option value="BROWN">BROWN</option>
+						<option value="BUTLER">BUTLER</option>
+						<option value="CARROLL">CARROLL</option>
+						<option value="CHAMPAIGN">CHAMPAIGN</option>
+						<option value="CLARK">CLARK</option>
+						<option value="CLERMONT">CLERMONT</option>
+						<option value="CLINTON">CLINTON</option>
+						<option value="COLUMBIANA">COLUMBIANA</option>
+						<option value="COSHOCTON">COSHOCTON</option>
+						<option value="CRAWFORD">CRAWFORD</option>
+						<option value="CUYAHOGA">CUYAHOGA</option>
+						<option value="DARKE">DARKE</option>
+						<option value="DEFIANCE">DEFIANCE</option>
+						<option value="DELAWARE">DELAWARE</option>
+						<option value="ERIE">ERIE</option>
+						<option value="FAIRFIELD">FAIRFIELD</option>
+						<option value="FAYETTE">FAYETTE</option>
+						<option value="FRANKLIN">FRANKLIN</option>
+						<option value="FULTON">FULTON</option>
+						<option value="GALLIA">GALLIA</option>
+						<option value="GEAUGA">GEAUGA</option>
+						<option value="GREENE">GREENE</option>
+						<option value="GUERNSEY">GUERNSEY</option>
+						<option value="HAMILTON">HAMILTON</option>
+						<option value="HANCOCK">HANCOCK</option>
+						<option value="HARDIN">HARDIN</option>
+						<option value="HARRISON">HARRISON</option>
+						<option value="HENRY">HENRY</option>
+						<option value="HIGHLAND">HIGHLAND</option>
+						<option value="HOCKING">HOCKING</option>
+						<option value="HOLMES">HOLMES</option>
+						<option value="HURON">HURON</option>
+						<option value="JACKSON">JACKSON</option>
+						<option value="JEFFERSON">JEFFERSON</option>
+						<option value="KNOX">KNOX</option>
+						<option value="LAKE">LAKE</option>
+						<option value="LAWRENCE">LAWRENCE</option>
+						<option selected="selected" value="LICKING">LICKING</option>
+						<option value="LOGAN">LOGAN</option>
+						<option value="LORAIN">LORAIN</option>
+						<option value="LUCAS">LUCAS</option>
+						<option value="MADISON">MADISON</option>
+						<option value="MAHONING">MAHONING</option>
+						<option value="MARION">MARION</option>
+						<option value="MEDINA">MEDINA</option>
+						<option value="MEIGS">MEIGS</option>
+						<option value="MERCER">MERCER</option>
+						<option value="MIAMI">MIAMI</option>
+						<option value="MONROE">MONROE</option>
+						<option value="MONTGOMERY">MONTGOMERY</option>
+						<option value="MORGAN">MORGAN</option>
+						<option value="MORROW">MORROW</option>
+						<option value="MUSKINGUM">MUSKINGUM</option>
+						<option value="NOBLE">NOBLE</option>
+						<option value="OTTAWA">OTTAWA</option>
+						<option value="PAULDING">PAULDING</option>
+						<option value="PERRY">PERRY</option>
+						<option value="PICKAWAY">PICKAWAY</option>
+						<option value="PIKE">PIKE</option>
+						<option value="PORTAGE">PORTAGE</option>
+						<option value="PREBLE">PREBLE</option>
+						<option value="PUTNAM">PUTNAM</option>
+						<option value="RICHLAND">RICHLAND</option>
+						<option value="ROSS">ROSS</option>
+						<option value="SANDUSKY">SANDUSKY</option>
+						<option value="SCIOTO">SCIOTO</option>
+						<option value="SENECA">SENECA</option>
+						<option value="SHELBY">SHELBY</option>
+						<option value="STARK">STARK</option>
+						<option value="SUMMIT">SUMMIT</option>
+						<option value="TRUMBULL">TRUMBULL</option>
+						<option value="TUSCARAWAS">TUSCARAWAS</option>
+						<option value="UNION">UNION</option>
+						<option value="VAN WERT">VAN WERT</option>
+						<option value="VINTON">VINTON</option>
+						<option value="WARREN">WARREN</option>
+						<option value="WASHINGTON">WASHINGTON</option>
+						<option value="WAYNE">WAYNE</option>
+						<option value="WILLIAMS">WILLIAMS</option>
+						<option value="WOOD">WOOD</option>
+						<option value="WYANDOT">WYANDOT</option>
+						<option value="OUT OF STATE">OUT OF STATE</option>
+						<option value="STATEWIDE">STATEWIDE</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_104_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_104_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_104_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_104_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_104_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_104_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_104_1" style="width:16px;"><img title="Select a county from the list. Use the plus sign to search for documents from more than one county." src="Images/HelpSmall.png" style="border-width:0px;" /></td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_109_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_109_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_109_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_109_1&#39;,&#39;&#39;)">Program</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_109_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_109_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_109_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_109_1" style="width:200px;"><select name="ctl00$search$KeywordPanel1$ddlValue_0_1_109_1" id="ctl00_search_KeywordPanel1_ddlValue_0_1_109_1" style="width:98%;">
+						<option value=""></option>
+						<option value="401 WETLANDS">401 WETLANDS</option>
+						<option value="AIR NUISANCE">AIR NUISANCE</option>
+						<option selected="selected" value="AIR PERMIT">AIR PERMIT</option>
+						<option value="AMBIENT GROUND WATER QUALITY MONITORING">AMBIENT GROUND WATER QUALITY MONITORING</option>
+						<option value="ASBESTOS EMISSION CONTROLS">ASBESTOS EMISSION CONTROLS</option>
+						<option value="BENEFICIAL USE">BENEFICIAL USE</option>
+						<option value="BROWNFIELD">BROWNFIELD</option>
+						<option value="CESSATION OF REGULATED OPERATIONS">CESSATION OF REGULATED OPERATIONS</option>
+						<option value="COAL COMBUSTION RESIDUALS UNITS">COAL COMBUSTION RESIDUALS UNITS</option>
+						<option value="COMPOSTING">COMPOSTING</option>
+						<option value="CONSTRUCTION &amp; DEMOLITION DEBRIS (C&amp;DD) LANDFILLS">CONSTRUCTION &amp; DEMOLITION DEBRIS (C&amp;DD) LANDFILLS</option>
+						<option value="CONSTRUCTION &amp; DEMOLITION DEBRIS (C&amp;DD) PROCESSING FACILITIES">CONSTRUCTION &amp; DEMOLITION DEBRIS (C&amp;DD) PROCESSING FACILITIES</option>
+						<option value="CREDIBLE DATA">CREDIBLE DATA</option>
+						<option value="CWA 106 SPECIAL INVESTIGATIONS">CWA 106 SPECIAL INVESTIGATIONS</option>
+						<option value="DRINKING WATER">DRINKING WATER</option>
+						<option value="EMERGENCY RESPONSE">EMERGENCY RESPONSE</option>
+						<option value="FEDERAL FACILITIES">FEDERAL FACILITIES</option>
+						<option value="GRANTS - CLEAN DIESEL">GRANTS - CLEAN DIESEL</option>
+						<option value="HEALTH DISTRICT PARTNERS">HEALTH DISTRICT PARTNERS</option>
+						<option value="INDUSTRIAL MANUFACTURING WASTE LANDFILLS">INDUSTRIAL MANUFACTURING WASTE LANDFILLS</option>
+						<option value="INFECTIOUS WASTE">INFECTIOUS WASTE</option>
+						<option value="LABORATORY CERTIFICATION">LABORATORY CERTIFICATION</option>
+						<option value="MOBILE SOURCES">MOBILE SOURCES</option>
+						<option value="MUNICIPAL SOLID WASTE LANDFILLS">MUNICIPAL SOLID WASTE LANDFILLS</option>
+						<option value="MUNICIPAL SOLID WASTE TRANSFER FACILITIES">MUNICIPAL SOLID WASTE TRANSFER FACILITIES</option>
+						<option value="NPDES">NPDES</option>
+						<option value="OIL AND GAS STORM WATER">OIL AND GAS STORM WATER</option>
+						<option value="OPEN BURNING REGULATION">OPEN BURNING REGULATION</option>
+						<option value="RADIOLOGICAL SAFETY">RADIOLOGICAL SAFETY</option>
+						<option value="RCRA C - HAZARDOUS WASTE">RCRA C - HAZARDOUS WASTE</option>
+						<option value="REMEDIAL RESPONSE">REMEDIAL RESPONSE</option>
+						<option value="RIGHT TO KNOW">RIGHT TO KNOW</option>
+						<option value="RISK MANAGEMENT PLAN">RISK MANAGEMENT PLAN</option>
+						<option value="SALT PILE CLEAN-UP">SALT PILE CLEAN-UP</option>
+						<option value="SCRAP TIRES">SCRAP TIRES</option>
+						<option value="SITE ASSESSMENT">SITE ASSESSMENT</option>
+						<option value="SOLID WASTE INCINERATORS">SOLID WASTE INCINERATORS</option>
+						<option value="SOLID WASTE MANAGEMENT PLANNING">SOLID WASTE MANAGEMENT PLANNING</option>
+						<option value="SOURCE WATER ASSESSMENT AND PROTECTION (SWAP)">SOURCE WATER ASSESSMENT AND PROTECTION (SWAP)</option>
+						<option value="SURFACE WATER PERMIT TO INSTALL">SURFACE WATER PERMIT TO INSTALL</option>
+						<option value="TOTAL MAXIMUM DAILY LOAD (TMDL)">TOTAL MAXIMUM DAILY LOAD (TMDL)</option>
+						<option value="TOXIC RELEASE INVENTORY">TOXIC RELEASE INVENTORY</option>
+						<option value="UNDERGROUND INJECTION CONTROL">UNDERGROUND INJECTION CONTROL</option>
+						<option value="VOLUNTARY ACTION PROGRAM">VOLUNTARY ACTION PROGRAM</option>
+						<option value="WATER &amp; WASTE WATER OPERATOR CERTIFICATION">WATER &amp; WASTE WATER OPERATOR CERTIFICATION</option>
+						<option value="WATER POLLUTION CONTROL LOAN FUND (WPCLF)">WATER POLLUTION CONTROL LOAN FUND (WPCLF)</option>
+						<option value="WATER RESOURCE RESTORATION SPONSOR PROGRAM (WRRSP)">WATER RESOURCE RESTORATION SPONSOR PROGRAM (WRRSP)</option>
+						<option value="WATER SUPPLY REVOLVING LOAN ACCOUNT (WSRLA)">WATER SUPPLY REVOLVING LOAN ACCOUNT (WSRLA)</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_109_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_109_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_109_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_109_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_109_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_109_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_109_1" style="width:16px;"><img title="Select a program from the list. Use the plus sign to search for documents from more than one program." src="Images/HelpSmall.png" style="border-width:0px;" /></td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_113_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_113_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_113_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_113_1&#39;,&#39;&#39;)">Permit Type</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_113_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_113_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_113_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_113_1" style="width:200px;"><select name="ctl00$search$KeywordPanel1$ddlValue_0_1_113_1" id="ctl00_search_KeywordPanel1_ddlValue_0_1_113_1" style="width:98%;">
+						<option selected="selected" value=""></option>
+						<option value="LICENSE">LICENSE</option>
+						<option value="PERMIT-TO-INSTALL">PERMIT-TO-INSTALL</option>
+						<option value="PERMIT-TO-INSTALL AND OPERATE">PERMIT-TO-INSTALL AND OPERATE</option>
+						<option value="REGISTRATION">REGISTRATION</option>
+						<option value="STATE PERMIT-TO-OPERATE">STATE PERMIT-TO-OPERATE</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_113_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_113_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_113_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_113_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_113_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_113_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_113_1" style="width:16px;">&nbsp;</td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_115_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_115_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_115_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_115_1&#39;,&#39;&#39;)">Permit Classification</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_115_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_115_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_115_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_115_1" style="width:200px;"><select name="ctl00$search$KeywordPanel1$ddlValue_0_1_115_1" id="ctl00_search_KeywordPanel1_ddlValue_0_1_115_1" style="width:98%;">
+						<option selected="selected" value=""></option>
+						<option value="Cancellation Documentation">Cancellation Documentation</option>
+						<option value="Class 1 Acknowledgement Letter">Class 1 Acknowledgement Letter</option>
+						<option value="Class 1 Checklist">Class 1 Checklist</option>
+						<option value="Class 1 Rejection Letter">Class 1 Rejection Letter</option>
+						<option value="Class 1A Approval Letter">Class 1A Approval Letter</option>
+						<option value="Class 1A Checklist">Class 1A Checklist</option>
+						<option value="Class 1A Disapproval Letter">Class 1A Disapproval Letter</option>
+						<option value="Class 2 30 Day Notice of Action ">Class 2 30 Day Notice of Action </option>
+						<option value="Class 2 C2 to C3 Letter">Class 2 C2 to C3 Letter</option>
+						<option value="Class 2 Checklist">Class 2 Checklist</option>
+						<option value="Class 2 Disapproval Letter">Class 2 Disapproval Letter</option>
+						<option value="Class 2 Later Construction Letter">Class 2 Later Construction Letter</option>
+						<option value="Class 2 Temporary Authorization Letter">Class 2 Temporary Authorization Letter</option>
+						<option value="Class 3 Checklist">Class 3 Checklist</option>
+						<option value="Classification Determination Letter">Classification Determination Letter</option>
+						<option value="Classification Determination Request">Classification Determination Request</option>
+						<option value="Compliance History Memo">Compliance History Memo</option>
+						<option value="Denial Basis">Denial Basis</option>
+						<option value="DERR CASS Form">DERR CASS Form</option>
+						<option value="Director&#39;s Briefing Memo">Director&#39;s Briefing Memo</option>
+						<option value="Draft Permit Fact Sheet">Draft Permit Fact Sheet</option>
+						<option value="Draft Terms and Conditions">Draft Terms and Conditions</option>
+						<option value="Email">Email</option>
+						<option value="Evaluation siting criteria">Evaluation siting criteria</option>
+						<option value="Final Terms and Conditions">Final Terms and Conditions</option>
+						<option value="Financial Record Review Memo">Financial Record Review Memo</option>
+						<option value="License to Operate (LTO) Invoice">License to Operate (LTO) Invoice</option>
+						<option value="Memo to CO-AAEU">Memo to CO-AAEU</option>
+						<option value="Modification Classification Letter ">Modification Classification Letter </option>
+						<option value="Modification Misclassification Letter">Modification Misclassification Letter</option>
+						<option value="NOD">NOD</option>
+						<option value="NOID">NOID</option>
+						<option value="Permit Application">Permit Application</option>
+						<option value="Permit Application (effective)">Permit Application (effective)</option>
+						<option value="Permit Application (NOD)">Permit Application (NOD)</option>
+						<option value="Permit Application Review Checklist">Permit Application Review Checklist</option>
+						<option value="Public Comments Received">Public Comments Received</option>
+						<option value="Public Notice">Public Notice</option>
+						<option value="Response to Comments">Response to Comments</option>
+						<option value="Siting criteria">Siting criteria</option>
+						<option value="Temporary Authorization Approval Letter">Temporary Authorization Approval Letter</option>
+						<option value="Temporary Authorization Checklist">Temporary Authorization Checklist</option>
+						<option value="Temporary Authorization Disapproval Letter">Temporary Authorization Disapproval Letter</option>
+						<option value="Temporary Authorization Request">Temporary Authorization Request</option>
+						<option value="Terms and Conditions (Effective)">Terms and Conditions (Effective)</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_115_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_115_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_115_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_115_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_115_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_115_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_115_1" style="width:16px;">&nbsp;</td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_112_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_112_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_112_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_112_1&#39;,&#39;&#39;)">Permit Purpose</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_112_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_112_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_112_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_112_1" style="width:200px;"><select name="ctl00$search$KeywordPanel1$ddlValue_0_1_112_1" id="ctl00_search_KeywordPanel1_ddlValue_0_1_112_1" style="width:98%;">
+						<option selected="selected" value=""></option>
+						<option value="ADMINISTRATIVE MODIFICATION">ADMINISTRATIVE MODIFICATION</option>
+						<option value="ADMINISTRATIVE PERMIT AMENDMENT">ADMINISTRATIVE PERMIT AMENDMENT</option>
+						<option value="ALTERATION">ALTERATION</option>
+						<option value="CLASS 1 MODIFICATION">CLASS 1 MODIFICATION</option>
+						<option value="CLASS 1A MODIFICATION">CLASS 1A MODIFICATION</option>
+						<option value="CLASS 2 MODIFICATION">CLASS 2 MODIFICATION</option>
+						<option value="CLASS 3 MODIFICATION">CLASS 3 MODIFICATION</option>
+						<option value="CLASS 3B MODIFICATION">CLASS 3B MODIFICATION</option>
+						<option value="DIRECTOR INITIATED MODIFICATION">DIRECTOR INITIATED MODIFICATION</option>
+						<option value="INITIAL">INITIAL</option>
+						<option value="INITIAL INSTALLATION">INITIAL INSTALLATION</option>
+						<option value="MINOR PERMIT MODIFICATION">MINOR PERMIT MODIFICATION</option>
+						<option value="MODIFICATION">MODIFICATION</option>
+						<option value="NEW PERMIT">NEW PERMIT</option>
+						<option value="OAC 3745-31 MODIFICATION">OAC 3745-31 MODIFICATION</option>
+						<option value="OFF-PERMIT CHANGE">OFF-PERMIT CHANGE</option>
+						<option value="RENEWAL">RENEWAL</option>
+						<option value="REOPENING FOR CAUSE">REOPENING FOR CAUSE</option>
+						<option value="REVOKE/REISSUE">REVOKE/REISSUE</option>
+						<option value="SIGNIFICANT PERMIT MODIFICATION">SIGNIFICANT PERMIT MODIFICATION</option>
+						<option value="TEMPORARY AUTHORIZATION">TEMPORARY AUTHORIZATION</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_112_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_112_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_112_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_112_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_112_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_112_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_112_1" style="width:16px;">&nbsp;</td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_121_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_121_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_121_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_121_1&#39;,&#39;&#39;)">Package/Permit Number</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_121_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_121_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_121_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_121_1" style="width:200px;"><input name="ctl00$search$KeywordPanel1$txtValue_0_1_121_1" type="text" maxlength="20" id="ctl00_search_KeywordPanel1_txtValue_0_1_121_1" style="width:98%;" /></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_121_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_121_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_121_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_121_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_121_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_121_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_121_1" style="width:16px;"><img title="Use the plus sign to search for more than one subtype.  To search for all subtypes leave blank." src="Images/HelpSmall.png" style="border-width:0px;" /></td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_262_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_262_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_262_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_262_1&#39;,&#39;&#39;)">Project ID</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_262_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_262_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_262_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_262_1" style="width:200px;"><input name="ctl00$search$KeywordPanel1$txtValue_0_1_262_1" type="text" maxlength="20" id="ctl00_search_KeywordPanel1_txtValue_0_1_262_1" style="width:98%;" /></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_262_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_262_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_262_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_262_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_262_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_262_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_262_1" style="width:16px;"><img title="Use the plus sign to search for more than one subtype.  To search for all subtypes leave blank." src="Images/HelpSmall.png" style="border-width:0px;" /></td>
+				</tr><tr id="ctl00_search_KeywordPanel1_row_0_1_271_1" class="row">
+					<td id="ctl00_search_KeywordPanel1_cellName_0_1_271_1" align="right"><a id="ctl00_search_KeywordPanel1_lnkName_0_1_271_1" href="javascript:__doPostBack(&#39;ctl00$search$KeywordPanel1$lnkName_0_1_271_1&#39;,&#39;&#39;)">Project Name</a></td><td id="ctl00_search_KeywordPanel1_cellOp_0_1_271_1" style="width:160px;"><select name="ctl00$search$KeywordPanel1$ddlOp_0_1_271_1" id="ctl00_search_KeywordPanel1_ddlOp_0_1_271_1" style="width:100%;">
+						<option selected="selected" value="Equal">Equal</option>
+						<option value="Not Equal">Not Equal</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellValue_0_1_271_1" style="width:200px;"><input name="ctl00$search$KeywordPanel1$txtValue_0_1_271_1" type="text" maxlength="150" id="ctl00_search_KeywordPanel1_txtValue_0_1_271_1" style="width:98%;" /></td><td id="ctl00_search_KeywordPanel1_cellConn_0_1_271_1" style="width:50px;"><select name="ctl00$search$KeywordPanel1$ddlConn_0_1_271_1" id="ctl00_search_KeywordPanel1_ddlConn_0_1_271_1" style="visibility:hidden;">
+						<option selected="selected" value="Or">Or</option>
+						<option value="And">And</option>
+
+					</select></td><td id="ctl00_search_KeywordPanel1_cellAdd_0_1_271_1" style="width:10px;"><input type="image" name="ctl00$search$KeywordPanel1$imgAddRow_0_1_271_1" id="ctl00_search_KeywordPanel1_imgAddRow_0_1_271_1" src="Images/Plus.gif" style="border-width:0px;" /></td><td id="ctl00_search_KeywordPanel1_cellHelp_0_1_271_1" style="width:16px;"><img title="Use the plus sign to search for more than one subtype.  To search for all subtypes leave blank." src="Images/HelpSmall.png" style="border-width:0px;" /></td>
+				</tr>
+			</table></td>
+		</tr>
+	</table>
+
+            
+</div>
+    </div>
+	<div id="ctl00_search_divFullTextSearch" style="display: block;">
+        <h3>Full Text Search</h3>
+        <p>
+            Search For This:<input name="ctl00$search$txtFullText" type="text" id="ctl00_search_txtFullText" style="width:300px;" />
+            
+            <br />
+            
+        </p>
+    </div>
+  <div style="text-align:center;">
+<input type="submit" name="ctl00$search$btnSearch" value="Search" id="ctl00_search_btnSearch" class="buttons" />&nbsp;
+<input type="submit" name="ctl00$search$btnClear" value="Clear" id="ctl00_search_btnClear" class="buttons" /></div>
+<br>
+<div style="text-align:left;"> Web accessibility:  The eDocument Search Page is a digital library of documents regarding regulated entities. These are archived public records and are shown in the format in which the document was sent or received. If you are unable to access the information due to disability, please contact <a href="mailto:amanda.payton@epa.ohio.gov">Mandi Payton</a>. Ohio EPA will provide the requested documents language in ADA-compliant format upon request. To help us assist you, please include the web address, url, or other identifying information regarding the document you are seeking.</div>
+<br>
+
+                            <!--End of Hyland code for edoc search-->
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2" style="vertical-align: top;">
+                            <!--Start of Hyland code for edoc results-->
+                            
+
+	<!--<tr>
+    <td colspan="2" style="vertical-align: top;">-->
+    <div id="ctl00_results_divSearchResults" style="display:block;">
+        <span id="ctl00_results_lblDocCount">Search returned 318 matching documents.</span>
+        <div id="ctl00_results_DocHitList_divParent" style="position: relative; overflow: auto;">
+	<div id="ctl00_results_DocHitList_updatePnl">
+	
+			<table id="ctl00_results_DocHitList_tblDocuments" class="hitlist" rules="cols" cellpadding="4" cellspacing="0" border="1" border="0">
+		<tr class="headerRow" style="scope:col;">
+			<th></th><th align="left"><a id="ctl00_results_DocHitList_DocHitList_SelectAll" title="Select all documents currently displayed" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_SelectAll&#39;,&#39;&#39;)">Select All On Page</a></th><th align="left"><a id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID" title="Sort" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID&#39;,&#39;&#39;)">Entity Name - Doc Type - Doc Date - Program - County - Secondary ID</a></th><th align="left">Related Documents</th><th align="left">Keywords</th>
+		</tr><tr class="row">
+			<td>1</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_1_4412574" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_1_4412574" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4412574&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_1" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_1&#39;,&#39;&#39;)">CMH02 CAMPUS - Permit - Long Term - 12/7/2026 - AIR PERMIT - LICKING - 0145000633 - CORRESPONDENCE -  -  - 4412574</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4412574</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4412574&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_1" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_1&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4412574&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_1" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_1&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row alt">
+			<td>2</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_2_4412575" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_2_4412575" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4412575&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_2" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_2&#39;,&#39;&#39;)">CMH18 CAMPUS - Permit - Long Term - 12/7/2026 - AIR PERMIT - LICKING - 0145000634 - CORRESPONDENCE -  -  - 4412575</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4412575</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4412575&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_2" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_2&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4412575&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_2" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_2&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row">
+			<td>3</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_3_4412576" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_3_4412576" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4412576&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_3" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_3&#39;,&#39;&#39;)">CMH47 CAMPUS - Permit - Long Term - 12/7/2026 - AIR PERMIT - LICKING - 0145010513 - CORRESPONDENCE -  -  - 4412576</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4412576</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4412576&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_3" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_3&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4412576&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_3" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_3&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row alt">
+			<td>4</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_4_4403047" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_4_4403047" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4403047&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_4" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_4&#39;,&#39;&#39;)">HENSEL READY MIX INC ST LOUISVILLE PLANT - Permit - Long Term - 12/4/2026 - AIR PERMIT - LICKING - 0145020526 - APPROVAL OR ACKNOWLEDGEMENT -  - P0141694 - 4403047</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4403047</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4403047&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_4" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_4&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4403047&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_4" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_4&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row">
+			<td>5</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_5_4403766" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_5_4403766" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4403766&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_5" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_5&#39;,&#39;&#39;)">PPG ADVANCED SURFACE TECHNOLOGIES LLC - Permit - Long Term - 12/4/2026 - AIR PERMIT - LICKING - 0145000593 - APPROVAL OR ACKNOWLEDGEMENT -  - P0141206 - 4403766</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4403766</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4403766&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_5" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_5&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4403766&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_5" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_5&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row alt">
+			<td>6</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_6_4403767" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_6_4403767" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4403767&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_6" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_6&#39;,&#39;&#39;)">PPG ADVANCED SURFACE TECHNOLOGIES LLC - Permit - Long Term - 12/4/2026 - AIR PERMIT - LICKING - 0145000593 - APPROVAL OR ACKNOWLEDGEMENT -  - P0141206 - 4403767</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4403767</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4403767&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_6" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_6&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4403767&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_6" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_6&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row">
+			<td>7</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_7_4412514" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_7_4412514" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4412514&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_7" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_7&#39;,&#39;&#39;)">HENDERSON-VAN ATTA STICKLE FUNERAL & CREMATION SERVICE - Permit - Long Term - 12/4/2026 - AIR PERMIT - LICKING - 0145010286 - CORRESPONDENCE -  -  - 4412514</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4412514</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4412514&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_7" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_7&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4412514&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_7" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_7&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row alt">
+			<td>8</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_8_4412533" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_8_4412533" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4412533&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_8" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_8&#39;,&#39;&#39;)">EASTERN GAS TRANSMISSION & STORAGE INC-NEWARK - Permit - Long Term - 12/4/2026 - AIR PERMIT - LICKING - 0145000307 - CORRESPONDENCE -  -  - 4412533</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4412533</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4412533&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_8" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_8&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4412533&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_8" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_8&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row">
+			<td>9</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_9_4370361" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_9_4370361" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4370361&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_9" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_9&#39;,&#39;&#39;)">HENSEL READY MIX INC ST LOUISVILLE PLANT - Permit - Long Term - 11/23/2026 - AIR PERMIT - LICKING - 0145020526 - CORRESPONDENCE -  - A0083107 - 4370361</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4370361</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4370361&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_9" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_9&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4370361&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_9" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_9&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="row alt">
+			<td>10</td><td align="left"><span title="Merge Checked Documents"><input id="ctl00_results_DocHitList_DocHitList_Select All On Page_0_4363242" type="checkbox" name="ctl00$results$DocHitList$DocHitList_Select All On Page_0_4363242" /></span></td><td align="left"><a onclick="popup(&#39;ViewDocument.aspx?docid=4363242&#39;, &#39;_blank&#39;, &#39;0&#39;, &#39;0&#39;);" id="ctl00_results_DocHitList_DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_0" title="View Document - " href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Entity Name - Doc Type - Doc Date - Program - County - Secondary ID_0&#39;,&#39;&#39;)">MONTAUK INNOVATIONS LLC - Permit - Long Term - 11/20/2026 - AIR PERMIT - LICKING - 0145000570 - APPROVAL OR ACKNOWLEDGEMENT -  - P0140858 - 4363242</a><br/>https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4363242</td><td align="center"><a onclick="popup(&#39;related.aspx?docid=4363242&#39;, &#39;_related&#39;, &#39;400&#39;, &#39;800&#39;);" id="ctl00_results_DocHitList_DocHitList_Related Documents_0" title="Related Documents" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Related Documents_0&#39;,&#39;&#39;)"><img src="Images/openFolder.gif" style="border-width:0px;" /></a></td><td align="center"><a onclick="popup(&#39;Keywords.aspx?docid=4363242&#39;, &#39;keyword&#39;, &#39;400&#39;, &#39;400&#39;);" id="ctl00_results_DocHitList_DocHitList_Keywords_0" title="Keywords" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$DocHitList_Keywords_0&#39;,&#39;&#39;)"><img src="Images/ClearKeywords_Up.gif" style="border-width:0px;" /></a></td>
+		</tr><tr class="headerRow footerRow">
+			<td align="left" colspan="5"><a id="ctl00_results_DocHitList_lnkFirstPage" disabled="disabled" title="First Page" class="buttons" style="display:inline-block;width:15px;text-align:center;">|<</a>&nbsp;<a id="ctl00_results_DocHitList_lnkPreviousPage" disabled="disabled" title="Previous Page" class="buttons" style="display:inline-block;width:15px;text-align:center;"><</a>&nbsp;Page: <input name="ctl00$results$DocHitList$DocHitList_CurrentPageNum" type="text" value="1" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$results$DocHitList$DocHitList_CurrentPageNum\&#39;,\&#39;\&#39;)&#39;, 0)" onkeypress="if (WebForm_TextBoxKeyHandler(event) == false) return false;" id="ctl00_results_DocHitList_DocHitList_CurrentPageNum" style="width:30px;" /> of 32&nbsp;<a id="ctl00_results_DocHitList_lnkNextPage" title="Next Page" class="buttons" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$lnkNextPage&#39;,&#39;&#39;)" style="display:inline-block;width:15px;text-align:center;">></a>&nbsp;<a id="ctl00_results_DocHitList_lnkLastPage" title="Last Page" class="buttons" href="javascript:__doPostBack(&#39;ctl00$results$DocHitList$lnkLastPage&#39;,&#39;&#39;)" style="display:inline-block;width:15px;text-align:center;">>|</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Items per page <select name="ctl00$results$DocHitList$DocHitList_CurrentPageSize" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$results$DocHitList$DocHitList_CurrentPageSize\&#39;,\&#39;\&#39;)&#39;, 0)" id="ctl00_results_DocHitList_DocHitList_CurrentPageSize">
+				<option selected="selected" value="10">10</option>
+				<option value="20">20</option>
+				<option value="30">30</option>
+				<option value="50">50</option>
+				<option value="100">100</option>
+				<option value="250">250</option>
+				<option value="600">600</option>
+
+			</select></td>
+		</tr>
+	</table>
+		
+</div>
+</div>
+
+
+        <p>
+            <input type="submit" name="ctl00$results$btnDownload" value="Download ZIP" onclick="MergeDocuments(&#39;zip&#39;); return false;" id="ctl00_results_btnDownload" class="buttons" />&nbsp;<input type="submit" name="ctl00$results$btnDownloadCSV" value="Download CSV" onclick="MergeDocuments(&#39;csv&#39;); return false;" id="ctl00_results_btnDownloadCSV" class="buttons" />&nbsp;<input type="submit" name="ctl00$results$btnClearSelected" value="Clear Selected" onclick="ClearChecked(); return false;" id="ctl00_results_btnClearSelected" class="buttons" />&nbsp;Download
+            selected documents in a .zip format by pressing the 'Download' button.
+        </p>
+    </div>
+    <!--    </td>
+</tr>
+</table>-->
+
+                            <!--End of Hyland code for edoc results-->
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+var manager = Sys.WebForms.PageRequestManager.getInstance();
+manager.add_beginRequest(OnBeginRequest);
+manager.add_endRequest(OnEndRequest);
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.CalendarBehavior, {"id":"ctl00_search_KeywordPanel1_calendarFromDate"}, null, null, $get("ctl00_search_KeywordPanel1_txtFrom"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.CalendarBehavior, {"id":"ctl00_search_KeywordPanel1_calendarToDate"}, null, null, $get("ctl00_search_KeywordPanel1_txtTo"));
+});
+//]]>
+</script>
+</form>
+</body>
+</html>
+

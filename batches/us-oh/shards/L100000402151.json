@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "plant_id": "L100000402151",
+  "plant_name": "Middletown energy center",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:16:43-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402076",
+   "unit_name": "MCC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, row for plant 59326, generators MEC1 at 310.2 MW and MEC2 at 233.7 MW, both unit code MCC1, status operating, operating May 2018, no planned retirement. It is still listed as operating with no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2018,
+       "period": "May",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M operating date"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 59326, generators MEC1 at 310.2 MW and MEC2 at 233.7 MW, both unit code MCC1, status operating, operating May 2018, no planned retirement. The table has no backup power column. It lists the generator as an operating generator that sells power, not as an emergency or backup set. So the value stays no. The source implies the value and does not state it."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating check done. No retirement, mothballing or planned retirement found in the October 2026 EIA table. Ownership news is in the questions. Other Ohio leads in the plant brief are handled in the scope-wide pass, not at this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402076",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner change from ArcLight Capital Partners to Ohio Power Partners, LLC?",
+   "finding": "The EIA-860M table for October 2026 lists the entity as Ohio Power Partners, LLC. News from July 2025 says ArcLight agreed to buy the plant. I found no report that the sale closed.",
+   "recommendation": "Leave the owner as is until a closing is reported by two independent publishers. Add the pending deal to the possible-updates sheet.",
+   "note": "Where to check:\n- The Gas to Power Journal article at https://pgjonline.com/news/2025/july/arclight-acquires-ohio-gas-fired-power-plant and the POWER article at https://www.powermag.com/private-equity-firm-moves-to-secure-ohio-gas-power-plant-as-demand-for-firm-power-rallies/ both describe an agreement announced on July 10, 2025, expected to close in 2025.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, has plant 59326 with entity 59124, Ohio Power Partners, LLC.\n- What I searched and did not find: news and company releases for a completed sale, and a Federal Energy Regulatory Commission order for this sale. The Ohio EPA air permit search matched only two unrelated Middletown facilities, a portable concrete plant and Middletown Coke Company, so there is no air permit owner name to compare.",
+   "refs": [
+    "https://pgjonline.com/news/2025/july/arclight-acquires-ohio-gas-fired-power-plant",
+    "https://www.powermag.com/private-equity-firm-moves-to-secure-ohio-gas-power-plant-as-demand-for-firm-power-rallies/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read with pandas."
+  }
+ ]
+}

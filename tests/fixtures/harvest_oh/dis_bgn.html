@@ -1,0 +1,239 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head><title>
+
+</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><link rel="icon" href="/images/2012/favicon.ico" type="image/x-icon" /><link rel="shortcut icon" href="/images/2012/favicon.ico" type="image/x-icon" /><link rel="stylesheet" href="/css/2012/reset.css" type="text/css" media="all" /><link rel="stylesheet" href="/css/2012/typography.css" type="text/css" media="all" /><link rel="stylesheet" href="/css/2012/puco.css" type="text/css" media="all" /><link rel="stylesheet" href="/css/2012/print.css" type="text/css" media="print" /><link rel="stylesheet" href="/css/2012/dis.css" type="text/css" media="all" />
+    <script type="text/javascript" src="/scripts/jquery-3.6.0.js"></script>
+    <script type="text/javascript" src="/scripts/jquery-ui.js"></script>
+    <link rel="stylesheet" href="/Content/jquery-ui.css" /><link rel="stylesheet" href="/css/Site.css" />
+    <script>            
+        document.createElement("footer");
+        document.createElement("header");
+    </script>
+    <script language="JavaScript" type="text/javascript">
+
+        //remove the word "search" from the search bar when the user selects the textbox
+        function clearSearch() {
+            var box = document.getElementById("SearchCriteria");
+            if (box.value == "search" || box.value == undefined) {
+                box.value = "";
+            }
+        }
+        function clearCaseLookup() {
+            var box = document.getElementById("case_search");
+            if (box.value == "00-0000" || box.value == undefined) {
+                box.value = "";
+            }
+        }
+
+    </script>
+
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QK0Z5GPSDH"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-QK0Z5GPSDH');
+    </script>
+
+
+    <script type="text/javascript">
+        var appInsights = window.appInsights || function (config) { function r(config) { t[config] = function () { var i = arguments; t.queue.push(function () { t[config].apply(t, i) }) } } var t = { config: config }, u = document, e = window, o = "script", s = u.createElement(o), i, f; s.src = config.url || "https://az416426.vo.msecnd.net/scripts/a/ai.0.js"; u.getElementsByTagName(o)[0].parentNode.appendChild(s); try { t.cookie = u.cookie } catch (h) { } for (t.queue = [], i = ["Event", "Exception", "Metric", "PageView", "Trace", "Dependency"]; i.length;) r("track" + i.pop()); return r("setAuthenticatedUserContext"), r("clearAuthenticatedUserContext"), config.disableExceptionTracking || (i = "onerror", r("_" + i), f = e[i], e[i] = function (config, r, u, e, o) { var s = f && f(config, r, u, e, o); return s !== !0 && t["_" + i](config, r, u, e, o), s }), t }({ instrumentationKey: "9e6cfea2-0a80-4d82-8374-53f7cc04db6c" }); window.appInsights = appInsights; appInsights.trackPageView();
+    </script>
+
+</head>
+<body>
+
+    <div id="container" class="sysPuco">
+        <header class="clearfix">
+            <hgroup id="mainlogo">
+                <h1><a href="https://puco.ohio.gov">PUCO</a></h1>
+            </hgroup>
+            <div id="search">
+                <nav>
+                    <div id="ohiodotgov">
+                        <a href="http://www.ohio.gov" id="ohiodotgovlink">Ohio.Gov</a>
+                        <ul class="navUtility">
+                            <li><a href="http://www.ohio.gov/agencies">State Agencies</a></li>
+                            <li class="last"><a href="http://www.ohio.gov/services">Online Services</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                <form action="https://puco.ohio.gov/wps/portal/gov/puco/search/" id="searchForm">
+                    <fieldset>
+                        <input aria-label="search PUCO web site" type="text" name="search_query" id="txtKeywords" class="text" value="Search PUCO Website" onfocus="this.value=(this.value=='Search PUCO Website') ? '' : this.value;" onblur="this.value=(this.value=='') ? 'Search PUCO Website' : this.value;" />
+                        <input type="image" src="/images/2012/search_sm.png" value="Go" alt="submit search" aria-label="submit search PUCO web site" />
+                    </fieldset>
+                </form>
+                <form action="../../CaseRecord.aspx" method="get" name="Search" id="caselookupform" title="Search By Case Number">
+                    <fieldset>
+                        <label for="txtCaseLookup">Case Lookup</label>
+                        <input type="text" name="CaseNo" id="txtCaseLookup" title="Enter a case number to find it in DIS" value="00-0000" onfocus="this.value=(this.value=='00-0000') ? '' : this.value;" onblur="this.value=(this.value=='') ? '00-0000' : this.value;" />
+                        <input src="/images/2012/search_sm.png" value="submit" alt="Search" align="top" type="image" />
+                    </fieldset>
+                </form>
+            </div>
+            <div id="followusbuttons"></div>
+            <nav id="navbarContainer">
+                <ul id="navPrimary">
+                    <li class="first"><a href="https://puco.ohio.gov/wps/portal/gov/puco/about-us">About</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/electricity/">Electricity</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/gas/">Natural Gas</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/telecom/ ">Telecom</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/utilities/water/">Water</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/transportation/railroad/">Railroad</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/transportation/trucking/">Motor Carrier</a>
+                    </li>
+                    <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/contact-us">Contact Us</a>
+                    </li>
+                    <li class="last">
+                        <a href="https://puco.ohio.gov/wps/portal/gov/puco/about-us/resources/puco-community2/puco-community">Community</a>
+                    </li>
+                </ul>
+            </nav>
+            <a name="main"></a>
+        </header>
+
+    </div>
+    <div id="content" class="clearfix">
+        
+
+    <script>
+        document.createElement("article");
+        document.createElement("hgroup");
+        document.createElement("nav");
+        document.createElement("aside");
+    </script>
+
+
+    <!-- InstanceBeginEditable name="HeaderRegion" -->
+    <title>DIS - Cases with Industry Code EL ELECTRIC and Purpose Code BGN Application for a certificate/ generating station </title>
+
+    <!-- InstanceEndEditable -->
+
+    <a href="#content" class="sr-only sr-only-focusable">Skip to main content</a>
+    <div id="container" class="sysPuco">
+        <div id="content" class="clearfix">
+            <nav>
+                <ul id="crumbList">
+                    <li class="first"><a href="http://www.puco.ohio.gov/">PUCO</a></li>
+                    <li class="">&nbsp;&raquo;&nbsp;<a href="https://dis.puc.state.oh.us">DIS</a></li>
+                    <!-- InstanceBeginEditable name="BreadCrumbRegion" -->
+                    
+						    &nbsp;&raquo;&nbsp; 
+						    <a href="CasesByIndustryPurposeStatus.aspx">Browse By Industry</a> &gt;  
+						    <a href="CasesByIndustryPurposeStatus.aspx?indcode=EL">Industry Code EL</a> &gt;  
+						    Purpose Code BGN
+                    
+						  &nbsp;<!-- InstanceEndEditable -->
+                </ul>
+            </nav>
+            <article>
+                <div id="titlearea">
+                    <!-- InstanceBeginEditable name="Page Title" -->
+                    <!--	<h1>Public Utilities Commission <span>Page Title Here</span></h1>   -->
+                    <!-- InstanceEndEditable -->
+                </div>
+                <div id="bodyarea">
+                    <!-- InstanceBeginEditable name="PrimaryContentRegion" -->
+                    <form method="post" action="./CasesByIndustryPurposeStatus.aspx?indcode=EL&amp;purpcode=BGN" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="x" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="B099E8CB" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+</div>
+                        <div>
+                            
+                                    
+                                            <h1>Cases with Industry Code "EL" ELECTRIC and Purpose Code "BGN" Application for a certificate/ generating station </h1>
+                                            <table border="0">
+                                        
+                                            <tr>
+                                                <td>
+                                                    <a id="ContentPlaceHolderMaster_rptCBIPS_hlCaseScreen_0" href="CasesByIndustryPurposeStatus.aspx?indcode=EL&amp;purpcode=BGN&amp;status=AR&amp;count=(34 cases)" target="_self">AR-Archived</a>
+                                                    (34 cases)   
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>
+                                                    <a id="ContentPlaceHolderMaster_rptCBIPS_hlCaseScreen_1" href="CasesByIndustryPurposeStatus.aspx?indcode=EL&amp;purpcode=BGN&amp;status=CL&amp;count=(32 cases)" target="_self">CL-CLOSED</a>
+                                                    (32 cases)   
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>
+                                                    <a id="ContentPlaceHolderMaster_rptCBIPS_hlCaseScreen_2" href="CasesByIndustryPurposeStatus.aspx?indcode=EL&amp;purpcode=BGN&amp;status=OPEN&amp;count=(114 cases)" target="_self">OPEN-OPEN</a>
+                                                    (114 cases)   
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>
+                                                    <a id="ContentPlaceHolderMaster_rptCBIPS_hlCaseScreen_3" href="CasesByIndustryPurposeStatus.aspx?indcode=EL&amp;purpcode=BGN&amp;status=VOID&amp;count=(14 cases)" target="_self">VOID-Case voided</a>
+                                                    (14 cases)   
+                                                </td>
+                                            </tr>
+                                        
+                                            </table>
+                                        
+                                
+                        </div>
+                    </form>
+                    <!-- InstanceEndEditable -->
+                    <!-- InstanceBeginEditable name="SecondaryContentRegion" -->
+                    &nbsp;<!-- InstanceEndEditable -->
+                </div>
+            </article>
+        </div>
+    </div>
+
+
+    </div>
+    <div>
+        <footer>
+            <div class="wrap clearfix footerbox">
+                <div class="footerleft">
+                    <a href="https://puco.ohio.gov">PUCO.Ohio.gov</a>
+                </div>
+                <div class="footerright">
+                    <ul class="navUtility">
+                        <li><a href="/">DIS Home</a></li>
+                        <li><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/privacy-notice-and-policies">Privacy Notice</a></li>
+                        <li class="last"><a href="https://puco.ohio.gov/wps/portal/gov/puco/help-center/contact-us">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="wrap clearfix footerbox">
+                <div class="footerleft">
+                    <a href="http://www.ohio.gov">Ohio.gov</a>
+                </div>
+                <div class="footerright">
+                    <ul class="navUtility">
+                        <li><a href="http://www.ohio.gov/agencies">State Agencies</a></li>
+                        <li class="last"><a href="http://www.ohio.gov/services">Online Services</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
+

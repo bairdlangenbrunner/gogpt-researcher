@@ -1,0 +1,1066 @@
+{
+ "sources": {
+  "pjm-load": {
+   "status": "searched",
+   "how": "Read the load forecast report, supplement and AEP documentation from start to end through downloaded text.",
+   "found": "A demand forecast only. It names no gas or oil plant or addition. AEP Ohio adds about 11.1 GW of data center load from 2031.",
+   "read": [
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+    "https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/load-forecast-supplement-2026.pdf",
+    "https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/aep-documentation.ashx",
+    "scopes/us-oh/work/irp/pjm/1.txt"
+   ],
+   "date": "2026-12-10"
+  },
+  "pjm-rtep-ohio": {
+   "status": "searched",
+   "how": "Read the Ohio state report in full and the Ohio sections of the main plan and Window 1 report.",
+   "found": "Ohio gas queue totals only: 4 projects with agreements (8.5 GW) and 56 under study (41.8 GW). No named generation project.",
+   "read": [
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/ohio.pdf",
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/2025-rtep/2025-rtep-report.pdf",
+    "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20260106/20260106-2025-rtep-window-1-reliability-analysis-report.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "duke-ky-irp": {
+   "status": "searched",
+   "how": "Read the whole Kentucky Commission staff report on the 2024 plan, checking every portfolio for Woodsdale.",
+   "found": "Woodsdale stays at 564 MW through 2040. The only new gas is a 664 MW combined cycle at East Bend, Kentucky, in 2039.",
+   "read": [
+    "https://psc.ky.gov/order_vault/Orders_2025/202400197_04072025.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "duke-in-irp": {
+   "status": "searched",
+   "how": "Read the executive summary in full and searched Volume II for Ohio and Madison.",
+   "found": "New gas is at Cayuga (two 719 MW units) and Gibson (1,438 MW) in Indiana. No Ohio site. No newer plan is listed.",
+   "read": [
+    "https://in.gov/iurc/files/2024-dei-irp-executive-summary.pdf",
+    "https://www.in.gov/iurc/files/2024-IRP-Attachments-Volume-II.pdf",
+    "https://www.in.gov/iurc/energy-division/electricity-industry/integrated-resource-plans/"
+   ],
+   "date": "2026-12-10"
+  },
+  "buckeye-plan": {
+   "status": "searched",
+   "how": "Read both slide decks in full.",
+   "found": "No committed unit. A new combined cycle or combustion turbine is likely within ten years by build, buy or purchase agreement. Existing gas is 650 MW.",
+   "read": [
+    "https://ohioec.org/sites/default/files/2026-02/Kevin_Resouce%20Planning_Winter_Conferece_26.pdf",
+    "https://ohioec.org/sites/default/files/2026-02/Grooms%20Charging%20Ahead%20with%20Q%26A%202.10.26.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "amp-plan": {
+   "status": "searched",
+   "how": "Read the annual report, the PJM proposal summary and the planning consultant press release; searched the web for a published plan.",
+   "found": "No plan is published and no new gas unit is named. The existing Fremont Energy Center is covered on page 8.",
+   "read": [
+    "https://www.amppartners.org/wp-content/uploads/2026/07/AMP-2025-Annual-Report.pdf",
+    "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20260630/20260630-item-02d---american-municipal-power---cm-and-rbp---executive-summary.pdf",
+    "https://www.utilitydive.com/press-release/20260120-ascend-analytics-selected-by-amp-to-support-integrated-resource-planning-ne/"
+   ],
+   "date": "2026-12-10"
+  },
+  "epa-edoc-air": {
+   "status": "searched",
+   "how": "Read the harvest list of every Ohio EPA air permit document since 2024 and searched it by facility name, facility number and county. Opened every data center, power plant and generator permit that matched.",
+   "found": "About 50 permits and notices opened. 25 new data center sites at or above the threshold, 3 sets of new units, 7 questions and 4 watch items came out of them.",
+   "read": [
+    "https://h14221.hylandcloudgov.com/PublicPortal/",
+    "scopes/us-oh/work/permits/_rows.json",
+    "scopes/us-oh/work/permits/_unmatched.md",
+    "scopes/us-oh/work/permits/_data_centers.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "epa-edoc-pdf": {
+   "status": "searched",
+   "how": "Downloaded the text of each permit PDF through fetch.py and counted the generator tables by hand. Local harvest text was read where it existed.",
+   "found": "The harvester missed generator fleets at Aligned CMH01, CyrusOne New Albany, Vantage, QTS and EdgeConneX; the permits list them. It also matched CMH47 to a church water record and Ashville to a grain facility.",
+   "read": [
+    "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx",
+    "batches/us-oh/work_scope/oh-datacenters-permits/"
+   ],
+   "date": "2026-12-10"
+  },
+  "epa-public-notices": {
+   "status": "blocked",
+   "how": "Fetched https://ebiz.epa.ohio.gov/Notices through fetch.py. It redirects to the OHID single sign-on page. Read the draft permits out for comment through eDocument instead.",
+   "found": "The notice site shows only the sign-in page. Draft permits for comment were found through eDocument.",
+   "read": [
+    "https://ebiz.epa.ohio.gov/Notices/noticeSearch.action",
+    "https://ohid.verify.ohio.gov/saml/sps/auth"
+   ],
+   "date": "2026-12-10",
+   "access": "fetch.py returned only the login-redirect page, a script that sends every visitor to the OHID sign-in. The Wayback lookup found one snapshot, of July 17, 2024 (http://web.archive.org/web/20240717162428/https://ebiz.epa.ohio.gov/Notices/noticeSearch.action), older than the period searched. The same notices were read as draft permits for comment in eDocument."
+  },
+  "epa-air-page": {
+   "status": "searched",
+   "how": "Opened the Ohio EPA air permits page. It links to eDocument and holds no permit data.",
+   "found": "Nothing beyond the link to eDocument.",
+   "read": [
+    "https://epa.ohio.gov/divisions-and-offices/air-pollution-control/permits-and-registrations/issued-permits"
+   ],
+   "date": "2026-12-10"
+  },
+  "echo-oh": {
+   "status": "searched",
+   "how": "Called the EPA ECHO facility search for SIC 7374 and 4911 in Ohio. The first returned 1 row and the second 61. The paging call returned records from other states, so the list could not be read reliably.",
+   "found": "No new site found from ECHO. The harvester file _epa.md is empty.",
+   "read": [
+    "https://echodata.epa.gov/echo/echo_rest_services.get_facilities"
+   ],
+   "date": "2026-12-10"
+  },
+  "opsb-dis-cases": {
+   "status": "searched",
+   "how": "Read the harvest of 36 Docketing Information System case lists, then opened every Power Siting Board case in the lead list through the oh_dis Chrome client and downloaded and read the staff reports, orders and stipulation that state generation. Read 20 filings in full.",
+   "found": "One new gas plant in service of the lead list (Socrates the Younger, case 26-0169-EL-BLN), two Pike County plants (26-0746-EL-BGN, 26-1070-EL-BGN), one fuel cell project (25-0649-EL-BLN), and case-to-plant matches for Socrates North and South, Apollo, Neo, PowerConneX I, II, III and Ashville. Cases 23-0045, 24-1029, 24-1124, 25-0970, 25-1094, 26-0336, 26-0714 and 26-0759 are solar, wind or battery only.",
+   "read": [
+    "batches/us-oh/harvest/psc_dockets.json",
+    "batches/us-oh/work_scope/oh-records (20 filings)"
+   ],
+   "date": "2026-12-10"
+  },
+  "dis-case-record": {
+   "status": "searched",
+   "how": "Case pages and all-filings lists read through fetch.py --render and the harvester cookie for every case in the lead list.",
+   "found": "Filing lists for 36 cases; the Will-Power, PowerConneX and Portsmouth cases carry staff reports and orders.",
+   "read": [
+    "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0169",
+    "batches/us-oh/harvest/psc_dockets.json"
+   ],
+   "date": "2026-12-10"
+  },
+  "dis-filing-pdf": {
+   "status": "searched",
+   "how": "20 filing PDFs downloaded through Chrome with oh_dis.py and turned to text; the link checker cannot read the system so no filing address is cited.",
+   "found": "Project descriptions with MW, equipment and dates for 14 cases.",
+   "read": [
+    "batches/us-oh/work_scope/oh-records"
+   ],
+   "date": "2026-12-10"
+  },
+  "opsb-site": {
+   "status": "searched",
+   "how": "Opened opsb.ohio.gov case pages; the pages are script shells so the cases were read from the docketing system and the bulletins.",
+   "found": "Case pages exist for 26-0169, 26-0627, 26-0361, 25-0302 and 26-0196; no new generating project beyond the leads.",
+   "read": [
+    "https://opsb.ohio.gov/cases/26-0627-el-bgn",
+    "https://opsb.ohio.gov/cases/26-361-el-bgn"
+   ],
+   "date": "2026-12-10"
+  },
+  "opsb-case-page": {
+   "status": "searched",
+   "how": "Opened five case pages by address; they load but hold no case text for a plain request.",
+   "found": "Nothing beyond the docketing system and the bulletins.",
+   "read": [
+    "https://opsb.ohio.gov/cases/26-0169-el-bln",
+    "https://opsb.ohio.gov/cases/26-0627-el-bgn"
+   ],
+   "date": "2026-12-10"
+  },
+  "puco-bulletins": {
+   "status": "searched",
+   "how": "Searched the PUCO bulletin list through a web search limited to content.govdelivery.com and read the bulletins for Socrates South and North, Apollo, Socrates the Younger, Neo and Ashville with Fairfield.",
+   "found": "Approvals: Socrates South June 9, 2025; Socrates North September 18, 2025; Apollo February 3, 2026; Socrates the Younger June 26, 2026; Ashville and Fairfield November 19, 2026.",
+   "read": [
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/3f348f9",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/4077fa5",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/41dd5f2",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/4257dcc",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25"
+   ],
+   "date": "2026-12-10"
+  },
+  "local-planning-records": {
+   "status": "searched",
+   "how": "Read batches/us-oh/harvest/local_records.md in full (769 New Albany documents, Jerome Township, Pickaway, Fayette, Fairfield and Piketon), searched its lead and other-mention sections for generation words, and opened New Albany council minutes of November 3 and 17, 2026 myself. Tried Hilliard CivicWeb, Licking, Wood, Pike, Oregon, Carroll, Franklin and Columbus sites.",
+   "found": "No local record names a gas plant or engine fleet beyond the Power Siting Board cases. The November 3, 2026 minutes list seven Licking County behind-the-meter applications. The November 17 minutes raise a request for a moratorium and name the Hilliard Bloom fuel cells. QTS, Stack, Google, Microsoft and Meta campuses name no generation in any record read. Bodies not readable: Licking County commissioners (404, Mapsys portal is a script app), Jersey Township (no site connects), Oregon (502), Carroll (no connection), Pike commissioners (script page), Wood County (calendar only), Franklin County and Columbus (403 to scripts, Columbus council page loads with impersonation), Hilliard (portal loads, search is a form post).",
+   "read": [
+    "batches/us-oh/harvest/local_records.md",
+    "https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf",
+    "https://newalbanyohio.org/wp-content/uploads/2026/12/Council-Minutes-11-17-26.pdf",
+    "https://hilliardohio.civicweb.net/Portal/MeetingTypeList.aspx",
+    "https://www.lickingcounty.gov/"
+   ],
+   "date": "2026-12-10"
+  },
+  "new-albany-media": {
+   "status": "searched",
+   "how": "Used the harvest of the New Albany WordPress media library and opened the November 3 and November 17, 2026 council minutes, the June 2026 planning commission packet and the 2026-03 zoning documents.",
+   "found": "Minutes confirm Socrates the Younger and the other behind-the-meter cases; no new generating project.",
+   "read": [
+    "https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf",
+    "https://newalbanyohio.org/wp-content/uploads/2026/12/Council-Minutes-11-17-26.pdf"
+   ],
+   "date": "2026-12-10"
+  },
+  "pjm-queue": {
+   "status": "searched",
+   "how": "Ran scripts/pull_queues.py output (batches/us-oh/harvest/queues.json) and re-downloaded both PJM files to read them directly: the serial XML by plain GET and the cycle XML by the same form post the script uses. Read PJM phase 1 and 2 impact study pages (TC2), the interconnection agreement filing and the Reliability Resource Initiative addendum, and searched for each developer name. PJM's cycle XML and status page cannot be read by the verifier (a form post and script-drawn tables), so the serial XML (PlanningQueues.xml) and PJM study documents are cited where they exist, and cycle 1 requests are cited from interconnection.fyi, a lead site.",
+   "found": "36 keys answered: 13 add (covering 7 new plants: Tenaska, Seminary Ridge, Rolling Hills Energy Center and four Cortex Sycamore counties), 10 already in GEM, 5 update (West Lorain gets two new steam turbine units staged; Lordstown, Troy and West Lorain 138 kV requests have no document to stage), and 8 not gas (solar, storage or fuel label faults). PJM's Reliability Resource Initiative list for Ohio gas holds only projects GEM already has.",
+   "read": [
+    "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+    "https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll",
+    "https://www.pjm.com/pjmfiles/pub/planning/project-queues/impact_studies/ag1500_imp.htm",
+    "https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2025/20250506/20250506-rri-addendum---post-meeting.pdf",
+    "https://www.tenaska.com/tenaska-expands-focus-on-tri-state-region-with-proposed-ohio-power-plant/",
+    "https://cleanview.co/power-projects/planned/natural-gas-power-plants/ohio"
+   ],
+   "date": "2026-12-10"
+  }
+ },
+ "queues": {
+  "PJM AG1-500": {
+   "decision": "update",
+   "record_id": "L100000402305:new:7a",
+   "plant_id": "L100000402305",
+   "evidence": "PJM serial queue file (PlanningQueues.xml) lists AG1-500, Beaver 345 kV, West Lorain Power Plant 345 kV, Engineering and Procurement, 406.4 MW energy and 385.5 MW capacity. The PJM system impact study says it is a 406.4 MW increase at West Lorain with uprates to units 2 to 5 and two new combined cycle steam turbine sections 7a and 7b, developer Vermillion Power LLC, and a FERC filing accepts the signed interconnection agreement. Two new unit rows are staged in newunits for plant L100000402305. The request adds steam turbine sections 7a and 7b, added as new units L100000402305:new:7a and L100000402305:new:7b."
+  },
+  "PJM AH1-680": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001062752",
+   "evidence": "PJM phase 2 impact study AH1-680, Chestnut Run Energy LLC, Carroll County, 1,300 MW gas. GEM plant Chestnut Run has two 650 MW units that match."
+  },
+  "PJM AH1-680 - moved to TC2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001062752",
+   "evidence": "PJM phase 2 impact study AH1-680, Chestnut Run Energy LLC, Carroll County, 1,300 MW gas. GEM plant Chestnut Run has two 650 MW units that match."
+  },
+  "PJM AH1-699": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402431",
+   "evidence": "PJM phase 2 impact study AH1-699, South Field Energy LLC, Columbiana County. It is a 58 MW energy, 69 MW capacity uprate of the operating South Field Energy plant, maximum output 1,210 MW. GEM has the plant."
+  },
+  "PJM AH1-699 - moved to TC2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402431",
+   "evidence": "PJM phase 2 impact study AH1-699, South Field Energy LLC, Columbiana County. It is a 58 MW energy, 69 MW capacity uprate of the operating South Field Energy plant, maximum output 1,210 MW. GEM has the plant."
+  },
+  "PJM AH1-711": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401630",
+   "evidence": "PJM phase 2 impact study AH1-711, Troy Energy LLC, Wood County, a 408.2 MW energy uprate, total 1,108.2 MW, selected in the Reliability Resource Initiative. GEM Troy Energy has the steam unit at 312 MW pre-construction and notes the selection."
+  },
+  "PJM AH1-711 - moved to TC2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000401630",
+   "evidence": "PJM phase 2 impact study AH1-711, Troy Energy LLC, Wood County, a 408.2 MW energy uprate, total 1,108.2 MW, selected in the Reliability Resource Initiative. GEM Troy Energy has the steam unit at 312 MW pre-construction and notes the selection."
+  },
+  "PJM C01-1092": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083721",
+   "evidence": "PJM cycle 1 XML (read 2026-12-10): CPV Walker LLC, Fayette County, 1,465 MW energy and 1,425 MW capacity at Fayette - Atlanta 345 kV. GEM CPV Walker Energy Center is 1,465 MW announced."
+  },
+  "PJM C01-1180": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001046658",
+   "evidence": "PJM cycle 1 XML: Bluegrass Power Generation LLC, Fayette County, 500 MW. GEM Bluegrass power station is 968.8 MW pre-construction under the same developer; the request is one block of it or a smaller request. The per-plant sweep checks the air permit capacity."
+  },
+  "PJM C01-1308": {
+   "decision": "add",
+   "record_id": "us-oh:new:seminary-ridge-energy-center-power-station",
+   "plant_id": "",
+   "evidence": "PJM cycle 1 XML: Seminary Ridge Energy Center LLC, Licking County, 458.078 MW energy, 428.588 MW capacity, Ridgely 138 kV. No GEM plant has the name or developer, and none of the six Licking County plants matches the point. Added at announced."
+  },
+  "PJM C01-1487": {
+   "decision": "add",
+   "record_id": "us-oh:new:rolling-hills-energy-center-carroll-county-power-station",
+   "plant_id": "",
+   "evidence": "PJM cycle 1 XML: Rolling Hills Energy Center LLC, Carroll County, 650 MW at Sammis - South Canton 345 kV. Not the Vinton County Rolling Hills Generating plant. Chestnut Run is request AH1-680 at the same line, so it may be related. Added at announced, flagged low."
+  },
+  "PJM C01-1492": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000401820",
+   "evidence": "PJM cycle 1 XML: Clean Energy Future - Lordstown LLC, Trumbull County, 260 MW at Lordstown 345 kV. The earlier request AH1-706 is a 30.453 MW uprate that GEM already notes. No document or news story says what the 260 MW is. No staged edit; the per-plant sweep for Lordstown should look for it."
+  },
+  "PJM C01-1673": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "The developer is Oak Run II Solar Project LLC in Madison County. Oak Run is the 800 MW solar and 300 MW storage project the Power Siting Board approved. The Natural Gas fuel label looks like a data entry fault. Not a gas plant."
+  },
+  "PJM C01-1674": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Five identical 382 MW requests by Energy Pastures Solar Project LLC at Nottingham 138 kV, Harrison County. The same developer's request AH1-580 at the same substation is listed by PJM as Solar (phase 1 study). The Natural Gas fuel label looks like a data entry fault. The Cadiz plant in GEM is cancelled and the 650 MW gas request AH1-724 there was withdrawn in 2025."
+  },
+  "PJM C01-1675": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Five identical 382 MW requests by Energy Pastures Solar Project LLC at Nottingham 138 kV, Harrison County. The same developer's request AH1-580 at the same substation is listed by PJM as Solar (phase 1 study). The Natural Gas fuel label looks like a data entry fault. The Cadiz plant in GEM is cancelled and the 650 MW gas request AH1-724 there was withdrawn in 2025."
+  },
+  "PJM C01-1676": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Five identical 382 MW requests by Energy Pastures Solar Project LLC at Nottingham 138 kV, Harrison County. The same developer's request AH1-580 at the same substation is listed by PJM as Solar (phase 1 study). The Natural Gas fuel label looks like a data entry fault. The Cadiz plant in GEM is cancelled and the 650 MW gas request AH1-724 there was withdrawn in 2025."
+  },
+  "PJM C01-1677": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Five identical 382 MW requests by Energy Pastures Solar Project LLC at Nottingham 138 kV, Harrison County. The same developer's request AH1-580 at the same substation is listed by PJM as Solar (phase 1 study). The Natural Gas fuel label looks like a data entry fault. The Cadiz plant in GEM is cancelled and the 650 MW gas request AH1-724 there was withdrawn in 2025."
+  },
+  "PJM C01-1720": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Five identical 382 MW requests by Energy Pastures Solar Project LLC at Nottingham 138 kV, Harrison County. The same developer's request AH1-580 at the same substation is listed by PJM as Solar (phase 1 study). The Natural Gas fuel label looks like a data entry fault. The Cadiz plant in GEM is cancelled and the 650 MW gas request AH1-724 there was withdrawn in 2025."
+  },
+  "PJM C01-1691": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "RWE Clean Energy Development LLC, Seneca County, 150 MW capacity and 200 MW energy at South Berwick - Fostoria CTL 345 kV. RWE's Ohio projects found are solar and storage and no RWE gas plant in Ohio was found. The fuel label is probably a data entry fault. Flagged for the merge to confirm."
+  },
+  "PJM C01-1703": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402249",
+   "evidence": "PJM cycle 1 XML: Richland-Stryker Generation LLC, Defiance County, 56.8 MW capacity at Richland 138 kV. It re-files the withdrawn uprate AH1-735 (19 MW energy, 55 MW capacity) of the operating Richland power station."
+  },
+  "PJM C01-1759": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000401630",
+   "evidence": "PJM cycle 1 XML: Troy Energy LLC, Wood County, 300.18 MW energy and 378.9 MW capacity at Lemoyne 345 kV. A second request beyond the AH1-711 steam unit GEM has. No document says what it adds. No staged edit."
+  },
+  "PJM C01-1950": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-columbiana-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Columbiana County, 976.1 MW energy and 931.1 MW capacity. Added once for the county at announced with the other request noted."
+  },
+  "PJM C01-1951": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-columbiana-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Columbiana County, 976.1 MW energy and 931.1 MW capacity. Added once for the county at announced with the other request noted."
+  },
+  "PJM C01-1964": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-muskingum-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Muskingum County, 976.1 MW. Added once for the county."
+  },
+  "PJM C01-1965": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-muskingum-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Muskingum County, 976.1 MW. Added once for the county."
+  },
+  "PJM C01-1970": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-carroll-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Carroll County, 976.1 MW and 875 MW at two lines. Added once for the county."
+  },
+  "PJM C01-1971": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-carroll-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Carroll County, 976.1 MW and 875 MW at two lines. Added once for the county."
+  },
+  "PJM C01-1977": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-perry-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Perry County, 976.1 MW at the Muskingum River - W. Millersport line (two identical requests) and 250 MW at Junction City 138 kV. Added once for the county with two units."
+  },
+  "PJM C01-1978": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-perry-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Perry County, 976.1 MW at the Muskingum River - W. Millersport line (two identical requests) and 250 MW at Junction City 138 kV. Added once for the county with two units."
+  },
+  "PJM C01-2024": {
+   "decision": "add",
+   "record_id": "us-oh:new:cortex-sycamore-perry-county-power-station",
+   "plant_id": "",
+   "evidence": "Cortex Sycamore LLC, Perry County, 976.1 MW at the Muskingum River - W. Millersport line (two identical requests) and 250 MW at Junction City 138 kV. Added once for the county with two units."
+  },
+  "PJM C01-2114": {
+   "decision": "add",
+   "record_id": "us-oh:new:tenaska-tri-state-energy-hub-power-station",
+   "plant_id": "",
+   "evidence": "Tenaska Power Generation LLC, Jefferson County, 850 MW gas each at Sammis - Star 345 kV. Tenaska's news release of May 7, 2026 announces a combined-cycle plant of up to 1,700 MW in Saline Township. Added as two 850 MW units at announced."
+  },
+  "PJM C01-2121": {
+   "decision": "add",
+   "record_id": "us-oh:new:tenaska-tri-state-energy-hub-power-station",
+   "plant_id": "",
+   "evidence": "Tenaska Power Generation LLC, Jefferson County, 850 MW gas each at Sammis - Star 345 kV. Tenaska's news release of May 7, 2026 announces a combined-cycle plant of up to 1,700 MW in Saline Township. Added as two 850 MW units at announced."
+  },
+  "PJM C01-2182": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402305",
+   "evidence": "PJM cycle 1 XML: Vermillion Power LLC, Lorain County, 173.5 MW and 700 MW at Beaver 138 kV, the owner of West Lorain. They come after AG1-500 and no document or news story describes them. No staged edit beyond the AG1-500 units; the per-plant sweep should look for them."
+  },
+  "PJM C01-2183": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100000402305",
+   "evidence": "PJM cycle 1 XML: Vermillion Power LLC, Lorain County, 173.5 MW and 700 MW at Beaver 138 kV, the owner of West Lorain. They come after AG1-500 and no document or news story describes them. No staged edit beyond the AG1-500 units; the per-plant sweep should look for them."
+  },
+  "PJM C01-2185": {
+   "decision": "not_gas_or_oil",
+   "record_id": "",
+   "plant_id": "",
+   "evidence": "Zimmer BESS LLC, Clermont County, at Zimmer 345 kV. A battery storage project by name; an earlier request at the same substation was battery and solar. Batteries are not tracked."
+  },
+  "PJM C01-2246": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083782",
+   "evidence": "PJM cycle 1 XML: Anchor Power and Energy Solutions LLC, Fairfield County, 1,300 MW at W. Millersport 345 kV. The Power Siting Board case 26-0160-EL-BGN for Fairfield Energy Center in Millersport is for up to 1,300 MW of gas serving a data center. GEM Fairfield Energy Center has 16 units, about 950 MW. The developer name does not match, so the link is by point and size and flagged for the merge."
+  }
+ },
+ "ids_followup": {
+  "2854": {
+   "decision": "below_threshold",
+   "gem_plant_id": "",
+   "evidence": "The EIA-860M file for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, rows 4216 to 4222: Kimura Power LLC, plant 2854 Yankee Street, Montgomery County, seven natural gas fired combustion turbines. Units 1 to 3 are 18.5 MW from 1969 and units 4 to 7 are 17.5 MW from 1970, 125.5 MW in all. Each unit is under the 50 MW unit threshold and they are separate simple cycle turbines, not a combined cycle block. Row 4223 is a 1.1 MW solar array. GEM already has Hutchings Station for Kimura Power, which is retired coal."
+  }
+ },
+ "data_centers": {
+  "aligned-aligned-data-centers-cmh01": {
+   "decision": "add",
+   "record_id": "us-oh:new:aligned-pataskala-data-center-power-station",
+   "plant_id": "",
+   "note": "The harvester said no generators, but the final permit P0140511 lists 129. It is an add: Aligned Pataskala Data Center power station.",
+   "checked": "2026-12-10"
+  },
+  "cyrusone-cyrusone-new-albany": {
+   "decision": "add",
+   "record_id": "us-oh:new:cyrusone-new-albany-data-center-power-station",
+   "plant_id": "",
+   "note": "The harvester said no generators, but the final permit P0138459 lists 145. It is an add.",
+   "checked": "2026-12-10"
+  },
+  "vantage-data-centers-vantage-data-center": {
+   "decision": "add",
+   "record_id": "us-oh:new:vantage-new-albany-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0145000610. Fleet sums to 363.0 MW.",
+   "checked": "2026-12-10"
+  },
+  "qts-qts-new-albany-i-llc": {
+   "decision": "add",
+   "record_id": "us-oh:new:qts-new-albany-785-beech-road-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0145000603. Fleet sums to 157.5 MW.",
+   "checked": "2026-12-10"
+  },
+  "qts-qts-new-albany-i-llc-2": {
+   "decision": "add",
+   "record_id": "us-oh:new:qts-new-albany-1225-beech-road-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0145000602. Fleet sums to 255.0 MW.",
+   "checked": "2026-12-10"
+  },
+  "cyrusone-cyrusone-llc-lebanon-data-ctr": {
+   "decision": "add",
+   "record_id": "us-oh:new:cyrusone-lebanon-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 1483000509. Fleet sums to 67.0 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh220": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-jeffersonville-cmh220-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0124000411. Fleet size known, rating not given, capacity blank.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh205": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-jeffersonville-cmh205-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0124000412. Fleet size known, rating not given, capacity blank.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh050": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-licking-county-cmh050-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0145000544. Fleet sums to 237.5 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh051": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-franklin-county-cmh051-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0125064021. Fleet sums to 237.5 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh052": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-franklin-county-cmh052-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0125124016. Fleet sums to 237.5 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh070": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-new-albany-cmh070-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0145000591. Fleet sums to 321.8 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh082": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-licking-county-cmh082-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0145000606. Fleet sums to 359.1 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh091": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-hilliard-cmh091-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0125124022. Fleet sums to 279.3 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh116": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-johnstown-cmh116-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0145000611. Fleet sums to 825.0 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh086": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-union-county-cmh086-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0180000410. Fleet sums to 333.0 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh071": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-union-county-cmh071-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0180000412. Fleet sums to 232.6 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh098": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-johnstown-cmh098-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0145000612. Fleet size known, rating not given, capacity blank.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh170": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-marysville-cmh170-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0180010431. Fleet size known, rating not given, capacity blank.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh232": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-shelby-county-cmh232-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0375015024. Fleet sums to 513.1 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-amazon-cmh175": {
+   "decision": "add",
+   "record_id": "us-oh:new:amazon-canton-cmh175-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 1576055116. Fleet sums to 265.9 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-vantage-oh2": {
+   "decision": "add",
+   "record_id": "us-oh:new:vantage-millersport-oh2-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0123000439. Fleet sums to 1696.8 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-aligned-conesville": {
+   "decision": "add",
+   "record_id": "us-oh:new:aligned-conesville-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0616005030. Fleet sums to 117.0 MW.",
+   "checked": "2026-12-10"
+  },
+  "extra-edged-new-albany": {
+   "decision": "add",
+   "record_id": "us-oh:new:edged-new-albany-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0125164016. Fleet size known, rating not given, capacity blank.",
+   "checked": "2026-12-10"
+  },
+  "extra-cologix-columbus": {
+   "decision": "add",
+   "record_id": "us-oh:new:cologix-columbus-data-center-power-station",
+   "plant_id": "",
+   "note": "Add from permit 0125044494. Fleet sums to 56.3 MW.",
+   "checked": "2026-12-10"
+  },
+  "citi-midwest-data-center-citi-midwest-da": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Ohio EPA permit P0137726 of August 26, 2025 lists 12 diesel generators of 2,923 or 2,937 hp, a 350 kW tape bunker generator and a fire pump. The model numbers imply about 2.0 MW each, so the fleet is about 24.4 MW, under the 50 MW threshold. Source: Section C of the final permit.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 24.4
+  },
+  "edgeconnex-new-albany-en-edgeconnex-new-": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001046579",
+   "note": "This is PowerConneX I and II New Albany Energy Center, already in GEM. Permit P0137967 of August 19, 2025 gives a higher rating for the Wartsila engines and adds linear generators. A qa question was written.",
+   "checked": "2026-12-10"
+  },
+  "edgeconnex-new-albany-no-edgeconnex-new-": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083751",
+   "note": "Draft permit P0140005 of November 19, 2026 lists 30 Wartsila engines of 18,875 kW and a small diesel fleet. GEM has the engines at 19.3 MW. A qa question was written. The draft permit also lists nine 750 kW diesel emergency engines, four 1,000 kW black start engines and two 147 kW fire pumps, about 10.8 MW, below the 50 MW backup threshold; they are not added.",
+   "checked": "2026-12-10"
+  },
+  "powerconnex-inc-100-ashville": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001080986",
+   "note": "Searched the eDocument permit list by name and facility for PowerConneX Ashville in Fairfield County. No Ohio EPA air permit is on record yet; the harvester matched an unrelated grain facility. GEM data left as it is.",
+   "checked": "2026-12-10"
+  },
+  "will-power-oh-llc-100-bowling-green": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001080987",
+   "note": "Final permit P0139272 of June 2, 2026 lists six Caterpillar G3520 engines, units P003 to P008, that GEM lacks. Six newunits records add 15 MW.",
+   "checked": "2026-12-10"
+  },
+  "vantage-data-centers-llc-columbus": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001048117",
+   "note": "Searched eDocument for a Millersport Energy Center permit by name. None found. The Vantage OH2 permit at Millersport is a separate data center backup fleet and is an add.",
+   "checked": "2026-12-10"
+  },
+  "amazon-hilliard": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083797",
+   "note": "Final Title V permit P0138861 of November 23, 2026 lists 158 generators that sum to about 406.3 MW, which agrees with GEM. The status may be out of date. A qa question was written.",
+   "checked": "2026-12-10"
+  },
+  "bluegrass-power-generati-jeffersonville": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001046658",
+   "note": "Final permit P0137712 of March 9, 2026 allows 32 GE turbines or 30 Solar turbines, where GEM has 28. A qa question was written.",
+   "checked": "2026-12-10"
+  },
+  "will-power-oh-llc-100-jersey": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083753",
+   "note": "Draft permit P0140740 of November 12, 2026 adds four 2,500 kW engines GEM lacks. A newunits record adds 10 MW.",
+   "checked": "2026-12-10"
+  },
+  "arclight-capital-partner-middletown": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100000402151",
+   "note": "Facility 1409001151 is Ohio Power Partners LLC. Only a Title IV acid rain renewal draft, P0140787, was found. Nothing differs from GEM.",
+   "checked": "2026-12-10"
+  },
+  "fairfield-energy-center-millersport": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083782",
+   "note": "Draft permit P0140492 of October 8, 2026 lists 24 Solar Titan 130 turbines of 16.5 MW that GEM lacks. A newunits record adds 396 MW.",
+   "checked": "2026-12-10"
+  },
+  "edgeconnex-inc-100-new-albany": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001083751",
+   "note": "Same facility as the New Albany North draft permit P0140005; see that answer. A qa question was written.",
+   "checked": "2026-12-10"
+  },
+  "powerconnex-inc-100-new-albany": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001046579",
+   "note": "Permit P0137967 gives 19,260 kW per Wartsila engine where GEM has 18.8 MW. A qa question was written.",
+   "checked": "2026-12-10"
+  },
+  "powerconnex-inc-100-new-albany-2": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083725",
+   "note": "Searched eDocument for a PowerConneX New Albany 3 permit by name and facility. None found. GEM data left as it is.",
+   "checked": "2026-12-10"
+  },
+  "will-power-oh-llc-100-new-albany": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001046650",
+   "note": "Plato North final changes P0140900 and P0140901 list seven G3520 engines where GEM has 15. A qa question was written.",
+   "checked": "2026-12-10"
+  },
+  "will-power-oh-new-albany": {
+   "decision": "update",
+   "record_id": "",
+   "plant_id": "L100001046651",
+   "note": "Plato South final change P0140901 lists seven G3520 engines where GEM has 15. A qa question was written under Socrates North.",
+   "checked": "2026-12-10"
+  },
+  "capacity-infrastructure-oregon": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083723",
+   "note": "Searched eDocument for an Oregon Energy Park permit by name. None found. GEM data left as it is.",
+   "checked": "2026-12-10"
+  },
+  "sb-energy-piketon": {
+   "decision": "already_in_gem",
+   "record_id": "",
+   "plant_id": "L100001083783",
+   "note": "Searched eDocument for a Portsmouth Powered Land permit in Pike County. None found. GEM data left as it is.",
+   "checked": "2026-12-10"
+  },
+  "amazon-amazon-com-services-llc-cle9": {
+   "decision": "not_data_center",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Ohio EPA permit P0138655 for CAK4 covers apparel printers and dryers, not a data center, and lists no generators. No city or county planning record was opened, because the permit itself shows the site is not a data center.",
+   "checked": "2026-12-10"
+  },
+  "bowling-green-5-mw-data-bowling-green-5-": {
+   "decision": "nothing_found",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Only an application letter of November 2, 2026, which names no generators. A web search of local news coverage of the Wood County Planning Commission meetings of January to June 2026 found only the Meta campus and no generator fleet for this site. A watch item was written.",
+   "checked": "2026-12-10"
+  },
+  "geopetro-llc-rosebud-dat-geopetro-llc-ro": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "The October 2, 2026 Ohio EPA notice lists five Caterpillar G3512 engines of 1,468 hp each, about 5.5 MW mechanical.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 5.5
+  },
+  "ohio-university-the-ridg-ohio-university": {
+   "decision": "not_data_center",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Title V renewal P0127148 covers the university heating plant boilers, not a data center, and lists no generator fleet. No city or county planning record was opened, because the permit itself shows the site is not a data center.",
+   "checked": "2026-12-10"
+  },
+  "cologix-col5-0121000483": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Ohio EPA permit for Cologix COL 5, Lewis Center, lists fifteen 2,500 kW diesel generators, 37.5 MW.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 37.5
+  },
+  "cologix-columbus-0125043211": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Ohio EPA permits P0140565 and P0141555 list generators B001 to B018 that sum to 38.9 MW.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 38.9
+  },
+  "amazon-ooh9-madison-0149000425": {
+   "decision": "below_threshold",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Ohio EPA permit P0140501 lists six natural gas generators of 595 hp, well under 50 MW.",
+   "checked": "2026-12-10",
+   "summed_nameplate_mw": 2.7
+  },
+  "aep-hilliard-fuel-cell-0125124032": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "note": "Ohio EPA permit P0138549 of October 8, 2025 covers a 72.91 MW fuel cell facility run by AEP Ohio for an Amazon campus in Hilliard. Fuel cells make power without burning the gas and GOGPT does not track them. The City of Hilliard news page says the city's planning review does not apply because state law gives the Power Siting Board the decision.",
+   "checked": "2026-12-10"
+  },
+  "extra-microsoft-cmh02": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "watch_name": "Microsoft CMH02 Data Center",
+   "note": "Ohio EPA wrote on December 7, 2026 that Microsoft's application for the CMH02 campus, facility 0145000633, is complete; the letter names no generators. The New Albany council minutes of November 3 and 17, 2026 and the city planning commission packets were read and name no generators for a Microsoft campus. Kept as a watch item until the permit is drafted.",
+   "checked": "2026-12-10"
+  },
+  "extra-microsoft-cmh18": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "watch_name": "Microsoft CMH18 Data Center",
+   "note": "Ohio EPA wrote on December 7, 2026 that Microsoft's application for the CMH18 campus, facility 0145000634, is complete; the letter names no generators. The New Albany council minutes of November 3 and 17, 2026 and the city planning commission packets were read and name no generators for a Microsoft campus. Kept as a watch item until the permit is drafted.",
+   "checked": "2026-12-10"
+  },
+  "extra-microsoft-cmh47": {
+   "decision": "no_generators",
+   "record_id": "",
+   "plant_id": "",
+   "watch_name": "Microsoft CMH47 Data Center",
+   "note": "Ohio EPA wrote on December 7, 2026 that Microsoft's application for the CMH47 campus, facility 0145010513, is complete; the letter names no generators. The New Albany council minutes of November 3 and 17, 2026 and the city planning commission packets were read and name no generators for a Microsoft campus. Kept as a watch item until the permit is drafted.",
+   "checked": "2026-12-10"
+  }
+ },
+ "irp_plans": {
+  "plan PJM Interconnection": {
+   "evidence": "Read the 2026 load forecast report (37 pages), its supplement (62 pages) and the AEP documentation (5 pages) from start to end. It is a demand forecast with no resource portfolios and names no gas or oil plant. The AEP documentation says AEP Ohio added about 11.1 GW of data center load for 2031 to 2035.",
+   "pages": "Report pages 1 to 37, supplement pages 1 to 62, AEP documentation pages 1 to 5. Forecast scenarios are in the report; there are no generation portfolios.",
+   "additions": [],
+   "options": []
+  },
+  "plan PJM Interconnection (transmission plan)": {
+   "evidence": "Read the Ohio state report (36 pages) in full and the Ohio parts of the 362 page 2025 transmission plan and the 180 page Window 1 analysis. They name no gas plant for Ohio. The Ohio queue shows 4 gas projects with agreements (8.5 GW) and 56 under study (41.8 GW) on page 11 of the state report, and 92 gas requests (27,985.5 MW) in Table 6.44 on page 227 of the main report, with no project names.",
+   "pages": "State report pages 1 to 36 (gas queue on pages 9 to 12), main report pages 226 and 227, Window 1 recommended proposals pages 118 to 121 (transmission only).",
+   "additions": [],
+   "options": [
+    {
+     "what": "Ohio gas interconnection queue totals",
+     "why_not": "The plan lists only counts and megawatts by fuel with no project names; named queue entries are answered under the queue answers of the batch."
+    }
+   ]
+  },
+  "plan Duke Energy Kentucky": {
+   "evidence": "Read the 47 page Kentucky Commission staff report on the 2024 plan from start to end. The preferred portfolio keeps the 564 MW Woodsdale gas turbines in Ohio unchanged through 2040 and adds one 664 MW combined cycle at East Bend, Kentucky, in 2039. The 17 alternate portfolios vary only East Bend. GEM lists Woodsdale as six 95 MW units (570 MW); the plan states 564 MW.",
+   "pages": "Staff report pages 6 and 7 (existing resources), 25 to 27 (resources considered), 32 to 35 (portfolios and preferred table on page 34), 36 to 45 (comments and recommendations).",
+   "additions": [],
+   "options": [
+    {
+     "what": "East Bend 1x1 combined cycle, 664 MW, 2039",
+     "plant_id": "L100000103938",
+     "why_not": "East Bend is in Boone County, Kentucky, outside Ohio; the Kentucky batch holds it."
+    },
+    {
+     "what": "Woodsdale combustion turbines, 564 MW unchanged",
+     "plant_id": "L100000401880",
+     "why_not": "No change to status, capacity or year; the plan rounds the summer rating."
+    }
+   ],
+   "newer_checked": "Checked the commission order vault address of the staff report on December 10, 2026; the 2024 plan (case 2024-00197) is the newest found, with the next plan due in 2027."
+  },
+  "plan Duke Energy Indiana": {
+   "evidence": "Read the 20 page executive summary in full and searched the 663 page Volume II for every gas, oil, Ohio and Madison mention. The preferred Blend 2 adds two 719 MW combined cycles at Cayuga in 2030 and 2031 and a 1,438 MW combined cycle at Gibson in 2032, all in Indiana. Nothing in the plan names an Ohio site.",
+   "pages": "Executive summary pages 4 to 6, 9 to 10, 12 to 16 and 19; Volume II tables of generation strategies and the Wheatland and Noblesville tables.",
+   "additions": [],
+   "options": [
+    {
+     "what": "Cayuga two 1x1 combined cycles 719 MW each, Gibson 2x1 combined cycle 1,438 MW",
+     "why_not": "These sites are in Indiana, outside Ohio."
+    },
+    {
+     "what": "Madison power station, Butler County, Ohio, owner Duke Energy Indiana in GEM",
+     "plant_id": "L100000401877",
+     "why_not": "Page 5 of the summary labels Madison on its map without capacity; the plan changes nothing about it."
+    }
+   ],
+   "newer_checked": "Opened the Indiana commission plan page on December 10, 2026. Its mentions of 2025 and 2026 are comment filings on the 2024 plan; no newer Duke Energy Indiana plan is listed. The next plan is due in 2027.",
+   "names_checked": "Madison is the only site name that matches an Ohio GEM plant. It appears on the map on page 5 with no table."
+  },
+  "plan Buckeye Power": {
+   "evidence": "Read both decks in full (30 slides and 13 slides). Buckeye names no new unit. Page 7 of the second deck says the next ten years are likely a new combined cycle or combustion turbine by build, buy or purchase agreement, and that several companies want to partner on combined cycle plants in PJM. Existing gas is Mone and Greenville at 650 MW.",
+   "pages": "First deck slides 1 to 30 (options on 21 to 24, timing on 27); second deck pages 1 to 13 (generation on pages 2 and 7).",
+   "additions": [],
+   "options": [
+    {
+     "what": "Possible new Buckeye combined cycle or combustion turbine",
+     "why_not": "No site, size, year or Ohio location is given, so it goes on the watch list as an option the board has not chosen."
+    }
+   ]
+  },
+  "plan American Municipal Power": {
+   "evidence": "Read the 19 page annual report and the 4 page PJM proposal summary in full. No new gas unit is named. The report covers the existing Fremont Energy Center, hydro, a Michigan peaking project, a 20 MW site in Lebanon and the start of member resource plans with a consultant.",
+   "pages": "Annual report pages 3, 7, 8, 9 and the rest; proposal summary pages 1 to 4.",
+   "additions": [],
+   "options": [],
+   "newer_checked": "Searched the AMP site and the web on December 10, 2026 for a published integrated resource plan; none is out. The consultant was chosen in January 2026 and the plan is under way."
+  },
+  "plan City of Hamilton (Ohio) electric utility": {
+   "evidence": "Opened the city utilities page and searched the web for a resource plan, council action or a new city gas plant. None was found. The city owns its electric utility and takes power from the Meldahl and Greenup hydro plants through AMP.",
+   "pages": "Utilities page of the city site; web search of December 10, 2026.",
+   "additions": [],
+   "options": []
+  },
+  "plan Ohio Power Company (AEP Ohio)": {
+   "evidence": "Read the company page on the plan and a trade press story on its approval. The plan runs June 2024 to May 2028, funds over $1.5 billion of distribution work and the standard service auction, and names no generating plant. The commission order in case 23-23-EL-SSO was not opened because it sits in the commission portal.",
+   "pages": "Company page on Electric Security Plan V and the April 15, 2024 press story.",
+   "additions": [],
+   "options": []
+  }
+ },
+ "dedup": {
+  "us-oh:new:aligned-pataskala-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:cyrusone-new-albany-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:vantage-new-albany-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:qts-new-albany-785-beech-road-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:qts-new-albany-1225-beech-road-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:cyrusone-lebanon-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Warren County (GEM has no plant there) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-jeffersonville-cmh220-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Fayette County (Bluegrass power station, CPV Walker Energy Center) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-jeffersonville-cmh205-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Fayette County (Bluegrass power station, CPV Walker Energy Center) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-licking-county-cmh050-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-franklin-county-cmh051-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Franklin County (Amazon Hilliard Data Center power station) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-franklin-county-cmh052-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Franklin County (Amazon Hilliard Data Center power station) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-new-albany-cmh070-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-licking-county-cmh082-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-hilliard-cmh091-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Franklin County (Amazon Hilliard Data Center power station) and the other adds in this part file. None is at this address, facility number or permit. The Hilliard campus GEM already has is CMH072, a different facility."
+  },
+  "us-oh:new:amazon-johnstown-cmh116-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-union-county-cmh086-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Union County (GEM has no plant there) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-union-county-cmh071-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Union County (GEM has no plant there) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-johnstown-cmh098-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Licking County (EdgeConneX New Albany North power station, Neo Power Generation Facility, PowerConneX I and II New Albany Energy Center, PowerConneX New Albany 3 Energy Center, Socrates North Power Generation Project, Socrates South Power Generation Project) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-marysville-cmh170-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Union County (GEM has no plant there) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-shelby-county-cmh232-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Shelby County (GEM has no plant there) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:amazon-canton-cmh175-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Stark County (GEM has no plant there) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:vantage-millersport-oh2-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Fairfield County (Fairfield Energy Center, Millersport Energy Center) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:aligned-conesville-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Coshocton County (Conesville Power Plant) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:edged-new-albany-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Franklin County (Amazon Hilliard Data Center power station) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:cologix-columbus-data-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Compared with the GEM Ohio plants in Franklin County (Amazon Hilliard Data Center power station) and the other adds in this part file. None is at this address, facility number or permit. "
+  },
+  "us-oh:new:socrates-the-younger-power-generation-facility": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked GEM plants in Licking County: Socrates North and South, Neo, PowerConneX I and II, PowerConneX 3 and EdgeConneX New Albany North. None sits at Clover Valley Road and Harrison Road NW with 250 MW, and the Power Siting Board case 26-0169-EL-BLN is not named in any of them."
+  },
+  "us-oh:new:ports-energy-center-i": {
+   "decision": "not_a_duplicate",
+   "evidence": "Overlaps GEM's Portsmouth Powered Land Project in the same area, a 9,200 MW announcement. Not the same record because it is one certificate case of 1,700 MW. The overlap is raised in a question."
+  },
+  "us-oh:new:ports-energy-center-ii": {
+   "decision": "not_a_duplicate",
+   "evidence": "Same as PORTS Energy Center I; a separate certificate case of up to 5,000 MW."
+  },
+  "us-oh:new:tenaska-tri-state-energy-hub-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ohio plants in the unfiltered export for the same county and name. Same-county plants: none gas (Sammis, Cardinal and Burger are retired or coal)."
+  },
+  "us-oh:new:seminary-ridge-energy-center-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ohio plants in the unfiltered export for the same county and name. Same-county plants: EdgeConneX New Albany North, Neo, PowerConneX and Socrates sites, none under this developer or name."
+  },
+  "us-oh:new:rolling-hills-energy-center-carroll-county-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ohio plants in the unfiltered export for the same county and name. Same-county plants: Carroll County Energy and Chestnut Run, different developers."
+  },
+  "us-oh:new:cortex-sycamore-columbiana-county-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ohio plants in the unfiltered export for the same county and name. Same-county plants: South Field Energy, different developer."
+  },
+  "us-oh:new:cortex-sycamore-muskingum-county-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ohio plants in the unfiltered export for the same county and name. Same-county plants: Dresden energy facility, different developer."
+  },
+  "us-oh:new:cortex-sycamore-carroll-county-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ohio plants in the unfiltered export for the same county and name. Same-county plants: Carroll County Energy and Chestnut Run, different developers."
+  },
+  "us-oh:new:cortex-sycamore-perry-county-power-station": {
+   "decision": "not_a_duplicate",
+   "evidence": "Checked the Ohio plants in the unfiltered export for the same county and name. Same-county plants: none gas; Millersport is in Fairfield County."
+  }
+ },
+ "watch_name": {
+  "Buckeye Power new combined cycle or combustion turbine": "not_committed",
+  "Microsoft CMH02 Data Center": "no_generation",
+  "Microsoft CMH18 Data Center": "no_generation",
+  "Microsoft CMH47 Data Center": "no_generation",
+  "Bowling Green 5 MW Data Center": "no_generation"
+ }
+}

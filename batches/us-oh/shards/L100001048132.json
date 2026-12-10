@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "plant_id": "L100001048132",
+  "plant_name": "CPV Oregon Energy Center power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:13:58-05:00",
+  "done": true,
+  "urls_attempted": 8,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001055130",
+   "unit_name": "1",
+   "findings": {
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.epa.gov/nsr/oregon-energy-center"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.epa.gov/nsr/oregon-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The federal EPA page at https://www.epa.gov/nsr/oregon-energy-center describes a '955-megawatt natural gas-fired combined cycle combustion turbine electric generating facility' with no backup role.\n- The Board's order of May 20, 2026 in case 26-0384-EL-BGA, at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=fa6205d1-108d-41ed-96e0-3e1f38255065, says the owner is still weighing a 'potential behind-the-meter customer opportunity'. No customer has been named, so the plant is a grid plant.\n- The value 'no' stays."
+    },
+    "Status Detail": {
+     "value": "The Ohio EPA air permit application for this plant was received on June 24, 2016. The Power Siting Board certificate was issued on December 7, 2017 and extended by 18 months on May 20, 2026 because of PJM interconnection delays.",
+     "refs": [
+      "https://www.epa.gov/nsr/oregon-energy-center",
+      "https://opsb.ohio.gov/news/opsb-extends-certificate-for-lucas-county-natural-gas-fired-power-plant"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.epa.gov/nsr/oregon-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://opsb.ohio.gov/news/opsb-extends-certificate-for-lucas-county-natural-gas-fired-power-plant",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status and dates:\n- The EPA page at https://www.epa.gov/nsr/oregon-energy-center has a section called 'Date Permit Application Received'. It says the permit application 'was received on 1/14/2020' and that the permit it replaces had an application 'received on 6/24/16'. June 24, 2016 is the earliest permit application date I found.\n- The Board news item at https://opsb.ohio.gov/news/opsb-extends-certificate-for-lucas-county-natural-gas-fired-power-plant is from May 22, 2025 and says the certificate was extended by one year for a 955 MW plant.\n- The Board order of May 20, 2026 at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=fa6205d1-108d-41ed-96e0-3e1f38255065 says in paragraph 2 that the certificate was granted on December 7, 2017, and in paragraph 8 that the extension is needed for 'development delays arising from the PJM interconnection process'. The site refused my last attempt to open that order, so I read it from the copy saved earlier in this run. It is not in the verified list.\n- No report says construction has started, so the unit stays at pre-construction.",
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2016,
+       "period": "June",
+       "sources": [
+        "https://www.epa.gov/nsr/oregon-energy-center"
+       ],
+       "note": "Ohio EPA received the air permit application on June 24, 2016, per the EPA page."
+      }
+     ]
+    },
+    "Location accuracy": {
+     "value": "exact",
+     "refs": [
+      "https://www.epa.gov/nsr/oregon-energy-center"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.epa.gov/nsr/oregon-energy-center",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Location:\n- The old link in the database no longer opens and no saved copy exists. The EPA page at https://www.epa.gov/nsr/oregon-energy-center gives the plant's street address in section 2, 'Location': '700 N Wynn Road, Oregon, Ohio 43616, Lucas County'.\n- That address is at 41.66519, -83.42923 on the Census street file, about 0.7 km from the database point at 41.66526, -83.43809. The Census point is interpolated along the street, so the database point stays and the plant stays exact."
+    }
+   },
+   "not_found": [
+    "Operator(s)",
+    "CHP",
+    "Latest Activity"
+   ],
+   "notes": "The certificate and the PJM delay mean the plant is still pre-construction with a 2031 target. Latest Activity is left alone because the certificate was extended in May 2026. A new owner behind the project is CPV Oregon, LLC, which is formerly Clean Energy Future-Oregon, LLC."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055130",
+   "concern_type": "other",
+   "question": "Does the plant name need to change after the sale to CPV?",
+   "finding": "The Board's May 20, 2026 order at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=fa6205d1-108d-41ed-96e0-3e1f38255065 says in paragraph 6 that the applicant is now known as CPV Oregon, LLC, formerly Clean Energy Future-Oregon, LLC. The database already names the plant CPV Oregon Energy Center and lists Competitive Power Ventures as owner.",
+   "recommendation": "Leave the plant name and owner as they are. The earlier Notes line about checking the name can be removed.",
+   "note": "The old name Clean Energy Future-Oregon already appears in Status Detail. I could not reopen the order on the last attempt, so the paragraph numbers come from the copy saved earlier in this run.",
+   "refs": [
+    "https://www.epa.gov/nsr/oregon-energy-center"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001055130",
+   "concern_type": "notes_cleanup",
+   "question": "Can the Notes line about checking the plant name be removed?",
+   "finding": "The Notes say to check whether the name needs to change after the ownership change. The name already matches the current owner.",
+   "recommendation": "Remove that Notes line.",
+   "note": "This is an outdated Notes line for a person to remove.",
+   "refs": [
+    "https://www.epa.gov/nsr/oregon-energy-center"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.epa.gov/nsr/oregon-energy-center",
+   "used_for": [
+    "Status Detail",
+    "Location accuracy",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "EPA page for the Oregon Energy Center with address and application date."
+  },
+  {
+   "url": "https://opsb.ohio.gov/news/opsb-extends-certificate-for-lucas-county-natural-gas-fired-power-plant",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Board news item of May 22, 2025."
+  },
+  {
+   "url": "https://www.presspublications.com/stories/natural-gas-power-plant-oregon-ohio-reliability-resource-initiative-pjm,58407",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, loads and names the plant and 2031."
+  },
+  {
+   "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=fa6205d1-108d-41ed-96e0-3e1f38255065",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "The record page loads in a real browser. It shows a Finding and Order filed 5/20/2026 in case 26-0384-EL-BGA granting CPV Oregon, LLC an 18-month extension of its certificate. The order text itself is in a PDF behind a captcha."
+  },
+  {
+   "url": "https://opsb.ohio.gov/wps/wcm/connect/gov/8ca88169-317b-46ee-9a05-9008e18d7bee/Natural+Gas+Map+and+Stats06262025.pdf",
+   "used_for": [
+    "Location accuracy"
+   ],
+   "outcome": "dead",
+   "note": "Brief says it no longer opens and has no saved copy. Replaced by the EPA page. Never delete the old link."
+  }
+ ]
+}

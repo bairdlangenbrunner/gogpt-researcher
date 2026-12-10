@@ -1,0 +1,211 @@
+[
+ {
+  "id": "epa-edoc-air",
+  "role": "permit_record",
+  "name": "Ohio EPA eDocument Search, air permit documents (Hyland OnBase public portal)",
+  "url": "https://h14221.hylandcloudgov.com/PublicPortal/edochome.aspx",
+  "what": "The complete record of Ohio air permit documents for every Ohio EPA district office and local air agency: drafts out for comment, proposed permits, issued permits (permits to install and Title V), exemptions and cover letters, with facility ID, county, permit number and date. Use scopes/us-oh/work/permits/*.md, _unmatched.md and batches/us-oh/harvest/facilities.json from scopes/us-oh/harvest_permits.py, which lists every air permit document since 2024-01-01 by month (about 11,000), matches each facility by name to every GEM plant and lead, and downloads and reads the draft, proposed and issued permits of the matches and of power-like and data-center-like facilities. Searched by name for every GEM plant and every lead. The older address edocpub.epa.ohio.gov answers a visual captcha; this host does not.",
+  "proof": {
+   "kind": "html",
+   "expect": "Document Type"
+  }
+ },
+ {
+  "id": "epa-edoc-pdf",
+  "name": "Ohio EPA eDocument permit document (PDF served by docid)",
+  "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+  "what": "ViewDocument.aspx?docid=N serves the permit PDF to a plain request. The sample is the draft permit for the Will-Power OH NEO plant in Licking County (permit P0140740, November 2026).",
+  "proof": {
+   "kind": "pdf",
+   "sample": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788"
+  }
+ },
+ {
+  "id": "epa-public-notices",
+  "role": "permit_notices",
+  "name": "Ohio EPA public notice search (ebiz.epa.ohio.gov Notices)",
+  "url": "https://ebiz.epa.ohio.gov/Notices/noticeSearch.action",
+  "what": "The agency's public notice list for air permits. It now redirects to an OHID sign-in. The eDocument draft for public comment rows in epa-edoc-air carry the same notices with the permit text, and scopes/us-oh/work/permits/_notices.md lists them.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "ebiz.epa.ohio.gov sends every visitor to an OHID sign-in (a person's account), so no script opens the notice search. The eDocument draft for public comment rows hold the same notices and the harvester lists them, so a person needs this only to see a notice that never reached eDocument: sign in with an OHID account and search air notices by county for the last six months."
+ },
+ {
+  "id": "epa-air-page",
+  "role": "permit_record",
+  "name": "Ohio EPA Division of Air Pollution Control, issued air permits and permit-to-install information",
+  "url": "https://epa.ohio.gov/divisions-and-offices/air-pollution-control/permits-and-registrations/issued-permits",
+  "what": "The agency's own pointer to eDocument and to the draft and final permit lists. The page is a script-built portal shell and holds no list of its own; read epa-edoc-air. Its permits are read through epa-edoc-air with scopes/us-oh/harvest_permits.py, searched by name for every GEM plant and every lead.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "epa.ohio.gov builds its pages with a script and the permit lists on it are only links to eDocument, which the harvester reads in full. A person needs this page only to ask a district office (Central, Northeast, Northwest, Southeast, Southwest, or the Cleveland, Toledo, Dayton, Akron, Canton and Hamilton County local air agencies) for a permit file that eDocument does not hold."
+ },
+ {
+  "id": "echo-oh",
+  "name": "EPA ECHO air facility search for Ohio (SIC 4911, 4931 and 7374)",
+  "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=OH&p_sic=7374",
+  "what": "Federal cross-check of Ohio air facilities with an electric, combined or data center SIC code, with coordinates; scopes/us-oh/harvest_permits.py reads it into scopes/us-oh/work/permits/_epa.md.",
+  "proof": {
+   "kind": "json",
+   "expect": "QueryID"
+  }
+ },
+ {
+  "id": "opsb-dis-cases",
+  "role": "permit_record",
+  "name": "Public Utilities Commission and Power Siting Board Docketing Information System: cases by industry, purpose and status",
+  "url": "https://dis.puc.state.oh.us/CasesByIndustryPurposeStatus.aspx?indcode=EL&purpcode=BGN&status=OPEN",
+  "what": "Every Power Siting Board case (case numbers -EL-BGN certificate of environmental compatibility and public need, -BGA amendments, -BGC, -BJF, -BLN letters of notification for projects under 50 MW) and every commission electric case (-EL-ATA, -UNC, -AEC, -COI, -RDR, -AIR, -FOR). Use batches/us-oh/harvest/psc_dockets.md from scopes/us-oh/harvest_psc.py, which lists every case since 2023, matches the title to each GEM plant, reads the application, staff report, opinion and order or tariff of the matches, and lists unmatched generation and large load cases. The site sits behind an F5 bot check that only a real Chrome clears; the harvester earns the clearance once and replays the cookie. Always read the case record, not only the title.",
+  "proof": {
+   "kind": "html",
+   "expect": "Case"
+  },
+  "human_wall": "dis.puc.state.oh.us answers every plain request with an F5 'Request Rejected' page (245 bytes), and fetch.py's ladder reports that as a 200 and does not move on to Chrome, so access_check.py cannot prove it. scopes/us-oh/oh_dis.py reads it through a real Chrome that earns a clearance cookie and replays it (proven 2026-12-10: the case lists, case records and a 34 MB filing PDF). If the harvester fails twice, a person opens the case on the site in a normal browser, or reads the same case on the Power Siting Board's own page opsb.ohio.gov/cases/<case number>, which loads for any request."
+ },
+ {
+  "id": "dis-case-record",
+  "name": "DIS case record and all filings (CaseRecord.aspx, link=DIVA)",
+  "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0361",
+  "what": "One page per case with the title, status, dates, parties and (through the all filings link) every filing with its date and a DocumentRecord link. The sample is the PowerConneX New Albany 3 certificate case.",
+  "proof": {
+   "kind": "html",
+   "expect": "26-0361"
+  },
+  "human_wall": "dis.puc.state.oh.us answers every plain request with an F5 'Request Rejected' page (245 bytes), and fetch.py's ladder reports that as a 200 and does not move on to Chrome, so access_check.py cannot prove it. scopes/us-oh/oh_dis.py reads it through a real Chrome that earns a clearance cookie and replays it (proven 2026-12-10: the case lists, case records and a 34 MB filing PDF). If the harvester fails twice, a person opens the case on the site in a normal browser, or reads the same case on the Power Siting Board's own page opsb.ohio.gov/cases/<case number>, which loads for any request."
+ },
+ {
+  "id": "dis-filing-pdf",
+  "name": "DIS filing (DocumentRecord to ViewImage PDF)",
+  "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=1c6b7a0a-0000-0000-0000-000000000000",
+  "what": "The PDF of a filing is behind ViewImage.aspx, which runs a reCAPTCHA check; only a real Chrome session downloads it, which scopes/us-oh/oh_dis.py does (about 18 seconds each, 34 MB tested). Applications and staff reports are read this way.",
+  "proof": {
+   "kind": "html"
+  },
+  "human_wall": "The filing PDF sits behind a reCAPTCHA that only the harvester's real Chrome session passes. If a download fails twice, a person opens the case on dis.puc.state.oh.us, picks the filing and saves the PDF; the Power Siting Board also posts its own case pages (opsb.ohio.gov/cases) with the application and staff report links."
+ },
+ {
+  "id": "opsb-site",
+  "name": "Ohio Power Siting Board cases pages and approvals",
+  "url": "https://opsb.ohio.gov/cases",
+  "what": "The Board's own case list and per-case pages (application, staff report, hearing notices, orders). The page builds with a script, so it is read through a real Chrome page load. PUCO news bulletins (content.govdelivery.com/accounts/OHPUC) announce every decision and hearing date.",
+  "proof": {
+   "kind": "html",
+   "expect": "Power Siting"
+  }
+ },
+ {
+  "id": "opsb-case-page",
+  "name": "Ohio Power Siting Board case page (one case)",
+  "url": "https://opsb.ohio.gov/cases/26-0361-el-bgn",
+  "what": "The Board's own page for a case: the application, staff report, hearing notice and order links, and the same status the commission's docket shows. It loads for any request, so it is the second copy of a case when dis.puc.state.oh.us fails. The sample is the PowerConneX New Albany 3 certificate case.",
+  "proof": {
+   "kind": "html",
+   "expect": "26-0361"
+  }
+ },
+ {
+  "id": "puco-bulletins",
+  "name": "PUCO and OPSB news bulletins (GovDelivery)",
+  "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4257dcc",
+  "what": "Each Power Siting Board decision, hearing date and certificate extension is announced here with the case number and capacity. Read as a lead list and compare with batches/us-oh/harvest/psc_dockets.md.",
+  "proof": {
+   "kind": "html",
+   "expect": "Licking County"
+  }
+ },
+ {
+  "id": "pjm-queue",
+  "role": "queue",
+  "name": "PJM interconnection queue (serial XML and cycle projects)",
+  "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+  "what": "Read by scripts/pull_queues.py --state OH (settings in scopes/us-oh/queues.json) into batches/us-oh/harvest/queues.json; every gas, oil or unknown-fuel request in Ohio is answered. Behind-the-meter plants for data centers often never enter the queue.",
+  "proof": {
+   "kind": "html",
+   "expect": "<"
+  }
+ },
+ {
+  "id": "pjm-load",
+  "role": "plans",
+  "name": "PJM 2026 Long-Term Load Forecast Report",
+  "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+  "what": "System planner's demand forecast for the AEP, Dayton, Duke and FirstEnergy zones with the large load adjustments; listed in scopes/us-oh/irp_plans.json.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "pjm-rtep-ohio",
+  "role": "plans",
+  "name": "PJM 2025 RTEP Ohio state report",
+  "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/ohio.pdf",
+  "what": "Transmission upgrades by county for the AEP, Dayton, Duke and FirstEnergy zones; listed in scopes/us-oh/irp_plans.json.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "duke-ky-irp",
+  "role": "plans",
+  "name": "Duke Energy Kentucky 2024 resource plan case (Kentucky commission)",
+  "url": "https://psc.ky.gov/Case/ViewCaseFilings/2024-00197",
+  "what": "Listed in scopes/us-oh/irp_plans.json because Duke Energy Kentucky owns an Ohio plant in the export.",
+  "proof": {
+   "kind": "html",
+   "expect": "2024-00197"
+  }
+ },
+ {
+  "id": "duke-in-irp",
+  "role": "plans",
+  "name": "Duke Energy Indiana 2024 resource plan (Indiana commission)",
+  "url": "https://in.gov/iurc/files/2024-dei-irp-executive-summary.pdf",
+  "what": "Listed in scopes/us-oh/irp_plans.json because Duke Energy Indiana is the named owner of eight Ohio export rows.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "buckeye-plan",
+  "role": "plans",
+  "name": "Buckeye Power resource planning presentation (Ohio Electric Cooperatives winter conference, February 2026)",
+  "url": "https://ohioec.org/sites/default/files/2026-02/Kevin_Resouce%20Planning_Winter_Conferece_26.pdf",
+  "what": "The only public resource planning material from Buckeye Power; it lists combined-cycle or combustion turbine capacity as an option.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "amp-plan",
+  "role": "plans",
+  "name": "American Municipal Power 2025 Annual Report (integrated resource planning)",
+  "url": "https://www.amppartners.org/wp-content/uploads/2026/07/AMP-2025-Annual-Report.pdf",
+  "what": "AMP's strategic priorities and integrated resource plan work with Ascend Analytics; no plan is published yet.",
+  "proof": {
+   "kind": "pdf"
+  }
+ },
+ {
+  "id": "local-planning-records",
+  "role": "local_records",
+  "name": "City, township and county commissioner records (agendas, packets, minutes, zoning, development and tax agreements)",
+  "url": "https://newalbanyohio.org/natural-gas-power/",
+  "what": "Use batches/us-oh/harvest/local_records.md from scopes/us-oh/harvest_local.py, which reads every agenda, packet and minutes file since 2025-01-01 posted by the City of New Albany (WordPress media), Jerome Township, Pickaway County, Fayette County, Fairfield County and the Village of Piketon, and searches each for every GEM plant, lead and the power and data center terms. Opened for every lead and every in-development plant.",
+  "proof": {
+   "kind": "html",
+   "expect": "natural gas"
+  },
+  "human_wall": "Licking County Commissioners, Jersey Township, Union County and Pike County Commissioners, Hilliard, Oregon, Wood County and Bowling Green, Carroll County, and Franklin County and Columbus post nothing a script can list (no site, a script-built page, a CivicWeb portal or a 403 to every request). They are named under not_posted in local_records.json with what to ask for. A person asks each clerk for the records that name the plant or lead in that county, Licking County (the Neo, PowerConneX, Socrates and EdgeConneX sites) and Pike County (Portsmouth Powered Land) first. No script signs in."
+ },
+ {
+  "id": "new-albany-media",
+  "name": "City of New Albany document library (WordPress media API)",
+  "url": "https://newalbanyohio.org/wp-json/wp/v2/media?per_page=5&mime_type=application/pdf",
+  "what": "Meeting packets of the council, planning commission and board of zoning appeals; the city answers a bot check to a plain request and a real Chrome clears it.",
+  "proof": {
+   "kind": "json"
+  }
+ }
+]

@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "plant_id": "L100000402177",
+  "plant_name": "Oregon Clean energy center",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:16:43-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402078",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, row for plant 59764, generators CTG11 at 328.0 MW, CTG12 at 328.0 MW and STG10 at 404.0 MW, all unit code CC1, status operating, operating July 2017, no planned retirement. The table also lists a 1.5 MW emergency generator EDG13 with no unit code. It is still listed as operating with no planned retirement.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2017,
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+       ],
+       "note": "EIA-860M operating date"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Open the EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 59764, generators CTG11 at 328.0 MW, CTG12 at 328.0 MW and STG10 at 404.0 MW, all unit code CC1, status operating, operating July 2017, no planned retirement. The table also lists a 1.5 MW emergency generator EDG13 with no unit code. The table has no backup power column. It lists the generator as an operating generator that sells power, not as an emergency or backup set. So the value stays no. The source implies the value and does not state it."
+    }
+   },
+   "not_found": [],
+   "notes": "Operating check done. No retirement, mothballing or planned retirement found in the October 2026 EIA table. Ownership news is in the questions. Other Ohio leads in the plant brief are handled in the scope-wide pass, not at this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000402078",
+   "concern_type": "Owner(s)",
+   "question": "Should the owner change from Oregon Clean Energy LLC to Indiana Michigan Power?",
+   "finding": "The EIA-860M table for October 2026 lists the entity as Indiana Michigan Power Co. An Enerdata report says the Indiana regulator approved the purchase and a Certrec item says Indiana Michigan Power took ownership.",
+   "recommendation": "Find the closing date in an Indiana Michigan Power or AEP release or a regulator filing, then change the owner to Indiana Michigan Power Co [100%] if two independent publishers confirm it.",
+   "note": "Sources: Enerdata at https://www.enerdata.net/publications/daily-energy-news/indiana-michigan-power-will-acquire-870-mw-gas-fired-power-plant-us.html says ownership was expected in March 2026. Certrec at https://www.certrec.com/?p=64247 says the company took ownership. The Certrec page failed the verifier with an HTTP 522 error and no saved copy, so it is a lead only. EIA table row: plant 59764, entity 9324 Indiana Michigan Power Co.",
+   "refs": [
+    "https://www.enerdata.net/publications/daily-energy-news/indiana-michigan-power-will-acquire-870-mw-gas-fired-power-plant-us.html"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Indiana Michigan Power Co [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Loaded and read with pandas."
+  }
+ ]
+}

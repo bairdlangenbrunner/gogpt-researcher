@@ -1,0 +1,1482 @@
+{
+  "meta": {
+    "lane": "qa",
+    "scope": {
+      "country": "United States",
+      "state": "Ohio",
+      "postal": "oh",
+      "kind": "state",
+      "slug": "ohio",
+      "quarter": "q4-2026",
+      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
+    },
+    "generated": "2026-12-10T15:14:13-05:00",
+    "mode": "update",
+    "counts": {
+      "records": 62
+    }
+  },
+  "records": [
+    {
+      "gem_unit_id": "G100001095005",
+      "concern_type": "Equipment Manufacturer/Model",
+      "question": "Who makes the 158 diesel generators at the Hilliard campus?",
+      "finding": "The final Ohio EPA permit P0138861 gives sizes such as 2,500 kW, 2,800 kW and 2,750 kW and engine ratings such as 3,617 bhp but no maker or model. News coverage names none either.",
+      "recommendation": "Leave the value as not found. Ask Ohio EPA for the permit to install P0137314 application, which the existing note says holds make and model.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567"
+        ]
+      },
+      "gem_plant_id": "L100001083797",
+      "plant_name": "Amazon Hilliard Data Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The permit is at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368567. The permit to install document P0137314 was not reachable from the harvest. The Status Detail text already says a person could not open it.",
+      "record_id": "L100001083797:G100001095005:qa-equipment-manufacturer-model-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096472",
+      "concern_type": "scope",
+      "question": "Do the six unit rows match the permit's 27 engines and turbines?",
+      "finding": "The final Ohio air permit lists 6 Caterpillar G3520 engines, 10 Solar Titan 130 turbines, 3 Siemens SGT-A35, 6 SGT-400 and 2 SGT-800 turbines. GEM has 6 Titan 130, 3 SGT-A35, 6 SGT-400, 2 SGT-800 and 4 Baker Hughes LT16, and no Caterpillar engines.",
+      "recommendation": "Ask the project manager to replace the four LT16 turbines with four more Titan 130 turbines, and to add the six Caterpillar engines if their megawatts can be found. Leave capacity until a source gives it.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4139063",
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4032135",
+          "https://content.govdelivery.com/accounts/OHPUC/bulletins/4077fa5"
+        ]
+      },
+      "proposed_value": {
+        "Equipment Manufacturer/Model": "Solar Turbines: Solar Titan 130"
+      },
+      "gem_plant_id": "L100001080987",
+      "plant_name": "Apollo Power Generation Facility",
+      "country": "United States",
+      "unit_name": "P007-P012",
+      "fields": {},
+      "researcher_notes": "Open the final permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4139063. The table of contents lists the five emissions unit groups with unit numbers P003 to P029. The draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4032135 has an emissions table with the counts '6 Caterpillar G3520 Engines', '10 Solar Titan 130 Turbines', '3 Siemens SGT-A35', '6 Siemens SGT-400' and '2 Siemens SGT-800'. The permit gives no megawatts. The Power Siting Board release at https://content.govdelivery.com/accounts/OHPUC/bulletins/4077fa5 approves 350 MW of net output, while GEM sums to 499 MW. I could not find an Ohio permit or filing naming Baker Hughes LT16. I did not search for the engine megawatts beyond the permit. The PJM queue rows in the brief are for the substation area and do not name this plant, so I did not use them.",
+      "record_id": "L100001080987:G100001096472:qa-scope-1"
+    },
+    {
+      "gem_unit_id": "G100001096472",
+      "concern_type": "other",
+      "question": "Should the permit's separate emergency generators be added as backup units?",
+      "finding": "The permit lists about 22 small de minimis emergency generators besides the main units.",
+      "recommendation": "Leave them out, as they are small and not routine power.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4032135"
+        ]
+      },
+      "gem_plant_id": "L100001080987",
+      "plant_name": "Apollo Power Generation Facility",
+      "country": "United States",
+      "unit_name": "P007-P012",
+      "fields": {},
+      "researcher_notes": "See the emissions table in the draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4032135, the row '22 De Minimis'.",
+      "record_id": "L100001080987:G100001096472:qa-backup-power-2",
+      "concern_type_raw": "Backup Power"
+    },
+    {
+      "gem_unit_id": "G100001052814",
+      "concern_type": "Owner(s)",
+      "question": "Is Bluegrass Power Generation LLC the same company as Bluegrass Energy LLC?",
+      "finding": "The Power Siting Board case lists Bluegrass Power Generation LLC. The air permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4036753 names Bluegrass Energy LLC at Jeffersonville-West Lancaster Rd as the permit holder.",
+      "recommendation": "Leave the owner as Bluegrass Power Generation LLC [100%]. Ask the project manager whether the two names are one company, and add the other name to Notes if so.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4036753",
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_02_25_Bluegrass_Power_Generation_Facility_P01_e4390ea1.pdf",
+          "https://opsb.ohio.gov/cases/25-0227-el-bgn"
+        ]
+      },
+      "gem_plant_id": "L100001046658",
+      "plant_name": "Bluegrass power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I did not find a filing that says the two names are one company. The air permit application at https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025_02_25_Bluegrass_Power_Generation_Facility_P01_e4390ea1.pdf is written for Bluegrass Energy LLC. The Power Siting Board record is at https://opsb.ohio.gov/cases/25-0227-el-bgn.",
+      "record_id": "L100001046658:G100001052814:qa-owner-s-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001072091",
+      "concern_type": "City",
+      "question": "Should the City be spelled Carrollton instead of Carollton?",
+      "finding": "The Power Siting Board bulletin at https://content.govdelivery.com/accounts/OHPUC/bulletins/425ebee places the plant '2.5 miles northeast of the village of Carrollton' in Carroll County.",
+      "recommendation": "Change City to Carrollton on both units.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/OHPUC/bulletins/425ebee"
+        ]
+      },
+      "proposed_value": {
+        "City": "Carrollton"
+      },
+      "gem_plant_id": "L100001062752",
+      "plant_name": "Chestnut Run Energy power station",
+      "country": "United States",
+      "unit_name": "P001",
+      "fields": {},
+      "researcher_notes": "The database shows Carollton with one r.",
+      "record_id": "L100001062752:G100001072091:qa-city-1"
+    },
+    {
+      "gem_unit_id": "G100001055130",
+      "concern_type": "other",
+      "question": "Does the plant name need to change after the sale to CPV?",
+      "finding": "The Board's May 20, 2026 order at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=fa6205d1-108d-41ed-96e0-3e1f38255065 says in paragraph 6 that the applicant is now known as CPV Oregon, LLC, formerly Clean Energy Future-Oregon, LLC. The database already names the plant CPV Oregon Energy Center and lists Competitive Power Ventures as owner.",
+      "recommendation": "Leave the plant name and owner as they are. The earlier Notes line about checking the name can be removed.",
+      "refs": {
+        "links": [
+          "https://www.epa.gov/nsr/oregon-energy-center"
+        ]
+      },
+      "gem_plant_id": "L100001048132",
+      "plant_name": "CPV Oregon Energy Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The old name Clean Energy Future-Oregon already appears in Status Detail. I could not reopen the order on the last attempt, so the paragraph numbers come from the copy saved earlier in this run.",
+      "record_id": "L100001048132:G100001055130:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100001055130",
+      "concern_type": "notes_cleanup",
+      "question": "Can the Notes line about checking the plant name be removed?",
+      "finding": "The Notes say to check whether the name needs to change after the ownership change. The name already matches the current owner.",
+      "recommendation": "Remove that Notes line.",
+      "refs": {
+        "links": [
+          "https://www.epa.gov/nsr/oregon-energy-center"
+        ]
+      },
+      "gem_plant_id": "L100001048132",
+      "plant_name": "CPV Oregon Energy Center power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "This is an outdated Notes line for a person to remove.",
+      "record_id": "L100001048132:G100001055130:qa-notes-cleanup-2"
+    },
+    {
+      "gem_unit_id": "G100001094864",
+      "concern_type": "location",
+      "question": "Where exactly is the CPV Walker site in Jefferson Township?",
+      "finding": "No document I read gives a street address or parcel for the site. The Board case page at https://opsb.ohio.gov/cases/26-0353-el-bgn and the developer page at https://cpv.com/our-fleet/cpv-walker-energy-center/ say only Jefferson Township, Fayette County, about 150 acres, with maps shown at public meetings.",
+      "recommendation": "Leave the point at 39.63529, -83.52186 as approximate until the formal application gives a site map or parcel.",
+      "refs": {
+        "links": [
+          "https://opsb.ohio.gov/cases/26-0353-el-bgn",
+          "https://cpv.com/our-fleet/cpv-walker-energy-center/"
+        ]
+      },
+      "gem_plant_id": "L100001083721",
+      "plant_name": "CPV Walker Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I read the pre-application letters of April 7 and November 18, 2026 and the mailing lists filed on December 10, 2026 in case 26-0353-EL-BGN from the saved harvest copies. The lists name neighbors on State Route 41 NW and Lampe Road and the geocoder found no match for them. The Ohio docketing site refused a recheck, so those filings are not in the verified list. I did not look at a satellite image because there is no stated point to check.",
+      "record_id": "L100001083721:G100001094864:qa-location-1"
+    },
+    {
+      "gem_unit_id": "G100001094920",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the engine count stay at 30 at 18.9 MW each?",
+      "finding": "The draft permit P0140005 at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4360128 lists 30 natural gas engines of 18,875 kW each, 24 plus 6 redundant. That sums to 566.25 MW, not the 577.8 MW in GEM.",
+      "recommendation": "Accept the proposed capacities of 453.0 MW and 113.3 MW. Ask the project manager if the 18,875 kW is electrical output.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4360128"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "453.0"
+      },
+      "gem_plant_id": "L100001083751",
+      "plant_name": "EdgeConneX New Albany North power station",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The permit does not say whether 18,875 kW is electrical or engine shaft output.",
+      "record_id": "L100001083751:G100001094920:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094962",
+      "concern_type": "existence",
+      "question": "Should the 24 Solar Titan 130 gas turbines at Fairfield Energy Center be added?",
+      "finding": "The Ohio Power Siting Board order and the air permit application list 24 Solar Titan 130 simple-cycle turbines of 16.5 MW each, 396 MW in all, besides the 16 Siemens units GEM carries. The researcher note says they were left out because they are not aeroderivative turbines.",
+      "recommendation": "Add them as a new set of gas turbine units at this plant, status pre-construction, 16.5 MW each, unless the project manager confirms the earlier decision to leave them out.",
+      "refs": {
+        "links": [
+          "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=b75a8590-8abe-4119-9a52-197d4216f5b2",
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.04.30_Fairfield_Energy_Center_A0081418_Application_099f5580"
+        ]
+      },
+      "gem_plant_id": "L100001083782",
+      "plant_name": "Fairfield Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- Order: https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=b75a8590-8abe-4119-9a52-197d4216f5b2, PDF page 6, Project Description, the sentence that starts 'Permanent generation would consist of 40 simple-cycle gas turbines'.\n- Air permit application: https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026.04.30_Fairfield_Energy_Center_A0081418_Application_099f5580, PDF page 11, section 1.1 Project Overview, the line 'Twenty-four 16.5-MW Solar Titan 130 (T-130) SCGTs'.\n- Frame turbines are in scope when they generate electricity. The total with the 16 units is 1,338 MW, close to the 1,350 MW the order allows.\n- The plant also plans about 1,040 MW of battery storage, which is not tracked.",
+      "record_id": "L100001083782:G100001094962:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001094962",
+      "concern_type": "Start year",
+      "question": "Is 2030 the right start year for the Fairfield Energy Center turbines?",
+      "finding": "The Power Siting Board order of November 19, 2026 says construction could begin as early as the fourth quarter of 2026, with an estimated in-service date of 2030. No public page I could read repeats a start year, and the commission site does not let me check the order text.",
+      "recommendation": "Add a scheduled event with Event Year 2030 and Source Year 2026 for each of the 16 units, citing the order. Do this only after you open the order and read the sentence yourself.",
+      "refs": {
+        "links": [
+          "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=b75a8590-8abe-4119-9a52-197d4216f5b2",
+          "https://fairfieldenergycenter.com/home/data-center-power-supply"
+        ]
+      },
+      "gem_plant_id": "L100001083782",
+      "plant_name": "Fairfield Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- Open the order record at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=b75a8590-8abe-4119-9a52-197d4216f5b2 and use the View Document link. The order is 66 pages. On PDF page 7, the paragraph that starts 'Applicant relates that, upon receiving a certificate' gives 'an estimated in-service date of 2030 for commercial operation'.\n- On PDF page 22, Staff describes a ramp from about 50 MW in late 2027 to 1,350 MW by the end of 2029, so the true start could be earlier.\n- What blocked me: the commission site hands the order PDF only to a person in a browser who passes a captcha check. The record page loads in a real browser but does not show the order text. I read the text through a saved copy from a browser session, so I cannot cite it as a checked link.\n- The developer's page at https://fairfieldenergycenter.com/home/data-center-power-supply and news reports from the Columbus Dispatch and Baxtel give the November 19 approval but no start year.",
+      "record_id": "L100001083782:G100001094962:qa-start-year-2",
+      "concern_type_raw": "start_year",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001094979",
+      "concern_type": "existence",
+      "question": "Is the 37 MW PJM queue entry C01-1866 at Miami Fort a new gas unit?",
+      "finding": "The PJM cycle request list shows entry C01-1866, natural gas, 37 MW, active, requested April 22, 2026, in service June 10, 2028, connecting at Miami Fort 345 kV. I could not open the queue page by script, so I could not see whether it is a new engine set, an uprate of the converted units or something else.",
+      "recommendation": "Leave GEM as is for now. Check the entry on the PJM site at https://www.pjm.com/planning/m/cycle-service-request-status and add a unit only if it is a separate gas generator of 50 MW or more.",
+      "refs": {},
+      "gem_plant_id": "L100000104113",
+      "plant_name": "Miami Fort Station",
+      "country": "United States",
+      "unit_name": "Unit 7, timepoint 2",
+      "fields": {},
+      "researcher_notes": "The other queue entry from the pre-sweep list, Y1-054, is a 20 MW in-service gas project connecting at Rochelle 138 kV. That is not Miami Fort, so I ignored it.",
+      "record_id": "L100000104113:G100001094979:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001094923",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the 500 MW in the Neo siting letter conflict with 682 MW in GEM?",
+      "finding": "The developer's pre-application letter to the Ohio Power Siting Board (case 26-0627-EL-BGN, https://www.williams.com/wp-content/uploads/sites/14/2026/06/Neo-Pre-application-Letter.pdf) describes a 500 MW simple-cycle gas facility. The Ohio EPA draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788 lists turbines that add to 683 MW. The Williams earnings recap gives 682 MW.",
+      "recommendation": "Leave 682 MW as is, because it matches the permit equipment list. Recheck when the full siting application is posted, since it may restate the size.",
+      "refs": {
+        "links": [
+          "https://www.williams.com/wp-content/uploads/sites/14/2026/06/Neo-Pre-application-Letter.pdf",
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+          "https://content.govdelivery.com/accounts/OHPUC/bulletins/4257dcc"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001083753",
+      "plant_name": "Neo Power Generation Facility",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Permit math: 20 turbines at 17 MW is 340 MW, two at 62 MW is 124 MW, two at 57 MW is 114 MW, three at 35 MW is 105 MW. Total 683 MW. The four 2.5 MW engines add 10 MW and are not counted in GEM. A second check of the plan found: Neo is Power Siting Board case 26-0627-EL-BGN, filed May 20, 2026, with a joint stipulation filed October 19, 2026 and no order yet; the staff report of October 1, 2026 gives 500 MW net output in two phases. The Ohio EPA draft permit P0140740 of November 12, 2026 also lists four Caterpillar G3520 gas engines of 2,500 kW, 10 MW, that are not in GEM's 682 MW. Keep 682 MW for the turbines and add a Status Detail line that case 26-0627-EL-BGN has a stipulation of October 19, 2026 and no order yet. Leave the four engines out of the single unit for now and add them as their own unit row only when the team splits Neo into machine groups like Apollo and the Socrates plants.",
+      "record_id": "L100001083753:G100001094923:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ],
+      "verifications": [
+        {
+          "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4257dcc",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Commission bulletin on the local hearing for Neo, a 500 MW natural gas simple-cycle plant behind the meter in Jersey Township, Licking County, case 26-0627-EL-BGN."
+        },
+        {
+          "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Ohio EPA draft permit P0140740 for Will-Power OH, LLC - NEO, November 12, 2026. The notice lists four 2,500 kW engines, twenty 17 MW turbines, two 62 MW, two 57 MW and three 35 MW turbines."
+        }
+      ],
+      "merged_from": "us-oh:plant:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100001094866",
+      "concern_type": "existence",
+      "question": "Should the Ohio EPA permits for the Oregon Clean Energy Center be ignored for Oregon Energy Park?",
+      "finding": "The permit harvest matched Ohio EPA facility 0448020102, Oregon Clean Energy Center, and its 2026 permit P0140869 names Siemens SCC6-8000H combined cycle turbines. That facility is the existing Oregon Clean Energy Center in Lucas County, not the Capacity Infrastructure site, and the developer's page names no turbine or air permit.",
+      "recommendation": "Leave technology as unknown and the maker as not found. Check the Ohio EPA portal again once Capacity files an air permit application for the site.",
+      "refs": {
+        "links": [
+          "https://capacityinfrastructure.com/oregon-oh/"
+        ]
+      },
+      "gem_plant_id": "L100001083723",
+      "plant_name": "Oregon Energy Park power station",
+      "country": "United States",
+      "unit_name": "Phase 1",
+      "fields": {},
+      "researcher_notes": "The developer page is at https://capacityinfrastructure.com/oregon-oh/ and says Capacity LLC is coordinating energy vendors to run a gas pipeline to the property to generate up to 450 MW by Q2-2027 plus 378 MW by Q1-2028. No Power Siting Board case or air permit under the developer's name was found in the harvest. The Ohio EPA harvest index is for facility 0448020102 only, which I did not use.",
+      "record_id": "L100001083723:G100001094866:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100001094978",
+      "concern_type": "scope",
+      "question": "Should the 9,200 MW Portsmouth unit be split into PORTS Energy Center I and II?",
+      "finding": "The developer pages show two Power Siting Board projects, Center I at up to 2 gigawatts and Center II at up to 5 gigawatts. GEM holds one 9,200 MW unit from the Department of Energy fact sheet, which says at least 9.2 gigawatts of gas generation.",
+      "recommendation": "Keep the single unit for now and add the two filed projects as separate units once an application states capacity and turbine type, so the 9,200 MW is not counted twice.",
+      "refs": {
+        "links": [
+          "https://portsenergy.com/ports-pike-energy-center-i/",
+          "https://portsenergy.com/ports-pike-energy-center-ii/",
+          "https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future"
+        ]
+      },
+      "gem_plant_id": "L100001083783",
+      "plant_name": "Portsmouth Powered Land Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Center I is at https://portsenergy.com/ports-pike-energy-center-i/ and Center II at https://portsenergy.com/ports-pike-energy-center-ii/. The Department of Energy fact sheet is at https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future and says SoftBank and SB Energy plan at least 9.2 GW of gas generation. Board case pages on dis.puc.state.oh.us rejected my fetch, so I could not read the applications themselves.",
+      "record_id": "L100001083783:G100001094978:qa-scope-1"
+    },
+    {
+      "gem_unit_id": "G100001094978",
+      "concern_type": "Status",
+      "question": "Has Portsmouth moved from announced to pre-construction?",
+      "finding": "Case 26-0746-EL-BGN has had intervention rulings in December 2026, which suggests an application is filed. I could not open the application to confirm its date.",
+      "recommendation": "Check the application date in case 26-0746-EL-BGN at https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0746. If an application is filed, change status to pre-construction dated to the application.",
+      "refs": {
+        "links": [
+          "https://portsenergy.com/ports-pike-energy-center-i/"
+        ]
+      },
+      "gem_plant_id": "L100001083783",
+      "plant_name": "Portsmouth Powered Land Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The case listing comes from the saved Ohio docket harvest for this batch. The case site refused automated fetches.",
+      "record_id": "L100001083783:G100001094978:qa-status-2",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091027",
+      "concern_type": "Capacity (MW)",
+      "question": "Should plant capacity be 953.8 MW when the Board certificate says 800 MW?",
+      "finding": "The Ohio Power Siting Board certificate and the company's pre-application letter both describe an 800 MW facility. The permit application lists equipment that adds up to 953.8 MW, which is what the tracker holds.",
+      "recommendation": "Leave the unit capacities as they are, since the tracker records nameplate equipment size. Ask the project manager whether the plant total should be noted as 800 MW approved.",
+      "refs": {
+        "links": [
+          "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=3b0fe7eb-a66c-4a34-b503-d9ca9df68006",
+          "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=ae4cd429-5762-4505-8ded-2fdda19bd70e"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "800"
+      },
+      "gem_plant_id": "L100001080986",
+      "plant_name": "PowerConneX Ashville Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Equipment sizes:\n- Open the permit application at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=ae4cd429-5762-4505-8ded-2fdda19bd70e and go to page 6. It lists forty 10.6 MW engines, twenty-six 2.5 MW engines and eight 58.1 MW turbines. That sums to 424 plus 65 plus 464.8, or 953.8 MW.\n\nApproved size:\n- Open the Opinion and Order at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=3b0fe7eb-a66c-4a34-b503-d9ca9df68006 and go to PDF page 5, paragraph 6. It reads 'build an 800-megawatt (MW) natural gas fired power generation facility'. The order does not explain the gap. It may be the output the data center needs, with the rest as spare equipment.\n- I could not find a document that explains it. The repo's link checker cannot load this commission site because of its bot wall, so I downloaded the PDF in a real Chrome session and read the text myself.",
+      "record_id": "L100001080986:G100001091027:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001091027",
+      "concern_type": "Owner(s)",
+      "question": "Is the data center customer EdgeConneX a part owner of this plant?",
+      "finding": "The Board order says the plant is behind the meter and dedicated to one data center customer, EdgeConneX. The applicant for the certificate is PowerConneX, Inc.",
+      "recommendation": "Leave the owner as PowerConneX Inc at 100 percent. No document found says EdgeConneX holds a share.",
+      "refs": {
+        "links": [
+          "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=3b0fe7eb-a66c-4a34-b503-d9ca9df68006",
+          "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=ae4cd429-5762-4505-8ded-2fdda19bd70e"
+        ]
+      },
+      "gem_plant_id": "L100001080986",
+      "plant_name": "PowerConneX Ashville Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Open the Opinion and Order at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=3b0fe7eb-a66c-4a34-b503-d9ca9df68006 and go to PDF page 5, paragraph 6. It says the facility 'would operate behind-the-meter where its electric output is dedicated to a single data center customer's (EdgeConneX) electric load'. The permit application at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=ae4cd429-5762-4505-8ded-2fdda19bd70e names EdgeConneX as the applicant for the air permit, so the two companies work together. No ownership split was found.",
+      "record_id": "L100001080986:G100001091027:qa-owner-s-2",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001052782",
+      "concern_type": "Status",
+      "question": "Is the EIP listing of PowerConneX II as proposed out of date?",
+      "finding": "The owner's project page at https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/ says construction started in November 2025 and engine deliveries began in June 2026. The siting board case page at https://opsb.ohio.gov/cases/25-302-el-bgn shows the certificate case. The EIP page at https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1ft0 is drawn by scripts and could not be read.",
+      "recommendation": "Leave the status as construction, because the Environmental Integrity Project listing is most likely behind. No change is needed.",
+      "refs": {
+        "links": [
+          "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+          "https://opsb.ohio.gov/cases/25-302-el-bgn"
+        ]
+      },
+      "gem_plant_id": "L100001046579",
+      "plant_name": "PowerConneX I and II New Albany Energy Center",
+      "country": "United States",
+      "unit_name": "PCX II",
+      "fields": {},
+      "researcher_notes": "I tried the page through the repo fetcher and it returned only an empty shell. I did not find a second way to read EIP's own source list.",
+      "record_id": "L100001046579:G100001052782:qa-status-1",
+      "checks": [
+        10,
+        38,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001052781",
+      "concern_type": "scope",
+      "question": "Should PowerConneX I and II be one plant or two, given the shared site and permit?",
+      "finding": "One Ohio EPA permit, P0137967 at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275, covers all 47 engines and 16 linear generators. The siting board treats them as two cases, 25-90-EL-BLN and 25-302-EL-BGN.",
+      "recommendation": "Keep the two units under one plant, as GEM has it. Ask the project manager only if the team wants one plant per siting case.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+          "https://opsb.ohio.gov/cases/25-302-el-bgn"
+        ]
+      },
+      "gem_plant_id": "L100001046579",
+      "plant_name": "PowerConneX I and II New Albany Energy Center",
+      "country": "United States",
+      "unit_name": "PCX I",
+      "fields": {},
+      "researcher_notes": "The earlier researcher left a note asking the same thing. Nothing found changes the split.",
+      "record_id": "L100001046579:G100001052781:qa-scope-2"
+    },
+    {
+      "gem_unit_id": "G100001094878",
+      "concern_type": "identity",
+      "question": "Does the PowerConneX New Albany 3 plant overlap EdgeConneX New Albany North power station?",
+      "finding": "The owner's page at https://www.edgeconnex.com/albany-north-campus-new-energy-center/ is titled New Albany North Campus Energy Center and describes the same 430 MW. Another GEM plant, EdgeConneX New Albany North power station, has 577.8 MW and 30 engines. The August 26, 2026 visual study filed in case 26-361-EL-BGN at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=efed0ea6-c535-418f-b1a2-ed37b779dad5 describes about 220 MW at a 174 acre site, which fits neither plant cleanly.",
+      "recommendation": "Ask the project manager to compare the two plants and the three Ohio EPA permits for the New Albany North site before changing either. Leave this plant as is for now.",
+      "refs": {
+        "links": [
+          "https://www.edgeconnex.com/albany-north-campus-new-energy-center/",
+          "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=0e98cef7-d396-4ad5-850d-f9bd4a7cee86"
+        ]
+      },
+      "gem_plant_id": "L100001083725",
+      "plant_name": "PowerConneX New Albany 3 Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The noise report calls the project 'PCX CMH03/CMH04', so it may cover two data center buildings. I could not read the Ohio EPA permits for the North site in this pass.",
+      "record_id": "L100001083725:G100001094878:qa-identity-1"
+    },
+    {
+      "gem_unit_id": "G100001052804",
+      "concern_type": "Capacity (MW)",
+      "question": "Should Socrates North be kept at 307.5 MW when the board certificate caps output at 200 MW?",
+      "finding": "The Ohio Power Siting Board order of September 18, 2025 certifies a 200 megawatt facility and condition 27 says output must not exceed 200 MW. The April 2025 air permit application lists 15 engines and 15 turbines that sum to 307.5 MW.",
+      "recommendation": "Keep the nameplate sum of 307.5 MW because we record installed electrical capacity, and add a Notes line that the certificate caps output at 200 MW. Ask the project manager if the cap should change the recorded capacity.",
+      "refs": {
+        "links": [
+          "https://opsb.ohio.gov/cases/25-0188-el-bgn",
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/plato_north_pti_app__rec_d5la6eucevv1v46njqn0_d3da1974.pdf"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001046650",
+      "plant_name": "Socrates North Power Generation Project",
+      "country": "United States",
+      "unit_name": "P001-P015",
+      "fields": {},
+      "researcher_notes": "Open the case page https://opsb.ohio.gov/cases/25-0188-el-bgn for the 200 megawatt description. The order itself is in the commission docket for case 25-0188-EL-BGN, entered September 18, 2025, paragraph 1 and condition 27. The existing Status Detail also says a June 25, 2026 edit removed turbines and that the project is below the threshold. The units still carry the turbines in the database, so that note and the unit list disagree. The newest sound study (case 26-1094-EL-BGA, October 28, 2026) was read but does not list the equipment. I could not tell from any page I could open whether the fleet was cut after the air permit application.",
+      "record_id": "L100001046650:G100001052804:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001096315",
+      "concern_type": "identity",
+      "question": "Is unit P026-P027 really the three Titan 250 turbines P025-P027?",
+      "finding": "The air permit application at section 1.2 numbers the three Solar Titan 250 turbines P025 to P027. GEM names the unit P026-P027 but gives three engines and 69 MW.",
+      "recommendation": "Rename the unit P025-P027 if no one objects. Capacity of 69 MW is consistent with three turbines.",
+      "refs": {
+        "links": [
+          "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/plato_north_pti_app__rec_d5la6eucevv1v46njqn0_d3da1974.pdf"
+        ]
+      },
+      "proposed_value": {
+        "Unit name": "P025-P027"
+      },
+      "gem_plant_id": "L100001046650",
+      "plant_name": "Socrates North Power Generation Project",
+      "country": "United States",
+      "unit_name": "P026-P027",
+      "fields": {},
+      "researcher_notes": "Document: https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/plato_north_pti_app__rec_d5la6eucevv1v46njqn0_d3da1974.pdf, page 1-1.",
+      "record_id": "L100001046650:G100001096315:qa-identity-2"
+    },
+    {
+      "gem_unit_id": "G100001052804",
+      "concern_type": "identity",
+      "question": "Is the Oil and Gas Watch facility Socrates the Younger Generating Station this plant?",
+      "finding": "I could not load the Oil and Gas Watch page, which is drawn by scripts. Williams lists a separate project called STY Power Generation Facility next to Socrates North and South, and the name suggests that is the 350 MW project. So it is probably not Socrates North.",
+      "recommendation": "Do not add the Oil and Gas Watch facility id 8d1d185e-679c-4381-9c2a-17afc8174e18 to this plant. Check it against the Socrates the Younger plant when that one is worked.",
+      "refs": {
+        "links": [
+          "https://www.williams.com/expansion-project/socrates-power-solution-facilities/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100001046650",
+      "plant_name": "Socrates North Power Generation Project",
+      "country": "United States",
+      "unit_name": "P001-P015",
+      "fields": {},
+      "researcher_notes": "Williams list of filings is at https://www.williams.com/expansion-project/socrates-power-solution-facilities/. The Oil and Gas Watch address is https://oilandgaswatch.org/facility/8d1d185e-679c-4381-9c2a-17afc8174e18 and failed the check for the name Socrates.",
+      "record_id": "L100001046650:G100001052804:qa-identity-3"
+    },
+    {
+      "gem_unit_id": "G100001052805",
+      "concern_type": "Capacity (MW)",
+      "question": "Does the 284.5 MW total match the equipment now built at Socrates South?",
+      "finding": "The Power Siting Board staff report of May 29, 2025 lists three Titan 250 turbines, nine Solar PGM 130 turbines, three Siemens SGT400 turbines and 15 Caterpillar 3520 engines, 258 MW at design weather. GEM has two Titan 250 turbines, so the total is 284.5 MW. Aterio says the engine count was later cut from 15 to 7, and Industrial Info says the plant is designed for 286.5 MW.",
+      "recommendation": "Keep the current units for now. Ask the project manager whether the second Titan 250 turbine and the engine count came from a later permit.",
+      "refs": {
+        "links": [
+          "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=140bcc84-ec37-4d67-a32c-fdc9e57c7bd9",
+          "https://www.aterio.io/blog/socrates-williams-2gw-behind-the-meter-power-meta-new-albany-ohio",
+          "https://www.industrialinfo.com/iirenergy/industry-news/article/williams-to-boost-gas-supplies-to-transco-system-data-centers--361057"
+        ]
+      },
+      "gem_plant_id": "L100001046651",
+      "plant_name": "Socrates South Power Generation Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- Staff report record: https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=140bcc84-ec37-4d67-a32c-fdc9e57c7bd9. PDF page 6 has the equipment sentence and PDF page 7 gives 258 MW.\n- Case page: https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=25-0185-EL-BLN lists every filing and opens in a real browser.\n- Aterio: https://www.aterio.io/blog/socrates-williams-2gw-behind-the-meter-power-meta-new-albany-ohio gives the original 234.3 MW of turbines plus 17.5 MW of engines.\n- Industrial Info: https://www.industrialinfo.com/iirenergy/industry-news/article/williams-to-boost-gas-supplies-to-transco-system-data-centers--361057 gives 286.5 MW.\n- I found no Ohio EPA air permit for this plant in the permit search, and no later notice that changes the equipment.\n- The sound study at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=996fef4a-6e2a-48db-a4c8-ebfa1fce1cb5 calls the Plato South facility existing.",
+      "record_id": "L100001046651:G100001052805:qa-capacity-mw-1",
+      "checks": [
+        10,
+        39,
+        49
+      ]
+    },
+    {
+      "gem_unit_id": "G100001052805",
+      "concern_type": "identity",
+      "question": "Is PJM queue entry C01-1308 really this plant?",
+      "finding": "The Power Siting Board says the Socrates plants will not be physically connected to the grid, per Aterio at https://www.aterio.io/blog/socrates-williams-2gw-behind-the-meter-power-meta-new-albany-ohio. A PJM entry at 428.588 MW with Ridgely 138 kV does not match 284.5 MW.",
+      "recommendation": "Treat the queue entry as unrelated to Socrates South and do not cite it.",
+      "refs": {
+        "links": [
+          "https://www.aterio.io/blog/socrates-williams-2gw-behind-the-meter-power-meta-new-albany-ohio"
+        ]
+      },
+      "gem_plant_id": "L100001046651",
+      "plant_name": "Socrates South Power Generation Project",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "I did not open the PJM queue file for this plant. The reason is that the Power Siting Board describes the Socrates plants as behind the meter, per Aterio at https://www.aterio.io/blog/socrates-williams-2gw-behind-the-meter-power-meta-new-albany-ohio. The company's July 22, 2026 notice at https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=87adc856-b66d-413c-9cfe-0beeb2146940 is about the same project and does not mention a grid connection.",
+      "record_id": "L100001046651:G100001052805:qa-identity-2"
+    },
+    {
+      "gem_unit_id": "G100001052864",
+      "concern_type": "Capacity (MW)",
+      "question": "Is 312 MW right for the Troy steam turbine unit?",
+      "finding": "The current note says PJM approved 1108.2 MW for the plant. Press coverage of LS Power's proposal gives about 600 MW from a steam cycle at Troy and Armstrong together, and the Ohio EPA permit describes the existing station as 670 MW.",
+      "recommendation": "Ask the project manager to check the PJM selected project list for the Troy steam cycle size, and leave 312 MW until then.",
+      "refs": {
+        "links": [
+          "https://www.lspower.com/news/ls-power-submits-proposal-to-add-new-generation-supply-across-pjm/",
+          "https://www.powermag.com/ls-power-adding-gas-fired-capacity-as-part-of-pjm-initiative"
+        ]
+      },
+      "gem_plant_id": "L100000401630",
+      "plant_name": "Troy Energy power station",
+      "country": "United States",
+      "unit_name": "ST",
+      "fields": {},
+      "researcher_notes": "LS Power release: https://www.lspower.com/news/ls-power-submits-proposal-to-add-new-generation-supply-across-pjm/. Power Magazine: https://www.powermag.com/ls-power-adding-gas-fired-capacity-as-part-of-pjm-initiative. I could not open a PJM list naming Troy among the selected projects.",
+      "record_id": "L100000401630:G100001052864:qa-capacity-mw-1",
+      "checks": [
+        10
+      ]
+    },
+    {
+      "gem_unit_id": "G100001052864",
+      "concern_type": "existence",
+      "question": "Should GEM hold the Sierra Club row Troy Energy Expansion Project unit 6, terminated, 1200 MW?",
+      "finding": "I found no source for a 1200 MW expansion at Troy. The Sierra Club list is a lead only and is not cited. The PJM queue shows entries at the Lemoyne point of interconnection, such as AE1-119 at 550 MW withdrawn and C01-1968 at 931.1 MW withdrawn, which may be the same idea.",
+      "recommendation": "Do not add a cancelled unit unless a company or agency document names a 1200 MW Troy expansion; ask the project manager if the older queue entries should be added as cancelled.",
+      "refs": {},
+      "gem_plant_id": "L100000401630",
+      "plant_name": "Troy Energy power station",
+      "country": "United States",
+      "unit_name": "ST",
+      "fields": {},
+      "researcher_notes": "Searched: PJM queue entries from the brief, the Ohio EPA permit list for facility 0387000377 and the LS Power release. Nothing names a 1200 MW project. Cancelled units are only tracked from 2020.",
+      "record_id": "L100000401630:G100001052864:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100001055106",
+      "concern_type": "Status",
+      "question": "Should EIP's 'proposed' listing change Millersport's shelved status?",
+      "finding": "An NBC4 article at https://www.nbc4i.com/news/local-news/fairfield-county/2-1-billion-vantage-data-center-announced-for-fairfield-county/amp/ says the 480 MW Millersport application was withdrawn in September 2025. The Environmental Integrity Project page at https://oilandgaswatch.org/facility/rec_d4f1u5oq7easr8ra1fjg shows only a loading panel and no text. The new Fairfield Energy Center application was approved on November 19, 2026.",
+      "recommendation": "Keep the 480 MW unit shelved. Leave Fairfield Energy Center as its own plant, which GEM already carries.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25",
+          "https://www.nbc4i.com/news/local-news/fairfield-county/2-1-billion-vantage-data-center-announced-for-fairfield-county/amp/"
+        ]
+      },
+      "gem_plant_id": "L100001048117",
+      "plant_name": "Millersport Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The Fairfield Energy Center case is Ohio Power Siting Board case 26-0160-EL-BGN. The bulletin at https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25 gives the size and location. The turbine list is in the order and the Ohio EPA application, which the Fairfield Energy Center plant record already cites. The Environmental Integrity Project page opens in a real browser but its data panel never fills in, so it gave me nothing to compare.",
+      "record_id": "L100001048117:G100001055106:qa-status-1",
+      "checks": [
+        24,
+        38,
+        39
+      ]
+    },
+    {
+      "gem_unit_id": "G100001055106",
+      "concern_type": "existence",
+      "question": "Is Fairfield Energy Center missing from GEM?",
+      "finding": "No. The Ohio Power Siting Board approved a 1,350 MW natural gas facility for Fairfield Energy Center, LLC on November 19, 2026, behind the meter for the adjacent Vantage data center. GEM already carries it as the plant Fairfield Energy Center.",
+      "recommendation": "Do not add it again. Leave the Millersport record as the withdrawn 480 MW project.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25"
+        ]
+      },
+      "gem_plant_id": "L100001048117",
+      "plant_name": "Millersport Energy Center",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The bulletin at https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25 describes the approval. The existing Fairfield Energy Center plant record has the sixteen Siemens turbines and the added Solar Titan 130 turbines.",
+      "record_id": "L100001048117:G100001055106:qa-existence-2"
+    },
+    {
+      "gem_unit_id": "G100001055749",
+      "concern_type": "Start year",
+      "question": "Should Bay Shore unit 1 keep start year 2000 or take EIA's 1955?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists generator 1 at plant 2878 with operating year 1955. GEM shows 2000, the year the unit began burning petroleum coke. A POWER magazine article says Unit 1 came online in 2000 as a fluidized-bed boiler that burns petroleum coke.",
+      "recommendation": "Leave 2000 as the conversion start year, because the manual uses the year the converted unit began on the new fuel. Add a note that the boiler was first built in 1955.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.powermag.com/firstenergy-moves-to-deactivate-two-embattled-ohio-coal-plants/"
+        ]
+      },
+      "proposed_value": {
+        "Start year": "2000"
+      },
+      "gem_plant_id": "L100000104100",
+      "plant_name": "Bay Shore Plant",
+      "country": "United States",
+      "unit_name": "Unit, timepoint 2",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- POWER magazine at https://www.powermag.com/firstenergy-moves-to-deactivate-two-embattled-ohio-coal-plants/, the paragraph that starts 'Bay Shore Unit 1 made history when it came online in 2000'.\n- The Ohio EPA water permit fact sheet from 2017 at https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/permits/doc/2IB00000.fs.pdf says 'The Unit 1 boiler was replaced with a circulating fluidized bed (CFB) that generates electricity using petroleum coke instead of coal'. It gives no year.\n- The Olympus Power page at https://www.olympuspower.com/node/25 says commercial operation 2002, which is the one source that disagrees.",
+      "record_id": "L100000104100:G100001055749:qa-start-year-1",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402241",
+      "concern_type": "Owner(s)",
+      "question": "Did Talen's June 2026 purchase change the owner of Darby from Lightstone Generation LLC?",
+      "finding": "A Talen Energy press release says it completed on June 15, 2026 the purchase of the Darby Generating Station, a 480 MW peaking plant, from Energy Capital Partners. GEM shows Lightstone Generation LLC at 100 percent.",
+      "recommendation": "Find the Talen company that holds Darby, for example in the Federal Energy Regulatory Commission filings for the sale, then change the owner to that company at 100 percent once a second independent publisher confirms the closing.",
+      "refs": {
+        "links": [
+          "https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-completes-acquisition-high-quality-western-pjm"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "unknown Talen subsidiary [100%]"
+      },
+      "gem_plant_id": "L100000401548",
+      "plant_name": "Darby Power power station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Open the Talen press release at https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-completes-acquisition-high-quality-western-pjm and read the first paragraph, which says Talen closed its purchase of the Lawrenceburg Power Plant, the Waterford Energy Center and the Darby Generating Station. An Industrial Info article from January 2026 at https://www.industrialinfo.com/news/article/talen-buys-three-gas-fired-power-plants-in-pjm-interconnection--352355 describes the Darby plant, a natural gas peaking unit of 510 MW design capacity, as part of the announced deal. The press release does not name the Talen subsidiary that holds the plant, and I did not find a second independent report of the closing. The EIA table still lists the operator entity as Darby Power, LLC.",
+      "record_id": "L100000401548:G100000402241:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000414061",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is a source needed for Backup Power no on the Haverhill North unit?",
+      "finding": "I searched for a document that states whether this unit is backup power. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists it as an independent power producer combined heat and power unit but has no backup power field. The Ohio EPA permit documents for the coke plant list only emergency generators for the coke ovens, not this unit.",
+      "recommendation": "Leave Backup Power as no. No document found states it, so no data source can be added.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://www.businesswire.com/news/home/20251118700501/en/SunCoke-Energy-Inc.-Announces-Haverhill-Cokemaking-Agreement"
+        ]
+      },
+      "gem_plant_id": "L100000409217",
+      "plant_name": "Haverhill North Cogeneration Facility",
+      "country": "United States",
+      "unit_name": "SCKG1",
+      "fields": {},
+      "researcher_notes": "A SunCoke press release from November 2025 at https://www.businesswire.com/news/home/20251118700501/en/SunCoke-Energy-Inc.-Announces-Haverhill-Cokemaking-Agreement extends the Haverhill coke supply contract through 2028 and does not mention backup power. SunCoke later reported that Haverhill One closed. This unit recovers heat from coke ovens, so a human should check which battery it serves.",
+      "record_id": "L100000409217:G100000414061:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403817",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is a source needed for Backup Power no on the Long Ridge unit?",
+      "finding": "I searched for a document that states backup power for this unit. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx has no such field. The Ohio EPA draft air permit P0132972 of September 19, 2024 at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3212397 lists the General Electric 7HA.02 unit as able to sell more than 25 MW to the grid, plus one 1,358 kW diesel generator for on-site power during outages.",
+      "recommendation": "Leave Backup Power as no. No document found states it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3212397"
+        ]
+      },
+      "gem_plant_id": "L100000402409",
+      "plant_name": "Long Ridge Energy Terminal Power Plant",
+      "country": "United States",
+      "unit_name": "HPPP1",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- On PDF page 43 of the draft permit, section C.2 names the turbine, 'P004—General Electric model 7HA.02 natural gas or natural gas + hydrogen fired combined cycle'.\n- On PDF page 45 the permit lists 'P001 1,358 kW (1,821 horsepower) emergency diesel-fired generator'. On PDF page 53 it says the unit is 'capable of selling greater than 25 MW'.\n- The Title IV acid rain permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3441269 names the plant but has no equipment text, so it is not cited for any value.",
+      "record_id": "L100000402409:G100000403817:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000403817",
+      "concern_type": "Owner(s)",
+      "question": "Should a Notes line record MARA's purchase of Long Ridge's parent company?",
+      "finding": "MARA's press release of November 30, 2026 at https://www.stocktitan.net/news/MARA/mara-completes-acquisition-of-long-ridge-energy-ehl2x4ytlldx.html says MARA 'completed its previously announced acquisition of Long Ridge Energy & Power LLC' from FTAI Infrastructure on November 27, 2026. Crypto Briefing at https://cryptobriefing.com/mara-completes-long-ridge-energy-acquisition/ reports the same closing date. The April 2026 MARA filing at https://www.sec.gov/Archives/edgar/data/0001507605/000119312526193982/d54802d8k.htm described the agreement.",
+      "recommendation": "Leave Owner(s) as Long Ridge Energy Generation LLC [100%], which still holds the plant. Add a Notes line on the sale of November 27, 2026 and change the parent to MARA Holdings once its entity is confirmed.",
+      "refs": {
+        "links": [
+          "https://www.stocktitan.net/news/MARA/mara-completes-acquisition-of-long-ridge-energy-ehl2x4ytlldx.html",
+          "https://cryptobriefing.com/mara-completes-long-ridge-energy-acquisition/",
+          "https://www.sec.gov/Archives/edgar/data/0001507605/000119312526193982/d54802d8k.htm"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Long Ridge Energy Generation LLC [100%]"
+      },
+      "gem_plant_id": "L100000402409",
+      "plant_name": "Long Ridge Energy Terminal Power Plant",
+      "country": "United States",
+      "unit_name": "HPPP1",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- Open the press release at https://www.stocktitan.net/news/MARA/mara-completes-acquisition-of-long-ridge-energy-ehl2x4ytlldx.html. The first paragraph says the closing took place on November 27, 2026 and that the plant is a 505 MW combined cycle gas plant.\n- MARA filed a current report on Form 8-K on November 30, 2026, covering items 1.01, 2.01, 2.03, 7.01 and 9.01, accession number 0000950142-26-003169, on the company's page of EDGAR filings at https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1507605&type=8-K.\n- A citybiz article at https://www.citybiz.co/?p=939009 also covers the sale, but its site blocks every route I tried, so I did not use it.",
+      "record_id": "L100000402409:G100000403817:qa-owner-s-2",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402756",
+      "concern_type": "other",
+      "question": "Does PJM queue entry C01-2186 (24 MW, Garver 345 kV) belong to Madison power station?",
+      "finding": "The PJM cycle request list shows C01-2186 as a 24 MW active natural gas request in service 2030. The other PJM entry, W1-058A_DK1 at 134.5 MW, is withdrawn.",
+      "recommendation": "Leave GEM as is. I did not open the PJM queue file, so check the request's name and county before adding anything.",
+      "refs": {},
+      "gem_plant_id": "L100000401877",
+      "plant_name": "Madison power station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "The brief lists https://www.pjm.com/planning/m/cycle-service-request-status and https://www.pjm.com/planning/service-requests/serial-service-request-status as leads. This task was limited to the operating check and the Backup Power source, so I did not match either entry to the plant. The withdrawn entry points to AK Steel Middletown, which is not at Madison. I did not open the Ohio EPA permit records for other Duke Energy sites.",
+      "record_id": "L100000401877:G100000402756:qa-other-1"
+    },
+    {
+      "gem_unit_id": "G100000402076",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner change from ArcLight Capital Partners to Ohio Power Partners, LLC?",
+      "finding": "The EIA-860M table for October 2026 lists the entity as Ohio Power Partners, LLC. News from July 2025 says ArcLight agreed to buy the plant. I found no report that the sale closed.",
+      "recommendation": "Leave the owner as is until a closing is reported by two independent publishers. Add the pending deal to the possible-updates sheet.",
+      "refs": {
+        "links": [
+          "https://pgjonline.com/news/2025/july/arclight-acquires-ohio-gas-fired-power-plant",
+          "https://www.powermag.com/private-equity-firm-moves-to-secure-ohio-gas-power-plant-as-demand-for-firm-power-rallies/"
+        ]
+      },
+      "proposed_value": {},
+      "gem_plant_id": "L100000402151",
+      "plant_name": "Middletown energy center",
+      "country": "United States",
+      "unit_name": "MCC1",
+      "fields": {},
+      "researcher_notes": "Where to check:\n- The Gas to Power Journal article at https://pgjonline.com/news/2025/july/arclight-acquires-ohio-gas-fired-power-plant and the POWER article at https://www.powermag.com/private-equity-firm-moves-to-secure-ohio-gas-power-plant-as-demand-for-firm-power-rallies/ both describe an agreement announced on July 10, 2025, expected to close in 2025.\n- The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, has plant 59326 with entity 59124, Ohio Power Partners, LLC.\n- What I searched and did not find: news and company releases for a completed sale, and a Federal Energy Regulatory Commission order for this sale. The Ohio EPA air permit search matched only two unrelated Middletown facilities, a portable concrete plant and Middletown Coke Company, so there is no air permit owner name to compare.",
+      "record_id": "L100000402151:G100000402076:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402078",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner change from Oregon Clean Energy LLC to Indiana Michigan Power?",
+      "finding": "The EIA-860M table for October 2026 lists the entity as Indiana Michigan Power Co. An Enerdata report says the Indiana regulator approved the purchase and a Certrec item says Indiana Michigan Power took ownership.",
+      "recommendation": "Find the closing date in an Indiana Michigan Power or AEP release or a regulator filing, then change the owner to Indiana Michigan Power Co [100%] if two independent publishers confirm it.",
+      "refs": {
+        "links": [
+          "https://www.enerdata.net/publications/daily-energy-news/indiana-michigan-power-will-acquire-870-mw-gas-fired-power-plant-us.html"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Indiana Michigan Power Co [100%]"
+      },
+      "gem_plant_id": "L100000402177",
+      "plant_name": "Oregon Clean energy center",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Sources: Enerdata at https://www.enerdata.net/publications/daily-energy-news/indiana-michigan-power-will-acquire-870-mw-gas-fired-power-plant-us.html says ownership was expected in March 2026. Certrec at https://www.certrec.com/?p=64247 says the company took ownership. The Certrec page failed the verifier with an HTTP 522 error and no saved copy, so it is a lead only. EIA table row: plant 59764, entity 9324 Indiana Michigan Power Co.",
+      "record_id": "L100000402177:G100000402078:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000403449",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the planned 55 MW uprate at Richland be added to any unit?",
+      "finding": "The PJM queue lists AH1-735 (55 MW, withdrawn, moved to a newer cycle entry) and C01-1703 (56.8 MW, active, in service May 2029). The EIA-860M table for October 2026 shows no planned uprate and nameplate unchanged at 135.0 MW per unit.",
+      "recommendation": "Leave capacity as is. Revisit when EIA lists a planned uprate or the owner states which unit is upgraded.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3784289",
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402249",
+      "plant_name": "Richland power station",
+      "country": "United States",
+      "unit_name": "4",
+      "fields": {},
+      "researcher_notes": "Queue leads come from the PJM queue pages at https://www.pjm.com/planning/m/cycle-service-request-status and were not opened by me. The permit P0138059 at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3784289 still says '437 MW Nominal Capacity Peaking Station'. The existing note by Natalia Fretz says the upgrade to 447 MW is unclear on which unit. The AC1-181 5 MW in-service entry is small and was not matched to a unit.",
+      "record_id": "L100000402249:G100000403449:qa-capacity-mw-1"
+    },
+    {
+      "gem_unit_id": "G100000402542",
+      "concern_type": "Owner(s)",
+      "question": "Should the owner be Buckeye Power rather than National Power Cooperative?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant 7872, gives the entity as Buckeye Power, Inc. GEM shows National Power Cooperative Inc at 100%.",
+      "recommendation": "Check whether National Power Cooperative still holds the plant. If Buckeye Power is the owner, change the owner on all three units to Buckeye Power, Inc [100%] after a second source.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Buckeye Power, Inc [100%]"
+      },
+      "gem_plant_id": "L100000401756",
+      "plant_name": "Robert P Mone Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "EIA entity names can be the operator or utility, not the owner, so I did not change it. I did not search ownership further because the task was a last check on operating units.",
+      "record_id": "L100000401756:G100000402542:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402542",
+      "concern_type": "Capacity (MW)",
+      "question": "Should unit capacity change from 198.0 to 198.9 MW?",
+      "finding": "The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists nameplate 198.9 MW for each of the three units. GEM shows 198.0.",
+      "recommendation": "Optionally change each unit to 198.9 MW. Leave as is if rounding is preferred.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4293002"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "198.9"
+      },
+      "gem_plant_id": "L100000401756",
+      "plant_name": "Robert P Mone Plant",
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "researcher_notes": "The air permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4293002 rates each GE 7FA turbine at 167 MW nominal, which is a different basis, so I did not propose a change.",
+      "record_id": "L100000401756:G100000402542:qa-capacity-mw-2"
+    },
+    {
+      "gem_unit_id": "G100000403466",
+      "concern_type": "existence",
+      "question": "Should GEM hold the six old combined cycle rows listed for Rolling Hills?",
+      "finding": "A reference list shows six terminated combined cycle units at Rolling Hills of 196 and 316 MW. I found no current record of them. The EIA-860M table for October 2026 lists only the five operating turbines, and cancellations before 2020 are not tracked.",
+      "recommendation": "Leave them out of GEM. They were never built and ended before 2020.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000402255",
+      "plant_name": "Rolling Hills Generating power station",
+      "country": "United States",
+      "unit_name": "CT1",
+      "fields": {},
+      "researcher_notes": "EIA table: https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 55401, generators CT1 to CT5. A news article at https://www.power-eng.com/operations-maintenance/rolling-hills-generating-seeks-permits-for-ohio-uprate-project/ reports a newer permit effort to convert the plant to combined cycle. I read only the headline and did not confirm details, so it may be worth a look in a later batch.",
+      "record_id": "L100000402255:G100000403466:qa-existence-1"
+    },
+    {
+      "gem_unit_id": "G100000403049",
+      "concern_type": "Owner(s)",
+      "question": "Should the Tait owner change from Rockland Capital LP to a Hull Street Energy company?",
+      "finding": "A Power magazine article from August 26, 2026 says Hull Street Energy bought the Tait Electric Generating Station from Rockland Capital. A Houlihan Lokey deal page says the sale closed on August 25, 2026. Neither source names the exact company that now holds the plant.",
+      "recommendation": "Find the buying company that holds Tait, for example in a Hull Street Energy press release or an EIA ownership filing, then change the owner on all seven units to that company at 100 percent.",
+      "refs": {
+        "links": [
+          "https://www.powermag.com/hull-street-acquires-two-pjm-based-power-stations-from-rockland-capital/",
+          "https://hl.com/about-us/transactions/rockland-capital-hull-street-energy/"
+        ]
+      },
+      "proposed_value": {
+        "Owner(s)": "Hull Street Energy [100%]"
+      },
+      "gem_plant_id": "L100000402035",
+      "plant_name": "Tait Electric generating station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Power magazine article: https://www.powermag.com/hull-street-acquires-two-pjm-based-power-stations-from-rockland-capital/ . It says the 586 MW dual-fuel Tait station is part of Hull Street's GridFlex Portfolio and that terms were not disclosed. Houlihan Lokey page: https://hl.com/about-us/transactions/rockland-capital-hull-street-energy/ . The entity lookup shows Hull Street Energy already exists in the entity system. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still shows Kimura Power LLC as the utility on the Operating sheet for plant 2847, which is the operator rather than the owner. The units remain operating.",
+      "record_id": "L100000402035:G100000403049:qa-owner-s-1",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000413022",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for this plant?",
+      "finding": "The database shows Backup Power as no with no source. I searched for a document that states it and found none.",
+      "recommendation": "Leave Backup Power as no, because no document says anything about it. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the plant under the sector IPP Non-CHP, a grid-selling power producer.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000408878",
+      "plant_name": "Trumbull Energy Center power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Looked in: the EIA monthly generator table for October 2026, and the Ohio EPA air permit index for this plant. No permit or page names the plant as backup power.",
+      "record_id": "L100000408878:G100000413022:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000413022",
+      "concern_type": "Capacity (MW)",
+      "question": "Should capacity stay at 940 MW when EIA now shows 977.4 MW?",
+      "finding": "The Ohio EPA draft permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4289164 says 'Facility Description: 940 MW combined cycle gas turbine (CCGT) facility'. The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists GT11 at 308.7, GT12 at 308.7 and STG at 360.0 MW, which sums to 977.4 MW.",
+      "recommendation": "Leave 940 MW, which matches the permit. Ask the project manager whether the EIA nameplate figure should replace it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4289164"
+        ]
+      },
+      "proposed_value": {
+        "Capacity (MW)": "977.4"
+      },
+      "gem_plant_id": "L100000408878",
+      "plant_name": "Trumbull Energy Center power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "The existing Status Detail already records that EIA and the permit differ. Not changed.",
+      "record_id": "L100000408878:G100000413022:qa-capacity-mw-2",
+      "checks": [
+        38
+      ]
+    },
+    {
+      "gem_unit_id": "G100000413022",
+      "concern_type": "Owner(s)",
+      "question": "Is the owner Clean Energy Future - Trumbull, LLC rather than the three listed companies?",
+      "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names the entity Clean Energy Future - Trumbull, LLC. GEM lists Siemens Energy, a Korea Overseas Infrastructure and Urban Development Corp and Korea Southern Power at 33 percent each.",
+      "recommendation": "Check the Letter of Notification at the Power Siting Board for the ownership of the project company, and name that company if it holds the plant.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000408878",
+      "plant_name": "Trumbull Energy Center power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Not changed: no dated ownership document was found in this pass.",
+      "record_id": "L100000408878:G100000413022:qa-owner-s-3",
+      "checks": [
+        38,
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401911",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for this plant?",
+      "finding": "The database shows Backup Power as no with no source. I searched for a document that states it and found none.",
+      "recommendation": "Leave Backup Power as no, because no document says anything about it. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the plant under the sector IPP Non-CHP, a grid-selling power producer.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401891",
+      "plant_name": "Washington energy facility (OH)",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Looked in: the EIA monthly generator table for October 2026, and the Ohio EPA air permit index for this plant. No permit or page names the plant as backup power.",
+      "record_id": "L100000401891:G100000401911:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401911",
+      "concern_type": "Owner(s)",
+      "question": "Is the owner still Dynegy Washington Energy Facility?",
+      "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still lists the entity as Dynegy Washington Energy Facility, so it agrees with GEM.",
+      "recommendation": "Leave as is. A sale to a parent such as Vistra would need a dated closed transaction.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401891",
+      "plant_name": "Washington energy facility (OH)",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "No ownership change searched beyond the EIA table.",
+      "record_id": "L100000401891:G100000401911:qa-owner-s-2",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000401948",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is there a document that states Backup Power for this plant?",
+      "finding": "The database shows Backup Power as no with no source. I searched for a document that states it and found none.",
+      "recommendation": "Leave Backup Power as no, because no document says anything about it. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the plant under the sector IPP Non-CHP, a grid-selling power producer.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401633",
+      "plant_name": "Waterford power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "Looked in: the EIA monthly generator table for October 2026, and the Ohio EPA air permit index for this plant. No permit or page names the plant as backup power.",
+      "record_id": "L100000401633:G100000401948:qa-validation-1"
+    },
+    {
+      "gem_unit_id": "G100000401948",
+      "concern_type": "Owner(s)",
+      "question": "Is the owner Lightstone Generation LLC rather than Waterford Power, LLC?",
+      "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names the entity Waterford Power, LLC. GEM lists Lightstone Generation LLC at 100 percent.",
+      "recommendation": "Leave as is for now. Check whether Waterford Power, LLC is a Lightstone subsidiary before changing it.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+        ]
+      },
+      "gem_plant_id": "L100000401633",
+      "plant_name": "Waterford power station",
+      "country": "United States",
+      "unit_name": "CC1",
+      "fields": {},
+      "researcher_notes": "No dated ownership document was found in this pass.",
+      "record_id": "L100000401633:G100000401948:qa-owner-s-2",
+      "checks": [
+        43,
+        50
+      ]
+    },
+    {
+      "gem_unit_id": "G100000402768",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "Is Backup Power 'no' correct for all six Woodsdale units?",
+      "finding": "I found no document that states a Backup Power value for the units. The Ohio EPA permit renewal and the EIA table describe them as simple cycle gas turbines with no emergency or standby label.",
+      "recommendation": "Leave Backup Power as no for all six units. I searched and found no document that states the value either way.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4249922"
+        ]
+      },
+      "gem_plant_id": "L100000401880",
+      "plant_name": "Woodsdale power station",
+      "country": "United States",
+      "unit_name": "GT1",
+      "fields": {},
+      "researcher_notes": "Looked at: the EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), the Ohio EPA proposed permit P0139558 (https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4249922), and a web search for Duke Energy Woodsdale. No document names a backup or emergency role.",
+      "record_id": "L100000401880:G100000402768:qa-validation-1"
+    },
+    {
+      "gem_plant_id": "L100001046651",
+      "plant_name": "Socrates South Power Generation Project",
+      "concern_type": "Status",
+      "question": "Should the operating step proposed for Socrates South be dated August 2026 from the in-service notice?",
+      "finding": "The plant check proposes operating from an Industrial Info article of August 5, 2026 and a Cato Institute post of August 28, 2026, with no month. Will-Power filed a notice on July 22, 2026 in cases 25-0185-EL-BLN, 25-0781-EL-BLN and 25-0325-EL-BLN that the plant would be in service on or about August 1, 2026.",
+      "recommendation": "Accept the proposed operating status and give its milestone the period August 2026, and add a Status Detail line with the July 22, 2026 notice.",
+      "researcher_notes": "The notice is in the commission's docketing system, which the link checker cannot read, so the public page cited is the Power Siting Board bulletin of June 9, 2025 on the original 200 MW approval. Case 25-0781-EL-BLN removed eight Caterpillar 3520 engines from the plan.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Commission bulletin of June 9, 2025: the Power Siting Board authorized the 200 MW Socrates South Power Generation Project behind the meter, Will-Power OH, a Williams subsidiary."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-oh:plant:qa-status-2"
+    },
+    {
+      "gem_plant_id": "L100001046650",
+      "plant_name": "Socrates North Power Generation Project",
+      "concern_type": "Status",
+      "question": "Should Socrates North change from construction to operating after the in-service notice of November 3, 2026?",
+      "finding": "Will-Power filed a notice on November 3, 2026 in cases 25-0188-EL-BGN and 25-1026-EL-BLN that the plant would be in service on or about November 11, 2026. No public page read confirms that it entered service.",
+      "recommendation": "Add a Status Detail line with the November 3, 2026 notice and keep the status at construction until a Williams statement or news report says the plant runs. Record in Status Detail that case 26-1094-EL-BGA, filed October 29, 2026, is a fourth amendment.",
+      "researcher_notes": "The certificate is 200 MW from the Power Siting Board order of September 18, 2025. The notice and a staff report of November 12, 2026 on noise complaints are in the commission's docketing system, which the link checker cannot read, so the public page cited is the bulletin on the original approval. A web search found a November 3, 2026 news item saying the project was on track for mid-November service, but no report that it started.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/OHPUC/bulletins/3f348f9"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/3f348f9",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Commission bulletin of September 18, 2025: the Power Siting Board approved the 200 MW Socrates North Power Generation Facility behind the meter on 20 acres in New Albany, Will-Power OH."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-oh:plant:qa-status-3"
+    },
+    {
+      "gem_plant_id": "L100001046650",
+      "gem_unit_id": "G100001052804",
+      "plant_name": "Socrates North Power Generation Project",
+      "concern_type": "Number Of Engines",
+      "question": "Should the gas engine unit at Socrates North have 7 engines instead of 15?",
+      "finding": "Ohio EPA administrative change P0140900 of August 4, 2026 for Will-Power OH LLC - Plato North, facility 0145000615, lists seven Caterpillar G3520 engines of 2,500 kW, units P001 to P007. GEM has 15 engines at 2.5 MW.",
+      "recommendation": "Change Number Of Engines on this unit from 15 to 7, which makes it 17.5 MW.",
+      "researcher_notes": "The engine lines sit in Section C of the permit. The earlier drafts P0137838 and P0137960 were denied or revoked on June 8, 2026. Plato North and Plato South are the air permit names of the two Socrates plants; the plant checks found the same names in the air permit application and a sound study.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4216566"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4216566",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Ohio EPA administrative change P0140900 for Will-Power OH LLC - Plato North, August 4, 2026, with the same equipment groups."
+        }
+      ],
+      "country": "United States",
+      "unit_name": "P001-P015",
+      "fields": {},
+      "record_id": "us-oh:G100001052804:qa-number-of-engines-4"
+    },
+    {
+      "gem_plant_id": "L100001046651",
+      "gem_unit_id": "G100001052805",
+      "plant_name": "Socrates South Power Generation Project",
+      "concern_type": "Number Of Engines",
+      "question": "Should the gas engine unit at Socrates South have 7 engines instead of 15?",
+      "finding": "Ohio EPA administrative change P0140901 of August 4, 2026 for Will-Power OH LLC - Plato South, facility 0145000614, lists seven Caterpillar G3520 engines of 2,500 kW, units P001 to P007. GEM has 15 engines at 2.5 MW.",
+      "recommendation": "Change Number Of Engines on this unit from 15 to 7, which makes it 17.5 MW.",
+      "researcher_notes": "The engine lines sit in Section C of the permit. The earlier drafts P0137838 and P0137960 were denied or revoked on June 8, 2026. Plato North and Plato South are the air permit names of the two Socrates plants; the plant checks found the same names in the air permit application and a sound study. This answers the plant check's question on whether 284.5 MW matches the equipment built.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4216601"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4216601",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Ohio EPA administrative change P0140901 for Will-Power OH LLC - Plato South, August 4, 2026. Section C lists Caterpillar G3520 engines P001 to P007, Solar Titan 130 and 250 turbines and Siemens SGT400 turbines."
+        }
+      ],
+      "country": "United States",
+      "unit_name": "1",
+      "fields": {},
+      "record_id": "us-oh:G100001052805:qa-number-of-engines-5"
+    },
+    {
+      "gem_plant_id": "L100001080987",
+      "plant_name": "Apollo Power Generation Facility",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the Apollo record cite its Power Siting Board certificate of 350 MW and the 2026 amendments?",
+      "finding": "Apollo is case 25-0973-EL-BLN in Wood County, a 350 MW net behind-the-meter plant for Liames, LLC, approved February 3, 2026. Amendments 26-0236-EL-BLN and 26-0837-EL-BLN moved the gen-tie line and added workspace and kept 350 MW, with part of the plant in service around July 2027 and the rest around August 2027.",
+      "recommendation": "Add Status Detail lines for the approval and the two amendments, and note that the 350 MW net output differs from the unit nameplate sum of 499 MW.",
+      "researcher_notes": "The staff report of January 27, 2026 in the commission's docketing system lists Siemens SGT-800, Siemens A35, Solar PGM-130 and Siemens SGT-400 turbines and Caterpillar 3520 engines. The link checker cannot read the docketing system.",
+      "refs": {
+        "links": [
+          "https://content.govdelivery.com/accounts/OHPUC/bulletins/4077fa5"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4077fa5",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "PUCO bulletin: OPSB approved a 350 MW gas plant in Middleton Township, Wood County, Will-Power OH, behind the meter, announced February 3, 2026, 34 conditions."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-oh:plant:qa-capacity-6",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100001083725",
+      "plant_name": "PowerConneX New Albany 3 Energy Center",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the New Albany 3 record note the 450 MW net output in its Power Siting Board staff report?",
+      "finding": "Case 26-0361-EL-BGN was filed April 10, 2026 for a 450 MW net behind-the-meter plant at 3356 Clover Valley Road. The staff report of October 16, 2026 recommends approval, a stipulation was filed November 2, 2026, and no order has been issued.",
+      "recommendation": "Add a Status Detail line with the case number and stipulation date, keep pre-construction, and record in Notes that the certificate caps output at 450 MW and the equipment is 30 Wartsila 18V50SG gas engines.",
+      "researcher_notes": "Both facts come from the staff report in the commission's docketing system, project description page, which the link checker cannot read. GEM carries 430 MW.",
+      "refs": {
+        "links": [
+          "https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "New Albany council minutes of November 3, 2026. The Power Siting Board director told council that Licking County had seven applications for behind-the-meter gas generation, and that Socrates the Younger, Socrates South and PowerConneX 3 were auto-approved on the 90-day accelerated track."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-oh:plant:qa-capacity-7",
+      "concern_type_raw": "capacity"
+    },
+    {
+      "gem_plant_id": "L100001046579",
+      "plant_name": "PowerConneX I and II New Albany Energy Center",
+      "concern_type": "Capacity (MW)",
+      "question": "Should the PowerConneX II engines be 19.26 MW each and should both units cite their Power Siting Board cases?",
+      "finding": "Ohio EPA permit P0137967 of August 19, 2025 lists 15 Wartsila 18V50SG engines of 19,260 kW each, 288.9 MW, where GEM has 18.8 MW each, 282 MW. PowerConneX II is case 25-0302-EL-BGN, certificated November 20, 2025 for 216 MW, and PowerConneX I is case 25-0090-EL-BLN.",
+      "recommendation": "Change Capacity Per Engine on PCX II from 18.8 to 19.26 MW, add the case numbers to Status Detail on each unit, and add a Notes line that the certificate caps PCX II at 216 MW. Leave out the 16 Mainspring linear generators of 230 kW, 3.7 MW in all.",
+      "researcher_notes": "The engine lines sit in Section C of the final permit for EdgeConneX New Albany Energy Center, facility 0145000616, 9850 Innovation Campus Way; docid 3708912 is its draft. The permit also lists four Jenbacher J620 and 28 J624 engines, which are PCX I. The order of November 20, 2025 is in the commission's docketing system, project description, which the link checker cannot read; the New Albany council minutes of November 3, 2026 list the Licking County applications.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+          "https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Ohio EPA permit P0137967 for EdgeConneX New Albany Energy Center, 9850 Innovation Campus Way, issued August 19, 2025. It lists Jenbacher engines, 15 Wartsila 18V50SG engines of 19,260 kW and 16 Mainspring linear generators of 230 kW."
+        },
+        {
+          "url": "https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-11-3-26.pdf",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "New Albany council minutes of November 3, 2026. The Power Siting Board director told council that Licking County had seven applications for behind-the-meter gas generation, and that Socrates the Younger, Socrates South and PowerConneX 3 were auto-approved on the 90-day accelerated track."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-oh:plant:qa-capacity-mw-8"
+    },
+    {
+      "gem_plant_id": "L100001083783",
+      "plant_name": "Portsmouth Powered Land Project",
+      "concern_type": "duplicate",
+      "question": "Should the 9,200 MW Portsmouth Powered Land Project be reduced now that two Pike County plants have their own records?",
+      "finding": "Two certificate cases cover the site, PORTS Energy Center I at 1,700 MW, case 26-0746-EL-BGN, and PORTS Energy Center II at up to 5,000 MW, case 26-1070-EL-BGN, both by Portsmouth Gas DevCo, a SB Energy subsidiary.",
+      "recommendation": "Cut the Portsmouth Powered Land Project from 9,200 MW to the remaining 2,500 MW and say in Status Detail that PORTS Energy Center I and II are now their own plants, so the same gas is not counted twice.",
+      "researcher_notes": "Capacity of 9,200 MW comes from the earlier SoftBank and Department of Energy announcement. 1,700 plus 5,000 is 6,700 MW. The plant check asked whether to split the unit and suggested waiting for applications; the PORTS I application was filed in October 2026 and has a staff report of December 4, 2026, so both are added now.",
+      "refs": {
+        "links": [
+          "https://docs.google.com/presentation/d/1YeR0zJn4W4ssbTCEp63W1D4BkBZau1tw/htmlpresent"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://docs.google.com/presentation/d/1YeR0zJn4W4ssbTCEp63W1D4BkBZau1tw/htmlpresent",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Slide deck of a citizens group listing PORTS Energy Center I at 1700 MW, case 26-0746-EL-BGN, and Energy Center II at up to 5000 MW, case 26-1070-EL-BGN."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-oh:plant:qa-duplicate-9"
+    },
+    {
+      "gem_plant_id": "L100001046658",
+      "plant_name": "Bluegrass power station",
+      "concern_type": "Number Of Engines",
+      "question": "Should the Bluegrass Notes say the final air permit allows 32 GE turbines or 30 Solar turbines?",
+      "finding": "Ohio EPA final permit P0137712 of March 9, 2026 allows either 32 GE LM2500 or TM2500 turbines or 30 Solar Titan 350 turbines, with at least 800 MW of output. The plant check stages 28 turbines at 34.6 MW from the air permit application, table 1-1, which adds 4 cold standby units to make 32.",
+      "recommendation": "Accept the 28 running turbines the plant check proposes and add a Notes line that the permit allows 32 GE turbines, 4 of them standby, or 30 Solar Titan 350 turbines.",
+      "researcher_notes": "The permit text names both choices in the project description and in Section C. The permit gives no single design, so GEM cannot yet be changed to one count.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4036753"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4036753",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Ohio EPA final permit to install P0137712 for Bluegrass Energy LLC, Jeffersonville, March 9, 2026. A power generation facility with combustion turbines, emergency generators and a firewater pump engine."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-oh:plant:qa-number-of-engines-10"
+    },
+    {
+      "gem_plant_id": "L100001083797",
+      "plant_name": "Amazon Hilliard Data Center power station",
+      "concern_type": "Status",
+      "question": "Should Amazon Hilliard CMH072 stay pre-construction after its Title V permit of November 23, 2026?",
+      "finding": "Ohio EPA issued final Title V permit P0138861 on November 23, 2026 for 158 emergency generators at CMH072, about 406.3 MW, which agrees with GEM at 406 MW. A permit to operate does not by itself show the generators are installed.",
+      "recommendation": "Keep pre-construction, since the plant check already adds the permit to Status Detail. Change the status only when a source says building work or generator installation has begun.",
+      "researcher_notes": "The count and kilowatt figures sit in the permit Section C group headings. The facility is 0125124026.",
+      "refs": {
+        "links": [
+          "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368556"
+        ]
+      },
+      "verifications": [
+        {
+          "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4368556",
+          "ok": true,
+          "contains_value": true,
+          "name_found": true,
+          "note": "Ohio EPA final Title V permit P0138861 for CMH072 Campus, issued November 23, 2026. Description: Title V permit to operate for 158 emergency generators at a data center."
+        }
+      ],
+      "country": "United States",
+      "fields": {},
+      "record_id": "us-oh:plant:qa-status-11"
+    },
+    {
+      "gem_plant_id": "L100000104104",
+      "plant_name": "Chillicothe Paper Power Plant",
+      "gem_unit_id": "G100001093933",
+      "unit_name": "Unit 10",
+      "concern_type": "validation",
+      "checks": [
+        7
+      ],
+      "question": "When did Chillicothe Paper Unit 10 reach the mothballed step?",
+      "finding": "The federal EIA-860 annual survey lists this unit, called T-10, as out of service and not expected to return in the next calendar year starting with the survey for 2017, and in every survey since. The survey for 2016 listed it as out of service but expected to return within a year, and the survey for 2014 listed it as operating. I searched for a document that gives a month or a closing notice for the unit and found none.",
+      "recommendation": "Add the mothballed step to the unit's milestone timeline with the year 2017 and no month, citing the 2017 EIA-860 survey. Add a Status Detail line saying the 2017 survey is the first to list the unit as out of service.",
+      "refs": {
+        "links": [
+          "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602017.zip",
+          "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602016.zip"
+        ]
+      },
+      "country": "United States",
+      "fields": {},
+      "researcher_notes": "Where I looked:\n- The EIA-860 annual files at https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602016.zip for 2016 and https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602017.zip for 2017, in the generator workbook, sheet Operating, plant code 10244, generator T-10. The status column reads OA in 2016 and OS in 2017. OS means out of service and not expected to return to service in the next calendar year.\n- The same workbook for each year from 2018 to 2024, for example https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip, and the monthly EIA-860M tables for August to October 2026 list T-10 as OS while units T-11, T-12 and T-13 are operating.\n- The mill closed on August 10, 2025, according to news reports, so the unit was already idle years before the mill closed. No report I found speaks about this unit alone.\n- The manual tracks mothballed statuses from 2020 forward, so the 2017 date is for the milestone record only and the status itself does not change.",
+      "record_id": "us-oh:G100001093933:qa-validation-12"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "plant_id": "L100000401820",
+  "plant_name": "Clean Energy Future-Lordstown power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402092",
+   "unit_name": "CC01",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, released November 24, 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists this plant as operating. Plant 60376 (listed as Middletown- Ohio), generators CTG1 at 311.0 MW, CTG2 at 311.0 MW and STG1 at 340.0 MW, all status operating, unit code CC01, operating October 2018, no planned retirement. The file is a spreadsheet, so I read the rows by hand. This confirms the unit is still operating. No retirement, planned retirement or mothballing is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating per the EIA-860M table for October 2026. The three generators total 962.0 MW, matching GEM. The Ohio Power Siting Board dockets in the harvest are certificate amendments for this site and do not show a retirement. I did not open them because the brief limits this check to confirming operation. Backup Power is currently no and its data source is empty. The EIA-860M table does not have a backup power column, and I found no document that states whether the unit is backup power. I did not search beyond the EIA files because the brief limits this check to confirming operation."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Spreadsheet read by hand; plant 60376 unit CC01 operating."
+  }
+ ]
+}

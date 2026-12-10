@@ -1,0 +1,140 @@
+# Pre-sweep harvest: items that match no GEM plant
+
+These are leads for new plants, uprates or retirements. A queue entry or a docket title is not proof. Read the source, then stage a new plant, a monitor item or nothing, and say which.
+
+## Public Service Commission dockets
+
+- Docket 23-0045-EL-BGN, Clear Mountain Energy Center, LLC, filed 2023-01-12: Clear Mountain Energy Center, LLC
+- Docket 25-0302-EL-BGN, PowerConneX, Inc., filed 2025-04-02: PowerConneX, Inc.
+- Docket 25-0970-EL-BGN, Hamden Energy LLC, filed 2025-10-10: Hamden Energy LLC
+- Docket 24-1029-EL-BGA, Juliet Energy Project, LLC, filed 2024-10-31: Juliet Energy Project, LLC
+- Docket 24-1124-EL-BGA, Flint Grid, LLC, filed 2024-12-18: Flint Grid, LLC
+- Docket 25-1094-EL-BGA, Flint Grid, LLC, filed 2025-11-21: Flint Grid, LLC
+- Docket 26-0336-EL-BGA, Hecate Energy Highland LLC, filed 2026-04-21: Hecate Energy Highland LLC
+- Docket 26-0714-EL-BGA, Hecate Energy Highland LLC - Certificate Second Amendment, filed 2026-06-19: Hecate Energy Highland LLC - Certificate Second Amendment
+- Docket 26-0759-EL-BGA, Appalachian Power Company, filed 2026-07-29: Appalachian Power Company
+- Docket 25-0185-EL-BLN, Will-Power OH, LLC, filed 2025-03-03: Will-Power OH, LLC
+- Docket 25-0325-EL-BLN, Will-Power OH, LLC, filed 2025-04-03: Will-Power OH, LLC
+- Docket 25-0781-EL-BLN, Will-Power OH, LLC, filed 2025-08-01: Will-Power OH, LLC
+- Docket 25-0872-EL-BLN, Ohio Power Company-Blackbird Temporary 138kV Extension Project, filed 2025-10-06: Ohio Power Company-Blackbird Temporary 138kV Extension Project
+- Docket 25-0973-EL-BLN, Will-Power OH, LLC, filed 2025-10-16: Will-Power OH, LLC
+- Docket 25-1154-EL-BLN, Ohio Power Company - Tasjan Tie Lines Project, filed 2025-12-16: Ohio Power Company - Tasjan Tie Lines Project
+- Docket 26-0169-EL-BLN, STY Power Generation Facility, filed 2026-03-10: STY Power Generation Facility
+- Docket 26-0236-EL-BLN, Will-Power OH, LLC, filed 2026-03-20: Will-Power OH, LLC
+- Docket 26-0345-EL-BLN, Will-Power OH, LLC, filed 2026-04-03: Will-Power OH, LLC
+- Docket 26-0534-EL-BLN, Ohio Power Company - Blackbird 138kV Extension Project, filed 2026-05-27: Ohio Power Company - Blackbird 138kV Extension Project
+- Docket 26-0752-EL-BLN, Will-Power OH, LLC, filed 2026-07-28: Will-Power OH, LLC
+- Docket 26-0802-EL-BLN, Will-Power OH, LLC, filed 2026-07-30: Will-Power OH, LLC
+- Docket 26-0837-EL-BLN, Will-Power OH, LLC, filed 2026-08-11: Will-Power OH, LLC
+- Docket 26-1142-EL-BLN, NEO STOCKPILE AND PARKING LAYDOWN YARD, filed 2026-11-17: NEO STOCKPILE AND PARKING LAYDOWN YARD
+- Docket 26-1211-EL-BLN, Ohio Power Company, Inc. for the Southeast Canton-Sunnyside 138kV Cut In and Vettel-Gateway, filed 2026-11-30: Ohio Power Company, Inc. for the Southeast Canton-Sunnyside 138kV Cut In and Vettel-Gateway
+- Docket 23-0086-EL-BLN, Notice of Self-Certification of Exempt Wholesale Generator Status, filed 2023-01-27: Notice of Self-Certification of Exempt Wholesale Generator Status
+- Docket 23-0891-EL-AEC, In the Matter of the Application of Ohio Power Company and New Albany Data Center, LLC for Approval of a Reasonable Arrangement Under R.C. 4905.31 and, filed 2023-09-28: In the Matter of the Application of Ohio Power Company and New Albany Data Center, LLC for Approval of a Reasonable Arrangement Under R.C. 4905.31 and
+- Docket 24-0146-EL-AEC, In the Matter of the Application for Establishment of a Reasonable Arrangement Between Viking Data Center and Ohio Edison Company, filed 2024-02-21: In the Matter of the Application for Establishment of a Reasonable Arrangement Between Viking Data Center and Ohio Edison Company
+- Docket 26-1227-EL-COI, In the Matter of the Commission’s Investigation into Data Center Customer Curtailment., filed 2026-11-25: In the Matter of the Commission’s Investigation into Data Center Customer Curtailment.
+- Docket 23-0101-EL-RDR, In the Matter of the Application of Ohio Power Company to Adjust The Economic Development Cost Recovery Rider Rate., filed 2023-01-31: In the Matter of the Application of Ohio Power Company to Adjust The Economic Development Cost Recovery Rider Rate.
+- Docket 23-0793-EL-RDR, In the Matter of the Application of Ohio Power Company to Adjust the Economic Development Cost Recovery Rider Rate., filed 2023-07-31: In the Matter of the Application of Ohio Power Company to Adjust the Economic Development Cost Recovery Rider Rate.
+- Docket 24-0763-EL-RDR, In the Matter of the Application of Ohio Power Company to Adjust the Economic Development Cost Recovery Rider Rate., filed 2024-07-31: In the Matter of the Application of Ohio Power Company to Adjust the Economic Development Cost Recovery Rider Rate.
+- Docket 24-0101-EL-RDR, Application of Ohio Power Company to Adjust The Economic Development Cost Recovery Rider Rate., filed 2024-02-01: Application of Ohio Power Company to Adjust The Economic Development Cost Recovery Rider Rate.
+- Docket 24-1039-EL-ORD, IN THE MATTER OF THE COMMISSION’S REVIEW OF OHIO ADM.CODE CHAPTER 4901:1-22, REGARDING INTERCONNECTION STANDARDS., filed 2024-11-05: IN THE MATTER OF THE COMMISSION’S REVIEW OF OHIO ADM.CODE CHAPTER 4901:1-22, REGARDING INTERCONNECTION STANDARDS.
+
+## Interconnection queue entries, gas and oil
+
+- PJM I02: no project name; Natural Gas; 35.0 MW; Withdrawn; Ashtabula; point of interconnection Erie West-Ashtabula 345kV; PENELEC. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Q35: no project name; Natural Gas; 15.0 MW; Withdrawn; Coshocton; point of interconnection N. Coshocton 69kV; AEP. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM X1-064A_AT13: no project name; Natural Gas; 268.0 MW; Withdrawn; Summit; point of interconnection Barberton-Star 138kV; ATSI. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM X3-051: no project name; Natural Gas; 610.0 MW; Withdrawn; Unknown; point of interconnection Flatlick 765kV; AEP. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Y1-035: no project name; Natural Gas; 462.0 MW; Withdrawn; Lake; point of interconnection Eastlake 138kV; ATSI. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM Y1-036: no project name; Natural Gas; 462.0 MW; Withdrawn; Lake; point of interconnection Eastlake 345kV; ATSI. Citation page: https://www.pjm.com/planning/service-requests/serial-service-request-status
+- PJM C01-1624: no project name; Natural Gas; 744.89 MW; Withdrawn; Erie; point of interconnection Bloomingville - Beaver 345 kV; ATSI. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1673: no project name; Natural Gas; 2040.0 MW; Active; Madison; point of interconnection Marysville - Flatlick 765 kV; AEP. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1691: no project name; Natural Gas; 150.0 MW; Active; Seneca; point of interconnection South Berwick - Fostoria CTL 345 kV; AEP. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1901: no project name; Natural Gas; 1200.0 MW; Withdrawn; Hancock; point of interconnection Fostoria - S Berwick 345 kV; AEP. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1903: no project name; Natural Gas; 550.2095 MW; Withdrawn; Fulton; point of interconnection Allen Jct - Midway 345 kV; ATSI. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1973: no project name; Natural Gas; 931.1 MW; Withdrawn; Clark; point of interconnection Greene - Madison 345 kV; DAYTON. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-1974: no project name; Natural Gas; 931.1 MW; Withdrawn; Clark; point of interconnection Greene - Madison 345 kV; DAYTON. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-2024: no project name; Natural Gas; 250.0 MW; Active; Perry; point of interconnection Junction City 138 kV; AEP. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-2029: no project name; Natural Gas; 289.3 MW; Withdrawn; Paulding; point of interconnection Haviland - Timber Switch 138 kV & Logtown - North Delphos 138 kV; AEP. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-2114: no project name; Natural Gas; 850.0 MW; Active; Jefferson; point of interconnection Sammis - Star 345 kV; ATSI. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-2121: no project name; Natural Gas; 850.0 MW; Active; Jefferson; point of interconnection Sammis - Star 345 kV; ATSI. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+- PJM C01-2185: no project name; Natural Gas; 692.3 MW; Active; Clermont; point of interconnection Zimmer 345 kV; DEOK. Citation page: https://www.pjm.com/planning/m/cycle-service-request-status
+
+## Local planning and fiscal court records
+
+Read local_records.md in the harvest folder in full. Each lead it names, and each power or data center project it mentions with no GEM plant, is answered: a new plant, a monitor item or nothing, with the reason. Bodies with no posted minutes are listed there too; say what a person must do to read them.
+- 2026-11-03, new-albany: leads Socrates (Meta, Williams). https://newalbanyohio.org/wp-content/uploads/2026/10/Council-Agenda-11-3-26.pdf
+- 2026-10-20, new-albany: leads Behind-the-meter gas plant, PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2026/11/Council-Minutes-10-20-26.pdf
+- 2026-10-14, new-albany: leads Behind-the-meter gas plant, PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2026/11/2026-10-14-SAB-minutes-final.pdf
+- 2026-07-21, new-albany: leads Flint Grid. https://newalbanyohio.org/wp-content/uploads/2026/08/Council-Minutes-7-21-2026.pdf
+- 2026-07-21, new-albany: leads Meta Platforms Ohio. https://newalbanyohio.org/wp-content/uploads/2026/07/26-0615-PC-Meeting-Minutes-and-Appendix-Approved.pdf
+- 2026-07-14, new-albany: leads Meta Platforms Ohio. https://newalbanyohio.org/wp-content/uploads/2026/07/26-0720-PC-Meeting-Agenda-and-26-0615-Meeting-Minutes-DRAFT.pdf
+- 2026-06-16, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2026/06/26-0518-PC-Meeting-Minutes-and-Appendix-Approved.pdf
+- 2026-06-12, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2026/06/26-0513-SAB-Agenda-minutes-final.pdf
+- 2026-06-08, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2026/06/26-0615-PC-Meeting-Packet.pdf
+- 2026-05-28, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2026/05/26-0518-PC-Meeting-Minutes-and-Appendix-DRAFT.pdf
+- 2026-05-08, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2026/05/26-0518-PC-Meeting-Packet.pdf
+- 2026-05-06, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2026/05/26-0513-SAB-Agenda.pdf
+- 2026-05-01, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2026/05/26-0518-PC-Meeting-Agenda.pdf
+- 2026-04-21, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2026/05/Council-Minutes-4-21-26.pdf
+- 2026-04-21, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/04/Approved-Minutes-and-Appendix-26-0406-PC-Meeting.pdf
+- 2026-04-14, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2026/04/26-0408-SAB-Minutes-final.pdf
+- 2026-04-14, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/04/26-0420-PC-Meeting-Packet.pdf
+- 2026-04-07, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/04/Council-Minutes-4-7-26.pdf
+- 2026-03-23, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/03/26-0406-PC-Meeting-Agenda-1.pdf
+- 2026-03-23, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/03/26-0406-PC-Meeting-Agenda.pdf
+- 2026-03-17, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2026/04/Council-Minutes-3-17-26.pdf
+- 2026-01-22, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/01/Approved-25-1215-PC-Meeting-Minutes-and-Appendix.pdf
+- 2026-01-13, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/01/Amended-Packet-26-0121-PC-Meeting-Reduced-1.pdf
+- 2026-01-13, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/01/Amended-Packet-26-0121-PC-Meeting-Reduced.pdf
+- 2026-01-06, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/01/DRAFT-25-1215-PC-Meeting-Minutes-and-Appendix.pdf
+- 2025-12-16, new-albany: leads Meta Platforms Ohio, Sidecat (Meta), Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2026/01/Council-Minutes-12-16-25.pdf
+- 2025-12-09, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2025/12/25-1215-PC-Meeting-Packet.pdf
+- 2025-12-02, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2025/12/25-1215-PC-Meeting-Agenda.pdf
+- 2025-11-18, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/12/Council-Minutes-11-18-25.pdf
+- 2025-10-28, new-albany: leads Amazon Data Services. https://newalbanyohio.org/wp-content/uploads/2025/10/Approved-Minutes-and-Appendix-25-0825-BZA-Meeting.pdf
+- 2025-10-28, new-albany: leads Amazon Data Services. https://newalbanyohio.org/wp-content/uploads/2025/10/Appendix-25-0825-BZA-Meeting.pdf
+- 2025-10-21, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2025/11/Council-Minutes-10-21-25.pdf
+- 2025-10-20, new-albany: leads Amazon Data Services. https://newalbanyohio.org/wp-content/uploads/2025/10/25-1027-BZA-Meeting-Packet.pdf
+- 2025-10-13, new-albany: leads Stack Infrastructure. https://newalbanyohio.org/wp-content/uploads/2025/10/25-1020-PC-Meeting-Packet.pdf
+- 2025-09-11, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/09/25-0813-SAB-Minutes-Approved-v2.pdf
+- 2025-09-02, new-albany: leads QTS, Sidecat (Meta). https://newalbanyohio.org/wp-content/uploads/2025/09/Council-Minutes-9-2-25.pdf
+- 2025-08-06, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/08/25-0813-SAB-Agenda.pdf
+- 2025-07-22, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/07/Approved-Meeting-Minutes-and-Appendix-25-0616-PC-.pdf
+- 2025-07-21, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/07/25-0728-BZA-Meeting-Packet.pdf
+- 2025-07-14, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/07/25-0721-PC-Meeting-Packet.pdf
+- 2025-07-08, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/07/DRAFT-Minutes-and-Appendix-25-0616-PC-Meeting-Reduced.pdf
+- 2025-06-24, new-albany: leads PowerConneX and EdgeConneX, QTS. https://newalbanyohio.org/wp-content/uploads/2025/07/Council-Minutes-6-24-25.pdf
+- 2025-06-16, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/06/25-0623-BZA-Meeting-Packet.pdf
+- 2025-06-09, new-albany: leads Amazon Data Services, PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/06/25-0616-PC-Meeting-Packet-Reduced.pdf
+- 2025-06-03, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/06/25-0616-PC-Meeting-Agenda.pdf
+- 2025-05-15, new-albany: leads Behind-the-meter gas plant, PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/05/Dickinson-Wright-Notice-PowerConnex-New-AlbanyLLC-for-PCX-I-Ohio-Power-Siting-Board-application-5-15-25.pdf
+- 2025-05-06, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/06/Council-Minutes-5-6-25.pdf
+- 2025-05-06, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/05/Council-Minutes-5-6-25.pdf
+- 2025-05-06, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/05/Approved-Minutes-and-Appendix-25-0421-PC-Meeting.pdf
+- 2025-04-28, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/04/25-0505-PC-Meeting-Packet.pdf
+- 2025-04-22, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/04/Approved-Minutes-and-Appendix-25-0407-PC-Informal-Meeting.pdf
+- 2025-04-15, new-albany: leads Amazon Data Services, PowerConneX and EdgeConneX, Sidecat (Meta). https://newalbanyohio.org/wp-content/uploads/2025/05/Council-Minutes-4-15-25.pdf
+- 2025-04-14, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/04/25-0421-PC-Meeting-Packet.pdf
+- 2025-04-07, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/04/Approved-Meeting-Minutes-and-Appendix-25-0303-PC.pdf
+- 2025-04-07, new-albany: leads Applied Digital. https://newalbanyohio.org/wp-content/uploads/2025/04/25-0414-ARB-Meeting-Packet.pdf
+- 2025-04-01, new-albany: leads Amazon Data Services. https://newalbanyohio.org/wp-content/uploads/2025/04/Council-Minutes-4-1-25.pdf
+- 2025-03-28, new-albany: leads PowerConneX and EdgeConneX, QTS. https://newalbanyohio.org/wp-content/uploads/2025/03/25-0407-PC-Meeting-Packet.pdf
+- 2025-02-25, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/02/25-0303-PC-Meeting-Packet.pdf
+- 2025-02-18, new-albany: leads PowerConneX and EdgeConneX. https://newalbanyohio.org/wp-content/uploads/2025/03/Council-Minutes-2-18-25.pdf
+- 2025-02-18, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2025/02/rfba-february-2025-agenda.pdf
+- 2025-02-13, new-albany: leads Amazon Data Services. https://newalbanyohio.org/wp-content/uploads/2025/02/25-0224-BZA-Meeting-Packet.pdf
+- 2024-12-24, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2024/12/Approved-Meeting-Minutes-and-Appendix-24-1125-BZA.pdf
+- 2024-12-10, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2024/12/24-1216-PC-Meeting-Packet-II.pdf
+- 2024-12-03, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2024/12/Council-Minutes-12-3-24.pdf
+- 2024-11-18, new-albany: leads Google Ohio, QTS. https://newalbanyohio.org/wp-content/uploads/2024/11/24-1125-BZA-Meeting-Packet.pdf
+- 2024-11-12, new-albany: leads CyrusOne, QTS. https://newalbanyohio.org/wp-content/uploads/2025/08/Council-Minutes-11-12-24-Budget-Workshop.pdf
+- 2024-11-08, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2024/11/24-1125-BZA-Agenda.pdf
+- 2024-10-01, new-albany: leads Microsoft Ohio. https://newalbanyohio.org/wp-content/uploads/2024/10/Council-Minutes-10-1-24.pdf
+- 2024-09-04, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2024/09/24-0805-PC-Meeting-Packet.pdf
+- 2024-08-20, new-albany: leads Vantage. https://newalbanyohio.org/wp-content/uploads/2024/09/Council-Minutes-8-20-24.pdf
+- 2024-08-06, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2024/09/Council-Minutes-8-6-24.pdf
+- 2023-11-13, new-albany: leads QTS. https://newalbanyohio.org/wp-content/uploads/2024/10/Council-Minutes-11-13-23-Budget-Workshop.pdf
+- 2026-08-18, pickaway-county: leads PowerConneX and EdgeConneX. https://pickawaycountyohio.gov/pdf/Minutes-2026-08-18-Minutes.pdf
+- 2026-08-17, fayette-county: leads Amazon Data Services. https://www.fayette-co-oh.com/AgendaCenter/ViewFile/Minutes/_08172026-376
+- 2026-03-03, fairfield-county: leads Vantage. https://www.co.fairfield.oh.us/COMMISH/minutes/03.03.26-meeting-minutes.pdf
+- 2025-10-14, fairfield-county: leads Vantage. https://www.co.fairfield.oh.us/COMMISH/minutes/10.14.25-meeting-minutes.pdf

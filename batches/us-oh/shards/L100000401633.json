@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "plant_id": "L100000401633",
+  "plant_name": "Waterford power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401948",
+   "unit_name": "CC1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA monthly generator table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists plant 55503, generators CTG1, CTG2, CTG3 and ST1 in block CC1, status OP (Operating), operating year 2003, no planned retirement. Nameplate is 3 times 174.2 plus 399.0 MW, which is 921.6 MW."
+    }
+   },
+   "not_found": [
+    "Backup Power",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "Still operating with no retirement date in the EIA table. Capacity of 922 MW matches. The Ohio EPA search matched only a tank factory, so no air permit was found for this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401948",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Is there a document that states Backup Power for this plant?",
+   "finding": "The database shows Backup Power as no with no source. I searched for a document that states it and found none.",
+   "recommendation": "Leave Backup Power as no, because no document says anything about it. The EIA table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx lists the plant under the sector IPP Non-CHP, a grid-selling power producer.",
+   "note": "Looked in: the EIA monthly generator table for October 2026, and the Ohio EPA air permit index for this plant. No permit or page names the plant as backup power.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000401948",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner Lightstone Generation LLC rather than Waterford Power, LLC?",
+   "finding": "The EIA table at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx names the entity Waterford Power, LLC. GEM lists Lightstone Generation LLC at 100 percent.",
+   "recommendation": "Leave as is for now. Check whether Waterford Power, LLC is a Lightstone subsidiary before changing it.",
+   "note": "No dated ownership document was found in this pass.",
+   "refs": [
+    "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Rows read for plant 55503."
+  }
+ ]
+}

@@ -1271,6 +1271,7 @@ class Assembler:
         qa and monitor items may name an existing plant with gem_plant_id;
         otherwise gem_plant_id is blank and the record_id starts with
         us-<postal>:plant (a state) or <country-slug>:plant (a country).
+        entities items (a new owner named by a scope-wide add) become entity records.
         newplants items are full new-plant records (record_id us-<postal>:new:
         <plant slug>); newunits items name their plant with gem_plant_id. A new
         row without values and verified refs becomes a watch item. meta.
@@ -1320,6 +1321,12 @@ class Assembler:
                     (p.get("plant_name") for p in self.index["plants"] if p["plant_id"] == pid), pid)
                 rec = self.passthrough(pid, name, lane, item, i)
             self.lanes[lane].append(rec)
+        for i, item in enumerate(st.get("entities") or []):
+            # a new owner named by a scope-wide add has no GEM plant yet, so it keys on the scope
+            pid = ws(item.get("gem_plant_id")) or self.tag
+            rec = self.passthrough(pid, item.get("plant_name") or wide, "entity", dict(item), i)
+            rec["gem_plant_id"] = ws(item.get("gem_plant_id"))
+            self.lanes["entity"].append(rec)
         summary = (st.get("meta") or {}).get("irp_summary")
         if isinstance(summary, dict):
             self.irp_summary = {ws(k): ws(v) for k, v in summary.items() if ws(v)}

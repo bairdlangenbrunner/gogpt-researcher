@@ -1,0 +1,1690 @@
+{
+ "scope": "us-oh",
+ "generated": "2026-12-10T15:10:39",
+ "sources_listed": 20,
+ "summary": {
+  "opened": 20,
+  "partial": 0,
+  "could_not_open": 2,
+  "incomplete_give_ups": 0,
+  "other_cited_pages_that_load": 4
+ },
+ "opened": [
+  {
+   "source_id": "epa-edoc-air",
+   "source_name": "Ohio EPA eDocument Search, air permit documents (Hyland OnBase public portal)",
+   "address": "https://h14221.hylandcloudgov.com/PublicPortal/edochome.aspx",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 1088,
+    "bytes_saved": 4980615640,
+    "items_listed_as_read": 4,
+    "proof_bytes": 52381,
+    "saved_copy": "scopes/us-oh/work/access/epa-edoc-air.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://edocpub.epa.ohio.gov/publicportal/",
+     "date": "2026-12-10T09:14:24-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The older eDocument address answers an F5 visual captcha to curl and a 500 to Chrome.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "epa-edoc-air"
+    },
+    {
+     "url": "https://h14221.hylandcloudgov.com/PublicPortal/edochome.aspx",
+     "date": "2026-12-10T14:02:40",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-edoc-air"
+    },
+    {
+     "url": "https://h14221.hylandcloudgov.com/PublicPortal/edochome.aspx",
+     "date": "2026-12-10T09:14:31-05:00",
+     "route": "host_variant",
+     "result": "ok",
+     "detail": "The portal's real host is the Hyland cloud address; it needs no sign-in and answers plain requests.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "epa-edoc-air"
+    },
+    {
+     "url": "h14221.hylandcloudgov.com/publicportal/edochome.aspx",
+     "date": "2026-12-10T14:02:41",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "1088 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "epa-edoc-air"
+    }
+   ],
+   "worked_via": "a harvester script (1088 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:02:41"
+  },
+  {
+   "source_id": "epa-edoc-pdf",
+   "source_name": "Ohio EPA eDocument permit document (PDF served by docid)",
+   "address": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 6,
+    "bytes_saved": 104406343,
+    "items_listed_as_read": 2,
+    "proof_bytes": 20812778,
+    "saved_copy": "scopes/us-oh/work/access/epa-edoc-pdf.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=4341788",
+     "date": "2026-12-10T14:02:41",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-edoc-pdf"
+    },
+    {
+     "url": "h14221.hylandcloudgov.com/publicportal/viewdocument.aspx?docid=4341788",
+     "date": "2026-12-10T14:02:50",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "6 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "epa-edoc-pdf"
+    }
+   ],
+   "worked_via": "a harvester script (6 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:02:50"
+  },
+  {
+   "source_id": "epa-public-notices",
+   "source_name": "Ohio EPA public notice search (ebiz.epa.ohio.gov Notices)",
+   "address": "https://ebiz.epa.ohio.gov/Notices/noticeSearch.action",
+   "role": "permit_notices",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 620,
+    "items_listed_as_read": 2,
+    "proof_bytes": 155,
+    "saved_copy": "scopes/us-oh/work/access/epa-public-notices.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://ohid.verify.ohio.gov/saml/sps/auth",
+     "date": "2026-12-10T14:02:50",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-public-notices"
+    },
+    {
+     "url": "https://ebiz.epa.ohio.gov/Notices/noticeSearch.action",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://ebiz.epa.ohio.gov/Notices/noticeSearch.action",
+     "date": "2026-12-10T09:15:59-05:00",
+     "route": "render",
+     "result": "fail",
+     "detail": "Chrome lands on the same OHID sign-in page.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "epa-public-notices"
+    },
+    {
+     "url": "ebiz.epa.ohio.gov/notices/noticesearch.action",
+     "date": "2026-12-10T14:02:51",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "epa-public-notices"
+    },
+    {
+     "url": "https://h14221.hylandcloudgov.com/PublicPortal/edochome.aspx",
+     "date": "2026-12-10T09:15:06-05:00",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The draft for public comment rows in eDocument carry the same notices, so they are listed from there.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "epa-public-notices"
+    }
+   ],
+   "worked_via": "the fetch ladder (OK)",
+   "archive": {},
+   "other_copies": [
+    {
+     "url": "https://h14221.hylandcloudgov.com/PublicPortal/edochome.aspx",
+     "date": "2026-12-10T09:15:06-05:00",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The draft for public comment rows in eDocument carry the same notices, so they are listed from there.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "epa-public-notices"
+    }
+   ],
+   "human_wall": "ebiz.epa.ohio.gov sends every visitor to an OHID sign-in (a person's account), so no script opens the notice search. The eDocument draft for public comment rows hold the same notices and the harvester lists them, so a person needs this only to see a notice that never reached eDocument: sign in with an OHID account and search air notices by county for the last six months.",
+   "depends_on": [],
+   "date": "2026-12-10T14:49:47"
+  },
+  {
+   "source_id": "epa-air-page",
+   "source_name": "Ohio EPA Division of Air Pollution Control, issued air permits and permit-to-install information",
+   "address": "https://epa.ohio.gov/divisions-and-offices/air-pollution-control/permits-and-registrations/issued-permits",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 198271,
+    "saved_copy": "scopes/us-oh/work/access/epa-air-page.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://epa.ohio.gov/divisions-and-offices/air-pollution-control/permits-and-registrations/issued-permits",
+     "date": "2026-12-10T14:02:51",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "epa-air-page"
+    },
+    {
+     "url": "epa.ohio.gov/divisions-and-offices/air-pollution-control/permits-and-registrations/issued-permits",
+     "date": "2026-12-10T14:02:51",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "epa-air-page"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "epa.ohio.gov builds its pages with a script and the permit lists on it are only links to eDocument, which the harvester reads in full. A person needs this page only to ask a district office (Central, Northeast, Northwest, Southeast, Southwest, or the Cleveland, Toledo, Dayton, Akron, Canton and Hamilton County local air agencies) for a permit file that eDocument does not hold.",
+   "depends_on": [],
+   "date": "2026-12-10T14:02:51"
+  },
+  {
+   "source_id": "echo-oh",
+   "source_name": "EPA ECHO air facility search for Ohio (SIC 4911, 4931 and 7374)",
+   "address": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=OH&p_sic=7374",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 988,
+    "items_listed_as_read": 1,
+    "proof_bytes": 247,
+    "saved_copy": "scopes/us-oh/work/access/echo-oh.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=OH&p_sic=7374",
+     "date": "2026-12-10T14:02:51",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "echo-oh"
+    },
+    {
+     "url": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_st=OH&p_sic=7374",
+     "date": "2026-12-10T09:15:13-05:00",
+     "route": "site_api",
+     "result": "ok",
+     "detail": "The two-step get_facilities then get_qid route returns Ohio facilities with coordinates.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "echo-oh"
+    },
+    {
+     "url": "echodata.epa.gov/echo/air_rest_services.get_facilities?output=json&p_st=oh&p_sic=7374",
+     "date": "2026-12-10T14:02:52",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "echo-oh"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:02:52"
+  },
+  {
+   "source_id": "opsb-dis-cases",
+   "source_name": "Public Utilities Commission and Power Siting Board Docketing Information System: cases by industry, purpose and status",
+   "address": "https://dis.puc.state.oh.us/CasesByIndustryPurposeStatus.aspx?indcode=EL&purpcode=BGN&status=OPEN",
+   "role": "permit_record",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 179,
+    "bytes_saved": 324980246,
+    "items_listed_as_read": 2,
+    "proof_bytes": 245,
+    "saved_copy": "scopes/us-oh/work/access/opsb-dis-cases.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=23-0045",
+     "date": "2026-12-10T09:12:07-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "A plain request gets an F5 Request Rejected page of 245 bytes, and the ladder reports it as a 200 without moving to Chrome.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "opsb-dis-cases"
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/CasesByIndustryPurposeStatus.aspx?indcode=EL&purpcode=BGN&status=OPEN",
+     "date": "2026-12-10T14:02:52",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 200",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=13374189-fa0d-48f3-a842-e6dea4e7a242",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=f13a31dd-7259-41ad-baf0-221d5137f9ce",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=25-0188-EL-BGN",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=25-0185",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=fa6205d1-108d-41ed-96e0-3e1f38255065",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=2b512a69-2dcf-423a-9cf0-6e65c92b5c1a",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0196-EL-BGN",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=3fb341c8-d9a0-4704-a87c-33e3dcfa2fb1",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=0e98cef7-d396-4ad5-850d-f9bd4a7cee86",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/ViewImage.aspx?CMID=A1001001A26D10B03936E00754",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/ViewImage.aspx?CMID=A1001001A26I10A94837I00540",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=b75a8590-8abe-4119-9a52-197d4216f5b2",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/ViewImage.aspx?CMID=A1001001A26K19B44821G01268",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=cc78a1e3-19e9-485a-ac9d-50ffbe02e290",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=23-23-EL-SSO",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "OK",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=23-0045",
+     "date": "2026-12-10T09:12:14-05:00",
+     "route": "render",
+     "result": "ok",
+     "detail": "Fetch with --render opened the case record in Chrome and returned 146 KB of page.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "opsb-dis-cases"
+    },
+    {
+     "url": "https://dis.puc.ohio.gov/",
+     "date": "2026-12-10T09:12:00-05:00",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "dis.puc.ohio.gov did not connect at all from curl or Chrome (a timeout), so the older host name dis.puc.state.oh.us was used.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "opsb-dis-cases"
+    },
+    {
+     "url": "dis.puc.state.oh.us/casesbyindustrypurposestatus.aspx?indcode=el&purpcode=bgn&status=open",
+     "date": "2026-12-10T14:02:52",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "179 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "opsb-dis-cases"
+    }
+   ],
+   "worked_via": "the fetch ladder (OK)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "dis.puc.state.oh.us answers every plain request with an F5 'Request Rejected' page (245 bytes), and fetch.py's ladder reports that as a 200 and does not move on to Chrome, so access_check.py cannot prove it. scopes/us-oh/oh_dis.py reads it through a real Chrome that earns a clearance cookie and replays it (proven 2026-12-10: the case lists, case records and a 34 MB filing PDF). If the harvester fails twice, a person opens the case on the site in a normal browser, or reads the same case on the Power Siting Board's own page opsb.ohio.gov/cases/<case number>, which loads for any request.",
+   "depends_on": [],
+   "date": "2026-12-10T14:49:47"
+  },
+  {
+   "source_id": "dis-case-record",
+   "source_name": "DIS case record and all filings (CaseRecord.aspx, link=DIVA)",
+   "address": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0361",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 5,
+    "bytes_saved": 16245,
+    "items_listed_as_read": 2,
+    "proof_bytes": 146521,
+    "saved_copy": "scopes/us-oh/work/access/dis-case-record.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0361",
+     "date": "2026-12-10T14:02:52",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route disk_cache",
+     "origin": "access_proof",
+     "source_id": "dis-case-record"
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0169",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "ok",
+     "detail": "Chrome page load (fetch.py --render) returned the case page; plain requests and url_verifier.py get the bot defense page.",
+     "origin": "attempt:hand",
+     "source_id": "dis-case-record"
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=26-0361&link=DIVA",
+     "date": "2026-12-10T09:12:28-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "The all filings view of a case was read through the cookie replay, with each filing's date and document link.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "dis-case-record"
+    },
+    {
+     "url": "dis.puc.state.oh.us/caserecord.aspx?caseno=26-0361",
+     "date": "2026-12-10T14:02:52",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "5 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "dis-case-record"
+    }
+   ],
+   "worked_via": "a harvester script (5 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "dis.puc.state.oh.us answers every plain request with an F5 'Request Rejected' page (245 bytes), and fetch.py's ladder reports that as a 200 and does not move on to Chrome, so access_check.py cannot prove it. scopes/us-oh/oh_dis.py reads it through a real Chrome that earns a clearance cookie and replays it (proven 2026-12-10: the case lists, case records and a 34 MB filing PDF). If the harvester fails twice, a person opens the case on the site in a normal browser, or reads the same case on the Power Siting Board's own page opsb.ohio.gov/cases/<case number>, which loads for any request.",
+   "depends_on": [],
+   "date": "2026-12-10T14:02:52"
+  },
+  {
+   "source_id": "dis-filing-pdf",
+   "source_name": "DIS filing (DocumentRecord to ViewImage PDF)",
+   "address": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=1c6b7a0a-0000-0000-0000-000000000000",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 980,
+    "items_listed_as_read": 1,
+    "proof_bytes": 245,
+    "saved_copy": "scopes/us-oh/work/access/dis-filing-pdf.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=45afcd0d-5742-477d-8d04-fb74ab6c3327",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "url_verifier.py cannot read the DIS record or PDF, so no DIS address is cited; public bulletins carry the citations.",
+     "origin": "attempt:hand",
+     "source_id": "dis-filing-pdf"
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/ViewImage.aspx",
+     "date": "2026-12-10T09:13:42-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The ladder returns the reCAPTCHA page, not the PDF, so only the Chrome download route works.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "dis-filing-pdf"
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=1c6b7a0a-0000-0000-0000-000000000000",
+     "date": "2026-12-10T14:02:52",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "dis-filing-pdf"
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=45afcd0d-5742-477d-8d04-fb74ab6c3327",
+     "date": "2026-12-10",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "oh_dis.py Chrome download: read 20 filings (staff reports, orders, stipulation, in-service notices) as PDF text under batches/us-oh/work_scope/oh-records.",
+     "origin": "attempt:hand",
+     "source_id": "dis-filing-pdf"
+    },
+    {
+     "url": "https://dis.puc.state.oh.us/ViewImage.aspx",
+     "date": "2026-12-10T09:13:35-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "A filing PDF sits behind a reCAPTCHA; the harvester's own Chrome session downloaded a 34 MB PDF in about 18 seconds and three documents of case 26-0361-EL-BGN were read.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "dis-filing-pdf"
+    },
+    {
+     "url": "dis.puc.state.oh.us/documentrecord.aspx?docid=1c6b7a0a-0000-0000-0000-000000000000",
+     "date": "2026-12-10T14:02:52",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "dis-filing-pdf"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "The filing PDF sits behind a reCAPTCHA that only the harvester's real Chrome session passes. If a download fails twice, a person opens the case on dis.puc.state.oh.us, picks the filing and saves the PDF; the Power Siting Board also posts its own case pages (opsb.ohio.gov/cases) with the application and staff report links.",
+   "depends_on": [],
+   "date": "2026-12-10T14:02:52"
+  },
+  {
+   "source_id": "opsb-site",
+   "source_name": "Ohio Power Siting Board cases pages and approvals",
+   "address": "https://opsb.ohio.gov/cases",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 699328,
+    "saved_copy": "scopes/us-oh/work/access/opsb-site.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://opsb.ohio.gov/cases",
+     "date": "2026-12-10T14:02:52",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "opsb-site"
+    },
+    {
+     "url": "https://opsb.ohio.gov/wps/wcm/connect/gov/8ca88169-317b-46ee-9a05-9008e18d7bee/Natural+Gas+Map+and+Stats06262025.pdf",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://opsb.ohio.gov/cases",
+     "date": "2026-12-10T09:13:56-05:00",
+     "route": "render",
+     "result": "ok",
+     "detail": "The cases page rendered through Chrome at 956 KB and lists a page per case with links to the commission's purpose lists.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "opsb-site"
+    },
+    {
+     "url": "https://opsb.ohio.gov/cases/case-listing",
+     "date": "2026-12-10T09:13:49-05:00",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The case listing path returns a page saying no content found.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "opsb-site"
+    },
+    {
+     "url": "opsb.ohio.gov/cases",
+     "date": "2026-12-10T14:02:53",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "opsb-site"
+    },
+    {
+     "url": "https://opsb.ohio.gov/wps/wcm/connect/gov/8ca88169-317b-46ee-9a05-9008e18d7bee/Natural+Gas+Map+and+Stats06262025.pdf",
+     "date": "2026-12-10T14:49:47",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "no saved copy",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://opsb.ohio.gov/wps/wcm/connect/gov/8ca88169-317b-46ee-9a05-9008e18d7bee/Natural+Gas+Map+and+Stats06262025.pdf",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: Brief says it no longer opens and has no saved copy. Replaced by the EPA page. Never delete the old link.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T14:49:47",
+     "detail": "no saved copy"
+    }
+   },
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:49:47"
+  },
+  {
+   "source_id": "opsb-case-page",
+   "source_name": "Ohio Power Siting Board case page (one case)",
+   "address": "https://opsb.ohio.gov/cases/26-0361-el-bgn",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 197009,
+    "saved_copy": "scopes/us-oh/work/access/opsb-case-page.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://opsb.ohio.gov/cases/26-0627-el-bgn",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "Loads for any request but is a script shell; case facts come from the filings and PUCO bulletins.",
+     "origin": "attempt:hand",
+     "source_id": "opsb-case-page"
+    },
+    {
+     "url": "https://opsb.ohio.gov/cases/26-0361-el-bgn",
+     "date": "2026-12-10T14:02:53",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "opsb-case-page"
+    },
+    {
+     "url": "opsb.ohio.gov/cases/26-0361-el-bgn",
+     "date": "2026-12-10T14:02:53",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "opsb-case-page"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:02:53"
+  },
+  {
+   "source_id": "puco-bulletins",
+   "source_name": "PUCO and OPSB news bulletins (GovDelivery)",
+   "address": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4257dcc",
+   "role": "",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 6,
+    "proof_bytes": 19704,
+    "saved_copy": "scopes/us-oh/work/access/puco-bulletins.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/41dd5f2",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "Read the STY, Ashville and Fairfield, Neo hearing, Apollo and Socrates bulletins; all verified.",
+     "origin": "attempt:hand",
+     "source_id": "puco-bulletins"
+    },
+    {
+     "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins",
+     "date": "2026-12-10T09:16:26",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "status 404",
+     "origin": "fetch_failures",
+     "source_id": ""
+    },
+    {
+     "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4257dcc",
+     "date": "2026-12-10T14:02:53",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "puco-bulletins"
+    },
+    {
+     "url": "content.govdelivery.com/accounts/ohpuc/bulletins/4257dcc",
+     "date": "2026-12-10T14:02:54",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "puco-bulletins"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:02:54"
+  },
+  {
+   "source_id": "pjm-queue",
+   "source_name": "PJM interconnection queue (serial XML and cycle projects)",
+   "address": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+   "role": "queue",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16008,
+    "items_listed_as_read": 6,
+    "proof_bytes": 21090304,
+    "saved_copy": "scopes/us-oh/work/access/pjm-queue.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/queues-data/PlanningQueues.xml",
+     "date": "2026-12-10T14:02:54",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "pjm-queue"
+    },
+    {
+     "url": "https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "pjm.com/pjmfiles/media/planning/queues-data/planningqueues.xml",
+     "date": "2026-12-10T14:03:17",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "pjm-queue"
+    },
+    {
+     "url": "https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: A form post; the verifier uses GET, so cycle 1 requests are cited from interconnection.fyi. The XML was read directly with the same post.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:49:47"
+  },
+  {
+   "source_id": "pjm-load",
+   "source_name": "PJM 2026 Long-Term Load Forecast Report",
+   "address": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+   "role": "plans",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 35002104,
+    "items_listed_as_read": 4,
+    "proof_bytes": 8750526,
+    "saved_copy": "scopes/us-oh/work/access/pjm-load.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+     "date": "2026-12-10T14:03:17",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "pjm-load"
+    },
+    {
+     "url": "pjm.com/-/media/dotcom/library/reports-notices/load-forecast/2026-load-report.pdf",
+     "date": "2026-12-10T14:03:23",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "pjm-load"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:03:23"
+  },
+  {
+   "source_id": "pjm-rtep-ohio",
+   "source_name": "PJM 2025 RTEP Ohio state report",
+   "address": "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/ohio.pdf",
+   "role": "plans",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 11189580,
+    "items_listed_as_read": 3,
+    "proof_bytes": 2797395,
+    "saved_copy": "scopes/us-oh/work/access/pjm-rtep-ohio.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/ohio.pdf",
+     "date": "2026-12-10T14:03:23",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "pjm-rtep-ohio"
+    },
+    {
+     "url": "pjm.com/-/media/dotcom/library/reports-notices/state-specific-reports/2025/ohio.pdf",
+     "date": "2026-12-10T14:03:26",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "pjm-rtep-ohio"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:03:26"
+  },
+  {
+   "source_id": "duke-ky-irp",
+   "source_name": "Duke Energy Kentucky 2024 resource plan case (Kentucky commission)",
+   "address": "https://psc.ky.gov/Case/ViewCaseFilings/2024-00197",
+   "role": "plans",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 1,
+    "proof_bytes": 258579,
+    "saved_copy": "scopes/us-oh/work/access/duke-ky-irp.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://psc.ky.gov/Case/ViewCaseFilings/2024-00197",
+     "date": "2026-12-10T14:03:26",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "duke-ky-irp"
+    },
+    {
+     "url": "psc.ky.gov/case/viewcasefilings/2024-00197",
+     "date": "2026-12-10T14:03:26",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "duke-ky-irp"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:03:26"
+  },
+  {
+   "source_id": "duke-in-irp",
+   "source_name": "Duke Energy Indiana 2024 resource plan (Indiana commission)",
+   "address": "https://in.gov/iurc/files/2024-dei-irp-executive-summary.pdf",
+   "role": "plans",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 43426240,
+    "items_listed_as_read": 3,
+    "proof_bytes": 10856560,
+    "saved_copy": "scopes/us-oh/work/access/duke-in-irp.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.in.gov/iurc/files/2024-dei-irp-executive-summary.pdf",
+     "date": "2026-12-10T14:03:26",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "duke-in-irp"
+    },
+    {
+     "url": "in.gov/iurc/files/2024-dei-irp-executive-summary.pdf",
+     "date": "2026-12-10T14:03:37",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "duke-in-irp"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:03:37"
+  },
+  {
+   "source_id": "buckeye-plan",
+   "source_name": "Buckeye Power resource planning presentation (Ohio Electric Cooperatives winter conference, February 2026)",
+   "address": "https://ohioec.org/sites/default/files/2026-02/Kevin_Resouce%20Planning_Winter_Conferece_26.pdf",
+   "role": "plans",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 4859128,
+    "items_listed_as_read": 2,
+    "proof_bytes": 1214782,
+    "saved_copy": "scopes/us-oh/work/access/buckeye-plan.pdf"
+   },
+   "routes_tried": [
+    {
+     "url": "https://ohioec.org/sites/default/files/2026-02/Kevin_Resouce%20Planning_Winter_Conferece_26.pdf",
+     "date": "2026-12-10T14:03:37",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route curl",
+     "origin": "access_proof",
+     "source_id": "buckeye-plan"
+    },
+    {
+     "url": "ohioec.org/sites/default/files/2026-02/kevin_resouce%20planning_winter_conferece_26.pdf",
+     "date": "2026-12-10T14:03:39",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "buckeye-plan"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:03:39"
+  },
+  {
+   "source_id": "amp-plan",
+   "source_name": "American Municipal Power 2025 Annual Report (integrated resource planning)",
+   "address": "https://www.amppartners.org/wp-content/uploads/2026/07/AMP-2025-Annual-Report.pdf",
+   "role": "plans",
+   "portal": false,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16072,
+    "items_listed_as_read": 3,
+    "proof_bytes": 35358,
+    "saved_copy": "scopes/us-oh/work/access/amp-plan.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.amppartners.org/wp-content/uploads/2026/07/AMP-2025-Annual-Report.pdf",
+     "date": "2026-12-10T14:03:39",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_impersonate, pdf_via_ladder",
+     "origin": "access_proof",
+     "source_id": "amp-plan"
+    },
+    {
+     "url": "amppartners.org/wp-content/uploads/2026/07/amp-2025-annual-report.pdf",
+     "date": "2026-12-10T14:03:40",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "amp-plan"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:03:40"
+  },
+  {
+   "source_id": "local-planning-records",
+   "source_name": "City, township and county commissioner records (agendas, packets, minutes, zoning, development and tax agreements)",
+   "address": "https://newalbanyohio.org/natural-gas-power/",
+   "role": "local_records",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 908,
+    "bytes_saved": 850408937,
+    "items_listed_as_read": 5,
+    "proof_bytes": 830145,
+    "saved_copy": "scopes/us-oh/work/access/local-planning-records.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://hilliardohio.civicweb.net/Portal/MeetingTypeList.aspx",
+     "date": "2026-12-10",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "Meeting list loads; the document search is a form post. City news pages on hilliardohio.gov were read instead.",
+     "origin": "attempt:hand",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.pikecountyohio.com/",
+     "date": "2026-12-10T09:17:16-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The domain is parked for sale; the real county site is pikecountyohcommissioners.gov.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://pikecountyohcommissioners.gov/",
+     "date": "2026-12-10T09:17:23-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "A script-built page with no agenda files in its text.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://lickingcounty.gov/depts/commissioners/default.htm",
+     "date": "2026-12-10T09:18:44-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "Lists the members and a calendar of meeting days, with no agenda or minutes files.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.unioncountyohio.gov/meetingdashboard",
+     "date": "2026-12-10T09:18:58-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "A script-built archive page with no document links in the text.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.plaincity.com/",
+     "date": "2026-12-10T09:19:05-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "Answers a 114-byte script redirect to every request.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.violettownship.org/",
+     "date": "2026-12-10T09:19:12-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "Answers a 114-byte script redirect to every request.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://oregonohio.org/",
+     "date": "2026-12-10T09:19:19-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "The site answered a 502 gateway error on 2026-12-10.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.columbus.gov/",
+     "date": "2026-12-10T09:19:26-05:00",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "Answers 403 to every plain request.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://hilliardohio.civicweb.net/Portal/MeetingSchedule.aspx",
+     "date": "2026-12-10T09:20:40-05:00",
+     "route": "fetch_ladder",
+     "result": "partial",
+     "detail": "A CivicWeb meeting portal that lists meetings through a script.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://newalbanyohio.org/natural-gas-power/",
+     "date": "2026-12-10T14:03:40",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_clearance",
+     "origin": "access_proof",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://pikecountyohcommissioners.gov/",
+     "date": "2026-12-10T09:18:30-05:00",
+     "route": "render",
+     "result": "partial",
+     "detail": "Chrome returns the same page with no meeting files listed.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.lickingcounty.gov/commissioners/minutes.htm",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "Commissioner pages return 404; the Mapsys portal is a script app with no listable index. The commissioners are a party in case 26-0627, so their position is in the stipulation.",
+     "origin": "attempt:hand",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.carrollcountyohio.gov",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "No connection on .gov or .org; .com is a chamber of commerce site.",
+     "origin": "attempt:hand",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://jerseytownshipohio.gov",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "No Jersey Township site connects at any address tried.",
+     "origin": "attempt:hand",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.jerometownship.org/wp-content/uploads/2025/06/062625-MM-Annual-Meeting-DRAFT.pdf",
+     "date": "2026-12-10T10:54:00-05:00",
+     "route": "host_variant",
+     "result": "ok",
+     "detail": "The first address alone opens the 2025 annual meeting minutes as a PDF; harvest_local.py now cuts a pasted link at the second address.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://piketonohio.gov/village-hall/agendas-meeting-minutes/",
+     "date": "2026-12-10T09:17:09-05:00",
+     "route": "site_api",
+     "result": "partial",
+     "detail": "Yearly minutes are single zip files; the WordPress media API lists the individual 2026 files.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.jerometownship.org/minutes/",
+     "date": "2026-12-10T09:16:41-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "The minutes page lists PDF links; 98 documents since 2024.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://pickawaycountyohio.gov/minutes/",
+     "date": "2026-12-10T09:16:48-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "The minutes page lists PDF links; 41 documents since 2024.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.co.fairfield.oh.us/COMMISH/fc-2026-Meeting-Agenda-Minutes.html",
+     "date": "2026-12-10T09:17:02-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "The commissioners' yearly pages list agenda and minutes PDFs; 384 documents.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.fayette-co-oh.com/AgendaCenter",
+     "date": "2026-12-10T09:17:55-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "The AgendaCenter search returns 213 agendas and minutes since 2024.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "newalbanyohio.org/natural-gas-power",
+     "date": "2026-12-10T14:03:47",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "908 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://oregonohio.org",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "oregonohio.org and oregonohio.gov return 502; Wayback has a September 2026 copy of the home page only.",
+     "origin": "attempt:hand",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "http://archive.org/wayback/available?url=https://www.jerometownship.org/wp-content/uploads/2025/06/062625-MM-Annual-Meeting-DRAFT.pdf",
+     "date": "2026-12-10T10:54:00-05:00",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "The Wayback lookup shows no snapshot of the document, which is not needed because the live address works.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://pikecountyohcommissioners.gov/",
+     "date": "2026-12-10T09:18:37-05:00",
+     "route": "search",
+     "result": "partial",
+     "detail": "A web search found the commissioners' site and no agenda or minutes files.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://lickingcounty.gov/depts/commissioners/default.htm",
+     "date": "2026-12-10T09:18:51-05:00",
+     "route": "search",
+     "result": "partial",
+     "detail": "A web search for Licking County commissioner agendas returned only news about OPSB approvals.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    },
+    {
+     "url": "https://www.google.com/search?q=Jersey+Township+Licking+County+Ohio+trustees+minutes",
+     "date": "2026-12-10T09:19:33-05:00",
+     "route": "search",
+     "result": "fail",
+     "detail": "A web search for Jersey Township trustee minutes found no township site, only news about the Neo project.",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "local-planning-records"
+    }
+   ],
+   "worked_via": "a harvester script (908 documents saved; access_check: access proof sample)",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10T10:54:00-05:00",
+     "detail": "The Wayback lookup shows no snapshot of the document, which is not needed because the live address works."
+    }
+   },
+   "other_copies": [],
+   "human_wall": "Licking County Commissioners, Jersey Township, Union County and Pike County Commissioners, Hilliard, Oregon, Wood County and Bowling Green, Carroll County, and Franklin County and Columbus post nothing a script can list (no site, a script-built page, a CivicWeb portal or a 403 to every request). They are named under not_posted in local_records.json with what to ask for. A person asks each clerk for the records that name the plant or lead in that county, Licking County (the Neo, PowerConneX, Socrates and EdgeConneX sites) and Pike County (Portsmouth Powered Land) first. No script signs in.",
+   "depends_on": [],
+   "date": "2026-12-10T14:03:47"
+  },
+  {
+   "source_id": "new-albany-media",
+   "source_name": "City of New Albany document library (WordPress media API)",
+   "address": "https://newalbanyohio.org/wp-json/wp/v2/media?per_page=5&mime_type=application/pdf",
+   "role": "",
+   "portal": true,
+   "section": "opened",
+   "read": {
+    "documents_saved": 4,
+    "bytes_saved": 16000,
+    "items_listed_as_read": 2,
+    "proof_bytes": 23637,
+    "saved_copy": "scopes/us-oh/work/access/new-albany-media.txt"
+   },
+   "routes_tried": [
+    {
+     "url": "https://newalbanyohio.org/wp-json/wp/v2/media?per_page=5&mime_type=application/pdf",
+     "date": "2026-12-10T14:03:47",
+     "route": "fetch_ladder",
+     "result": "ok",
+     "detail": "route cf_clearance",
+     "origin": "access_proof",
+     "source_id": "new-albany-media"
+    },
+    {
+     "url": "https://newalbanyohio.org/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf",
+     "date": "2026-12-10T09:16:34-05:00",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "The WordPress media API returns the council, planning commission and zoning appeals packets through the ladder (768 documents since 2024).",
+     "origin": "attempt:stage-a us-oh",
+     "source_id": "new-albany-media"
+    },
+    {
+     "url": "newalbanyohio.org/wp-json/wp/v2/media?per_page=5&mime_type=application/pdf",
+     "date": "2026-12-10T14:03:49",
+     "route": "harvester",
+     "result": "ok",
+     "detail": "4 documents saved; access_check: access proof sample",
+     "origin": "downloads",
+     "source_id": "new-albany-media"
+    }
+   ],
+   "worked_via": "a harvester script (4 documents saved; access_check: access proof sample)",
+   "archive": {},
+   "other_copies": [],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:03:49"
+  }
+ ],
+ "partial": [],
+ "could_not_open": [
+  {
+   "source_id": "",
+   "source_name": "cited page on alphastruxure.com",
+   "address": "https://alphastruxure.com/projects/millersport-energy-center/",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 404",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "A full Chrome load of the address also returns the site's Page not found screen with status 404.",
+     "origin": "attempt:hand",
+     "source_id": "alphastruxure-millersport"
+    },
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "The www form, the form without the trailing slash and the case-studies path all return 404.",
+     "origin": "attempt:hand",
+     "source_id": "alphastruxure-millersport"
+    },
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The site's search service at /wp-json/wp/v2/search?search=millersport returns an empty list, so no page by that name exists now.",
+     "origin": "attempt:hand",
+     "source_id": "alphastruxure-millersport"
+    },
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "2026-12-10T14:49:47",
+     "route": "wayback",
+     "result": "ok",
+     "detail": "5 saved copies",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph answers with a human check page, not a saved copy.",
+     "origin": "attempt:hand",
+     "source_id": "alphastruxure-millersport"
+    },
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "A Wayback Machine copy dated July 30, 2025 was read and cited. It says 480 MW combined cycle and engines, design stage, construction expected in 2026.",
+     "origin": "attempt:hand",
+     "source_id": "alphastruxure-millersport"
+    },
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: dead: The live page now answers not found. A saved copy exists and is cited next.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "ok",
+     "date": "2026-12-10T14:49:47",
+     "detail": "5 saved copies"
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.ph answers with a human check page, not a saved copy."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://alphastruxure.com/projects/millersport-energy-center/",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "A Wayback Machine copy dated July 30, 2025 was read and cited. It says 480 MW combined cycle and engines, design stage, construction expected in 2026.",
+     "origin": "attempt:hand",
+     "source_id": "alphastruxure-millersport"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:49:47",
+   "missing_routes": [],
+   "complete": true
+  },
+  {
+   "source_id": "",
+   "source_name": "cited page on citybiz.co",
+   "address": "https://www.citybiz.co/?p=939009",
+   "role": "",
+   "portal": false,
+   "section": "could_not_open",
+   "read": {
+    "documents_saved": 0,
+    "bytes_saved": 0,
+    "items_listed_as_read": 0,
+    "proof_bytes": null,
+    "saved_copy": ""
+   },
+   "routes_tried": [
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "2026-12-10T14:49:47",
+     "route": "fetch_ladder",
+     "result": "fail",
+     "detail": "HTTP 403",
+     "origin": "access_retry",
+     "source_id": ""
+    },
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "2026-12-10",
+     "route": "render",
+     "result": "fail",
+     "detail": "A full Chrome load stays on the Cloudflare Attention Required page with status 403.",
+     "origin": "attempt:hand",
+     "source_id": "citybiz-long-ridge"
+    },
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "2026-12-10",
+     "route": "host_variant",
+     "result": "fail",
+     "detail": "The form without www returns the same 403 Cloudflare page.",
+     "origin": "attempt:hand",
+     "source_id": "citybiz-long-ridge"
+    },
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "2026-12-10",
+     "route": "site_api",
+     "result": "fail",
+     "detail": "The site's wp-json posts address returns 403.",
+     "origin": "attempt:hand",
+     "source_id": "citybiz-long-ridge"
+    },
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "2026-12-10",
+     "route": "wayback",
+     "result": "fail",
+     "detail": "The Wayback availability lookup returns no snapshot for the address.",
+     "origin": "attempt:hand",
+     "source_id": "citybiz-long-ridge"
+    },
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "2026-12-10",
+     "route": "archive_today",
+     "result": "fail",
+     "detail": "archive.ph answers with a human check page, not a saved copy.",
+     "origin": "attempt:hand",
+     "source_id": "citybiz-long-ridge"
+    },
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The same news is in MARA's press release of November 30, 2026 and in a Crypto Briefing article, both read and cited.",
+     "origin": "attempt:hand",
+     "source_id": "citybiz-long-ridge"
+    },
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "",
+     "route": "search",
+     "result": "fail",
+     "detail": "agent gave up: blocked: The site answers 403 with a Cloudflare check to a plain fetch, to the clearance route and to a full Chrome load, and the Wayback Machine holds no copy. The sale is covered by a MARA press release and Crypto Briefing instead.",
+     "origin": "shard",
+     "source_id": ""
+    }
+   ],
+   "worked_via": "",
+   "archive": {
+    "wayback": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "The Wayback availability lookup returns no snapshot for the address."
+    },
+    "archive_today": {
+     "result": "fail",
+     "date": "2026-12-10",
+     "detail": "archive.ph answers with a human check page, not a saved copy."
+    }
+   },
+   "other_copies": [
+    {
+     "url": "https://www.citybiz.co/?p=939009",
+     "date": "2026-12-10",
+     "route": "other_copy",
+     "result": "ok",
+     "detail": "The same news is in MARA's press release of November 30, 2026 and in a Crypto Briefing article, both read and cited.",
+     "origin": "attempt:hand",
+     "source_id": "citybiz-long-ridge"
+    }
+   ],
+   "human_wall": "",
+   "depends_on": [],
+   "date": "2026-12-10T14:49:47",
+   "missing_routes": [],
+   "complete": true
+  }
+ ],
+ "staging_newest": "2026-12-10T15:09:50"
+}

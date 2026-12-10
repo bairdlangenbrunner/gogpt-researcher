@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "plant_id": "L100000402431",
+  "plant_name": "South Field Energy power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:15:39-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403847",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists generators SFCT1 and SFST1 at plant 60356 as operating, with 344.4 MW and 260.8 MW, operating year 2021 and no planned retirement. I found no retirement, mothballing or owner change. EIA owner name is South Field Energy, LLC. The Ohio EPA proposed permit P0136952 (https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3335050) describes a 1182 MW combined-cycle gas turbine facility and does not mention backup or emergency generation, so no document states Backup Power and I left it unchanged."
+  },
+  {
+   "gem_unit_id": "G100000411212",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) lists generators SFCT2 and SFST2 at plant 60356 as operating, with 344.4 MW and 260.8 MW, operating year 2021 and no planned retirement. I found no retirement, mothballing or owner change. EIA owner name is South Field Energy, LLC. The Ohio EPA proposed permit P0136952 (https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3335050) describes a 1182 MW combined-cycle gas turbine facility and does not mention backup or emergency generation, so no document states Backup Power and I left it unchanged."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Read the Operating sheet rows for plant 60356: all four generators status OP, no planned retirement."
+  },
+  {
+   "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3335050",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Proposed permit text names the plant and describes a combined-cycle facility; no backup generation mentioned."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "plant_id": "L100001083721",
+  "plant_name": "CPV Walker Energy Center",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:14:12-05:00",
+  "done": true,
+  "urls_attempted": 10,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094864",
+   "unit_name": "1",
+   "findings": {
+    "Start year": {
+     "value": "2031",
+     "refs": [
+      "https://newprojectmedia.com/?p=18967"
+     ],
+     "verifications": [
+      {
+       "url": "https://newprojectmedia.com/?p=18967",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Start year:\n- Open the news story at https://newprojectmedia.com/?p=18967. It says CPV told the Power Siting Board 'construction targeted to begin in the second quarter of 2028 and completion in the fourth quarter of 2031'.\n- The developer's page at https://cpv.com/our-fleet/cpv-walker-energy-center/ gives 'Est. Start of Construction: Q2 2028' and no operating date. The database holds 2028, which is the construction start, not the operating year.\n- The EIP data of July 2026 and the PJM queue entry C01-1092, which lists 2031-06-01, agree with 2031. So 2031 is the current operating year.\n- The human adds a scheduled event with Event Year 2031 and Source Year 2026. The existing 2028 entry is not changed."
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://cpv.com/our-fleet/cpv-walker-energy-center/"
+     ],
+     "verifications": [
+      {
+       "url": "https://cpv.com/our-fleet/cpv-walker-energy-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "Backup Power:\n- The developer's page at https://cpv.com/our-fleet/cpv-walker-energy-center/ says the plant 'would provide a source of dependable, dispatchable generation to the region'. It is a grid plant with no data center or backup role.\n- The value 'no' stays."
+    }
+   },
+   "not_found": [
+    "Equipment Manufacturer/Model",
+    "Operator(s)",
+    "CHP",
+    "Latest Activity"
+   ],
+   "notes": "Equipment Manufacturer/Model: the developer's page, the Power Siting Board case page and the news story name no turbine maker. The Power Siting Board filings I read name none either. Status stays announced because only pre-application letters are filed. The first is dated April 7, 2026 and a second is dated November 18, 2026, and the formal application has not been found. Latest Activity is left alone because the project is moving."
+  }
+ ],
+ "plant_findings": {
+  "City": {
+   "value": "Jeffersonville",
+   "refs": [
+    "https://newprojectmedia.com/?p=18967",
+    "https://opsb.ohio.gov/cases/26-0353-el-bgn"
+   ],
+   "verifications": [
+    {
+     "url": "https://newprojectmedia.com/?p=18967",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://opsb.ohio.gov/cases/26-0353-el-bgn",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "City:\n- The news story at https://newprojectmedia.com/?p=18967 opens by calling the plant a combined-cycle gas plant 'in Jeffersonville, Ohio'.\n- The Board case page at https://opsb.ohio.gov/cases/26-0353-el-bgn says the project is in Jefferson Township, Fayette County, and its public meetings are at the Jeffersonville Masonic Lodge, 23 S. Main St, Jeffersonville, Ohio 43128.\n- Jeffersonville is the nearest town, so I use it as the City."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001094864",
+   "concern_type": "location",
+   "question": "Where exactly is the CPV Walker site in Jefferson Township?",
+   "finding": "No document I read gives a street address or parcel for the site. The Board case page at https://opsb.ohio.gov/cases/26-0353-el-bgn and the developer page at https://cpv.com/our-fleet/cpv-walker-energy-center/ say only Jefferson Township, Fayette County, about 150 acres, with maps shown at public meetings.",
+   "recommendation": "Leave the point at 39.63529, -83.52186 as approximate until the formal application gives a site map or parcel.",
+   "note": "I read the pre-application letters of April 7 and November 18, 2026 and the mailing lists filed on December 10, 2026 in case 26-0353-EL-BGN from the saved harvest copies. The lists name neighbors on State Route 41 NW and Lampe Road and the geocoder found no match for them. The Ohio docketing site refused a recheck, so those filings are not in the verified list. I did not look at a satellite image because there is no stated point to check.",
+   "refs": [
+    "https://opsb.ohio.gov/cases/26-0353-el-bgn",
+    "https://cpv.com/our-fleet/cpv-walker-energy-center/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://newprojectmedia.com/?p=18967",
+   "used_for": [
+    "Start year",
+    "City"
+   ],
+   "outcome": "verified",
+   "note": "News story on the pre-application filing."
+  },
+  {
+   "url": "https://cpv.com/our-fleet/cpv-walker-energy-center/",
+   "used_for": [
+    "Backup Power",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, still loads."
+  },
+  {
+   "url": "https://opsb.ohio.gov/cases/26-0353-el-bgn",
+   "used_for": [
+    "City",
+    "Location accuracy"
+   ],
+   "outcome": "verified",
+   "note": "Board case page for 26-0353-EL-BGN."
+  },
+  {
+   "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=3fb341c8-d9a0-4704-a87c-33e3dcfa2fb1",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "The record page loads in a real browser. It shows a notice filed 12/10/2026 in case 26-0353-EL-BGN, 'Notice of Proof of Compliance with OAC 4906-0-03(B)(1) (Publication Notice PIM 2)', 4 pages. The construction and completion quarters came from a saved copy of the PDF, which is behind a captcha."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/8c5ea303-f456-4c22-baf0-7b6d476c0aa7",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "The page opens in a real browser but only shows 'Loading' or a not found message where the facility data should be. A plain fetch returns an empty page frame. The site's data comes from a service that needs a key, so no value could be read from it. Nothing was cited from it."
+  }
+ ]
+}

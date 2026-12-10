@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "plant_id": "L100000402035",
+  "plant_name": "Tait Electric generating station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000403049",
+   "unit_name": "GT1",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 still lists this unit as operating with no planned retirement. I found no document that states whether the unit is backup power, so that field is left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000403050",
+   "unit_name": "GT2",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 still lists this unit as operating with no planned retirement. I found no document that states whether the unit is backup power, so that field is left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000403051",
+   "unit_name": "GT3",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 still lists this unit as operating with no planned retirement. I found no document that states whether the unit is backup power, so that field is left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000403056",
+   "unit_name": "GT4",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 still lists this unit as operating with no planned retirement. I found no document that states whether the unit is backup power, so that field is left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000403057",
+   "unit_name": "GT5",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 still lists this unit as operating with no planned retirement. I found no document that states whether the unit is backup power, so that field is left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000403058",
+   "unit_name": "GT6",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 still lists this unit as operating with no planned retirement. I found no document that states whether the unit is backup power, so that field is left unchanged."
+  },
+  {
+   "gem_unit_id": "G100000403059",
+   "unit_name": "GT7",
+   "findings": {},
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "The EIA-860M table for October 2026 still lists this unit as operating with no planned retirement. I found no document that states whether the unit is backup power, so that field is left unchanged."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000403049",
+   "concern_type": "Owner(s)",
+   "question": "Should the Tait owner change from Rockland Capital LP to a Hull Street Energy company?",
+   "finding": "A Power magazine article from August 26, 2026 says Hull Street Energy bought the Tait Electric Generating Station from Rockland Capital. A Houlihan Lokey deal page says the sale closed on August 25, 2026. Neither source names the exact company that now holds the plant.",
+   "recommendation": "Find the buying company that holds Tait, for example in a Hull Street Energy press release or an EIA ownership filing, then change the owner on all seven units to that company at 100 percent.",
+   "note": "Power magazine article: https://www.powermag.com/hull-street-acquires-two-pjm-based-power-stations-from-rockland-capital/ . It says the 586 MW dual-fuel Tait station is part of Hull Street's GridFlex Portfolio and that terms were not disclosed. Houlihan Lokey page: https://hl.com/about-us/transactions/rockland-capital-hull-street-energy/ . The entity lookup shows Hull Street Energy already exists in the entity system. The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx still shows Kimura Power LLC as the utility on the Operating sheet for plant 2847, which is the operator rather than the owner. The units remain operating.",
+   "refs": [
+    "https://www.powermag.com/hull-street-acquires-two-pjm-based-power-stations-from-rockland-capital/",
+    "https://hl.com/about-us/transactions/rockland-capital-hull-street-energy/"
+   ],
+   "proposed_value": {
+    "Owner(s)": "Hull Street Energy [100%]"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Hull Street Energy",
+   "role": "owner",
+   "lookup_result": "The local lookup found nothing, but the database lookup shows Hull Street Energy already exists in the entity system, so reuse it."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Plant 2847, generators GT1 to GT7, status OP, nameplate 103.5, 106.1, 84.2, 94.0, 94.0, 94.0, 94.0 MW, no planned retirement. Four 2.7 MW diesel engines IC1 to IC4 also listed, under threshold."
+  },
+  {
+   "url": "https://www.powermag.com/hull-street-acquires-two-pjm-based-power-stations-from-rockland-capital/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Sale to Hull Street Energy announced August 26, 2026."
+  },
+  {
+   "url": "https://hl.com/about-us/transactions/rockland-capital-hull-street-energy/",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Sale closed August 25, 2026."
+  }
+ ]
+}

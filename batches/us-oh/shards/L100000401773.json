@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "plant_id": "L100000401773",
+  "plant_name": "Carroll County Energy power station",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000402079",
+   "unit_name": "CCE1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EIA-860M table for October 2026, released November 24, 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx), sheet Operating, lists this plant as operating. Plant 59773 (Carroll County Energy), generators CGT1 and CGT2 at 235.5 MW each and SGT1 at 361.3 MW, all status operating, unit code CCE1, operating December 2017, no planned retirement. The file is a spreadsheet, so I read the rows by hand. This confirms the unit is still operating. No retirement, planned retirement or mothballing is shown."
+    }
+   },
+   "not_found": [
+    "Backup Power"
+   ],
+   "notes": "Still operating per the EIA-860M table for October 2026. The three generators total 832.3 MW against 832.0 MW in GEM, which is within rounding. No retirement or owner change was found. Backup Power is currently no and its data source is empty. The EIA-860M table does not have a backup power column, and I found no document that states whether the unit is backup power. I did not search beyond the EIA files because the brief limits this check to confirming operation."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Spreadsheet read by hand; plant 59773 unit CCE1 operating."
+  }
+ ]
+}

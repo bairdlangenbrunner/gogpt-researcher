@@ -1,0 +1,310 @@
+{
+ "meta": {
+  "plant_id": "L100001046579",
+  "plant_name": "PowerConneX I and II New Albany Energy Center",
+  "state": "Ohio",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-12-10T14:13:08-05:00",
+  "done": true,
+  "urls_attempted": 12,
+  "urls_verified": 7
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001052781",
+   "unit_name": "PCX I",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.edgeconnex.com/pcx-new-albany-energy-center/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The owner's project page at https://www.edgeconnex.com/pcx-new-albany-energy-center/ says under Project Status: 'Construction started in September 2025 and is ongoing.'",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2025,
+       "period": "September",
+       "sources": [
+        "https://www.edgeconnex.com/pcx-new-albany-energy-center/"
+       ],
+       "note": "the owner's project page says construction started in September 2025"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Dec 10 2026 check: the owner's project page still says construction began in September 2025 and is ongoing. The first engine set is expected to reach commercial operation as early as September 2026 and all engines by February 2027.",
+     "refs": [
+      "https://www.edgeconnex.com/pcx-new-albany-energy-center/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status and dates:\n- Open https://www.edgeconnex.com/pcx-new-albany-energy-center/ and read Project Status: 'Construction started in September 2025 and is ongoing. Anticipate reaching commercial operations as early as September 2026, for the first engine set. Commercial operations will be fully reached for all engines by February 2027.'\n- This gives the missing date for the construction step: September 2025.\n- The Ohio Power Siting Board certified the project on July 22, 2025 under case 25-90-EL-BLN, per the same page. A certificate only allows construction, so it is not used as the construction date.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2025,
+       "period": "September",
+       "sources": [
+        "https://www.edgeconnex.com/pcx-new-albany-energy-center/"
+       ],
+       "note": "the owner's project page says construction started in September 2025"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+      "https://www.edgeconnex.com/pcx-new-albany-energy-center/"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- The Ohio EPA permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275 describes the engines as 'non-emergency'.\n- The project page at https://www.edgeconnex.com/pcx-new-albany-energy-center/ says the plant is 'a primary source of electricity to a data center on the same site'.\n- So the engines supply routine power and are not backup. GEM's value of no is right."
+    },
+    "Number Of Engines": {
+     "value": "32",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Number of engines:\n- Open the Ohio EPA final permit-to-install P0137967 for the EdgeConneX New Albany Energy Center at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275. The permit description on the authorization page reads 'Initial PTI for 47 non-emergency natural gas-fired engines and 16 natural gas-fueled linear generators'. The equipment table lists P001 to P004 as Jenbacher JGC 620 engines, P005 to P032 as Jenbacher JGC 624 engines and P033 to P047 as Wartsila 18V50SG engines of 19,260 kW. \n- That makes 32 Jenbacher engines (4 plus 28). The 16 linear generators are a separate kind of equipment and are not counted here.\n- Capacity Per Engine stays blank because the engines are two different sizes."
+    }
+   },
+   "not_found": [
+    "Operator(s)",
+    "Capacity Per Engine"
+   ],
+   "notes": "The status of construction is right. The owner's project page says construction started in September 2025. The Ohio EPA permit matches GEM's engine models and counts, so no fleet value changes except the engine count, which was blank. The latest permit found is the final permit-to-install P0137967 from August 19, 2025. No newer permit for this plant turned up in the harvest. No operator is named in the documents read."
+  },
+  {
+   "gem_unit_id": "G100001052782",
+   "unit_name": "PCX II",
+   "findings": {
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The owner's project page at https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/ says under Project Status: 'Construction started in November 2025 and is ongoing.'",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/"
+       ],
+       "note": "the owner's project page says construction started in November 2025"
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "Dec 10 2026 check: the owner's project page says construction started in November 2025 and is ongoing. The first engine set is expected as early as December 2026 and all engines as early as June 2027. Engine deliveries began in June 2026.",
+     "refs": [
+      "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Status and dates:\n- Open https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/ and read Project Status: 'Construction started in November 2025 and is ongoing. Anticipate reaching commercial operations for first engine set as early as December 2026. Full operations will be reached for all engines as early as June 2027.'\n- The same page lists 'Anticipated Superload Deliveries' with Engine #1 on June 10, 2026.\n- The page says the Ohio Power Siting Board certificate was granted on November 20, 2025 under case 25-302-EL-BGN. A certificate only allows construction, so it is not used as the construction date. The case page is at https://opsb.ohio.gov/cases/25-302-el-bgn.",
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2025,
+       "period": "November",
+       "sources": [
+        "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/"
+       ],
+       "note": "the owner's project page says construction started in November 2025"
+      }
+     ]
+    },
+    "Backup Power": {
+     "value": "no",
+     "refs": [
+      "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+      "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/"
+     ],
+     "verifications": [
+      {
+       "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Backup power:\n- The Ohio EPA permit at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275 describes the engines as 'non-emergency', and the Wartsila 18V50SG engines are P033 to P047.\n- The project page at https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/ says the plant is 'a primary source of electricity to a data center on the same site'.\n- So the engines supply routine power. GEM's value of no is right."
+    }
+   },
+   "not_found": [],
+   "notes": "The status of construction is right. EIP Oil and Gas Watch shows proposed, but its page is drawn by scripts and could not be read, and the owner's project page and the siting board case show certificate and construction. The permit lists 15 Wartsila 18V50SG engines at 19,260 kW each, which matches GEM's 15 engines. The engine rating in GEM is 18.8 MW, the electrical figure, so it stays."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001052782",
+   "concern_type": "Status",
+   "question": "Is the EIP listing of PowerConneX II as proposed out of date?",
+   "finding": "The owner's project page at https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/ says construction started in November 2025 and engine deliveries began in June 2026. The siting board case page at https://opsb.ohio.gov/cases/25-302-el-bgn shows the certificate case. The EIP page at https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1ft0 is drawn by scripts and could not be read.",
+   "recommendation": "Leave the status as construction, because the Environmental Integrity Project listing is most likely behind. No change is needed.",
+   "note": "I tried the page through the repo fetcher and it returned only an empty shell. I did not find a second way to read EIP's own source list.",
+   "refs": [
+    "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+    "https://opsb.ohio.gov/cases/25-302-el-bgn"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001052781",
+   "concern_type": "scope",
+   "question": "Should PowerConneX I and II be one plant or two, given the shared site and permit?",
+   "finding": "One Ohio EPA permit, P0137967 at https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275, covers all 47 engines and 16 linear generators. The siting board treats them as two cases, 25-90-EL-BLN and 25-302-EL-BGN.",
+   "recommendation": "Keep the two units under one plant, as GEM has it. Ask the project manager only if the team wants one plant per siting case.",
+   "note": "The earlier researcher left a note asking the same thing. Nothing found changes the split.",
+   "refs": [
+    "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+    "https://opsb.ohio.gov/cases/25-302-el-bgn"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center/",
+   "used_for": [
+    "Status Detail",
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through browser impersonation."
+  },
+  {
+   "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+   "used_for": [
+    "Status Detail",
+    "Backup Power",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through browser impersonation."
+  },
+  {
+   "url": "https://h14221.hylandcloudgov.com/PublicPortal/ViewDocument.aspx?docid=3798275",
+   "used_for": [
+    "Number Of Engines",
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": "Final permit-to-install P0137967 read as text. Documents 3802891 is only a response to comments and did not carry the equipment table."
+  },
+  {
+   "url": "https://opsb.ohio.gov/cases/25-302-el-bgn",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Case page, plant name found."
+  },
+  {
+   "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=13374189-fa0d-48f3-a842-e6dea4e7a242",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "The record page loads in a real browser. It shows a notice filed 6/16/2026 in case 25-0302-EL-BGN, 'Notice of Certificate Compliance with Condition 7 - Oversize Permits', 16 pages, filed for PowerConneX New Albany 2, LLC. The PDF behind it is served only to a person who passes a captcha, so the hauling permit detail came from a saved copy of the letter."
+  },
+  {
+   "url": "https://dis.puc.state.oh.us/DocumentRecord.aspx?DocID=f13a31dd-7259-41ad-baf0-221d5137f9ce",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "The record page loads in a real browser. It shows a notice filed 2/12/2026 in case 25-0302-EL-BGN, 'Notice of Proof of Compliance Certificate Condition 21 - Final Transportation Plan', 8 pages. The PDF is served only to a person who passes a captcha, so the engine delivery dates came from a saved copy of the plan."
+  },
+  {
+   "url": "https://oilandgaswatch.org/facility/rec_d4f1u60q7easr8ra1ft0",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "The page opens in a real browser but only shows 'Loading' or a not found message where the facility data should be. A plain fetch returns an empty page frame. The site's data comes from a service that needs a key, so no value could be read from it. Nothing was cited from it."
+  },
+  {
+   "url": "https://www.pjm.com/planning/m/cycle-service-request-status",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "The harvest's PJM entry C01-1308 shows 428.588 MW with service in 2031 and is shared by both plants. It does not match this plant's size or dates, so I did not use it."
+  }
+ ]
+}
