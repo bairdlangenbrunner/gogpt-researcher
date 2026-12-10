@@ -1,10 +1,14 @@
 # New Jersey: what only a person can do
 
-Batch of 2026-12-09, run unattended for Warda Ajaz. Packet `gogpt_batch_20261209_1646_ET_us-nj_update`. Review page: Warda's page (https://claude.ai/artifact/B9g8VUdugkTsH36djPwqzU), New Jersey section. No New Jersey row was updated this cycle, so there was no earlier work of Warda's to protect.
+Batch of 2026-12-09, run unattended for Warda Ajaz. Packet `gogpt_batch_20261210_0817_ET_us-nj_update`. Review page: Warda's page (https://claude.ai/artifact/B9g8VUdugkTsH36djPwqzU), New Jersey section. No New Jersey row was updated this cycle, so there was no earlier work of Warda's to protect.
+
+## Synced with the database on 2026-12-10
+
+Rebuilt 2026-12-10 against that morning's export. Warda added DataOne Vineland and Forked River on 2026-12-09, so those two adds were moved to `staging/applied_in_db.json`. Where her entries differ from this research, the batch now carries: Forked River units 1 and 2 to retired in May 2026 (she entered them operating; PJM letters and PJM's deactivation file), the DataOne Vineland point moved from Howell Township to 3963 South Lincoln Avenue in Vineland, and two questions on DataOne Vineland (owner DataOne Vineland LLC rather than the tenant Nebius; three units by engine phase rather than one).
 
 ## Most important
 
-1. Five new plants. DataOne Vineland: 62 Caterpillar gas engines, 122.9 MW, operating; the state fined the owner on 2026-09-22 for running them without an air permit; the Microsoft campus is the same site, and its fuel cells are not tracked. The Passaic Valley Sewerage Commission standby plant in Newark: three turbines, 84 MW, pre-construction, construction halted by a court stay. Forked River (retired May 2026) and Carlls Corner (retired June 2024), two peakers GEM lacked. JVS Energy Parlin, from PJM queue request C01-1075.
+1. Three new plants. The Passaic Valley Sewerage Commission standby plant in Newark: three turbines, 84 MW, pre-construction, construction halted by a court stay. Carlls Corner (retired June 2024), a peaker GEM lacked. JVS Energy Parlin, from PJM queue request C01-1075. DataOne Vineland and Forked River were also found but Warda has since added both; see the section above for where her entries differ.
 2. Two new units from PJM requests: C01-1086 at Sewaren (1,389 MW) and C01-1495 at Linden (750 MW).
 3. Owners change at Newark (Hartree Partners), and at Bergen, Burlington and Kearny (Parkway Generation Operating); Sewaren goes to a Parkway company proposed as a new entity.
 4. Open database comments: Red Oak, Ocean Peaking and Bayonne each get one card. The sales were announced or approved, but no closing was found.

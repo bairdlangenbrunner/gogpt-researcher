@@ -1,0 +1,551 @@
+{
+ "meta": {
+  "about": "staged edits found already applied in the GEM database by hand; kept out of the review page and the actions workbook"
+ },
+ "records": [
+  {
+   "plant_name": "Forked River power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "New Jersey",
+    "Local area (taluk, county)": "Ocean",
+    "City": "Lacey",
+    "Latitude": "39.8154",
+    "Longitude": "-74.2098",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Forked River Power [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=39.8154,-74.2098",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ],
+    "Owners Data Source": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, Forked River, owner Forked River Power, LLC, Ocean County. Generator 1 and generator 2 are each 38.4 MW natural gas fired combustion turbines, operating since June and July 1989, status operating, latitude 39.8154 and longitude -74.2098. The verifier passed on Forked River."
+    },
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Letter of February 18, 2026 from Forked River Power LLC to PJM. It says the facility will deactivate and retire on June 1, 2026 and that formal notice will follow once the deactivation is complete. The verifier passed on June 1, 2026 and Forked River."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=39.8154,-74.2098",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at the EIA coordinates for Forked River, 39.8154 and -74.2098. Accuracy is approximate."
+    },
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Letter from Forked River Power LLC to PJM revising the deactivation date. It says both units deactivate at 23:59:59 on May 12, 2026. The verifier passed on May 12, 2026 and Forked River."
+    },
+    {
+     "url": "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "PJM's generation deactivation data file, the file behind PJM's deactivations page, read 2026-12-09. Records Forked River Unit 1 (34 MW) and Forked River Unit 2 (31 MW), status Deactivated Generator, actual deactivation date 5/12/2026. The verifier passed on Forked River Unit 1."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "retired",
+     "year": "2026",
+     "period": "May",
+     "sources": [
+      "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+      "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
+     ]
+    }
+   ],
+   "not_found": {
+    "Equipment Manufacturer/Model": "Searched the EIA file, the PJM notices and the owner's letters; none names the turbine model."
+   },
+   "researcher_notes": "The EIA monthly generator file for October 2026, https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant ID 7138, lists Forked River Power, LLC with two natural gas combustion turbines of 38.4 megawatts each, 76.8 megawatts, at Forked River in Lacey Township, Ocean County. Generator 1 started in June 1989 and generator 2 in July 1989. GEM has no plant here. The duplicate check found no GEM plant within 6 kilometers, no plant with Forked River or Lacey in its name and no GEM plant carrying EIA plant 7138, in the gas and oil list or in the coal and bioenergy list. Each turbine is under 50 megawatts. The two are an identical pair, so they are counted as one set of 76.8 megawatts, as GEM does for other pairs of small turbines. The owner wrote to PJM on February 18, 2026, https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf, that the plant would deactivate and retire on June 1, 2026. A later letter, https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf, moved the date to 23:59:59 on May 12, 2026 for both units. PJM had found no reliability problem in its letter of May 30, 2025, https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-unit-2-pjm-response.pdf. The EIA file of October 2026 still lists both units as operating, so it lags the owner's notice. PJM's own deactivation data file, https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml, records Forked River Unit 1 and Unit 2 as deactivated with an actual date of May 12, 2026. So the owner's letter and PJM's record agree on retirement in May 2026. Both are posted on PJM's site, so the value is kept at medium rather than high. The owner is the existing GEM entity Forked River Power. Another research pass names MPH Forked River LLC, a Hull Street Energy company, as the parent; that name is not entered. The point is the EIA coordinate pair.",
+   "action": "Create the Forked River power station with two unit rows, both retired in May 2026.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "retired",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.4",
+      "Start year": "1989",
+      "Retired year": "2026"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+       "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Retired Year Data Source": [
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+       "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, Forked River, owner Forked River Power, LLC, Ocean County. Generator 1 and generator 2 are each 38.4 MW natural gas fired combustion turbines, operating since June and July 1989, status operating, latitude 39.8154 and longitude -74.2098. The verifier passed on Forked River."
+      },
+      {
+       "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Letter from Forked River Power LLC to PJM revising the deactivation date. It says both units deactivate at 23:59:59 on May 12, 2026. The verifier passed on May 12, 2026 and Forked River."
+      },
+      {
+       "url": "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "PJM's generation deactivation data file, the file behind PJM's deactivations page, read 2026-12-09. Records Forked River Unit 1 (34 MW) and Forked River Unit 2 (31 MW), status Deactivated Generator, actual deactivation date 5/12/2026. The verifier passed on Forked River Unit 1."
+      },
+      {
+       "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Letter of February 18, 2026 from Forked River Power LLC to PJM. It says the facility will deactivate and retire on June 1, 2026 and that formal notice will follow once the deactivation is complete. The verifier passed on June 1, 2026 and Forked River."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1989",
+       "period": "June",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+        "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
+       ]
+      },
+      {
+       "status": "retired",
+       "year": "2026",
+       "period": "May",
+       "sources": [
+        "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+        "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, generator 1: 38.4 megawatts, natural gas fired combustion turbine, operating since June 1989. The owner's revision letter to PJM, https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf, says the unit deactivated at 23:59:59 on May 12, 2026, so Status is retired and Retired year is 2026."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "retired",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "38.4",
+      "Start year": "1989",
+      "Retired year": "2026"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Status Data Source": [
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+       "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Capacity Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Start Year Data Source": [
+       "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      ],
+      "Retired Year Data Source": [
+       "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+       "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, Forked River, owner Forked River Power, LLC, Ocean County. Generator 1 and generator 2 are each 38.4 MW natural gas fired combustion turbines, operating since June and July 1989, status operating, latitude 39.8154 and longitude -74.2098. The verifier passed on Forked River."
+      },
+      {
+       "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Letter from Forked River Power LLC to PJM revising the deactivation date. It says both units deactivate at 23:59:59 on May 12, 2026. The verifier passed on May 12, 2026 and Forked River."
+      },
+      {
+       "url": "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "PJM's generation deactivation data file, the file behind PJM's deactivations page, read 2026-12-09. Records Forked River Unit 1 (34 MW) and Forked River Unit 2 (31 MW), status Deactivated Generator, actual deactivation date 5/12/2026. The verifier passed on Forked River Unit 1."
+      },
+      {
+       "url": "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-unit-1-update.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Letter of February 18, 2026 from Forked River Power LLC to PJM. It says the facility will deactivate and retire on June 1, 2026 and that formal notice will follow once the deactivation is complete. The verifier passed on June 1, 2026 and Forked River."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "1989",
+       "period": "July",
+       "sources": [
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+        "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
+       ]
+      },
+      {
+       "status": "retired",
+       "year": "2026",
+       "period": "May",
+       "sources": [
+        "https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf",
+        "https://www.pjm.com/pjmfiles/media/planning/gen-deactivation-data/GenDeactivationUnits.xml"
+       ]
+      }
+     ],
+     "researcher_notes": "EIA monthly generator file for October 2026, Operating sheet, plant ID 7138, generator 2: 38.4 megawatts, natural gas fired combustion turbine, operating since July 1989. The owner's revision letter to PJM, https://www.pjm.com/-/media/DotCom/planning/gen-retire/deactivation-notices/forked-river-1-2-deactivation-date-revision.pdf, says the unit deactivated at 23:59:59 on May 12, 2026, so Status is retired and Retired year is 2026."
+    }
+   ],
+   "record_id": "us-nj:new:forked-river-power-station",
+   "applied_note": "Warda Ajaz added this plant as L100001090440 on 2026-12-09, found in the export of 2026-12-10; where her values differ from this research, the batch now has an edit or a question on her plant"
+  },
+  {
+   "plant_name": "DataOne Vineland Data Center power station",
+   "gem_plant_id": "",
+   "country": "United States",
+   "fields": {
+    "State/Province": "New Jersey",
+    "Local area (taluk, county)": "Cumberland",
+    "City": "Vineland",
+    "Other Name(s)": "DataOne Vineland; Nebius Vineland data center",
+    "Latitude": "39.42819",
+    "Longitude": "-75.01846",
+    "Location accuracy": "approximate",
+    "Owner(s)": "DataOne Vineland LLC [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=39.42819,-75.01846",
+     "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+    ],
+    "Owners Data Source": [
+     "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+    ],
+    "links": [
+     "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+     "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+     "https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+    },
+    {
+     "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+    },
+    {
+     "url": "https://www.enr.com/articles/63694-nj-fines-data-center-1m-over-123-mw-of-unpermitted-generation",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Engineering News-Record article of September 23, 2026 on the state penalty. It says the state found 62 Caterpillar G3516H engines rated at 1,982 kW each, about 122.9 MW in all, and that the permanent power is planned as Bloom Energy fuel cells. The verifier passed on 1,982 kW and 62 Caterpillar."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=39.42819,-75.01846",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Google Maps pin at the Census address point for 3963 South Lincoln Avenue, Vineland, 39.42819 and -75.01846. The point is an address match, not a parcel or an image check, so the accuracy is approximate."
+    },
+    {
+     "url": "https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "New Jersey Monitor article of December 3, 2026: the company asked the Department of Environmental Protection in November for permission to run 58 generators full-time until fuel cells are running, and the department is letting them run while it decides."
+    }
+   ],
+   "tier": "high",
+   "checks": [
+    39
+   ],
+   "irp": false,
+   "milestones": [
+    {
+     "status": "operating",
+     "year": "2025",
+     "period": "October",
+     "sources": [
+      "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+     ]
+    }
+   ],
+   "not_found": {
+    "Retired year": "Not applicable, the engines are running."
+   },
+   "researcher_notes": "A New Jersey Department of Environmental Protection order of September 22, 2026, https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf, finds that DataOne installed and operated sixty-two Caterpillar G3516H natural gas engines at 3963 South Lincoln Avenue in Vineland without an air permit. Each engine is rated 1,982 kilowatts, so the fleet is 122.9 megawatts. The order is on pages 1 and 2, findings 2a and 2b, and the fine is $1,072,000. The Sustain SJ notice of intent to sue, https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf, page 1, says the engines came in three groups. Unit 1 is the sixteen Phase I engines, running by October 13, 2025. Unit 2 is the sixteen Phase II engines, running by February 4, 2026. Unit 3 is the thirty Phase III engines, running by June 23, 2026. The company says the engines are a temporary supply until Bloom Energy fuel cells run the site, but the order treats them as installed and operating, and the notice says the company plans to keep forty-six of them. They supply the site's routine power in the documents read, so Backup Power is no. The company asked for a hearing on October 9, 2026 and has contested the order. It had a deadline of November 6, 2026 to apply for permits. The notice says a first plan for thirty-two Bergen engines was withdrawn on May 27, 2026 and a fuel cell plan took its place. Fuel cells are not tracked and no fuel cell is entered. The owner is DataOne Vineland LLC, named in the notice as the company that owns the site. It is not in the GEM entity system. Nebius is the tenant and is not entered as an owner. The point is the federal Census address match for the street address in the order. No source gives a plant start year other than the first engine start. The Microsoft data center reported for Vineland is this same site at 3963 South Lincoln Avenue, so it is not added twice. Status follows the manual's ladder: the order says the engines were installed and run, so the units are operating even though no air permit was issued. The newest news, a New Jersey Monitor article of December 3, 2026, https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/, says DataOne asked the state in November to run 58 generators full-time until the fuel cells run, the state is letting them run while it decides, and homeowners filed a class action on December 2. No report of engines being removed was found.",
+   "action": "Create the DataOne Vineland Data Center power station with the three unit rows below.",
+   "units": [
+    {
+     "unit_name": "1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "16",
+      "Capacity Per Engine": "1.982",
+      "Capacity (MW)": "31.7",
+      "Start year": "2025",
+      "Equipment Manufacturer/Model": "Caterpillar: G3516H",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Status Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+      },
+      {
+       "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2025",
+       "period": "October",
+       "sources": [
+        "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 1 is the sixteen Phase I engines, 16 at 1.982 megawatts, 31.7 megawatts. The notice of intent says on page 1 that DataOne began operating the first set of sixteen Phase I engines by October 13, 2025. The engine model and rating come from the order, findings 2a and 2b."
+    },
+    {
+     "unit_name": "2",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "16",
+      "Capacity Per Engine": "1.982",
+      "Capacity (MW)": "31.7",
+      "Start year": "2026",
+      "Equipment Manufacturer/Model": "Caterpillar: G3516H",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Status Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+      },
+      {
+       "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "February",
+       "sources": [
+        "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 2 is the sixteen Phase II engines, 31.7 megawatts. The notice of intent says on page 1 that the Phase II engines were delivered from November 13, 2025 and were operating by February 4, 2026."
+    },
+    {
+     "unit_name": "3",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Status": "operating",
+      "Turbine/Engine Technology": "internal combustion",
+      "Number Of Engines": "30",
+      "Capacity Per Engine": "1.982",
+      "Capacity (MW)": "59.5",
+      "Start year": "2026",
+      "Equipment Manufacturer/Model": "Caterpillar: G3516H",
+      "Captive industry use": "power",
+      "Captive industry type": "data center",
+      "Captive non-industry use": "none",
+      "Backup Power": "no"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Status Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ],
+      "Captive Data Source": [
+       "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "New Jersey Department of Environmental Protection Administrative Order and Notice of Civil Administrative Penalty Assessment of September 22, 2026, case PEA260001, page 1 finding 1 names the facility at 3963 S Lincoln Ave, Vineland City, Cumberland County, program interest ID 75894. Finding 2a on pages 1 and 2 says DataOne installed and operated sixty-two engines, Manufacturer Caterpillar, Model G3516H, Fuel Natural Gas, Rated Power 1,982 kW, used for generating electricity. The verifier passed on G3516H, 1,982 kW and the street address."
+      },
+      {
+       "url": "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of intent to sue under the Clean Air Act sent by Sustain SJ through Earthjustice on October 21, 2026. Page 1 says the engines arrived in three groups: sixteen Phase I engines operating by October 13, 2025, sixteen Phase II engines operating by February 4, 2026, and thirty Phase III engines operating by June 23, 2026, sixty-two in all. It names DataOne Vineland LLC as the owner and the land as Block 7503, Lots 1.01 and 35.01. The verifier passed on Phase III, February 4, 2026 and DataOne Vineland."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "operating",
+       "year": "2026",
+       "period": "June",
+       "sources": [
+        "https://earthjustice.org/wp-content/uploads/2026/10/2026-10-21-sustain-sj-notice-of-intent-to-sue-dataone-for-clean-air-act-violations.pdf"
+       ]
+      }
+     ],
+     "researcher_notes": "Unit 3 is the thirty Phase III engines, 59.5 megawatts. The notice of intent says on page 1 that thirty engines arrived from April 7, 2026 and were operating by June 23, 2026. The order counts sixty-two engines in all, which matches 16 plus 16 plus 30."
+    }
+   ],
+   "record_id": "us-nj:new:dataone-vineland-data-center-power-station",
+   "applied_note": "Warda Ajaz added this plant as L100001090442 on 2026-12-09, found in the export of 2026-12-10; where her values differ from this research, the batch now has an edit or a question on her plant"
+  }
+ ]
+}

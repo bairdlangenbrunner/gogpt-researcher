@@ -1,6 +1,6 @@
 # Duplicate check, us-ak
 
-Run 2026-12-09 17:54 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-10 08:17 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Lemon Creek power station
 

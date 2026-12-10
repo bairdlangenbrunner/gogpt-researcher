@@ -1,240 +1,217 @@
 {
-  "meta": {
-    "lane": "qa",
-    "scope": {
-      "country": "United States",
-      "state": "Delaware",
-      "postal": "de",
-      "kind": "state",
-      "slug": "delaware",
-      "quarter": "q4-2026",
-      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
-    },
-    "generated": "2026-12-09T16:25:44-05:00",
-    "mode": "update",
-    "counts": {
-      "records": 7
-    }
+ "meta": {
+  "lane": "qa",
+  "scope": {
+   "country": "United States",
+   "state": "Delaware",
+   "postal": "de",
+   "kind": "state",
+   "slug": "delaware",
+   "quarter": "q4-2026",
+   "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
   },
-  "records": [
+  "generated": "2026-12-09T16:25:44-05:00",
+  "mode": "update",
+  "counts": {
+   "records": 7
+  }
+ },
+ "records": [
+  {
+   "gem_unit_id": "G100000409570",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did the refinery's 75 MW G3 unit go to standby, so that the mothballed step can be dated in Status Detail?",
+   "finding": "Every EIA monthly generator file from December 2020 to October 2026 lists G3 at plant 52193 as standby, available but not normally used, and none gives the month it began. The state's 2020 proposed Title V permit for the refinery, page 413, still says the refinery runs four boilers and their turbine generators as baseload units. No document found dates the change.",
+   "recommendation": "Keep G3 at mothballed and leave Status Detail unchanged. Add the dated step only when the refinery or the state names the month G3 went to standby.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
+     "https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf"
+    ]
+   },
+   "verifications": [
     {
-      "gem_unit_id": "G100000409570",
-      "concern_type": "validation",
-      "checks": [
-        7
-      ],
-      "question": "When did the refinery's 75 MW G3 unit go to standby, so that the mothballed step can be dated in Status Detail?",
-      "finding": "Every EIA monthly generator file from December 2020 to October 2026 lists G3 at plant 52193 as standby, available but not normally used, and none gives the month it began. The state's 2020 proposed Title V permit for the refinery, page 413, still says the refinery runs four boilers and their turbine generators as baseload units. No document found dates the change.",
-      "recommendation": "Keep G3 at mothballed and leave Status Detail unchanged. Add the dated step only when the refinery or the state names the month G3 went to standby.",
-      "refs": {
-        "links": [
-          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-          "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx",
-          "https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Proposed Title V permit renewal AQM-003/00016 for Delaware City Refining Company, page 413, Attachment H: 'DCRC operates four boilers and their associated turbine generators as baseload generators'. Checker passed on that phrase."
-        }
-      ],
-      "gem_plant_id": "L100000402448",
-      "plant_name": "Delaware City Plant power station",
-      "country": "United States",
-      "unit_name": "G3",
-      "fields": {},
-      "researcher_notes": "Where I looked: the EIA monthly generator files for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) and December 2020 (https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx), Operating sheet, plant 52193, generator G3, and the files between them; each reads standby. The files before July 2020 use another layout and G3 was not found in them. The state environmental agency's proposed Title V permit renewal for Delaware City Refining Company, from the 2020 hearing (https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf), page 413, Attachment H, says the refinery operates four boilers and their associated turbine generators as baseload generators. It gives no standby date for any turbine. The state's facility permit system, Environmental Navigator, did not answer on three tries and its Wayback copy is a 404, so later permit actions were not read. A status change with no dated document stays a question.",
-      "record_id": "L100000402448:G100000409570:qa-validation-1"
-    },
-    {
-      "gem_unit_id": "G100000402546",
-      "concern_type": "Owner(s)",
-      "question": "Should Edge Moor's owner change when its permits move to First State Generation?",
-      "finding": "A permit transfer agreement dated September 5, 2025 moves the Edge Moor and Hay Road permits and assets from Calpine Mid-Atlantic Generation to First State Generation, LLC. The agreement calls the buyer a direct wholly owned subsidiary of the seller.",
-      "recommendation": "Leave the owner as Calpine Mid-Atlantic Generation LLC for now. Add the pending transfer to Notes and the possible-updates sheet, and check for approval under section 203 of the Federal Power Act.",
-      "refs": {
-        "links": [
-          "https://docs.dnrec.delaware.gov/3004403/5f7dcdd29655a846efeb7b5fcd86de078fa0430fa05afc1cdbfce514f738883d541b89ba9f5675985dbeb089ecd14676/"
-        ]
-      },
-      "gem_plant_id": "L100000103818",
-      "plant_name": "Edge Moor Power Plant",
-      "country": "United States",
-      "unit_name": "3",
-      "fields": {},
-      "researcher_notes": "Open the agreement at https://docs.dnrec.delaware.gov/3004403/5f7dcdd29655a846efeb7b5fcd86de078fa0430fa05afc1cdbfce514f738883d541b89ba9f5675985dbeb089ecd14676/, first page, recitals. It says the transfer waits for approval under section 203 of the Federal Power Act. I did not find a closed transaction from two publishers.",
-      "record_id": "L100000103818:G100000402546:qa-owner-s-1",
-      "checks": [
-        43,
-        50
-      ]
-    },
-    {
-      "gem_unit_id": "G100000401580",
-      "concern_type": "Owner(s)",
-      "question": "Is Cartier Energy, LLC the owner of Energy Center Dover instead of Energy Center Dover LLC?",
-      "finding": "The EIA-860M table for October 2026 lists the entity for plant 10030 as Cartier Energy, LLC. GEM shows Energy Center Dover LLC at 100 percent.",
-      "recommendation": "Ask the project manager whether Cartier Energy owns the operating company. Leave the owner as is until a closed sale is documented.",
-      "refs": {
-        "links": [
-          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-          "https://docs.dnrec.delaware.gov/2975731/b498bdb8e27f391cb0d0aef478f5e6ccbf8e00eac9368e60220d4fa7a204751dd29b29b93cd869599ffaf4ead744c1df/"
-        ]
-      },
-      "gem_plant_id": "L100000402436",
-      "plant_name": "Energy Center Dover power plant",
-      "country": "United States",
-      "unit_name": "CC1",
-      "fields": {},
-      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant ID 10030, Entity Name column. The permit documents at https://docs.dnrec.delaware.gov/2975731/b498bdb8e27f391cb0d0aef478f5e6ccbf8e00eac9368e60220d4fa7a204751dd29b29b93cd869599ffaf4ead744c1df/ name Energy Center Dover, LLC as the permit holder. I did not search for a transaction.",
-      "record_id": "L100000402436:G100000401580:qa-owner-s-1",
-      "checks": [
-        43,
-        50
-      ]
-    },
-    {
-      "gem_unit_id": "G100000402045",
-      "concern_type": "existence",
-      "question": "Is the 451 MW Garrison UNIT2 on the Sierra Club list a real unit?",
-      "finding": "PJM queue entry AA2-069 is a 451 MW natural gas request at the Cartanza 230 kV point, queued February 2015 and withdrawn. It matches the 451 MW figure. The permit documents for Garrison describe one 309 MW combined cycle unit, and the EIA-860M table for October 2026 shows only CTG1 and STG2.",
-      "recommendation": "Do not add a unit. The 451 MW row is a withdrawn grid request that was never built, so leave GEM's single unit GEC1 as it is.",
-      "refs": {},
-      "gem_plant_id": "L100000401964",
-      "plant_name": "Garrison energy center",
-      "country": "United States",
-      "unit_name": "GEC1",
-      "fields": {},
-      "researcher_notes": "PJM queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status lists AA2-069 as withdrawn. The Sierra Club list is a reference only and is not cited. The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx holds plant 57349 with two generators only.",
-      "record_id": "L100000401964:G100000402045:qa-existence-1"
-    },
-    {
-      "gem_plant_id": "",
-      "plant_name": "Starwood Delaware City Data Center power station",
-      "concern_type": "Status",
-      "question": "Should Starwood's Project Washington generator fleet be added as cancelled rather than shelved?",
-      "finding": "The state denied the project on February 3, 2026, the Coastal Zone Industrial Control Board affirmed on April 17, 2026, and Starwood withdrew its Superior Court appeal in early July 2026. Starwood says it is still looking for a path forward but has filed nothing new.",
-      "recommendation": "Keep the four units at cancelled with cancellation year 2026. Change them to shelved only if Starwood files a new plan for this same fleet.",
-      "researcher_notes": "The state's decision letter is at https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf. The board's final order is at https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf, last page, 'The Secretary's Status Decision is AFFIRMED.' The withdrawn appeal is in the article at https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan, which says 'in early July, the company voluntarily withdrew the appeal'.",
-      "refs": {
-        "links": [
-          "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
-          "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
-          "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "The state environmental agency's status decision letter of February 3, 2026 to Starwood Digital Ventures. It says the project includes 516 generators, each co-located with a 5,020-gallon diesel tank, and finds Project Washington a prohibited heavy industry use under the Coastal Zone Act."
-        },
-        {
-          "url": "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "The Coastal Zone Industrial Control Board's Decision and Final Order in appeal 2026-01, dated April 17, 2026. It ends 'The Secretary's Status Decision is AFFIRMED.' and repeats 252 generators of 3 MW and six of 1.5 MW in each phase."
-        },
-        {
-          "url": "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "A News From The States and Spotlight Delaware article of August 28, 2026. It says: 'in early July, the company voluntarily withdrew the appeal' to the Delaware Superior Court, and that the project 'is not allowed to move forward under its current design'. It also quotes Starwood saying it is 'continuing its work with state and local regulators ... to find a pathway forward'."
-        }
-      ],
-      "source_task": "de-all",
-      "record_id": "us-de:plant:qa-status-1",
-      "country": "United States",
-      "fields": {},
-      "concern_type_raw": "status"
-    },
-    {
-      "gem_plant_id": "L100000402448",
-      "plant_name": "Delaware City Plant power station",
-      "concern_type": "other",
-      "question": "Is PJM request C01-1793 a new gas unit at the Delaware City refinery power plant, or a restart or replacement of the mothballed G3?",
-      "finding": "PJM first-cycle request C01-1793 by Delaware City Refining Company LLC asks for 82.7 MW of new gas output at Reybold 138 kV, with total facility output of 266.0 MW, in service 2029. The total fits CT1 and CT2 plus about 82.7 MW. No document says whether this is a new unit or G3 brought back.",
-      "recommendation": "Add the new unit 4 at announced with 82.7 MW. If the refinery, the state or a later PJM study says it is G3 or a re-rating, move the capacity and status onto that unit and drop unit 4.",
-      "researcher_notes": "Sources are the interconnection.fyi page for C01-1793 and the Delaware Business Now article of August 5, 2026. The PJM row was read from the cycle list file the harvest saved on October 21, 2026, columns MFO, MW Energy and MW Capacity. PJM's page is built by a script the checker cannot read.",
-      "refs": {
-        "links": [
-          "https://www.interconnection.fyi/project/pjm-c01-1793",
-          "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-1793",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "An interconnection.fyi page for PJM request C01-1793: 'Reybold 138 kV', gas, developer Delaware City Refining Company LLC, status active, 82.7 MW capacity. The same request in PJM's own list gives energy 82.7 MW, capacity 65.7 MW, queued April 24, 2026, in service January 1, 2029. PJM's own page is a script page the verifier cannot read, so this lead site is the citation and the value stays yellow."
-        },
-        {
-          "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
-        }
-      ],
-      "source_task": "de-all",
-      "record_id": "us-de:plant:qa-queue-match-2",
-      "country": "United States",
-      "fields": {},
-      "concern_type_raw": "queue_match"
-    },
-    {
-      "gem_plant_id": "L100000103819",
-      "plant_name": "Indian River power station",
-      "concern_type": "Status",
-      "question": "Should NRG's withdrawn 1,496 MW gas request at Indian River be kept as a cancelled unit?",
-      "finding": "PJM request C01-1130 for 1,496.3 MW of gas at Indian River was filed February 23, 2026 and withdrawn September 24, 2026. It was reported in the news, but NRG never announced a plant and called its plans undetermined.",
-      "recommendation": "Keep unit 5 at cancelled with cancellation year 2026, since the request was public and has ended. Remove it only if GEM does not record withdrawn queue requests that the owner never announced.",
-      "researcher_notes": "Sources are the interconnection.fyi page for C01-1130, the Delaware Business Now article of August 5, 2026 and the Spotlight Delaware article of April 3, 2026, which quotes NRG's spokesperson. Earlier state batches answered most withdrawn requests in the coverage list without a unit. This one was added because the press covered it as an Indian River gas restart.",
-      "refs": {
-        "links": [
-          "https://www.interconnection.fyi/project/pjm-c01-1130",
-          "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
-          "https://spotlightdelaware.org/2026/04/03/could-the-indian-river-power-plant-be-restarted/"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.interconnection.fyi/project/pjm-c01-1130",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "An interconnection.fyi page for PJM request C01-1130 at Indian River 230 kV: gas, 1496.3396 MW, developer NRG Indian River Energy Center LLC, Sussex County, status withdrawn. The checker passed on 'Withdrawn' and '1496'. PJM's own cycle list, in the file the harvest saved on October 21, 2026, gives maximum facility output 1,496.3 MW, energy 1,496.3 MW, capacity 1,450.2 MW, submitted February 23, 2026, requested in service December 15, 2031, withdrawn September 24, 2026. PJM's page is built by a script and could not be read by the checker, fetch.py or a full browser render, so this lead site is the citation and the values stay yellow."
-        },
-        {
-          "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
-        },
-        {
-          "url": "https://spotlightdelaware.org/2026/04/03/could-the-indian-river-power-plant-be-restarted/",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "A Spotlight Delaware article of April 3, 2026, 'Could the Indian River power plant be restarted?'. It says an NRG spokesperson called future plans for Indian River 'undetermined', and that two state senators planned to meet NRG with the goal of making Indian River a natural gas plant. The checker passed on 'undetermined' and 'Indian River'."
-        }
-      ],
-      "source_task": "de-all",
-      "record_id": "us-de:plant:qa-status-3",
-      "country": "United States",
-      "fields": {},
-      "concern_type_raw": "status"
+     "url": "https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Proposed Title V permit renewal AQM-003/00016 for Delaware City Refining Company, page 413, Attachment H: 'DCRC operates four boilers and their associated turbine generators as baseload generators'. Checker passed on that phrase."
     }
-  ]
+   ],
+   "gem_plant_id": "L100000402448",
+   "plant_name": "Delaware City Plant power station",
+   "country": "United States",
+   "unit_name": "G3",
+   "fields": {},
+   "researcher_notes": "Where I looked: the EIA monthly generator files for October 2026 (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx) and December 2020 (https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2020.xlsx), Operating sheet, plant 52193, generator G3, and the files between them; each reads standby. The files before July 2020 use another layout and G3 was not found in them. The state environmental agency's proposed Title V permit renewal for Delaware City Refining Company, from the 2020 hearing (https://documents.dnrec.delaware.gov/Admin/Documents/dnrec-hearings/2020-P-A-0017/DCRC-Proposed-Permit-Renewal.pdf), page 413, Attachment H, says the refinery operates four boilers and their associated turbine generators as baseload generators. It gives no standby date for any turbine. The state's facility permit system, Environmental Navigator, did not answer on three tries and its Wayback copy is a 404, so later permit actions were not read. A status change with no dated document stays a question.",
+   "record_id": "L100000402448:G100000409570:qa-validation-1"
+  },
+  {
+   "gem_unit_id": "G100000401580",
+   "concern_type": "Owner(s)",
+   "question": "Is Cartier Energy, LLC the owner of Energy Center Dover instead of Energy Center Dover LLC?",
+   "finding": "The EIA-860M table for October 2026 lists the entity for plant 10030 as Cartier Energy, LLC. GEM shows Energy Center Dover LLC at 100 percent.",
+   "recommendation": "Ask the project manager whether Cartier Energy owns the operating company. Leave the owner as is until a closed sale is documented.",
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "https://docs.dnrec.delaware.gov/2975731/b498bdb8e27f391cb0d0aef478f5e6ccbf8e00eac9368e60220d4fa7a204751dd29b29b93cd869599ffaf4ead744c1df/"
+    ]
+   },
+   "gem_plant_id": "L100000402436",
+   "plant_name": "Energy Center Dover power plant",
+   "country": "United States",
+   "unit_name": "CC1",
+   "fields": {},
+   "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, plant ID 10030, Entity Name column. The permit documents at https://docs.dnrec.delaware.gov/2975731/b498bdb8e27f391cb0d0aef478f5e6ccbf8e00eac9368e60220d4fa7a204751dd29b29b93cd869599ffaf4ead744c1df/ name Energy Center Dover, LLC as the permit holder. I did not search for a transaction.",
+   "record_id": "L100000402436:G100000401580:qa-owner-s-1",
+   "checks": [
+    43,
+    50
+   ]
+  },
+  {
+   "gem_unit_id": "G100000402045",
+   "concern_type": "existence",
+   "question": "Is the 451 MW Garrison UNIT2 on the Sierra Club list a real unit?",
+   "finding": "PJM queue entry AA2-069 is a 451 MW natural gas request at the Cartanza 230 kV point, queued February 2015 and withdrawn. It matches the 451 MW figure. The permit documents for Garrison describe one 309 MW combined cycle unit, and the EIA-860M table for October 2026 shows only CTG1 and STG2.",
+   "recommendation": "Do not add a unit. The 451 MW row is a withdrawn grid request that was never built, so leave GEM's single unit GEC1 as it is.",
+   "refs": {},
+   "gem_plant_id": "L100000401964",
+   "plant_name": "Garrison energy center",
+   "country": "United States",
+   "unit_name": "GEC1",
+   "fields": {},
+   "researcher_notes": "PJM queue page: https://www.pjm.com/planning/service-requests/serial-service-request-status lists AA2-069 as withdrawn. The Sierra Club list is a reference only and is not cited. The EIA-860M file at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx holds plant 57349 with two generators only.",
+   "record_id": "L100000401964:G100000402045:qa-existence-1"
+  },
+  {
+   "gem_plant_id": "",
+   "plant_name": "Starwood Delaware City Data Center power station",
+   "concern_type": "Status",
+   "question": "Should Starwood's Project Washington generator fleet be added as cancelled rather than shelved?",
+   "finding": "The state denied the project on February 3, 2026, the Coastal Zone Industrial Control Board affirmed on April 17, 2026, and Starwood withdrew its Superior Court appeal in early July 2026. Starwood says it is still looking for a path forward but has filed nothing new.",
+   "recommendation": "Keep the four units at cancelled with cancellation year 2026. Change them to shelved only if Starwood files a new plan for this same fleet.",
+   "researcher_notes": "The state's decision letter is at https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf. The board's final order is at https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf, last page, 'The Secretary's Status Decision is AFFIRMED.' The withdrawn appeal is in the article at https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan, which says 'in early July, the company voluntarily withdrew the appeal'.",
+   "refs": {
+    "links": [
+     "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+     "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+     "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20260043/Status-Decision.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The state environmental agency's status decision letter of February 3, 2026 to Starwood Digital Ventures. It says the project includes 516 generators, each co-located with a 5,020-gallon diesel tank, and finds Project Washington a prohibited heavy industry use under the Coastal Zone Act."
+    },
+    {
+     "url": "https://documents.dnrec.delaware.gov/Admin/CZICB/Decisions/CZ-2026-01-Starwood-Digital-Ventures.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "The Coastal Zone Industrial Control Board's Decision and Final Order in appeal 2026-01, dated April 17, 2026. It ends 'The Secretary's Status Decision is AFFIRMED.' and repeats 252 generators of 3 MW and six of 1.5 MW in each phase."
+    },
+    {
+     "url": "https://www.newsfromthestates.com/article/project-washington-pulls-appeal-data-center-wont-proceed-under-current-plan",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A News From The States and Spotlight Delaware article of August 28, 2026. It says: 'in early July, the company voluntarily withdrew the appeal' to the Delaware Superior Court, and that the project 'is not allowed to move forward under its current design'. It also quotes Starwood saying it is 'continuing its work with state and local regulators ... to find a pathway forward'."
+    }
+   ],
+   "source_task": "de-all",
+   "record_id": "us-de:plant:qa-status-1",
+   "country": "United States",
+   "fields": {},
+   "concern_type_raw": "status"
+  },
+  {
+   "gem_plant_id": "L100000402448",
+   "plant_name": "Delaware City Plant power station",
+   "concern_type": "other",
+   "question": "Is PJM request C01-1793 a new gas unit at the Delaware City refinery power plant, or a restart or replacement of the mothballed G3?",
+   "finding": "PJM first-cycle request C01-1793 by Delaware City Refining Company LLC asks for 82.7 MW of new gas output at Reybold 138 kV, with total facility output of 266.0 MW, in service 2029. The total fits CT1 and CT2 plus about 82.7 MW. No document says whether this is a new unit or G3 brought back.",
+   "recommendation": "Add the new unit 4 at announced with 82.7 MW. If the refinery, the state or a later PJM study says it is G3 or a re-rating, move the capacity and status onto that unit and drop unit 4.",
+   "researcher_notes": "Sources are the interconnection.fyi page for C01-1793 and the Delaware Business Now article of August 5, 2026. The PJM row was read from the cycle list file the harvest saved on October 21, 2026, columns MFO, MW Energy and MW Capacity. PJM's page is built by a script the checker cannot read.",
+   "refs": {
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1793",
+     "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1793",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An interconnection.fyi page for PJM request C01-1793: 'Reybold 138 kV', gas, developer Delaware City Refining Company LLC, status active, 82.7 MW capacity. The same request in PJM's own list gives energy 82.7 MW, capacity 65.7 MW, queued April 24, 2026, in service January 1, 2029. PJM's own page is a script page the verifier cannot read, so this lead site is the citation and the value stays yellow."
+    },
+    {
+     "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
+    }
+   ],
+   "source_task": "de-all",
+   "record_id": "us-de:plant:qa-queue-match-2",
+   "country": "United States",
+   "fields": {},
+   "concern_type_raw": "queue_match"
+  },
+  {
+   "gem_plant_id": "L100000103819",
+   "plant_name": "Indian River power station",
+   "concern_type": "Status",
+   "question": "Should NRG's withdrawn 1,496 MW gas request at Indian River be kept as a cancelled unit?",
+   "finding": "PJM request C01-1130 for 1,496.3 MW of gas at Indian River was filed February 23, 2026 and withdrawn September 24, 2026. It was reported in the news, but NRG never announced a plant and called its plans undetermined.",
+   "recommendation": "Keep unit 5 at cancelled with cancellation year 2026, since the request was public and has ended. Remove it only if GEM does not record withdrawn queue requests that the owner never announced.",
+   "researcher_notes": "Sources are the interconnection.fyi page for C01-1130, the Delaware Business Now article of August 5, 2026 and the Spotlight Delaware article of April 3, 2026, which quotes NRG's spokesperson. Earlier state batches answered most withdrawn requests in the coverage list without a unit. This one was added because the press covered it as an Indian River gas restart.",
+   "refs": {
+    "links": [
+     "https://www.interconnection.fyi/project/pjm-c01-1130",
+     "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+     "https://spotlightdelaware.org/2026/04/03/could-the-indian-river-power-plant-be-restarted/"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.interconnection.fyi/project/pjm-c01-1130",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "An interconnection.fyi page for PJM request C01-1130 at Indian River 230 kV: gas, 1496.3396 MW, developer NRG Indian River Energy Center LLC, Sussex County, status withdrawn. The checker passed on 'Withdrawn' and '1496'. PJM's own cycle list, in the file the harvest saved on October 21, 2026, gives maximum facility output 1,496.3 MW, energy 1,496.3 MW, capacity 1,450.2 MW, submitted February 23, 2026, requested in service December 15, 2031, withdrawn September 24, 2026. PJM's page is built by a script and could not be read by the checker, fetch.py or a full browser render, so this lead site is the citation and the values stay yellow."
+    },
+    {
+     "url": "https://www.delawarebusinessnow.com/news/green_biz/indian-river-gas-fired-site-makes-list-of-proposed-power-plants/article_a35727ab-62d1-4a53-8434-7cbccb298688.html",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Delaware Business Now article of August 5, 2026, updated October 13, 2026. It says PJM listed an Indian River site conversion to natural gas among the projects that qualified for the first cycle of its new queue process, and 'The list included the Reybold gas-fired plant proposed by Delaware City Refining Co.'"
+    },
+    {
+     "url": "https://spotlightdelaware.org/2026/04/03/could-the-indian-river-power-plant-be-restarted/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "A Spotlight Delaware article of April 3, 2026, 'Could the Indian River power plant be restarted?'. It says an NRG spokesperson called future plans for Indian River 'undetermined', and that two state senators planned to meet NRG with the goal of making Indian River a natural gas plant. The checker passed on 'undetermined' and 'Indian River'."
+    }
+   ],
+   "source_task": "de-all",
+   "record_id": "us-de:plant:qa-status-3",
+   "country": "United States",
+   "fields": {},
+   "concern_type_raw": "status"
+  }
+ ]
 }

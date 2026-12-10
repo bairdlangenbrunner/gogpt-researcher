@@ -1,0 +1,98 @@
+{
+ "records": [
+  {
+   "gem_unit_id": "G100000402546",
+   "gem_plant_id": "L100000103818",
+   "plant_name": "Edge Moor Power Plant",
+   "unit_name": "3",
+   "country": "United States",
+   "record_id": "L100000103818:plant:owner-s",
+   "cluster": "G100000402546",
+   "verdict": "match",
+   "reverified": true,
+   "fields": {
+    "Owner(s)": "Calpine Mid-Atlantic Generation LLC [100%]"
+   },
+   "current": {
+    "Owner(s)": "Calpine Mid-Atlantic Generation LLC [100%]"
+   },
+   "refs": {
+    "Owners Data Source": [
+     "https://docs.dnrec.delaware.gov/2689258/4f748acf45ca65e32814a9908d17c87f131a963367424990bf62e956b2605db9639c60405cf84276485781d6b3cbedc3/",
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://docs.dnrec.delaware.gov/2689258/4f748acf45ca65e32814a9908d17c87f131a963367424990bf62e956b2605db9639c60405cf84276485781d6b3cbedc3/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": true,
+   "source_language": "en",
+   "researcher_notes": "Owner: - Open the Calpine Edge Moor Energy Center Title V air permit renewal application of May 2023 at https://docs.dnrec.delaware.gov/2689258/4f748acf45ca65e32814a9908d17c87f131a963367424990bf62e956b2605db9639c60405cf84276485781d6b3cbedc3/ and go to Section 1, Introduction. The text says 'Calpine Corporation owns the Edge Moor Energy Center' and that Calpine Mid-Atlantic Generation, L.L.C. operates it. - The EIA-860M table for October 2026 at https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, Operating sheet, lists plant 593 Edge Moor with entity Calpine Mid-Atlantic Generation LLC. - A permit transfer agreement dated September 5, 2025 at https://docs.dnrec.delaware.gov/3004403/5f7dcdd29655a846efeb7b5fcd86de078fa0430fa05afc1cdbfce514f738883d541b89ba9f5675985dbeb089ecd14676/ moves the permits and assets to First State Generation, LLC, which it calls a direct wholly owned subsidiary of Calpine Mid-Atlantic Generation. This is an internal transfer pending approval under section 203 of the Federal Power Act, so it is not a sale. The owner stays as is. This is background for the possible-updates sheet.",
+   "action": "Leave Owner(s) of all 3 units of Edge Moor Power Plant as Calpine Mid-Atlantic Generation LLC [100%]. It is still correct. Add the 2 links below to the Owners Data Source box on each unit. Keep the links already there.",
+   "checks": [
+    43,
+    50
+   ],
+   "applies_to_all_units": true,
+   "sibling_unit_ids": [
+    "G100000402547",
+    "G100000402548"
+   ],
+   "sibling_current": {
+    "G100000402547": "Calpine Mid-Atlantic Generation LLC [100%]",
+    "G100000402548": "Calpine Mid-Atlantic Generation LLC [100%]"
+   },
+   "removed_from": "staged_updates.json",
+   "removed_note": "removed 2026-12-10 when the batch was checked against the export pulled that morning; the database already holds this: Warda entered the LS Power purchase at Edge Moor on 2026-12-08"
+  },
+  {
+   "entity_name": "Calpine Mid-Atlantic Generation LLC",
+   "role": "owner",
+   "lookup_result": "Name already in the export as owner; not a new entity. Lookup not rerun.",
+   "gem_plant_id": "L100000103818",
+   "plant_name": "Edge Moor Power Plant",
+   "country": "United States",
+   "entity_country": "United States",
+   "record_id": "L100000103818:entity:calpine-mid-atlantic-generation-llc",
+   "removed_from": "staged_entity.json",
+   "removed_note": "removed 2026-12-10 when the batch was checked against the export pulled that morning; the database already holds this: Warda entered the LS Power purchase at Edge Moor on 2026-12-08"
+  },
+  {
+   "gem_unit_id": "G100000402546",
+   "concern_type": "Owner(s)",
+   "question": "Should Edge Moor's owner change when its permits move to First State Generation?",
+   "finding": "A permit transfer agreement dated September 5, 2025 moves the Edge Moor and Hay Road permits and assets from Calpine Mid-Atlantic Generation to First State Generation, LLC. The agreement calls the buyer a direct wholly owned subsidiary of the seller.",
+   "recommendation": "Leave the owner as Calpine Mid-Atlantic Generation LLC for now. Add the pending transfer to Notes and the possible-updates sheet, and check for approval under section 203 of the Federal Power Act.",
+   "refs": {
+    "links": [
+     "https://docs.dnrec.delaware.gov/3004403/5f7dcdd29655a846efeb7b5fcd86de078fa0430fa05afc1cdbfce514f738883d541b89ba9f5675985dbeb089ecd14676/"
+    ]
+   },
+   "gem_plant_id": "L100000103818",
+   "plant_name": "Edge Moor Power Plant",
+   "country": "United States",
+   "unit_name": "3",
+   "fields": {},
+   "researcher_notes": "Open the agreement at https://docs.dnrec.delaware.gov/3004403/5f7dcdd29655a846efeb7b5fcd86de078fa0430fa05afc1cdbfce514f738883d541b89ba9f5675985dbeb089ecd14676/, first page, recitals. It says the transfer waits for approval under section 203 of the Federal Power Act. I did not find a closed transaction from two publishers.",
+   "record_id": "L100000103818:G100000402546:qa-owner-s-1",
+   "checks": [
+    43,
+    50
+   ],
+   "removed_from": "staged_qa.json",
+   "removed_note": "removed 2026-12-10 when the batch was checked against the export pulled that morning; the database already holds this: Warda entered the LS Power purchase at Edge Moor on 2026-12-08"
+  }
+ ]
+}

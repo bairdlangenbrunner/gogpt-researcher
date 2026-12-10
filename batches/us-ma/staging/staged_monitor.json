@@ -1,109 +1,71 @@
 {
-  "meta": {
-    "lane": "monitor",
-    "scope": {
-      "country": "United States",
-      "state": "Massachusetts",
-      "postal": "ma",
-      "kind": "state",
-      "slug": "massachusetts",
-      "quarter": "q4-2026",
-      "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
-    },
-    "generated": "2026-12-09T16:42:57-05:00",
-    "mode": "update",
-    "counts": {
-      "records": 3
-    }
+ "meta": {
+  "lane": "monitor",
+  "scope": {
+   "country": "United States",
+   "state": "Massachusetts",
+   "postal": "ma",
+   "kind": "state",
+   "slug": "massachusetts",
+   "quarter": "q4-2026",
+   "csv": "/Users/baird/Dropbox/_git_ALL/_github-repos-gem/gogpt-researcher/scripts/gem_export_gogpt_scoped.csv"
   },
-  "records": [
+  "generated": "2026-12-09T16:42:57-05:00",
+  "mode": "update",
+  "counts": {
+   "records": 3
+  }
+ },
+ "records": [
+  {
+   "gem_unit_id": "G100000401731",
+   "monitor_kind": "existing_plant",
+   "monitor_reason": "A third generator of 23.3 MW is at this plant in the EIA table but is under the 50 MW threshold.",
+   "recheck_by": "2027-06",
+   "watch_case": "under_threshold",
+   "capacity_mw": 23.3,
+   "refs": {
+    "links": [
+     "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    ]
+   },
+   "gem_plant_id": "L100000401657",
+   "plant_name": "Dartmouth Power Associates power station",
+   "country": "United States",
+   "unit_name": "CC1",
+   "fields": {},
+   "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 52026, generator GEN3, status OP, 23.3 MW, gas turbine, operating September 2009. It is a stand-alone simple cycle turbine, not part of the combined cycle block. The MassDEP permit at https://www.mass.gov/doc/dartmouth-dartmouth-power-associates-lp/download lists the combined cycle turbine and an emergency engine, and I did not find GEN3 there.",
+   "record_id": "L100000401657:G100000401731:monitor-1"
+  },
+  {
+   "plant_name": "UGPG Sutton Data Center power station",
+   "gem_plant_id": "",
+   "watch_case": "no_generation",
+   "recheck_by": "2027-06",
+   "monitor_kind": "new_to_tracker",
+   "irp": false,
+   "owner": "UGPG",
+   "capacity_mw": "",
+   "refs": {
+    "links": [
+     "https://www.suttonma.org/AgendaCenter/ViewFile/Minutes/_11102026-489"
+    ]
+   },
+   "verifications": [
     {
-      "gem_unit_id": "G100000401731",
-      "monitor_kind": "existing_plant",
-      "monitor_reason": "A third generator of 23.3 MW is at this plant in the EIA table but is under the 50 MW threshold.",
-      "recheck_by": "2027-06",
-      "watch_case": "under_threshold",
-      "capacity_mw": 23.3,
-      "refs": {
-        "links": [
-          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
-        ]
-      },
-      "gem_plant_id": "L100000401657",
-      "plant_name": "Dartmouth Power Associates power station",
-      "country": "United States",
-      "unit_name": "CC1",
-      "fields": {},
-      "researcher_notes": "Open https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx, sheet Operating, plant 52026, generator GEN3, status OP, 23.3 MW, gas turbine, operating September 2009. It is a stand-alone simple cycle turbine, not part of the combined cycle block. The MassDEP permit at https://www.mass.gov/doc/dartmouth-dartmouth-power-associates-lp/download lists the combined cycle turbine and an emergency engine, and I did not find GEN3 there.",
-      "record_id": "L100000401657:G100000401731:monitor-1"
-    },
-    {
-      "plant_name": "Medical Area Total Energy Plant",
-      "gem_plant_id": "",
-      "watch_case": "under_threshold",
-      "recheck_by": "2027-06",
-      "monitor_kind": "new_to_tracker",
-      "irp": false,
-      "owner": "MATEP LLC",
-      "capacity_mw": "38.8",
-      "refs": {
-        "links": [
-          "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-          "https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Sheet Operating, plant 10883: CT1 12.5 MW, CT2 12.5 MW, CT3 13.8 MW natural gas combustion turbines; STG2 and STG3 11 MW steam turbines; DEG1 to DEG5 6.8 MW diesel sets, standby."
-        },
-        {
-          "url": "https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Title V operating permit for the Medical Area Total Energy Plant at 474 Brookline Avenue, Boston: page 3 says the combined cycle combustion turbines CTG-1 and CTG-2 with heat recovery steam generators HRSG-100 and HRSG-200; CTG-3 was added by plan approval NE-14-013."
-        }
-      ],
-      "researcher_notes": "A hospital district cogeneration plant at 474 Brookline Avenue, Boston, that GEM does not hold. The federal monthly generator file for October 2026, sheet Operating, plant 10883, lists three gas turbines of 12.5, 12.5 and 13.8 MW (38.8 MW), two 11 MW steam turbines and five 6.8 MW standby diesel sets (34 MW), 94.8 MW in all. It is not a combined cycle block of 60.8 MW. The federal file gives the gas turbines the prime mover code GT, a simple combustion turbine, and the steam turbines the code ST, Natural Gas Steam Turbine, not the CT and CA codes it uses for combined cycle parts. The MassDEP operating permit at https://www.mass.gov/doc/boston-medical-area-total-energy-plant-inc/download shows why: the steam turbines run on a shared steam supply from three large boilers (PSG-1 at 205 and PSG-2 and PSG-3 at 244 million British thermal units an hour) and two Zurn boilers as well as the three heat recovery steam generators (75, 75 and 38.8). So under the rule that a combined cycle block is one unit, there is no block here. Every gas unit is under 50 MW, the gas turbines sum to 38.8 MW, and the diesel standby sets sum to 34 MW, so nothing reaches the threshold and it stays a watch item, not an add. Local records: the Boston plant sits in the Longwood Medical Area; the city's planning agency project list and Boston Zoning Board of Appeal agendas were not part of the harvest, and no city record of a new generator at 474 Brookline Avenue turned up in a news search. A Sierra Club list entry for a planned 55 MW combined cycle here was not cited and no document for it was found. Recheck the plant's next permit for a larger turbine.",
-      "record_id": "us-ma:plant:monitor-1",
-      "source_task": "ma-all",
-      "country": "United States",
-      "fields": {},
-      "monitor_reason": "A hospital district cogeneration plant at 474 Brookline Avenue, Boston, that GEM does not hold."
-    },
-    {
-      "plant_name": "UGPG Sutton Data Center power station",
-      "gem_plant_id": "",
-      "watch_case": "no_generation",
-      "recheck_by": "2027-06",
-      "monitor_kind": "new_to_tracker",
-      "irp": false,
-      "owner": "UGPG",
-      "capacity_mw": "",
-      "refs": {
-        "links": [
-          "https://www.suttonma.org/AgendaCenter/ViewFile/Minutes/_11102026-489"
-        ]
-      },
-      "verifications": [
-        {
-          "url": "https://www.suttonma.org/AgendaCenter/ViewFile/Minutes/_11102026-489",
-          "ok": true,
-          "contains_value": true,
-          "name_found": true,
-          "note": "Sutton Select Board minutes of November 10, 2026, item UGPG Proposed Lot 1 Development Opportunity. The verifier passed on UGPG and Data Center."
-        }
-      ],
-      "researcher_notes": "A proposed data center campus on Lot 1 in Sutton, Worcester County. The Sutton Select Board minutes of November 10, 2026, item UGPG Proposed Lot 1 Development Opportunity, record the town manager's briefing: two 250,000 square foot buildings by the end of 2029 and eight more from 2030 to 2033. A data center is not an allowed use yet, so a bylaw needs a two thirds Town Meeting vote. A board member asks whether the power generators would be gas turbines, and residents say the campus would draw 900 MW, but no generator, fuel or size is named. Opened the town's Planning Board and Select Board agendas and minutes for 2025 and 2026 on the Sutton agenda center; the Planning Board minutes of September 14, 2026 discuss drafting data center bylaws and name no generator. No MassDEP permit application or MEPA filing for the site was found. Recheck after the Town Meeting vote on the bylaw.",
-      "record_id": "us-ma:plant:monitor-2",
-      "source_task": "merge",
-      "country": "United States",
-      "fields": {},
-      "monitor_reason": "A proposed data center campus on Lot 1 in Sutton, Worcester County."
+     "url": "https://www.suttonma.org/AgendaCenter/ViewFile/Minutes/_11102026-489",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Sutton Select Board minutes of November 10, 2026, item UGPG Proposed Lot 1 Development Opportunity. The verifier passed on UGPG and Data Center."
     }
-  ]
+   ],
+   "researcher_notes": "A proposed data center campus on Lot 1 in Sutton, Worcester County. The Sutton Select Board minutes of November 10, 2026, item UGPG Proposed Lot 1 Development Opportunity, record the town manager's briefing: two 250,000 square foot buildings by the end of 2029 and eight more from 2030 to 2033. A data center is not an allowed use yet, so a bylaw needs a two thirds Town Meeting vote. A board member asks whether the power generators would be gas turbines, and residents say the campus would draw 900 MW, but no generator, fuel or size is named. Opened the town's Planning Board and Select Board agendas and minutes for 2025 and 2026 on the Sutton agenda center; the Planning Board minutes of September 14, 2026 discuss drafting data center bylaws and name no generator. No MassDEP permit application or MEPA filing for the site was found. Recheck after the Town Meeting vote on the bylaw.",
+   "record_id": "us-ma:plant:monitor-2",
+   "source_task": "merge",
+   "country": "United States",
+   "fields": {},
+   "monitor_reason": "A proposed data center campus on Lot 1 in Sutton, Worcester County."
+  }
+ ]
 }

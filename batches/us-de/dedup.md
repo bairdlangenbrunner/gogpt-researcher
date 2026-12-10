@@ -1,6 +1,6 @@
 # Duplicate check, us-de
 
-Run 2026-12-09 16:22 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
+Run 2026-12-10 08:17 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Starwood Delaware City Data Center power station
 

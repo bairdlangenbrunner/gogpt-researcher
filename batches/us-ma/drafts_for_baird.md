@@ -1,6 +1,10 @@
 # Massachusetts: what only a person can do
 
-Batch of 2026-12-09, run unattended for Warda Ajaz. Packet `gogpt_batch_20261209_1646_ET_us-ma_update`. Review page: Warda's page (https://claude.ai/artifact/B9g8VUdugkTsH36djPwqzU), Massachusetts section. No Massachusetts row was updated this cycle, so there was no earlier work of Warda's to protect.
+Batch of 2026-12-09, run unattended for Warda Ajaz. Packet `gogpt_batch_20261210_0817_ET_us-ma_update`. Review page: Warda's page (https://claude.ai/artifact/B9g8VUdugkTsH36djPwqzU), Massachusetts section. No Massachusetts row was updated this cycle, so there was no earlier work of Warda's to protect.
+
+## Synced with the database on 2026-12-10
+
+Rebuilt 2026-12-10 against that morning's export. Warda added MATEP power station on 2026-12-09 (five units, 60.8 MW), so the watch item on the Medical Area Total Energy Plant was taken out (kept in `shards/_state.parts/synced_out_20261210.json`); it had counted only the 38.8 MW of gas turbines, under the threshold, and she counted the steam turbines too. GEM's old name for plant L100000402130, Toronto Pearson Airport cogeneration complex, is now Bellingham cogeneration power station, and the batch uses the new name.
 
 ## Most important
 

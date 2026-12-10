@@ -1,6 +1,10 @@
 # Delaware: what only a person can do
 
-Batch of 2026-12-09, run unattended for Warda Ajaz. Packet `gogpt_batch_20261209_1626_ET_us-de_update`. Review page: Warda's page (https://claude.ai/artifact/B9g8VUdugkTsH36djPwqzU), Delaware section. No Delaware row was updated this cycle, so there was no earlier work of Warda's to protect.
+Batch of 2026-12-09, run unattended for Warda Ajaz. Packet `gogpt_batch_20261210_0817_ET_us-de_update`. Review page: Warda's page (https://claude.ai/artifact/B9g8VUdugkTsH36djPwqzU), Delaware section. No Delaware row was updated this cycle, so there was no earlier work of Warda's to protect.
+
+## Synced with the database on 2026-12-10
+
+Rebuilt 2026-12-10 against that morning's export. Warda entered the LS Power purchase at Edge Moor and Hay Road on 2026-12-08, so the Edge Moor owner re-check, the Calpine Mid-Atlantic entity record and the question about the pending sale were taken out (kept in `shards/_state.parts/synced_out_20261210.json`). Her new Van Sant plant and new Warren F Sam Beasley unit do not overlap anything in the batch.
 
 ## Most important
 

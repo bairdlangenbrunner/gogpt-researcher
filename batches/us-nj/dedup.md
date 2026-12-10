@@ -1,14 +1,6 @@
 # Duplicate check, us-nj
 
-Run 2026-12-09 16:45 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
-
-## DataOne Vineland Data Center power station
-
-- Nearby: Clayville power station (fossil gas, operating, 0.4 km away), GEM location L100000401813.
-- Nearby: Sherman Avenue power station (fossil gas, operating, 4.2 km away), GEM location L100000401772.
-- Nearby: Howard Down power station (fossil gas, operating, 6.9 km away), GEM location L100000401814.
-- Nearby: Cumberland (NJ) power station (fossil gas, operating, 7.4 km away), GEM location L100000401770.
-- In this batch, same county: Carlls Corner power station (us-nj:new:carlls-corner-power-station).
+Run 2026-12-10 08:17 against every combustion plant in the export, any fuel. A plant with any line below needs an answer in coverage.json under dedup.
 
 ## Passaic Valley Sewerage Commission standby power plant
 
@@ -20,13 +12,9 @@ Run 2026-12-09 16:45 against every combustion plant in the export, any fuel. A p
 - Nearby: Hudson Generating Station (coal, retired, 6.4 km away), GEM location L100000104054.
 - Nearby: Bayonne energy center (fossil gas, operating, 7.8 km away), GEM location L100000401743.
 
-## Forked River power station
-
-No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
-
 ## Carlls Corner power station
 
-- In this batch, same county: DataOne Vineland Data Center power station (us-nj:new:dataone-vineland-data-center-power-station).
+No GEM plant of any fuel shares its name or sits within 10 kilometers of its point. No other record in this batch overlaps it. gem.wiki shows no page with its name.
 
 ## JVS Energy Parlin power station
 
