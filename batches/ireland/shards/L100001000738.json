@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "plant_id": "L100001000738",
+  "plant_name": "Grange Castle Echelon power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T14:54:46-07:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001001084",
+   "unit_name": "DUB40",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Start year",
+    "Status Detail",
+    "Backup Power"
+   ],
+   "notes": "I found no document that confirms the unit is operating. The only reachable source is a data center directory page that calls the site planned. No permit from the Environmental Protection Agency harvest matched this owner and site."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001001084",
+   "concern_type": "Status",
+   "question": "Is the Echelon DUB40 energy centre really operating?",
+   "finding": "A data center directory page at https://baxtel.com/data-center/echelon-dub-40 still calls DUB40 planned, with an energy centre able to generate 120 MW. A saved copy of Echelon's own page from June 2024 at https://web.archive.org/web/20240616054225/https://echelon-dc.com/dub40/ shows Phase 1 of 60 MW and 120 MW of generation but no opening. The other database lists 2027 and pre-construction.",
+   "recommendation": "Keep the current status for now, but ask the project manager to find an Echelon or planning document that shows operation, or change the status to pre-construction with a start year of 2027.",
+   "note": "Echelon's own live page now returns not found, and the status source at echelon.ogx.ie shows a suspended account page. I found no planning decision or Environmental Protection Agency licence naming Echelon at Grange Castle.",
+   "refs": [
+    "https://baxtel.com/data-center/echelon-dub-40",
+    "https://web.archive.org/web/20240616054225/https://echelon-dc.com/dub40/"
+   ],
+   "proposed_value": {
+    "Status": "pre-construction",
+    "Start year": "2027"
+   }
+  },
+  {
+   "gem_unit_id": "G100001001084",
+   "concern_type": "location",
+   "question": "Is the GEM point for Grange Castle Echelon 2.3 km from where the plant stands?",
+   "finding": "GEM places the plant at 53.32834, -6.43415 and the other database at 53.31927, -6.46459. I found no address or site map for DUB40 in a primary document, so I could not settle it.",
+   "recommendation": "Leave the point as it is until a planning document or Echelon page gives the site address.",
+   "note": "I did not run the satellite look. The planning files found in search covered other operators at Grange Castle.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://baxtel.com/data-center/echelon-dub-40",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page says planned and an energy centre of 120 MW."
+  },
+  {
+   "url": "https://web.archive.org/web/20240616054225/https://echelon-dc.com/dub40/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of Echelon page, 120 MW of generation."
+  },
+  {
+   "url": "https://echelon-dc.com/dub40/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "dead",
+   "note": "Live page returns 404; Wayback copy from 16 June 2024 found and verified."
+  },
+  {
+   "url": "https://echelon.ogx.ie/dub40/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "The address loads but shows an Account Suspended page with no plant text. The saved copy of 19 February 2024 was read on 27 November 2026 and is cited below."
+  },
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "No Echelon unit appears in the report."
+  },
+  {
+   "url": "https://web.archive.org/web/20240219032945/https://echelon.ogx.ie/dub40/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of 19 February 2024: the Echelon DUB40 page lists permitting completed 2021, design in progress, construction starting in the first quarter of 2023 and interim power fit-out operational in the first quarter of 2024. It is a plan from early 2024 and does not show that the unit is operating, so no status is proposed from it."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "IE-12",
+   "field": "location",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No primary document gave the site address, so neither point could be confirmed."
+  },
+  {
+   "record": "IE-12-1",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document shows an opening year, and a directory page still calls the site planned."
+  },
+  {
+   "record": "IE-12-1",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document shows operation, and the only reachable page calls the site planned."
+  }
+ ]
+}

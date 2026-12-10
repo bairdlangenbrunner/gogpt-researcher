@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "plant_id": "L100000401436",
+  "plant_name": "Monksland power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T15:00:00-07:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400988",
+   "unit_name": "GT",
+   "findings": {
+    "Status Detail": {
+     "value": "The Irish Times reported on 19 February 2026 that Bord G\u00e1is Energy plans to start supplying electricity from its Athlone and Dublin plants later in 2026, each at 100 MW. The Environmental Protection Agency amended the plant's licence in September 2026 for 5 dual fuel engines of 44.8 MW thermal each, as a peaking plant.",
+     "refs": [
+      "https://www.irishtimes.com/business/2026/02/19/bord-gais-earns-725m-profit-as-it-prepares-to-bring-two-new-gas-fired-plants-onstream/",
+      "https://leap.epa.ie/docs/9abd71b1-dc59-43ab-b9a6-3ebc29ef54f3.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.irishtimes.com/business/2026/02/19/bord-gais-earns-725m-profit-as-it-prepares-to-bring-two-new-gas-fired-plants-onstream/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://leap.epa.ie/docs/9abd71b1-dc59-43ab-b9a6-3ebc29ef54f3.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The article says the plant is not yet supplying power. The licence confirms five dual fuel engines. The status stays construction."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Capacity (MW)"
+   ],
+   "notes": "Still under construction. The newest news says commissioning is due in 2026, so GEM's start year of 2026 stands and Latest Activity is left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400988",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did unit GT reach the construction step?",
+   "finding": "A Shannonside News article of 26 January 2023 says clearance works had started at the Athlone site. That is the earliest report of work under way.",
+   "recommendation": "Date the construction step to January 2023, noting that no formal start of construction was reported.",
+   "note": "The article is the earliest report of work under way. The month is from the article date.",
+   "refs": [
+    "https://www.shannonside.ie/news/work-begins-on-new-gas-fired-power-plant-in-south-roscommon-217990"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400988",
+   "concern_type": "location",
+   "question": "Is the plant point inside the Monksland industrial park?",
+   "finding": "A Gas Networks Ireland page places the plant at Monksland Industrial Park. GEM's point falls among industrial buildings there, but the satellite image shows no clear plant footprint.",
+   "recommendation": "Leave the point as it is and approximate until the site can be matched to the planning file PD/18/256.",
+   "note": "Geocoding gave only a town centre point. The imagery date is unknown, so I could not tell which cleared plot is the plant.",
+   "refs": [
+    "https://www.gasnetworks.ie/about/projects/monksland"
+   ]
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "IE-18-1",
+   "field": "Start year",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "The Irish Times in February 2026 says the plant had not yet started supplying power, so 2024 is too early."
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.shannonside.ie/news/work-begins-on-new-gas-fired-power-plant-in-south-roscommon-217990",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://www.westmeathindependent.ie/2023/12/29/monksland-power-plant-to-be-completed-in-2025/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://www.irishtimes.com/business/2026/02/19/bord-gais-earns-725m-profit-as-it-prepares-to-bring-two-new-gas-fired-plants-onstream/",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  },
+  {
+   "url": "https://leap.epa.ie/docs/9abd71b1-dc59-43ab-b9a6-3ebc29ef54f3.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Read and verified."
+  }
+ ]
+}

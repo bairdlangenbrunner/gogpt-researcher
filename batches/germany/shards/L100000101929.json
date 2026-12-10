@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "plant_id": "L100000101929",
+  "plant_name": "Chempark Leverkusen power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400890",
+   "unit_name": "CC",
+   "findings": {},
+   "not_found": [
+    "Cancellation year",
+    "Latest Activity",
+    "Status Detail"
+   ],
+   "notes": "I searched in English and German and found no document newer than 2019 on the STEAG combined cycle project at Leverkusen, and none that says it was dropped. So the status stays as it is and no cancellation year was found."
+  },
+  {
+   "gem_unit_id": "G100000400289",
+   "unit_name": "ST1",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit."
+  },
+  {
+   "gem_unit_id": "G100000410305",
+   "unit_name": "ST2",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400890",
+   "concern_type": "validation",
+   "question": "When did the Leverkusen combined cycle project reach its inferred cancelled step?",
+   "finding": "I found no dated document after 2019 and none that says the project was dropped. The regulator's list https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile has no row for it.",
+   "recommendation": "Treat the inferred step as 2023, four years after the 2019 mention, and add no source. Ask the project manager if a STEAG statement is known.",
+   "note": "Searches covered the Repower sale to STEAG in 2015 and STEAG's 2019 annual report https://www.steag.com/uploads/pics/STEAG_Lagebericht_2019.pdf. That report was not confirmed to mention the project.",
+   "refs": [],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400890",
+   "concern_type": "identity",
+   "question": "Is the plant name Chempark Leverkusen wrongly paired with a Braunschweig local name?",
+   "finding": "The plant's local-language name is HKW Braunschweig Mitte, a different town. The CC unit's sources all concern the STEAG project at Leverkusen.",
+   "recommendation": "Ask the project manager to check the local-language name field.",
+   "note": "Searched the unit's linked sources and a web search for 'HKW Braunschweig Mitte' with Chempark Leverkusen. Nothing connects the two, so the local-language name looks like a database error.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.steag.com/uploads/pics/STEAG_Lagebericht_2019.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Existing source, page loads. Whether it names the project was not confirmed."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-79-1",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's list has no row for the Leverkusen Currenta steam turbine, so neither 29.0 nor 27.5 MW was confirmed."
+  },
+  {
+   "record": "DE-79-3",
+   "field": "Status",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "No dated document after 2019 was found, so the inferred cancelled status stands."
+  },
+  {
+   "record": "DE-79-2",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "component_only",
+   "correct_gem_unit_id": "",
+   "reason": "The other database's combined cycle value may describe the whole block while this unit is one steam turbine, but no document was read to confirm it."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "plant_id": "L100001062421",
+  "plant_name": "Gundremmingen power plant",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T14:54:33-05:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001071693",
+   "unit_name": "Peaker 1",
+   "findings": {
+    "Status Detail": {
+     "value": "The Regierung von Schwaben granted RWE Generation SE the emissions permit for the 28 engine peaker plant on 20 November 2025. The permit was publicly announced on 12 December 2025.",
+     "refs": [
+      "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/bek/bekanntmachung-peaker-12-12-2025-bf.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/bek/bekanntmachung-peaker-12-12-2025-bf.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Regierung von Schwaben public notice dated 12 December 2025 (https://www.regierung.schwaben.bayern.de/mam/service/veroeff/bek/bekanntmachung-peaker-12-12-2025-bf.pdf) states that the permit decision of 20 November 2025 was issued to RWE Generation SE for a hydrogen-ready gas engine plant of 28 engines at Gundremmingen. A permit is a pre-construction step, so the status stays pre-construction."
+    },
+    "Capacity (MW)": {
+     "value": "124.0",
+     "refs": [
+      "https://www.regierung-schwaben.bayern.de/mam/aufgaben/b5/sg_55.1/peaker/01/01.04-01__anlage__kurzbeschreibung_vorhaben.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.regierung-schwaben.bayern.de/mam/aufgaben/b5/sg_55.1/peaker/01/01.04-01__anlage__kurzbeschreibung_vorhaben.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The permit application summary (https://www.regierung-schwaben.bayern.de/mam/aufgaben/b5/sg_55.1/peaker/01/01.04-01__anlage__kurzbeschreibung_vorhaben.pdf) says the electrical output of the peaker plant is at most 124 MW, from 28 gas engines. This matches the current value, so it is re-verified with a source already cited for turbine type."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "No Bundesnetzagentur capacity award went to Gundremmingen. No source with a commissioning year or a construction start was found. The 2027 start year in the database is not confirmed by the permit documents I read. The engine make was not found in the permit summary I read, so the Jenbacher model entries are left as they are."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001071693",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Peaker 1 reach the pre-construction step?",
+   "finding": "The Regierung von Schwaben issued the emissions permit on 20 November 2025 and announced it on 12 December 2025. The permit documents were publicly displayed in 2025 before that.",
+   "recommendation": "Date the pre-construction step November 2025 and use the Regierung von Schwaben notice as the source.",
+   "note": "Source: the public notice dated 12 December 2025, https://www.regierung.schwaben.bayern.de/mam/service/veroeff/bek/bekanntmachung-peaker-12-12-2025-bf.pdf. I did not find an earlier filing date in the documents I read, so the application date is not given.",
+   "refs": [
+    "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/bek/bekanntmachung-peaker-12-12-2025-bf.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001071693",
+   "concern_type": "Start year",
+   "question": "Is 2027 still a supported start year for Peaker 1?",
+   "finding": "The permit documents and the RWE press release at https://www.rwe.com/en/press/rwe-generation/2025-10-29-rwe-is-constructing-germanys-largest-battery-storage-facility-in-gundremmingen/ do not give a start year for the gas engines. The 2027 date found in news is for the battery storage facility on the same site.",
+   "recommendation": "Leave 2027 as it is for now and check the next RWE report. Remove it if RWE gives a later date.",
+   "note": "The Regierung Schwaben bulletin cited as the existing start year source was not re-read in this pass.",
+   "refs": [
+    "https://www.rwe.com/en/press/rwe-generation/2025-10-29-rwe-is-constructing-germanys-largest-battery-storage-facility-in-gundremmingen/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.regierung.schwaben.bayern.de/mam/service/veroeff/bek/bekanntmachung-peaker-12-12-2025-bf.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Permit notice."
+  },
+  {
+   "url": "https://www.regierung-schwaben.bayern.de/mam/aufgaben/b5/sg_55.1/peaker/01/01.04-01__anlage__kurzbeschreibung_vorhaben.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Capacity 124 MW read. The verifier did not find the string J624 here."
+  },
+  {
+   "url": "https://www.rwe.com/en/press/rwe-generation/2025-10-29-rwe-is-constructing-germanys-largest-battery-storage-facility-in-gundremmingen/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Loads; about the battery storage facility."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Capacity auctions"
+   ],
+   "outcome": "verified",
+   "note": "The first StromVKG award list of 3 November 2026 lists no award for Gundremmingen. The Bavarian award went to Gaskraftwerk Leipheim 20 GmbH."
+  }
+ ]
+}

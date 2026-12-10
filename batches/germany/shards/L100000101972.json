@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "plant_id": "L100000101972",
+  "plant_name": "Mainz power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T09:53:50-07:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412860",
+   "unit_name": "IC1-10",
+   "findings": {},
+   "not_found": [
+    "Captive industry use",
+    "Captive industry type"
+   ],
+   "notes": "No document found that states a captive industry use for this unit. See the plant question on the captive values and the question on the replaced unit."
+  },
+  {
+   "gem_unit_id": "G100000400212",
+   "unit_name": "KW2",
+   "findings": {
+    "Status Detail": {
+     "value": "In the Bundesnetzagentur power plant list, the steam turbine KW2 DT27 is in the grid reserve under section 13b of the energy law. The gas turbine KW2 GT26 is listed as in operation.",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list with data date 26 June 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile) has two rows for this block. Row KW2 DT27, commissioned 1977, 250 MW net, status Netzreserve aufgrund Paragraf 13b EnWG. Row KW2 GT26, commissioned 1977, 90 MW net, status InBetrieb. GEM keeps a unit in the grid reserve as operating, so the Beyond Fossil Fuels mothballed status is explained by the reserve. I read the rows in the downloaded file."
+    }
+   },
+   "not_found": [
+    "Captive industry use",
+    "Captive industry type"
+   ],
+   "notes": "Status stays operating because the grid reserve counts as operating in GEM. No document supports the captive values both and machinery, see the plant question."
+  },
+  {
+   "gem_unit_id": "G100000400213",
+   "unit_name": "KW3",
+   "findings": {},
+   "not_found": [
+    "Captive industry use",
+    "Captive industry type"
+   ],
+   "notes": "No document found that states a captive industry use for this unit. See the plant question on the captive values and the question on the replaced unit."
+  },
+  {
+   "gem_unit_id": "G100001071687",
+   "unit_name": "ZKW",
+   "findings": {},
+   "not_found": [
+    "Cancellation year"
+   ],
+   "notes": "Still shelved. The newest report is a trade press article of 13 February 2026, less than a year old, so Latest Activity stays as it is. No award for this plant was found in the first capacity tender results of 3 November 2026."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400212",
+   "concern_type": "Captive industry use",
+   "question": "Are the captive industry values for Mainz power station correct?",
+   "finding": "The Kraftwerke Mainz-Wiesbaden page for the combined cycle plant at https://www.kmw-ag.de/anlagen/gas-dampf-kraftwerk/ says the plant makes power and district heat for the public. No page found names an industrial customer or machinery site.",
+   "recommendation": "Clear Captive industry use and Captive industry type on all four operating units unless a colleague has a document for the machinery link. Leave the Captive Data Source empty.",
+   "note": "The unit tasks asked for a document that states both and machinery. I searched the owner's pages, the regulator list and the trade press and found none. The Green Rocks data center is supplied by a separate 54 MW engine plant that GEM already lists as KMW Gas Engine Power Plant, so it does not make this plant captive. Nothing found on any capacity tender award for these units either.",
+   "refs": [
+    "https://www.kmw-ag.de/anlagen/gas-dampf-kraftwerk/"
+   ],
+   "proposed_value": {
+    "Captive industry use": "",
+    "Captive industry type": ""
+   }
+  },
+  {
+   "gem_unit_id": "G100000412860",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did the 100 MW engine plant IC1-10 replace?",
+   "finding": "The ten engines started in 2020 at the same site as the old coal units. The coal units Phase I Unit 1 to 3 closed in 2000, twenty years earlier. No document I found says the engines replaced anything.",
+   "recommendation": "Remove the replacement flag on IC1-10 or leave it blank without a unit ID, unless a colleague has a source naming a replaced unit.",
+   "note": "Checked the owner's pages and the trade press cited in this report. The Deutschlandfunk link already in GEM (https://www.deutschlandfunk.de/kampf-dem-kraftwerk-100.html) was not re-read.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000400213",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Did KW3 replace the old Phase I coal units?",
+   "finding": "KW3 started in 2001, per the owner page https://www.kmw-ag.de/anlagen/gas-dampf-kraftwerk/. The coal units Phase I Unit 1, 2 and 3 (G100000114658, G100000114659, G100000114660) closed in 2000. The timing fits a replacement but no document says so.",
+   "recommendation": "If a colleague confirms it, link KW3 to the three Phase I units. Otherwise leave the link blank and clear the broken zero ID.",
+   "note": "This is an inference from dates only. I did not find a source that names the replaced units.",
+   "refs": [
+    "https://www.kmw-ag.de/anlagen/gas-dampf-kraftwerk/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001071687",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did ZKW reach the shelved step?",
+   "finding": "A trade press article of 13 February 2026 (https://www.energie-und-management.de/nachrichten/detail/mainz-verfolgt-54-mw-plan-weiter-und-legt-250-mw-auf-eis-351669) says the 250 MW Zukunftskraftwerk was stopped. So the shelved step dates to February 2026.",
+   "recommendation": "Date the shelved step February 2026 using that article.",
+   "note": "The owner's project page at https://www.kmw-ag.de/zukunftskraftwerk-in-planung/ was last changed on 3 November 2025 and still describes the plant as planned. The Status Detail text already in GEM mentions a contractor that failed in October 2025.",
+   "refs": [
+    "https://www.energie-und-management.de/nachrichten/detail/mainz-verfolgt-54-mw-plan-weiter-und-legt-250-mw-auf-eis-351669"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register file read, rows for KW2 DT27 and KW2 GT26 matched."
+  },
+  {
+   "url": "https://www.energie-und-management.de/nachrichten/detail/mainz-verfolgt-54-mw-plan-weiter-und-legt-250-mw-auf-eis-351669",
+   "used_for": [
+    "Status",
+    "Latest Activity"
+   ],
+   "outcome": "verified",
+   "note": "Names ZKW as stopped, 13 February 2026."
+  },
+  {
+   "url": "https://www.kmw-ag.de/zukunftskraftwerk-in-planung/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page last changed November 2025, still describes the plan."
+  },
+  {
+   "url": "https://www.kmw-ag.de/anlagen/gas-dampf-kraftwerk/",
+   "used_for": [
+    "Captive industry use"
+   ],
+   "outcome": "verified",
+   "note": "Describes power and district heat, commissioning 2001."
+  },
+  {
+   "url": "https://www.zfk.de/energie/gas/mainz-soll-wasserstoff-kraftwerk-bekommen",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Project announcement of March 2024."
+  },
+  {
+   "url": "https://www.kmw-ag.de/anlagen/kombikraftwerk/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "Page loads but KW2 not found as text."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-84-2, DE-84-1",
+   "field": "Status",
+   "verdict": "gem_right",
+   "pattern": "reserve_counted_operating",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator list puts the KW2 steam turbine in the grid reserve, which GEM counts as operating, and the gas turbine as in operation."
+  },
+  {
+   "record": "DE-84-15",
+   "field": "Status",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "A trade press article of 13 February 2026 says the 250 MW project was stopped, so shelved fits better than pre-construction."
+  }
+ ]
+}

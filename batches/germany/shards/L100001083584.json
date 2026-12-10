@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "plant_id": "L100001083584",
+  "plant_name": "Hanau joint power plant",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:02:55-07:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001094609",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list dated June 2026 shows the three engine modules (BHKW Modul 11, 12 and 13) of Gemeinschaftskraftwerk Hanau as in operation with commissioning year 2026. So operating is confirmed and is not a change.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2026,
+       "period": "",
+       "sources": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+       ],
+       "note": "The list gives the commissioning year only, 2026."
+      }
+     ]
+    },
+    "Status Detail": {
+     "value": "The Bundesnetzagentur power plant list (data date June 2026) shows all three gas engine modules as in operation, commissioned in 2026.",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a new entry placed above the existing text."
+    }
+   },
+   "not_found": [],
+   "notes": "Status confirmed as operating. The location could not be improved: no street address was found. I checked the Bundesnetzagentur list of awards for the first long duration capacity tender, published 3 November 2026 at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3. None of the awarded bidders or register numbers in it belong to this plant, so there is no award to report."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001094609",
+   "concern_type": "validation",
+   "question": "When did Hanau Unit 1 reach the construction step?",
+   "finding": "A Mainova press release of 29 August 2024 says building work on the former Grossauheim barracks site had been running for over a year, so construction started in mid 2023. A Mainova press release of 18 July 2023, read from a saved copy on the Wayback Machine, says building of the plant has begun.",
+   "recommendation": "Date the construction step to July 2023 and cite the 18 July 2023 Mainova press release (saved copy) and the August 2024 press release.",
+   "note": "The July 2023 press release is gone from Mainova's site. The saved copy was read and it confirms the start of construction on 18 July 2023.",
+   "refs": [
+    "https://mainova.de/resource/blob/141442/3fa6981eedb0768aad3999da6139564c/29082024-pm-gemeinschaftskraftwerk-hanau-meilenstein-2908024-data.pdf",
+    "https://web.archive.org/web/20250803212958/https://www.mainova.de/resource/blob/124518/226a6745a6f28cb2485cbf739f7f0d08/18072023-pm-baustart-gkh-data.pdf"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001094609",
+   "concern_type": "location",
+   "question": "Where exactly is the Hanau joint power plant?",
+   "finding": "Mainova says the plant is on the grounds of the former Grossauheim barracks in Hanau, but I found no street address, parcel or coordinates. GEM's point at 50.09410, 8.95942 is on a site with older buildings, a solar field and a cleared construction area, and the satellite image cannot show which building is the plant because its date is unknown.",
+   "recommendation": "Leave GEM's point and the approximate accuracy as they are until a permit notice from the Darmstadt regional government gives the site address.",
+   "note": "I searched the web for the permit notice and the address and found none. The company office at Leipziger Strasse 17 is in the city centre and is not the plant site.",
+   "refs": [
+    "https://mainova.de/resource/blob/141442/3fa6981eedb0768aad3999da6139564c/29082024-pm-gemeinschaftskraftwerk-hanau-meilenstein-2908024-data.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register file downloaded and read with python. Rows BHKW Modul 11, 12, 13 of Gemeinschaftskraftwerk Hanau GmbH & Co. KG: in operation, commissioned 2026."
+  },
+  {
+   "url": "https://mainova.de/resource/blob/141442/3fa6981eedb0768aad3999da6139564c/29082024-pm-gemeinschaftskraftwerk-hanau-meilenstein-2908024-data.pdf",
+   "used_for": [
+    "Location",
+    "construction date"
+   ],
+   "outcome": "verified",
+   "note": "Mainova press release of 29 August 2024. Verifier found Grossauheim-Kaserne."
+  },
+  {
+   "url": "https://web.archive.org/web/20250803212958/https://www.mainova.de/resource/blob/124518/226a6745a6f28cb2485cbf739f7f0d08/18072023-pm-baustart-gkh-data.pdf",
+   "used_for": [
+    "construction date"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Mainova press release of 18 July 2023, read from the Wayback Machine because the live address returns not found (original: https://www.mainova.de/resource/blob/124518/226a6745a6f28cb2485cbf739f7f0d08/18072023-pm-baustart-gkh-data.pdf). It says building of the Gemeinschaftskraftwerk Hanau on the former Grossauheim barracks site has begun, with start of operation planned for the 2024 to 2025 heating season."
+  },
+  {
+   "url": "https://www.mainova.de/de/ihre-mainova/presse/pressemitteilungen/2023/bau-des-gemeinschaftskraftwerks-hanau-fuer-kuenftige-fernwaermeversorgung-der-stadt-startet-124516",
+   "used_for": [
+    "construction date"
+   ],
+   "outcome": "failed",
+   "note": "Existing source now redirects to the press release overview page, which does not carry the value."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "List of awards from the first StromVKG tender. This plant does not appear."
+  }
+ ]
+}

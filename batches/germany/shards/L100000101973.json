@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "plant_id": "L100000101973",
+  "plant_name": "Bexbach-C power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001030496",
+   "unit_name": "CC1, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Turbine/Engine Technology",
+    "Cancellation year",
+    "Latest Activity",
+    "Status Detail"
+   ],
+   "notes": "I found no dated report on the Bexbach gas plant newer than March 2024, so the inferred shelved status stands. The Bundesnetzagentur list of June 2026 shows only the coal unit and battery systems at Bexbach, no gas unit. A search turned up an Iqony paper that lists Bexbach as second priority behind Bergkamen, but I could not verify it in time."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001030496",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did the Bexbach gas unit reach the announced step?",
+   "finding": "The Energie und Management article cited by GEM reports the Iqony plan for gas plants. I did not find a document giving the announcement month.",
+   "recommendation": "Leave the date blank. It is optional under the manual.",
+   "note": "Not found after one search.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/iqony-will-gaskraftwerke-mit-2.500-mw-bauen-212250",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Page loads and names Bexbach."
+  },
+  {
+   "url": "https://www.iqony.energy/h2-ready-gaskraftwerke",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "Loads but Bexbach not found by verifier."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-229-1",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No dated document newer than March 2024 was found for the project."
+  }
+ ]
+}

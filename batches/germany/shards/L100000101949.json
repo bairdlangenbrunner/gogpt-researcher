@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "plant_id": "L100000101949",
+  "plant_name": "Krefeld-Uerdingen power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400888",
+   "unit_name": "CC",
+   "findings": {},
+   "not_found": [
+    "Latest Activity",
+    "Captive industry use",
+    "Captive industry type",
+    "Captive non-industry use",
+    "Captive Data Source",
+    "Conversion/replacement link"
+   ],
+   "notes": "Web search suggests Trianel's project company withdrew from the Krefeld gas plant while Currenta keeps the option open. I could not verify a dated source in the time available, so the status and Latest Activity are left alone."
+  },
+  {
+   "gem_unit_id": "G100000412868",
+   "unit_name": "NST3",
+   "findings": {},
+   "not_found": [
+    "Captive industry use",
+    "Captive industry type",
+    "Captive non-industry use",
+    "Captive Data Source"
+   ],
+   "notes": "The register row for NST3 (1971, natural gas, steam turbine, 33 MW gross, 32.2 MW net) matches GEM. I found no document on the captive use or industry type."
+  },
+  {
+   "gem_unit_id": "G100000412867",
+   "unit_name": "NST4",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur power plant list, edition of June 2026, has a row for Currenta unit UER N230 NST4, commissioned 1967, burning natural gas, listed as a back-pressure steam turbine with extraction, 29.7 MW gross and 29 MW net. I read the row in the downloaded file. So the unit is a steam turbine, not a combined cycle."
+    }
+   },
+   "not_found": [
+    "Capacity (MW)",
+    "Captive industry use",
+    "Captive industry type",
+    "Captive non-industry use",
+    "Captive Data Source"
+   ],
+   "notes": "The register shows NST4 as a steam turbine of 29.7 MW gross. The comparison database says 42.3 MW for NST4 plus a second steam turbine VST4, which the register does not list. I did not change capacity and raised a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412867",
+   "concern_type": "Capacity (MW)",
+   "question": "Is NST4 about 29.7 MW rather than 45 MW?",
+   "finding": "The Bundesnetzagentur power plant list of June 2026 shows Currenta unit NST4 as a steam turbine with 29.7 MW gross and 29 MW net. GEM has 45 MW. The comparison database has 42.3 MW for NST4 plus a second turbine VST4.",
+   "recommendation": "Check whether a second turbine VST4 exists at the site. If it does not, change NST4 to 29.7 MW; otherwise keep 45 MW until a document confirms the split.",
+   "note": "Register file: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile . The register has no row named VST4.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "29.7"
+   }
+  },
+  {
+   "gem_unit_id": "G100000400888",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did the CC unit replace, and when did it reach shelved-inferred?",
+   "finding": "The replacement link points at ID 0, which does not exist, and the milestone history has a shelved-inferred step with no date. No document naming the replaced unit or the date was found.",
+   "recommendation": "Clear the replacement link unless an older unit ID is confirmed, and leave the milestone date blank. Both are optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. Also covers the plant-level captive data source item: captive use at Krefeld-Uerdingen is optional under the manual and no document was found.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000400888",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Krefeld-Uerdingen need a data source for its captive use values?",
+   "finding": "The validation report asks for a data source for the captive fields. No document stating captive use for the plant was found.",
+   "recommendation": "Leave the captive source blank. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. Searched the sources linked in the plant notes.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Turbine/Engine Technology",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.newsy-today.com/trianel-buries-800-million-project-in-krefeld-uerdingen/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Verifier run was very slow and did not finish in the time available."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-74-2, DE-74-3",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator register lists NST4 as a steam turbine."
+  },
+  {
+   "record": "DE-74-2, DE-74-3",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "split_or_combined",
+   "correct_gem_unit_id": "",
+   "reason": "The register shows 29.7 MW for NST4 alone and has no row for VST4."
+  }
+ ]
+}

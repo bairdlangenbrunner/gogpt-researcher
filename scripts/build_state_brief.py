@@ -711,6 +711,13 @@ ADD_RULE = [
     "Data Center power station\", name the data center in Project Links, and set Backup Power "
     "yes at unit level only on backup engine units (briefs/_data_centers.md lists the sites "
     "when a permit harvest exists).", "",
+    "When a new plant or unit's electrical capacity is left blank or estimated, give it a "
+    "capacity_pointer: a list with one item per figure a person could work the capacity out "
+    "from (fuel heat input, number of engines or turbines, engine make and model, rating per "
+    "engine, thermal MW), each {{what, value, url, page, quote, translation}}: the document's "
+    "address, the PDF page number, the sentence in the document's own language, and an "
+    "English translation when it is not in English. Put it on the unit the figures describe. "
+    "The reviewer uses it to find the figures without reading the whole permit.", "",
     "Every new record uses exact export headers in fields and keys refs by Data Source column "
     "with a link for every filled field; a grid-operator spreadsheet is cited by the download "
     "address with the matching row quoted in researcher_notes.", "",
@@ -728,7 +735,10 @@ DC_CONVENTION = (
     "in Project Links, one unit row per permit phase or building group, fuel diesel or gas as "
     "the permit says, technology internal combustion with Number Of Engines and Capacity Per "
     "Engine from the permit, Captive industry use power, Captive industry type data center, "
-    "Backup Power yes at unit level on backup units only, Captive Data Source the permit.")
+    "Backup Power yes at unit level on backup units only, Captive Data Source the permit. "
+    "When the permit gives fuel heat input and no electrical rating, leave capacity blank and "
+    "fill capacity_pointer on the unit (the page, the original sentence and a translation for "
+    "the heat input, the engine count and each engine make and model) so the reviewer can find them.")
 
 
 def load_data_centers(path):

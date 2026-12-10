@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "plant_id": "L100000400140",
+  "plant_name": "Emden power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:10:00-07:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400140",
+   "unit_name": "GT",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit. The power plant list shows the gas turbine in the capacity reserve, which GEM counts as operating."
+  },
+  {
+   "gem_unit_id": "G100000412896",
+   "unit_name": "ST",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list of June 2026 shows the Kraftwerk Emden steam turbine, 450 MW gross, owner Statkraft Markets GmbH, as provisionally closed (vorläufig stillgelegt). This agrees with GEM's status of mothballed, so no change. I found no document showing the unit back in service or retired."
+    },
+    "Status Detail": {
+     "value": "The Bundesnetzagentur power plant list of June 2026 still shows the Emden steam turbine as provisionally closed. A trade article of February 2012 reported that Statkraft put the Emden gas plant into cold reserve.",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+      "https://www.europower.no/okonomi/statkraft-puts-german-gas-fired-power-plant-in-cold-reserve-/1-2-219133"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.europower.no/okonomi/statkraft-puts-german-gas-fired-power-plant-in-cold-reserve-/1-2-219133",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The first sentence comes from the regulator's list, the second from a Europower article of 16 February 2012 at https://www.europower.no/okonomi/statkraft-puts-german-gas-fired-power-plant-in-cold-reserve-/1-2-219133. The article may be about the whole plant, not only this unit."
+    }
+   },
+   "not_found": [
+    "Retired year"
+   ],
+   "notes": "No retirement is reported anywhere I looked, so no retired year. The month the unit became mothballed was not found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412896",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did the Emden steam turbine become mothballed?",
+   "finding": "A Europower article from February 2012 (https://www.europower.no/okonomi/statkraft-puts-german-gas-fired-power-plant-in-cold-reserve-/1-2-219133) says Statkraft put its Emden gas plant into cold reserve. The regulator's list of June 2026 (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile) shows it as provisionally closed, with no date.",
+   "recommendation": "Record 2012 as the year of the mothballed step only if the reviewer accepts that the article refers to this steam turbine. Mothballing is tracked from 2020 onward, so otherwise leave the step undated.",
+   "note": "No document found with a month or with a date from 2020 onward. Statkraft's public information notice of 2022 (https://www.statkraft.de/globalassets/0/.de/about-statkraft/standorte/information-der-offentlichkeit-emden_2022.pdf) calls Block 4 a reserve and peak load block but gives no date.",
+   "refs": [
+    "https://www.europower.no/okonomi/statkraft-puts-german-gas-fired-power-plant-in-cold-reserve-/1-2-219133"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000412896",
+   "concern_type": "Status",
+   "question": "Should the Emden steam turbine stay mothballed while the regulator lists it as provisionally closed?",
+   "finding": "The regulator's team mapping treats provisionally closed as operating, but GEM shows mothballed and the list shows no return to service.",
+   "recommendation": "Leave the status as mothballed.",
+   "note": "No second publisher found for any change.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "DE-40-2",
+   "field": "Status",
+   "verdict": "gem_right",
+   "pattern": "reserve_counted_operating",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's list puts the gas turbine in the capacity reserve, which GEM counts as operating, while the other database calls it mothballed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Register file read with python; rows for Gaskraftwerk Emden Gasturbine and Kraftwerk Emden Dampfturbine."
+  },
+  {
+   "url": "https://www.europower.no/okonomi/statkraft-puts-german-gas-fired-power-plant-in-cold-reserve-/1-2-219133",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Cold reserve, February 2012."
+  },
+  {
+   "url": "https://www.statkraft.de/globalassets/0/.de/about-statkraft/standorte/information-der-offentlichkeit-emden_2022.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Block 4 reserve and peak load."
+  },
+  {
+   "url": "https://www.statkraft.de/globalassets/0/.de/about-statkraft/standorte/emissionsbericht_internet_emden-2024.pdf",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Does not mention the steam turbine."
+  }
+ ]
+}

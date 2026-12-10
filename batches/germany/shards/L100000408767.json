@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "plant_id": "L100000408767",
+  "plant_name": "Dresden power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T13:10:00-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412903",
+   "unit_name": "G100000412903",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit."
+  },
+  {
+   "gem_unit_id": "G100000412902",
+   "unit_name": "G100000412902",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Retired year",
+    "Planned retire"
+   ],
+   "notes": "The permit of 20 December 2023 plans to replace this unit's ten existing engines with nine new ones, so I could not tell whether the unit retired in 2024. See the question."
+  },
+  {
+   "gem_unit_id": "G100001024025",
+   "unit_name": "G100001024025",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Latest Activity"
+   ],
+   "notes": "The first partial permit of 14 April 2025 confirms eight identical gas engines, matching GEM's engine count. No start year or make found. The project looks active, so Latest Activity is left alone."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412902",
+   "concern_type": "Planned retire",
+   "question": "Did EVC2 retire in 2024 or is it being rebuilt with new engines?",
+   "finding": "The permit decision of 14 April 2025 at https://www.uvp-verbund.de/documents-ige-ng/igc_sn/a56b4d10-6aa9-41ec-85b9-a7283d8661f9/2025-04-14_Bescheid_1._TG_GV_EVC_3_Geschw%C3%A4rzt.pdf says the plant operator plans to modernise EVC 2. The ten approved engines of 9.675 MW fuel input each are to be replaced by nine engines of 12.1 MW fuel input each. It gives no retirement date.",
+   "recommendation": "Treat this as a replacement of engines on the same unit, not a retirement. Remove the 2024 planned retirement, or ask the project manager how to record the rebuild.",
+   "note": "I found no document stating that the unit closed. The modernisation permit was issued on 20 December 2023.",
+   "refs": [
+    "https://www.uvp-verbund.de/documents-ige-ng/igc_sn/a56b4d10-6aa9-41ec-85b9-a7283d8661f9/2025-04-14_Bescheid_1._TG_GV_EVC_3_Geschw%C3%A4rzt.pdf"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001024025",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did EVC3 reach the pre-construction step?",
+   "finding": "The Landesdirektion Sachsen issued the first partial permit for EVC 3 on 14 April 2025, after an application dated 8 April 2022. Both dates are in the decision at https://www.uvp-verbund.de/documents-ige-ng/igc_sn/a56b4d10-6aa9-41ec-85b9-a7283d8661f9/2025-04-14_Bescheid_1._TG_GV_EVC_3_Geschw%C3%A4rzt.pdf .",
+   "recommendation": "Date the pre-construction step to April 2022 for the application, or April 2025 if the permit is the preferred marker. Use April 2022 under the manual.",
+   "note": "The permit also names eight identical gas engines of about 12.1 MW fuel input each.",
+   "refs": [
+    "https://www.uvp-verbund.de/documents-ige-ng/igc_sn/a56b4d10-6aa9-41ec-85b9-a7283d8661f9/2025-04-14_Bescheid_1._TG_GV_EVC_3_Geschw%C3%A4rzt.pdf"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.uvp-verbund.de/documents-ige-ng/igc_sn/a56b4d10-6aa9-41ec-85b9-a7283d8661f9/2025-04-14_Bescheid_1._TG_GV_EVC_3_Geschw%C3%A4rzt.pdf",
+   "used_for": [
+    "Number Of Engines",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Permit decision read in full. Says eight identical gas engines for EVC 3."
+  }
+ ]
+}

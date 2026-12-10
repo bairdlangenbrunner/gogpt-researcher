@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "plant_id": "L100000101910",
+  "plant_name": "Braunschweig Mitte power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T09:58:45-07:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400122",
+   "unit_name": "Block 12",
+   "findings": {},
+   "not_found": [
+    "Retired year",
+    "Start year",
+    "Capacity (MW)"
+   ],
+   "notes": "I could not tie Block 12 to a retirement. The owner's page says the coal plant was shut in April 2024, but nothing found says Block 12 is that plant or when it stopped."
+  },
+  {
+   "gem_unit_id": "G100001027813",
+   "unit_name": "GT1, timepoint 1",
+   "findings": {
+    "Conversion/replacement?": {
+     "value": "replacement",
+     "refs": [
+      "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A BS|ENERGY page on the end of coal at https://www.bs-energy.de/engagement/umwelt/kohleausstieg/ says the coal-fired heating plant at the Mitte site was replaced by a wood-fired biomass plant together with a gas turbine heating plant, and that both new plants went into continuous operation in December 2023. So this gas turbine unit is a replacement."
+    }
+   },
+   "not_found": [
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "notes": "The owner says the gas turbine heating plant went into continuous operation at the end of 2023. The earlier unit it replaced is the old coal-fired heating plant, whose GEM unit ID I could not determine."
+  },
+  {
+   "gem_unit_id": "G100000400123",
+   "unit_name": "GuD",
+   "findings": {},
+   "not_found": [
+    "Capacity (MW)",
+    "Start year",
+    "Retired year"
+   ],
+   "notes": "The owner calls the combined gas and steam turbine plant a third pillar that stays in service. Nothing found changes its status. No earlier unit it replaced was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400122",
+   "concern_type": "conversion-link",
+   "question": "Which unit did Block 12 replace, and did it retire in 2024?",
+   "finding": "The owner's page at https://www.bs-energy.de/engagement/umwelt/kohleausstieg/ says the coal-fired heating plant at the Mitte site was taken off the grid in April 2024 after almost 40 years. It does not name Block 12 or give unit numbers.",
+   "recommendation": "Check the coal units at this plant in the coal tracker and set the replaced unit ID by hand. Leave the retired year blank until a document ties Block 12 to the April 2024 shutdown.",
+   "note": "Checks 7. The link to the earlier unit points at ID 0. I found no document that lists the old units by number.",
+   "refs": [
+    "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001027813",
+   "concern_type": "conversion-link",
+   "question": "Which GEM unit is the coal plant that GT1 replaced?",
+   "finding": "The owner says the coal heating plant was replaced by a biomass plant and a gas turbine heating plant at https://www.bs-energy.de/engagement/umwelt/kohleausstieg/. The coal unit is not named by number.",
+   "recommendation": "Look up the coal unit at this plant in the coal tracker and enter its ID as the replaced unit.",
+   "note": "I could not find the unit ID from the sources reachable.",
+   "refs": [
+    "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400123",
+   "concern_type": "conversion-link",
+   "question": "Did the GuD unit replace any earlier unit at this plant?",
+   "finding": "The owner describes the combined gas and steam turbine plant as an existing plant that stays in service next to the two new plants. Nothing says it replaced an earlier unit.",
+   "recommendation": "Clear the replacement flag on this unit if no replaced unit can be named.",
+   "note": "Checks 7. The link points at ID 0.",
+   "refs": [
+    "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/"
+   ],
+   "checks": [
+    7
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "DE-23-2, DE-23-3",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document found that gives the nameplate figures of the gas turbine and the combined cycle unit."
+  },
+  {
+   "record": "DE-23-2, DE-23-3",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The owner confirms the gas turbine started in late 2023, but the combined cycle unit's 2010 start was not rechecked, so the plant-level comparison is not settled."
+  },
+  {
+   "record": "DE-23-1",
+   "field": "Retired year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The coal plant closed in April 2024 but no document ties it to Block 12."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bs-energy.de/engagement/umwelt/kohleausstieg/",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Owner page on the coal exit."
+  },
+  {
+   "url": "https://www.bs-energy.de/blog/2024/04/23/kohle-ade-bsenergy-vollzieht-kohleausstieg/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Returns a 404 page on the live site."
+  },
+  {
+   "url": "https://regionalheute.de/braunschweig/nach-40-jahren-kohleheizkraftwerk-vom-netz-genommen-braunschweig-1713864233/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing link carried forward. The first check timed out and was not repeated."
+  },
+  {
+   "url": "https://dewiki.de/Lexikon/Heizkraftwerk_Mitte_(Braunschweig)",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "A mirror of an encyclopedia article. Used only as a lead."
+  }
+ ]
+}

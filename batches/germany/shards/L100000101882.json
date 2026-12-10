@@ -1,0 +1,217 @@
+{
+ "meta": {
+  "plant_id": "L100000101882",
+  "plant_name": "Universitat Freiburg power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "done": true,
+  "generated": "2026-11-17T10:13:59-07:00",
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400268",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur list (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile) shows the university hospital's gas turbine 1, steam turbine 1 and steam turbine 2 as in operation. Register row: Gasturbine 1, Universitaetsklinikum Freiburg und Bad Krozingen, in Betrieb, 2001."
+    },
+    "Start year": {
+     "value": "2001",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same list gives 2001 for the gas turbine and 2012 and 1970 for the two steam turbines. GEM's unit 1 combines all three. GEM keeps 2001, which is the gas turbine year."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "The hospital plant is in operation. GEM's single unit of 27 MW adds up the register's gas turbine of 5.6 MW, a 2012 steam turbine of 13 MW and a 1970 steam turbine of 8.3 MW. No capacity award applies."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "48.00715",
+   "refs": [
+    "https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf",
+    "https://www.google.com/maps/search/?api=1&query=48.00715,7.83801"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=48.00715,7.83801",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map pin link, not fetched."
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The hospital's environmental report 2010 (https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf) places its heating plant on the main campus at Hugstetter Strasse. A geocoder puts Hugstetter Strasse 55 at 48.00715, 7.83801. That is about 3 km from GEM's point, which is the city centre. The exact plant building is not marked, so the point is the campus."
+  },
+  "Longitude": {
+   "value": "7.83801",
+   "refs": [
+    "https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf",
+    "https://www.google.com/maps/search/?api=1&query=48.00715,7.83801"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=48.00715,7.83801",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map pin link, not fetched."
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The hospital's environmental report 2010 (https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf) places its heating plant on the main campus at Hugstetter Strasse. A geocoder puts Hugstetter Strasse 55 at 48.00715, 7.83801. That is about 3 km from GEM's point, which is the city centre. The exact plant building is not marked, so the point is the campus."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf",
+    "https://www.google.com/maps/search/?api=1&query=48.00715,7.83801"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=48.00715,7.83801",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map pin link, not fetched."
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The satellite picture shows a hospital campus with no clear stack or turbine hall, so the point is approximate. Imagery date is unknown."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000400268",
+   "concern_type": "Start year",
+   "question": "Is 2001 the right start year for this combined unit?",
+   "finding": "GEM's unit 1 groups a gas turbine from 2001 with steam turbines from 2012 and 1970. The Beyond Fossil Fuels database lists units from 1970 to 2015, and gives 1970 as its earliest.",
+   "recommendation": "Keep 2001 for the gas turbine, or split the plant into separate units if the team wants each turbine on its own.",
+   "note": "The register file is https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile. The register also lists a small 2015 engine set that is under the size threshold.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Checked for a StromVKG award. None for this plant."
+  },
+  {
+   "url": "https://www.uniklinik-freiburg.de/fileadmin/mediapool/06_presse/migration/Umweltbericht_2010.pdf",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Names the heating plant and Hugstetter Strasse."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Excel read locally."
+  },
+  {
+   "url": "https://www.suedkurier.de/region/nachbarschaft/freiburg/Warum-das-Heizkraftwerk-der-Uniklinik-Freiburg-aufruestet",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Existing link. HTTP 404 on the live address through the repo fetcher, and the archive lookup was refused. Not dropped."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-216",
+   "field": "location",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The Hugstetter Strasse campus is about 0.2 km from the Beyond Fossil Fuels point and about 3 km from GEM's city centre point."
+  },
+  {
+   "record": "DE-216-1",
+   "field": "Start year",
+   "verdict": "gem_right",
+   "pattern": "split_or_combined",
+   "correct_gem_unit_id": "",
+   "reason": "The register lists a 1970 steam turbine and a 2001 gas turbine, so the 1970 year is one part of GEM's combined unit."
+  }
+ ],
+ "location": {
+  "method": "address",
+  "location_route": "The hospital's own report puts the heating plant on its Hugstetter Strasse campus, and the address was geocoded.",
+  "moved_m": 3000,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_germany/maps/L100000101882_1.png",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

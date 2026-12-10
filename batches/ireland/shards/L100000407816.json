@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "plant_id": "L100000407816",
+  "plant_name": "Tynagh North power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T15:00:00-07:00",
+  "done": true,
+  "urls_attempted": 6,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410429",
+   "unit_name": "GT1",
+   "findings": {
+    "Status Detail": {
+     "value": "Planning permission for the 350 MW open cycle gas turbine plant was granted on 27 November 2024 by An Coimisiun Pleanala, then called An Bord Pleanala, on a planning application lodged on 15 August 2023 (case 317810). The company's documents do not name a turbine maker and no start year has been published.",
+     "refs": [
+      "https://www.pleanala.ie/en-ie/case/317810"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pleanala.ie/en-ie/case/317810",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The planning board's case page for case 317810 shows the decision Grant Permission with Conditions, signed on 27 November 2024, and the application lodged on 15 August 2023. The applicant is EP Energy Developments Limited. The page describes an open cycle gas turbine power plant of 350 MW north of Tynagh Power Station."
+    },
+    "Capacity (MW)": {
+     "value": "350.0",
+     "refs": [
+      "https://www.pleanala.ie/en-ie/case/317810",
+      "https://web.archive.org/web/20250805093615/https://www.pleanala.ie/publicaccess/EIAR-NIS/317810/EIAR%20and%20NTS/Volume%20I%20-%20EIAR/EIAR_TynaghNorth_OCGT_Chapter05_DevelopmentDescription.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pleanala.ie/en-ie/case/317810",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://web.archive.org/web/20250805093615/https://www.pleanala.ie/publicaccess/EIAR-NIS/317810/EIAR%20and%20NTS/Volume%20I%20-%20EIAR/EIAR_TynaghNorth_OCGT_Chapter05_DevelopmentDescription.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The planning board's case page describes the development as an open cycle gas turbine power plant of 350 MW. A saved copy of chapter 5 of the environmental impact report says the electrical output will be limited to 350 MW to match the grid connection agreement. GEM already shows 350.0, so this re-confirms the value with a new source."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity"
+   ],
+   "notes": "Planning was granted on 27 November 2024. The environmental report says construction takes 18 to 24 months with commissioning in the last six months, but no company or regulator document gives a start year or names a turbine maker, because the report says the builder had not yet been appointed. I found no report newer than November 2024, but GEM already holds a Latest Activity year of 2025, so I left it alone rather than move it back."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "EP Energy Developments Ltd [100%]",
+   "refs": [
+    "https://www.pleanala.ie/en-ie/case/317810"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.pleanala.ie/en-ie/case/317810",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The planning board's case page names EP Energy Developments Limited as the applicant and active party. An applicant is not always the owner, so this only supports the value GEM already shows."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000410429",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Tynagh North GT1 reach the pre-construction step?",
+   "finding": "The planning board's case page for case 317810 shows the application was lodged on 15 August 2023. The board granted permission on 27 November 2024.",
+   "recommendation": "Date the pre-construction step August 2023, from the lodging of the planning application. Use the case page https://www.pleanala.ie/en-ie/case/317810 as the document.",
+   "note": "An earlier pre-application document for case 315766 is dated 9 February 2023, but the formal application is the 15 August 2023 filing. The case page was read on 24 November 2026.",
+   "refs": [
+    "https://www.pleanala.ie/en-ie/case/317810"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100000410429",
+   "concern_type": "Status Detail",
+   "question": "Does capacity auction unit GU_400530 belong to Tynagh North?",
+   "finding": "The T-4 2025/26 auction report https://www.sem-o.com/documents/general-publications/AuctionReport_T-4_2526_REDACTED.pdf lists GU_400530 as Tynagh Energy Limited, an existing gas turbine unit with 336.8 MW derated. That is the existing Tynagh power station, not the 350 MW project north of it. I found no Tynagh North row in that report, in the 2029/2030 T-4 final report, or in the EirGrid contracted generators list dated 5 August 2026.",
+   "recommendation": "Do not add an auction award to Status Detail for this unit. Remove the 'capacity market auction result: GU_400530' note and the auction report from the capacity, status and technology sources if the existing plant is a separate GEM entry.",
+   "note": "The same report also lists GU_404740 for EP Energy Developments Limited at 40.6 MW, a small unit that I could not match to this project. It may belong to another EP Energy site.",
+   "refs": [
+    "https://www.sem-o.com/documents/general-publications/AuctionReport_T-4_2526_REDACTED.pdf"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.pleanala.ie/en-ie/case/317810",
+   "used_for": [
+    "Status Detail",
+    "Capacity (MW)",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Planning board case page, read with the repo fetcher."
+  },
+  {
+   "url": "https://web.archive.org/web/20250805093615/https://www.pleanala.ie/publicaccess/EIAR-NIS/317810/EIAR%20and%20NTS/Volume%20I%20-%20EIAR/EIAR_TynaghNorth_OCGT_Chapter05_DevelopmentDescription.pdf",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "The live document refused every route (no response), so this is a saved copy of the Wayback Machine from 5 August 2025."
+  },
+  {
+   "url": "https://www.sem-o.com/documents/general-publications/AuctionReport_T-4_2526_REDACTED.pdf",
+   "used_for": [
+    "auction check"
+   ],
+   "outcome": "verified",
+   "note": "Loads and lists GU_400530 as Tynagh Energy Limited, the existing plant."
+  },
+  {
+   "url": "https://www.gravisplanning.ie/insights/planning-permission-350mw-flexible-gas-generation-galway",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Planning consultant's news item, title confirms 350 MW permission. Existing link kept."
+  },
+  {
+   "url": "https://www.businesspost.ie/news/scrapping-of-proposed-galway-power-plant-to-add-to-pressure-on-supply/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Paywalled and the verifier did not find Tynagh on the page. Fetch with curl showed only the headline and date of 20 August 2023. It is an existing link and is kept."
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "meta": {
+  "plant_id": "L100000101993",
+  "plant_name": "Flensburg power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:10:00-07:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400154",
+   "unit_name": "Kessel 12, timepoint 1",
+   "findings": {
+    "Owner(s)": {
+     "value": "Stadtwerke Flensburg GmbH [100%]",
+     "refs": [
+      "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The company's own page about its gas-fired heat and power units (https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen) names Stadtwerke Flensburg as the operator of Kessel 12 and 13. It does not state the ownership share, so this confirms the owner's name only."
+    }
+   },
+   "not_found": [],
+   "notes": "Owner name confirmed from the company page, share not stated. The unit it replaced was not identified."
+  },
+  {
+   "gem_unit_id": "G100000410330",
+   "unit_name": "Kessel 13, timepoint 1",
+   "findings": {
+    "Owner(s)": {
+     "value": "Stadtwerke Flensburg GmbH [100%]",
+     "refs": [
+      "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The company's own page about its gas-fired heat and power units (https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen) names Stadtwerke Flensburg as the operator of Kessel 12 and 13. It does not state the ownership share, so this confirms the owner's name only."
+    }
+   },
+   "not_found": [],
+   "notes": "Owner name confirmed from the company page, share not stated."
+  },
+  {
+   "gem_unit_id": "G100000412894",
+   "unit_name": "Kessel 7",
+   "findings": {
+    "Owner(s)": {
+     "value": "Stadtwerke Flensburg GmbH [100%]",
+     "refs": [
+      "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The company's own page about its gas-fired heat and power units (https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen) names Stadtwerke Flensburg as the operator of Kessel 12 and 13. It does not state the ownership share, so this confirms the owner's name only."
+    },
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The regulator's power plant list of June 2026 has one row for Dampfturbine 7 (steam turbine 7), commissioned 1980, 34.16 MW gross, with technology back-pressure machine without extraction. It has no gas turbine row for Kessel 7. So this unit is a steam turbine, not a combined cycle. The match of Dampfturbine 7 to Kessel 7 is by number and year."
+    }
+   },
+   "not_found": [],
+   "notes": "The regulator's list shows only a steam turbine for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400154",
+   "concern_type": "conversion-link",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did Kessel 12 replace?",
+   "finding": "The regulator's list (https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile) lists an older Flensburg heat plant, HKW Flensburg, as retired in 2012, but no document names what Kessel 12 replaced.",
+   "recommendation": "Ask the project manager to link the replaced unit if one is known, otherwise clear the replacement flag.",
+   "note": "Optional under the manual. Not found after one register search and a web search.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000412894",
+   "concern_type": "conversion-link",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did Kessel 7 replace?",
+   "finding": "No document found. The list shows steam turbine 7 commissioned in 1980 with no predecessor named.",
+   "recommendation": "Ask the project manager to link the replaced unit if one is known, otherwise clear the replacement flag.",
+   "note": "Optional under the manual.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400154",
+   "concern_type": "Owner(s)",
+   "question": "Is Stadtwerke Flensburg GmbH the full owner of the Flensburg plant?",
+   "finding": "The register names Stadtwerke Flensburg as operator and Stadtwerke Flensburg GmbH as grid operator. No ownership shares were found.",
+   "recommendation": "Leave the owner as is.",
+   "note": "No annual report read in this pass.",
+   "refs": [
+    "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "DE-45-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's list shows Kessel 7 as a back-pressure steam turbine with no gas turbine, so steam turbine is right."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Register file read with python."
+  },
+  {
+   "url": "https://www.stadtwerke-flensburg.de/unternehmen/nachhaltigkeit/erdgasbetriebene-kraft-waerme-kopplungsanlagen",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Names Stadtwerke Flensburg."
+  },
+  {
+   "url": "https://www.zfk.de/energie/waerme/sw-flensburg-vertraege-gasturbine-und-abhitzekessel-fuer-kessel-13-unterschrieben",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Trade article on Kessel 13 contracts."
+  },
+  {
+   "url": "https://www.uvp-verbund.de/documents-ige-ng/igc_sh/60FBCCF1-C2A9-48F5-B062-4283A71A8F99/A%203.1%20Betriebseinheiten%20Heizkraftwerk%20Flensburg.pdf",
+   "used_for": [],
+   "outcome": "not relevant",
+   "note": "Permit unit list; not used."
+  }
+ ]
+}

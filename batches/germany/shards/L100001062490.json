@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "plant_id": "L100001062490",
+  "plant_name": "Frank Cube power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T13:10:00-07:00",
+  "done": true,
+  "urls_attempted": 1,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001071773",
+   "unit_name": "G100001071773",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Start year",
+    "Latest Activity",
+    "Status Detail",
+    "Owner(s)",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Captive industry use",
+    "Captive industry type",
+    "Captive non-industry use",
+    "Backup Power"
+   ],
+   "notes": "No value changed. The plant looks mostly like fuel cells, so no combustion technology was filled. Location, permit and award checks were not completed."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001071773",
+   "concern_type": "Capacity (MW)",
+   "question": "Is Frank Cube mostly fuel cells, and what is the right combustion capacity?",
+   "finding": "A Hessenschau article says the Birstein plant is planned at 276 MW, about 80 percent fuel cells and 20 percent gas combustion. It would burn natural gas first and add hydrogen later.",
+   "recommendation": "Ask the project manager whether the plant stays in scope. If so, cut capacity to the combustion share of about 55 MW and keep the unit announced.",
+   "note": "The article is at https://www.hessenschau.de/wirtschaft/mega-projekt-in-schluechtern-neues-kraftwerk-soll-rechenzentrum-versorgen-v2,kraftwerksplaene-schluechtern-100.html . I found no permit or engine details, so technology and engine count stay open. No award source was found, and the location check and the Birstein address search were not done. The article gives no 135 MW figure.",
+   "refs": [
+    "https://www.hessenschau.de/wirtschaft/mega-projekt-in-schluechtern-neues-kraftwerk-soll-rechenzentrum-versorgen-v2,kraftwerksplaene-schluechtern-100.html"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "55"
+   }
+  },
+  {
+   "gem_unit_id": "G100001071773",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did Frank Cube reach the announced step?",
+   "finding": "The sources read do not give the date the project was announced. The earliest dated report found is a bebeez article of 2 October 2025 about the Argaman data center at Birstein.",
+   "recommendation": "Leave the announced date blank for now. Ask the project manager for the date of the Gelnhäuser Neue Zeitung article already linked as the status source.",
+   "note": "Searched in German and English for the power plant and data center announcement. Read the Hessenschau article and the bebeez report (https://bebeez.eu/2025/10/02/200mw-data-center-planned-outside-frankfurt-germany/). Neither gives a date for the power plant announcement. The Gelnhäuser Neue Zeitung article itself did not turn up in search.",
+   "refs": [
+    "https://www.hessenschau.de/wirtschaft/mega-projekt-in-schluechtern-neues-kraftwerk-soll-rechenzentrum-versorgen-v2,kraftwerksplaene-schluechtern-100.html",
+    "https://bebeez.eu/2025/10/02/200mw-data-center-planned-outside-frankfurt-germany/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.hessenschau.de/wirtschaft/mega-projekt-in-schluechtern-neues-kraftwerk-soll-rechenzentrum-versorgen-v2,kraftwerksplaene-schluechtern-100.html",
+   "used_for": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Page names 276 MW and fuel cells."
+  }
+ ]
+}

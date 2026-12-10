@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "plant_id": "L100001023474",
+  "plant_name": "Juelich power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:04:11-07:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001027838",
+   "unit_name": "ICCC",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The national regulator's power plant list (data date June 2026), unit SEE998558143099, called Generator Jülich, is listed as in operation. Row read from the downloaded Excel file: Pfeifer & Langen GmbH & Co. KG, natural gas, in operation, commissioned 2004, 25.21 MW gross, 22.86 MW net, combined heat and power yes. This matches the current status, so nothing changes."
+    },
+    "Turbine/Engine Technology": {
+     "value": "steam turbine",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list (data date June 2026) gives the technology of unit SEE998558143099 as a back-pressure steam turbine with extraction (Gegendruckmaschine mit Entnahme). It does not list a gas turbine or a combined cycle at this unit. GEM has ICCC, which the register does not support. The Beyond Fossil Fuels database also says steam turbine."
+    },
+    "Owner(s)": {
+     "value": "Pfeifer & Langen GmbH & Co. KG [100%]",
+     "refs": [
+      "https://www.pfeifer-langen.com/en/company/locations/juelich",
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.pfeifer-langen.com/en/company/locations/juelich",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "The regulator's list names Pfeifer & Langen GmbH & Co. KG as the operator of the unit. The company's own location page at https://www.pfeifer-langen.com/en/company/locations/juelich describes the Jülich sugar factory as its site. A register operator is not proof of ownership, so this is medium. No ownership document was found."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "Status confirmed. Technology should be steam turbine. Owner found as Pfeifer & Langen. The plant is a sugar factory power plant, so the captive fields are probably wanted, but they were not on this brief. No new Status Detail text was found."
+  }
+ ],
+ "plant_findings": {},
+ "external_checks": [
+  {
+   "record": "DE-63-1, DE-63-2",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's power plant list shows a back-pressure steam turbine at this unit, so the other database's steam turbine is right and GEM's ICCC is not supported."
+  }
+ ],
+ "qa": [
+  {
+   "gem_unit_id": "G100001027838",
+   "concern_type": "Captive industry use",
+   "question": "Should this plant be marked as captive to the Pfeifer & Langen sugar factory?",
+   "finding": "The regulator's power plant list names Pfeifer & Langen GmbH & Co. KG as operator of a 25.2 MW gas-fired combined heat and power unit at Jülich, and the company runs a sugar factory there. The captive fields are blank in GEM.",
+   "recommendation": "Check the plant against the captive plant rules and, if it serves the sugar factory, fill the captive industry fields and set the industry type to food and drink.",
+   "note": "The company location page is https://www.pfeifer-langen.com/en/company/locations/juelich. No document was found that states that the unit supplies the factory directly. Captive fields were not in this brief's list.",
+   "refs": [
+    "https://www.pfeifer-langen.com/en/company/locations/juelich"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "Pfeifer & Langen GmbH & Co. KG",
+   "role": "owner",
+   "lookup_result": "Bare local lookup for 'Pfeifer & Langen' found nothing, and the Postgres check with --pg returned no_pg_match. This is a new entity unless it exists under another name."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly, June 2026 data."
+  },
+  {
+   "url": "https://www.pfeifer-langen.com/en/company/locations/juelich",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Company location page for Jülich."
+  }
+ ]
+}

@@ -72,7 +72,8 @@ def plant_task(e):
             "to Status Detail with the results document as the link. " + rule_text(e) + " "
             + (e.get("derated") or ""))
     s = e.get("award_status") or {}
-    fields = ["Status Detail"] + (["Status"] if s.get("confirmed") else [])
+    # A confirmed rule with no minimum status (Ireland) never moves Status.
+    fields = ["Status Detail"] + (["Status"] if s.get("confirmed") and s.get("minimum_status") else [])
     return (text.strip(), fields, [])
 
 

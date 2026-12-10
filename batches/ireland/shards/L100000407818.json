@@ -1,0 +1,230 @@
+{
+ "meta": {
+  "plant_id": "L100000407818",
+  "plant_name": "Castlelost Flexgen power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T16:50:44-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410432",
+   "unit_name": "GT1, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Conversion/replacement?",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "notes": "Nothing could be changed for this unit. The five turbines are described as a new open cycle plant built from 2023, with no sign of a conversion or a replaced unit. I found no document that dates the start of operation."
+  },
+  {
+   "gem_unit_id": "G100001028101",
+   "unit_name": "GT2, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Conversion/replacement?",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Start year"
+   ],
+   "notes": "Nothing could be changed for this unit. The five turbines are described as a new open cycle plant built from 2023, with no sign of a conversion or a replaced unit. I found no document that dates the start of operation."
+  },
+  {
+   "gem_unit_id": "G100001028102",
+   "unit_name": "GT3, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Conversion/replacement?",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "notes": "Nothing could be changed for this unit. The five turbines are described as a new open cycle plant built from 2023, with no sign of a conversion or a replaced unit. I found no document that dates the start of operation."
+  },
+  {
+   "gem_unit_id": "G100001028103",
+   "unit_name": "GT4, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Conversion/replacement?",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Start year"
+   ],
+   "notes": "Nothing could be changed for this unit. The five turbines are described as a new open cycle plant built from 2023, with no sign of a conversion or a replaced unit. I found no document that dates the start of operation."
+  },
+  {
+   "gem_unit_id": "G100001028104",
+   "unit_name": "GT5, timepoint 1",
+   "findings": {},
+   "not_found": [
+    "Conversion/replacement?",
+    "Latitude",
+    "Longitude",
+    "Location accuracy",
+    "Start year"
+   ],
+   "notes": "Nothing could be changed for this unit. The five turbines are described as a new open cycle plant built from 2023, with no sign of a conversion or a replaced unit. I found no document that dates the start of operation."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000410432",
+   "concern_type": "Status",
+   "question": "Is Castlelost Flexgen really operating, or still in construction?",
+   "finding": "The owner's project page at https://lumcloonenergy.com/castlelost-flexgen/ has an Operational Phase section naming VPI as the operator and gives construction completion as 2025. A VPI-authored article at https://www.energyireland.ie/vpi-delivering-flexibility-in-irelands-energy-transition/ says VPI is close to completing the plant, but it is undated. The Beyond Fossil Fuels database says construction.",
+   "recommendation": "Leave the status as operating for now. Ask the project manager to confirm a dated commissioning or first-power report before the next cycle.",
+   "note": "I found no dated document that says the plant began commercial operation, so no start year was reported for any unit. The EirGrid firm access report of October 2025 lists the plant at 275 MW. The VPI project page at https://vpi.energy/solutions/castlelost/ says commercial operation was expected in 2025. The contractor page at https://suireng.com/case-studies/castlelost/ lists commissioning among its scope and says five 54 MW turbines were installed.",
+   "refs": [
+    "https://lumcloonenergy.com/castlelost-flexgen/",
+    "https://www.energyireland.ie/vpi-delivering-flexibility-in-irelands-energy-transition/",
+    "https://vpi.energy/solutions/castlelost/",
+    "https://suireng.com/case-studies/castlelost/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001028101",
+   "concern_type": "Start year",
+   "question": "What year did units GT2, GT4 and GT5 start operating?",
+   "finding": "No dated source says when the turbines began commercial operation. The owner says construction finished in 2025 and the contractor lists final commissioning in its scope.",
+   "recommendation": "Leave the start year at 2024 until a dated commissioning report is found. Consider 2025 if commercial operation is confirmed then.",
+   "note": "This answers the validation report items for the missing start dates. I searched the owner site, the VPI site, the contractor site and general news. GEM shows 2024, but the owner's own pages point to 2025.",
+   "refs": [
+    "https://lumcloonenergy.com/castlelost-flexgen/",
+    "https://vpi.energy/solutions/castlelost/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410432",
+   "concern_type": "conversion-link",
+   "question": "Were any of the five Castlelost turbines converted from, or built to replace, an older unit?",
+   "finding": "The plant is described in the EPA licence at https://leap.epa.ie/docs/b8e918f9-7ed9-4dc7-8cdb-bb6016b56918.pdf as a new development of five open cycle gas turbine units. It is a greenfield site according to the owner at https://lumcloonenergy.com/castlelost-flexgen/. No earlier unit is named.",
+   "recommendation": "Leave the conversion fields blank. The words timepoint 1 in the unit names are probably a naming leftover and can be reviewed by the project manager.",
+   "note": "An earlier project at Lumcloon in County Offaly was licensed in 2013 but never started, and it is a different site. So it is not a replaced unit.",
+   "refs": [
+    "https://lumcloonenergy.com/castlelost-flexgen/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410432",
+   "concern_type": "location",
+   "question": "Should the Castlelost point be moved to a mapped site near 53.39778, -7.32340?",
+   "finding": "The satellite picture at GEM's point shows empty fields. The map search at https://nominatim.openstreetmap.org places a feature named Castlelost FlexGen 0.3 km away at 53.39778, -7.32340. The imagery there is undated and also shows only fields near a road, with no plant visible.",
+   "recommendation": "Leave the point as it is and keep it approximate. Look at newer imagery in a web browser, because the picture I could use predates construction.",
+   "note": "The owner says the site is a 52 acre field about 2 km southwest of Rochfortbridge. No address or site map with coordinates was found. The move is under 500 m, so it is not staged.",
+   "refs": [
+    "https://lumcloonenergy.com/castlelost-flexgen/",
+    "https://www.google.com/maps/search/?api=1&query=53.39778,-7.32340"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410432",
+   "concern_type": "scope",
+   "question": "Does GEM have the right number of turbines at Castlelost?",
+   "finding": "Sources say five turbines of about 55 MW, and GEM lists five units of 55 MW. Total is 275 MW, matching the owner's page. The contractor page says 54 MW each.",
+   "recommendation": "Leave as is. No change is needed.",
+   "note": "Capacity is consistent within rounding. No capacity auction award naming this plant was found, although an EPA document links the project to the T-3 auction. No dated source naming the plant was found, so nothing was added to Status Detail.",
+   "refs": [
+    "https://suireng.com/case-studies/castlelost/",
+    "https://lumcloonenergy.com/castlelost-flexgen/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001028103",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "What year did Castlelost GT4 start operating?",
+   "finding": "No dated source says when the turbines began commercial operation. The owner's and VPI's project pages still describe the plant as under construction, VPI's article on Energy Ireland says it was close to completing the plant, and Gas Networks Ireland says it finished the gas connection in 2026.",
+   "recommendation": "Leave the start year as it is for GT4 until a dated commissioning report is found. Ask the project manager to accept 2026 only if Lumcloon Energy or the grid operator confirms the plant ran that year.",
+   "note": "I searched the owner site https://lumcloonenergy.com/castlelost-flexgen/, the VPI site https://vpi.energy/solutions/castlelost/, the Gas Networks Ireland page https://www.gasnetworks.ie/about/projects/castlelost, and news and grid operator lists. None gives the date the first turbine was commissioned.",
+   "refs": [
+    "https://lumcloonenergy.com/castlelost-flexgen/",
+    "https://vpi.energy/solutions/castlelost/",
+    "https://www.gasnetworks.ie/about/projects/castlelost"
+   ]
+  },
+  {
+   "gem_unit_id": "G100001028104",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "What year did Castlelost GT5 start operating?",
+   "finding": "No dated source says when the turbines began commercial operation. The owner's and VPI's project pages still describe the plant as under construction, VPI's article on Energy Ireland says it was close to completing the plant, and Gas Networks Ireland says it finished the gas connection in 2026.",
+   "recommendation": "Leave the start year as it is for GT5 until a dated commissioning report is found. Ask the project manager to accept 2026 only if Lumcloon Energy or the grid operator confirms the plant ran that year.",
+   "note": "I searched the owner site https://lumcloonenergy.com/castlelost-flexgen/, the VPI site https://vpi.energy/solutions/castlelost/, the Gas Networks Ireland page https://www.gasnetworks.ie/about/projects/castlelost, and news and grid operator lists. None gives the date the first turbine was commissioned.",
+   "refs": [
+    "https://lumcloonenergy.com/castlelost-flexgen/",
+    "https://vpi.energy/solutions/castlelost/",
+    "https://www.gasnetworks.ie/about/projects/castlelost"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "IE-4-1",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The owner calls the plant operational while a VPI article says it was close to completing, and no dated commissioning report was found."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://lumcloonenergy.com/castlelost-flexgen/",
+   "used_for": [
+    "Status",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Owner page shows an Operational Phase section, 275 MW, construction completion 2025, and a site 2 km southwest of Rochfortbridge."
+  },
+  {
+   "url": "https://vpi.energy/solutions/castlelost/",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Commercial operation expected in 2025."
+  },
+  {
+   "url": "https://suireng.com/case-studies/castlelost/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Five open cycle units, about 275 MWe, commissioning in scope."
+  },
+  {
+   "url": "https://www.energyireland.ie/vpi-delivering-flexibility-in-irelands-energy-transition/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "VPI says it is close to completing the plant; the article is undated."
+  },
+  {
+   "url": "https://leap.epa.ie/docs/b8e918f9-7ed9-4dc7-8cdb-bb6016b56918.pdf",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Read through fetch.py. EPA licence of June 2024 describes five new open cycle units."
+  }
+ ]
+}

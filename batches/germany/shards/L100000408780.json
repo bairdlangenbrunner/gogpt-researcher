@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "plant_id": "L100000408780",
+  "plant_name": "Eisenhüttenstadt power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T11:57:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412900",
+   "unit_name": "4",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit."
+  },
+  {
+   "gem_unit_id": "G100000412899",
+   "unit_name": "7",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit."
+  },
+  {
+   "gem_unit_id": "G100000412898",
+   "unit_name": "8",
+   "findings": {},
+   "not_found": [
+    "Cancellation year",
+    "Status"
+   ],
+   "notes": "I found no cancellation. The owner's company history says Block 8 began operating in 2023, so no cancellation year is reported."
+  },
+  {
+   "gem_unit_id": "G100000412897",
+   "unit_name": "GuD",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "89.717",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The national regulator's power plant list, downloaded in November 2026, shows Block 8 at this plant with 89.717 MW gross and 88.11 MW net. The Beyond Fossil Fuels figure of 88.1 MW is the net value. GEM records nameplate capacity, so the gross figure is given. Register row: ArcelorMittal Eisenhüttenstadt GmbH, IKW Block 8, Brandenburg, start 1954, in operation, natural gas, 89.717 MW gross, 88.11 MW net, gas turbines with downstream steam turbine"
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The national regulator's power plant list describes Block 8 as gas turbines with a downstream steam turbine, which is a combined cycle. A design page from the boiler supplier UNIS at https://www.unis.cz/en/references-power/peis also names a gas turbine type PG6551 and a waste heat boiler for the new Block 8. Register row: ArcelorMittal Eisenhüttenstadt GmbH, IKW Block 8, Brandenburg, start 1954, in operation, natural gas, 89.717 MW gross, 88.11 MW net, gas turbines with downstream steam turbine"
+    }
+   },
+   "not_found": [
+    "Status",
+    "Status Detail"
+   ],
+   "notes": "The regulator's list has one Block 8 row that matches this unit's 1954 start year and the Beyond Fossil Fuels record. I could not tell for certain whether this unit and Unit 8 are the same block, see the question raised."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412898",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Was unit 8 at Eisenhüttenstadt really cancelled, and in what year?",
+   "finding": "I found no document that cancels Block 8. The owner VEO's company history at https://www.veo-eh.de/ueber-uns/ lists 'Inbetriebnahme Block 8' (start of operation of Block 8) under 2023. The regulator's list shows an operating Block 8 with a gas turbine and steam turbine.",
+   "recommendation": "Do not enter a cancellation year. Check whether unit 8 should be set to operating with a 2023 start, or merged with the GuD unit, before any status change.",
+   "note": "The old ArcelorMittal press release at https://eisenhuettenstadt.arcelormittal.com/News-Information/Pressemeldungen/2019/broker.jsp?uMen=86b70763-4a1d-2861-0392-8d05b8e0b2b6&uCon=bbe50089-b9ac-aa61-fc01-07a403c976af&uTem=aaaaaaaa-aaaa-aaaa-aaaa-000000000042&_ic_currentpage=1&_ic_currentpagesize=60&all=true&_ic_back=true announced approval of a new block and could not be opened (it returned a blocked page on every route tried). A UNIS design page at https://www.unis.cz/en/references-power/peis says construction of unit 8 was under way with an expected completion date of 2024. The article at https://www.moz.de/lokales/eisenhuettenstadt/ausbau-kraftwerk-von-veo-erhaelt-weiteren-neuen-block-48965968.html opens in full. It is dated 14 May 2019, says VEO invests 45 million euro in a new block 8 with completion planned for 2021, and does not report a cancellation. I searched in German for a cancellation or stop and found none.",
+   "refs": [
+    "https://www.veo-eh.de/ueber-uns/",
+    "https://www.unis.cz/en/references-power/peis"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000412898",
+   "concern_type": "duplicate",
+   "question": "Are unit 8 (56 MW, cancelled) and the GuD unit (64 MW, operating) the same Block 8?",
+   "finding": "The regulator's list has only three blocks here: Block 4 (36 MW, 1998), Block 7 (56 MW, 2013) and one combined cycle Block 8 of 89.717 MW gross. GEM has a cancelled unit 8 and a GuD unit whose 1954 start year matches the Block 8 row.",
+   "recommendation": "Ask the project manager to confirm, then merge unit 8 into the GuD unit or set unit 8 to operating, with the combined cycle values and a 2023 start from the owner.",
+   "note": "The owner's company history says Block 8 began operating in 2023, while the regulator's list gives 1954, which looks like the site's first year. I did not change the start year because it is outside the fields for this batch.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://www.veo-eh.de/ueber-uns/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Register file read with pandas; matching row quoted in the findings."
+  },
+  {
+   "url": "https://www.veo-eh.de/ueber-uns/",
+   "used_for": [
+    "Status",
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "Company history lists Block 8 start of operation in 2023."
+  },
+  {
+   "url": "https://www.unis.cz/en/references-power/peis",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Boiler supplier page for Block 8 names gas turbine PG6551."
+  },
+  {
+   "url": "https://eisenhuettenstadt.arcelormittal.com/News-Information/Pressemeldungen/2019/broker.jsp?uMen=86b70763-4a1d-2861-0392-8d05b8e0b2b6&uCon=bbe50089-b9ac-aa61-fc01-07a403c976af&uTem=aaaaaaaa-aaaa-aaaa-aaaa-000000000042&_ic_currentpage=1&_ic_currentpagesize=60&all=true&_ic_back=true",
+   "used_for": [
+    "Cancellation year"
+   ],
+   "outcome": "blocked",
+   "note": "fetch.py returned 403 from the site's firewall, including the real Chrome route; Wayback was not looked up within the budget."
+  },
+  {
+   "url": "https://www.moz.de/lokales/eisenhuettenstadt/ausbau-kraftwerk-von-veo-erhaelt-weiteren-neuen-block-48965968.html",
+   "used_for": [
+    "Latest Activity",
+    "Cancellation year"
+   ],
+   "outcome": "verified",
+   "note": "The article loads in full now. It is dated 14 May 2019. It says VEO invests 45 million euro in the new power plant block 8 at Eisenhuettenstadt, with completion planned for 2021. It does not report a cancellation."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-37-1",
+   "field": "Capacity (MW)",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's list shows 88.11 MW net and 89.717 MW gross for Block 8, so GEM's 64 MW is too low."
+  },
+  {
+   "record": "DE-37-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's list says gas turbines with a downstream steam turbine, which is a combined cycle."
+  }
+ ]
+}

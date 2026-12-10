@@ -1,0 +1,2750 @@
+{
+ "meta": {
+  "state": "Germany",
+  "kind": "statewide",
+  "generated": "2026-11-17T13:30:00-05:00",
+  "done": true,
+  "urls_attempted": 45,
+  "urls_verified": 45,
+  "searched": [
+   "Read the first StromVKG award list of 3 November 2026 and the press reports on LEAG's two Boxberg awards; staged one new unit per award.",
+   "Downloaded the Bundesnetzagentur power plant list and the additions and closures list (both data date 5 November 2026) and compared every gas and oil unit of 20 MW or more with the GEM Germany export.",
+   "Read the transmission operators' scenario framework power plant list and checked its planned gas units against GEM.",
+   "Checked EnBW's Obrigheim project pages, the Stadtwerke Muenchen commissioning release, the LNG team's three terminals and the four data center sites."
+  ],
+  "irp_summary": []
+ },
+ "qa": [
+  {
+   "gem_plant_id": "L100000400192",
+   "plant_name": "Karlstraße power station",
+   "concern_type": "other",
+   "question": "Is there a second gas turbine of about 39 MW planned or built at the Karlstraße plant in Bonn?",
+   "finding": "The transmission operators' scenario framework power plant list shows Heizkraftwerk Karlstrasse, block GT 2, Energie- und Wasserversorgung Bonn/Rhein-Sieg, status in planning for 2025, 39.2 MW, gas and hydrogen. GEM holds only one unit of 128.8 MW at this plant.",
+   "recommendation": "Search the Bonn utility's press room for the new gas turbine and add it as a new unit if it is a separate machine. If it is a rebuild of the existing unit, add a note to the plant instead.",
+   "researcher_notes": "The scenario list is a planning list, not proof that the unit was built. A web search found a report that the Bonn utility put a hydrogen-capable gas turbine into service at its Heizkraftwerk Nord in October 2024, and that Karlstraße is the street of its district cooling link, so this may be the same machine. I could not open the report (the page returned not found).",
+   "refs": [
+    "https://www.netzentwicklungsplan.de/sites/default/files/2025-05/Kraftwerksliste_Szenariorahmen_0.xlsx"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.netzentwicklungsplan.de/sites/default/files/2025-05/Kraftwerksliste_Szenariorahmen_0.xlsx",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Scenario framework power plant list: Heizkraftwerk Karlstrasse, GT 2, Bonn, status In Planung, 2025, 39.186 MW, gas and hydrogen."
+    }
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_plant_id": "L100001047916",
+   "plant_name": "IQ Energy Center power plant",
+   "concern_type": "status",
+   "question": "Is the 61 MW E.ON and CyrusOne gas plant at the Frankfurt data center really cancelled?",
+   "finding": "GEM shows this plant as cancelled in 2026, with the June 2025 CyrusOne press release as the status source. That release announces the plant, due in 2029, and I found no later report of a cancellation, a permit decision or a stop.",
+   "recommendation": "Ask whoever set the status to cancelled for the source. If none exists, return the status to announced and keep the 2029 start year.",
+   "researcher_notes": "I searched English and German news for the plant and for CyrusOne FRA7. All results from 2025 and early 2026 still describe it as planned. The data center building was topped out in February 2026, per a listing site. The register search for a permit in Frankfurt found no procedure.",
+   "refs": [
+    "https://www.cyrusone.com/resources/press-releases/cyrusone-and-e.on-announce-strategic-partnership-to-overcome-data-center-grid-capacity-constraints-for-customers-in-europe"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.cyrusone.com/resources/press-releases/cyrusone-and-e.on-announce-strategic-partnership-to-overcome-data-center-grid-capacity-constraints-for-customers-in-europe",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "CyrusOne press release: E.ON designs a power generation system of 61 MW for the FRA7 data center by 2029, natural gas first, hydrogen ready."
+    }
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_plant_id": "L100000400165",
+   "gem_unit_id": "G100000400165",
+   "plant_name": "Südraum power station",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Should the hydrogen data source error on the GuD unit be fixed by hand in the web form?",
+   "finding": "The database's error list asks for a data source on the unit's hydrogen field. Hydrogen fields are outside this research, so no source was looked for.",
+   "recommendation": "Fix it by hand in the web form, or leave it for the hydrogen work.",
+   "researcher_notes": "The hydrogen columns are on the repo's do-not-touch list for update batches, so they are left to the web form. This plant had no other task in this run.",
+   "refs": [],
+   "verifications": [],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newplants": [
+  {
+   "plant_name": "Peissenberg power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Bayern",
+    "Local area (taluk, county)": "Weilheim-Schongau",
+    "City": "Peißenberg",
+    "Latitude": "47.78910",
+    "Longitude": "11.05444",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Peißenberger Kraftwerks [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=47.78910,11.05444"
+    ],
+    "Owners Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Bundesnetzagentur power plant list, edition 5 November 2026: four oil gas turbines GT 1 to GT 4 of Peissenberger Kraftwerksgesellschaft, closed 2024."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=47.78910,11.05444",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the Kraftwerk Peissenberg building on Stadelbachstrasse, found by name with the geocoder."
+    }
+   ],
+   "tier": "medium",
+   "researcher_notes": "GEM does not list this plant. The Bundesnetzagentur power plant list (data date 5 November 2026) has four gas turbines without heat recovery at one site in Bavaria, run by Peissenberger Kraftwerksgesellschaft, units GT 1 to GT 4, each 23.2 MW gross and net, built in 1982 and burning light heating oil. All four are marked finally shut down under section 13b of the energy law, with closure year 2024. Closures since 2020 are tracked, so the plant is added as retired with retired year 2024. The list gives only the owner company and the state, not a town. The point is the Peissenberg power plant building on Stadelbachstrasse in Peissenberg found with the geocoder; it is a name match and no satellite image was used, so the location is approximate. The list is the only source and gives no month, so the retired status is only weakly supported. The entity system holds the owner as Peißenberger Kraftwerks.",
+   "action": "Create Peissenberg power station in Peissenberg, Bavaria, owner Peißenberger Kraftwerks, then add the four units below as retired.",
+   "irp": false,
+   "checks": [],
+   "units": [
+    {
+     "unit_name": "GT 1",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "23.2",
+      "Status": "retired",
+      "Start year": "1982",
+      "Retired year": "2024"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Fuel Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Status Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Start Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Retired Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Power plant list of 5 November 2026: GT 1 of Peissenberger Kraftwerksgesellschaft, 1982, closed 2024, light heating oil, 23.2 MW."
+      }
+     ],
+     "action": "Add unit GT 1: oil gas turbine, 23.2 MW, retired 2024, built 1982.",
+     "researcher_notes": "Row of the Bundesnetzagentur power plant list, edition 5 November 2026."
+    },
+    {
+     "unit_name": "GT 2",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "23.2",
+      "Status": "retired",
+      "Start year": "1982",
+      "Retired year": "2024"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Fuel Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Status Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Start Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Retired Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Power plant list of 5 November 2026: GT 2 of Peissenberger Kraftwerksgesellschaft, 1982, closed 2024, light heating oil, 23.2 MW."
+      }
+     ],
+     "action": "Add unit GT 2: oil gas turbine, 23.2 MW, retired 2024, built 1982.",
+     "researcher_notes": "Row of the Bundesnetzagentur power plant list, edition 5 November 2026."
+    },
+    {
+     "unit_name": "GT 3",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "23.2",
+      "Status": "retired",
+      "Start year": "1982",
+      "Retired year": "2024"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Fuel Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Status Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Start Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Retired Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Power plant list of 5 November 2026: GT 3 of Peissenberger Kraftwerksgesellschaft, 1982, closed 2024, light heating oil, 23.2 MW."
+      }
+     ],
+     "action": "Add unit GT 3: oil gas turbine, 23.2 MW, retired 2024, built 1982.",
+     "researcher_notes": "Row of the Bundesnetzagentur power plant list, edition 5 November 2026."
+    },
+    {
+     "unit_name": "GT 4",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Turbine/Engine Technology": "gas turbine",
+      "Capacity (MW)": "23.2",
+      "Status": "retired",
+      "Start year": "1982",
+      "Retired year": "2024"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Fuel Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Status Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Start Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Retired Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Power plant list of 5 November 2026: GT 4 of Peissenberger Kraftwerksgesellschaft, 1982, closed 2024, light heating oil, 23.2 MW."
+      }
+     ],
+     "action": "Add unit GT 4: oil gas turbine, 23.2 MW, retired 2024, built 1982.",
+     "researcher_notes": "Row of the Bundesnetzagentur power plant list, edition 5 November 2026."
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "Place name from the register's owner company, geocoded by name (Nominatim) to the Kraftwerk Peissenberg building. No satellite image was used."
+  },
+  {
+   "plant_name": "Nordzucker Uelzen power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Niedersachsen",
+    "Local area (taluk, county)": "Uelzen",
+    "City": "Uelzen",
+    "Latitude": "52.97793",
+    "Longitude": "10.55970",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Nordzucker AG [100%]",
+    "Captive industry use": "both",
+    "Captive industry type": "sugar",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=52.97793,10.55970"
+    ],
+    "Owners Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Captive Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Bundesnetzagentur power plant list, edition 5 November 2026, rows for Nordzucker AG Werk Uelzen."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=52.97793,10.55970",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the Zuckerfabrik Uelzen found by name with the geocoder."
+    }
+   ],
+   "tier": "medium",
+   "researcher_notes": "GEM does not list this plant. The Bundesnetzagentur power plant list (data date 5 November 2026) shows Generator 1 at the Nordzucker AG sugar factory in Uelzen: a back-pressure steam turbine without extraction, built 1965, gas-fired (Erdgas), with heat supply, 23 MW gross and 20 MW net, in operation. A second generator, Generator 2, is 17.1 MW gross, which is under the 20 MW bar, so only Generator 1 is added. The steam turbine is a captive unit of the sugar factory. Captive use is both power and heat, industry sugar. The point is the sugar factory found by name with the geocoder, so it is approximate. The list is the only source. A second source such as the factory's own page should confirm the fuel and the turbine.",
+   "action": "Create Nordzucker Uelzen power station in Uelzen, Lower Saxony, owner Nordzucker AG, captive sugar, then add Generator 1.",
+   "irp": false,
+   "checks": [],
+   "units": [
+    {
+     "unit_name": "Generator 1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "23",
+      "Status": "operating",
+      "Start year": "1965"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Fuel Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Status Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Start Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Power plant list of 5 November 2026: Generator 1, Nordzucker AG Werk Uelzen, 1965, Erdgas, 23 MW gross, 20 MW net, in operation."
+      }
+     ],
+     "action": "Add unit Generator 1: gas steam turbine, 23 MW, operating, built 1965.",
+     "researcher_notes": "Row of the Bundesnetzagentur power plant list, edition 5 November 2026."
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "Sugar factory found by name with the geocoder (Nominatim). No satellite image was used."
+  },
+  {
+   "plant_name": "Obrigheim power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Baden-Württemberg",
+    "Local area (taluk, county)": "Neckar-Odenwald-Kreis",
+    "City": "Obrigheim",
+    "Latitude": "49.365",
+    "Longitude": "9.076",
+    "Location accuracy": "approximate",
+    "Owner(s)": "EnBW Energie Baden-Württemberg AG [100%]"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+     "https://www.google.com/maps?q=49.365,9.076"
+    ],
+    "Owners Data Source": [
+     "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+     "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EnBW project page for the gas and steam power plant at Obrigheim."
+    },
+    {
+     "url": "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "EnBW presentation of the early public participation of 8 July 2026."
+    },
+    {
+     "url": "https://www.google.com/maps?q=49.365,9.076",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the former nuclear plant site from the comparison file."
+    }
+   ],
+   "tier": "high",
+   "researcher_notes": "GEM does not list this plant. EnBW's own project page and its early public participation presentation of 8 July 2026 describe a new gas and steam combined cycle plant at the former Obrigheim nuclear plant, natural gas first and hydrogen later, rated about 850 MW electric, with commercial operation planned for 2031. EnBW says no construction decision has been made and the plant must win a place in the federal tender. The presentation shows a land use plan change and a federal emission control permit process starting in 2026 with first partial approval planned in 2031. No permit application is filed yet, so the status is announced. The BFF changelog pointed to enbw.com, and that page is the source here. The point is the Obrigheim site from the comparison file; the project is described as west of the reactor, so the location is approximate. EnBW Energie Baden-Württemberg AG is the owner on both sources. The register search of the UVP-Verbund found no procedure for Obrigheim yet.",
+   "action": "Create Obrigheim power station in Obrigheim, Baden-Württemberg, owner EnBW Energie Baden-Württemberg AG, then add the combined cycle unit below.",
+   "irp": false,
+   "checks": [],
+   "units": [
+    {
+     "unit_name": "CC1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Turbine/Engine Technology": "combined cycle",
+      "Capacity (MW)": "850",
+      "Status": "announced",
+      "Start year": "2031"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+       "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf"
+      ],
+      "Fuel Data Source": [
+       "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+       "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf"
+      ],
+      "Status Data Source": [
+       "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+       "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf"
+      ],
+      "Start Year Data Source": [
+       "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+       "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EnBW project page: gas and steam power plant at Obrigheim, about 850 MW electric nominal output, natural gas first, hydrogen later."
+      },
+      {
+       "url": "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "EnBW presentation of 8 July 2026: combined cycle, about 850 MW electric, commercial operation planned in 2031, nothing decided yet."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "announced",
+       "year": 2026,
+       "period": "July",
+       "sources": [
+        "https://www.enbw.com/media/konzern/images/energieerzeugung/neubauten-und-projekte/obrigheim/gud-obrigheim-praesentation-foeb-fachveranstaltung-buergerinformation.pdf"
+       ],
+       "note": "Early public participation event on 8 July 2026."
+      }
+     ],
+     "action": "Add unit CC1: 850 MW gas combined cycle, announced, start 2031.",
+     "researcher_notes": "EnBW says the plant is not decided and depends on the federal tender."
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "Point from the comparison file at the former Obrigheim nuclear plant; EnBW says the gas plant would sit west of it. No satellite image was used."
+  },
+  {
+   "plant_name": "Zanders Paper power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Nordrhein-Westfalen",
+    "Local area (taluk, county)": "Rheinisch-Bergischer Kreis",
+    "City": "Bergisch Gladbach",
+    "Latitude": "50.99009",
+    "Longitude": "7.1302",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Zanders Paper GmbH [100%]",
+    "Captive industry use": "both",
+    "Captive industry type": "pulp & paper",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://www.google.com/maps?q=50.99009,7.1302"
+    ],
+    "Owners Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Captive Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Bundesnetzagentur power plant list, edition 5 November 2026."
+    },
+    {
+     "url": "https://www.packaging-gateway.com/news/zanders-invests-power-plant-conversion-increased-efficiency/",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Packaging Gateway, 22 August 2018: Zanders is converting its on-site power plant at Bergisch Gladbach from hard coal to natural gas."
+    },
+    {
+     "url": "https://www.google.com/maps?q=50.99009,7.1302",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link from the comparison file."
+    }
+   ],
+   "tier": "medium",
+   "researcher_notes": "GEM does not list this plant. The Bundesnetzagentur power plant list (data date 5 November 2026) shows a power plant of Zanders Paper GmbH in North Rhine-Westphalia: a back-pressure steam turbine with extraction, built 1989, gas-fired, 21.56 MW gross and 21.06 MW net, status in operation. A 2018 trade report says Zanders was converting the on-site power plant from hard coal to natural gas at Bergisch Gladbach. The BFF comparison lists the plant as retired, and a 2021 news report says the paper mill stopped work on 30 April 2021. The register may simply not have been updated, so the status here follows the official list (operating) and is only weakly supported. The question card on this plant asks Baird whether the power plant itself still runs. Zanders Paper GmbH is not in the entity system, so the owner name is a new entity to create. The point is from the comparison file (approximate).",
+   "action": "Create Zanders Paper power station in Bergisch Gladbach, North Rhine-Westphalia, owner Zanders Paper GmbH (new entity), captive pulp and paper, then add ST1.",
+   "irp": false,
+   "checks": [],
+   "units": [
+    {
+     "unit_name": "ST1",
+     "fields": {
+      "Fuel": "fossil gas: natural gas",
+      "Turbine/Engine Technology": "steam turbine",
+      "Capacity (MW)": "21.56",
+      "Status": "operating",
+      "Start year": "1989"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Fuel Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Status Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Start Year Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Power plant list of 5 November 2026: Kraftwerk Zanders Paper GmbH, 1989, Erdgas, 21.56 MW gross, 21.06 MW net, in operation."
+      }
+     ],
+     "action": "Add unit ST1: gas steam turbine, 21.56 MW, operating, built 1989.",
+     "researcher_notes": "Row of the Bundesnetzagentur power plant list, edition 5 November 2026."
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "Point from the comparison file. No satellite image was used."
+  },
+  {
+   "plant_name": "Brunsbüttel LNG Terminal power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Schleswig-Holstein",
+    "Local area (taluk, county)": "Dithmarschen",
+    "City": "Brunsbüttel",
+    "Latitude": "53.887255",
+    "Longitude": "9.171014",
+    "Location accuracy": "approximate",
+    "Owner(s)": "German LNG Terminal [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "LNG production / liquefaction",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Captive Data Source": [
+     "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+    ],
+    "Owners Data Source": [
+     "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+    ],
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=53.887255,9.171014"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Permit of 9 February 2024 naming four Waertsilae engines for the ship's electricity."
+    },
+    {
+     "url": "https://www.wartsila.com/energy/engine-power-plant-solutions/engine-power-plant-products/wartsila-50df-dual-fuel-engine",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Waertsilae 50DF data: 18V50DF rated electrical power 17,635 kW at 50 Hz."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=53.887255,9.171014",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Terminal point from the LNG tracker."
+    }
+   ],
+   "tier": "medium",
+   "researcher_notes": "GEM lacks this terminal's generators. The permit of the Landesamt fuer Umwelt Schleswig-Holstein for the German LNG Terminal at Brunsbuettel (approval of 9 February 2024) covers the engine plants aboard the floating terminal Hoegh Gannet: three Waertsilae 8L50DF engines of 16 MW fuel heat input each and one Waertsilae 6L50DF engine of 12 MW fuel heat input, used for the ship's electricity, limited to 49.9 MW fuel heat input in total in port. These are generator sets (the permit calls them Stromgeneratoren), not compressor drives. The permit gives fuel heat input, not electrical output. The LNG team's sheet estimates 36.4 MW electric. Waertsilae's own data for the 50DF engine rates the 18-cylinder set at 17,635 kW electric, which is about 980 kW per cylinder, so the 8-cylinder sets are about 7.8 MW and the 6-cylinder set about 5.9 MW, about 29 MW in all. Both estimates are over the 20 MW bar, but no source states the electric figure, so capacity is left blank. The terminal started in 2023 and the sheet lists it as operating. Owner is German LNG Terminal. Point is the terminal point from the LNG tracker.",
+   "action": "Create Brunsbüttel LNG Terminal power station, owner German LNG Terminal, captive power for LNG, then add the four engine units (capacity blank).",
+   "irp": false,
+   "checks": [
+    6,
+    44
+   ],
+   "units": [
+    {
+     "unit_name": "Engine 1",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Number Of Engines": "1",
+      "Equipment Manufacturer/Model": "Wärtsilä: 8L50DF"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Fuel Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Status Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Permit of 9 February 2024 (Landesamt fuer Umwelt Schleswig-Holstein) for the Brunsbuettel LNG terminal: three Waertsilae 8L50DF and one 6L50DF engine used for power on the floating terminal."
+      }
+     ],
+     "action": "Add Engine 1: Wärtsilä engine for the floating terminal's own electricity, capacity not stated.",
+     "researcher_notes": "Capacity left blank: the permit gives fuel heat input (16 MW for each 8L50DF, 12 MW for the 6L50DF), not electric output.",
+     "capacity_pointer": [
+      {
+       "what": "engine make and model",
+       "value": "Wärtsilä 8L50DF",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 7,
+       "quote": "drei Wärtsilä-Motoren vom Typ 8L50DF",
+       "translation": "three Wärtsilä engines of type 8L50DF"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "16 MW",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 7,
+       "quote": "ner Feuerungswärmeleistung von je 16 Megawatt (MW) sowie einem Wärtsilä-",
+       "translation": "a fuel heat input of 16 megawatts (MW) each, as well as one Wärtsilä engine"
+      },
+      {
+       "what": "fuel heat input, all four engines together (limit in port)",
+       "value": "49.9 MW",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 8,
+       "quote": "auf eine Feuerungswärmeleistung von 49,9 MW insgesamt zu begrenzen.",
+       "translation": "to be limited to a fuel heat input of 49.9 MW in total"
+      }
+     ]
+    },
+    {
+     "unit_name": "Engine 2",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Number Of Engines": "1",
+      "Equipment Manufacturer/Model": "Wärtsilä: 8L50DF"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Fuel Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Status Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Permit of 9 February 2024 (Landesamt fuer Umwelt Schleswig-Holstein) for the Brunsbuettel LNG terminal: three Waertsilae 8L50DF and one 6L50DF engine used for power on the floating terminal."
+      }
+     ],
+     "action": "Add Engine 2: Wärtsilä engine for the floating terminal's own electricity, capacity not stated.",
+     "researcher_notes": "Capacity left blank: the permit gives fuel heat input (16 MW for each 8L50DF, 12 MW for the 6L50DF), not electric output.",
+     "capacity_pointer": [
+      {
+       "what": "engine make and model",
+       "value": "Wärtsilä 8L50DF",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 7,
+       "quote": "drei Wärtsilä-Motoren vom Typ 8L50DF",
+       "translation": "three Wärtsilä engines of type 8L50DF"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "16 MW",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 7,
+       "quote": "ner Feuerungswärmeleistung von je 16 Megawatt (MW) sowie einem Wärtsilä-",
+       "translation": "a fuel heat input of 16 megawatts (MW) each, as well as one Wärtsilä engine"
+      },
+      {
+       "what": "fuel heat input, all four engines together (limit in port)",
+       "value": "49.9 MW",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 8,
+       "quote": "auf eine Feuerungswärmeleistung von 49,9 MW insgesamt zu begrenzen.",
+       "translation": "to be limited to a fuel heat input of 49.9 MW in total"
+      }
+     ]
+    },
+    {
+     "unit_name": "Engine 3",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Number Of Engines": "1",
+      "Equipment Manufacturer/Model": "Wärtsilä: 8L50DF"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Fuel Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Status Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Permit of 9 February 2024 (Landesamt fuer Umwelt Schleswig-Holstein) for the Brunsbuettel LNG terminal: three Waertsilae 8L50DF and one 6L50DF engine used for power on the floating terminal."
+      }
+     ],
+     "action": "Add Engine 3: Wärtsilä engine for the floating terminal's own electricity, capacity not stated.",
+     "researcher_notes": "Capacity left blank: the permit gives fuel heat input (16 MW for each 8L50DF, 12 MW for the 6L50DF), not electric output.",
+     "capacity_pointer": [
+      {
+       "what": "engine make and model",
+       "value": "Wärtsilä 8L50DF",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 7,
+       "quote": "drei Wärtsilä-Motoren vom Typ 8L50DF",
+       "translation": "three Wärtsilä engines of type 8L50DF"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "16 MW",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 7,
+       "quote": "ner Feuerungswärmeleistung von je 16 Megawatt (MW) sowie einem Wärtsilä-",
+       "translation": "a fuel heat input of 16 megawatts (MW) each, as well as one Wärtsilä engine"
+      },
+      {
+       "what": "fuel heat input, all four engines together (limit in port)",
+       "value": "49.9 MW",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 8,
+       "quote": "auf eine Feuerungswärmeleistung von 49,9 MW insgesamt zu begrenzen.",
+       "translation": "to be limited to a fuel heat input of 49.9 MW in total"
+      }
+     ]
+    },
+    {
+     "unit_name": "Engine 4",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Number Of Engines": "1",
+      "Equipment Manufacturer/Model": "Wärtsilä: 6L50DF"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Fuel Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Status Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Permit of 9 February 2024 (Landesamt fuer Umwelt Schleswig-Holstein) for the Brunsbuettel LNG terminal: three Waertsilae 8L50DF and one 6L50DF engine used for power on the floating terminal."
+      }
+     ],
+     "action": "Add Engine 4: Wärtsilä engine for the floating terminal's own electricity, capacity not stated.",
+     "researcher_notes": "Capacity left blank: the permit gives fuel heat input (16 MW for each 8L50DF, 12 MW for the 6L50DF), not electric output.",
+     "capacity_pointer": [
+      {
+       "what": "engine make and model",
+       "value": "Wärtsilä 6L50DF",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 7,
+       "quote": "Motor vom Typ 6L50DF mit einer Feuerungswärmeleistung von 12 MW jeweils",
+       "translation": "one engine of type 6L50DF with a fuel heat input of 12 MW"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "12 MW",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 7,
+       "quote": "Motor vom Typ 6L50DF mit einer Feuerungswärmeleistung von 12 MW jeweils",
+       "translation": "engine of type 6L50DF with a fuel heat input of 12 MW"
+      },
+      {
+       "what": "fuel heat input, all four engines together (limit in port)",
+       "value": "49.9 MW",
+       "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+       "page": 8,
+       "quote": "auf eine Feuerungswärmeleistung von 49,9 MW insgesamt zu begrenzen.",
+       "translation": "to be limited to a fuel heat input of 49.9 MW in total"
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "Terminal point from the LNG tracker file; the engines are on the floating terminal at the jetty. No satellite image was used.",
+   "captive_lng": true
+  },
+  {
+   "plant_name": "Wilhelmshaven LNG Terminal power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Niedersachsen",
+    "Local area (taluk, county)": "Wilhelmshaven",
+    "City": "Wilhelmshaven",
+    "Latitude": "53.6416299",
+    "Longitude": "8.1113678",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Uniper SE [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "LNG production / liquefaction",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Captive Data Source": [
+     "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+     "https://www.wilhelmshaven-lng.de/index.php/en/fsru"
+    ],
+    "Owners Data Source": [
+     "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+    ],
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=53.6416299,8.1113678"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Ship article: four Waertsilae W8L50DF engines, 7,800 kW."
+    },
+    {
+     "url": "https://www.wilhelmshaven-lng.de/index.php/en/fsru",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Terminal page for the floating terminal Hoegh Esperanza, engine Waertsila-Hyundai DFDE."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=53.6416299,8.1113678",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Terminal point from the LNG tracker."
+    }
+   ],
+   "tier": "medium",
+   "researcher_notes": "GEM lacks this terminal's generators. The floating terminal Hoegh Esperanza at Wilhelmshaven has four dual-fuel Waertsilae W8L50DF engines of 7,800 kW each in a diesel-electric set-up, as the ship's reference article states. That is 31.2 MW in all, which matches the LNG team's sheet (4 sets of 7.8 MW). The terminal's own page names the ship's engine type as Waertsilae-Hyundai DFDE but gives no megawatts. The Wikipedia article is the only place with the engine count and rating, and it is not a GEM-derived source. A German permit for the engines (44th emission ordinance notice) was not found, so the figure should be confirmed. The engines make the ship's own electricity and may also drive the ship's pumps through the diesel-electric system, so the capacity is left blank until a permit or the owner states the generator rating. Owner is Uniper SE as on the LNG tracker.",
+   "action": "Create Wilhelmshaven LNG Terminal power station, owner Uniper SE, captive power for LNG, then add four engine units (capacity blank).",
+   "irp": false,
+   "checks": [
+    6,
+    44
+   ],
+   "units": [
+    {
+     "unit_name": "Engine 1",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Number Of Engines": "1",
+      "Equipment Manufacturer/Model": "Wärtsilä: W8L50DF"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Fuel Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Status Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Wikipedia article on the ship: four dual-fuel Waertsilae W8L50DF engines, rated 7,800 kW, diesel-electric."
+      }
+     ],
+     "action": "Add Engine 1: Wärtsilä W8L50DF engine of the floating terminal, capacity left blank.",
+     "researcher_notes": "The 7.8 MW rating is on the Wikipedia article only; no permit confirms it.",
+     "capacity_pointer": [
+      {
+       "what": "number of engines",
+       "value": "4",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "comprising four dual-fuel"
+      },
+      {
+       "what": "engine make and model",
+       "value": "Wärtsilä W8L50DF, eight cylinders",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "W8L50DF engines, each with eight cylinders"
+      },
+      {
+       "what": "rating per engine",
+       "value": "7,800 kW (stated as rated power, diesel-electric system)",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "a rated power of 7,800 kilowatts"
+      }
+     ]
+    },
+    {
+     "unit_name": "Engine 2",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Number Of Engines": "1",
+      "Equipment Manufacturer/Model": "Wärtsilä: W8L50DF"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Fuel Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Status Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Wikipedia article on the ship: four dual-fuel Waertsilae W8L50DF engines, rated 7,800 kW, diesel-electric."
+      }
+     ],
+     "action": "Add Engine 2: Wärtsilä W8L50DF engine of the floating terminal, capacity left blank.",
+     "researcher_notes": "The 7.8 MW rating is on the Wikipedia article only; no permit confirms it.",
+     "capacity_pointer": [
+      {
+       "what": "number of engines",
+       "value": "4",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "comprising four dual-fuel"
+      },
+      {
+       "what": "engine make and model",
+       "value": "Wärtsilä W8L50DF, eight cylinders",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "W8L50DF engines, each with eight cylinders"
+      },
+      {
+       "what": "rating per engine",
+       "value": "7,800 kW (stated as rated power, diesel-electric system)",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "a rated power of 7,800 kilowatts"
+      }
+     ]
+    },
+    {
+     "unit_name": "Engine 3",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Number Of Engines": "1",
+      "Equipment Manufacturer/Model": "Wärtsilä: W8L50DF"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Fuel Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Status Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Wikipedia article on the ship: four dual-fuel Waertsilae W8L50DF engines, rated 7,800 kW, diesel-electric."
+      }
+     ],
+     "action": "Add Engine 3: Wärtsilä W8L50DF engine of the floating terminal, capacity left blank.",
+     "researcher_notes": "The 7.8 MW rating is on the Wikipedia article only; no permit confirms it.",
+     "capacity_pointer": [
+      {
+       "what": "number of engines",
+       "value": "4",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "comprising four dual-fuel"
+      },
+      {
+       "what": "engine make and model",
+       "value": "Wärtsilä W8L50DF, eight cylinders",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "W8L50DF engines, each with eight cylinders"
+      },
+      {
+       "what": "rating per engine",
+       "value": "7,800 kW (stated as rated power, diesel-electric system)",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "a rated power of 7,800 kilowatts"
+      }
+     ]
+    },
+    {
+     "unit_name": "Engine 4",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating",
+      "Number Of Engines": "1",
+      "Equipment Manufacturer/Model": "Wärtsilä: W8L50DF"
+     },
+     "refs": {
+      "Capacity Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Fuel Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Status Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Wikipedia article on the ship: four dual-fuel Waertsilae W8L50DF engines, rated 7,800 kW, diesel-electric."
+      }
+     ],
+     "action": "Add Engine 4: Wärtsilä W8L50DF engine of the floating terminal, capacity left blank.",
+     "researcher_notes": "The 7.8 MW rating is on the Wikipedia article only; no permit confirms it.",
+     "capacity_pointer": [
+      {
+       "what": "number of engines",
+       "value": "4",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "comprising four dual-fuel"
+      },
+      {
+       "what": "engine make and model",
+       "value": "Wärtsilä W8L50DF, eight cylinders",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "W8L50DF engines, each with eight cylinders"
+      },
+      {
+       "what": "rating per engine",
+       "value": "7,800 kW (stated as rated power, diesel-electric system)",
+       "url": "https://en.wikipedia.org/wiki/H%C3%B6egh_Esperanza",
+       "quote": "a rated power of 7,800 kilowatts"
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "Terminal point from the LNG tracker file. No satellite image was used.",
+   "captive_lng": true
+  },
+  {
+   "plant_name": "Mukran LNG Terminal (Deutsche Ostsee) power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Mecklenburg-Vorpommern",
+    "Local area (taluk, county)": "Vorpommern-Rügen",
+    "City": "Sassnitz",
+    "Latitude": "54.478384",
+    "Longitude": "13.598351",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Deutsche ReGas [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "LNG production / liquefaction",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Captive Data Source": [
+     "https://www.stalu-mv.de/vp/Service/Bekanntmachungen-nach-BImSchG/Bereich-Immissionsschutz/?processor=processor.sa.bimschbekannt&bekann_id=1719"
+    ],
+    "Owners Data Source": [
+     "https://www.stalu-mv.de/vp/Service/Bekanntmachungen-nach-BImSchG/Bereich-Immissionsschutz/?processor=processor.sa.bimschbekannt&bekann_id=1719"
+    ],
+    "Location Data Source": [
+     "https://www.google.com/maps/search/?api=1&query=54.478384,13.598351"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.stalu-mv.de/vp/Service/Bekanntmachungen-nach-BImSchG/Bereich-Immissionsschutz/?processor=processor.sa.bimschbekannt&bekann_id=1719",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Official notice of the StALU Vorpommern, 6 October 2025."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=54.478384,13.598351",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Terminal point from the LNG tracker."
+    }
+   ],
+   "tier": "medium",
+   "researcher_notes": "GEM lacks this terminal's generators. The Staatliches Amt fuer Landwirtschaft und Umwelt Vorpommern's notice of 6 October 2025 on the change of the Mukran LNG terminal says Deutsche ReGas will supply power and heat for the floating terminals only from the ships' own engines and boilers, and not from a combined heat and power plant on land: it keeps the engine plants of the MS Energos Power and the MS Neptune running beyond December 2024 and adds exhaust catalysts. The LNG team's sheet puts the two ships' dual-fuel engines at 39.9 MW electric in total and the possible-updates sheet (Natalia, July 2026) confirms the engines are in use. The notice gives no megawatts and no engine count, so capacity is left blank and the ships' sets are one record. Deutsche ReGas ended the charter of the Energos Power with the German government in February 2025, so the number of ships in use now needs checking. Status is operating as the sheet says. Owner is Deutsche ReGas.",
+   "action": "Create Mukran LNG Terminal (Deutsche Ostsee) power station, owner Deutsche ReGas, captive power for LNG, then add the unit below (capacity blank).",
+   "irp": false,
+   "checks": [
+    6,
+    44
+   ],
+   "units": [
+    {
+     "unit_name": "FSRU engines",
+     "fields": {
+      "Fuel": "fossil gas: LNG",
+      "Turbine/Engine Technology": "internal combustion",
+      "Status": "operating"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://www.stalu-mv.de/vp/Service/Bekanntmachungen-nach-BImSchG/Bereich-Immissionsschutz/?processor=processor.sa.bimschbekannt&bekann_id=1719"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://www.stalu-mv.de/vp/Service/Bekanntmachungen-nach-BImSchG/Bereich-Immissionsschutz/?processor=processor.sa.bimschbekannt&bekann_id=1719"
+      ],
+      "Status Data Source": [
+       "https://www.stalu-mv.de/vp/Service/Bekanntmachungen-nach-BImSchG/Bereich-Immissionsschutz/?processor=processor.sa.bimschbekannt&bekann_id=1719"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://www.stalu-mv.de/vp/Service/Bekanntmachungen-nach-BImSchG/Bereich-Immissionsschutz/?processor=processor.sa.bimschbekannt&bekann_id=1719",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Notice of 6 October 2025: the engine plants of the MS Energos Power and MS Neptune keep running and supply the terminal's power and heat."
+      }
+     ],
+     "action": "Add unit FSRU engines: dual-fuel engines of the two floating terminals at Mukran, capacity blank.",
+     "researcher_notes": "Sheet total 39.9 MW electric; not stated in the notice."
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "Terminal point from the LNG tracker file. No satellite image was used.",
+   "captive_lng": true
+  },
+  {
+   "plant_name": "Esfandyar Ventures Frankfurt Data Center power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Hessen",
+    "Local area (taluk, county)": "Frankfurt am Main",
+    "City": "Frankfurt am Main",
+    "Latitude": "50.07846",
+    "Longitude": "8.54151",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Esfandyar Ventures One SARL [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf",
+     "https://www.google.com/maps/search/?api=1&query=50.07846,8.54151"
+    ],
+    "Owners Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+    ],
+    "Captive Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Approval notice of the Regierungspraesidium Darmstadt of 10 September 2025: 60 emergency diesel generators, summed fuel heat input 392 MW, for data center FRA03 on Otto-Horn-Strasse in Schwanheim."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.07846,8.54151",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the site point."
+    }
+   ],
+   "tier": "high",
+   "researcher_notes": "GEM does not list this plant. The Regierungspraesidium Darmstadt approved on 10 September 2025 the emergency power plant of the data center FRA03 on Otto-Horn-Strasse in Schwanheim: 60 emergency diesel engines with a summed fuel heat input of 392 MW under the federal emission control law. A backup engine fleet of 20 MW electric or more is an add. The permit gives fuel heat input, not electric output, and an engine set turns about 40 percent of that into electricity, so the fleet is well above the bar; capacity is left blank because no document states the electric rating. The permit covers 59 emergency generators (MTU 20V4000 G74F, CAT 175-16, CAT 3516E or Kahler KD3100) and one for the building's safety supply (MTU 18V2000 G26F or CAT 3412C-C18), so 60 sets in all. The applicant is a Luxembourg company; the data center operator is not named in the permit, so the owner is the applicant and is a new entity to create. Status is pre-construction because a granted permit is the next step after the application and no source says the sets are built. Backup Power is yes because the permit allows operation only when the public supply fails and for tests.",
+   "action": "Create Esfandyar Ventures Frankfurt Data Center power station in Frankfurt am Main, Hesse, owner Esfandyar Ventures One SARL [100%], captive power for a data center, then add the generator unit below.",
+   "irp": false,
+   "checks": [
+    39
+   ],
+   "units": [
+    {
+     "unit_name": "Emergency generators",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Backup Power": "yes",
+      "Status": "pre-construction",
+      "Number Of Engines": "60",
+      "Latest Activity": "Year: 2025, Month: 9, Day: 10"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+      ],
+      "Status Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+      ],
+      "Latest Activity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Approval notice of the Regierungspraesidium Darmstadt of 10 September 2025: 60 emergency diesel generators, summed fuel heat input 392 MW, for data center FRA03 on Otto-Horn-Strasse in Schwanheim."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "September",
+       "sources": [
+        "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf"
+       ],
+       "note": "Approval notice dated 10 September 2025."
+      }
+     ],
+     "action": "Add one unit of 60 standby diesel generators for the data center, Backup Power yes, capacity blank.",
+     "researcher_notes": "Permit figures: 60 sets, summed fuel heat input 392 MW. No electric rating is stated.",
+     "capacity_pointer": [
+      {
+       "what": "fuel heat input, all engines together",
+       "value": "392 MW at most",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf",
+       "page": 2,
+       "quote": "Feuerungswärmeleistung von insgesamt maximal 392 MW.",
+       "translation": "fuel heat input of 392 MW in total at most"
+      },
+      {
+       "what": "number of engines",
+       "value": "59 engines plus 1 fire-safety set (60 sets)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf",
+       "page": 2,
+       "quote": "59 Notstromaggregate (Motortyp MTU20V4000 G74F, CAT175-16, CAT 3516E oder",
+       "translation": "59 emergency generator sets (engine type MTU 20V4000 G74F, CAT 175-16, CAT 3516E or Kohler KD3100)"
+      },
+      {
+       "what": "engine make and model",
+       "value": "MTU 20V4000 G74F, CAT 175-16, CAT 3516E or Kohler KD3100; fire-safety set MTU 18V2000 G26F or CAT 3412C-C18",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf",
+       "page": 2,
+       "quote": "MTU 18V2000 G26F oder CAT 3412C-C18)",
+       "translation": "fire-safety set: MTU 18V2000 G26F or CAT 3412C-C18"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "6.52 MW (MTU 20V4000G74F), 6.60 MW (CAT 175-16), 6.52 MW (CAT 3516E), 6.47 MW (Kohler KD3100); fire-safety sets 2.68 MW (MTU) or 1.78 MW (CAT)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-09/2025-09-10_genehmigungsbescheid_fra03_final_mit_unterschrift_scan.pdf",
+       "page": 13,
+       "quote": "Die Feuerungswärmeleistung ist pro Motor wie folgt begrenzt:",
+       "translation": "The fuel heat input is limited per engine as follows (table below this line)"
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "UTM coordinates in the permit (32U 467195 / 5547455), converted to latitude and longitude. The permit text is a poor scan, so the easting may be misread by a digit."
+  },
+  {
+   "plant_name": "Vantage Raunheim Data Center power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Hessen",
+    "Local area (taluk, county)": "Groß-Gerau",
+    "City": "Raunheim",
+    "Latitude": "50.01319",
+    "Longitude": "8.46244",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Vantage Data Centers [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf",
+     "https://www.google.com/maps/search/?api=1&query=50.01319,8.46244"
+    ],
+    "Owners Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+    ],
+    "Captive Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Approval notice of the Regierungspraesidium Darmstadt of 31 March 2023: 28 emergency diesel generators, summed fuel heat input 199.528 MW, for data center FRA21 at Alexander-von-Humboldt-Strasse 4, Raunheim."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.01319,8.46244",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the site point."
+    }
+   ],
+   "tier": "high",
+   "researcher_notes": "GEM does not list this plant. The Regierungspraesidium Darmstadt approved on 31 March 2023 the emergency power plant of the data center FRA21 at Alexander-von-Humboldt-Strasse 4, Raunheim: 28 emergency diesel engines with a summed fuel heat input of 199.528 MW under the federal emission control law. A backup engine fleet of 20 MW electric or more is an add. The permit gives fuel heat input, not electric output, and an engine set turns about 40 percent of that into electricity, so the fleet is well above the bar; capacity is left blank because no document states the electric rating. The permit limits the summed running hours of the sets to 2,502 hours a year. Each set has 7.126 MW fuel heat input. The applicant is VDC FRA21 GmbH, c/o Vantage Data Centers Germany GmbH. Status is pre-construction because a granted permit is the next step after the application and no source says the sets are built. Backup Power is yes because the permit allows operation only when the public supply fails and for tests.",
+   "action": "Create Vantage Raunheim Data Center power station in Raunheim, Hesse, owner Vantage Data Centers [100%], captive power for a data center, then add the generator unit below.",
+   "irp": false,
+   "checks": [
+    39
+   ],
+   "units": [
+    {
+     "unit_name": "Emergency generators",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Backup Power": "yes",
+      "Status": "pre-construction",
+      "Number Of Engines": "28",
+      "Latest Activity": "Year: 2023, Month: 3, Day: 31"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+      ],
+      "Status Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+      ],
+      "Latest Activity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Approval notice of the Regierungspraesidium Darmstadt of 31 March 2023: 28 emergency diesel generators, summed fuel heat input 199.528 MW, for data center FRA21 at Alexander-von-Humboldt-Strasse 4, Raunheim."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2023,
+       "period": "March",
+       "sources": [
+        "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf"
+       ],
+       "note": "Approval notice dated 31 March 2023."
+      }
+     ],
+     "action": "Add one unit of 28 standby diesel generators for the data center, Backup Power yes, capacity blank.",
+     "researcher_notes": "Permit figures: 28 sets, summed fuel heat input 199.528 MW. No electric rating is stated.",
+     "capacity_pointer": [
+      {
+       "what": "fuel heat input, all engines together",
+       "value": "199.528 MW",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf",
+       "page": 1,
+       "quote": "199,528 MW unter dem Einsatz von Dieselkraftstoff und einer Begrenzung der aufsummierten",
+       "translation": "199.528 MW using diesel fuel, with a limit on the summed operating hours"
+      },
+      {
+       "what": "number of engines",
+       "value": "28",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf",
+       "page": 1,
+       "quote": "aus 28 baugleichen Notstromaggregaten, mit einer Feuerungswärmeleistung von insgesamt",
+       "translation": "made up of 28 identical emergency generator sets, with a fuel heat input of in total"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "7.126 MW",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf",
+       "page": 2,
+       "quote": "weils 7,126 MW inklusive ihrer Nebeneinrichtungen und dem Betrieb und Anschluss an die",
+       "translation": "each 7.126 MW including their auxiliary equipment"
+      },
+      {
+       "what": "engine make and model",
+       "value": "Caterpillar CAT 3516E",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-05/fra21_rechenzentrum_genehmigungsbescheid_final.pdf",
+       "page": 9,
+       "quote": "migten in Summe 28 NDMA sind bauart- und typgleich (Caterpillar CAT 3516E).",
+       "translation": "The 28 emergency diesel engine plants approved here are of identical design and type (Caterpillar CAT 3516E)."
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "Address in the permit, geocoded by name (Nominatim) to the street. No satellite image was used."
+  },
+  {
+   "plant_name": "CyrusOne Frankfurt Griesheim Data Center power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Hessen",
+    "Local area (taluk, county)": "Frankfurt am Main",
+    "City": "Frankfurt am Main",
+    "Latitude": "50.09344",
+    "Longitude": "8.58051",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CyrusOne [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf",
+     "https://www.google.com/maps/search/?api=1&query=50.09344,8.58051"
+    ],
+    "Owners Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf"
+    ],
+    "Captive Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Approval notice of the Regierungspraesidium Darmstadt of 17 June 2026: 43 emergency diesel generators, summed fuel heat input 255.3 MW, for data center FF7 L1 at Fritz-Klatte-Strasse in Griesheim (CyrusOne FRA7)."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.09344,8.58051",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the site point."
+    }
+   ],
+   "tier": "high",
+   "researcher_notes": "GEM does not list this plant. The Regierungspraesidium Darmstadt approved on 17 June 2026 the emergency power plant of the data center FF7 L1 at Fritz-Klatte-Strasse in Griesheim (CyrusOne FRA7): 43 emergency diesel engines with a summed fuel heat input of 255.3 MW under the federal emission control law. A backup engine fleet of 20 MW electric or more is an add. The permit gives fuel heat input, not electric output, and an engine set turns about 40 percent of that into electricity, so the fleet is well above the bar; capacity is left blank because no document states the electric rating. This is the diesel backup fleet. The separate 61 MW E.ON gas plant for the same campus is GEM's IQ Energy Center power plant (L100001047916). Status is pre-construction because a granted permit is the next step after the application and no source says the sets are built. Backup Power is yes because the permit allows operation only when the public supply fails and for tests.",
+   "action": "Create CyrusOne Frankfurt Griesheim Data Center power station in Frankfurt am Main, Hesse, owner CyrusOne [100%], captive power for a data center, then add the generator unit below.",
+   "irp": false,
+   "checks": [
+    39
+   ],
+   "units": [
+    {
+     "unit_name": "Emergency generators",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Backup Power": "yes",
+      "Status": "pre-construction",
+      "Number Of Engines": "43"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf"
+      ],
+      "Status Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Approval notice of the Regierungspraesidium Darmstadt of 17 June 2026: 43 emergency diesel generators, summed fuel heat input 255.3 MW, for data center FF7 L1 at Fritz-Klatte-Strasse in Griesheim (CyrusOne FRA7)."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2026,
+       "period": "June",
+       "sources": [
+        "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf"
+       ],
+       "note": "Approval notice dated 17 June 2026."
+      }
+     ],
+     "action": "Add one unit of 43 standby diesel generators for the data center, Backup Power yes, capacity blank.",
+     "researcher_notes": "Permit figures: 43 sets, summed fuel heat input 255.3 MW. No electric rating is stated.",
+     "capacity_pointer": [
+      {
+       "what": "fuel heat input, all engines together",
+       "value": "255.3 MW at most",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf",
+       "page": 2,
+       "quote": "(NDM) mit einer Feuerungswärmeleistung (FWL) von insgesamt maximal 255,3 MW mitsamt",
+       "translation": "(NDM) with a fuel heat input (FWL) of 255.3 MW in total at most, with"
+      },
+      {
+       "what": "number of engines",
+       "value": "43 (42 main engines plus 1 life-safety generator)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf",
+       "page": 2,
+       "quote": "Die Genehmigung berechtigt zur Errichtung und Betrieb von 43 Notstromdieselmotoren",
+       "translation": "The permit allows the construction and operation of 43 emergency diesel engines"
+      },
+      {
+       "what": "engine make and model",
+       "value": "one of three variants: 42x Cummins QSK78-G15, or 42x Rolls-Royce (MTU) 20V4000G24F, or 21 of each; life-safety generator 1x Rolls-Royce (MTU) 16V2000G26F",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf",
+       "page": 11,
+       "quote": "die Errichtung und der Betrieb nur einer der folgenden Motortypvarianten:",
+       "translation": "only one of the following engine type variants may be built and operated (table on the next page)"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "6.03 MW (Cummins QSK78-G15), 5.47 MW (MTU 20V4000G24F), 2.02 MW (life-safety MTU 16V2000G26F)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid-4_ndma-ff7-cyrusone_end.pdf",
+       "page": 12,
+       "quote": "Als Life-Safety-Generator (LSG) ist nur die folgende Motortypvariante zulässig:",
+       "translation": "Only the following engine type variant is allowed as the life-safety generator (the table above this line gives the main engine variants)"
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "UTM coordinates in the permit (32U 469995 / 5549104), converted to latitude and longitude."
+  },
+  {
+   "plant_name": "Equinix Frankfurt Seckbach Data Center power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Hessen",
+    "Local area (taluk, county)": "Frankfurt am Main",
+    "City": "Frankfurt am Main",
+    "Latitude": "50.14301",
+    "Longitude": "8.73717",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Equinix [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf",
+     "https://www.google.com/maps/search/?api=1&query=50.14301,8.73717"
+    ],
+    "Owners Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+    ],
+    "Captive Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Approval notice of the Regierungspraesidium Darmstadt of 17 April 2025: 11 emergency diesel generators, summed fuel heat input 76.01 MW, for data center FR16x at Friesstrasse 21-23 in Seckbach."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.14301,8.73717",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the site point."
+    }
+   ],
+   "tier": "high",
+   "researcher_notes": "GEM does not list this plant. The Regierungspraesidium Darmstadt approved on 17 April 2025 the emergency power plant of the data center FR16x at Friesstrasse 21-23 in Seckbach: 11 emergency diesel engines with a summed fuel heat input of 76.01 MW under the federal emission control law. A backup engine fleet of 20 MW electric or more is an add. The permit gives fuel heat input, not electric output, and an engine set turns about 40 percent of that into electricity, so the fleet is well above the bar; capacity is left blank because no document states the electric rating. The applicant is Equinix Hyperscale 2 (FR16) GmbH, so the owner is its parent Equinix. The permit allows light heating oil or diesel. Status is pre-construction because a granted permit is the next step after the application and no source says the sets are built. Backup Power is yes because the permit allows operation only when the public supply fails and for tests.",
+   "action": "Create Equinix Frankfurt Seckbach Data Center power station in Frankfurt am Main, Hesse, owner Equinix [100%], captive power for a data center, then add the generator unit below.",
+   "irp": false,
+   "checks": [
+    39
+   ],
+   "units": [
+    {
+     "unit_name": "Emergency generators",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Backup Power": "yes",
+      "Status": "pre-construction",
+      "Number Of Engines": "11",
+      "Latest Activity": "Year: 2025, Month: 4, Day: 17"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+      ],
+      "Status Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+      ],
+      "Latest Activity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Approval notice of the Regierungspraesidium Darmstadt of 17 April 2025: 11 emergency diesel generators, summed fuel heat input 76.01 MW, for data center FR16x at Friesstrasse 21-23 in Seckbach."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "April",
+       "sources": [
+        "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf"
+       ],
+       "note": "Approval notice dated 17 April 2025."
+      }
+     ],
+     "action": "Add one unit of 11 standby diesel generators for the data center, Backup Power yes, capacity blank.",
+     "researcher_notes": "Permit figures: 11 sets, summed fuel heat input 76.01 MW. No electric rating is stated.",
+     "capacity_pointer": [
+      {
+       "what": "fuel heat input, all engines together",
+       "value": "76.01 MW",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf",
+       "page": 2,
+       "quote": "Feuerungswärmeleistung (FWL) von insgesamt 76,01 MW",
+       "translation": "fuel heat input (FWL) of 76.01 MW in total"
+      },
+      {
+       "what": "number of engines",
+       "value": "11 (7 existing plus 4 new)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf",
+       "page": 2,
+       "quote": "Die Genehmigung berechtigt zur Errichtung und zum Betrieb von elf Notstromdieselmotoren",
+       "translation": "The permit allows the construction and operation of eleven emergency diesel engines"
+      },
+      {
+       "what": "engine make and model",
+       "value": "Cummins QSK95-G4",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf",
+       "page": 12,
+       "quote": "Motorenhersteller der eingebauten NDM (Typ Cummins QSK 95-G4) bereit zu stellen und auf",
+       "translation": "engine makers' data sheets for the installed engines (type Cummins QSK 95-G4) must be kept ready"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "6.91 MW",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2026-07/bescheid_gen-2022-001_equ-ndma-fr16x_endfassung.pdf",
+       "page": 13,
+       "quote": "Die Feuerungswärmeleistung ist pro NDM auf maximal 6,91 MW begrenzt.",
+       "translation": "The fuel heat input is limited to 6.91 MW per engine at most."
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "UTM coordinates in the permit (32U 481220 / 5554565), converted to latitude and longitude."
+  },
+  {
+   "plant_name": "Colt Frankfurt Sossenheim Data Center power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Hessen",
+    "Local area (taluk, county)": "Frankfurt am Main",
+    "City": "Frankfurt am Main",
+    "Latitude": "50.12448",
+    "Longitude": "8.58757",
+    "Location accuracy": "approximate",
+    "Owner(s)": "Colt Data Centre Services [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf",
+     "https://www.google.com/maps/search/?api=1&query=50.12448,8.58757"
+    ],
+    "Owners Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+    ],
+    "Captive Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Approval notice of the Regierungspraesidium Darmstadt of 8 August 2024: 24 emergency diesel generators, summed fuel heat input 170 MW, for data center FRA3 at Wilhelm-Fay-Strasse 3-5 in Sossenheim."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.12448,8.58757",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the site point."
+    }
+   ],
+   "tier": "high",
+   "researcher_notes": "GEM does not list this plant. The Regierungspraesidium Darmstadt approved on 8 August 2024 the emergency power plant of the data center FRA3 at Wilhelm-Fay-Strasse 3-5 in Sossenheim: 24 emergency diesel engines with a summed fuel heat input of 170 MW under the federal emission control law. A backup engine fleet of 20 MW electric or more is an add. The permit gives fuel heat input, not electric output, and an engine set turns about 40 percent of that into electricity, so the fleet is well above the bar; capacity is left blank because no document states the electric rating. The applicant is Horizon Data Center Frankfurt LLC for the Colt Data Centre Services data center FRA3. Colt Data Centre Services is not in the entity system, so the owner is a new entity to create. Status is pre-construction because a granted permit is the next step after the application and no source says the sets are built. Backup Power is yes because the permit allows operation only when the public supply fails and for tests.",
+   "action": "Create Colt Frankfurt Sossenheim Data Center power station in Frankfurt am Main, Hesse, owner Colt Data Centre Services [100%], captive power for a data center, then add the generator unit below.",
+   "irp": false,
+   "checks": [
+    39
+   ],
+   "units": [
+    {
+     "unit_name": "Emergency generators",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Backup Power": "yes",
+      "Status": "pre-construction",
+      "Number Of Engines": "24",
+      "Latest Activity": "Year: 2024, Month: 8, Day: 8"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+      ],
+      "Status Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+      ],
+      "Latest Activity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Approval notice of the Regierungspraesidium Darmstadt of 8 August 2024: 24 emergency diesel generators, summed fuel heat input 170 MW, for data center FRA3 at Wilhelm-Fay-Strasse 3-5 in Sossenheim."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "August",
+       "sources": [
+        "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf"
+       ],
+       "note": "Approval notice dated 8 August 2024."
+      }
+     ],
+     "action": "Add one unit of 24 standby diesel generators for the data center, Backup Power yes, capacity blank.",
+     "researcher_notes": "Permit figures: 24 sets, summed fuel heat input 170 MW. No electric rating is stated.",
+     "capacity_pointer": [
+      {
+       "what": "fuel heat input, all engines together",
+       "value": "170 MW",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf",
+       "page": 2,
+       "quote": "(NDM) mit einer Feuerungswärmeleistung (FWL) von insgesamt 170 MW mitsamt zugehöri-",
+       "translation": "(NDM) with a fuel heat input (FWL) of 170 MW in total, with"
+      },
+      {
+       "what": "number of engines",
+       "value": "24 (23 main engines plus 1 life-safety generator)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf",
+       "page": 2,
+       "quote": "Die Genehmigung berechtigt zur Errichtung und Betrieb von 24 Notstromdieselmotoren",
+       "translation": "The permit allows the construction and operation of 24 emergency diesel engines"
+      },
+      {
+       "what": "engine make and model",
+       "value": "one of three variants: 23x MTU 20V4000 G94F, or 23x CAT 3516E, or 23x Kohler KD3500-E, each with one small life-safety generator",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf",
+       "page": 6,
+       "quote": "Zulässig ist nur eine der folgenden Motortypvarianten:",
+       "translation": "Only one of the following engine type variants is allowed"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "7.2 MW (MTU 20V4000 G94F), 7.3 MW (CAT 3516E), 7.3 MW (Kohler KD3500-E); life-safety generators 1.72, 1.19 and 1.31 MW",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-10/genehmigungsbescheid_colt_fra3.pdf",
+       "page": 6,
+       "quote": "Motortypvariante 2: 23 x CAT 3516E, 7,3 MW FWL",
+       "translation": "Engine type variant 2: 23 x CAT 3516E, 7.3 MW fuel heat input"
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "UTM coordinates in the permit (32U 470519 / 5552553), converted to latitude and longitude."
+  },
+  {
+   "plant_name": "CyrusOne Hanau Data Center power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Hessen",
+    "Local area (taluk, county)": "Main-Kinzig-Kreis",
+    "City": "Hanau",
+    "Latitude": "50.12237",
+    "Longitude": "8.94484",
+    "Location accuracy": "approximate",
+    "Owner(s)": "CyrusOne [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf",
+     "https://www.google.com/maps/search/?api=1&query=50.12237,8.94484"
+    ],
+    "Owners Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+    ],
+    "Captive Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Approval notice of the Regierungspraesidium Darmstadt of 11 March 2024: 24 emergency diesel generators, summed fuel heat input 136 MW, for data center FF5.2 building 2 at Industrieweg 47 in Hanau."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.12237,8.94484",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the site point."
+    }
+   ],
+   "tier": "high",
+   "researcher_notes": "GEM does not list this plant. The Regierungspraesidium Darmstadt approved on 11 March 2024 the emergency power plant of the data center FF5.2 building 2 at Industrieweg 47 in Hanau: 24 emergency diesel engines with a summed fuel heat input of 136 MW under the federal emission control law. A backup engine fleet of 20 MW electric or more is an add. The permit gives fuel heat input, not electric output, and an engine set turns about 40 percent of that into electricity, so the fleet is well above the bar; capacity is left blank because no document states the electric rating. GEM's Hanau joint power station (L100000083584) is a different plant. Status is pre-construction because a granted permit is the next step after the application and no source says the sets are built. Backup Power is yes because the permit allows operation only when the public supply fails and for tests.",
+   "action": "Create CyrusOne Hanau Data Center power station in Hanau, Hesse, owner CyrusOne [100%], captive power for a data center, then add the generator unit below.",
+   "irp": false,
+   "checks": [
+    39
+   ],
+   "units": [
+    {
+     "unit_name": "Emergency generators",
+     "fields": {
+      "Fuel": "fossil liquids: diesel",
+      "Turbine/Engine Technology": "internal combustion",
+      "Backup Power": "yes",
+      "Status": "pre-construction",
+      "Number Of Engines": "24",
+      "Latest Activity": "Year: 2024, Month: 3, Day: 11"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+      ],
+      "Status Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+      ],
+      "Latest Activity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Approval notice of the Regierungspraesidium Darmstadt of 11 March 2024: 24 emergency diesel generators, summed fuel heat input 136 MW, for data center FF5.2 building 2 at Industrieweg 47 in Hanau."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2024,
+       "period": "March",
+       "sources": [
+        "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf"
+       ],
+       "note": "Approval notice dated 11 March 2024."
+      }
+     ],
+     "action": "Add one unit of 24 standby diesel generators for the data center, Backup Power yes, capacity blank.",
+     "researcher_notes": "Permit figures: 24 sets, summed fuel heat input 136 MW. No electric rating is stated.",
+     "capacity_pointer": [
+      {
+       "what": "fuel heat input, all engines together",
+       "value": "136 MW (135.9 MW in the reasons section)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf",
+       "page": 2,
+       "quote": "(NDMen) mit einer Feuerungswärmeleistung (FWL) von insgesamt 136 MW mitsamt zugehöri-",
+       "translation": "(NDMen) with a fuel heat input (FWL) of 136 MW in total, with"
+      },
+      {
+       "what": "number of engines",
+       "value": "24 (21 main, 2 landlord, 1 life-safety)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf",
+       "page": 2,
+       "quote": "Die Genehmigung berechtigt zur Errichtung und Betrieb von 24 Notstromdieselmotoren",
+       "translation": "The permit allows the construction and operation of 24 emergency diesel engines"
+      },
+      {
+       "what": "engine make and model",
+       "value": "21x Cummins QSK95-G4 (main generators), 2x Cummins QSK50-G4 (landlord generators), 1x Cummins QSK23-G9 (life-safety generator)",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2024-04/11.03.2024%20Genehmigungsbescheid_CyrusOne_Hanau.pdf",
+       "page": 7,
+       "quote": "21 Cummins QSK95-G4 für Hauptgeneratoren; 2 Cummins QSK50-G4 für",
+       "translation": "21 Cummins QSK95-G4 for main generators; 2 Cummins QSK50-G4 for landlord generators"
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "UTM coordinates in the permit (32U 496057 / 5552238), converted to latitude and longitude."
+  },
+  {
+   "plant_name": "TAGO Schwalbach Data Center power station",
+   "gem_plant_id": "",
+   "country": "Germany",
+   "fields": {
+    "State/Province": "Hessen",
+    "Local area (taluk, county)": "Main-Taunus-Kreis",
+    "City": "Schwalbach am Taunus",
+    "Latitude": "50.16307",
+    "Longitude": "8.53259",
+    "Location accuracy": "approximate",
+    "Owner(s)": "TAGO Schwalbach GmbH & Co. KG [100%]",
+    "Captive industry use": "power",
+    "Captive industry type": "data center",
+    "Captive non-industry use": "none"
+   },
+   "refs": {
+    "Location Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf",
+     "https://www.google.com/maps/search/?api=1&query=50.16307,8.53259"
+    ],
+    "Owners Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+    ],
+    "Captive Data Source": [
+     "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Approval notice of the Regierungspraesidium Darmstadt of 26 September 2025: 12 emergency diesel generators, summed fuel heat input 95.28 MW, for data center Rechenzentrum Schwalbach at Am Kronberger Hang 2c."
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=50.16307,8.53259",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Map link to the site point."
+    }
+   ],
+   "tier": "high",
+   "researcher_notes": "GEM does not list this plant. The Regierungspraesidium Darmstadt approved on 26 September 2025 the emergency power plant of the data center Rechenzentrum Schwalbach at Am Kronberger Hang 2c: 12 emergency diesel engines with a summed fuel heat input of 95.28 MW under the federal emission control law. A backup engine fleet of 20 MW electric or more is an add. The permit gives fuel heat input, not electric output, and an engine set turns about 40 percent of that into electricity, so the fleet is well above the bar; capacity is left blank because no document states the electric rating. The twelve sets are MTU 20V4000G94LF engines of about 7.94 MW fuel heat input each, limited to 300 running hours a year and to low-sulphur light heating oil. TAGO Schwalbach GmbH & Co. KG is not in the entity system, so the owner is a new entity to create. Status is pre-construction because a granted permit is the next step after the application and no source says the sets are built. Backup Power is yes because the permit allows operation only when the public supply fails and for tests.",
+   "action": "Create TAGO Schwalbach Data Center power station in Schwalbach am Taunus, Hesse, owner TAGO Schwalbach GmbH & Co. KG [100%], captive power for a data center, then add the generator unit below.",
+   "irp": false,
+   "checks": [
+    39
+   ],
+   "units": [
+    {
+     "unit_name": "Emergency generators",
+     "fields": {
+      "Fuel": "fossil liquids: fuel oil",
+      "Turbine/Engine Technology": "internal combustion",
+      "Backup Power": "yes",
+      "Status": "pre-construction",
+      "Number Of Engines": "12",
+      "Equipment Manufacturer/Model": "MTU: 20V4000G94LF",
+      "Latest Activity": "Year: 2025, Month: 9, Day: 26"
+     },
+     "refs": {
+      "Fuel Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+      ],
+      "Turbine/Engine Technology Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+      ],
+      "Backup Power Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+      ],
+      "Status Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+      ],
+      "Capacity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+      ],
+      "Latest Activity Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+      ],
+      "Turbine/Engine Equipment Data Source": [
+       "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+      ]
+     },
+     "verifications": [
+      {
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true,
+       "note": "Approval notice of the Regierungspraesidium Darmstadt of 26 September 2025: 12 emergency diesel generators, summed fuel heat input 95.28 MW, for data center Rechenzentrum Schwalbach at Am Kronberger Hang 2c."
+      }
+     ],
+     "milestones": [
+      {
+       "status": "pre-construction",
+       "year": 2025,
+       "period": "September",
+       "sources": [
+        "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf"
+       ],
+       "note": "Approval notice dated 26 September 2025."
+      }
+     ],
+     "action": "Add one unit of 12 standby diesel generators for the data center, Backup Power yes, capacity blank.",
+     "researcher_notes": "Permit figures: 12 sets, summed fuel heat input 95.28 MW. No electric rating is stated.",
+     "capacity_pointer": [
+      {
+       "what": "fuel heat input, all engines together",
+       "value": "about 95.28 MW",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf",
+       "page": 2,
+       "quote": "Notstromaggregate mit einer Feuerungswärmeleistung (FWL) von etwa 95,28 MW und",
+       "translation": "emergency generator sets with a fuel heat input (FWL) of about 95.28 MW and"
+      },
+      {
+       "what": "number of engines",
+       "value": "12",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf",
+       "page": 2,
+       "quote": "Die Genehmigung berechtigt zur Errichtung und zum Betrieb von zwölf",
+       "translation": "The permit allows the construction and operation of twelve"
+      },
+      {
+       "what": "engine make and model",
+       "value": "MTU 20V4000G94LF",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf",
+       "page": 2,
+       "quote": "zwölf Notstromaggregate (Motor MTU 20V4000G94LF) mit einer FWL von je ca.",
+       "translation": "twelve emergency generator sets (engine MTU 20V4000G94LF) with a fuel heat input of about each"
+      },
+      {
+       "what": "fuel heat input per engine",
+       "value": "about 7.94 MW",
+       "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2025-11/besch-ie-rl-tago_2025-09-26.pdf",
+       "page": 2,
+       "quote": "7,94 MW,",
+       "translation": "7.94 MW"
+      }
+     ]
+    }
+   ],
+   "location_method": "address",
+   "location_moved_m": null,
+   "location_route": "UTM coordinates in the permit (32U 466615.7 / 5556866.0), converted to latitude and longitude."
+  }
+ ],
+ "newunits": [
+  {
+   "gem_plant_id": "L100000101978",
+   "plant_name": "Boxberg power station",
+   "unit_name": "Conversion 1, timepoint 1",
+   "fields": {
+    "Unit name": "Conversion 1, timepoint 1",
+    "Status": "pre-construction",
+    "Status Detail": "The Bundesnetzagentur awarded Lausitz Energie Kraftwerke AG a capacity contract in the first StromVKG tender on 3 November 2026 (award LZK-0926-34, bid number LZK002, Saxony). Press reports tie both Saxony awards to gas conversions at Boxberg.\n\nhttps://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3\nhttps://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622",
+    "Fuel": "fossil gas: natural gas",
+    "Turbine/Engine Technology": "unknown",
+    "Start year": "2031",
+    "Owner(s)": "Lausitz Energie Kraftwerke AG [100%]",
+    "Conversion/replacement?": "conversion",
+    "Conversion from/replacement of (fuel)": "coal: lignite"
+   },
+   "refs": {
+    "Unit name Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+    ],
+    "Status Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+     "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622"
+    ],
+    "Fuel Data Source": [
+     "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622",
+     "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+    ],
+    "Start Year Data Source": [
+     "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622"
+    ],
+    "Owners Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+    ],
+    "Conversion/replacement Data Source": [
+     "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+     "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+    ],
+    "Status Detail": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+     "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622"
+    ],
+    "Conversion from/replacement of (fuel) Data Source": [
+     "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+     "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Official Bundesnetzagentur award list of 3 November 2026 (page of the first StromVKG tender). It lists award LZK-0926-34 to Lausitz Energie Kraftwerke AG for the state of Saxony, bid number LZK002. It names no site and gives no MW."
+    },
+    {
+     "url": "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "dpa report of 3 November 2026: Boxberg is a site for a gas plant after the first Bundesnetzagentur tender, with the plants due by 2031."
+    },
+    {
+     "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "dpa report: LEAG won seven awards, four at Jänschwalde, two at Boxberg in Saxony and one at Leipheim."
+    },
+    {
+     "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "zfk overview of the winners: LEAG bid conversions of existing lignite plants at Jänschwalde and Boxberg instead of new builds."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": 2026,
+     "period": "November",
+     "sources": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+     ],
+     "note": "Award in the first StromVKG capacity tender, results of 3 November 2026."
+    }
+   ],
+   "note": "The official award list of 3 November 2026 gives Lausitz Energie Kraftwerke AG two awards in Saxony, LZK-0926-34 and LZK-0926-41 (bid numbers LZK002 and LZK001). The list names no site and no megawatts. A dpa report says LEAG won two awards at Boxberg, and the zfk overview says LEAG bid conversions of existing lignite plants instead of new builds, so each award is a new gas unit at the Boxberg lignite plant. GEM holds Boxberg only as a coal plant, so this is a new unit with a conversion link, not a change to a coal unit. No source ties either award to a particular coal unit (Unit N, P, Q or R), so the coal unit link is left blank. This record is LZK-0926-34; the other award is LZK-0926-41. Capacity is blank on purpose: the award list gives no installed figure and the derated award figure is never used. The start year 2031 is the delivery date the tender sets for all awarded plants, as the dpa report says. Technology is unknown because no document says which gas technology LEAG will use. Status is pre-construction because an award contract is at least pre-construction under the Germany rule.",
+   "researcher_notes": "The official award list of 3 November 2026 gives Lausitz Energie Kraftwerke AG two awards in Saxony, LZK-0926-34 and LZK-0926-41 (bid numbers LZK002 and LZK001). The list names no site and no megawatts. A dpa report says LEAG won two awards at Boxberg, and the zfk overview says LEAG bid conversions of existing lignite plants instead of new builds, so each award is a new gas unit at the Boxberg lignite plant. GEM holds Boxberg only as a coal plant, so this is a new unit with a conversion link, not a change to a coal unit. No source ties either award to a particular coal unit (Unit N, P, Q or R), so the coal unit link is left blank. This record is LZK-0926-34; the other award is LZK-0926-41. Capacity is blank on purpose: the award list gives no installed figure and the derated award figure is never used. The start year 2031 is the delivery date the tender sets for all awarded plants, as the dpa report says. Technology is unknown because no document says which gas technology LEAG will use. Status is pre-construction because an award contract is at least pre-construction under the Germany rule.",
+   "action": "Add a new unit Conversion 1, timepoint 1 at Boxberg power station: gas, pre-construction, owner Lausitz Energie Kraftwerke AG, conversion from lignite (coal unit not named), start 2031, capacity blank. Put the Status Detail text in the box with its two links."
+  },
+  {
+   "gem_plant_id": "L100000101978",
+   "plant_name": "Boxberg power station",
+   "unit_name": "Conversion 2, timepoint 1",
+   "fields": {
+    "Unit name": "Conversion 2, timepoint 1",
+    "Status": "pre-construction",
+    "Status Detail": "The Bundesnetzagentur awarded Lausitz Energie Kraftwerke AG a capacity contract in the first StromVKG tender on 3 November 2026 (award LZK-0926-41, bid number LZK001, Saxony). Press reports tie both Saxony awards to gas conversions at Boxberg.\n\nhttps://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3\nhttps://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622",
+    "Fuel": "fossil gas: natural gas",
+    "Turbine/Engine Technology": "unknown",
+    "Start year": "2031",
+    "Owner(s)": "Lausitz Energie Kraftwerke AG [100%]",
+    "Conversion/replacement?": "conversion",
+    "Conversion from/replacement of (fuel)": "coal: lignite"
+   },
+   "refs": {
+    "Unit name Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+    ],
+    "Status Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+     "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622"
+    ],
+    "Fuel Data Source": [
+     "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622",
+     "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise"
+    ],
+    "Start Year Data Source": [
+     "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622"
+    ],
+    "Owners Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+    ],
+    "Conversion/replacement Data Source": [
+     "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+     "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+    ],
+    "Status Detail": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+     "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622"
+    ],
+    "Conversion from/replacement of (fuel) Data Source": [
+     "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+     "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Official Bundesnetzagentur award list of 3 November 2026 (page of the first StromVKG tender). It lists award LZK-0926-41 to Lausitz Energie Kraftwerke AG for the state of Saxony, bid number LZK001. It names no site and gives no MW."
+    },
+    {
+     "url": "https://www.volksstimme.de/panorama/boxberg-soll-standort-fur-gaskraftwerk-werden-4349622",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "dpa report of 3 November 2026: Boxberg is a site for a gas plant after the first Bundesnetzagentur tender, with the plants due by 2031."
+    },
+    {
+     "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "dpa report: LEAG won seven awards, four at Jänschwalde, two at Boxberg in Saxony and one at Leipheim."
+    },
+    {
+     "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-ueberblick-gewinner-standorte-preise",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "zfk overview of the winners: LEAG bid conversions of existing lignite plants at Jänschwalde and Boxberg instead of new builds."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "milestones": [
+    {
+     "status": "pre-construction",
+     "year": 2026,
+     "period": "November",
+     "sources": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+     ],
+     "note": "Award in the first StromVKG capacity tender, results of 3 November 2026."
+    }
+   ],
+   "note": "The official award list of 3 November 2026 gives Lausitz Energie Kraftwerke AG two awards in Saxony, LZK-0926-41 and LZK-0926-34 (bid numbers LZK002 and LZK001). The list names no site and no megawatts. A dpa report says LEAG won two awards at Boxberg, and the zfk overview says LEAG bid conversions of existing lignite plants instead of new builds, so each award is a new gas unit at the Boxberg lignite plant. GEM holds Boxberg only as a coal plant, so this is a new unit with a conversion link, not a change to a coal unit. No source ties either award to a particular coal unit (Unit N, P, Q or R), so the coal unit link is left blank. This record is LZK-0926-41; the other award is LZK-0926-34. Capacity is blank on purpose: the award list gives no installed figure and the derated award figure is never used. The start year 2031 is the delivery date the tender sets for all awarded plants, as the dpa report says. Technology is unknown because no document says which gas technology LEAG will use. Status is pre-construction because an award contract is at least pre-construction under the Germany rule.",
+   "researcher_notes": "The official award list of 3 November 2026 gives Lausitz Energie Kraftwerke AG two awards in Saxony, LZK-0926-41 and LZK-0926-34 (bid numbers LZK002 and LZK001). The list names no site and no megawatts. A dpa report says LEAG won two awards at Boxberg, and the zfk overview says LEAG bid conversions of existing lignite plants instead of new builds, so each award is a new gas unit at the Boxberg lignite plant. GEM holds Boxberg only as a coal plant, so this is a new unit with a conversion link, not a change to a coal unit. No source ties either award to a particular coal unit (Unit N, P, Q or R), so the coal unit link is left blank. This record is LZK-0926-41; the other award is LZK-0926-34. Capacity is blank on purpose: the award list gives no installed figure and the derated award figure is never used. The start year 2031 is the delivery date the tender sets for all awarded plants, as the dpa report says. Technology is unknown because no document says which gas technology LEAG will use. Status is pre-construction because an award contract is at least pre-construction under the Germany rule.",
+   "action": "Add a new unit Conversion 2, timepoint 1 at Boxberg power station: gas, pre-construction, owner Lausitz Energie Kraftwerke AG, conversion from lignite (coal unit not named), start 2031, capacity blank. Put the Status Detail text in the box with its two links."
+  },
+  {
+   "gem_plant_id": "L100000400217",
+   "plant_name": "Munchen Sud power station",
+   "unit_name": "GUD 1 neu, timepoint 1",
+   "fields": {
+    "Unit name": "GUD 1 neu, timepoint 1",
+    "Status": "construction",
+    "Fuel": "fossil gas: natural gas",
+    "Turbine/Engine Technology": "combined cycle",
+    "Capacity (MW)": "219.7",
+    "Start year": "2026",
+    "Owner(s)": "SWM Services GmbH [100%]",
+    "Conversion/replacement?": "replacement",
+    "Conversion from/replacement of (fuel)": "fossil gas: natural gas",
+    "Conversion from/replacement of (GEM unit ID)": "G100000400221"
+   },
+   "refs": {
+    "Unit name Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile"
+    ],
+    "Status Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile",
+     "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/06-2026/swm-hkw-sued-schrittweise-inbetriebnahme-turbinenanlage"
+    ],
+    "Fuel Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile"
+    ],
+    "Capacity Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile"
+    ],
+    "Start Year Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile",
+     "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/06-2026/swm-hkw-sued-schrittweise-inbetriebnahme-turbinenanlage"
+    ],
+    "Owners Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile"
+    ],
+    "Conversion/replacement Data Source": [
+     "https://www.regierung.oberbayern.bayern.de/mam/dokumente/bereich5/pfb/immissionsschutz/hkw-mue-sued/2019-04-04_bescheid_aenderung_hkw_m-sued.pdf",
+     "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/06-2026/swm-hkw-sued-schrittweise-inbetriebnahme-turbinenanlage"
+    ],
+    "Conversion from/replacement of (fuel) Data Source": [
+     "https://www.regierung.oberbayern.bayern.de/mam/dokumente/bereich5/pfb/immissionsschutz/hkw-mue-sued/2019-04-04_bescheid_aenderung_hkw_m-sued.pdf",
+     "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/06-2026/swm-hkw-sued-schrittweise-inbetriebnahme-turbinenanlage"
+    ],
+    "Conversion from/replacement of (GEM unit ID) Data Source": [
+     "https://www.regierung.oberbayern.bayern.de/mam/dokumente/bereich5/pfb/immissionsschutz/hkw-mue-sued/2019-04-04_bescheid_aenderung_hkw_m-sued.pdf",
+     "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/06-2026/swm-hkw-sued-schrittweise-inbetriebnahme-turbinenanlage"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Bundesnetzagentur list of additions and closures, data date 5 November 2026: SWM HKW Sued GT11 (145.69999 MW) and DT12 (74 MW), gas, 2026, operator SWM Services GmbH."
+    },
+    {
+     "url": "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/06-2026/swm-hkw-sued-schrittweise-inbetriebnahme-turbinenanlage",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Stadtwerke Muenchen press release of 15 June 2026 on the step-by-step commissioning of the new combined cycle block at Energiestandort Sued."
+    },
+    {
+     "url": "https://www.regierung.oberbayern.bayern.de/mam/dokumente/bereich5/pfb/immissionsschutz/hkw-mue-sued/2019-04-04_bescheid_aenderung_hkw_m-sued.pdf",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Approval notice of the Regierung von Oberbayern covering the shutdown of the existing GuD1 at the heating plant Munich South."
+    }
+   ],
+   "tier": "high",
+   "checks": [],
+   "note": "GEM has Munchen Sud with the old combined cycle block GUD 1 (214 MW, operating) and GUD 2 (429 MW). The Bundesnetzagentur list of additions and closures (data date 5 November 2026) shows a new gas turbine SWM HKW Sued GT11 of 145.7 MW and a new steam turbine SWM HKW Sued DT12 of 74 MW, both in construction or trial operation for 2026, operator SWM Services GmbH. Together they make 219.7 MW (net). Stadtwerke Muenchen said on 15 June 2026 that it had begun commissioning the new combined cycle block 1 step by step, to be largely finished by the end of 2026. The approval notice of the Regierung von Oberbayern covers the shutdown of the existing block GuD1, so the new block replaces GEM's GUD 1. The record is a replacement, linked to G100000400221. The list figure is a net figure, so nameplate may be a little higher. The BFF comparison named this unit as GuD1 neu (GT11, DT12) at 219.7 MW.",
+   "researcher_notes": "GEM has Munchen Sud with the old combined cycle block GUD 1 (214 MW, operating) and GUD 2 (429 MW). The Bundesnetzagentur list of additions and closures (data date 5 November 2026) shows a new gas turbine SWM HKW Sued GT11 of 145.7 MW and a new steam turbine SWM HKW Sued DT12 of 74 MW, both in construction or trial operation for 2026, operator SWM Services GmbH. Together they make 219.7 MW (net). Stadtwerke Muenchen said on 15 June 2026 that it had begun commissioning the new combined cycle block 1 step by step, to be largely finished by the end of 2026. The approval notice of the Regierung von Oberbayern covers the shutdown of the existing block GuD1, so the new block replaces GEM's GUD 1. The record is a replacement, linked to G100000400221. The list figure is a net figure, so nameplate may be a little higher. The BFF comparison named this unit as GuD1 neu (GT11, DT12) at 219.7 MW.",
+   "action": "Add a new unit GUD 1 neu, timepoint 1 at Munchen Sud: construction, combined cycle, 219.7 MW, start 2026, owner SWM Services GmbH, replacing GUD 1 (G100000400221)."
+  },
+  {
+   "gem_plant_id": "L100000101967",
+   "plant_name": "Werdohl-Elverlingsen power station",
+   "unit_name": "E1",
+   "fields": {
+    "Unit name": "E1",
+    "Status": "operating",
+    "Status Detail": "The Bundesnetzagentur power plant list of 5 November 2026 shows this oil-fired unit as provisionally shut down (vorläufig stillgelegt). The regulator counts that as operating.\n\nhttps://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "Fuel": "fossil liquids: fuel oil",
+    "Turbine/Engine Technology": "steam turbine",
+    "Capacity (MW)": "105",
+    "Start year": "1975",
+    "Owner(s)": "Mark-E AG [100%]"
+   },
+   "refs": {
+    "Unit name Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Status Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Status Detail": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Fuel Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Capacity Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Start Year Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Owners Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Bundesnetzagentur power plant list, edition 5 November 2026: row SEE911202451180, Kraftwerk Werdohl Elverlingsen E1, Mark-E Aktiengesellschaft, 1975, vorläufig stillgelegt, HeizoelLeicht, Brutto 105 MW, Netto 98 MW."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "note": "GEM holds Werdohl-Elverlingsen only as two retired coal units. The Bundesnetzagentur power plant list (data date 5 November 2026) lists SEE911202451180, Mark-E Aktiengesellschaft, built 1975, 105 MW gross and 98 MW net, fuel light heating oil, register type KondensationsmaschinemitEntnahme, status provisionally shut down (vorläufig stillgelegt). The regulator's own mapping counts a provisional closure as operating, so the status is operating with the closure noted. This is a single source, so the status is only weakly supported and a second source should confirm it before the unit is called operating. The list shows two such oil units, E1 and E2, with the same size. A web database shows two oil units of 75 MW at the site, so the true electrical size may be lower than the register figure. Capacity is the gross figure from the list (105 MW). The register calls E1 a condensing steam turbine and E2 a gas turbine without heat recovery.",
+   "researcher_notes": "GEM holds Werdohl-Elverlingsen only as two retired coal units. The Bundesnetzagentur power plant list (data date 5 November 2026) lists SEE911202451180, Mark-E Aktiengesellschaft, built 1975, 105 MW gross and 98 MW net, fuel light heating oil, register type KondensationsmaschinemitEntnahme, status provisionally shut down (vorläufig stillgelegt). The regulator's own mapping counts a provisional closure as operating, so the status is operating with the closure noted. This is a single source, so the status is only weakly supported and a second source should confirm it before the unit is called operating. The list shows two such oil units, E1 and E2, with the same size. A web database shows two oil units of 75 MW at the site, so the true electrical size may be lower than the register figure. Capacity is the gross figure from the list (105 MW). The register calls E1 a condensing steam turbine and E2 a gas turbine without heat recovery.",
+   "action": "Add a new unit E1 at Werdohl-Elverlingsen: oil, operating (provisionally shut down, grid reserve rules), 105 MW, start 1975, owner Mark-E AG."
+  },
+  {
+   "gem_plant_id": "L100000101967",
+   "plant_name": "Werdohl-Elverlingsen power station",
+   "unit_name": "E2",
+   "fields": {
+    "Unit name": "E2",
+    "Status": "operating",
+    "Status Detail": "The Bundesnetzagentur power plant list of 5 November 2026 shows this oil-fired unit as provisionally shut down (vorläufig stillgelegt). The regulator counts that as operating.\n\nhttps://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "Fuel": "fossil liquids: fuel oil",
+    "Turbine/Engine Technology": "gas turbine",
+    "Capacity (MW)": "105",
+    "Start year": "1975",
+    "Owner(s)": "Mark-E AG [100%]"
+   },
+   "refs": {
+    "Unit name Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Status Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Status Detail": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Fuel Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Turbine/Engine Technology Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Capacity Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Start Year Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ],
+    "Owners Data Source": [
+     "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+    ]
+   },
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true,
+     "note": "Bundesnetzagentur power plant list, edition 5 November 2026: row SEE930159654734, Kraftwerk Werdohl Elverlingsen E2, Mark-E Aktiengesellschaft, 1975, vorläufig stillgelegt, HeizoelLeicht, Brutto 105 MW, Netto 98 MW."
+    }
+   ],
+   "tier": "medium",
+   "checks": [],
+   "note": "GEM holds Werdohl-Elverlingsen only as two retired coal units. The Bundesnetzagentur power plant list (data date 5 November 2026) lists SEE930159654734, Mark-E Aktiengesellschaft, built 1975, 105 MW gross and 98 MW net, fuel light heating oil, register type GasturbinenohneAbhitzekessel, status provisionally shut down (vorläufig stillgelegt). The regulator's own mapping counts a provisional closure as operating, so the status is operating with the closure noted. This is a single source, so the status is only weakly supported and a second source should confirm it before the unit is called operating. The list shows two such oil units, E1 and E2, with the same size. A web database shows two oil units of 75 MW at the site, so the true electrical size may be lower than the register figure. Capacity is the gross figure from the list (105 MW). The register calls E1 a condensing steam turbine and E2 a gas turbine without heat recovery.",
+   "researcher_notes": "GEM holds Werdohl-Elverlingsen only as two retired coal units. The Bundesnetzagentur power plant list (data date 5 November 2026) lists SEE930159654734, Mark-E Aktiengesellschaft, built 1975, 105 MW gross and 98 MW net, fuel light heating oil, register type GasturbinenohneAbhitzekessel, status provisionally shut down (vorläufig stillgelegt). The regulator's own mapping counts a provisional closure as operating, so the status is operating with the closure noted. This is a single source, so the status is only weakly supported and a second source should confirm it before the unit is called operating. The list shows two such oil units, E1 and E2, with the same size. A web database shows two oil units of 75 MW at the site, so the true electrical size may be lower than the register figure. Capacity is the gross figure from the list (105 MW). The register calls E1 a condensing steam turbine and E2 a gas turbine without heat recovery.",
+   "action": "Add a new unit E2 at Werdohl-Elverlingsen: oil, operating (provisionally shut down, grid reserve rules), 105 MW, start 1975, owner Mark-E AG."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Boxberg awards",
+    "stromvkg-tenders"
+   ],
+   "outcome": "verified",
+   "note": "Official award list, two Saxony awards to Lausitz Energie Kraftwerke AG."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Peissenberg, Uelzen, Zanders, Werdohl-Elverlingsen, list reconciliation"
+   ],
+   "outcome": "verified",
+   "note": "Edition of 5 November 2026."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/ZuUndRueckbau.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Munchen Sud new block, planned units"
+   ],
+   "outcome": "verified",
+   "note": "Edition of 5 November 2026."
+  },
+  {
+   "url": "https://www.netzentwicklungsplan.de/sites/default/files/2025-05/Kraftwerksliste_Szenariorahmen_0.xlsx",
+   "used_for": [
+    "planned units check"
+   ],
+   "outcome": "verified",
+   "note": "Scenario framework list, 2025."
+  },
+  {
+   "url": "https://www.enbw.com/unternehmen/themen/kohleausstieg/gas-und-dampfkraftwerk-obrigheim/",
+   "used_for": [
+    "Obrigheim"
+   ],
+   "outcome": "verified",
+   "note": "EnBW project page."
+  },
+  {
+   "url": "https://energy-terminal.de/fileadmin/user_upload/Test/Meldungen/2024-02-09_Para8a-Bescheid.pdf",
+   "used_for": [
+    "Brunsbuettel engines"
+   ],
+   "outcome": "verified",
+   "note": "Permit of 9 February 2024."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "plant_id": "L100000101873",
+  "plant_name": "Altbach power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:50:46-07:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000401324",
+   "unit_name": "GT A",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit."
+  },
+  {
+   "gem_unit_id": "G100000401325",
+   "unit_name": "GT B",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit."
+  },
+  {
+   "gem_unit_id": "G100000401326",
+   "unit_name": "GT C",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check for this unit."
+  },
+  {
+   "gem_unit_id": "G100000401323",
+   "unit_name": "GT E",
+   "findings": {},
+   "not_found": [],
+   "notes": "The register lists GT E as a gas turbine with a heat recovery boiler, 65 MW net, started 1997. The link to the unit it replaced was not found."
+  },
+  {
+   "gem_unit_id": "G100000410325",
+   "unit_name": "HKW3, timepoint 1",
+   "findings": {
+    "Start year": {
+     "value": "2027",
+     "refs": [
+      "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EnBW project page at https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/ gives provisional commercial operation in the second quarter of 2027. This matches the current start year, so the link is added. The human adds a new scheduled event with Event Year 2027 and Source Year 2026."
+    }
+   },
+   "not_found": [
+    "Latest Activity",
+    "Owner(s)"
+   ],
+   "notes": "The unit is still under construction. EnBW reported work in June 2026, so Latest Activity is left alone. The project page says capacity is 665 MW while GEM shows 710 MW."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000401323",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Which unit did GT E replace?",
+   "finding": "The Bundesnetzagentur power plant list shows GT E (Solobetrieb, 65 MW, 1997) beside a coal steam turbine HKW 2 DT at the same site. I found no document naming a replaced unit.",
+   "recommendation": "Not found. Leave the replacement link empty, or ask the project manager whether GT E should not be marked as a replacement.",
+   "note": "I searched the regulator list at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile and the EnBW pages. Neither names a replaced unit.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410325",
+   "concern_type": "Capacity (MW)",
+   "question": "Should HKW3 capacity be 665 MW instead of 710 MW?",
+   "finding": "The EnBW project page at https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/technik.html states 665 MW. GEM shows 710 MW, and the Status Detail text already says 665 is the figure to use.",
+   "recommendation": "Check whether 710 MW is a deliberate gross figure; if not, change capacity to 665.",
+   "note": "I did not stage it because the page does not say whether 665 is net or gross.",
+   "refs": [
+    "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/technik.html"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "665"
+   }
+  },
+  {
+   "gem_unit_id": "G100000410325",
+   "concern_type": "source",
+   "question": "Can the Status Data Source and replacement links be replaced?",
+   "finding": "The old EnBW technik.html link is gone but the current project page at https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/ is live and describes construction since September 2023.",
+   "recommendation": "Add https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/ as a Status Data Source.",
+   "note": "The page does not mention the Conversion/replacement value specifically.",
+   "refs": [
+    "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "DE-2-4",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator list calls GT E a gas turbine with a heat recovery boiler run alone, but it feeds a coal steam turbine, so combined cycle is not clearly wrong."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Register file read: GT A 50 MW 1971, GT B 60 MW 1973, GT C 87 MW 1975, GT E 65 MW 1997, all in operation (InBetrieb)."
+  },
+  {
+   "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/",
+   "used_for": [
+    "Start year",
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Project page, second quarter 2027 commissioning."
+  },
+  {
+   "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/gas-und-dampfturbinenanlage-gud-altbach-deizisau/technik.html",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "States 665."
+  }
+ ]
+}

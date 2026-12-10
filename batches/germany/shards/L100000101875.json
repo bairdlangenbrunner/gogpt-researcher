@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "plant_id": "L100000101875",
+  "plant_name": "Heilbronn power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T14:54:33-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000409758",
+   "unit_name": "Unit A, timepoint 1",
+   "findings": {
+    "Capacity (MW)": {
+     "value": "675.0",
+     "refs": [
+      "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EnBW construction diary (https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html) says the new gas plant has 675 MW of electrical output and about 190 MW of heat output. This replaces the dead SWR link as a live source."
+    },
+    "Start year": {
+     "value": "2027",
+     "refs": [
+      "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The EnBW construction diary (https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html) gives commercial operation as expected in the third or fourth quarter of 2027. The human adds the 2027 start as a new scheduled event only if none exists."
+    },
+    "Status": {
+     "value": "construction",
+     "refs": [
+      "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "construction",
+       "year": 2023,
+       "period": "November",
+       "sources": [
+        "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html"
+       ],
+       "note": "Construction work began in November 2023 under an early start permit, and the ground-breaking ceremony was on 23 February 2024."
+      }
+     ],
+     "note": "The EnBW diary (https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html) reports work began in November 2023 and the main building work runs to 2027. The status is unchanged."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Owner(s)",
+    "Latest Activity"
+   ],
+   "notes": "No StromVKG award went to Heilbronn: the first award list lists one Baden-Wuerttemberg award, to Stadtwerke Karlsruhe. The project is moving, so Latest Activity is left alone. Turbine details were not re-checked."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/projekttagebuch.html",
+   "used_for": [
+    "Status",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Loads through browser render."
+  },
+  {
+   "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/kraftwerk-heilbronn/technik.html",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "failed",
+   "note": "Loads, but the string 9HA was not found."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Capacity auctions"
+   ],
+   "outcome": "verified",
+   "note": "No Heilbronn award."
+  },
+  {
+   "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/neues-gaskraftwerk-geplant-klimaschuetzer-dagegen-100.html",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "The live page is gone. I read the saved copy of 16 February 2025 at https://web.archive.org/web/20250216161329/https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/neues-gaskraftwerk-geplant-klimaschuetzer-dagegen-100.html. It loads. It is a 27 July 2023 report on the Heilbronn council decision for a gas plant to replace the coal plant, with building to start in autumn 2023 and operation by the end of 2026. It gives no capacity, so it does not support 675 MW. The EnBW construction diary is the source for the capacity."
+  }
+ ]
+}

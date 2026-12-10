@@ -145,7 +145,11 @@ def test_the_real_registry_parses():
     assert {"Germany", "Poland", "United Kingdom", "Ireland", "Italy", "Belgium", "France"} <= set(countries)
     for name, e in countries.items():
         assert e["mechanism"] and e["runs_it"] and "award_status" in e, name
-        assert e["award_status"]["confirmed"] == (e["award_status"]["minimum_status"] is not None), name
+        # A minimum status only on a confirmed rule; a confirmed rule may have none (Ireland: Status Detail only).
+        if e["award_status"]["minimum_status"] is not None:
+            assert e["award_status"]["confirmed"], name
+        if e["award_status"]["confirmed"]:
+            assert e["award_status"]["ruling"], name
         for r in e.get("rounds") or []:
             assert r["id"] and r["name"], name
 
@@ -190,3 +194,12 @@ def test_skip_exact_location_source():
     bsb.SKIP.clear()
     assert "Owner(s)" in after and not set(after) & set(bsb.LOCATION_POINT_FIELDS)
     assert len(before) >= len(after)
+
+
+def test_confirmed_rule_without_minimum_status_never_moves_status():
+    e = {"country": "Ireland", "mechanism": "SEM auctions", "runs_it": "EirGrid", "derated": "",
+         "award_status": {"confirmed": True, "minimum_status": None, "rule": "Status Detail only.",
+                          "ruling": "Dan O'Beirne, 2026-11-17"}}
+    text, fields, _ = ca.plant_task(e)
+    assert fields == ["Status Detail"]
+    assert "GEM rule for Ireland" in text

@@ -1,0 +1,192 @@
+{
+ "meta": {
+  "plant_id": "L100000407943",
+  "plant_name": "Karcherstraße power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:04:11-07:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410777",
+   "unit_name": "HKW",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Status Detail"
+   ],
+   "notes": "The brief says nothing to check on this unit, apart from the capacity comparison. The capacity is raised as a question because GEM's 27.4 MW matches neither the new nor the full plant total."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "49.43537",
+   "refs": [
+    "https://uvp-verbund.de/documents-ige-ng/igc_rp/0C82041F-CB3C-4C63-A6D6-0979FE69085B/%C3%96ffentliche%20Bekanntmachung.pdf",
+    "https://www.google.com/maps/search/?api=1&query=49.43537,7.76095"
+   ],
+   "verifications": [
+    {
+     "url": "https://uvp-verbund.de/documents-ige-ng/igc_rp/0C82041F-CB3C-4C63-A6D6-0979FE69085B/%C3%96ffentliche%20Bekanntmachung.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=49.43537,7.76095",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "A geocoder returns an industrial building labelled SWK at Karcherstraße 28, Kaiserslautern at 49.43537, 7.76095. GEM's point is in the city centre about 1.35 km east and does not show a power plant in the satellite picture. The new point sits in an industrial block beside the railway line. The imagery date is unknown and I could not see stacks clearly at this zoom."
+  },
+  "Longitude": {
+   "value": "7.76095",
+   "refs": [
+    "https://uvp-verbund.de/documents-ige-ng/igc_rp/0C82041F-CB3C-4C63-A6D6-0979FE69085B/%C3%96ffentliche%20Bekanntmachung.pdf",
+    "https://www.google.com/maps/search/?api=1&query=49.43537,7.76095"
+   ],
+   "verifications": [
+    {
+     "url": "https://uvp-verbund.de/documents-ige-ng/igc_rp/0C82041F-CB3C-4C63-A6D6-0979FE69085B/%C3%96ffentliche%20Bekanntmachung.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=49.43537,7.76095",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "Same point as the latitude."
+  },
+  "Location accuracy": {
+   "value": "approximate",
+   "refs": [
+    "https://uvp-verbund.de/documents-ige-ng/igc_rp/0C82041F-CB3C-4C63-A6D6-0979FE69085B/%C3%96ffentliche%20Bekanntmachung.pdf",
+    "https://www.google.com/maps/search/?api=1&query=49.43537,7.76095"
+   ],
+   "verifications": [
+    {
+     "url": "https://uvp-verbund.de/documents-ige-ng/igc_rp/0C82041F-CB3C-4C63-A6D6-0979FE69085B/%C3%96ffentliche%20Bekanntmachung.pdf",
+     "ok": true,
+     "contains_value": false,
+     "name_found": true
+    },
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=49.43537,7.76095",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The point comes from address geocoding without a plant footprint confirmed in the picture, so it stays approximate."
+  }
+ },
+ "location": {
+  "method": "address",
+  "location_route": "The street address Karcherstraße 28 was geocoded to a building labelled SWK and checked in satellite imagery.",
+  "moved_m": 1349,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_germany/maps/L100000407943_2.png",
+  "needs_review": false,
+  "review_note": "The point moved 1.35 km. The Rhineland-Palatinate permit office notice of 1 July 2019 (https://uvp-verbund.de/documents-ige-ng/igc_rp/0C82041F-CB3C-4C63-A6D6-0979FE69085B/%C3%96ffentliche%20Bekanntmachung.pdf) names the SWK heating plant at Karcherstraße 28 and the four gas turbines, which confirms the address. The stacks were not clearly visible at this zoom, so the point stays approximate."
+ },
+ "external_checks": [
+  {
+   "record": "DE-64-1",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "split_or_combined",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's list shows eight units at the site totalling about 60.8 MW net, near the other database's 59.8 MW, while GEM's 27.4 MW equals the four older units only."
+  }
+ ],
+ "qa": [
+  {
+   "gem_unit_id": "G100000410777",
+   "concern_type": "Capacity (MW)",
+   "question": "Should the 27.4 MW unit be changed or a unit for the four new gas turbines be added?",
+   "finding": "The regulator's power plant list (June 2026) shows eight units at Karcherstraße. The four older units (T1, T2, T5 and GT4) add up to 27.4 MW gross, which equals GEM's figure. Four newer gas turbines (GT12 to GT15, commissioned 2021 and 2022) add 35.5 MW gross or 34.0 MW net, and the operator says each produces up to about 8.5 MW.",
+   "recommendation": "Keep the 27.4 MW unit as the older units and add a new unit for the four new gas turbines at 34 MW net with start year 2022, or ask the project manager how the plant is meant to be split.",
+   "note": "Source for the new turbines: https://blog.swk-kl.de/en/power-plant-expansion-2020-to-2022/ says four new gas turbines were commissioned on 1 September 2022. The operator's statement of 8.5 MW per machine is at https://www.zfk.de/energie/waerme/kaiserslautern-neues-hkw-und-waermespeicher-am-start. The register values were read from the downloaded Excel file. GEM's unit currently has start year 2022 and technology steam turbine, which mixes the old and new parts.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://blog.swk-kl.de/en/power-plant-expansion-2020-to-2022/",
+    "https://www.zfk.de/energie/waerme/kaiserslautern-neues-hkw-und-waermespeicher-am-start"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "62.97"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://blog.swk-kl.de/en/power-plant-expansion-2020-to-2022/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Operator blog with project timeline."
+  },
+  {
+   "url": "https://www.zfk.de/energie/waerme/kaiserslautern-neues-hkw-und-waermespeicher-am-start",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Trade press article quoting the operator."
+  },
+  {
+   "url": "https://www.google.com/maps/search/?api=1&query=49.43537,7.76095",
+   "used_for": [
+    "Latitude",
+    "Longitude"
+   ],
+   "outcome": "verified",
+   "note": "Map pin."
+  },
+  {
+   "url": "https://uvp-verbund.de/documents-ige-ng/igc_rp/0C82041F-CB3C-4C63-A6D6-0979FE69085B/Bekanntmachung%20Genehmigung.pdf",
+   "used_for": [
+    "Latitude"
+   ],
+   "outcome": "failed",
+   "note": "The verifier timed out and a direct curl download returned a redirect page. Not cited."
+  },
+  {
+   "url": "https://www.swk-kl.de/unternehmen/presse/pressemitteilungen/detail/modernisierung-heizkraftwerk",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "Existing source returns a 404 page on the live site. Not dropped from the database; a saved copy was not looked up."
+  }
+ ]
+}

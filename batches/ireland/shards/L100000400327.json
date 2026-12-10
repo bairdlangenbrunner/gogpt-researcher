@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "plant_id": "L100000400327",
+  "plant_name": "Great Island power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T14:54:46-07:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400327",
+   "unit_name": "1",
+   "findings": {
+    "Status Detail": {
+     "value": "In May 2026 the final results report for the capacity auction for 2029 and 2030 showed that this unit won an award of 342.432 derated megawatts for five years, recorded under the code GU_400762. Derated megawatts are not capacity. The award does not change the status.",
+     "refs": [
+      "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The final results report of the Single Electricity Market capacity auction for 2029 and 2030, dated 5 May 2026, lists unit GU_400762 with SSE Generation Ireland Ltd and 342.432 derated megawatts for 5 years. The code matches Great Island through the registered units list named in the brief. The report names the code, not the plant name."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://epawebapp.epa.ie/licences/lic_eDMS/090151b28035fbfc.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b28035fbfc.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The environmental impact statement filed with the Environmental Protection Agency for the Great Island station says that combined heat and power technology is not suitable for the development at Great Island, because there are no industrial or district heating loads near the site. This is a design-stage document, so it supports no heat supply but does not show current operation."
+    }
+   },
+   "not_found": [
+    "Status"
+   ],
+   "notes": "The status stays operating, since the auction award is not a status change. The existing SSE Thermal page does not load the words combined cycle in the verifier, so it was not used again."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.sem-o.com/sites/semo/files/2026-05/2029_2030%20T-4%20Final%20Capacity%20Auction%20Results%20Report%20FCAR2930T-4.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Code GU_400762 found in the report."
+  },
+  {
+   "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b28035fbfc.pdf",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Environmental impact statement text on combined heat and power."
+  },
+  {
+   "url": "https://www.ssethermal.com/flexible-generation/operational/great-island/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Page loads but the verifier did not find the phrase combined cycle. Not used as a new source."
+  }
+ ]
+}

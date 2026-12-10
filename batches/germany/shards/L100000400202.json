@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "plant_id": "L100000400202",
+  "plant_name": "Leipzig Nord power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400202",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.l.de/stadtwerke/erzeugung/gud/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.l.de/stadtwerke/erzeugung/gud/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 1995,
+       "period": "",
+       "sources": [
+        "https://www.l.de/stadtwerke/erzeugung/gud/"
+       ],
+       "note": "The owner's page gives 1995 as the start of the combined cycle plant",
+       "period_note": "The page gives only the year. No month was found."
+      }
+     ],
+     "note": "The Stadtwerke Leipzig page for the gas and steam turbine plant (https://www.l.de/stadtwerke/erzeugung/gud/) says the plant stands in the Heizkraftwerk Nord, is still used almost daily, and was modernised in 2014 and 2022. That means it is running, not mothballed. This is a status change from one source, so it is rated medium. I could not load a second independent publisher: a 2026 European tender notice that reportedly says the owner still runs the Nord plant would not load."
+    },
+    "Status Detail": {
+     "value": "The owner's website says the Nord combined cycle plant is still used almost daily and was modernised in 2014 and 2022. https://www.l.de/stadtwerke/erzeugung/gud/",
+     "refs": [
+      "https://www.l.de/stadtwerke/erzeugung/gud/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.l.de/stadtwerke/erzeugung/gud/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "Taken from the Stadtwerke Leipzig page at https://www.l.de/stadtwerke/erzeugung/gud/, read in November 2026."
+    }
+   },
+   "not_found": [
+    "Retired year"
+   ],
+   "notes": "The owner says the plant runs almost daily, so it is not mothballed or retired and no retired year applies. No capacity tender award was found for this plant."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400202",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did unit 1 at Leipzig Nord reach its mothballed step?",
+   "finding": "I found no document that dates a mothballed step for this unit. The owner's page at https://www.l.de/stadtwerke/erzeugung/gud/ says the plant is used almost daily, so it may never have been mothballed.",
+   "recommendation": "Answer not found, and if the operating status is accepted, remove the undated mothballed step from the status history.",
+   "note": "Searched the owner's website, the industrial heritage page and general news. Nothing dated a shutdown or reserve step.",
+   "refs": [
+    "https://www.l.de/stadtwerke/erzeugung/gud/"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400202",
+   "concern_type": "Capacity (MW)",
+   "question": "Should capacity for Leipzig Nord unit 1 be 174 MW, not 172 MW?",
+   "finding": "The owner's page at https://www.l.de/stadtwerke/erzeugung/gud/ gives total electric output of 174 MW, from two gas turbines of 64 MW and two steam turbines of 27 MW. GEM shows 172 MW.",
+   "recommendation": "Leave as is unless a reviewer prefers the owner's figure, and then change it to 174.",
+   "note": "Not in this batch's fields, so it is raised only as a question. The page also gives 1995 as the start of operation, while GEM has 1996.",
+   "refs": [
+    "https://www.l.de/stadtwerke/erzeugung/gud/"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "174"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "DE-76-1",
+   "field": "Status",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The owner's own page says the plant is still used almost daily, which matches the other database's operating status."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.l.de/stadtwerke/erzeugung/gud/",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Loaded through the real-browser route of the fetch tool."
+  },
+  {
+   "url": "https://ted.europa.eu/en/notice/97180-2026/pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "WebFetch gave 429 and the repo fetcher timed out twice; not used."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "Capacity tender results, 3 November 2026. No award names Leipzig Nord in the text read."
+  }
+ ]
+}

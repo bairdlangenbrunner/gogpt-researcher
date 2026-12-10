@@ -279,7 +279,7 @@ from assemble_state import (  # noqa: E402
     resolve_csv, ws)
 from schema_constants import LOCATION_METHODS, MILESTONE_PERIODS, STATUSES_IN_DEVELOPMENT  # noqa: E402
 from build_review_package import (  # noqa: E402
-    URL_RE, additive_errors, is_lead_only, load_lanes, ref_col_for, validate)
+    URL_RE, additive_errors, capacity_pointer_text, is_lead_only, load_lanes, ref_col_for, validate)
 from schema_constants import (  # noqa: E402
     ADDITIVE_TEXT_COLUMNS, CAPACITY_THRESHOLD_EU_UK_MW, CAPACITY_THRESHOLD_MW,
     EU_UK_COUNTRIES, READ_ONLY_COLUMNS, WATCH_CASES)
@@ -1065,6 +1065,23 @@ def gate_monitor_fields(lanes):
         if rec.get("monitor_kind") not in MONITOR_KINDS:
             out.append((rid, f"monitor_kind {rec.get('monitor_kind')!r} is not one of "
                              f"{' / '.join(MONITOR_KINDS)}"))
+    return out
+
+
+def gate_capacity_pointer(lanes):
+    """Advisory (Dan O'Beirne, 2026-11-17): a new plant or new unit whose electrical capacity is
+    blank, with no capacity_pointer telling the reviewer where in the sources the heat input,
+    engine count, engine model or per-engine rating sits."""
+    out = []
+    for lane, rid, rec in iter_records(lanes, ("newplants", "newunits")):
+        units = rec.get("units") if lane == "newplants" else [rec]
+        for u in units or []:
+            if ws((u.get("fields") or {}).get("Capacity (MW)")):
+                continue
+            if capacity_pointer_text(u) or capacity_pointer_text(rec):
+                continue
+            out.append((rid, f"unit {u.get('unit_name') or '?'}: capacity blank and no capacity_pointer "
+                             "(list where the sources give heat input, engine count, engine model or rating)"))
     return out
 
 
@@ -1993,6 +2010,7 @@ def run(args):
         info=[] if strict_q else ["advisory: a batch assembled before the question fields; --strict-questions makes it hard"])
     add("concern-types", False, gate_concern_types(lanes))
     add("monitor-fields", False, gate_monitor_fields(lanes))
+    add("capacity-pointer", False, gate_capacity_pointer(lanes))
     add("watch-case", False, gate_watch_case(lanes, index))
     add("location-notes", False, gate_location_notes(lanes))
     add("note-drift", False, gate_note_drift(batch, index, export))

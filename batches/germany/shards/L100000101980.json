@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "plant_id": "L100000101980",
+  "plant_name": "Chemnitz Nord power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:30:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000410324",
+   "unit_name": "1",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list (Bundesnetzagentur Kraftwerksliste, file downloaded 17 November 2026) has seven rows named Motor-Heizkraftwerk Chemnitz-Nord, Motor 1 to Motor 7. Each is in operation, commissioned in 2023, 12.65 MW gross, technology Verbrennungsmotor, which means piston engine. Status stays operating.",
+     "milestones": [
+      {
+       "status": "operating",
+       "year": 2023,
+       "period": "",
+       "sources": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+       ],
+       "note": "The register gives commissioning year 2023 only. The month was not found in a document that could be read."
+      }
+     ]
+    },
+    "Turbine/Engine Technology": {
+     "value": "internal combustion",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The regulator's power plant list (Bundesnetzagentur Kraftwerksliste, file downloaded 17 November 2026) has seven rows named Motor-Heizkraftwerk Chemnitz-Nord, Motor 1 to Motor 7. Each is in operation, commissioned in 2023, 12.65 MW gross, technology Verbrennungsmotor, which means piston engine. GEM's value ICCC (combined cycle) is wrong. The plant is seven gas engines, as the MAN press page https://man-es.com/discover/gas-engine-power-plant-Chemnitz also says, with 12.6 MW per engine."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "Status confirmed. Technology should be internal combustion. Status Detail already says operation was expected in 2022 and is out of date, but I found no month-level document to add a new sentence. The brief's Latitude and Longitude need no change."
+  }
+ ],
+ "plant_findings": {
+  "Owner(s)": {
+   "value": "eins energie in sachsen GmbH & Co KG [100%]",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The regulator's list names eins energie in sachsen GmbH & Co. KG as operator of all seven engines. That is the operator, not proof of ownership, so this is a single source that only implies ownership. I found no ownership document stating shares."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000410324",
+   "concern_type": "conversion-link",
+   "question": "Which older unit did Chemnitz Nord unit 1 replace?",
+   "finding": "The brief says the unit replaces a unit with ID 0. The regulator's list shows older coal units, HKW Chemnitz Nord II blocks B and C, closed in 2023 and 2024. I did not match them to GEM unit IDs.",
+   "recommendation": "Look up the coal units at this plant in GEM and put the matching unit ID in the replacement link.",
+   "note": "Source: the regulator's list https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile. This is the optional validation item.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410324",
+   "concern_type": "Status Detail",
+   "question": "Should the old Status Detail text be updated for 2023 operation?",
+   "finding": "Status Detail says operation was expected in 2022 but is not confirmed. The regulator's list shows operation from 2023.",
+   "recommendation": "Add a new line at the top saying the engines began operation in 2023, citing the regulator's list.",
+   "note": "No month found.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Turbine/Engine Technology",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Register file loads. Rows read directly."
+  },
+  {
+   "url": "https://man-es.com/discover/gas-engine-power-plant-Chemnitz",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Shows 12.6 MW engines."
+  },
+  {
+   "url": "https://www.eins.de/ueber_eins/presse/presseinformationen/eins-feiert-grundsteinlegung-f%C3%BCr-neues-motorenheizkraftwerk/",
+   "used_for": [],
+   "outcome": "failed",
+   "note": "Existing source returns page not found on the live site. I did not complete a Wayback lookup, so it is not marked dead."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-165",
+   "field": "location",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "Geocoding Heizkraftwerk Chemnitz-Nord places it 0.2 km from GEM's point, not near the other database's point 2.8 km south."
+  },
+  {
+   "record": "DE-165-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "Neither value is right: the regulator's list shows piston engines, so GEM's ICCC should become internal combustion."
+  }
+ ],
+ "location": {
+  "method": "address",
+  "location_route": "Geocoding the name Heizkraftwerk Chemnitz-Nord returned an industrial area 0.2 km from GEM's point.",
+  "moved_m": null,
+  "control_points": [],
+  "fit_m": null,
+  "image": "",
+  "needs_review": false,
+  "review_note": ""
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "meta": {
+  "plant_id": "L100000400196",
+  "plant_name": "Knapsack Gas power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T13:05:00-07:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400196",
+   "unit_name": "I",
+   "findings": {
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The national regulator's power plant list, data date 5 November 2026, shows the three Knapsack I rows (gas turbines GT11 and GT12 and steam turbine DT10, operator Knapsack Power GmbH & Co. KG) with no heat extraction. I read the file myself; the page text check cannot read Excel files."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Latest Activity",
+    "Status Detail"
+   ],
+   "notes": "Only the CHP check was asked for this unit. The regulator list also shows Knapsack I as in operation, commissioned 2007. No award in the StromVKG results of 3 November 2026 names it."
+  },
+  {
+   "gem_unit_id": "G100000400197",
+   "unit_name": "II",
+   "findings": {
+    "CHP": {
+     "value": "yes",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same list, data date 5 November 2026, shows the row Kraftwerk Knapsack II (operator Statkraft Markets GmbH, 450 MW gross, 430 MW net, in operation, commissioned 2013) with heat extraction marked Ja. GEM has no, so this is a change to yes."
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://turbomachinerymag.com/view/siemens-completes-430-mw-knapsack-ii-combined-cycle-plant-ahead-of-schedule"
+     ],
+     "verifications": [
+      {
+       "url": "https://turbomachinerymag.com/view/siemens-completes-430-mw-knapsack-ii-combined-cycle-plant-ahead-of-schedule",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Turbomachinery Magazine article says Siemens completed the 430 MW Knapsack II combined cycle plant. So GEM's combined cycle is right. The regulator list calls the technology gas turbine with heat recovery boiler, which is how it labels many combined cycle blocks."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Latest Activity",
+    "Status Detail"
+   ],
+   "notes": "The Statkraft page that GEM cites for this unit returned a 404 error and the archive could not be reached in this run, so a replacement source for Owner and Fuel is not found yet."
+  },
+  {
+   "gem_unit_id": "G100001055254",
+   "unit_name": "III",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "internal combustion",
+     "refs": [
+      "https://www.rundschau-online.de/region/rhein-erft/huerth/huerth-rwe-plant-gasmotoren-kraftwerk-auf-dem-knapsacker-huegel-1020195"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.rundschau-online.de/region/rhein-erft/huerth/huerth-rwe-plant-gasmotoren-kraftwerk-auf-dem-knapsacker-huegel-1020195",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "A Kölnische Rundschau article from July 2025 says the planned 120 MW peaker plant is built around 28 gas engines. So the technology is internal combustion, not ICCC."
+    },
+    "Capacity (MW)": {
+     "value": "120.0",
+     "refs": [
+      "https://www.rundschau-online.de/region/rhein-erft/huerth/huerth-rwe-plant-gasmotoren-kraftwerk-auf-dem-knapsacker-huegel-1020195"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.rundschau-online.de/region/rhein-erft/huerth/huerth-rwe-plant-gasmotoren-kraftwerk-auf-dem-knapsacker-huegel-1020195",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The same article gives 120 MW electrical output."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Start year",
+    "Equipment Manufacturer/Model",
+    "Latest Activity",
+    "Status Detail",
+    "CHP"
+   ],
+   "notes": "The article says RWE Power planned to file the permit application in late summer 2025, expected a permit in mid 2026 and grid connection in 2029. I did not find a document that proves the application was filed or granted, so the status stays announced. The project is described as depending on federal power plant strategy funding, and no StromVKG award in the results of 3 November 2026 names Knapsack. CHP: the article says heat extraction is not technically and economically possible, which supports no, but GEM has not found and I leave it."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001055254",
+   "concern_type": "Owner(s)",
+   "question": "Is Statkraft the right owner of the planned Knapsack peaker, unit III?",
+   "finding": "A Kölnische Rundschau article from July 2025 names RWE Power AG as the developer of the 120 MW gas engine plant on the Knapsacker Hügel. A search snippet from the permit register names RWE Generation SE for a hydrogen-ready gas engine plant at the same site.",
+   "recommendation": "Change the owner of unit III from Statkraft Markets GmbH to the RWE company that holds the permit. Confirm in the permit register whether that is RWE Generation SE or RWE Power AG.",
+   "note": "A web search of the Nordrhein-Westfalen permit register (uvp-verbund.de) found application documents for a hydrogen-ready gas engine plant at the Knapsacker Hügel that name RWE Generation SE as the applicant. The portal refused the page check with a rate limit (HTTP 429) and the archive lookup was refused too, so no link is cited for it. Older permits at the site name RWE Power AG. The 28 engines and the 2029 start in the article fit unit III. Statkraft's plants Knapsack I and II are on the same industrial site but have a different owner.",
+   "refs": [
+    "https://www.rundschau-online.de/region/rhein-erft/huerth/huerth-rwe-plant-gasmotoren-kraftwerk-auf-dem-knapsacker-huegel-1020195"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001055254",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did unit III reach the announced step?",
+   "finding": "The Kölnische Rundschau article about RWE's plan was published in July 2025, apparently on 8 July 2025.",
+   "recommendation": "Date the announced step July 2025 using that article.",
+   "note": "The date comes from the article's web address timestamp and its page header, which shows only 2025. The page does not show the day, so the exact day is unconfirmed and the month is stated as July 2025.",
+   "refs": [
+    "https://www.rundschau-online.de/region/rhein-erft/huerth/huerth-rwe-plant-gasmotoren-kraftwerk-auf-dem-knapsacker-huegel-1020195"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-61-4",
+   "field": "Turbine/Engine Technology",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "A trade article confirms Knapsack II is a 430 MW combined cycle plant, so the gas turbine label reflects the regulator's heat recovery boiler wording."
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "RWE Power AG",
+   "role": "owner",
+   "lookup_result": "Not looked up; raised only as a question."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Downloaded the Excel file, data date 5 November 2026, read rows for Knapsack I and II."
+  },
+  {
+   "url": "https://turbomachinerymag.com/view/siemens-completes-430-mw-knapsack-ii-combined-cycle-plant-ahead-of-schedule",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.rundschau-online.de/region/rhein-erft/huerth/huerth-rwe-plant-gasmotoren-kraftwerk-auf-dem-knapsacker-huegel-1020195",
+   "used_for": [
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Passed the checks for RWE, 120 and Gasmotoren."
+  },
+  {
+   "url": "https://www.rundschau-online.de/region/rhein-erft/huerth/huerth-rwe-plant-gasmotoren-kraftwerk-auf-dem-knapsacker-huegel-1020195?nocache=1751989837791",
+   "used_for": [
+    "existing source"
+   ],
+   "outcome": "verified",
+   "note": "Existing link, passes."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Press release of 3 November 2026 loaded. It has no mention of Knapsack, Hürth or Statkraft."
+  },
+  {
+   "url": "https://www.statkraft.com/about-statkraft/where-we-operate/germany/knapsack-i-and-ii-gas-fired-power-plants/",
+   "used_for": [
+    "Owner(s)",
+    "Fuel"
+   ],
+   "outcome": "failed",
+   "note": "Verifier got HTTP 404 and the archive could not be read. The mirror explained.statkraft.com could not be resolved. Not marked dead because the archive lookup was incomplete."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/kraftwerksliste-node.html",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Replaced by the current list file linked above."
+  }
+ ]
+}

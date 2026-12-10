@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "plant_id": "L100000400216",
+  "plant_name": "Mittelsbüren power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:40:00-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400216",
+   "unit_name": "GuD MiBÜ",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The national regulator's power plant list, data date June 2026 (file read from the downloaded Excel), has the row 'GUD Mibü' for operator Gemeinschaftskraftwerk Bremen GmbH & Co. KG: status InBetrieb (in operation). This matches GEM's current status, so no change.",
+     "milestones": []
+    },
+    "Start year": {
+     "value": "2014",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The national regulator's power plant list, data date June 2026 (file read from the downloaded Excel), has the row 'GUD Mibü' for operator Gemeinschaftskraftwerk Bremen GmbH & Co. KG: commissioning year 2014. GEM shows 2016. A 2013 presentation by the owner's former parent also gave 2014 as the planned commissioning, but I could not finish checking that file. So the start year should change from 2016 to 2014."
+    },
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+      "https://www.idom.com/en/project/450-mw-mittelsburen-combined-cycle-in-single-shaft-configuration/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.idom.com/en/project/450-mw-mittelsburen-combined-cycle-in-single-shaft-configuration/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The national regulator's power plant list, data date June 2026 (file read from the downloaded Excel), has the row 'GUD Mibü' for operator Gemeinschaftskraftwerk Bremen GmbH & Co. KG: technology 'gas turbines with downstream steam turbine', which is a combined cycle. An engineering firm's project page at https://www.idom.com/en/project/450-mw-mittelsburen-combined-cycle-in-single-shaft-configuration/ describes a single-shaft combined cycle block with one gas turbine and one steam turbine. GEM's current value of steam turbine is only half of the block."
+    },
+    "CHP": {
+     "value": "no",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The national regulator's power plant list, data date June 2026 (file read from the downloaded Excel), has the row 'GUD Mibü' for operator Gemeinschaftskraftwerk Bremen GmbH & Co. KG: heat extraction flag Nein (no). So CHP is no, which matches GEM's current value. The register is a regulator dataset and says no explicitly."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "The regulator's June 2026 list confirms operation, 2014 start, combined cycle and no heat extraction. No StromVKG award or other new activity was found for this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [],
+ "external_checks": [
+  {
+   "record": "DE-25-1",
+   "field": "Start year",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's June 2026 power plant list gives commissioning year 2014, as the other database does."
+  },
+  {
+   "record": "DE-25-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The block is a combined cycle (gas turbine plus steam turbine), so GEM's steam turbine value is incomplete."
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Start year",
+    "Turbine/Engine Technology",
+    "CHP"
+   ],
+   "outcome": "verified",
+   "note": "Downloaded Excel read with pandas, sheet Gesamtkraftwerksliste, row GUD Mibü."
+  },
+  {
+   "url": "https://www.idom.com/en/project/450-mw-mittelsburen-combined-cycle-in-single-shaft-configuration/",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Page names Mittelsbüren and a combined cycle single-shaft block."
+  },
+  {
+   "url": "https://www.zpp.de/projekte/kraftwerksbau/details/kraftwerk-mittelsbueren-kdvu1p.html",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing source. Loads and says 445 MW net gas and steam power plant, but does not give a start year, technology detail or heat use."
+  },
+  {
+   "url": "https://www.ortsamtwest.bremen.de/sixcms/media.php/13/2013-11-27%2C%20Anlage%20zum%20Bauprotokoll%2C%20swb%20Pr%C3%A4sentation%20MHKW.pdf",
+   "used_for": [
+    "Start year"
+   ],
+   "outcome": "failed",
+   "note": "Large PDF; the verifier run did not finish in time, so it is not cited."
+  }
+ ]
+}

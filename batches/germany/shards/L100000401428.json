@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "plant_id": "L100000401428",
+  "plant_name": "EDF Premnitz power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400884",
+   "unit_name": "CC",
+   "findings": {},
+   "not_found": [
+    "Cancellation year",
+    "Latest Activity"
+   ],
+   "notes": "I found no document newer than 2017 and none that states the project was dropped. Search results show only an Alpiq approval in 2009 for a 400 MW plant near Berlin, and that page and a trade press page both failed the check."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400884",
+   "concern_type": "Status",
+   "question": "Has the Premnitz 400 MW project been cancelled, and when?",
+   "finding": "I found no report after 2017. A 2009 approval was given to an Alpiq subsidiary, while GEM lists EDF as owner. Neither page I tried passed the check, and the Bundesnetzagentur award list from November 2026 does not name this plant.",
+   "recommendation": "Leave the status as it is. Ask the project manager whether the status history step needs a date, since no document gives one.",
+   "note": "This answers the validation task for the undated cancelled-inferred step: not found. I searched in German and English for the plant, Alpiq, EDF and Premnitz. I did not find a permit denial or a company statement. The Alpiq page, https://www.alpiq.it:443/alpiq-group/media-relations/media-releases/media-release-detail/alpiq-receives-initial-approval-to-build-a-gas-fired-combined-cycle-power-station-near-berlin, did not show the town name to the checker.",
+   "refs": [],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400884",
+   "concern_type": "location",
+   "question": "Can the Premnitz point be made exact?",
+   "finding": "No document gave an address or parcel for the project. A geocoder only finds the Premnitz industrial park near the current point.",
+   "recommendation": "Leave the point and accuracy as they are.",
+   "note": "I did not run a satellite look because there was no named site to compare.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.alpiq.it:443/alpiq-group/media-relations/media-releases/media-release-detail/alpiq-receives-initial-approval-to-build-a-gas-fired-combined-cycle-power-station-near-berlin",
+   "used_for": [
+    "Latest Activity"
+   ],
+   "outcome": "failed",
+   "note": "Loaded but did not contain the word Premnitz."
+  },
+  {
+   "url": "https://www.power-eng.com/gas/alpiq-subsidiary-to-build-400-mw-ccgt-plant-in-germany/",
+   "used_for": [
+    "Latest Activity"
+   ],
+   "outcome": "blocked",
+   "note": "Refused with HTTP 403 and the archive lookup was refused. Retry later."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.html",
+   "used_for": [
+    "capacity auction check"
+   ],
+   "outcome": "verified",
+   "note": "The Bundesnetzagentur list of awards from 3 November 2026 for the first StromVKG round names twelve awards. None of them is this plant, its owner or its town."
+  }
+ ]
+}

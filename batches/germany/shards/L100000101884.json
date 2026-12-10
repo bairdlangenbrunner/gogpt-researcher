@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "plant_id": "L100000101884",
+  "plant_name": "München Nord power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T09:53:50-07:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017978",
+   "unit_name": "Unit 2, timepoint 2",
+   "findings": {
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen",
+      "https://web.archive.org/web/20240914134202/https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://web.archive.org/web/20240914134202/https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Stadtwerke Muenchen magazine page (https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen) says the summer 2024 revision was used to switch block 2 of the Heizkraftwerk Nord from coal to gas, ready for the 2024 to 2025 heating season. The last coal train arrived on 2 April 2024."
+    },
+    "Start year": {
+     "value": "2024",
+     "refs": [
+      "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Stadtwerke Muenchen magazine page (https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen) says the summer 2024 revision was used to switch block 2 of the Heizkraftwerk Nord from coal to gas, ready for the 2024 to 2025 heating season. The last coal train arrived on 2 April 2024. So the start year of the gas unit is 2024. The Beyond Fossil Fuels year 1991 is the year the block first started on coal."
+    }
+   },
+   "not_found": [
+    "CCS attachment?"
+   ],
+   "notes": "Conversion and start year confirmed. No document found that states whether carbon capture is attached. The retirement plan is covered in a question."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001017978",
+   "concern_type": "Planned retire",
+   "question": "Does the 2035 retirement plan for block 2 still hold?",
+   "finding": "A Sueddeutsche Zeitung article of 13 November 2024 (https://www.sueddeutsche.de/muenchen/muenchen-waermeversorgung-stromversorgung-heizkraftwerk-nord-lux.Xch8jdzGTaCCXVwf39XMLi) quotes the utility's head of generation saying the gas block is needed until 2035 for district heating. The utility's own magazine page (https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen) counts emissions through 2028 and says closure depends on grid relevance and geothermal growth.",
+   "recommendation": "Leave Planned retire at 2035 and add no new event. Recheck when the city council or the regulator sets an end to the grid relevance status.",
+   "note": "I found no newer statement than November 2024. No capacity tender award for this plant was found either. The utility's April 2024 press release is gone from its live address. A saved copy on the Wayback Machine was read. It shows the plan to switch the block to gas and gives no end date.",
+   "refs": [
+    "https://www.sueddeutsche.de/muenchen/muenchen-waermeversorgung-stromversorgung-heizkraftwerk-nord-lux.Xch8jdzGTaCCXVwf39XMLi",
+    "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen"
+   ],
+   "proposed_value": {
+    "Planned retire": "2035"
+   }
+  },
+  {
+   "gem_unit_id": "G100001017978",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Unit 2 need a data source for its carbon capture value?",
+   "finding": "The validation report asks for a data source for the carbon capture field. The unit is a gas unit at a plant that also has coal units, and no document about carbon capture was found.",
+   "recommendation": "Leave the carbon capture source blank. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. Searched the linked project pages and the web for carbon capture at München Nord and found nothing.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.swm.de/unternehmen/magazin/energie/klimaneutralitaet-energieerzeugung-muenchen",
+   "used_for": [
+    "Conversion/replacement?",
+    "Start year",
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Gas conversion in summer 2024 stated."
+  },
+  {
+   "url": "https://www.sueddeutsche.de/muenchen/muenchen-waermeversorgung-stromversorgung-heizkraftwerk-nord-lux.Xch8jdzGTaCCXVwf39XMLi",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "verified",
+   "note": "Gas block needed until 2035, 13 November 2024."
+  },
+  {
+   "url": "https://web.archive.org/web/20240914134202/https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord",
+   "used_for": [
+    "Conversion/replacement?"
+   ],
+   "outcome": "verified",
+   "note": "Saved copy of the Stadtwerke Muenchen press release of April 2024, read from the Wayback Machine because the live page returns not found (the original address was https://www.swm.de/presse/pressemitteilungen/2024/04-2024/swm-hkw-nord). It says block 2 of Heizkraftwerk Nord switches from coal to gas with no new build, during the summer 2024 revision, ready for the 2024 to 2025 heating season. It names no end date for the block."
+  },
+  {
+   "url": "https://www.energie-und-management.de/nachrichten/technik/detail/muenchen-steigt-am-1.-juli-aus-der-kohle-aus-222779",
+   "used_for": [
+    "Planned retire"
+   ],
+   "outcome": "failed",
+   "note": "Page does not contain 2035."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-157-2",
+   "field": "Start year",
+   "verdict": "gem_right",
+   "pattern": "gem_confirmed",
+   "correct_gem_unit_id": "",
+   "reason": "The 1991 year is the first start on coal, and GEM's 2024 is the year the block started on gas after the conversion."
+  }
+ ]
+}

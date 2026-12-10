@@ -97,7 +97,7 @@ for p in (ROOT / "scripts", HERE, ROOT):
         sys.path.insert(0, str(p))
 
 import paths  # noqa: E402
-from build_review_package import URL_RE, ref_col_for  # noqa: E402
+from build_review_package import URL_RE, notes_with_pointer, ref_col_for  # noqa: E402
 from schema_constants import milestone_label  # noqa: E402
 from review_app.checklist import GROUP_BY_ID, MONITOR_KINDS, lead_for, summarize, tag  # noqa: E402
 import geo  # noqa: E402
@@ -508,7 +508,7 @@ def new_row_line(r, label, lane, us=True):
         uf, ur = milestone_rows(u)
         units.append({"unit_name": u.get("unit_name") or "", "fields": {**(u.get("fields") or {}), **uf},
                       "refs_by_col": {**_refs_by_col(u.get("refs")), **ur},
-                      "notes": u.get("researcher_notes") or "", "action": u.get("action") or ""})
+                      "notes": notes_with_pointer(u), "action": u.get("action") or ""})
         verifications.update(verification_map(u))
     for rc, urls in list(refs.items()) + [kv for u in units for kv in u["refs_by_col"].items()]:
         for u in (urls if isinstance(urls, list) else split_urls(urls)):
@@ -526,7 +526,7 @@ def new_row_line(r, label, lane, us=True):
         "verifications": verifications,
         "tier": tier_of(r), "independent": bool(r.get("independent")),
         "source_language": r.get("source_language") or "",
-        "notes": r.get("researcher_notes") or "", "action": r.get("action") or "",
+        "notes": notes_with_pointer(r), "action": r.get("action") or "",
         "sibling_unit_ids": [], "sibling_current": {},
         "publishers": len({host_of(u) for u in proposed_refs if host_of(u)}),
         "default": "hold", "decision": None, "reviewed": False,

@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "plant_id": "L100000101879",
+  "plant_name": "Pforzheim power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:40:00-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412847",
+   "unit_name": "IC1-5",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+      "https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/2026-07-07_Unterrichtung_OEffentlichkeit_Emissionen_GasMotorenHKW-2025.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/2026-07-07_Unterrichtung_OEffentlichkeit_Emissionen_GasMotorenHKW-2025.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The regulator's June 2026 list shows engines MOT 1 to MOT 5 of the Stadtwerke Pforzheim, each about 10.4 MW gross, as in operation with commissioning year 2021. The 2026 emissions report says the gas engines began operation on 15 June 2021. This matches GEM's status, so no change."
+    }
+   },
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "Five gas engines confirmed in operation. No award from the first StromVKG round was found for Pforzheim."
+  },
+  {
+   "gem_unit_id": "G100000400235",
+   "unit_name": "II",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Status Detail"
+   ],
+   "notes": "No new source on this retired unit. The 2026 emissions report says the engines replaced the old fluidised bed block, but it does not name unit II."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412847",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner of the Pforzheim gas engines now SWP Stadtwerke Pforzheim?",
+   "finding": "A 2019 permit decision from the Karlsruhe regional council names Heizkraftwerk Pforzheim GmbH as the applicant. A ZFK article of 12 October 2020 says the supervisory boards decided to merge that company into the city utility, SWP Stadtwerke Pforzheim. The 2026 emissions report for the gas engines names SWP Stadtwerke Pforzheim GmbH & Co. KG as the operator.",
+   "recommendation": "Keep Heizkraftwerk Pforzheim GmbH for now and add the 2019 permit as its source. Ask the project manager to confirm in the commercial register that the merger closed, then change the owner to SWP Stadtwerke Pforzheim GmbH & Co. KG [100%] if it did.",
+   "note": "A change of owner needs a closed transaction from two independent publishers. The ZFK article gives only the decision, and the emissions report only names the operator. Public share of the old company was 90% SWP and 10% Thüga according to a search summary, which I could not check. The owner name SWP Stadtwerke Pforzheim was looked up in the entity list and found nothing locally.",
+   "refs": [
+    "https://rpk.baden-wuerttemberg.de/fileadmin/RP-Internet/Karlsruhe/Service/Bekanntmachungen_und_Ausschreibungen/_DocumentLibraries/bkm_umwelt/Archiv/190425_Genehmigungsbescheid.pdf",
+    "https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/2026-07-07_Unterrichtung_OEffentlichkeit_Emissionen_GasMotorenHKW-2025.pdf",
+    "https://www.zfk.de/unternehmen/nachrichten/pforzheim-heizkraftwerke-und-stadtwerke-verschmelzen"
+   ],
+   "checks": [
+    7
+   ],
+   "proposed_value": {
+    "Owner(s)": "SWP Stadtwerke Pforzheim GmbH & Co. KG [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000400235",
+   "concern_type": "Owner(s)",
+   "question": "Is the owner of the Pforzheim gas engines now SWP Stadtwerke Pforzheim?",
+   "finding": "A 2019 permit decision from the Karlsruhe regional council names Heizkraftwerk Pforzheim GmbH as the applicant. A ZFK article of 12 October 2020 says the supervisory boards decided to merge that company into the city utility, SWP Stadtwerke Pforzheim. The 2026 emissions report for the gas engines names SWP Stadtwerke Pforzheim GmbH & Co. KG as the operator.",
+   "recommendation": "Keep Heizkraftwerk Pforzheim GmbH for now and add the 2019 permit as its source. Ask the project manager to confirm in the commercial register that the merger closed, then change the owner to SWP Stadtwerke Pforzheim GmbH & Co. KG [100%] if it did.",
+   "note": "A change of owner needs a closed transaction from two independent publishers. The ZFK article gives only the decision, and the emissions report only names the operator. Public share of the old company was 90% SWP and 10% Thüga according to a search summary, which I could not check. The owner name SWP Stadtwerke Pforzheim was looked up in the entity list and found nothing locally.",
+   "refs": [
+    "https://rpk.baden-wuerttemberg.de/fileadmin/RP-Internet/Karlsruhe/Service/Bekanntmachungen_und_Ausschreibungen/_DocumentLibraries/bkm_umwelt/Archiv/190425_Genehmigungsbescheid.pdf",
+    "https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/2026-07-07_Unterrichtung_OEffentlichkeit_Emissionen_GasMotorenHKW-2025.pdf",
+    "https://www.zfk.de/unternehmen/nachrichten/pforzheim-heizkraftwerke-und-stadtwerke-verschmelzen"
+   ],
+   "checks": [
+    7
+   ],
+   "proposed_value": {
+    "Owner(s)": "SWP Stadtwerke Pforzheim GmbH & Co. KG [100%]"
+   }
+  },
+  {
+   "gem_unit_id": "G100000412847",
+   "concern_type": "validation",
+   "question": "Does a document place the Pforzheim plant at GEM's point?",
+   "finding": "The 2026 emissions report gives the plant site as Hohwiesenweg 19, 75175 Pforzheim. A map search for Heizkraftwerk Pforzheim returned 48.89733, 8.72479, about 20 m from GEM's point 48.89727, 8.72453.",
+   "recommendation": "Leave the location as it is. It is already exact and agrees with the document.",
+   "note": "Pin link for GEM's point. The Hohwiesenweg street itself geocodes some 100 m away, which is normal for a street centre.",
+   "refs": [
+    "https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/2026-07-07_Unterrichtung_OEffentlichkeit_Emissionen_GasMotorenHKW-2025.pdf",
+    "https://www.google.com/maps/search/?api=1&query=48.89727,8.72453"
+   ],
+   "checks": [
+    7
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [
+  {
+   "entity_name": "SWP Stadtwerke Pforzheim GmbH & Co. KG",
+   "role": "owner",
+   "lookup_result": "entity_lookup.py bare run found nothing locally; not staged because the owner change is not confirmed."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel read with pandas; MOT 1 to 5 rows."
+  },
+  {
+   "url": "https://www.stadtwerke-pforzheim.de/fileadmin/user_upload/2026-07-07_Unterrichtung_OEffentlichkeit_Emissionen_GasMotorenHKW-2025.pdf",
+   "used_for": [
+    "Status",
+    "Owner(s)",
+    "Location"
+   ],
+   "outcome": "verified",
+   "note": "Names operator, address and 15 June 2021 start."
+  },
+  {
+   "url": "https://rpk.baden-wuerttemberg.de/fileadmin/RP-Internet/Karlsruhe/Service/Bekanntmachungen_und_Ausschreibungen/_DocumentLibraries/bkm_umwelt/Archiv/190425_Genehmigungsbescheid.pdf",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "2019 permit decision names Heizkraftwerk Pforzheim GmbH and Hohwiesenweg."
+  },
+  {
+   "url": "https://www.zfk.de/unternehmen/nachrichten/pforzheim-heizkraftwerke-und-stadtwerke-verschmelzen",
+   "used_for": [
+    "Owner(s)"
+   ],
+   "outcome": "verified",
+   "note": "Page loads and states the merger decision; the article is partly behind a paywall."
+  },
+  {
+   "url": "https://www.stadtwerke-pforzheim.de/waerme/heizkraftwerk-hkw/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "SWP page says the gas engine plant opened in June 2021 with five engines."
+  }
+ ]
+}

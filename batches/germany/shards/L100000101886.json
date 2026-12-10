@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "plant_id": "L100000101886",
+  "plant_name": "Berlin-Klingenberg power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017933",
+   "unit_name": "Unit 4, timepoint 2",
+   "findings": {
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.bew.berlin/binaries/content/assets/website/newsroom/faktenblatt_hkw_klingenberg.pdf"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bew.berlin/binaries/content/assets/website/newsroom/faktenblatt_hkw_klingenberg.pdf",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A BEW fact sheet from July 2026 at https://www.bew.berlin/binaries/content/assets/website/newsroom/faktenblatt_hkw_klingenberg.pdf says lignite use ended in 2017 and the plant switched to natural gas. That supports conversion, though it does not use the word."
+    }
+   },
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Start year",
+    "Status Detail",
+    "CCS attachment?"
+   ],
+   "notes": "No document found that states a carbon capture value. The owner's fact sheet gives 164 MW electric for the whole site, which I did not stage because GEM's 188 MW may be a gross figure. No tender award found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001017933",
+   "concern_type": "Capacity (MW)",
+   "question": "Should Klingenberg capacity be 164 MW instead of 188 MW?",
+   "finding": "The BEW fact sheet from July 2026 at https://www.bew.berlin/binaries/content/assets/website/newsroom/faktenblatt_hkw_klingenberg.pdf gives 164 MW electric for the site. GEM has 188 MW. The gap may be gross against net output.",
+   "recommendation": "Leave 188 MW unless the register shows a nameplate near 164 MW. Check the regulator's power plant list for the gross figure.",
+   "note": "The regulator list page timed out in the checker, so I could not compare the figure.",
+   "refs": [
+    "https://www.bew.berlin/binaries/content/assets/website/newsroom/faktenblatt_hkw_klingenberg.pdf"
+   ],
+   "proposed_value": {
+    "Capacity (MW)": "164"
+   }
+  },
+  {
+   "gem_unit_id": "G100001017933",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "Does Unit 4 need a data source for its carbon capture value?",
+   "finding": "The validation report asks for a data source for the carbon capture field. The unit is a gas unit at a plant that also has coal units, and no document about carbon capture was found.",
+   "recommendation": "Leave the carbon capture source blank. This is optional under the manual.",
+   "note": "Optional under the manual, because the plant also has coal units. Searched the linked project pages and the web for carbon capture at Berlin-Klingenberg and found nothing.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bew.berlin/binaries/content/assets/website/newsroom/faktenblatt_hkw_klingenberg.pdf",
+   "used_for": [
+    "Conversion/replacement?",
+    "Capacity (MW)",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Loads; shows 164 MW electric, 2017 end of lignite and switch to gas."
+  },
+  {
+   "url": "https://powerplants.vattenfall.com/klingenberg/",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "Loads but 188, 164 and lignite not found in it."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/kraftwerksliste-node.html",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "failed",
+   "note": "Checker timed out; not retried."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-11-1",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "gross_vs_net",
+   "correct_gem_unit_id": "",
+   "reason": "The owner states 164 MW electric for the site, matching the other database, but GEM's 188 MW may be a gross rating."
+  },
+  {
+   "record": "DE-11-1",
+   "field": "Start year",
+   "verdict": "gem_right",
+   "pattern": "split_or_combined",
+   "correct_gem_unit_id": "",
+   "reason": "The owner's fact sheet says the plant switched to gas in 2017, while the other database gives the 1981 start of the original units."
+  }
+ ]
+}

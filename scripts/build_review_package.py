@@ -604,6 +604,53 @@ IRP_NOTES_HEADER = ["utility", "irp_year", "is_draft", "plan_links", "next_irp_d
                     "latest_note_on_tab", "records_from_this_plan", "draft_notes_line"]
 
 
+# capacity_pointer (Dan O'Beirne, 2026-11-17): on a new plant or new unit whose electrical
+# capacity is blank or estimated, the researcher lists where in the sources a person finds
+# what the capacity can be worked out from (fuel heat input, engine count, engine make and
+# model, rating per engine): one item per figure, {what, value, url, page, quote, translation}.
+# The review card, the workbook and the evidence file show it as plain sentences, with a PDF
+# link opened at the page (#page=N).
+def page_link(url, page):
+    url = (url or "").strip()
+    page = str(page or "").strip()
+    if url and page.isdigit() and ".pdf" in url.lower() and "#" not in url:
+        return f"{url}#page={page}"
+    return url
+
+
+def capacity_pointer_text(rec):
+    """Plain sentences from a record's capacity_pointer, or "" when it has none."""
+    raw = rec.get("capacity_pointer") or []
+    if isinstance(raw, dict):  # a single pointer written without the list around it
+        raw = [raw]
+    items = [i for i in raw if isinstance(i, dict)]
+    if not items:
+        return ""
+    parts = []
+    for i in items:
+        s = f"{(i.get('what') or 'figure').strip().capitalize()}: {(i.get('value') or '').strip() or 'see the page'}"
+        if str(i.get("page") or "").strip():
+            s += f", page {str(i['page']).strip()}"
+        s += "."
+        if (i.get("quote") or "").strip():
+            s += f' The document says: "{i["quote"].strip()}"'
+            if (i.get("translation") or "").strip():
+                s += f' (in English: "{i["translation"].strip()}")'
+            s += "."
+        link = page_link(i.get("url"), i.get("page"))
+        if link:
+            s += f" {link}"
+        parts.append(s)
+    return "Where to find the capacity in the sources. " + " ".join(parts)
+
+
+def notes_with_pointer(rec):
+    """researcher_notes followed by the capacity pointer sentences, for display only."""
+    notes = (rec.get("researcher_notes") or "").strip()
+    ptr = capacity_pointer_text(rec)
+    return f"{notes}\n\n{ptr}".strip() if ptr else notes
+
+
 def ref_col_for(value_col):
     """Pair a value column with its Data Source column per the export layout.
     A column in INLINE_SOURCE_COLUMNS (Status Detail) is its own source: the
@@ -615,6 +662,7 @@ def ref_col_for(value_col):
         "City": "Location Data Source",
         "State/Province": "Location Data Source",
         "Local area (taluk, county)": "Location Data Source",
+        "Major area (prefecture, district)": "Location Data Source",
         "Capacity (MW)": "Capacity Data Source",
         "Number Of Engines": "Capacity Data Source",
         "Capacity Per Engine": "Capacity Data Source",
@@ -1134,13 +1182,15 @@ def build_xlsx(lanes, out_path, export_csv=None, flags=None, all_lanes=None, irp
 
     np_rows = []
     for rec in by_group(lanes.get("newplants", [])):
-        np_rows.append(flat(rec, []))
+        np_rows.append(flat({**rec, "researcher_notes": notes_with_pointer(rec)}, []))
         for u in rec.get("units", []):
             np_rows.append(flat({**u, "country": rec.get("country", ""),
-                                 "plant_name": rec.get("plant_name", ""), "_tag": rec.get("_tag")}, []))
+                                 "plant_name": rec.get("plant_name", ""), "_tag": rec.get("_tag"),
+                                 "researcher_notes": notes_with_pointer(u)}, []))
     add_sheet("new_plants", base_hdr + tail_hdr, np_rows)
     add_sheet("new_units", base_hdr + tail_hdr,
-              [flat(r, []) for r in by_group(lanes.get("newunits", []))])
+              [flat({**r, "researcher_notes": notes_with_pointer(r)}, [])
+               for r in by_group(lanes.get("newunits", []))])
     add_sheet("entity_additions",
               base_hdr + ["entity_name", "role", "entity_country",
                           "lookup_result", "reviewer_call"] + tail_hdr,
@@ -1413,6 +1463,10 @@ def build_evidence(lanes, out_path, stamp, scope, mode, left_out=None, flags=Non
             lines.append(f"- confidence: {tier} (independent: {ind})")
         if rec.get("researcher_notes"):
             lines.append(f"- notes: {rec['researcher_notes']}")
+        for x in [rec] + list(rec.get("units") or []):
+            if capacity_pointer_text(x):
+                who = f"unit {x.get('unit_name', '?')} " if x is not rec else ""
+                lines.append(f"- {who}{capacity_pointer_text(x)}")
         if rec.get("review_call"):
             lines.append(f"- reviewer call: {describe_decision(rec['review_call'])}")
         lines.append("")

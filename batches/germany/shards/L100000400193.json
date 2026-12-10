@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "plant_id": "L100000400193",
+  "plant_name": "Kassel Kombi power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:04:11-07:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 4
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400193",
+   "unit_name": "1",
+   "findings": {
+    "Turbine/Engine Technology": {
+     "value": "combined cycle",
+     "refs": [
+      "https://www.ew-kassel.de/anlagen/",
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.ew-kassel.de/anlagen/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The owner's plant page at https://www.ew-kassel.de/anlagen/ says the Kombi-Heizkraftwerk combines two gas turbines and one steam turbine unit with a hot water boiler. The regulator's list (June 2026) shows a steam turbine, a gas turbine from 2005 and one from 2021 at this site. So the block is a combined cycle."
+    }
+   },
+   "not_found": [
+    "Start year"
+   ],
+   "notes": "The owner and regulator agree on a combined cycle of two gas turbines and one steam turbine, totalling about 57 MW. The start year could not be settled because the sources give 1988, 2005 and 2021 for the different turbines."
+  }
+ ],
+ "plant_findings": {},
+ "external_checks": [
+  {
+   "record": "DE-67-1, DE-67-2, DE-67-3",
+   "field": "Turbine/Engine Technology",
+   "verdict": "other_right",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The owner's page confirms two gas turbines plus one steam turbine, so the block is a combined cycle."
+  },
+  {
+   "record": "DE-67-1, DE-67-2, DE-67-3",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator's list dates the steam turbine to 1988, one gas turbine to 2005 and the other to 2021, so neither 1988 nor 2005 alone describes the combined cycle."
+  }
+ ],
+ "qa": [
+  {
+   "gem_unit_id": "G100000400193",
+   "concern_type": "Start year",
+   "question": "Which start year should the Kassel combined cycle block carry?",
+   "finding": "The regulator's list (June 2026) shows the steam turbine from 1988, gas turbine 2 from 2005 and gas turbine 1 from 2021. The owner's page lists both gas turbines as built in 2021.",
+   "recommendation": "Keep 1988 for now, or if the block counts from its first gas turbine, change it to 2005. Ask the project manager which convention applies to a block built in stages.",
+   "note": "The owner page is https://www.ew-kassel.de/anlagen/. The existing Status Data Source https://www.ew-kassel.de/wir-ueber-uns/ gave no turbine dates in my read.",
+   "refs": [
+    "https://www.ew-kassel.de/anlagen/",
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ],
+   "proposed_value": {
+    "Start year": "2005"
+   }
+  },
+  {
+   "gem_unit_id": "G100001052760",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did the Kassel biomass conversion unit reach the announced step?",
+   "finding": "A news report from 24 April 2020 on the Dennhäuser Straße plant says sewage sludge and waste wood are to replace coal and that coal burning ends in 2025. The same report says a 2013 heat strategy already planned a full switch to carbon-neutral fuels by 2028.",
+   "recommendation": "Date the announced step to April 2020, which is the earliest dated report I found. Use 2013 instead only if a document from that year names the unit.",
+   "note": "Report: https://www.solarserver.de/2020/04/24/fernwaerme-in-kassel-plant-kohleausstieg-bis-2025/. Search results also showed a 2021 city council resolution on the coal exit that I did not open.",
+   "refs": [
+    "https://www.solarserver.de/2020/04/24/fernwaerme-in-kassel-plant-kohleausstieg-bis-2025/"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.ew-kassel.de/anlagen/",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Owner page with unit data."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Turbine/Engine Technology",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read directly."
+  },
+  {
+   "url": "https://www.solarserver.de/2020/04/24/fernwaerme-in-kassel-plant-kohleausstieg-bis-2025/",
+   "used_for": [
+    "validation"
+   ],
+   "outcome": "verified",
+   "note": "News article dated 24 April 2020."
+  }
+ ]
+}

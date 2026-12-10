@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "plant_id": "L100000408789",
+  "plant_name": "MiRO power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:40:00-05:00",
+  "done": true,
+  "urls_attempted": 0,
+  "urls_verified": 0
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412850",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Status Detail"
+   ],
+   "notes": "Nothing to check for this unit beyond the whole-plant location task, which did not settle a new point."
+  },
+  {
+   "gem_unit_id": "G100000412849",
+   "unit_name": "2",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Status Detail"
+   ],
+   "notes": "Nothing to check for this unit beyond the whole-plant location task, which did not settle a new point."
+  }
+ ],
+ "plant_findings": {},
+ "location": {
+  "method": "imagery",
+  "location_route": "Satellite look at GEM's point showed a tank farm, and no address or plant coordinates were found.",
+  "moved_m": null,
+  "control_points": [],
+  "fit_m": null,
+  "image": "work/sweep_germany/maps/L100000408789_1.png",
+  "needs_review": true,
+  "review_note": "GEM's point is in a refinery tank farm. A better point needs a site plan of the refinery power plant."
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000412850",
+   "concern_type": "location",
+   "question": "Is GEM's point for the MiRO power station inside a tank farm?",
+   "finding": "The satellite picture of GEM's point 49.05210, 8.32130 shows oil storage tanks and no power plant buildings. The address search only found the refinery road, Nördliche Raffineriestraße, about 1 km east.",
+   "recommendation": "Leave the point as it is for now, keep it approximate, and move it once a refinery site plan or the heat supply documents place the gas turbines.",
+   "note": "GEM's point 49.05210, 8.32130 lies inside a tank farm of the refinery, not at a power plant. The satellite picture saved at /Users/dan-gem/Documents/gas-plant-tracker/gogpt-researcher/work/sweep_germany/maps/L100000408789_1.png shows storage tanks only, with no turbine hall or stacks. A second picture at 49.0530, 8.3380 (maps/L100000408789_2.png) shows the refinery process area but I could not pick out the gas turbine building. Imagery date is unknown. Searches tried: address geocoding of the refinery and its road, and a search for the plant's turbine building. The Stadtwerke Karlsruhe waste heat project sheet at https://vereine.stadtwerke-karlsruhe.de/wMedia/docs/regionales/umwelt-nachhaltigkeit/Miro-Projekt.pdf was found but not read.",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=49.05210,8.32130"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000412850",
+   "concern_type": "existence",
+   "question": "Do the first StromVKG awards include any MiRO unit?",
+   "finding": "The Bundesnetzagentur's first round results of 3 November 2026 list one Baden-Württemberg award, to Stadtwerke Karlsruhe, of about 45 reduced MW. No source I found links it to MiRO.",
+   "recommendation": "Treat it as not matching MiRO and leave Status Detail alone unless the results document names the refinery site.",
+   "note": "Source seen in search only: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html?nn=660040. It was not run through the verifier, so it is not cited.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html?nn=660040",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "Seen in search results only."
+  }
+ ]
+}

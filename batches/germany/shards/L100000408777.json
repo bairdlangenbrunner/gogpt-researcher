@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "plant_id": "L100000408777",
+  "plant_name": "Gaisburg power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:02:55-07:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412891",
+   "unit_name": "IC1-3",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+      "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The regulator's power plant list dated June 2026 shows the three engines (HKW 3 Motor 1 to 3) as in operation, commissioned in 2018. EnBW's project page says the plant was completed in April 2019 and that three gas engines now produce power and district heat. So operating is confirmed and is not a change."
+    },
+    "Turbine/Engine Technology": {
+     "value": "internal combustion",
+     "refs": [
+      "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "EnBW's project page at https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html says three gas engines produce power and district heat and that five gas boilers supply heat. It names no steam turbine. The page also says a combined gas and steam plant was considered and rejected in 2016. The regulator's list also calls all three units Verbrennungsmotor, which means internal combustion engine. GEM's current value ICCC means internal combustion combined cycle, which needs a steam turbine, so it does not fit."
+    },
+    "Status Detail": {
+     "value": "The Bundesnetzagentur power plant list (data date June 2026) shows all three gas engines as in operation. EnBW's project page says the plant was completed in April 2019.",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+      "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "This is a new entry for the empty Status Detail box."
+    }
+   },
+   "not_found": [],
+   "notes": "Status confirmed. The technology should be internal combustion, not ICCC and not steam turbine. I checked the Bundesnetzagentur list of awards for the first long duration capacity tender, published 3 November 2026 at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3. None of the awarded bidders or register numbers in it belong to this plant, so there is no award to report."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412891",
+   "concern_type": "validation",
+   "question": "Which unit did Gaisburg IC1-3 replace?",
+   "finding": "GEM has no older unit at this plant. The regulator's list shows two retired older Gaisburg units, a 60 MW gas unit (1973 to 2014, register ID BNA0933) and a 22.6 MW coal unit (2009 to 2018, BNA0934). EnBW says the new plant replaced a mainly coal fired heating plant.",
+   "recommendation": "No GEM unit ID exists to link. Either add the old coal and gas units as retired units and link to them, or clear the replacement link.",
+   "note": "Both old units are below 20 MW or retired before 2020, so GEM may choose not to track them.",
+   "refs": [
+    "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html"
+   ],
+   "checks": [
+    7
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Register file downloaded and read with python. Rows HKW 3 Motor 1 to 3: in operation, Verbrennungsmotor, commissioned 2018."
+  },
+  {
+   "url": "https://www.enbw.com/unternehmen/konzern/energieerzeugung/neubau-und-projekte/heizkraftwerk-stuttgart-gaisburg/technik.html",
+   "used_for": [
+    "Turbine/Engine Technology",
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "EnBW project page. Verifier found Gasmotoren. I read the text and it names no steam turbine."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "List of awards from the first StromVKG tender. This plant does not appear."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-215-1, DE-215-2, DE-215-3",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "Neither value fits: EnBW's own page says three gas engines and no steam turbine, so the other database is wrong and GEM's ICCC should be internal combustion."
+  }
+ ]
+}

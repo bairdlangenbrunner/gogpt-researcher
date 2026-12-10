@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "plant_id": "L100000101976",
+  "plant_name": "Völklingen-Fenne power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T15:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001091094",
+   "unit_name": "IC 7",
+   "findings": {
+    "Status Detail": {
+     "value": "Steag said in October 2025 that it is planning a new 150 MW gas engine power plant at Fenne. The first Bundesnetzagentur long-duration capacity tender awarded on 3 November 2026 went to RWE, LEAG and Stadtwerke Karlsruhe only. No award to Steag or Iqony for Fenne was found.",
+     "refs": [
+      "https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/steag_voelklingen_energieversorgung_gasmotorenwerk_strom_100.html",
+      "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/steag_voelklingen_energieversorgung_gasmotorenwerk_strom_100.html",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "A Saarländischer Rundfunk report of 7 October 2025 (https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/steag_voelklingen_energieversorgung_gasmotorenwerk_strom_100.html) quotes Steag on the 150 MW plan. A zfk report (https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe) names the winners of the first tender. Neither names Fenne as awarded. The status stays announced."
+    }
+   },
+   "not_found": [
+    "Start year",
+    "Equipment Manufacturer/Model"
+   ],
+   "notes": "No start year or turbine maker was found. A commentary on ingenieur.de written after the 3 November 2026 awards (https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/) still lists the Fenne project as a plan hoping for the next round, so Latest Activity is left alone."
+  },
+  {
+   "gem_unit_id": "G100000412834",
+   "unit_name": "IC1-6",
+   "findings": {},
+   "not_found": [],
+   "notes": "Nothing to check on this unit."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001091094",
+   "concern_type": "validation",
+   "question": "When did IC 7 reach the announced step?",
+   "finding": "Steag announced the 150 MW gas engine plan at Fenne to Saarländischer Rundfunk on 7 October 2025.",
+   "recommendation": "Record October 2025 as the date of the announced step, using the Saarländischer Rundfunk report.",
+   "note": "Source: https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/steag_voelklingen_energieversorgung_gasmotorenwerk_strom_100.html. This item is optional under the manual because the plant has coal units.",
+   "refs": [
+    "https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/steag_voelklingen_energieversorgung_gasmotorenwerk_strom_100.html"
+   ],
+   "checks": [
+    7
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/steag_voelklingen_energieversorgung_gasmotorenwerk_strom_100.html",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.ingenieur.de/3360-mw-kraftwerksleistung-fur-die-lausitz-warum-der-osten-jetzt-absahnt-120803a1-71fb-4d22-a58e-eebba18b7976/",
+   "used_for": [
+    "Latest Activity"
+   ],
+   "outcome": "verified",
+   "note": "Commentary listing the project."
+  }
+ ]
+}

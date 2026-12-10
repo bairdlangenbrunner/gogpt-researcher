@@ -1,0 +1,320 @@
+{
+ "meta": {
+  "plant_id": "L100000101928",
+  "plant_name": "Chemiepark Marl power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 7,
+  "urls_verified": 6
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412905",
+   "unit_name": "310",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Retired year",
+    "Status Detail"
+   ],
+   "notes": "Unit 310 is not in the national power plant list dated June 2026. I found no document that states whether or when it closed, so I did not change its status."
+  },
+  {
+   "gem_unit_id": "G100000400128",
+   "unit_name": "311",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Retired year",
+    "Status Detail"
+   ],
+   "notes": "Unit 311 is not in the national power plant list dated June 2026. I found no document stating a closure, so status stays operating."
+  },
+  {
+   "gem_unit_id": "G100000400129",
+   "unit_name": "312",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Retired year",
+    "Status Detail"
+   ],
+   "notes": "Unit 312 is not in the national power plant list dated June 2026. I found no document stating a closure, so status stays operating."
+  },
+  {
+   "gem_unit_id": "G100000400127",
+   "unit_name": "4",
+   "findings": {},
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "The list shows the 2016 steam turbine DT 411 at 13.76 MW net and gas turbine GT 421 at 47 MW net, together 60.8 MW net, which matches GEM's 60.8 MW. No replacement unit found."
+  },
+  {
+   "gem_unit_id": "G100000400130",
+   "unit_name": "CC6",
+   "findings": {},
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "The list shows block 61 (gas turbine 55.3 MW net, steam turbine 35.7 MW net, together 91 MW net, about 92.6 MW gross), in operation since 2022. GEM's 92 MW is consistent."
+  },
+  {
+   "gem_unit_id": "G100000400131",
+   "unit_name": "CC7",
+   "findings": {},
+   "not_found": [
+    "Status Detail"
+   ],
+   "notes": "The list shows block 71 (gas turbine 55.77 MW net, steam turbine 36.23 MW net, together 92 MW net), in operation since 2022. GEM's 92 MW is consistent."
+  }
+ ],
+ "plant_findings": {
+  "Captive industry use": {
+   "value": "both",
+   "refs": [
+    "https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark"
+   ],
+   "verifications": [
+    {
+     "url": "https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "A trade press article from May 2023 at https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark says the power plants in the Marl chemical park supply the industrial processes of the park with power and steam, and supply about 2,000 Marl households with district heat. So the plant serves a chemical site and also supplies heat to outside users."
+  },
+  "Captive industry type": {
+   "value": "chemicals",
+   "refs": [
+    "https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark"
+   ],
+   "verifications": [
+    {
+     "url": "https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "A trade press article from May 2023 at https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark says the power plants in the Marl chemical park supply the industrial processes of the park with power and steam, and supply about 2,000 Marl households with district heat. So the plant serves a chemical site and also supplies heat to outside users."
+  },
+  "Captive non-industry use": {
+   "value": "both",
+   "refs": [
+    "https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark"
+   ],
+   "verifications": [
+    {
+     "url": "https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark",
+     "ok": true,
+     "contains_value": true,
+     "name_found": true
+    }
+   ],
+   "tier": "medium",
+   "independent": false,
+   "note": "The same article at https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark names district heat for about 2,000 households as the outside supply. It does not say whether power is also sold outside the park, so the value both is only partly confirmed."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100000412905",
+   "concern_type": "Status",
+   "question": "Did unit 310 at Chemiepark Marl close in 2025?",
+   "finding": "The Beyond Fossil Fuels database says this unit retired in 2025. The national power plant list dated June 2026 at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile has no row for it, while its neighbours are listed. A 2020 trade press article at https://chemanager-online.com/de/news/evonik-baut-weiteres-gas-und-dampfturbinenkraftwerk-in-marl says the new gas plant replaces an existing reserve gas plant on site, but names no unit and no closure date.",
+   "recommendation": "Leave the status as operating for now. Ask the plant operator SYNEQT or the regulator whether the old reserve gas units closed and when, then set the status and retired year from that answer.",
+   "note": "I found no document naming the closure of this unit. The missing register row is a hint only.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://chemanager-online.com/de/news/evonik-baut-weiteres-gas-und-dampfturbinenkraftwerk-in-marl"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400128",
+   "concern_type": "Status",
+   "question": "Did unit 311 at Chemiepark Marl close in 2025?",
+   "finding": "The Beyond Fossil Fuels database says this unit retired in 2025. The national power plant list dated June 2026 at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile has no row for it, while its neighbours are listed. A 2020 trade press article at https://chemanager-online.com/de/news/evonik-baut-weiteres-gas-und-dampfturbinenkraftwerk-in-marl says the new gas plant replaces an existing reserve gas plant on site, but names no unit and no closure date.",
+   "recommendation": "Leave the status as operating for now. Ask the plant operator SYNEQT or the regulator whether the old reserve gas units closed and when, then set the status and retired year from that answer.",
+   "note": "I found no document naming the closure of this unit. The missing register row is a hint only.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://chemanager-online.com/de/news/evonik-baut-weiteres-gas-und-dampfturbinenkraftwerk-in-marl"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400129",
+   "concern_type": "Status",
+   "question": "Did unit 312 at Chemiepark Marl close in 2025?",
+   "finding": "The Beyond Fossil Fuels database says this unit retired in 2025. The national power plant list dated June 2026 at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile has no row for it, while its neighbours are listed. A 2020 trade press article at https://chemanager-online.com/de/news/evonik-baut-weiteres-gas-und-dampfturbinenkraftwerk-in-marl says the new gas plant replaces an existing reserve gas plant on site, but names no unit and no closure date.",
+   "recommendation": "Leave the status as operating for now. Ask the plant operator SYNEQT or the regulator whether the old reserve gas units closed and when, then set the status and retired year from that answer.",
+   "note": "I found no document naming the closure of this unit. The missing register row is a hint only.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://chemanager-online.com/de/news/evonik-baut-weiteres-gas-und-dampfturbinenkraftwerk-in-marl"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400130",
+   "concern_type": "existence",
+   "question": "Is a third 2022 combined cycle block missing at Chemiepark Marl?",
+   "finding": "The national power plant list at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile shows three 2022 gas blocks: block 61, block 62 and block 71, each about 91 to 92 MW net. GEM has only CC6 and CC7, totalling 184 MW. The 2023 article at https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark gives 270 MW for the new plants, which fits three blocks.",
+   "recommendation": "Check which GEM unit holds which block, then add the missing 92 MW combined cycle block with start year 2022.",
+   "note": "I could not tell from the sources which block GEM's CC6 and CC7 stand for. Beyond Fossil Fuels also lists six turbines for the three blocks.",
+   "refs": [
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+    "https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400127",
+   "concern_type": "conversion-link",
+   "question": "Which unit did unit 4 replace at Chemiepark Marl?",
+   "finding": "A 2014 press release says an old Evonik power block was replaced by a new gas and steam turbine plant. No document I found gives the GEM unit ID of the replaced unit. The same applies to CC6 and CC7, which replaced the old reserve gas plant.",
+   "recommendation": "Ask the project manager to set the replacement link from the old units at this plant, or clear it if nothing was replaced.",
+   "note": "Not found in the sources searched.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status",
+    "Capacity (MW)"
+   ],
+   "outcome": "verified",
+   "note": "Register file dated June 2026 read with pandas. Rows for SYNEQT blocks 61, 62, 71 and unit 4 found; the operator is now SYNEQT GmbH. No rows for units 310 to 312. Coal unit Kraftwerk I EKT16 is listed as closed in 2024."
+  },
+  {
+   "url": "https://chemanager-online.com/de/news/neue-kapazitaeten-schaffen-versorgungssicherheit-fuer-den-chemiepark",
+   "used_for": [
+    "Captive industry use",
+    "Captive industry type",
+    "Captive non-industry use"
+   ],
+   "outcome": "verified",
+   "note": "Verified."
+  },
+  {
+   "url": "https://chemanager-online.com/de/news/evonik-baut-weiteres-gas-und-dampfturbinenkraftwerk-in-marl",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Reserve gas plant to be replaced."
+  },
+  {
+   "url": "https://www.chemanager-online.com/news/evonik-nimmt-neues-gaskraftwerk-marl-betrieb",
+   "used_for": [
+    "Captive industry use"
+   ],
+   "outcome": "failed",
+   "note": "Loaded but did not contain the word Inselbetrieb."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-141-1",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "split_or_combined",
+   "correct_gem_unit_id": "",
+   "reason": "The register lists three 2022 blocks at about 274 MW net, while GEM has two blocks at 184 MW, so a block may be missing."
+  },
+  {
+   "record": "DE-88-1",
+   "field": "Capacity (MW)",
+   "verdict": "gem_right",
+   "pattern": "split_or_combined",
+   "correct_gem_unit_id": "",
+   "reason": "The register gives 13.76 plus 47 MW net, which is 60.8 MW and matches GEM."
+  },
+  {
+   "record": "DE-87-2",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No register row found for unit 311, so neither 63 nor 61.1 MW could be checked."
+  },
+  {
+   "record": "DE-87-2",
+   "field": "Retired year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document states a closure year; the unit is only absent from the June 2026 list."
+  },
+  {
+   "record": "DE-87-2",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document states a closure; the unit is only absent from the June 2026 list."
+  },
+  {
+   "record": "DE-87-3",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No register row found for unit 312, so the capacity could not be checked."
+  },
+  {
+   "record": "DE-87-3",
+   "field": "Retired year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document states a closure year."
+  },
+  {
+   "record": "DE-87-3",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document states a closure."
+  },
+  {
+   "record": "DE-87-1",
+   "field": "Capacity (MW)",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No register row found for unit 310, so 36 versus 46 MW could not be checked."
+  },
+  {
+   "record": "DE-87-1",
+   "field": "Retired year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document states a closure year."
+  },
+  {
+   "record": "DE-87-1",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No document states a closure."
+  }
+ ]
+}

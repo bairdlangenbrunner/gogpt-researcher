@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "plant_id": "L100000400241",
+  "plant_name": "Robert Frank power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T10:10:00-07:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400241",
+   "unit_name": "1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Turbine/Engine Technology",
+    "Retired year",
+    "Status Detail"
+   ],
+   "notes": "Nothing was asked for on this unit except the comparison points. Statkraft's page says the gas turbine of block IV can supply capacity reserve, so operating still fits and I did not change it."
+  },
+  {
+   "gem_unit_id": "G100000410310",
+   "unit_name": "2",
+   "findings": {
+    "Status": {
+     "value": "mothballed",
+     "refs": [
+      "https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "milestones": [
+      {
+       "status": "mothballed",
+       "year": 2013,
+       "period": "March",
+       "sources": [
+        "https://www.industrialinfo.com/news/article/statkraft-shutting-german-gas-fired-plant--234300"
+       ],
+       "note": "Industrial Info reported on 21 March 2013 that Statkraft put the plant into cold reserve."
+      }
+     ],
+     "note": "Statkraft's plant page at https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/ says the steam turbine has been in cold reserve since 2013. The status stays mothballed. This confirms it with a new source and does not change it."
+    },
+    "Status Detail": {
+     "value": "Statkraft's own plant page says that only the gas turbine of the newest combined cycle block, block IV, is still in use and can supply capacity reserve to the grid operator. It says the steam turbine has been in cold reserve since 2013. An Industrial Info report of 21 March 2013 also says Statkraft put the plant into cold reserve.\n\nhttps://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/\nhttps://www.industrialinfo.com/news/article/statkraft-shutting-german-gas-fired-plant--234300",
+     "refs": [
+      "https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/",
+      "https://www.industrialinfo.com/news/article/statkraft-shutting-german-gas-fired-plant--234300"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.industrialinfo.com/news/article/statkraft-shutting-german-gas-fired-plant--234300",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "New entry for the status log. It is based on the Statkraft plant page and an Industrial Info report from March 2013."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Retired year"
+   ],
+   "notes": "The steam turbine is in cold reserve since 2013 per Statkraft, so no retired year applies. The regulator's list dated June 2026 describes this 450 MW row as a combined cycle, but the row is named Dampfturbine, so I raised a question instead of changing technology."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000410310",
+   "concern_type": "validation",
+   "checks": [
+    7
+   ],
+   "question": "When did unit 2 reach the mothballed step in its status history?",
+   "finding": "Statkraft's plant page at https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/ says the steam turbine has been in cold reserve since 2013. An Industrial Info report at https://www.industrialinfo.com/news/article/statkraft-shutting-german-gas-fired-plant--234300 dated 21 March 2013 says Statkraft put the plant into cold reserve.",
+   "recommendation": "Date the mothballed step to March 2013 and cite the Industrial Info report. GEM tracks mothballed status from 2020 only, so a person may prefer to enter the year only.",
+   "note": "No document I found gives a day. The report names the whole 510 MW plant, so the month applies to the plant and not to this unit by name.",
+   "refs": [
+    "https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/",
+    "https://www.industrialinfo.com/news/article/statkraft-shutting-german-gas-fired-plant--234300"
+   ]
+  },
+  {
+   "gem_unit_id": "G100000410310",
+   "concern_type": "Turbine/Engine Technology",
+   "question": "Is unit 2 a combined cycle block rather than a gas turbine?",
+   "finding": "The regulator's power plant list dated June 2026 at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile has a row named Kraftwerk Landesbergen Dampfturbine with 450 MW and technology gas turbines with downstream steam turbine. Statkraft's page at https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/ calls the whole plant a combined cycle plant.",
+   "recommendation": "Ask the project manager whether unit 2 is the whole block or only the steam turbine. If it is the block, change technology to combined cycle; if it is only the steam turbine, change it to steam turbine and review the 450 MW figure.",
+   "note": "The row name says steam turbine but the capacity is much larger than a single steam turbine of this age. I could not settle which it is. The register is an Excel file, so the verifier could not text-check it. I read the row myself.",
+   "refs": [
+    "https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/"
+   ],
+   "proposed_value": {
+    "Turbine/Engine Technology": "combined cycle"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "external_checks": [
+  {
+   "record": "DE-75-1",
+   "field": "Status",
+   "verdict": "gem_right",
+   "pattern": "reserve_counted_operating",
+   "correct_gem_unit_id": "",
+   "reason": "Statkraft says the block IV gas turbine can supply capacity reserve, and the regulator lists the gas turbine as capacity reserve, which GEM counts as operating."
+  },
+  {
+   "record": "DE-75-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "component_only",
+   "correct_gem_unit_id": "",
+   "reason": "Unit 1 is the 58 MW gas turbine of a combined cycle block, so the other database may describe the block, but I could not confirm the unit split."
+  },
+  {
+   "record": "DE-75-2",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "split_or_combined",
+   "correct_gem_unit_id": "",
+   "reason": "The regulator row for 450 MW is named steam turbine yet carries a combined cycle technology value, so it is unclear if this unit is the block or its steam turbine."
+  }
+ ],
+ "source_log": [
+  {
+   "url": "https://www.statkraft.de/ueber-statkraft/standorte/landesbergen-gaskraftwerk/",
+   "used_for": [
+    "Status",
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Page text read through the repo fetcher. It says the steam turbine has been in cold reserve since 2013."
+  },
+  {
+   "url": "https://www.industrialinfo.com/news/article/statkraft-shutting-german-gas-fired-plant--234300",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Report of 21 March 2013 on the cold reserve."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Turbine/Engine Technology"
+   ],
+   "outcome": "verified",
+   "note": "Register row for Landesbergen Dampfturbine: vorläufig stillgelegt, 450 MW gross, 431 MW net. Gas turbine row: Kapazitätsreserve, 66 MW gross. Read from the downloaded file."
+  },
+  {
+   "url": "https://pextcloud.statkraft.de/about-statkraft/where-we-operate/germany/landesbergen-gas-fired-power-plant",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Returned 404 on WebFetch and failed in the verifier. The live statkraft.de page replaced it."
+  }
+ ]
+}

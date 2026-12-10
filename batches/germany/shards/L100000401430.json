@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "plant_id": "L100000401430",
+  "plant_name": "Gundelfingen Reserve power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:30:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 2
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000400886",
+   "unit_name": "CC",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Cancellation year",
+    "Latest Activity",
+    "CHP"
+   ],
+   "notes": "I found no document that states the cancelled status, the 2026 cancellation year or the CHP value. A search result says a Regierung von Schwaben spokesperson described the project as at the scoping stage only, and the ZFK article of 17 April 2018 says the same about a PQ Energy project of up to 1200 MW, without naming Gundelfingen."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000400886",
+   "concern_type": "Status",
+   "question": "Is the Gundelfingen 1,200 MW project cancelled or only stalled?",
+   "finding": "I found no document that states it was cancelled. A search result says a federal environment agency table from December 2025 lists a 600 MW Gundelfinger Flur project by PQ Energy, but I could not open that table.",
+   "recommendation": "Check the Umweltbundesamt table dated 18 December 2025 for the Gundelfinger Flur row. If it is this project, set the status to match it and remove the 2026 cancellation year.",
+   "note": "Unchecked lead: https://www.umweltbundesamt.de/sites/default/files/medien/384/bilder/dateien/9_tab_genehmigte-in_genehmigung-kraftwerksprojekte_2025-12-18.pdf, which returns not found. The ZfK article https://www.zfk.de/energie/strom/gaskraftwerk-leipheim-genehmigung-weit-gediehen of 17 April 2018 opens. It says PQ Energy planned a plant of up to 1200 MW that had only reached scoping dates, but it does not name Gundelfingen and does not mention a cancellation. This also answers the data source tasks for status, cancellation year and CHP as not found.",
+   "refs": [],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000400886",
+   "concern_type": "Cancellation year",
+   "question": "Why does Gundelfingen show a cancellation year of 2026?",
+   "finding": "No document I found cancels the project in 2026, and a search result suggests it may still be in permitting.",
+   "recommendation": "Ask the person who entered it for the source, or remove the year if none exists.",
+   "note": "No source could be found for the value.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.zfk.de/energie/strom/gaskraftwerk-leipheim-genehmigung-weit-gediehen",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "failed",
+   "note": "The page loads now. It is a ZFK article of 17 April 2018 about the Leipheim gas plant. It says PQ Energy plans a plant of up to 1200 MW and that this project and one at Gundremmingen had only reached scoping dates, according to a spokesperson for the Regierung von Schwaben. It does not name Gundelfingen and says nothing about a cancellation, so it does not support a status."
+  },
+  {
+   "url": "https://www.umweltbundesamt.de/sites/default/files/medien/384/bilder/dateien/9_tab_genehmigte-in_genehmigung-kraftwerksprojekte_2025-12-18.pdf",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "dead",
+   "note": "Returns 404 live and the archive refused requests."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.html",
+   "used_for": [
+    "capacity auction check"
+   ],
+   "outcome": "verified",
+   "note": "The Bundesnetzagentur list of awards from 3 November 2026 for the first StromVKG round names twelve awards. None of them is this plant, its owner or its town."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-152-1",
+   "field": "Status",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "No dated document after 2020 could be checked, so neither cancelled nor shelved is confirmed."
+  }
+ ]
+}

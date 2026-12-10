@@ -1,6 +1,6 @@
 ## Captive power at LNG terminals in Germany (checklist rows 6 and 44)
 
-The LNG team keeps a sheet of LNG terminals whose on-site gas-fired generation reaches the GOGPT threshold (20 MW here). Read on 2026-11-06: https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3. The rows below are the ones in Germany, joined to the LNG tracker by Terminal ID. The sheet is a lead list, not the whole answer. Check its Qualifying rows first, but any captive LNG plant you verify at the threshold is an add, whether or not the sheet lists it (Baird, October 2026).
+The LNG team keeps a sheet of LNG terminals whose on-site gas-fired generation reaches the GOGPT threshold (20 MW here). Read on 2026-11-16: https://docs.google.com/spreadsheets/d/19YvVT918PYHq_DkdvKWtoXYJ2Xl7l7R3. The rows below are the ones in Germany, joined to the LNG tracker by Terminal ID. The sheet is a lead list, not the whole answer. Check its Qualifying rows first, but any captive LNG plant you verify at the threshold is an add, whether or not the sheet lists it (Baird, October 2026).
 
 Rules:
 

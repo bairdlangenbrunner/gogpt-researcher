@@ -18,9 +18,10 @@ Several countries pay power plants to be available through capacity auctions or 
 | Country | Rule | Ruling |
 |---|---|---|
 | Germany | An award under the StromVKG tenders makes a plant or unit at least pre-construction, dated by the award. A conversion award is a new gas unit at the coal plant. | GOGPT team practice, recorded 2026-11-06 |
-| Poland, United Kingdom, Ireland, Italy, Belgium, France | To confirm with the GOGPT leads. Until then an award is a sign of activity: it goes in Status Detail with the results document, and the status follows the usual ladder. | none yet |
+| Ireland | An award is important Status Detail, with the results report as the link, but never by itself a reason to change the status: Irish auctions are a weaker sign of progress than Germany's tenders. The status follows the usual ladder from other evidence. | Dan O'Beirne, 2026-11-17 |
+| Poland, United Kingdom, Italy, Belgium, France | To confirm with the GOGPT leads. Until then an award is a sign of activity: it goes in Status Detail with the results document, and the status follows the usual ladder. | none yet |
 
-When a rule is agreed for a country, set `confirmed: true`, `minimum_status` and `ruling` in the JSON and add the row here.
+When a rule is agreed for a country, set `confirmed: true`, `ruling` and, if an award sets a status, `minimum_status` in the JSON, and add the row here. A confirmed rule with no `minimum_status` keeps the award in Status Detail only.
 
 ## How a batch uses it
 

@@ -1,0 +1,181 @@
+{
+ "meta": {
+  "plant_id": "L100000101981",
+  "plant_name": "Dessau power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T12:00:00-05:00",
+  "done": true,
+  "urls_attempted": 3,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001017966",
+   "unit_name": "Unit 1, timepoint 2",
+   "findings": {
+    "Status": {
+     "value": "operating",
+     "refs": [
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "high",
+     "independent": false,
+     "note": "The Bundesnetzagentur power plant list, edition of June 2026, was read from the downloaded Excel file at https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile. The row HKW Dessau, operator Fernwärmeversorgungs- GmbH Dessau, shows status in operation, 39.12 MW net, gas turbine with downstream steam turbine, commissioning year 1996. GEM already says operating. A trade article from November 2018 at https://www.zfk.de/energie/waerme/dessau-mit-vollgas-aus-der-kohle-aussteigen also reports a new gas turbine entering regular operation."
+    },
+    "Conversion/replacement?": {
+     "value": "conversion",
+     "refs": [
+      "https://www.zfk.de/energie/waerme/dessau-mit-vollgas-aus-der-kohle-aussteigen"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.zfk.de/energie/waerme/dessau-mit-vollgas-aus-der-kohle-aussteigen",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "A ZFK trade article from 29 November 2018 at https://www.zfk.de/energie/waerme/dessau-mit-vollgas-aus-der-kohle-aussteigen says the new gas turbine at the Dessau heating plant began operating and that the city becomes free of coal, so the plant switched from coal to gas. It says the turbine replaces an older turbine, so replacement is also possible. I kept GEM's value."
+    }
+   },
+   "not_found": [
+    "Turbine/Engine Technology",
+    "Start year",
+    "Owner(s)",
+    "CCS attachment?",
+    "Status Detail"
+   ],
+   "notes": "Start year and technology could not be settled, see the questions. Owner: the register operator name is Fernwärmeversorgungs- GmbH Dessau, close to GEM's owner, but an operator entry is not an ownership document. CCS: no document found. No capacity tender award found."
+  }
+ ],
+ "plant_findings": {
+  "Latitude": {
+   "value": "51.82764",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=51.82764,12.23055"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.82764,12.23055",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "GEM's current point, offered with its map pin as the source because no document gave coordinates."
+  },
+  "Longitude": {
+   "value": "12.23055",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=51.82764,12.23055"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.82764,12.23055",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "GEM's current point."
+  },
+  "Location accuracy": {
+   "value": "exact",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=51.82764,12.23055"
+   ],
+   "verifications": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=51.82764,12.23055",
+     "ok": true,
+     "contains_value": false,
+     "name_found": false
+    }
+   ],
+   "tier": "high",
+   "independent": false,
+   "note": "GEM already shows exact."
+  }
+ },
+ "qa": [
+  {
+   "gem_unit_id": "G100001017966",
+   "concern_type": "Start year",
+   "question": "Is 2021 the right start year for the Dessau converted unit?",
+   "finding": "A ZFK article from 29 November 2018 at https://www.zfk.de/energie/waerme/dessau-mit-vollgas-aus-der-kohle-aussteigen says a new 25 MW gas turbine began operating in the heating plant then. The regulator's list of June 2026 shows commissioning year 1996 for HKW Dessau, a 39.12 MW gas turbine with steam turbine. GEM has 2021 and 53 MW steam turbine.",
+   "recommendation": "Ask the project manager which unit GEM's timepoint 2 row stands for. If it is the gas turbine, the start year is likely 2018 and the technology gas turbine or combined cycle.",
+   "note": "I found no document giving 2021. The Beyond Fossil Fuels date of 1996 matches the regulator's register year, which probably dates the old plant.",
+   "refs": [
+    "https://www.zfk.de/energie/waerme/dessau-mit-vollgas-aus-der-kohle-aussteigen",
+    "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile"
+   ],
+   "proposed_value": {
+    "Start year": "2018"
+   }
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Excel file read."
+  },
+  {
+   "url": "https://www.zfk.de/energie/waerme/dessau-mit-vollgas-aus-der-kohle-aussteigen",
+   "used_for": [
+    "Conversion/replacement?",
+    "Start year"
+   ],
+   "outcome": "verified",
+   "note": "Trade article."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=THENgJa0KBs",
+   "used_for": [
+    "Capacity (MW)"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing source, not rechecked; not dropped."
+  }
+ ],
+ "external_checks": [
+  {
+   "record": "DE-29-1",
+   "field": "Start year",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "Sources give 1996 for the plant, 2018 for a new gas turbine and nothing for 2021."
+  },
+  {
+   "record": "DE-29-1",
+   "field": "Turbine/Engine Technology",
+   "verdict": "not_settled",
+   "pattern": "",
+   "correct_gem_unit_id": "",
+   "reason": "The register shows a gas turbine with downstream steam turbine, but GEM's row is a converted steam unit and it is unclear which unit is meant."
+  }
+ ]
+}

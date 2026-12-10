@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "plant_id": "L100000101913",
+  "plant_name": "Mehrum power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T13:00:00-05:00",
+  "done": true,
+  "urls_attempted": 2,
+  "urls_verified": 1
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001071682",
+   "unit_name": "Block 1",
+   "findings": {},
+   "not_found": [
+    "Status",
+    "Capacity (MW)",
+    "Turbine/Engine Technology",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Latest Activity",
+    "Owner(s)"
+   ],
+   "notes": "No verified document was read for this unit. The permit register is rate limited, and no newer step than the 2024 preliminary decision was found."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001071682",
+   "concern_type": "Status",
+   "question": "Has the Mehrum gas plant moved past announced?",
+   "finding": "A web search shows the Gewerbeaufsichtsamt Braunschweig issued a preliminary decision on 29 May 2024 for a new gas plant at Mehrum, but I could not open the document to read it. The plant's own news page only reports demolition of coal Block 3 on 7 November 2026. I found no building permit and no auction award.",
+   "recommendation": "Leave the status as announced. If the preliminary decision is read and shows a permit application, consider pre-construction.",
+   "note": "Searched the plant website, the Lower Saxony permit portal and general news. The register returned too many requests errors on every route tried. I found no StromVKG award naming Mehrum.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001071682",
+   "concern_type": "validation",
+   "question": "When did the Mehrum gas unit reach the announced step?",
+   "finding": "I did not find a document that gives the month or year of the announcement. The permit application is dated 2023 according to search snippets.",
+   "recommendation": "Answer not found and ask the project manager to check the permit register page.",
+   "note": "Registry documents were not reachable in budget.",
+   "refs": [],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100001071682",
+   "concern_type": "Owner(s)",
+   "question": "Which document supports Kraftwerk Mehrum GmbH as owner?",
+   "finding": "A web search result describes the applicant for the 2024 preliminary decision as Kraftwerk Mehrum GmbH, but I could not open the document.",
+   "recommendation": "Keep the owner as is and add the preliminary decision as the Owners source once it can be read.",
+   "note": "Not verified.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100001071682",
+   "concern_type": "location",
+   "question": "Which document supports the Mehrum coordinates?",
+   "finding": "The harvested permit register shows a gas pipeline procedure for the new plant 0.5 km from GEM's point, and the preliminary decision gives the address Triftstrasse 25 in Hohenhameln. I did not open either source.",
+   "recommendation": "Leave the point as is and add the preliminary decision as the Location source once read.",
+   "note": "Not verified.",
+   "refs": []
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://kraftwerk-mehrum.de/aktuelles/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "verified",
+   "note": "Loads. Reports only demolition of coal Block 3 on 7 November 2026, nothing on the gas plant."
+  },
+  {
+   "url": "https://uvp.niedersachsen.de/documents-ige-ng/igc_ni/8aa50135-8a84-4107-8510-4ef885430b90/BS%2023-066%20Vorbescheid.pdf",
+   "used_for": [
+    "Owner(s)",
+    "Status"
+   ],
+   "outcome": "blocked",
+   "note": "Rate limited after many retries on live fetch and Chrome load. Wayback not tried within budget."
+  }
+ ]
+}

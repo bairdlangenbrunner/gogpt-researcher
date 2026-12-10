@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "plant_id": "L100000101895",
+  "plant_name": "Schwarze Pumpe power station",
+  "country": "Germany",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-17T14:55:05-05:00",
+  "done": true,
+  "urls_attempted": 5,
+  "urls_verified": 5
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100000412838",
+   "unit_name": "CC1. timepoint 1",
+   "findings": {
+    "Status Detail": {
+     "value": "Nov26: LEAG's bid for Schwarze Pumpe in the first StromVKG tender (bid date 8 September 2026) did not win an award, according to the trade paper zfk. On 9 November 2026 LEAG said it will bid again in the second tender for Schwarze Pumpe and Lippendorf. https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe\nhttps://www.volksstimme.de/panorama/leag-will-erneut-bei-gaskraftwerken-mitbieten-4353280",
+     "refs": [
+      "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe",
+      "https://www.volksstimme.de/panorama/leag-will-erneut-bei-gaskraftwerken-mitbieten-4353280",
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.volksstimme.de/panorama/leag-will-erneut-bei-gaskraftwerken-mitbieten-4353280",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+       "ok": true,
+       "contains_value": true,
+       "name_found": false
+      }
+     ],
+     "tier": "high",
+     "independent": true,
+     "note": "The official award list names only winners, and LEAG's winning bids are at Jaenschwalde, Boxberg and Leipheim. ZFK states that Schwarze Pumpe got no award, and a dpa report of 9 November confirms LEAG still pursues Schwarze Pumpe. The official list does not name losing bids, so the loss rests on the press. The bid and the dpa report are two independent publishers."
+    }
+   },
+   "not_found": [
+    "Capacity (MW)",
+    "Equipment Manufacturer/Model",
+    "Start year",
+    "Owner(s)",
+    "Planned retire"
+   ],
+   "notes": "Status stays pre-construction. The project is moving, so Latest Activity is left blank. No document gave a turbine maker or a new start year. The 2028 start year now looks too early because winning LEAG plants are due ready by October 2031, but no document speaks about this project."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100000412838",
+   "concern_type": "Unit name",
+   "question": "What should the unit name CC1. timepoint 1 be?",
+   "finding": "The name uses a full stop where the form requires a comma.",
+   "recommendation": "Rename the unit to CC1, timepoint 1.",
+   "note": "Format rule only; no source needed.",
+   "refs": []
+  },
+  {
+   "gem_unit_id": "G100000412838",
+   "concern_type": "Status",
+   "question": "When did the Schwarze Pumpe unit reach pre-construction?",
+   "finding": "I could not find a dated document for the step. The earliest LEAG item I found is a LEAG news item about plans for a hydrogen ready plant of 2000 MW (https://www.leag.de/de/news/details/schwarze-pumpe-soll-erstes-lausitzer-h2-ready-gaskraftwerk-bekommen/), and it is undated in my read.",
+   "recommendation": "Leave the step undated unless the project manager finds a permit filing date.",
+   "note": "Optional validation item. Searched the permit register for Spremberg and found only a waste-fuel plant.",
+   "refs": [],
+   "checks": [
+    7
+   ]
+  },
+  {
+   "gem_unit_id": "G100000412838",
+   "concern_type": "Start year",
+   "question": "Is the 2028 start year of Schwarze Pumpe still realistic?",
+   "finding": "LEAG says its awarded gas plants are meant to be ready by October 2031 and Schwarze Pumpe did not win in the first round.",
+   "recommendation": "Ask the project manager to consider moving the scheduled start to a later year when a source gives one.",
+   "note": "No source for a new year was found.",
+   "refs": [
+    "https://www.volksstimme.de/panorama/leag-will-erneut-bei-gaskraftwerken-mitbieten-4353280"
+   ]
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.zfk.de/politik/regulierung/neue-gaskraftwerke-rwe-leag-setzen-sich-durch-stadtwerke-karlsruhe",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Names Schwarze Pumpe as without award."
+  },
+  {
+   "url": "https://www.volksstimme.de/panorama/leag-will-erneut-bei-gaskraftwerken-mitbieten-4353280",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "dpa report of 9 November 2026."
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Sep26/_DL/Zuschlagsliste.pdf?__blob=publicationFile&v=3",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Winners list; Schwarze Pumpe not among Brandenburg winners by name."
+  },
+  {
+   "url": "https://www.volksstimme.de/panorama/leag-gewinnt-zuschlag-fur-sieben-gaskraftwerks-projekte-4349786",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "verified",
+   "note": "Press report named in the brief; names winners only; page text does not mention Schwarze Pumpe."
+  },
+  {
+   "url": "https://www.leag.de/de/news/details/schwarze-pumpe-soll-erstes-lausitzer-h2-ready-gaskraftwerk-bekommen/",
+   "used_for": [
+    "Status"
+   ],
+   "outcome": "not relevant",
+   "note": "Existing link, loads, undated."
+  }
+ ]
+}

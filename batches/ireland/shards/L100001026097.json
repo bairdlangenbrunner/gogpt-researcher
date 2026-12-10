@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "plant_id": "L100001026097",
+  "plant_name": "Winthrop Dublin power station",
+  "country": "Ireland",
+  "mode": "update",
+  "model": "sonnet",
+  "generated": "2026-11-24T16:54:39-05:00",
+  "done": true,
+  "urls_attempted": 4,
+  "urls_verified": 3
+ },
+ "units": [
+  {
+   "gem_unit_id": "G100001031366",
+   "unit_name": "ICCC",
+   "findings": {
+    "Backup Power": {
+     "value": "yes",
+     "refs": [
+      "https://www.innio.com/en/news-media/magazine/article/jenbacher-solutions-to-power-hyperscale-data-center-empowering-dublin-with-a-more-secure-and-green-power-supply/",
+      "https://powermag.com/press-releases/innios-jenbacher-engines-to-power-60-mw-hyperscale-data-center-power-plant-in-ireland"
+     ],
+     "verifications": [
+      {
+       "url": "https://www.innio.com/en/news-media/magazine/article/jenbacher-solutions-to-power-hyperscale-data-center-empowering-dublin-with-a-more-secure-and-green-power-supply/",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      },
+      {
+       "url": "https://powermag.com/press-releases/innios-jenbacher-engines-to-power-60-mw-hyperscale-data-center-power-plant-in-ireland",
+       "ok": true,
+       "contains_value": true,
+       "name_found": true
+      }
+     ],
+     "tier": "medium",
+     "independent": false,
+     "note": "An INNIO article at https://www.innio.com/en/news-media/magazine/article/jenbacher-solutions-to-power-hyperscale-data-center-empowering-dublin-with-a-more-secure-and-green-power-supply/ and the INNIO press release of 24 November 2022 at https://powermag.com/press-releases/innios-jenbacher-engines-to-power-60-mw-hyperscale-data-center-power-plant-in-ireland say the plant will be used for emergency backup power and grid stabilization. They also say it can run in island mode and run continuously. The sources are the same company, so this is one source. GEM shows Backup Power as no."
+    }
+   },
+   "not_found": [
+    "Owner(s)",
+    "Capacity (MW)",
+    "Number Of Engines",
+    "Capacity Per Engine",
+    "Latitude",
+    "Longitude",
+    "Location accuracy"
+   ],
+   "notes": "The INNIO sources confirm 22 containerized Jenbacher Type 6 engines and about 60 MW, matching GEM, so no change to engine count or capacity. No permit was found to compare with."
+  }
+ ],
+ "plant_findings": {},
+ "qa": [
+  {
+   "gem_unit_id": "G100001031366",
+   "concern_type": "Owner(s)",
+   "question": "Who owns the Winthrop Dublin plant, since Winthrop looks like the builder?",
+   "finding": "INNIO says Winthrop Technologies chose Jenbacher engines for a hyperscale data center in Dublin. Winthrop describes itself as a turnkey delivery partner for data centre clients, so the data center owner is probably a different company. No source I read names that owner.",
+   "recommendation": "Leave Owner(s) blank for now. Ask the project manager whether a client name can be found, for example from a planning or licence file.",
+   "note": "I read the INNIO articles at https://www.innio.com/en/news-media/magazine/article/jenbacher-solutions-to-power-hyperscale-data-center-empowering-dublin-with-a-more-secure-and-green-power-supply/ and https://powermag.com/press-releases/innios-jenbacher-engines-to-power-60-mw-hyperscale-data-center-power-plant-in-ireland and searched the web for the client, the site address and a planning file. I found none. The permit harvest matched no licence or planning case to this plant.",
+   "refs": [
+    "https://www.innio.com/en/news-media/magazine/article/jenbacher-solutions-to-power-hyperscale-data-center-empowering-dublin-with-a-more-secure-and-green-power-supply/",
+    "https://powermag.com/press-releases/innios-jenbacher-engines-to-power-60-mw-hyperscale-data-center-power-plant-in-ireland"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001031366",
+   "concern_type": "location",
+   "question": "Where is the Winthrop plant, since GEM's point is an empty field?",
+   "finding": "The satellite picture at GEM's point of 53.31793, -6.46189 shows an open grass field with no engine hall, stacks or switchyard. Data centers and a road junction lie within about 500 meters.",
+   "recommendation": "Keep the point approximate and leave the coordinates unchanged. Find the site address from the planning or licence file before moving it.",
+   "note": "No document I found gives an address for this plant. The pin is https://www.google.com/maps/search/?api=1&query=53.31793,-6.46189. The satellite picture comes from Esri World Imagery at that point and its imagery date is unknown.",
+   "refs": [
+    "https://www.google.com/maps/search/?api=1&query=53.31793,-6.46189"
+   ],
+   "proposed_value": {}
+  },
+  {
+   "gem_unit_id": "G100001031366",
+   "concern_type": "Status",
+   "question": "Is the plant operating, given the maker expected completion in Q3 2023?",
+   "finding": "INNIO said in November 2022 the project would finish in the third quarter of 2023. GEM shows a start year of 2024 and status operating. I found no newer document confirming operation.",
+   "recommendation": "Leave the status and start year as they are until an operating report or licence is found.",
+   "note": "I searched for a report of operation: the INNIO article of November 2022 (https://www.innio.com/en/news-media/magazine/article/jenbacher-solutions-to-power-hyperscale-data-center-empowering-dublin-with-a-more-secure-and-green-power-supply/), the Power Progress report of 28 November 2022 (https://www.powerprogress.com/news/jenbachers-to-support-irish-data-center/8024997.article) and the Data Center Dynamics product news item. All three are from the 2022 announcement and give a planned finish in the third quarter of 2023. The EPA licence list and the planning registers hold no licence or case for this plant, so nothing dated shows when it started.",
+   "refs": [
+    "https://powermag.com/press-releases/innios-jenbacher-engines-to-power-60-mw-hyperscale-data-center-power-plant-in-ireland",
+    "https://www.powerprogress.com/news/jenbachers-to-support-irish-data-center/8024997.article"
+   ],
+   "proposed_value": {}
+  }
+ ],
+ "monitor": [],
+ "newunits": [],
+ "entities": [],
+ "source_log": [
+  {
+   "url": "https://www.innio.com/en/news-media/magazine/article/jenbacher-solutions-to-power-hyperscale-data-center-empowering-dublin-with-a-more-secure-and-green-power-supply/",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://powermag.com/press-releases/innios-jenbacher-engines-to-power-60-mw-hyperscale-data-center-power-plant-in-ireland",
+   "used_for": [
+    "Backup Power"
+   ],
+   "outcome": "verified",
+   "note": ""
+  },
+  {
+   "url": "https://www.sem-o.com/documents/general-publications/FCAR2728T-4-report-v1.0.pdf",
+   "used_for": [
+    "Status Detail"
+   ],
+   "outcome": "not relevant",
+   "note": "Winthrop does not appear in the 2027/28 T-4 auction report, so no award is reported."
+  }
+ ]
+}
